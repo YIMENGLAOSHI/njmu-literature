@@ -1,0 +1,956 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42482176），MEDLINE 只收录期刊论文
+# TITLE: Associations of abnormal blood lipid levels with hospitalization cost and disease severity in patients with hyperlipidemic pancreatitis: a retrospective cohort study.
+# JOURNAL: BMC gastroenterology (2026)
+# DOI: 10.1186/s12876-026-05143-3
+# AFFILIATIONS: Department of Gastroenterology, The Second Affiliated Hospital of Nanjing Medical University, Nanjing, Jiangsu, China. [email-redacted].
+# MATCHED: 季国忠(南京医科大学第二附属医院/消化内科,high); 季国忠(第二临床医学院/医疗-消化医学中心 / 内科学（消化系病）（省级临床重点专科）,high)
+
+Impacts of abnormal blood lipids on hospitalization
+cost and disease severity in patients with
+hyperlipidemia pancreatitis: a retrospective cohort
+study
+Wenna Xu
+Jen Ching Memorial Hospital
+Jichen Wang
+Second Affiliated Hospital of Nanjing Medical University
+Yang Zong
+Jen Ching Memorial Hospital
+Qiang Fu
+Second Affiliated Hospital of Nanjing Medical University
+Ping Liu
+Jen Ching Memorial Hospital
+Daoan Ma
+Jen Ching Memorial Hospital
+Kun Li
+Jen Ching Memorial Hospital
+Yee Chao
+Jen Ching Memorial Hospital
+Zhenxing Zeng
+Jen Ching Memorial Hospital
+Guozhong Ji
+
+Second Affiliated Hospital of Nanjing Medical University
+
+Research Article
+Keywords: Hyperlipidemic pancreatitis, abnormal blood lipids, disease-specific cost, recurrence
+prevention, lipid management strategy
+Posted Date: March 3rd, 2026
+Page 1/16
+
+DOI: https://doi.org/10.21203/rs.3.rs-8819009/v1
+License:   This work is licensed under a Creative Commons Attribution 4.0 International License.
+Read Full License
+Additional Declarations: No competing interests reported.
+
+Version of Record: A version of this preprint was published at BMC Gastroenterology on July 21st, 2026.
+See the published version at https://doi.org/10.1186/s12876-026-05143-3.
+
+Page 2/16
+
+Abstract
+
+Background
+Hyperlipidemic pancreatitis (HLP) imposes a substantial health, social and economic burden. In this
+retrospective study, we analyzed how abnormal blood lipids relate to hospitalization cost and disease
+severity in patients with HLP, thereby we propose a prevention and treatment strategy.
+
+Methods
+This study retrospectively analyzed the clinical data of 117 HLP patients with 171 hospitalizations at Jen
+Ching Memorial Hospital between January 2018 and June 2025. We performed gamma regression
+analysis for total hospitalization cost (THC) and negative binomial regression analysis for length of stay
+(LOS), and used the cluster-robust standard errors to account for repeated hospitalizations.
+
+Results
+At baseline, the median LOS was 6 days; the median THC was 10,920.44 yuan; the median triglycerides
+(TG) was 13.56 mmol/L and median total cholesterol (TC) was 8.89 mmol/L. Multiple analyses in this
+study revealed a positive correlation between the blood lipids and THC: each 1 mmol/L increase in TG
+was correlated with a 2.2% (about 240 yuan) increase in THC, while each 1 mmol/L increase in TC
+increased THC by 5.3% (about 580 yuan). Clinically, the patients with a history of hyperlipidemia and a
+recent high-fat diet were independently correlated with a higher HLP recurrence rate (OR = 3.74), and
+increased TG level was a significant risk factor for intensive care unit (ICU) transfer and severe
+complications in HLP patients.
+
+Conclusion
+Increased TG and TC levels are not merely clinical risk factors but direct drivers of economic burden, and
+TC level shows a particularly high cost-elasticity. A prevention and treatment strategy based on longterm lipid control can reduce the disease-specific cost and improve the clinical outcome of HLP patients.
+
+1.Introduction
+Acute pancreatitis (AP) is a common gastrointestinal disorder, with a rising global incidence of
+approximately 13–48 per 100,000 population per year[1–3]. Although the biliary and alcoholic pancreatitis
+predominated in the past, the hyperlipidemic pancreatitis (HLP) has become a growing concern and is
+now recognized as the second leading cause of AP in China, surpassing the alcohol-related cause[4, 5].
+HLP presents a unique challenge to the healthcare system due to its insidious onset, diagnostic
+Page 3/16
+
+complexity, tendency to affect younger patients, greater severity, and high recurrence rate, all of which
+contribute to a substantial health economic burden[6].
+The pathophysiology of HLP is linked to triglyceride (TG)-driven microcirculatory injury, free fatty acid
+toxicity, and inflammatory cascades, and emerging evidence indicates that total cholesterol (TC) also
+contributes to the progression of HLP[7, 8]. However, current studies on HLP have largely focused on
+epidemiological patterns and treatment approaches, and there are limited studies investigating the
+healthcare resource utilization and economic implications. In particular, the determinants of the diseasespecific cost and their correlations with the severity and recurrence rate of HLP remain insufficient.
+Based on clinical data of patients from Jen Ching Memorial Hospital from January 2018 to June 2025,
+this study aims to analyze how abnormal blood lipids relate to hospitalization cost and disease severity
+in patients with HLP and to propose a prevention and treatment strategy. The findings of this study can
+provide clinical practice guidelines and health economic decision in the HLP management.
+
+2. Materials and methods
+
+2.1 Study population
+This study retrospectively analyzed the clinical data of a total of 117 HLP patients with 171
+hospitalizations at Jen Ching Memorial Hospital between January 2018 and June 2025. Inclusion
+criteria: (1) patients meeting the diagnostic criteria of Chinese Guidelines for the Diagnosis and
+Treatment of Acute Pancreatitis (2021); (2) those with TG ≥ 11.3 mmol/L (1000 mg/dL), or TG 5.65–11.3
+mmol/L (500–1000 mg/dL) and chylous serum; (3) those with complete medical records; (4) those with
+an age of 18–70 years. Exclusion criteria: (1) patients with other definite etiologies such as gallstones,
+alcohol, drugs, or toxins; (2) those with chronic pancreatitis or pancreatic tumor; (3) those being
+observed in the emergency department and not hospitalized.
+A total of 117 patients with 171 hospitalization records (mean 1.46 per person) were included in this
+study. To mitigate bias from repeated hospitalizations by the same patient, the primary analysis unit of
+the hospitalization record served as the primary unit of analysis, and all regression analysis models used
+cluster-robust standard errors clustered by patient identification numbers (patient ID). Laboratory,
+imaging, and treatment variables were taken from each hospitalization record of the patient. For
+reporting baseline characteristics, the variables from each patient's first hospitalization record were used
+as the primary data source.
+
+2.2 Definitions of variables
+AP was diagnosed according to the Chinese Guidelines for the Diagnosis and Treatment of Acute
+Pancreatitis (2021)[6].Type 2 diabetes mellitus (T2DM) was defined according to Guideline for the
+Prevention and Treatment of Type 2 Diabetes Mellitus in China (2020)[9]. Disease severity was assessed
+
+Page 4/16
+
+using the modified CT severity index (MCTSI), which is the sum of scores for pancreatic/peripancreatic
+inflammatory changes, extent of pancreatic necrosis, and extra-pancreatic complications.
+All laboratory variables such as TG, TC, low-density lipoprotein cholesterol (LDL-C), high-density
+lipoprotein cholesterol (HDL-C), and serum amylase, as well as the imaging findings were obtained within
+24 hours of admission.
+Smoking history was defined as current or former regular use of any smoked tobacco product (≥ 100
+cigarettes in a person's lifetime). Alcohol use history was defined as consumption of an average of ≥ 14
+standard drinks per week in men or ≥ 7 standard drinks per week in women for at least 6 months. History
+of hyperlipidemia was defined as previously documented TG ≥ 1.7 mmol/L, TC ≥ 5.2 mmol/L, LDL-C ≥ 3.4
+mmol/L, or previous diagnosis of hyperlipidemia with or without lipid-lowering medication. Recent highfat diet was defined as self-reported daily consumption of foods containing > 30% calories from fat
+before hospitalization.
+Complications of HLP included local complications such as pancreatic necrosis and pseudocyst, as well
+as systemic complications such as systemic inflammatory response syndrome (SIRS), sepsis, and organ
+failure such as respiratory, renal, and circulatory failure, and multiple organ dysfunction syndrome
+(MODS).
+Recurrence of HLP was defined as two or more hospitalizations with complete resolution of symptoms
+and signs after the onset of the disease and an inter-onset interval exceeding 2 weeks.
+Total hospitalization cost (THC) included all direct medical expenses during the hospitalization period,
+encompassing bed charges and costs for all nursing care, medication, laboratory and diagnostic tests,
+therapeutic interventions, surgical procedures, and consumables. All costs were adjusted for inflation
+using the China’s consumer price index (CPI) and reported in 2025 Chinese yuan. Length of stay (LOS)
+was defined as the total number of days from the date of admission to the date of discharge.
+
+2.3 Study variables
+Collected baseline data included demographics (age, sex, body mass index[BMI]), laboratory variables
+(obtained within 24 hours of admission: TG, TC, LDL-C, HDL-C, serum amylase), and relevant medical
+history (T2DM, smoking history, alcohol use history, history of hyperlipidemia with recent high-fat diet).
+Economic endpoints were THC (in Chinese yuan) and LOS.
+
+2.4 Data collection and quality control
+Cost data were extracted from the hospital information system (HIS) and matched one-to-one with
+electronic medical records. Data were standardized and checked for outliers using Boxplot in R software
+(version 4.4.2). The interquartile range (IQR) rule was used in detecting the presence of outliers, which
+were the values beyond the range of Q1-1.5×IQR or Q3 + 1.5×IQR.
+
+2.5 Statistical analysis
+Page 5/16
+
+For descriptive statistics, continuous variables were expressed as medians with IQR; categorical
+variables were expressed as counts and percentages (n, %). Collinearity was assessed using Spearman’s
+rank correlation coefficient (r) and variance inflation factors (VIF).
+For inferential models: LOS was analyzed with a negative binomial regression, and the result was
+presented as incidence rate ratio (IRR); THC was analyzed with a gamma regression with a log link, and
+the result was described as rate ratio (RR); the recurrence, complications, and intensive care unit (ICU)
+transfer were analyzed with Firth-corrected logistic regression, and the results were reported as odds
+ratio (OR); and MCTSI was analyzed with a negative binomial regression, and the result was expressed
+as IRR. Because 117 patients contributed 171 hospitalization records, all regression analyses were
+performed using cluster-robust standard errors clustered by patient ID. The exponentiated coefficients
+(IRR/RR) with 95% confidence intervals (CIs) were used for drawing a forest plot to aid interpretation.
+Two-sided P < 0.05 was considered statistically significant.
+
+2.6 Ethics statement
+This study was a retrospective study, and all data were anonymized and de-identified prior to statistical
+analysis, thereby ensuring that no individuals would be identified. The study protocol had been approved
+by the Ethics Committee of Jen Ching Memorial Hospital. The requirement for informed consent was
+waived due to the retrospective nature of this study and the use of anonymized data. This study was
+conducted in accordance with the ethical principles of the 2024 Declaration of Helsinki.
+
+3. Results
+
+3.1 Outlier detection
+Using Tukey’s boxplot rule (thresholds: the first quartile [Q1] − 3×IQR and the third quartile [Q3] + 3×IQR),
+small numbers of outliers were detected in six variables: serum amylase 1 (0.6%), LOS 2 (1.2%), THC 7
+(4.2%), HDL-C 2 (1.2%), LDL-C 3 (1.8%). No outlier values beyond thresholds were found for age, TC, TG,
+MCTSI, and BMI. All manually reviewed outliers were authentic clinical data rather than statistical errors
+and thus were retained for analysis.
+
+3.2 Patient characteristics
+The baseline data at the first admission were collected from the medical record system and analyzed. Of
+117 patients, 80.3% (94/117) were males, and 19.7% (23/117) were females; the median age of all
+patients was 38 (IQR 32–44) years, and the median BMI was 27.4 (IQR 25.2–29.4) kg/m². Laboratory
+test results on admission were as follows: median total cholesterol (TC) 8.89 (IQR 6.63–11.75) mmol/L,
+median triglycerides (TG) 13.56 (IQR 8.81–18.01) mmol/L, median low-density lipoprotein cholesterol
+(LDL-C) 3.81 (IQR 2.99–5.26) mmol/L, median high-density lipoprotein cholesterol (HDL-C) 1.57 (IQR
+1.10–2.98) mmol/L, and median amylase 160 (IQR 85–402) U/L. Imaging results showed a median
+MCTSI of 2 (IQR 2–4). In terms of hospitalization metrics, the median LOS was 6 (IQR 5–8) days, and the
+median THC was 10,920.44 (IQR 8,508.45-14,521.61) yuan. Patient outcomes during the first
+Page 6/16
+
+hospitalization were as follows: recurrence rate 51.3% (60/117), complication rate 47.0% (55/117), and
+ICU transfer rate 10.3% (12/117).
+
+3.3 Collinearity assessment
+Spearman’s rank correlation coefficients among blood lipids (LDL-C, HDL-C, TC, and TG) ranged from
+0.41 to 0.72 (all P < 0.001). The strongest correlations were observed between TC and HDL-C (r = 0.72),
+TC and LDL-C (r = 0.70), and TC and TG (r = 0.67), respectively, none of which reached the prespecified
+threshold of 0.80. The variance inflation factors (VIFs) for LDL-C, HDL-C, TC and TG were 1.76, 3.64, 4.73
+and 1.68, respectively. Since all VIFs were less than 5, no severe multicollinearity was identified among
+the lipid variables included in the models.
+
+3.4 Assessment of determinants of LOS and THC using
+negative binomial and Gamma models
+After adjusting for within-patient correlation using cluster-robust standard errors clustered by patient ID,
+the lipid level emerged as the primary driver of economic outcome. Other potential covariates, including
+age, sex, BMI, LDL-C, HDL-C, serum amylase, T2DM, smoking, and alcohol history, did not show a
+statistically significant correlation with either LOS or THC (95% CIs crossed 1), see details in Table 1 and
+Table 2.
+Table 1
+Adjusted IRR for predictors of LOS (negative binomial model)
+Variable
+
+Model
+
+Effect (IRR / RR)
+
+95% CI
+
+P value
+
+Age (year)
+
+LOS (IRR)
+
+0.971
+
+0.99-1.00
+
+0.259
+
+Sex
+
+LOS (IRR)
+
+1.093
+
+0.79–1.51
+
+0.545
+
+BMI (kg·m⁻²)
+
+LOS (IRR)
+
+1.002
+
+0.97–1.03
+
+0.963
+
+TG (mmol/L)
+
+LOS (IRR)
+
+1.018
+
+1.00-1.03
+
+0.029*
+
+T2DM
+
+LOS (IRR)
+
+1.064
+
+0.89–1.26
+
+0.457
+
+History of hyperlipidemia
+
+LOS (IRR)
+
+0.953
+
+0.81–1.11
+
+0.433
+
+TC (mmol/L)
+
+LOS (IRR)
+
+1.041
+
+1.01–1.08
+
+0.015*
+
+Serum amylase (U/L)
+
+LOS (IRR)
+
+1.000
+
+1.00–1.00
+
+0.305
+
+Smoking history
+
+LOS (IRR)
+
+0.928
+
+0.77–1.10
+
+0.293
+
+Alcohol use history
+
+LOS (IRR)
+
+1.033
+
+0.87–1.23
+
+0.704
+
+HDL-C (mmol/L)
+
+LOS (IRR)
+
+0.976
+
+0.89–1.04
+
+0.327
+
+LDL-C (mmol/L)
+
+LOS (IRR)
+
+1.002
+
+0.97–1.03
+
+0.993
+
+Page 7/16
+
+Table 2
+Adjusted IRR for predictors of hospitalization cost (Gamma-Log Mode)
+Variable
+
+Model
+
+Effect (IRR / RR)
+
+95% CI
+
+P value
+
+Age (year)
+
+THC(RR)
+
+0.994
+
+0.98-1.00
+
+0.315
+
+Sex
+
+THC(RR)
+
+1.032
+
+0.73–1.45
+
+0.852
+
+BMI (kg·m⁻²)
+
+THC(RR)
+
+1.015
+
+0.98–1.04
+
+0.391
+
+TG (mmol/L)
+
+THC(RR)
+
+1.022
+
+1.01–1.04
+
+0.013*
+
+T2DM
+
+THC(RR)
+
+0.974
+
+0.80–1.16
+
+0.672
+
+History of hyperlipidemia
+
+THC(RR)
+
+1.081
+
+0.86–1.37
+
+0.440
+
+TC (mmol/L)
+
+THC(RR)
+
+1.053
+
+1.00-1.10
+
+0.046*
+
+Serum amylase (U/L)
+
+THC(RR)
+
+1.000
+
+1.00–1.00
+
+0.307
+
+Smoking history
+
+THC(RR)
+
+0.885
+
+0.73–1.06
+
+0.146
+
+Alcohol use history
+
+THC(RR)
+
+1.023
+
+0.84–1.25
+
+0.811
+
+HDL-C (mmol/L)
+
+THC(RR)
+
+0.972
+
+0.84–1.13
+
+0.692
+
+LDL-C (mmol/L)
+
+THC(RR)
+
+1.003
+
+0.96–1.04
+
+0.943
+
+Both TG and TC levels exhibited a clear correlation with healthcare resource utilization. Specifically, for
+TG, each 1 mmol/L increase from baseline was independently correlated with a 1.8% extension in LOS
+(IRR = 1.018, P = 0.029) and a 2.2% increase in THC (RR = 1.022, P = 0.013). Based on the median THC
+(10,920.44 yuan), this coefficient implies an increasing cost of roughly 240 yuan for every single unit
+increase in TG.
+Notably, TC demonstrated an even stronger marginal effect on economic burden. Each 1 mmol/L
+increase in TC was correlated with a 4.1% extension in LOS (IRR = 1.041, P = 0.015) and a 5.3% increase
+in THC (RR = 1.053, P = 0.046), suggesting that TC level may be a more potent driver of change in cost
+per unit compared with TG.
+To visualize the cumulative effect of these coefficients, we established a prediction model for LOS and
+THC across a clinically relevant range of lipid levels, and used the median TG (13.56 mmol/L) and TC
+(8.89 mmol/L) as baseline levels (Table 3 and Table 4).
+The model revealed that there was a substantial cost disparity between patients with significantly
+different lipid levels. The substantial cost disparity between a patient with well-controlled TG level (6
+mmol/L) and another patient with severe hypertriglyceridemia (24 mmol/L) was approximately 4,324
+yuan (9,104 yuan vs.13,428 yuan), representing a 47.5% cost increase (Table 3).
+
+Page 8/16
+
+Table 3
+Estimated effects of different TG levels on LOS and THC
+TG
+(mmol/L)
+
+Change in LOS
+(%)
+
+Estimated LOS
+(days)
+
+Change in THC
+(%)
+
+Estimated THC
+(yuan)
+
+6.00
+
+-13.61%
+
+5.18
+
+-16.63%
+
+9,104.15
+
+8.00
+
+-10.01%
+
+5.40
+
+-12.23%
+
+9,584.65
+
+10.00
+
+-6.41%
+
+5.62
+
+-7.83%
+
+10,065.15
+
+12.00
+
+-2.81%
+
+5.83
+
+-3.43%
+
+10,545.65
+
+13.56*
+
+0.00%
+
+6.00
+
+0.00%
+
+10,920.44
+
+14.00
+
++ 0.79%
+
+6.05
+
++ 0.97%
+
+11,026.15
+
+16.00
+
++ 4.39%
+
+6.26
+
++ 5.37%
+
+11,506.65
+
+18.00
+
++ 7.99%
+
+6.48
+
++ 9.77%
+
+11,987.15
+
+20.00
+
++ 11.59%
+
+6.70
+
++ 14.17%
+
+12,467.65
+
+22.00
+
++ 15.19%
+
+6.91
+
++ 18.57%
+
+12,948.15
+
+24.00
+
++ 18.79%
+
+7.13
+
++ 22.97%
+
+13,428.65
+
+Note: * indicates the median TG level at baseline.
+Similarly, if TC level varied from 6 mmol/L to 14 mmol/L, it was predicted that the THC would be
+escalated from 9,247 yuan to 13,878 yuan, this is a 50% increase in cost (Table 4). These findings
+underscore the significant economic value of strict lipid control.
+Table 4
+Estimated effects of different TC levels on LOS and THC
+TC
+(mmol/L)
+
+Change in LOS
+(%)
+
+Estimated LOS
+(days)
+
+Change in THC
+(%)
+
+Estimated THC
+(yuan)
+
+6.00
+
+-11.85%
+
+5.29
+
+-15.32%
+
+9,247.76
+
+8.00
+
+-3.65%
+
+5.78
+
+-4.72%
+
+10,405.32
+
+8.89*
+
+0.00%
+
+6.00
+
+0.00%
+
+10,920.44
+
+10.00
+
++ 4.55%
+
+6.27
+
++ 5.88%
+
+11,562.89
+
+12.00
+
++ 12.75%
+
+6.77
+
++ 16.48%
+
+12,720.46
+
+14.00
+
++ 20.95%
+
+7.26
+
++ 27.08%
+
+13,878.02
+
+Note: *indicates the median TC level at baseline.
+
+3.5 Forest plot
+Page 9/16
+
+The forest plot (Fig. 1) visualized the results of multivariable analysis: the red marking points denoted
+IRR for LOS, the blue marking points denoted RR for THC. The point estimates and 95% CIs of both TG
+and TC were located at the right side of the null line, indicating that both TG and TC showed significant
+positive correlations with LOS and THC, other variables showed no significant positive correlations with
+LOS and THC (95% CIs crossed the null line).
+
+3.6 Logistic regression analysis of recurrence,
+complications, and ICU transfer
+We analyzed the recurrence, complications, and ICU transfer in HLP patients using Firth-corrected
+logistic regression with cluster-robust standard errors clustered by patient ID. The results indicated that
+the history of hyperlipidemia with recent high-fat diet was an important risk factor for recurrence of HLP
+(OR = 3.74, 95% CI 1.51–9.30, P = 0.004). TG was an independent risk factor for ICU transfer (OR = 1.19,
+95% CI 1.09–1.29, P < 0.001) and complications (OR = 1.11, 95% CI 1.03–1.20, P = 0.007). Other variables
+were not significantly associated with recurrence of HLP.
+
+3.7 Negative binomial regression analysis for MCTSI
+The negative binomial regression analysis of MCTSI in HLP patients indicated that a higher TG level was
+significantly correlated with a higher MCTSI (IRR = 1.04, 95% CI 1.03–1.05, P < 0.001). Other covariates
+(TC, age, sex, BMI, T2DM, history of hyperlipidemia with recent high-fat diet, serum amylase, smoking
+history, alcohol use history, HDL-C, LDL-C) exhibited no significant correlations with MCTSI.
+
+4. Discussion
+This study provides a novel health economic perspective on HLP by quantifying the impact of abnormal
+blood lipids on THC. Unlike previous studies that qualitatively linked severe HLP to higher costs, the
+quantitative correlation analysis in this study indicated a positive correlation between THC and blood
+lipid level, with a 2.2% increase in cost per mmol/L of TG and a striking (5.3%) increase in cost per
+mmol/L of TC. These findings transform lipid indicators from purely clinical markers into measurable
+economic predictors, suggesting that aggressive lipid lowering therapy is not only a clinical imperative
+but also a financial stewardship strategy.
+In addition to our primary findings, we conducted a sensitivity analysis to investigate the potential
+threshold effects by categorizing TG and TC levels. The results indicated that neither the medium nor
+high TG groups, nor higher TC group, exhibited statistically significant differences in THC or LOS
+compared with the reference group (all P > 0.05). This suggests that the effect of the lipid level on
+economic burden is more likely to be a continuous dose–response relationship rather than a threshold
+effect. Therefore, any increase in the lipid level should be noted in clinical practice, as it may contribute
+to increased economic burden.
+
+Page 10/16
+
+Previous studies have indicated an increased AP risk at TG > 11.3 mmol/L and a markedly increased
+severe AP risk at TG > 22.6 mmol/L, with high TG linked to MODS and pancreatic necrosis[10–12].
+Excessive release of free fatty acids (FFA) in hypertriglyceridemia can directly injure pancreatic cells,
+induce Ca2+ overload, activate inflammatory cascades, and impair microvascular endothelium[5, 13]. TC
+and its metabolites may exacerbate systemic inflammation via signaling pathways such as NF-κB,
+NLRP3 inflammasome, and mitogen-activated protein kinase (MAPK) signaling pathways[14–16]. A recent
+study underscores the clinical relevance of TC: a higher TC level is correlated with more severe imaging
+findings, higher (acute physiology and chronic health evaluation) APACHE II score and mortality rate, and
+the patients with increased TC level can obtain greater benefit from plasmapheresis for reducing serum
+lipid level, and costly therapies[17]. Clinical and database analyses have also shown that HLP is
+correlated with longer LOS and higher THC, and greater use of high-cost therapies such as blood
+purification[18]. An analysis of data from the US Nationwide Inpatient Sample (NIS) further indicated that,
+compared with non-hyperlipidemic pancreatitis, HLP was correlated with an average increase of 1,672
+dollars in THC, representing an increase in cost by more than 10%[19]. These findings collectively suggest
+that increased lipid level not only plays a critical role in the initiation and progression of pancreatitis but
+also represents a key driver of healthcare resource use and health economic burden, which are similar to
+our findings.
+Beyond the economic burden, the severity of HLP warrants close attention. A few retrospective studies
+have consistently indicated that compared with biliary AP, HLP is correlated with a significantly higher
+incidence of complications and greater overall disease severity. HLP patients demonstrate increased
+susceptibility to peritoneal effusion, abdominal compartment syndrome (ACS), organ failure such as
+respiratory failure and MODS, and severe AP (SAP) (12.8% in biliary AP vs. 50.6% in HLP). Furthermore,
+HLP patients exhibit a higher ICU transfer rate and a relatively higher mortality rate[20, 21].
+Current treatments of HLP includes conventional treatment, etiology-specific treatment, and
+complication treatment. Conventional treatment is similar to that for other types of AP, which includes
+fluid resuscitation, suppression of pancreatic secretion, analgesia, and nutritional support. Early
+intervention for hypertriglyceridemia is critical. Our study confirms that TG level is an independent risk
+factor for complications and ICU transfer, and is positively correlated with disease severity. Expert
+consensus recommends rapidly lowering serum TG to below 5.65 mmol/L (500 mg/dL) as a treatment
+target for HLP. In patients with moderate hypertriglyceridemia, insulin combined with low-molecularweight heparin can effectively lower the lipid level, improve microcirculation, and control inflammation. In
+patients with an extremely high TG level or severe clinical presentation, therapeutic plasma exchange
+(TPE) can rapidly lower the TG level, alleviate the accumulation of inflammatory mediators, and maintain
+hemodynamic and metabolic stability, thereby improving symptoms and reducing complications. In
+addition, supportive treatment for hyperglycemia, secondary infection, and other complications should
+be individualized and precisely tailored.
+
+Page 11/16
+
+HLP is characterized by a strong tendency to recurrence. This study revealed that a history of
+hyperlipidemia combined with a recent high-fat diet was a significant risk factor for recurrence (OR =
+3.74, 95% CI 1.51–9.30, p = 0.004). A meta-analysis reported an overall AP recurrence rate of 21% and an
+overall HLP recurrence rate of 30%, which are comparable to that of alcoholic pancreatitis[22]. Guan et al.
+showed that a serum TG > 3.1 mmol/L at one month after discharge was strongly correlated with
+increased HLP recurrence rate (OR = 10.3)[23]. Other studies have revealed that high Charlson
+comorbidity index (CCI ≥ 2), diabetes, obesity, smoking, and alcohol consumption are independent risk
+factors for HLP recurrence[24–26].
+Based on the study findings mentioned above, we propose a risk-stratified prevention strategy for HLP.
+Primary prevention should focus on enhancing lipid monitoring in the population with a high risk of HLP,
+promoting heart healthy dietary pattern, carrying out targeted lifestyle interventions, and optimizing longterm management protocols for diabetes and hyperlipidemia. Secondary prevention requires improving
+clinical recognition of hypertriglyceridemia in patients presenting with upper abdominal pain to enable
+earlier diagnosis and treatment. This should be complemented by developing a multidisciplinary
+treatment (MDT) strategy for carrying out individualized treatment. Tertiary prevention includes a robust
+post-discharge follow-up protocol to control the TG level; it is generally recommended to maintain a TG
+level < 5.6 mmol/L, and emerging evidence suggests that it may be necessary to maintain TG level < 2.3
+mmol/L for preventing HLP recurrence[27, 28]. Carrying out a seamless inpatient-to-outpatient
+management, which includes early risk stratification and timely lipid-lowering interventions (insulin, low
+molecular weight heparin, TPE), can significantly reduce complications, minimize ICU transfer rate,
+shorten LOS, and decrease the reliance on resource-intensive interventions such as TPE and continuous
+renal replacement therapy (CRRT).
+From a health economic perspective, the THC of patients with HLP is significantly higher than that of
+patients with other forms of AP, which is mainly caused by prolonged treatment, costly interventions
+(TPE, CRRT), and a high recurrence rate leading to repeated hospitalizations[29]. Moreover, HLP patients
+in China are predominantly young males with a median age of 40 years, who are considerably younger
+than patients with biliary or alcoholic AP[30]. Recurrent onset and complications not only cause direct
+medical expenditures but also impose substantial indirect economic losses on families and society.
+Therefore, developing a prevention and treatment strategy centered on risk assessment and stratified
+management can simultaneously improve clinical outcomes and reduce both direct and indirect costs.
+The risk of bias was minimized in this study by using cluster-robust standard errors to account for
+repeated hospitalization thereby enhancing the robustness of the results. However, several limitations
+should be considered: it is a single-center retrospective analysis with potential selection bias; the
+multivariable model included only clinical factors, and did not include behavioral factors such as
+treatment adherence, thereby limiting the predictive performance of this analysis model. Future
+multicenter prospective studies are warranted to validate these findings and further evaluate other
+potential determinants as well as the cost-effectiveness of interventions.
+Page 12/16
+
+5. Conclusion
+Abnormally increased TG and TC levels increase the health economic burden of HLP patients, and are
+correlated with disease severity, complications, and ICU transfer. Long-term lipid management and
+multidisciplinary collaboration should be given priority in clinical practice.
+
+Declarations
+Ethics approval and consent to participate
+This study was performed in line with the principles of the Declaration of Helsinki. The study protocol
+was approved by the Ethics Committee of Jen Ching Memorial Hospital. The requirement for informed
+consent was waived by the Ethics Committee of Jen Ching Memorial Hospital due to the retrospective
+nature of the study and the use of anonymized data.
+Consent for publication
+Not Applicable.
+Availability of data and materials
+The datasets generated and/or analysed during the current study are not publicly available due to patient
+privacy concerns but are available from the corresponding author on reasonable request.
+Competing interests
+The authors declare that the research was conducted in the absence of any commercial or financial
+relationships that could be construed as a potential conflict of interest.
+Funding
+The authors declare that no financial support was received for the research and/or publication of this
+article.
+Authors' contributions
+WX and JW conceptualized the study, performed the statistical analysis, and drafted the original
+manuscript. YZ and GJ designed the study, supervised the project, and revised the manuscript critically
+for important intellectual content. QF and PL contributed to data collection and data cleaning. DM, KL,
+and ZZ assisted with the methodology and interpretation of the results. YC provided guidance on the
+health economic analysis and polished the language. All authors read and approved the final manuscript.
+
+References
+Page 13/16
+
+1. IANNUZZI J P, KING J A, LEONG J H, et al. Global Incidence of Acute Pancreatitis Is Increasing Over
+Time: A Systematic Review and Meta-Analysis [J]. Gastroenterology, 2022, 162(1): 122-34.
+2. LIN X Y, ZENG Y, ZHANG Z C, et al. Incidence and clinical characteristics of hypertriglyceridemic
+acute pancreatitis: A retrospective single-center study [J]. World J Gastroenterol, 2022, 28(29):
+3946-59.
+3. REICHE W S, WALTERS R W. Trends and Outcomes of US Hypertriglyceridemia-Induced Acute
+Pancreatitis Hospitalizations in Hispanic Americans: Epidemiology from 2016 to 2020 [J]. J Racial
+Ethn Health Disparities, 2025, 12(6): 3714-20.
+4. PETROV M S, YADAV D. Global epidemiology and holistic prevention of pancreatitis [J]. Nat Rev
+Gastroenterol Hepatol, 2019, 16(3): 175-84.
+5. QIU M, ZHOU X, ZIPPI M, et al. Comprehensive review on the pathogenesis of hypertriglyceridaemiaassociated acute pancreatitis [J]. Ann Med, 2023, 55(2): 2265939.
+6. CHINESE PANCREATIC SURGERY ASSOCIATION C S O S C M A. [Guidelines for diagnosis and
+treatment of acute pancreatitis in China (2021)] [J]. Zhonghua Wai Ke Za Zhi, 2021, 59(7): 578-87.
+7. QIU M, HUANG Y, ZHOU X, et al. Hyperlipidemia exacerbates acute pancreatitis via interactions
+between P38MAPK and oxidative stress [J]. Cell Signal, 2025, 125: 111504.
+8. KISS L, FUR G, PISIPATI S, et al. Mechanisms linking hypertriglyceridemia to acute pancreatitis [J].
+Acta Physiol (Oxf), 2023, 237(3): e13916.
+9. ZHU D. Guideline for the prevention and treatment of type 2 diabetes mellitus in China (2020 edition)
+[J]. Chin J Diabetes Mellitus, 2021, 13(4): 315-409.
+10. HUANG C, LIU J, LU Y, et al. Clinical features and treatment of hypertriglyceridemia-induced acute
+pancreatitis during pregnancy: A retrospective study [J]. J Clin Apher, 2016, 31(6): 571-8.
+11. MOSZTBACHER D, HANAK L, FARKAS N, et al. Hypertriglyceridemia-induced acute pancreatitis: A
+prospective, multicenter, international cohort analysis of 716 acute pancreatitis cases [J].
+Pancreatology, 2020, 20(4): 608-16.
+12. KIM S J, KANG H, KIM E J, et al. Clinical features and outcomes of hypertriglyceridemia-induced
+acute pancreatitis: Propensity score matching analysis from a prospective acute pancreatitis
+registry [J]. Pancreatology, 2020, 20(4): 617-21.
+13. ZAMAN S, GORELICK F. Acute pancreatitis: pathogenesis and emerging therapies [J]. J Pancreatol,
+2024, 7(1): 10-20.
+14. ITO A, SUGANAMI T. Lipid metabolism in myeloid cell function and chronic inflammatory diseases
+[J]. Front Immunol, 2024, 15: 1495853.
+15. FERRERO-ANDRES A, PANISELLO-ROSELLO A, ROSELLO-CATAFAU J, et al. NLRP3 InflammasomeMediated Inflammation in Acute Pancreatitis [J]. Int J Mol Sci, 2020, 21(15).
+16. QIANG R, LI Y, DAI X, et al. NLRP3 inflammasome in digestive diseases: From mechanism to therapy
+[J]. Front Immunol, 2022, 13: 978190.
+
+Page 14/16
+
+17. CHEN Z, HUANG X, HAN N, et al. Total cholesterol concentration predicts the effect of
+plasmapheresis on hypertriglyceridemic acute pancreatitis: a retrospective case-control study [J].
+BMC Gastroenterol, 2021, 21(1): 3.
+18. REED J M, HOGAN B M, NASSER-GHODSI N, et al. Management of Hypertriglyceridemia-Induced
+Acute Pancreatitis in a Nondiabetic Patient [J]. Mayo Clin Proc Innov Qual Outcomes, 2021, 5(2):
+520-4.
+19. KLEINMAN A, KAMMERER J, KLEINMAN N, et al. EE322 Cost and Clinical Characteristics of Acute
+Pancreatitis Hospitalizations Related and Unrelated to Hypertriglyceridemia [J]. Value in Health,
+2025, 28(6): S121.
+20. FAN Z, ZHANG Y, LI J, et al. Global burden and characterization of hypertriglyceridemia-induced
+acute pancreatitis: results from a systematic review and a multi-center cohort study [J]. Sci China
+Life Sci, 2025.
+21. ZHOU W, LIU Q, WANG Z, et al. Analysis of the clinical profile and treatment efficiency of
+hyperlipidemic acute pancreatitis [J]. Lipids Health Dis, 2024, 23(1): 70.
+22. LI S, GAO L, GONG H, et al. Recurrence rates and risk factors for recurrence after first episode of
+acute pancreatitis: A systematic review and meta-analysis [J]. Eur J Intern Med, 2023, 116: 72-81.
+23. GUAN L, DING L, WAN J, et al. Serum triglyceride levels are associated with recurrence in patients
+with acute hypertriglyceridemic pancreatitis [J]. Front Med (Lausanne), 2023, 10: 1079637.
+24. NASSAR M, NASSAR O, ABOSHEAISHAA H, et al. Decreased risk of recurrent acute pancreatitis with
+semaglutide and tirzepatide in people with type 2 diabetes or obesity with a history of acute
+pancreatitis: A propensity matched global federated TriNetX database-based retrospective cohort
+study [J]. Diabetes Metab Syndr, 2024, 18(9): 103116.
+25. YUAN S, GIOVANNUCCI E L, LARSSON S C. Gallstone disease, diabetes, calcium, triglycerides,
+smoking and alcohol consumption and pancreatitis risk: Mendelian randomization study [J]. NPJ
+Genom Med, 2021, 6(1): 27.
+26. PACELLA D, DE SIMONE A, PISANU A, et al. A systematic review of the predictive factors for the
+recurrence of acute pancreatitis [J]. World J Emerg Surg, 2025, 20(1): 32.
+27. WU B U, BATECH M, DONG E Y, et al. Influence of Ambulatory Triglyceride Levels on Risk of
+Recurrence in Patients with Hypertriglyceridemic Pancreatitis [J]. Dig Dis Sci, 2019, 64(3): 890-7.
+28. VALDIVIELSO P, RAMIREZ-BUENO A, EWALD N. Current knowledge of hypertriglyceridemic
+pancreatitis [J]. Eur J Intern Med, 2014, 25(8): 689-94.
+29. KESSLER A S, KUTRIEB E, SOFFER D, et al. Healthcare costs among acute pancreatitis patients with
+severe hypertriglyceridemia [J]. Journal of Clinical Lipidology, 2025, 19(3): e118-e9.
+30. FAN Z, LI J, WU D. Hypertriglyceridemic pancreatitis: perspectives from China [J]. Curr Opin
+Gastroenterol, 2025.
+
+Figures
+Page 15/16
+
+Figure 1
+Forest plot of multivariable regression analysis results
+Fig. 1 Forest plot displaying the adjusted IRR for LOS (red marking points) and RR for THC (blue marking
+points). The horizontal lines where the marking points are locatedrepresent 95% CIs. Abbreviations: TG,
+triglycerides; TC, total cholesterol; T2DM, type 2 diabetes mellitus; LDL-C, low-density lipoprotein
+cholesterol; HDL-C, high-density lipoprotein cholesterol; BMI, body mass index; IRR, incidence rate ratio;
+RR, rate ratio.
+
+Supplementary Files
+This is a list of supplementary files associated with this preprint. Click to download.
+supplyment.docx
+
+Page 16/16
+
+

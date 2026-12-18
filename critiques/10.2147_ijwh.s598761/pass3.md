@@ -22,4 +22,10 @@ Data availability（p.9）为"应通讯作者合理要求提供"，对九例可�
 ## 七、语言与术语
 "hysteromyoma"（3.1）与"uterine fibroid/leiomyoma"混用，前者非标准英文术语；"significantly reduced""significant reduction"在无检验的语境下出现多次（2.4、3.4.1、3.4.3），系把描述性下降写成统计学显著；"PUSH"仅在 2.4 一次给出全称，后文直接使用缩写。建议统一术语、删除无检验支撑的"significant"、并在首次出现处定义全部缩写。
 
+## 版本与同行评审状态（补充标注）
+
+- **peer_reviewed：false**（预印本／未经同行评审）
+- 依据：所据全文为 Research Square 预印本版（10.21203/rs.3.rs-7224542/v1），与题录期刊版不一致
+- 对解读的影响：本文未经期刊同行评审，结论应视为作者自述证据；引用时须标注预印本属性与版本日期，不能与同主题期刊定稿等量齐观。
+
 DeepSeek
