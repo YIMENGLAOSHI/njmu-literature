@@ -1,0 +1,2214 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42787792），MEDLINE 只收录期刊论文
+# TITLE: Pro-Rich Inequality in Health-Related Quality of Life Among Primary Care Diabetes Patients: A Cross-Sectional Study.
+# JOURNAL: Patient preference and adherence (2026)
+# DOI: 10.2147/ppa.s625768
+# AFFILIATIONS: School of Health Policy and Management, Nanjing Medical University, Nanjing, People's Republic of China.
+# MATCHED: 钱东福(医政学院/,high)
+
+Patient Preference and Adherence
+Open Access Full Text Article
+
+ORIGINAL RESEARCH
+
+Patient Preference and Adherence downloaded from https://www.dovepress.com/
+For personal use only.
+
+Pro-Rich Inequality in Health-Related Quality of
+Life Among Primary Care Diabetes Patients: A
+Cross-Sectional Study
+Haofei Li 1, *, Junyi He 1, *, Runhong Li 1, *, Yiyin Cao 1 , Xu Jin
+Yanping Wang 1 , Dongfu Qian 2 , Weidong Huang 1 , Yuchun Tao 1
+
+1
+
+, Yujin Wang
+
+1
+
+, Mengyao Tian 1 ,
+
+1
+
+School of Health Management, Harbin Medical University, Harbin, People’s Republic of China; 2School of Health Policy and Management, Nanjing
+Medical University, Nanjing, People’s Republic of China
+*These authors contributed equally to this work
+Correspondence: Yuchun Tao; Weidong Huang, School of Health Management, Harbin Medical University, 157 Baojian Road, Nangang District,
+Harbin, Heilongjiang Province, 150081, People’s Republic of China, Email [email-redacted]; [email-redacted]
+
+Objective: This cross-sectional study aimed to assess HRQoL and to examine income-related inequalities among diabetes patients in
+Harbin, a cold-region city in China, where such evidence remains limited.
+Methods: In July 2025, 433 adults with diabetes were recruited from two community health centers in Harbin using random sampling
+from electronic health records. HRQoL was measured using the EuroQol 5-Dimension 5-Level (EQ-5D-5L) utility index and the
+EuroQol Visual Analogue Scale (EQ-VAS). Income-related inequality was quantified using the concentration index (CI) and the
+Erreygers-corrected CI. Wagstaff decomposition was applied to identify contributing factors, and horizontal inequity (HI) indices were
+computed after adjusting for need variables. Sensitivity analyses included Tobit model.
+Results: The mean EQ-5D-5L utility index was 0.9303 (SD = 0.1294), and the mean EQ-VAS score was 77.60 (SD = 12.88).
+Significant pro-rich inequality was observed for both outcomes (standard CI: 0.0093 for EQ-5D-5L and 0.0131 for EQ-VAS; Erreygers
+index: 0.0249 and 0.0405, respectively). Household income was the largest contributor to inequality, accounting for 73.30% of the
+inequality in EQ-5D-5L utility index and 53.77% of the inequality in EQ-VAS score. Other notable contributors included blood
+glucose control, exercise habits, marital status, and digital health literacy for EQ-5D-5L, and adherence to chronic disease follow-up
+and exercise habits for EQ-VAS. After adjusting for need variables, the HI remained positive for both measures (0.0095 for EQ-5D-5L
+and 0.0135 for EQ-VAS).
+Conclusion: Income-related inequalities in HRQoL were evident among primary care diabetes patients in this cold-region setting.
+Socioeconomic disparities and modifiable health behaviors are important correlates of HRQoL inequality, warranting further
+investigation in longitudinal studies.
+Keywords: health inequality, diabetes mellitus, health-related quality of life, EQ-5D-5L, China
+
+Introduction
+Diabetes mellitus has become one of the most prevalent chronic diseases worldwide and poses substantial challenges to
+healthcare systems.1–3 An estimated 589 million adults aged 20–79 years were living with diabetes worldwide in 2024,
+and this number is projected to reach 853 million by 2050. China accounted for approximately 148 million of these cases,
+with an age-standardized prevalence of 11.9%.4 With the increasing burden of diabetes, clinical attention has gradually
+shifted from glycemic control alone toward a more comprehensive assessment of patients’ overall health status and
+disease experience.5,6 Health-related quality of life (HRQoL) has emerged as an important patient-centered outcome in
+chronic disease management, capturing the multidimensional impact of disease on physical functioning, psychological
+
+https://doi.org/10.2147/PPA.S625768
+Received: 18 May 2026
+Accepted: 5 September 2026
+Published: 20 September 2026
+
+Patient Preference and Adherence 2026:20 625768
+
+1
+
+© 2026 Li et al. This work is published and licensed by Dove Medical Press Limited. The full terms of this license are available at https://www.dovepress.com/terms.php
+and incorporate the Creative Commons Attribution – Non Commercial (unported, v4.0) License (http://creativecommons.org/licenses/by-nc/4.0/). By accessing the work
+you hereby accept the Terms. Non-commercial uses of the work are permitted without any further permission from Dove Medical Press Limited, provided the work is properly attributed. For
+permission for commercial use of this work, please see paragraphs 4.2 and 5 of our Terms (https://www.dovepress.com/terms.php).
+
+Li et al
+
+well-being, and daily activities.7,8 While glycemic control and complication prevention remain important, HRQoL in
+diabetes patients is increasingly recognized to be shaped by both clinical and socioeconomic factors.9–12
+Reducing health inequalities is a major global health priority and remains a persistent challenge for health systems
+worldwide.13,14 Previous studies in China and other countries have consistently found a pro-rich socioeconomic gradient in
+HRQoL, with higher income, education, health literacy, and access to healthcare resources generally associated with better
+outcomes.15–18 Similar patterns have been observed among specific populations, including older adults, unemployed individuals,
+and rural residents.19–21 Compared with the general population, patients with diabetes require continuous treatment, long-term
+self-management, and regular healthcare utilization, which may increase their vulnerability to socioeconomic disparities.22,23
+Current evidence on HRQoL and socioeconomic inequalities among patients with diabetes remains limited and can be
+broadly categorized into three areas. First, some studies have examined the association between diabetes and HRQoL but
+have not quantified income-related inequality from an equity perspective.20,24,25 For example, Tian et al reported that
+diabetes was associated with poorer HRQoL among older adults in Shanghai, but did not assess differences in health
+distribution across socioeconomic groups.20 Fang et al evaluated EQ-5D-5L among Chinese patients with type 2
+diabetes. However, their primary focus was on mapping between quality of life instruments rather than inequality
+decomposition.26 Second, although some studies have applied decomposition methods to examine sources of HRQoL
+inequality, these analyses have mainly focused on general populations or broad groups with chronic diseases.15,18,27,28
+Yao et al conducted a nationwide study of Chinese adults and identified income-related inequalities in HRQoL, but did
+not report inequality specifically among patients with diabetes.15 Similarly, Su et al examined equity in HRQoL across
+different basic health insurance schemes, but diabetes was not the focus of their analysis.27 Third, existing studies on
+health inequalities related to diabetes have mainly investigated socioeconomic differences in diabetes prevalence, disease
+occurrence, or treatment access, while inequalities in HRQoL after diabetes onset remain insufficiently explored.29–31
+In China, primary healthcare institutions, such as community health centers, provide essential public health services
+and play a central role in the long-term follow-up and management of patients with diabetes.32 Therefore, primary
+healthcare settings represent an important context for examining HRQoL inequalities among individuals with diabetes.
+However, evidence regarding income-related inequalities in HRQoL among diabetes patients managed in primary
+healthcare settings remains limited, particularly in cold regions of China. Cold regions have distinctive environmental
+characteristics, including prolonged winters and harsh climatic conditions, which may be associated with health
+behaviors, healthcare utilization, and chronic disease management patterns.33,34 However, this study does not aim to
+evaluate the causal effect of cold climate on health inequality. Instead, it examines income-related inequalities in HRQoL
+among patients with diabetes within a specific regional and primary healthcare context.
+In addition, previous studies assessing HRQoL inequalities have methodological limitations. Many studies have used
+the EuroQol 5-Dimension 3-Level (EQ-5D-3L) instrument,21,27,35 which may have limited ability to detect subtle
+differences between socioeconomic groups due to ceiling effects resulting from fewer response levels, particularly
+among populations with relatively good health status.36 Compared with EQ-5D-3L, EuroQol 5-Dimension 5-Level
+(EQ-5D-5L) provides improved sensitivity and discriminatory ability and has been increasingly applied to evaluate
+HRQoL differences across populations.37,38 Furthermore, concentration index (CI) and decomposition approaches enable
+quantitative assessment of income-related inequalities in HRQoL and identification of associated factors.39
+Therefore, this study aimed to (1) assess HRQoL among diabetes patients receiving primary healthcare in Heilongjiang
+Province, a cold region of China, using the EQ-5D-5L, (2) quantify income-related inequalities in HRQoL using CI analysis,
+and (3) identify factors associated with these inequalities through decomposition analysis. This study provides evidence on
+socioeconomic disparities in HRQoL among patients with diabetes in primary healthcare settings and may inform the
+development of more equitable chronic disease management strategies at the community level.
+
+Methods
+Study Design and Setting
+This cross-sectional study was conducted in July 2025 in two community health centers in Harbin, a typical cold-region
+city in northern China. The two centers were purposively selected as representative urban primary care institutions that
+
+2
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+Patient Preference and Adherence 2026:20
+
+Li et al
+
+routinely deliver basic public health services, including diabetes care, to their catchment populations. We did not include
+a non-cold region comparator. Therefore, the analysis is descriptive with respect to the regional setting and does not test
+the causal effect of climate on inequality. The manuscript follows the Strengthening the Reporting of Observational
+Studies in Epidemiology (STROBE) guidelines for cross-sectional studies.40
+
+Participants and Sampling
+A sampling frame was constructed from the electronic health record system in each center, comprising all registered
+patients with a documented diagnosis of diabetes. From this frame, a random sample of patients was drawn and invited
+by community health workers to attend in-person interviews. Eligibility criteria included (1) a clinical diagnosis of
+diabetes, (2) age ≥18 years, and (3) the ability to understand and complete the survey in Chinese. Patients with
+gestational diabetes or severe cognitive impairment were excluded.
+Face-to-face interviews were conducted by six graduate students who had received training in interview techniques,
+ethical conduct, and data recording, using a structured questionnaire (Supplementary File 1). Written informed consent was
+obtained from all participants before data collection. All completed questionnaires were checked for completeness and
+internal consistency. Data were entered and verified by a team of researchers, with independent checks to ensure accuracy.
+A total of 556 patients were initially recruited and completed the questionnaire. After initial screening, 44 questionnaires
+were excluded because of incomplete responses or logical inconsistencies, leaving 512 valid questionnaires (validity rate
+92.09%). A complete-case analysis was employed, with participants who had missing values on key variables (eg,
+household income, HRQoL) or extreme outliers excluded, yielding a final analytical sample of 433 participants.
+2
+The required sample size was calculated using the formula for estimating a population proportion, n ¼ Z pðd12 pÞ, where
+Z = 1.96 for a 95% confidence level and d = 0.05 for the desired margin of error. Because of the lack of prior estimates of
+the prevalence of impaired HRQoL among primary care diabetes patients in this region, p was conservatively set at 0.50
+to maximize the required sample size. This yielded a minimum of 384 participants, which was inflated by 10% to account
+for anticipated non-response or invalid responses, resulting in a target of 424. The final analytical sample of 433
+exceeded this threshold. However, this calculation was intended for estimating a single proportion and was not
+specifically powered for the inequality measures or the multivariable decomposition. Therefore, bootstrap percentile
+confidence intervals are reported for the inequality estimates to provide a robust assessment of uncertainty.
+
+Variables and Measures
+Dependent Variable
+Health-related quality of life was assessed using the EQ-5D-5L instrument.41 As the most widely used tool for measuring
+health utilities in general populations worldwide, it comprises five dimensions: mobility(MO), self-care (SC), usual
+activities(UA), pain/discomfort (PD), and anxiety/depression (AD), with each dimension rated across five severity levels.
+Respondents’ health states were converted into utility index(UI) using the Chinese value set, ranging from −0.391 (a state
+worse than death) to 1 (full health).42 We also used the EuroQol Visual Analogue Scale (EQ-VAS) as a secondary outcome.
+Participants rated their overall health on a vertical scale from 0 (worst imaginable health) to 100 (best imaginable health).
+
+Independent Variables
+Independent variables were organized into five domains including demographic, socioeconomic, health behaviors,
+healthcare utilization, and clinical health status. Demographic characteristics comprised gender (male/female), age
+(<60, 60–69, ≥70 years), and marital status (married, divorced/widowed/unmarried). Socioeconomic variables
+included education (junior high school or below, senior high school, college or above), self-reported annual
+household income, and basic medical insurance type (Urban Employee Basic Medical Insurance [UEBMI],
+Urban Resident Basic Medical Insurance [URBMI], uninsured). Household income was reported as total income
+in the previous year without adjustment for household size and was categorized into five fixed income brackets
+(≤20,000, 20,001–40,000, 40,001–60,000, 60,001–80,000, and >80,000 CNY). Health behaviors included exercise
+habits, smoking (yes/no), and alcohol consumption (yes/no). Exercise habits were assessed using a four-item
+questionnaire covering regular physical activity, conscious reduction of sedentary time, weekly moderate-
+
+Patient Preference and Adherence 2026:20
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+3
+
+Li et al
+
+intensity exercise, and participation in group activities, each rated on a 5-point Likert scale. Participants were
+classified into low, medium, and high groups based on tertiles of the total score. Healthcare utilization comprised
+family doctor contracting service (contracted, not contracted or unsure), adherence to chronic disease follow-up,
+and digital health literacy. Follow-up adherence was defined by whether participants had ever actively refused
+a home visit, telephone follow-up, or invitation to attend the community health center for follow-up. Those who
+never refused were classified as having good adherence, while those with at least one refusal were classified as
+having low adherence. Digital health literacy was assessed through 12 items covering the ability to use digital
+devices, access and evaluate online health information, interact with healthcare providers, and apply information to
+self-management. Each item was rated on a 5-point Likert scale. Participants were dichotomized into good and poor
+digital health literacy using the median score. Clinical health status included blood glucose control and multi­
+morbidity. Blood glucose control was self-reported as well controlled, moderately controlled, or poorly controlled
+according to participants’ own perception or physicians’ feedback. Multimorbidity was defined as diabetes plus at
+least one other physician-diagnosed chronic condition from a predefined list including hypertension, coronary heart
+disease, stroke, chronic obstructive pulmonary disease, chronic kidney disease, arthritis, and other cardiovascular,
+metabolic, respiratory, or chronic diseases.
+
+Statistical Analysis
+Descriptive Analysis
+Participant characteristics were summarized as frequencies and percentages for categorical variables and as means with
+standard deviations for continuous variables. Differences in EQ-5D-5L UI and EQ-VAS scores between groups were
+assessed using Mann–Whitney U-tests for binary variables and Kruskal–Wallis tests for multi-category variables because
+the UI distribution was non-normal (Shapiro–Wilk test p <0.05).
+
+Measurement of Income-Related Inequality
+This study employed the CI along with its corresponding concentration curve to measure income-related health
+inequality.39 The concentration curve illustrates the relationship between the cumulative proportion of health and the
+cumulative proportion of the population ranked by income. The CI is defined as twice the area between the concentration
+curve and the line of perfect equality (the diagonal), ranging from −1 to 1, where a larger absolute value indicates
+a higher degree of inequality. A curve lying below the line of equality signifies that health is concentrated among higherincome groups (pro-rich inequality), resulting in a positive CI; a curve above the line reflects health concentration among
+lower-income groups (pro-poor inequality), yielding a negative CI; and coincidence with the line indicates perfect
+equality.
+
+where μ represents the mean of the UI, hi is the health utility for the i-th individual, and ri is the individual’s income
+rank.
+Because the EQ-5D-5L UI is bounded and subject to ceiling effects, the Erreygers-corrected CI was also computed as
+a sensitivity analysis to account for the scale of the outcome.43 Bootstrap normal-based confidence intervals with 1000
+replications were constructed for the standard CI and the Erreygers index.
+
+Decomposition of Concentration Index
+We used the Wagstaff decomposition method to identify the contribution of each factor to income-related inequality.44 In
+the main analysis, HRQoL was modelled as a linear function of covariates using ordinary least squares (OLS) regression,
+and the total CI was decomposed into the sum of contributions from each covariate plus a residual component. All
+categorical variables were coded as dummy variables, with the first category of each variable serving as the reference
+group.
+
+4
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+Patient Preference and Adherence 2026:20
+
+Li et al
+
+where α is the intercept, xki represents the k-th independent variable, βk is the marginal effect of each independent
+variable xi , and εi the error term. The total CI of HRQoL was decomposed as:
+
+where βkμ�xk denotes the elasticity of the k-th variable, Ck represents its own CI, and their product indicates the variable’s
+ε
+contribution to total inequality. GC
+μ represents the residual component. We additionally performed a decomposition
+
+excluding income indicators to identify non-income pathways contributing to inequality.
+Because the EQ-5D-5L UI is bounded at 1 and has a point mass at full health, we conducted a sensitivity analysis
+using a Tobit model. Average marginal effects from the Tobit model were used in the decomposition to account for the
+censored nature of the outcome.
+
+Horizontal Inequity Index
+The horizontal Inequity Index (HI) was derived by subtracting the contribution of health need variables from the total CI.
+In this study, age, gender, and multimorbidity were considered need variables because they reflect biological and
+demographic differences in health that are largely unavoidable and therefore represent legitimate sources of health
+variation. The HI thus captures inequality driven by avoidable factors. Blood glucose control was not included as a need
+variable because it is modifiable and socially patterned. A positive HI signifies pro-rich inequity, a negative value
+indicates pro-poor inequity, and zero denotes equitable distribution.
+
+Statistical analyses were performed in Stata 17.0, with selected figures produced in R 4.6.1. A two-sided p-value < 0.05
+was considered statistically significant unless otherwise stated.
+
+Results
+Characteristics of Diabetes Patients
+Table 1 summarizes participant characteristics. The sample was balanced by gender (49.19% male), with most partici­
+pants aged 60–69 years (50.81%) and married (92.38%). Educational attainment was predominantly junior high school or
+Table 1 Characteristics of Study Participants (n=433)
+Variable
+
+Total
+
+Diabetes Only
+
+Multimorbidity
+
+N
+
+%
+
+N
+
+%
+
+N
+
+%
+
+Gender
+Male
+
+213
+
+49.19
+
+97
+
+51.60
+
+116
+
+47.35
+
+Female
+
+220
+
+50.81
+
+91
+
+48.40
+
+129
+
+52.65
+
+Age (years)
+<60
+
+96
+
+22.17
+
+52
+
+27.66
+
+44
+
+17.96
+
+60–69
+
+220
+
+50.81
+
+95
+
+50.53
+
+125
+
+51.02
+
+117
+
+27.02
+
+41
+
+21.81
+
+76
+
+31.02
+
+≥70
+Marital Status
+Married
+
+400
+
+92.38
+
+175
+
+93.09
+
+225
+
+91.84
+
+Divorced/Widowed/ Unmarried
+Educational Level
+
+33
+
+7.62
+
+13
+
+6.91
+
+20
+
+8.16
+
+Junior high school or below
+Senior high school
+
+175
+125
+
+40.42
+28.87
+
+69
+57
+
+36.70
+30.32
+
+106
+68
+
+43.27
+27.75
+
+College or above
+
+133
+
+30.71
+
+62
+
+32.98
+
+71
+
+28.98
+
+(Continued)
+
+Patient Preference and Adherence 2026:20
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+5
+
+Li et al
+
+Table 1 (Continued).
+Variable
+
+Total
+
+Diabetes Only
+
+Multimorbidity
+
+N
+
+%
+
+N
+
+%
+
+N
+
+%
+
+Q 1 (≤20,000)
+Q 2 (20,001–40,000)
+
+79
+111
+
+18.24
+25.64
+
+26
+59
+
+13.83
+31.38
+
+53
+52
+
+21.63
+21.22
+
+Q 3 (40,001–60,000)
+
+90
+
+20.79
+
+49
+
+26.06
+
+41
+
+16.73
+
+Q 4 (60,001–80,000)
+Q 5 (>80,000)
+
+75
+78
+
+17.32
+18.01
+
+28
+26
+
+14.90
+13.83
+
+47
+52
+
+19.18
+21.23
+
+UEBMI
+URBMI
+
+279
+143
+
+64.43
+33.03
+
+123
+59
+
+65.43
+31.38
+
+156
+84
+
+63.67
+34.29
+
+Uninsured
+
+11
+
+2.54
+
+6
+
+3.19
+
+5
+
+2.04
+
+163
+
+37.64
+
+63
+
+33.51
+
+100
+
+40.82
+
+155
+
+35.80
+
+59
+
+31.38
+
+96
+
+39.18
+
+115
+
+26.56
+
+66
+
+35.11
+
+49
+
+20.00
+
+Household income group (CNY)
+
+Basic medical insurance
+
+Exercise habits score
+Low
+Moderate
+High
+Smoking
+Yes
+
+85
+
+19.63
+
+35
+
+18.62
+
+50
+
+20.41
+
+348
+
+80.37
+
+153
+
+81.38
+
+195
+
+79.59
+
+137
+
+31.64
+
+53
+
+28.19
+
+84
+
+34.29
+
+296
+
+68.36
+
+135
+
+71.81
+
+161
+
+65.71
+
+Yes
+
+331
+
+76.44
+
+162
+
+86.17
+
+169
+
+68.98
+
+No or not sure
+
+102
+
+23.56
+
+26
+
+13.83
+
+76
+
+31.02
+
+Good adherence
+
+322
+
+74.36
+
+137
+
+72.87
+
+185
+
+75.51
+
+Low adherence
+Digital health literacy
+
+111
+
+25.64
+
+51
+
+27.13
+
+60
+
+24.49
+
+205
+
+47.34
+
+91
+
+48.40
+
+114
+
+46.53
+
+228
+
+52.66
+
+97
+
+51.60
+
+131
+
+53.47
+
+Well controlled
+
+230
+
+53.12
+
+119
+
+63.30
+
+111
+
+45.31
+
+Moderately controlled
+Poorly controlled
+
+165
+38
+
+38.11
+8.77
+
+50
+19
+
+26.60
+10.10
+
+115
+19
+
+46.94
+7.75
+
+245
+188
+
+56.58
+43.42
+
+188
+
+100
+
+245
+-
+
+100
+-
+
+No
+Alcohol consumption
+Yes
+No
+Family doctor contracting service
+
+Adherence to chronic disease follow-up
+
+Poor
+Good
+Blood glucose control status
+
+Multimorbidity
+Yes
+No
+
+Notes: Fisher’s exact tests were used for group comparisons. Significant differences were found for age group (p=0.021), household income (p=0.002),
+exercise habits (p=0.002), family doctor contracting (p<0.001), and blood glucose control (p<0.001).
+Abbreviations: UEBMI, Urban Employee Basic Medical Insurance; URBMI, Urban Resident Basic Medical Insurance; CNY, Chinese Yuan.
+
+below (40.42%). Household income was classified into five fixed brackets; the most common bracket was CNY 20,001–
+40,000 (25.64%). Most participants were covered by UEBMI (64.43%). The majority were non-smokers (80.37%) and
+non-drinkers (68.36%), while 37.64% reported low exercise levels. Family doctor contracting was common (76.44%),
+and 74.36% reported good follow-up adherence. Well-controlled blood glucose was reported by 53.12% of participants,
+and 56.58% had multimorbidity. Patients with multimorbidity differed from those with diabetes only in several
+characteristics, including older age, lower exercise levels, lower family doctor contracting, and poorer blood glucose
+control (all p<0.05).
+
+6
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+Patient Preference and Adherence 2026:20
+
+Li et al
+
+Health-Related Quality of Life
+Across the five EQ-5D dimensions, pain/discomfort was the most frequently reported problem (32.33% reporting any
+level), while self-care and usual activities were the least affected (no problems in 94.23% and 90.76%, respectively)
+(Figure 1).
+The mean EQ-5D-5L UI was 0.9303 (SD=0.1294), and the mean EQ-VAS score was 77.60 (SD=12.88). Lower utility
+was observed among participants aged ≥70 years (0.8804, compared with 0.9627 for those <60 years, p<0.001),
+unmarried participants (0.8651, compared with 0.9357 for married, p=0.004), those with low exercise levels (0.8963,
+compared with 0.9586 for high exercise, p<0.001), poor digital health literacy (0.9076, compared with 0.9508 for good
+literacy, p<0.001), and poor blood glucose control (0.8755, compared with 0.9559 for well-controlled, p<0.001).
+Multimorbidity was also associated with lower utility (0.9169, compared with 0.9478 for diabetes only, p<0.001). EQVAS scores showed similar patterns for age, marital status, exercise, digital health literacy, and blood glucose control.
+Regarding family doctor contracting, the contracted group had a lower EQ-VAS score (76.44) than the non-contracted or
+unsure group (81.37). Current smokers and alcohol consumers had lower EQ-VAS scores than non-smokers (74.00
+compared with 78.48) and non-consumers (75.62 compared with 78.51), respectively. For blood glucose control, EQVAS was highest in the well-controlled group (80.00) (Table 2).
+
+Income-Related Inequality in HRQoL
+Table 3 presents income-related inequality in HRQoL using both the standard CI and the Erreygers index. For the EQ5D-5L UI, the standard CI was 0.0093 (95% CI: 0.0001 to 0.0185, p=0.047), and the Erreygers index was 0.0249 (95%
+CI: 0.0005 to 0.0492, p=0.046). For the EQ-VAS, the standard CI was 0.0131 (95% CI: 0.0042 to 0.0219, p=0.004), and
+the Erreygers index was 0.0405 (95% CI: 0.0130 to 0.0681, p=0.004). The corresponding concentration curves are shown
+in Figure S1 and S2.
+
+Decomposition of the Concentration Index
+Table 4 presents the decomposition of income-related inequality in HRQoL. For the EQ-5D-5L UI, household income
+group was the largest contributor (73.30%), followed by blood glucose control status (9.01%), exercise habits (6.71%),
+marital status (6.60%), and digital health literacy (5.85%). Negative contributions were observed for basic medical
+insurance (−3.26%), family doctor contracting service (−3.78%), and smoking (−1.97%). The remaining variables each
+contributed less than 5%. For the EQ-VAS, household income group also accounted for the largest share (53.77%),
+
+Figure 1 Distribution of Severity Levels across the EQ-5D-5L Dimensions.
+
+Patient Preference and Adherence 2026:20
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+7
+
+Li et al
+
+Table 2 EQ-5D-5L UI and EQ-VAS Score by Participant Characteristics
+Variable
+
+EQ-5D-5L
+Mean
+
+SD
+
+Gender
+Male
+
+0.9410
+
+Female
+Age (years)
+<60
+60–69
+
+EQ-VAS
+p-value
+
+Mean
+
+SD
+
+0.1319
+
+77.3239
+
+12.9540
+
+0.9200
+
+0.1263
+
+77.8636
+
+12.8383
+
+0.9627
+
+0.0960
+
+79.2708
+
+12.4177
+
+0.003
+
+0.604
+
+<0.001
+
+0.011
+
+0.9428
+
+0.0935
+
+78.3636
+
+13.0700
+
+0.8804
+
+0.1860
+
+74.7863
+
+12.5669
+
+0.9357
+0.8651
+
+0.1163
+0.2294
+
+78.0000
+72.7273
+
+12.6054
+15.2629
+
+Junior high school or below
+Senior high school
+
+0.9104
+0.9489
+
+0.1416
+0.0861
+
+76.4000
+76.8000
+
+13.0938
+13.3562
+
+College or above
+
+0.9392
+
+0.1429
+
+79.9248
+
+11.9021
+
+77.2152
+
+14.0454
+
+≥70
+Marital Status
+Married
+Divorced/Widowed/ Unmarried
+
+0.004
+
+Educational Level
+
+Household income group (CNY)
+Q1 (≤20,000)
+
+0.031
+
+0.008
+
+0.045
+
+0.048
+0.8757
+
+0.2234
+
+0.003
+
+Q2 (20,001–40,000)
+
+0.9375
+
+0.0920
+
+74.3243
+
+12.3304
+
+Q3 (40,001–60,000)
+Q4 (60,001–80,000)
+
+0.9544
+0.9444
+
+0.0787
+0.0850
+
+78.6667
+77.8667
+
+12.1044
+13.5859
+
+Q5 (>80,000)
+
+0.9343
+
+0.1145
+
+81.1539
+
+11.7308
+
+78.3154
+
+12.2193
+
+Basic medical insurance
+UEBMI
+URBMI
+
+0.545
+0.9322
+
+0.1275
+
+0.240
+
+0.9239
+
+0.1369
+
+76.0140
+
+13.9990
+
+0.9673
+
+0.0488
+
+80.0000
+
+13.4164
+
+Low
+
+0.8963
+
+0.1711
+
+72.6994
+
+13.0555
+
+Moderate
+High
+
+0.9452
+0.9586
+
+0.0911
+0.0887
+
+80.2581
+
+12.1649
+
+80.9565
+
+11.4688
+
+74.0000
+78.4770
+
+13.8186
+12.5085
+
+75.6204
+78.5135
+
+12.7684
+12.8546
+
+76.4351
+81.3726
+
+12.3083
+14.0042
+
+78.5404
+74.8649
+
+13.1625
+11.6670
+
+76.1951
+78.8597
+
+13.4733
+12.2211
+
+Uninsured
+Exercise habits score
+
+<0.001
+
+Smoking
+Yes
+No
+
+<0.001
+
+0.210
+
+0.002
+
+0.9422
+0.9274
+
+0.0968
+0.1361
+
+0.9452
+0.9234
+
+0.0911
+0.1433
+
+0.9375
+0.9071
+
+0.1127
+0.1712
+
+0.9310
+0.9285
+
+0.1332
+0.1180
+
+0.9076
+0.9508
+
+0.1439
+0.1111
+
+Well controlled
+Moderately controlled
+
+0.9559
+0.9074
+
+0.0927
+0.1036
+
+80.0000
+74.0606
+
+11.6349
+13.1547
+
+Poorly controlled
+
+0.8755
+
+0.2917
+
+78.4211
+
+15.5140
+
+Alcohol consumption
+Yes
+No
+
+0.208
+
+Family doctor contracting service
+Yes
+No or not sure
+Good adherence
+Low adherence
+
+<0.001
+
+0.424
+
+Digital health literacy
+Poor
+Good
+
+0.018
+
+0.167
+
+Adherence to chronic disease follow-up
+
+0.003
+
+<0.001
+
+Blood glucose control status
+
+p-value
+
+0.042
+
+<0.001
+
+<0.001
+
+(Continued)
+
+8
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+Patient Preference and Adherence 2026:20
+
+Li et al
+
+Table 2 (Continued).
+Variable
+
+EQ-5D-5L
+Mean
+
+SD
+
+Yes
+No
+
+0.9169
+0.9478
+
+Total
+
+0.9303
+
+EQ-VAS
+p-value
+
+Mean
+
+SD
+
+0.1242
+0.1342
+
+77.0204
+78.3511
+
+13.4172
+12.1464
+
+0.1294
+
+77.5982
+
+12.8832
+
+Multimorbidity
+
+p-value
+
+<0.001
+
+0.418
+
+Note: Bold text indicates statistically significant variables (p < 0.05).
+Abbreviations: UEBMI, Urban Employee Basic Medical Insurance; URBMI, Urban Resident Basic Medical Insurance; EQ-5D-5L, EuroQol 5-Dimension-5
+Level; EQ-VAS, EuroQol Visual Analogue Scale.
+
+Table 3 Income-Related Inequality in HRQoL Measured by Standard Concentration Index and ErreygersCorrected Index
+Outcome Measure
+
+Index Type
+
+Estimate
+
+Bootstrap SE
+
+p-value
+
+95% CI (Normal-Based)
+
+EQ-5D-5L
+
+Standard CI
+
+0.0093
+
+0.0047
+
+0.047
+
+0.0001 to 0.0185
+
+EQ-VAS
+
+Erreygers index
+Standard CI
+
+0.0249
+0.0131
+
+0.0124
+0.0045
+
+0.046
+0.004
+
+0.0005 to 0.0492
+0.0042 to 0.0219
+
+Erreygers index
+
+0.0405
+
+0.0141
+
+0.004
+
+0.0130 to 0.0681
+
+Notes: Bootstrap replications=1000. 95% confidence intervals are based on normal approximation.
+Abbreviations: CI, concentration index; EQ-5D-5L, EuroQol 5-Dimension 5-Level; EQ-VAS, EuroQol Visual Analogue Scale.
+
+Table 4 Decomposition of Income-Related Inequality in HRQoL Measured by EQ-5D-5L UI and EQ-VAS Score
+Variable
+
+EQ-5D-5L
+Elasticity
+
+CIk
+
+Con
+
+Gender (Ref. Male)
+Female
+
+−0.0024
+
+−0.0462
+
+0.0001
+
+Age (years) (Ref. <60)
+60–69
+
+−0.0014
+
+−0.0510
+
+0.0001
+
+−0.0152
+
+−0.0046
+
+0.0001
+
+≥70
+Marital Status (Ref. Married)
+Divorced/Widowed/ Unmarried
+
+EQ-VAS
+%Con
+
+Elasticity
+
+CIk
+
+Con
+
+%Con
+
+0.0052
+
+−0.0462
+
+−0.0002
+
+0.0016
+
+−0.0510
+
+−0.0001
+
+−0.0100
+
+−0.0046
+
+0.0001
+
+−0.0016
+
+−0.3486
+
+0.0005
+
+−1.8444
+
+1.1387
+
+−0.2656
+
+1.4586
+
+6.5954
+−0.0018
+
+−0.3486
+
+0.0006
+
+Educational Level (Ref. Junior high school or
+
+4.1896
+
+4.2682
+
+7.4215
+
+below)
+Senior high school
+
+0.0068
+
+0.0075
+
+0.0001
+
+−0.0035
+
+0.0075
+
+−0.0001
+
+College or above
+
+0.0016
+
+0.2225
+
+0.0004
+
+0.0045
+
+0.2225
+
+0.0010
+
+−0.0081
+
+−0.3788
+
+0.0031
+
+Household income group (Ref. Q1)
+Q2
+
+73.3035
+
+53.7666
+
+0.0102
+
+−0.3788
+
+−0.0039
+
+Q3
+
+0.0114
+
+0.0855
+
+0.0010
+
+0.0017
+
+0.0855
+
+0.0001
+
+Q4
+Q5 (The highest)
+
+0.0093
+0.0068
+
+0.4665
+0.8199
+
+0.0044
+0.0056
+
+−0.0004
+0.0049
+
+0.4665
+0.8199
+
+−0.0002
+0.0040
+
+0.0019
+0.0014
+
+−0.1970
+0.0487
+
+−0.0004
+0.0001
+
+0.0032
+−0.0003
+
+−0.1970
+0.0487
+
+−0.0006
+−0.0001
+
+0.0167
+0.0153
+
+0.0211
+0.0190
+
+0.0004
+0.0003
+
+0.0355
+0.0283
+
+0.0211
+0.0190
+
+0.0007
+0.0005
+
+−3.2626
+
+Basic medical insurance (Ref. UEBMI)
+URBMI
+Uninsured
+Exercise habits score (Ref. Low)
+Moderate
+High
+
+−4.9694
+
+6.7072
+
+9.8417
+
+(Continued)
+
+Patient Preference and Adherence 2026:20
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+9
+
+Li et al
+
+Table 4 (Continued).
+Variable
+
+EQ-5D-5L
+Elasticity
+
+CIk
+
+Con
+
+−0.0120
+
+0.0158
+
+−0.0002
+
+No
+
+−0.0006
+
+−0.0394
+
+0.0001
+
+Family doctor contracting service (Ref. Yes)
+No or not sure
+
+−0.0055
+
+0.0659
+
+−0.0004
+
+CIk
+
+Con
+
+0.0208
+
+0.0158
+
+0.0003
+
+0.0208
+
+−0.0394
+
+−0.0008
+
+0.0176
+
+0.0659
+
+0.0012
+
+−6.2814
+8.8859
+
+2.8992
+−0.0014
+
+−0.2050
+
+0.0003
+
+15.9783
+−0.0101
+
+−0.2050
+
+0.0021
+
+0.0119
+
+0.0311
+
+0.0004
+
+5.8514
+0.0181
+
+0.0311
+
+0.0006
+
+%Con
+2.5063
+
+−3.7765
+
+Digital health literacy (Ref. Poor)
+Good
+Blood glucose control status (Ref. Well
+
+Elasticity
+
+0.2622
+
+Adherence to chronic disease follow-up
+(Ref. Good adherence)
+Low adherence
+
+%Con
+−1.9734
+
+Smoking (Ref. Yes)
+No
+Alcohol consumption (Ref. Yes)
+
+EQ-VAS
+
+2.8286
+
+9.0102
+
+0.0834
+
+controlled)
+Moderately controlled
+Poorly controlled
+
+−0.0126
+−0.0075
+
+0.0183
+−0.1468
+
+−0.0002
+0.0011
+
+0.0041
+
+−0.0286
+
+−0.0001
+
+0.0183
+−0.1468
+
+−0.0004
+0.0004
+
+0.0048
+
+−0.0286
+
+−0.0001
+
+−1.2235
+
+Multimorbidity (Ref. Yes)
+No
+
+−0.0222
+−0.0028
+
+−1.0469
+
+Abbreviations: UEBMI, Urban Employee Basic Medical Insurance; URBMI, Urban Resident Basic Medical Insurance; EQ-5D-5L, EuroQol 5-Dimension-5 Level; EQ-VAS,
+EuroQol Visual Analogue Scale.
+
+followed by adherence to chronic disease follow-up (15.98%), exercise habits (9.84%), family doctor contracting service
+(8.89%), and educational level (7.42%). Marital status contributed 4.19%, and digital health literacy contributed 2.83%.
+Negative contributions were observed for alcohol consumption (−6.28%), basic medical insurance (−4.97%), and gender
+(−1.84%). Blood glucose control status contributed 0.08%. The contribution of family doctor contracting service differed
+in direction between the two measures, with a negative contribution to EQ-5D-5L inequality (−3.78%) and a positive
+contribution to EQ-VAS inequality (8.89%). Similarly, adherence to chronic disease follow-up had a larger contribution
+to EQ-VAS inequality (15.98%) than to EQ-5D-5L inequality (2.90%).
+When income variables were excluded from the OLS decomposition (Table S4), the largest non-income contributors
+to EQ-5D-5L inequality were blood glucose control status (9.91%), marital status (9.75%), adherence to chronic disease
+follow-up (7.29%), and digital health literacy (6.15%). For EQ-VAS, the largest non-income contributors were adherence
+to chronic disease follow-up (18.40%), education (13.50%), and exercise habits (9.89%).
+OLS regression diagnostics showed no serious multicollinearity (all VIFs < 2.04). For the EQ-5D-5L model,
+heteroskedasticity (p < 0.001) and model misspecification (p < 0.001) were present, which is consistent with the ceilingheavy distribution of the UI. Therefore, bootstrap resampling and Tobit models were used as sensitivity analyses. In
+contrast, the EQ-VAS model showed no such issues. After bootstrap resampling, coefficients for age ≥70 years, income
+Q3 and Q4, exercise habits, digital health literacy, and moderate glucose control remained statistically significant in the
+EQ-5D-5L model. In the EQ-VAS model, exercise habits, family doctor contracting, follow-up adherence, and moderate
+glucose control had bootstrap confidence intervals that excluded zero (Tables S1-S3).
+In the Tobit-based decomposition (Table S5), household income remained the largest contributor for both outcomes
+(121.12% for EQ-5D-5L and 59.92% for EQ-VAS). For EQ-5D-5L, exercise habits (15.15%), adherence to chronic
+disease follow-up (14.48%), digital health literacy (13.62%), and blood glucose control (11.73%) were the next largest
+positive contributors, while basic medical insurance showed a negative contribution (−20.33%). For EQ-VAS, adherence
+to chronic disease follow-up (16.84%), exercise habits (10.33%), and family doctor contracting service (10.01%)
+followed household income, and basic medical insurance also showed a negative contribution (−7.37%). The contribution
+of family doctor contracting service remained negative for EQ-5D-5L (−5.96%) but positive for EQ-VAS.
+
+10
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+Patient Preference and Adherence 2026:20
+
+Li et al
+
+Figure 2 Broad category factors’ contribution in CI.
+
+As shown in Figure 2, socioeconomic factors were the largest contributors to inequality in both outcomes, accounting
+for 74.31% of the inequality in EQ-5D-5L UI and 56.22% of the inequality in EQ-VAS score. Demographic factors
+contributed 9.19% to EQ-5D-5L inequality and 2.08% to EQ-VAS inequality. Health behaviors accounted for 5.00% and
+6.07%, respectively. Healthcare access contributed more to EQ-VAS (27.69%) than to EQ-5D-5L (4.97%). Health status
+factors contributed 7.79% to EQ-5D-5L inequality and −0.96% to EQ-VAS inequality.
+
+Horizontal Inequity Index
+Table 5 presents the HI under two definitions of need variables. With need defined as age and sex only, the unavoidable
+contribution was 0.0002 for EQ-5D-5L and −0.0003 for EQ-VAS, and the HI was 0.0093 and 0.0134, respectively. When
+multimorbidity was additionally included as a need variable, the unavoidable contribution was 0.0001 for EQ-5D-5L and
+−0.0004 for EQ-VAS, and the HI was 0.0095 and 0.0135, respectively.
+
+Discussion
+This cross-sectional study conducted in two community health centers in a cold-region city of China found evidence of
+pro-rich inequality in HRQoL among primary care diabetes patients, using both the EQ-5D-5L UI and the EQ-VAS.
+Horizontal inequity remained after adjusting for age, gender, and multimorbidity. The small contribution of unavoidable
+need factors suggests that the observed pro-rich inequality was primarily driven by avoidable factors, such as socio­
+economic conditions and health system factors, rather than by biological or demographic differences. Decomposition
+analyses identified household income as the largest contributor, while additional non-income factors, including blood
+glucose control, exercise habits, marital status, digital health literacy, and adherence to chronic disease follow-up, also
+Table 5 HI Under Alternative Definitions of Need Variables
+Need Variables
+
+EQ-5D-5L
+
+EQ-VAS
+
+Unavoidable Contribution
+
+HI
+
+Unavoidable Contribution
+
+HI
+
+Age + gender
+
+0.0002
+
+0.0093
+
+−0.0003
+
+0.0134
+
+Age + gender + multimorbidity
+
+0.0001
+
+0.0095
+
+−0.0004
+
+0.0135
+
+Abbreviations: EQ-5D-5L, EuroQol 5-Dimension-5 Level; EQ-VAS, EuroQol Visual Analogue Scale.
+
+Patient Preference and Adherence 2026:20
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+11
+
+Li et al
+
+contributed to inequality, with some differences between the two HRQoL measures. These findings suggest that incomerelated disparities in HRQoL exist in this specific primary care and regional context, and that both socioeconomic and
+health-system-related factors may be associated with these disparities. However, all results should be interpreted as crosssectional associations rather than causal effects.
+The mean EQ-5D-5L UI in our sample (0.9303) is comparable to values reported among Chinese patients with type 2
+diabetes in other primary care and community-based studies, and is consistent with the relatively mild disease profile
+typically managed in primary care settings. For example, Fang et al reported a similar mean EQ-5D-5L score (0.928) in
+a nationwide sample of Chinese patients with type 2 diabetes.26 The relatively high UI also reflects the ceiling effect of
+the EQ-5D-5L in populations with well-controlled chronic conditions, which may compress differences across socio­
+economic groups. The EQ-VAS mean of 77.60 is also within the range reported in previous Chinese diabetes studies.20
+This suggests that, on average, HRQoL in this primary care population is relatively good, but average values can conceal
+important distributional differences across income groups.
+The standard CI for the EQ-5D-5L UI (0.0093) was small but statistically significant, and the Erreygers-corrected
+index (0.0249) remained positive. These values are consistent with recent national estimates for Chinese adults (standard
+CI around 0.010).15 The modest magnitude may partly reflect the ceiling effect of the EQ-5D-5L. When a large
+proportion of respondents report full health, the bounded nature of the UI limits the maximum possible inequality.
+The Erreygers-corrected index, which accounts for bounded outcomes, provides a more conservative but still significant
+estimate of absolute inequality. The EQ-VAS showed a somewhat larger inequality (standard CI 0.0131), suggesting that
+subjective self-rated health may be more sensitive to socioeconomic gradients than the preference-based UI in this
+population. Overall, the findings indicate that pro-rich inequality exists but is not large in absolute terms, which should
+temper strong policy claims while still supporting attention to distributional issues. These results are broadly consistent
+with international evidence on socioeconomic gradients in HRQoL among people with diabetes. For example, studies in
+Iran and Singapore have reported that lower socioeconomic status are associated with significantly poorer HRQoL in
+patients with diabetes.45,46 Similarly, research from Bangladesh has shown that patients with lower adherence experience
+greater diabetes-related quality-of-life impairment.47 The similarity in the direction of inequality across different health
+systems and cultural contexts suggests that the socioeconomic patterning of diabetes-related HRQoL is not unique to
+China, although the magnitude may vary depending on healthcare coverage and social protection arrangements.
+Household income was the largest single contributor to inequality in the OLS decomposition, accounting for 73.30%
+of the EQ-5D-5L inequality and 53.77% of the EQ-VAS inequality in the main analysis. This finding is consistent with
+previous studies.18,48 However, the large contribution of household income may partly reflect its role in defining the
+inequality measure itself, and should therefore not be equated with a purely causal effect. To address this concern, we
+conducted a sensitivity analysis excluding income variables from the decomposition. In that analysis, blood glucose
+control, marital status, adherence to chronic disease follow-up, and digital health literacy emerged as the largest nonincome contributors for the EQ-5D-5L, while adherence, education, and exercise habits were prominent for the EQ-VAS.
+This pattern suggests that, beyond income itself, factors related to disease management, social support, and health-related
+behaviors are independently associated with the distribution of HRQoL. The Tobit sensitivity analysis confirmed the
+dominance of income in both outcomes, although the proportional contribution was larger than in the OLS model, likely
+due to different model assumptions and the handling of ceiling effects. These results collectively indicate that incomerelated inequality cannot be reduced to a single pathway and that multiple modifiable factors may be relevant.
+Beyond household income, several other factors contributed to HRQoL inequality in this study. Poorer blood glucose
+control was associated with lower EQ-5D-5L utility and contributed to pro-rich inequality, consistent with evidence that
+effective glycemic management is closely related to better physical functioning and fewer symptoms.49 Exercise habits
+also contributed, with lower levels of physical activity being more common among lower-income groups. In cold-region
+settings, prolonged winters may further limit opportunities for outdoor activity, particularly for socioeconomically
+disadvantaged individuals who lack access to indoor exercise facilities.33,50 However, this pathway is hypothetical and
+cannot be confirmed by the present cross-sectional data. Marital status, as a proxy for social support, contributed to
+inequality, with unmarried or widowed participants reporting lower utility. This may reflect reduced emotional and
+instrumental support for daily self-management. Digital health literacy also contributed, suggesting that disparities in the
+
+12
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+Patient Preference and Adherence 2026:20
+
+Li et al
+
+ability to access and use digital health resources may reinforce existing socioeconomic gradients. These findings are
+broadly consistent with previous studies showing that health behaviors and social support are important correlates of
+health among people with chronic conditions.51,52 It should also be noted that broader clinical burdens, such as the
+cardiovascular–kidney–metabolic continuum and diabetes-related arrhythmic multimorbidity, may intersect with socio­
+economic disadvantage and further shape HRQoL,53,54 although these were not directly measured in the present study.
+Several inconsistencies in the results warrant explicit discussion. First, family doctor contracting was associated with
+higher EQ-5D-5L utility but lower EQ-VAS scores. One possible explanation is that contracted patients have more
+frequent contact with health services, which may improve objective functional status through better monitoring, but may
+also increase awareness of symptoms or disease severity, thereby lowering subjective self-rated health.55 Second,
+smoking and alcohol consumption showed divergent patterns: they were not significantly associated with EQ-5D-5L
+utility, but current smokers and drinkers reported significantly lower EQ-VAS scores. This may reflect the fact that EQVAS captures broader subjective well-being, which may be more affected by health-related lifestyle and social desir­
+ability. Third, the income–HRQoL gradient was not strictly monotonic. The highest income group had slightly lower EQ5D-5L utility than the third and fourth quintiles, although EQ-VAS was highest in the highest income group. This pattern
+suggests that income alone does not fully determine HRQoL and that other unmeasured factors, such as occupational
+stress or more complex multimorbidity, may be more prevalent among higher-income groups in this sample.56
+Basic medical insurance showed negative contributions to inequality in both the EQ-5D-5L and EQ-VAS decom­
+positions, particularly for Urban Resident Basic Medical Insurance. This pattern suggests a potentially equalizing role of
+insurance coverage in this population. However, this interpretation must be strongly qualified. First, the uninsured group
+comprised only 11 participants, making the estimates for this category highly unstable. Second, negative decomposition
+contributions indicate direction but do not establish that insurance causally reduces inequality. Third, the difference in
+HRQoL across insurance types was not statistically significant in the descriptive analysis. Therefore, while the results are
+consistent with the notion that China’s basic medical insurance system may contribute to reducing income-related
+disparities in HRQoL, they cannot be taken as evidence of a causal equalizing effect. Future studies with larger samples
+and longitudinal designs are needed to evaluate this possibility.
+The decomposition results revealed notable differences between the two HRQoL measures. Healthcare access
+variables, especially adherence to chronic disease follow-up and family doctor contracting, contributed much more to
+EQ-VAS inequality than to EQ-5D-5L inequality. Conversely, clinical variables such as blood glucose control contributed
+more to EQ-5D-5L inequality. This divergence likely reflects the conceptual differences between the instruments: the
+EQ-5D-5L focuses on functional health across five specific dimensions, whereas the EQ-VAS captures an individual’s
+overall subjective assessment of health. Healthcare access and continuity may influence subjective well-being more
+strongly than functional status, while clinical control is more directly reflected in functional dimensions.57 The fact that
+both measures consistently identified pro-rich inequality and income as the dominant contributor strengthens confidence
+in the overall findings, but the differences highlight the importance of using multiple outcome measures when evaluating
+health inequality in chronic disease populations.
+This study was conducted in Harbin, a cold-region city in northeast China. The harsh winter climate may plausibly
+influence health behaviors and healthcare access, especially for lower-income groups with limited resources for indoor
+exercise or transportation. However, the present cross-sectional design, which included no non-cold comparator or
+seasonal exposure measurement, cannot establish that cold climate independently contributes to HRQoL inequality.
+Therefore, the cold-region setting should be regarded as the context of the study rather than a causal factor. The observed
+inequalities are likely driven by broader socioeconomic and health-system factors that are not unique to cold regions,
+although specific local conditions may modify their expression. Future studies comparing cold and non-cold regions with
+similar socioeconomic profiles would be needed to assess any independent climatic effect.
+The findings suggest several potential directions for intervention, although none should be considered prescriptive
+given the cross-sectional design. First, efforts to improve HRQoL equity among primary care diabetes patients may need
+to address not only income support but also modifiable factors such as physical activity and digital health literacy. In cold
+regions, community-based indoor exercise programs and subsidized access to fitness facilities could be explored as ways
+to reduce winter-related barriers for lower-income patients. Second, enhancing digital health literacy among older and
+
+Patient Preference and Adherence 2026:20
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+13
+
+Li et al
+
+less educated patients may help narrow the digital divide in access to health information and self-management tools.
+Third, strengthening the continuity and quality of family doctor services, particularly for patients who are not currently
+contracted or who report low follow-up adherence, may help address subjective health concerns, although the divergent
+EQ-VAS findings indicate that more frequent contact may also increase health-related anxiety in some patients.
+Therefore, patient-centered communication should be emphasized. Fourth, the potentially equalizing contribution of
+basic medical insurance suggests that maintaining and refining insurance coverage for low-income groups may support
+equity goals, but this requires further evaluation. All these implications are tentative and should be tested in prospective
+intervention studies.
+This study has several notable strengths. First, it focuses on diabetes patients managed in primary care institutions in a cold
+region of China, a population and setting that have received limited attention in previous HRQoL measurement and health equity
+research; the inequality patterns in this group may differ from those in the general population or hospitalized patients. Second, to
+enhance the robustness of the findings, the study used both the EQ-5D-5L UI and the EQ-VAS as outcome measures and
+conducted several sensitivity analyses, including the Erreygers-corrected index, a Tobit model, decomposition excluding income
+variables, and horizontal inequity indices under alternative definitions of need variables. Although these methods are widely used
+in health inequality research, their simultaneous application in this specific population provides additional empirical evidence on
+how different measurement tools and analytical choices may influence inequality estimates. This study also has several
+limitations that should be considered when interpreting the results. First, the cross-sectional design precludes causal inference.
+All observed associations should be interpreted as correlational rather than causal, and the direction of relationships cannot be
+determined. Second, key variables, including household income, exercise habits, digital health literacy, blood glucose control,
+and multimorbidity, were self-reported and may be subject to recall bias, social desirability bias, or inaccurate self-assessment.
+Although face-to-face interviews and standardized questionnaires were used to improve data quality, some degree of measure­
+ment error remains unavoidable. Third, important clinical confounders such as diabetes duration, HbA1c, specific complications,
+body mass index, depression, hypoglycemia, treatment regimen, and medication adherence were not measured. This limitation
+was partly intentional because the study was conducted in busy primary care settings and the questionnaire length was
+deliberately restricted to reduce participant burden and improve response quality. Future studies that can link to electronic
+medical records or clinical databases could incorporate these variables without imposing additional burden on patients. In
+addition, potential biological mechanisms such as chronic inflammation or autoimmunity, which have been implicated in
+systemic health status among patients with other chronic conditions,58,59 were not assessed in the present study. Whether such
+factors contribute to HRQoL inequality in diabetes populations remains unclear and could be explored in future research. Fourth,
+the sample size calculation was designed for estimating a single proportion rather than for detecting a small CI or ensuring
+adequate precision for multivariable decomposition. Although bootstrap confidence intervals partially mitigated this concern, the
+study may still have been underpowered for certain subgroup and decomposition analyses. Fifth, the EQ-5D-5L UI exhibited
+a clear ceiling effect, with a considerable proportion of participants reporting full health; this bounded nature of the outcome may
+have compressed measurable inequality, despite the use of the Erreygers-corrected index and Tobit sensitivity analysis. Sixth,
+household income was reported as total household income without equivalization for household size, which may affect the
+accuracy of income ranking. Finally, as the data were collected from two urban community health centers in a cold-region city of
+China, caution is warranted when generalizing the findings to rural areas, other climatic regions, or higher-level healthcare
+settings. Future multicenter, longitudinal studies with more comprehensive clinical and socioeconomic data are needed to
+validate and extend these findings.
+
+Conclusion
+Among primary care diabetes patients in two community health centers in a cold-region city of China, a modest but
+significant pro-rich inequality in HRQoL was observed. Household income was the largest contributor, while blood
+glucose control, exercise habits, social support, and digital health literacy also played important roles. Basic medical
+insurance may have an equalizing effect, but this requires further confirmation. These findings highlight the need for
+longitudinal and multicenter studies to clarify underlying pathways and evaluate targeted interventions.
+
+14
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+Patient Preference and Adherence 2026:20
+
+Li et al
+
+Data Sharing Statement
+The data supporting the results of this study are not publicly available but can be requested from the corresponding
+author, Yuchun Tao or Weidong Huang, upon reasonable request.
+
+Ethics Approval and Consent to Participate
+The research protocol was approved by the ethics committee of Nanjing Medical University (2024-871). The study was
+conducted in accordance with the ethical principles outlined in the Declaration of Helsinki.
+
+Consent for Publication
+Consent for publication was not applicable.
+
+Acknowledgments
+The authors thank the patients who participated in this study and the primary healthcare institutions for their valuable
+support in data collection.
+
+Author Contributions
+All authors made a significant contribution to the work reported, whether that is in the conception, study design,
+execution, acquisition of data, analysis and interpretation, or in all these areas; took part in drafting, revising or critically
+reviewing the article; gave final approval of the version to be published; have agreed on the journal to which the article
+has been submitted; and agree to be accountable for all aspects of the work.
+
+Funding
+This research was funded by the National Science and Technology Major Project of China (2024ZD0524001).
+
+Disclosure
+The authors declare that they have no competing interests.
+
+References
+1. Zhou B, Rayner AW, Gregg EW, et al. Worldwide trends in diabetes prevalence and treatment from 1990 to 2022: a pooled analysis of 1108
+population-representative studies with 141 million participants. Lancet. 2024;404:2077–2093. doi:10.1016/s0140-6736(24)02317-1
+2. Parker ED, Lin J, Mahoney T, et al. Economic Costs of Diabetes in the US in 2022. Diab Care. 2024;47(1):26–43. doi:10.2337/dci23-0085
+3. Li Y, Teng DI, Shi X, et al. Prevalence of diabetes recorded in mainland China using 2018 diagnostic criteria from the American Diabetes
+Association: national cross sectional study. BMJ. 2020;369:m997. doi:10.1136/bmj.m997
+4. International Diabetes Federation. IDF Diabetes Atlas, 11th edition. 2026. Available from: https://diabetesatlas.org/. Accessed September 09, 2026.
+5. Hao LN, Ma XW, Kang LN, Wang YY, Shi H. Beyond glycemic control: a holistic perspective on psychosocial support in outpatient diabetes
+management. Front Endocrinol. 2025;16:1708620. doi:10.3389/fendo.2025.1708620
+6. American Diabetes Association Professional Practice Committee for Diabetes. 5. Facilitating positive health behaviors and well-being to improve
+health outcomes: standards of care in diabetes-2026. Diab Care. 2026;49:S89–S131. doi:10.2337/dc26-S005
+7. Pignatti F, Mol P, Quinten C, et al. Use of patient-reported outcomes to inform symptom and functional outcomes in cancer drug regulatory
+decisions: challenges and future directions. Lancet Oncol. 2025;26(6):664–666. doi:10.1016/s1470-2045(25)00151-2
+8. Oremus M, Mulhern B, Rivero-Arias O, Rencz F. A reinvigorated health and quality of life outcomes: recent successes and renewed aims & scope.
+Health Qual Life Outcomes. 2025;23(1):82. doi:10.1186/s12955-025-02414-7
+9. Chandran SR, Keat GS, Salim NN, et al. Beyond glycaemia: socioeconomic factors and diabetes distress are associated with health-related quality
+of life in people with type 2 diabetes. J ASEAN Fed Endocr Soc. 2025;40:72–79. doi:10.15605/jafes.040.01.19
+10. El Hanafi A, Mahlaq S, Lmejjati M. Poverty and Quality of Life Dimensions: A Cross-Sectional Study of Diabetic Patients in Morocco. Healthcare.
+Basel, Switzerland;2025:13. doi:10.3390/healthcare13070725
+11. Kangas T, Milis SL, Vanthomme K, Vandenheede H. The social determinants of health-related quality of life among people with chronic disease:
+a systematic literature review. Quality of life research: an international journal of quality of life aspects of treatment. Care Rehabil.
+2025;34:2501–2511. doi:10.1007/s11136-025-03976-1
+12. Walker RJ, Williams JS, Linde S, Egede LE. Social risk and clinical outcomes among adults with type 2 diabetes. JAMA Netw Open. 2024;7(8):
+e2425996. doi:10.1001/jamanetworkopen.2024.25996
+13. Bendavid E, Littleton AKS, Mejía-Guevara I, Fenyo M, Miller G. A global analysis of within-country health inequalities. JAMA Health Forum.
+2025;6(10):e253611. doi:10.1001/jamahealthforum.2025.3611
+
+Patient Preference and Adherence 2026:20
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+15
+
+Li et al
+14. McCarthy M. Reducing inequality is crucial to implementing universal health coverage, says WHO report. BMJ. 2013;347(sep30 4):f5902.
+doi:10.1136/bmj.f5902
+15. Yao Q, Zhang X, Wu Y, Liu C. Decomposing income-related inequality in health-related quality of life in mainland China: a national
+cross-sectional study. BMJ Glob Health. 2023;8. doi:10.1136/bmjgh-2023-013350.
+16. Schneider P, Love-Koh J, McNamara S, Doran T, Gutacker N. Socioeconomic inequalities in HRQoL in England: an age-sex stratified analysis.
+Health Qual Life Outcomes. 2022;20(1):121. doi:10.1186/s12955-022-02024-7
+17. Severino R, Espinoza M, Cabieses B. Health-related quality of life by household income in Chile: a concentration index decomposition analysis.
+Int J Equity Health. 2022;21(1):176. doi:10.1186/s12939-022-01770-w
+18. Haque R, Alam K, Gow J, Neville C, Keramat SA. Socio-economic inequalities in health-related quality of life and the contribution of cognitive
+impairment in Australia: a decomposition analysis. Soc Sci Med. 2024;361:117399. doi:10.1016/j.socscimed.2024.117399
+19. Zhao Y, Zhou Z, Fan X, et al. Comparison of inequity in health-related quality of life among unemployed and employed individuals in China. BMC
+Public Health. 2021;21(1):52. doi:10.1186/s12889-020-10038-3
+20. Tian S, Wang R, Qian M, et al. The association between diabetes mellitus and HRQoL of older people in Shanghai. BMC Geriatr. 2021;21(1):626.
+doi:10.1186/s12877-021-02590-3
+21. JieAnNaMu, Xu X, You H, et al. Inequalities in health-related quality of life and the contribution from socioeconomic status: evidence from Tibet,
+China. BMC Public Health. 2020;20(1):630. doi:10.1186/s12889-020-08790-7.
+22. American Diabetes Association Professional Practice Committee. Improving care and promoting health in populations: standards of care in
+diabetes-2025. Diab Care. 2025;48(Supplement_1):S14–S26. doi:10.2337/dc25-S001.
+23. Guo J, Li J, Huang K, Huang N, Feng XL. Socio-economic inequalities in the chronic diseases management among Chinese adults aged 45 years
+and above: a cross sectional study. Arch Public Health. 2021;79(1):157. doi:10.1186/s13690-021-00678-1
+24. Glasgow RE, Ruggiero L, Eakin EG, Dryfoos J, Chobanian L. Quality of life and associated characteristics in a large national sample of adults with
+diabetes. Diab Care. 1997;20(4):562–567. doi:10.2337/diacare.20.4.562
+25. Jing X, Chen J, Dong Y, et al. Related factors of quality of life of type 2 diabetes patients: a systematic review and meta-analysis. Health Qual Life
+Outcomes. 2018;16(1):189. doi:10.1186/s12955-018-1021-9
+26. Fang H, Hong T, Liu X, Luo C, Hou Y, Xie S. Mapping the ADDQoL to the EQ-5D-5L and SF-6Dv2 among Chinese patients with type 2 diabetes
+mellitus. Health Qual Life Outcomes. 2025;23(1):46. doi:10.1186/s12955-025-02371-1
+27. Su M, Zhou Z, Si Y, et al. Comparing the effects of China’s three basic health insurance schemes on the equity of health-related quality of life:
+using the method of coarsened exact matching. Health Qual Life Outcomes. 2018;16(1):41. doi:10.1186/s12955-018-0868-0
+28. Yao Q, Zhang X, Fan S, Wu Y, Liu C. Changes in health-related quality of life and inequality in China: evidence from a nationwide repeated crosssectional survey (2021–2023). Qual Life Res. 2025;34(10):2975–2993. doi:10.1007/s11136-025-04014-w
+29. Espelt A, Borrell C, Roskam AJ, et al. Socioeconomic inequalities in diabetes mellitus across Europe at the beginning of the 21st century.
+Diabetologia. 2008;51(11):1971–1979. doi:10.1007/s00125-008-1146-1
+30. Agardh E, Allebeck P, Hallqvist J, Moradi T, Sidorchuk A. Type 2 diabetes incidence and socio-economic position: a systematic review and
+meta-analysis. Int J Epidemiol. 2011;40(3):804–818. doi:10.1093/ije/dyr029
+31. Torabipour A, Karimi S, Amini-Rarani M, Gharacheh L. From inequalities to solutions: an explanatory sequential study on type 2 diabetes health
+services utilization. BMC Health Serv Res. 2025;25(1):328. doi:10.1186/s12913-025-12222-w
+32. Li X, Lu J, Hu S, et al. The primary health-care system in China. Lancet. 2017;390:2584–2594. doi:10.1016/s0140-6736(17)33109-4
+33. Tucker P, Gilliland J. The effect of season and weather on physical activity: a systematic review. Public Health. 2007;121(12):909–922.
+doi:10.1016/j.puhe.2007.04.009
+34. Ye XF, Wolff R, Yu W, Vaneckova P, Pan X, Tong S. et al. Ambient temperature and morbidity: a review of epidemiological evidence. Environ
+Health Perspect. 2012;120(1):19–28. doi:10.1289/ehp.1003198
+35. Zhao YX, Zhou Z, Fan X, et al. Comparison of inequity in health-related quality of life among unemployed and employed individuals in China.
+BMC Public Health. 2021;21(1):11. doi:10.1186/s12889-020-10038-3
+36. Thompson AJ, Turner AJ. A Comparison of the EQ-5D-3L and EQ-5D-5L. Pharmaco Econom. 2020;38(6):575–591. doi:10.1007/s40273-02000893-8
+37. Cheng LJ, Pan T, Chen LA, et al. The ceiling effects of EQ-5D-3L and 5L in general population health surveys: a systematic review and
+meta-analysis. Value Health. 2024;27(7):986–997. doi:10.1016/j.jval.2024.02.018
+38. Wang Z, Luo N, Wang P. A comparative analysis of EQ-5D-5L general population norms across 23 countries: gender and age disparities.
+Pharmacoeconom Policy. 2025;1(1):5–14. doi:10.1016/j.pharp.2025.03.001
+39. Wagstaff A, Van Doorslaer E, Paci P. Equity in the finance and delivery of health care: some tentative cross-country comparisons. Oxford Rev
+Econom Policy. 1989;5:89–112.
+40. von Elm E, Altman DG, Egger M, Pocock SJ, Gøtzsche PC, Vandenbroucke JP. The Strengthening the Reporting of Observational Studies in
+Epidemiology (STROBE) statement: guidelines for reporting observational studies. Lancet. 2007;370(9596):1453–1457. doi:10.1016/s01406736(07)61602-x
+41. Herdman M, Gudex C, Lloyd A, et al. Development and preliminary testing of the new five-level version of EQ-5D. Qual Life Res. 2011;20
+(10):1727–1736.
+42. Luo N, Liu G, Li M, Guan H, Jin X, Rand-Hendriksen K. Estimating an EQ-5D-5L value set for China. Value Health. 2017;20(4):662–669.
+doi:10.1016/j.jval.2016.11.016
+43. Erreygers G. Correcting the concentration index. J Health Econ. 2009;28(2):504–515. doi:10.1016/j.jhealeco.2008.02.003
+44. Wagstaff A, Van Doorslaer E, Watanabe NJJOE. On decomposing the causes of health sector inequalities with an application to malnutrition
+inequalities in Vietnam. J Econometr. 2003;112:207–223.
+45. Javanbakht M, Abolhasani F, Mashayekhi A, Baradaran HR, Jahangiri Noudeh Y. Health related quality of life in patients with type 2 diabetes
+mellitus in Iran: a national survey. PLoS One. 2012;7(8):e44526. doi:10.1371/journal.pone.0044526
+46. Wee HL, Cheung YB, Li SC, Fong KY, Thumboo J. The impact of diabetes mellitus and other chronic medical conditions on health-related Quality
+of Life: is the whole greater than the sum of its parts? Health Qual Life Outcomes. 2005;3(1):2. doi:10.1186/1477-7525-3-2
+
+16
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/PPA.S625768
+
+Patient Preference and Adherence 2026:20
+
+Li et al
+47. Ahmed S, Saif-Ur-Rahman KM, Dhungana RR, et al. Medication adherence and health-related quality of life among people with diabetes in
+Bangladesh: a cross-sectional study. Endocrinol Diabetes Metab. 2023;6(5):e444. doi:10.1002/edm2.444
+48. Zhou Y, Yao X, Jian W. Improving health equity: changes in self-assessed health across income groups in China. Int J Equity Health. 2018;17
+(1):94. doi:10.1186/s12939-018-0808-y
+49. Alshayban D, Joseph R. Health-related quality of life among patients with type 2 diabetes mellitus in Eastern Province, Saudi Arabia: a
+cross-sectional study. PLoS One. 2020;15(1):e0227573. doi:10.1371/journal.pone.0227573
+50. Gordon-Larsen P, Nelson MC, Page P, Popkin BM. Inequality in the built environment underlies key health disparities in physical activity and
+obesity. Pediatrics. 2006;117(2):417–424. doi:10.1542/peds.2005-0058
+51. Strom JL, Egede LE. The impact of social support on outcomes in adult patients with type 2 diabetes: a systematic review. Curr Diab Rep. 2012;12
+(6):769–781. doi:10.1007/s11892-012-0317-0
+52. Trief PM, Himes CL, Orendorff R, Weinstock RS. The marital relationship and psychosocial adaptation and glycemic control of individuals with
+diabetes. Diabetes Care. 2001;24(8):1384–1389. doi:10.2337/diacare.24.8.1384
+53. Karakasis P, Theofilis P, Grigoriou K, et al. Atrial fibrillation in diabetes: epidemiology, mechanisms and integrated management. J Clin Med.
+2026;15(13):5024. doi:10.3390/jcm15135024
+54. Stefanakis K, Karakasis P, Vasdeki D, et al. Newer and novel antidiabetic drug classes across the cardiovascular-kidney-metabolic continuum.
+Endocr Rev. 2026. doi:10.1210/endrev/bnag022
+55. Krogsbøll LT, Jørgensen KJ, Gøtzsche PC. General health checks in adults for reducing morbidity and mortality from disease. Cochrane Database
+Syst Rev. 2019;1(1):Cd009009. doi:10.1002/14651858.CD009009.pub3
+56. Kivimäki M, Jokela M, Nyberg ST, et al. Long working hours and risk of coronary heart disease and stroke: a systematic review and meta-analysis
+of published and unpublished data for 603,838 individuals. Lancet (London, England). 2015;386(10005):1739–1746. doi:10.1016/s0140-6736(15)
+60295-1
+57. Whynes DK. Correspondence between EQ-5D health state classifications and EQ VAS scores. Health Qual Life Outcomes. 2008;6(1):94.
+doi:10.1186/1477-7525-6-94
+58. Kadhim AS, Al-Karawi AS. Correlation between Vitamin D3 levels, autoantibodies, and antibody-related diseases in patients with Hashimoto’s
+thyroiditis. Turk J Immunology. 2024;12(3):92–97. doi:10.4274/tji.galenos.2024.65982
+59. Kadhim AS, Al-Karawi AS. Role of autoantibodies against self-proteins, mitochondrial cellular antigens, and some complement proteins (C3 and
+C4) in patients with atherosclerosis. Med J Babylon. 2025;22(2):432–437. doi:10.4103/MJBl.MJBl_1195_23
+
+Patient Preference and Adherence
+
+Publish your work in this journal
+Patient Preference and Adherence is an international, peer-reviewed, open access journal that focusing on the growing importance of patient
+preference and adherence throughout the therapeutic continuum. Patient satisfaction, acceptability, quality of life, compliance, persistence and
+their role in developing new therapeutic modalities and compounds to optimize clinical outcomes for existing disease states are major areas of
+interest for the journal. This journal has been accepted for indexing on PubMed Central. The manuscript management system is completely
+online and includes a very quick and fair peer-review system, which is all easy to use. Visit http://www.dovepress.com/testimonials.php to read
+real quotes from published authors.
+Submit your manuscript here: https://www.dovepress.com/patient-preference-and-adherence-journal
+
+Patient Preference and Adherence 2026:20
+
+Powered by TCPDF (www.tcpdf.org)
+
+17
+
+

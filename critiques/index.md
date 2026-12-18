@@ -1,228 +1,258 @@
 # 论文批判索引
 
-已完成：220 篇（每篇 3 遍独立批判 + 结论）。全部文件末尾标注 `DeepSeek`。
+已完成：250 篇（每篇 3 遍独立批判 + 结论）。全部文件末尾标注 `DeepSeek`。
 
 目录结构：`critiques/<paper_id>/pass1.md`（方法/统计）、`pass2.md`（证据与结论边界）、`pass3.md`（写作与可复现性）、`verdict.md`（汇总与评级）。标注“仅摘要”的为**非全文批判**。
 
 | # | paper_id | 题名 | 单位/科室 | 证据 | pass1/2/3 字数 | 可信度 | 结论 |
 |---:|---|---|---|---|---:|---|---|
-| 1 | `10.1002_advs.76949` | AARS1-Mediated RUNX3 K193 Lactylation Enhances t | 公共卫生学院/ | 仅摘要（非全文批判） | 649/645/638 | 中 | 未写明 |
-| 2 | `10.1002_advs.77666` | FTSJ3-Mediated 2'-O-Methylation of HSPA5 mRNA St | 南京医科大学附属肿瘤医院（江/内科（肺癌组） | 仅摘要（非全文批判） | 641/639/536 | 中 | 未写明 |
-| 3 | `10.1002_advs.78662` | TFAP2-Dependent Super-Enhancer Activation of PAX | 南京医科大学附属口腔医院（江/口腔正畸科 | 仅摘要（非全文批判） | 644/647/593 | 中 | 未写明 |
-| 4 | `10.1002_advs.79003` | Spermine-Enabled Mg&lt;sup&gt;2&lt;/sup&gt; &lt; | 南京医科大学附属江宁医院（南/呼吸与危重症医学 | 仅摘要（非全文批判） | 390/440/404 | 中 | 有条件可引用 |
-| 5 | `10.1002_anie.5890029` | Anion-π Interaction-Regulated Ion Generation and | 生物医学工程与信息学院/生物医学工程系 | 仅摘要（非全文批判） | 651/596/495 | 中 | 有条件可引用 |
-| 6 | `10.1002_brb3.70290` | Exploring the Interplay Between Self-Identity, A | 马克思主义学院/应用心理学课程组 | 仅摘要（非全文批判） | 682/578/654 | 低 | 有条件可引用 |
-| 7 | `10.1002_brb3.71613` | Atherogenic Index of Plasma for the Prediction o | 南京医科大学附属无锡人民医院/麻醉学 | 仅摘要（非全文批判） | 670/674/610 | 中 | 未写明 |
-| 8 | `10.1002_cam4.72315` | Mitochondrial Genomic Alterations in Pediatric A | 南京医科大学附属肿瘤医院（江/CT、MRI室 | 仅摘要（非全文批判） | 637/644/555 | 中 | 有条件可引用 |
-| 9 | `10.1002_cam4.72463` | Discordant Primary Tumor and Nodal Response Afte | 南京医科大学附属肿瘤医院（江/胸外科 | 仅摘要（非全文批判） | 610/673/604 | 中 | 不建议引用 |
-| 10 | `10.1002_ccr3.73738` | Severe Intraoperative Airway Leak Revealing Undi | 南京医科大学附属无锡人民医院/麻醉学 | 仅摘要（非全文批判） | 642/646/643 | 中 | 可引用 |
-| 11 | `10.1002_cphc.202500912` | Metal-Organic Framework-Derived ZnCoP Nanopolyhe | 康达学院/药学部 | 仅摘要（非全文批判） | 529/568/589 | 低 | 未写明 |
-| 12 | `10.1002_ctm2.70898` | Serpina3n deficiency exacerbates sepsis-induced  | 南京医科大学附属南京医院（南/心血管内科 | 仅摘要（非全文批判） | 650/573/554 | 中 | 需取得全文后再评 |
-| 13 | `10.1002_glia.70203` | VPS35 Regulates Microglial Lipid Droplet Accumul | 基础医学院/药理学系 | 仅摘要（非全文批判） | 542/484/468 | 中 | 有条件可引用 |
-| 14 | `10.1002_jssc.70596` | A Rapid Liquid Chromatography-Tandem Mass Spectr | 药学院/临床药学系 | 仅摘要（非全文批判） | 636/645/648 | 中 | 有条件可引用 |
-| 15 | `10.1002_mgg3.70221` | COQ2-Associated Primary Coenzyme Q10 Deficiency  | 南京医科大学附属儿童医院（南/肾脏科 | 仅摘要（非全文批判） | 649/649/647 | 中 | 未写明 |
-| 16 | `10.1002_mgg3.70277` | Rare Biallelic CTU2 Variants in an Individual Wi | 南京医科大学附属儿童医院（南/肾脏科 | 仅摘要（非全文批判） | 643/646/520 | 中 | 可引用 |
-| 17 | `10.1002_mgg3.70293` | Phenotypic and Genotypic Landscape of Sitosterol | 南京医科大学附属儿童医院（南/肾脏科 | 仅摘要（非全文批判） | 650/650/647 | 中 | 有条件可引用 |
-| 18 | `10.1002_mgg3.70306` | Monoallelic SH2B1 Variants in Neurodevelopmental | 南京医科大学附属儿童医院（南/肾脏科 | 仅摘要（非全文批判） | 560/527/499 | 中 | 需取得全文后再评 |
-| 19 | `10.1002_nau.70559` | Sulforaphane Activates Nrf2 to Attenuate Diabeti | 南京医科大学第二附属医院/泌尿疾病中心 | 仅摘要（非全文批判） | 574/594/522 | 低 | 有条件可引用 |
-| 20 | `10.1002_oby.70153` | Effect of Calorie Restricted Diet Versus Liraglu | 南京医科大学附属无锡人民医院/内科学（内分泌病 | 仅摘要（非全文批判） | 592/637/500 | 低 | 有条件可引用 |
-| 21 | `10.1002_ueg2.70235` | Cap Polyposis Mimicking Rectal Neoplasia in an A | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 594/590/637 | 低 | 需取得全文后再评 |
-| 22 | `10.1007_s00018-026-06328-5` | The degradation of maternal RNA-binding protein  | 生殖医学与子代健康全国重点实/研究骨干 | 仅摘要（非全文批判） | 626/528/552 | 中 | 有条件可引用 |
-| 23 | `10.1007_s00216-026-06760-3` | Green electrochemical determination of capsaicin | 康达学院/药学部 | 仅摘要（非全文批判） | 620/579/544 | 中 | 有条件可引用 |
-| 24 | `10.1007_s00408-026-00904-z` | Salvinorin A Alleviates Bleomycin-Induced Pulmon | 南京医科大学附属无锡人民医院/麻醉学 | 仅摘要（非全文批判） | 493/465/495 | 低 | 不建议引用 |
-| 25 | `10.1007_s00784-026-07188-w` | The spatial mandibular triangle framework for qu | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 636/641/603 | 中 | 可引用 |
-| 26 | `10.1007_s10278-026-02286-3` | Locate Then Classify: A Heterogeneous Dual-Teach | 南京医科大学附属肿瘤医院（江/CT、MRI室 | 仅摘要（非全文批判） | 581/623/620 | 中 | 需取得全文后再评 |
-| 27 | `10.1007_s10620-026-10006-8` | Benign Lymphoid Follicular Polyp of the Rectum S | 南京医科大学附属无锡人民医院/内科学（消化病学 | 仅摘要（非全文批判） | 603/639/527 | 低 | 可引用 |
-| 28 | `10.1007_s11064-026-04794-8` | Body weight-supported treadmill training enhance | 康复医学院/ | 仅摘要（非全文批判） | 671/538/532 | 中 | 可引用 |
-| 29 | `10.1007_s11096-025-02064-1` | Multilevel determinants of medication adherence  | 马克思主义学院/应用心理学课程组 | 仅摘要（非全文批判） | 640/616/519 | 中 | 有条件可引用 |
-| 30 | `10.1007_s11096-026-02239-4` | Community pharmacists' views of hospital-communi | 药学院/临床药学系 | 全文 | 897/930/742 | 中 | 不建议引用 |
-| 31 | `10.1007_s12264-025-01534-w` | Oligodendrocyte Egr2 Mediates the Beneficial Eff | 基础医学院/药理学系 | 全文 | 759/863/610 | 中 | 未写明 |
-| 32 | `10.1007_s12672-026-04831-6` | Identification of a biologically coherent three  | 南京医科大学附属淮安第一医院/肿瘤内科 | 仅摘要（非全文批判） | 614/561/500 | 低 | 有条件可引用 |
-| 33 | `10.1007_s43032-021-00700-5` | Aberrant H19 Expression Disrupts Ovarian Cyp17 a | 南京医科大学附属妇产医院（南/产科 | 仅摘要（非全文批判） | 617/566/586 | 中 | 需修正后引用 |
-| 34 | `10.1016_j.ajg.2026.11.002` | NR1I2 rs3732356 polymorphism and anti-tuberculos | 公共卫生学院/ | 仅摘要（非全文批判） | 626/591/618 | 低 | 有条件可引用 |
-| 35 | `10.1016_j.ajog.2023.03.005` | Whole genome sequencing vs chromosomal microarra | 南京医科大学附属妇产医院（南/计划生育科 | 仅摘要（非全文批判） | 666/699/685 | 中 | 需全文核实后引用 |
-| 36 | `10.1016_j.brainres.2026.150220` | Brain network differences between priming and no | 康复医学院/ | 仅摘要（非全文批判） | 625/540/524 | 中 | 有条件可引用 |
-| 37 | `10.1016_j.canlet.2026.218446` | Genome-wide CRISPR/Cas9 screen identified MCL1 a | 南京医科大学附属淮安第一医院/肿瘤内科 | 仅摘要（非全文批判） | 629/649/605 | 中 | 未写明 |
-| 38 | `10.1016_j.celrep.2026.118329` | A periodontal Piezo1-dependent brain-bone intero | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 556/599/586 | 中 | 需取得全文后再评 |
-| 39 | `10.1016_j.celrep.2026.118395` | CRYAB drives ER-mitochondria crosstalk to escape | 南京医科大学附属肿瘤医院（江/胸外科 | 仅摘要（非全文批判） | 522/464/472 | 中 | 未写明 |
-| 40 | `10.1016_j.ejon.2026.103308` | Trajectory of acute postoperative pain and influ | 护理学院/临床护理学系 | 仅摘要（非全文批判） | 549/554/561 | 中 | 未写明 |
-| 41 | `10.1016_j.ejpn.2026.12.001` | Clinical features, prognostic factors and geneti | 南京医科大学附属儿童医院（南/神经内科 | 仅摘要（非全文批判） | 540/656/558 | 低 | 不建议引用 |
-| 42 | `10.1016_j.ejrad.2026.113207` | Feasibility of left atrial and left ventricular  | 南京医科大学附属南京医院（南/心血管内科 | 仅摘要（非全文批判） | 531/539/471 | 中 | 可引用 |
-| 43 | `10.1016_j.envint.2026.110482` | Bisphenol mixture impairs offspring social memor | 公共卫生学院/ | 仅摘要（非全文批判） | 591/648/498 | 中 | 有条件可引用 |
-| 44 | `10.1016_j.envpol.2024.124764` | YAP O-GlcNAcylation contributes to corneal epith | 南京医科大学附属无锡人民医院/病理科学 | 仅摘要（非全文批判） | 624/594/595 | 中 | 需修正后引用 |
-| 45 | `10.1016_j.envres.2023.115695` | Environment pollutants exposure affects the endo | 公共卫生学院/流行病学 | 仅摘要（非全文批判） | 631/616/594 | 低 | 需取得全文后再评 |
-| 46 | `10.1016_j.eprac.2026.08.015` | Effect of vitamin D combined with probiotic-assi | 南京医科大学附属妇产医院（南/产科 | 仅摘要（非全文批判） | 649/649/637 | 低 | 有条件可引用 |
-| 47 | `10.1016_j.ibneur.2026.03.013` | Prediction of early neurological deterioration u | 南京医科大学附属江宁医院（南/神经内科 | 仅摘要（非全文批判） | 643/629/555 | 低 | 不建议引用 |
-| 48 | `10.1016_j.ibneur.2026.09.001` | Lower lipoprotein(a) levels in patients with acu | 南京医科大学附属南京医院（南/神经内科 | 仅摘要（非全文批判） | 566/646/563 | 中 | 有条件可引用 |
-| 49 | `10.1016_j.ijbiomac.2026.153810` | Retraction notice to "Cancer-associated fibrobla | 南京医科大学附属肿瘤医院（江/CT、MRI室 | 仅摘要（非全文批判） | 630/576/541 | 低 | 有条件可引用 |
-| 50 | `10.1016_j.imbio.2020.151936` | Immunomodulatory significance of natural peptide | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 575/555/576 | 低 | 需取得全文后再评 |
-| 51 | `10.1016_j.isci.2026.118444` | Psoriasis and psoriasiform inflammation exacerba | 基础医学院/免疫学系 | 仅摘要（非全文批判） | 673/680/607 | 中 | 未写明 |
-| 52 | `10.1016_j.jprot.2025.105383` | A combined proteomic and metabolomic analysis of | 南京医科大学附属江宁医院（南/妇产科 | 仅摘要（非全文批判） | 647/554/620 | 中 | 需修正后引用 |
-| 53 | `10.1016_j.medcli.2024.10.006` | Fecal occult blood is associated with an increas | 南京医科大学附属江宁医院（南/神经内科 | 仅摘要（非全文批判） | 571/642/528 | 低 | 未写明 |
-| 54 | `10.1016_j.nepr.2026.104970` | Psychometric properties of clinical nurse precep | 护理学院/临床护理学系 | 仅摘要（非全文批判） | 640/682/635 | 中 | 有条件可引用 |
-| 55 | `10.1016_j.neuropharm.2026.111193` | AA-2βG attenuates nigrostriatal degeneration and | 基础医学院/药理学系 | 仅摘要（非全文批判） | 327/441/396 | 中 | 有条件可引用 |
-| 56 | `10.1016_j.neuroscience.2025.12.056` | Optimizing plasticity: the impact of time interv | 康复医学院/ | 仅摘要（非全文批判） | 685/612/674 | 中 | 有条件可引用 |
-| 57 | `10.1016_j.phymed.2026.158492` | Bushen Huoxue Decoction alleviates osteoporosis  | 南京医科大学附属妇产医院（南/产科 | 仅摘要（非全文批判） | 469/497/506 | 中 | 需取得全文后再评 |
-| 58 | `10.1016_j.phymed.2026.158902` | Timosaponin AⅢ alleviates rheumatoid arthritis b | 护理学院/基础与社区护理学 | 仅摘要（非全文批判） | 643/642/645 | 中 | 未写明 |
-| 59 | `10.1016_j.prdoa.2026.100503` | Longitudinal characterization of biomechanical a | 基础医学院/药理学系 | 仅摘要（非全文批判） | 591/642/608 | 中 | 有条件可引用 |
-| 60 | `10.1016_j.psychres.2026.117632` | Washed microbiota transplantation improves multi | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 495/456/466 | 低 | 未写明 |
-| 61 | `10.1016_j.redox.2026.104358` | A glucose metabolism-targeted nanoplatform ampli | 生物医学工程与信息学院/生物医学工程系 | 仅摘要（非全文批判） | 543/599/531 | 中 | 需取得全文后再评 |
-| 62 | `10.1016_j.redox.2026.104377` | Macrophage SELENOP controls neutrophil homeostas | 南京医科大学附属无锡人民医院/内科学（消化病学 | 仅摘要（非全文批判） | 579/643/571 | 中 | 不建议引用 |
-| 63 | `10.1016_j.redox.2026.104490` | Dual-layer regulation of macrophage grancalcin l | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 404/358/387 | 中 | 有条件可引用 |
-| 64 | `10.1016_j.xcrm.2026.103226` | Longitudinal analysis reveals microbiome-associa | 南京医科大学附属江宁医院（南/心血管内科 | 仅摘要（非全文批判） | 535/468/545 | 中 | 未写明 |
-| 65 | `10.1021_acs.jcim.5c03239` | MechMemDyn: Coupling Frustration Analysis with M | 药学院/心脑血管重大疾病 | 仅摘要（非全文批判） | 644/649/629 | 中 | 未写明 |
-| 66 | `10.1021_acs.jpcb.6c06854` | A Molecular Switch Governing Piezo1 Gating beyon | 药学院/心脑血管重大疾病 | 仅摘要（非全文批判） | 640/620/599 | 中 | 未写明 |
-| 67 | `10.1021_acsnano.5c15064` | Oral Bacterial Predator with "Catch-and-Kill" Fu | 南京医科大学附属江宁医院（南/神经内科 | 仅摘要（非全文批判） | 681/697/692 | 中 | 未写明 |
-| 68 | `10.1038_s41380-026-03836-5` | A prefrontal cortex-piriform cortex circuit medi | 南京医科大学附属淮安第一医院/神经内科 | 仅摘要（非全文批判） | 613/623/628 | 中 | 未写明 |
-| 69 | `10.1038_s41418-026-01750-5` | Transcriptional and ubiquitinative suppression o | 南京医科大学附属无锡人民医院/内科学（消化病学 | 仅摘要（非全文批判） | 603/592/563 | 中 | 未写明 |
-| 70 | `10.1038_s41419-026-08886-9` | Metabolomic profiling delineates the role of ade | 生殖医学与子代健康全国重点实/研究骨干 | 全文 | 715/751/705 | 高 | 可引用 |
-| 71 | `10.1038_s41420-026-03502-3` | Retraction Note: Aquaporin 3 facilitates chemore | 公共卫生学院/劳动卫生与环境卫 | 全文 | 700/695/690 | 中 | 可引用 |
-| 72 | `10.1038_s41467-026-68554-6` | Double-dose firmonertinib as first-line treatmen | 南京医科大学附属肿瘤医院（江/CT、MRI室 | 仅摘要（非全文批判） | 483/558/466 | 中 | 有条件可引用 |
-| 73 | `10.1038_s41591-026-04585-2` | Large-scale whole-genome sequencing reveals the  | 公共卫生学院/流行病学系 | 全文 | 844/740/638 | 中 | 未写明 |
-| 74 | `10.1038_s41598-026-48843-2` | Effects of mulberry twig alkaloids and canaglifl | 南京医科大学附属南京医院（南/内分泌代谢科 | 全文 | 708/771/905 | 中 | 需修正后引用 |
-| 75 | `10.1038_s42255-026-01617-6` | Maternal obesity imprints methylation marks in o | 生殖医学与子代健康全国重点实/研究骨干 | 仅摘要（非全文批判） | 673/689/691 | 低 | 未写明 |
-| 76 | `10.1038_srep26378` | LASSO-based NTCP model for radiation-induced tem | 第四临床医学院/附属肿瘤医院 | 仅摘要（非全文批判） | 517/491/434 | 中 | 可引用 |
-| 77 | `10.1039_d5ay02099a` | Raman mapping as a quantitative tool for the vis | 康达学院/药学部 | 仅摘要（非全文批判） | 622/543/584 | 中 | 需取得全文后再评 |
-| 78 | `10.1039_d5lc01178g` | A lymphatic organ-on-a-chip reveals flow-respons | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 559/587/514 | 中 | 未写明 |
-| 79 | `10.1039_d6dt00460a` | Synthesis, crystal structures and urease inhibit | 康达学院/药学部 | 仅摘要（非全文批判） | 687/689/690 | 中 | 未写明 |
-| 80 | `10.1039_d6tb01076h` | Tanshinone IIA nano-liposomes ameliorate cerebra | 南京医科大学附属江宁医院（南/神经内科 | 仅摘要（非全文批判） | 673/677/667 | 中 | 未写明 |
-| 81 | `10.1080_07853890.2026.2757873` | Response to letter regarding distinguishing clin | 南京医科大学附属肿瘤医院（江/麻醉科 | 仅摘要（非全文批判） | 635/609/664 | 低 | 不建议引用 |
-| 82 | `10.1080_0886022x.2026.2736906` | GABA ameliorates diabetic kidney disease-induced | 南京医科大学附属儿童医院（南/肾脏科 | 仅摘要（非全文批判） | 505/465/516 | 中 | 需取得全文后再评 |
-| 83 | `10.1080_13813455.2026.2771428` | Efficacy of ultrasound-indicated cerclage in ove | 南京医科大学附属妇产医院（南/妇科 | 仅摘要（非全文批判） | 635/644/607 | 中 | 需取得全文后再评 |
-| 84 | `10.1080_14647273.2026.2767992` | Metal mixture inflammatory index and risk of inf | 南京医科大学附属妇产医院（南/妇科 | 仅摘要（非全文批判） | 656/665/681 | 中 | 未写明 |
-| 85 | `10.1080_14737159.2026.2769057` | Positive serum &lt;i&gt;Herpes simplex&lt;/i&gt; | 南京医科大学附属淮安第一医院/神经内科 | 仅摘要（非全文批判） | 496/527/495 | 中 | 未写明 |
-| 86 | `10.1080_14767058.2026.2640649` | A novel &lt;i&gt;KDM6A&lt;/i&gt; c.2429dup mutat | 南京医科大学附属妇产医院（南/遗传医学中心 | 仅摘要（非全文批判） | 583/548/565 | 中 | 需修正后引用 |
-| 87 | `10.1088_1741-2552_ae730b` | Development and feasibility of a motor imagery-b | 康复医学院/ | 仅摘要（非全文批判） | 636/642/565 | 中 | 有条件可引用 |
-| 88 | `10.1088_2057-1976_aea7a1` | SSCA-DIPNet: structured sparse and channel-atten | 生物医学工程与信息学院/生物医学工程系 | 仅摘要（非全文批判） | 536/489/516 | 中 | 未写明 |
-| 89 | `10.1093_ajrccm_aamag380` | Reply to Zhou et al.: Hypoxic niche as an early  | 南京医科大学附属肿瘤医院（江/胸外科 | 仅摘要（非全文批判） | 673/703/699 | 低 | 可引用 |
-| 90 | `10.1093_jmcb_mjag003` | Sublytic C5b-9 induces S100A8/A9 expression via  | 基础医学院/免疫学系 | 仅摘要（非全文批判） | 644/616/545 | 中 | 未写明 |
-| 91 | `10.1093_nar_gkag1066` | MetabHub: an integrative platform for plasma nuc | 生物医学工程与信息学院/生物医学工程系 | 仅摘要（非全文批判） | 635/635/649 | 中 | 有条件可引用 |
-| 92 | `10.1111_1751-7915.70336` | Relationship Between Gut Microbiota and Cancer N | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 634/650/618 | 中 | 未写明 |
-| 93 | `10.1111_1751-7915.70431` | Feasibility and Safety of Washed Microbiota Tran | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 525/607/609 | 低 | 需取得全文后再评 |
-| 94 | `10.1111_acel.70681` | hTERT Immortalization Stabilizes Human Umbilical | 生殖医学与子代健康全国重点实/研究骨干 | 仅摘要（非全文批判） | 659/589/648 | 中 | 未写明 |
-| 95 | `10.1111_add.70713` | Novel insight into genetic predisposition and et | 公共卫生学院/ | 仅摘要（非全文批判） | 608/494/539 | 中 | 需取得全文后再评 |
-| 96 | `10.1111_cas.70536` | Advances in Spatial Heterogeneity and Cellular L | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 640/635/625 | 中 | 需取得全文后再评 |
-| 97 | `10.1111_eos.70129` | CD73 is associated with glycolysis-related metab | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 650/649/585 | 中 | 有条件可引用 |
-| 98 | `10.1111_irv.70346` | A Bayesian Latent-Class Model Framework to Estim | 公共卫生学院/ | 全文 | 800/800/894 | 中 | 有条件可引用 |
-| 99 | `10.1111_jan.70675` | Work Fatigue Is Not One Size Fits All Among Hosp | 医政学院/ | 仅摘要（非全文批判） | 625/586/578 | 中 | 有条件可引用 |
-| 100 | `10.1111_jdi.70506` | The miR-1226-3p/MAPK1/mTOR axis accelerates diab | 药学院/心脑血管重大疾病 | 仅摘要（非全文批判） | 524/584/513 | 中 | 有条件可引用 |
-| 101 | `10.1111_mcn.70225` | The Expanded Biopsychosocial Model Elucidates th | 南京医科大学附属妇产医院（南/遗传医学中心 | 仅摘要（非全文批判） | 462/478/512 | 中 | 可引用 |
-| 102 | `10.1111_tmi.70192` | Antidiabetic Drug Use and Expenditure Trends Aft | 医政学院/ | 仅摘要（非全文批判） | 608/588/620 | 中 | 未写明 |
-| 103 | `10.1136_bmjopen-2026-120615` | Digital health literacy, proactive health behavi | 医政学院/ | 仅摘要（非全文批判） | 631/588/526 | 中 | 未写明 |
-| 104 | `10.1136_bmjopen-2026-121745` | Protocol for a mixed-methods evaluation of a vil | 公共卫生学院/ | 仅摘要（非全文批判） | 598/573/487 | 低 | 需取得全文后再评 |
-| 105 | `10.1148_radiol.250757` | &lt;i&gt;Radiology&lt;/i&gt; In A Minute: An Inn | 医学影像学院/ | 仅摘要（非全文批判） | 645/590/570 | 低 | 有条件可引用 |
-| 106 | `10.1148_radiol.253968` | Intended Thrombectomy for Basilar Artery Occlusi | 南京医科大学附属淮安第一医院/神经内科 | 仅摘要（非全文批判） | 535/537/488 | 中 | 需修正后引用 |
-| 107 | `10.1155_humu_1943814` | Bioinformatics Combined With Biological Experime | 南京医科大学第二附属医院/普外科 | 仅摘要（非全文批判） | 576/579/499 | 低 | 不建议引用 |
-| 108 | `10.1155_ijfo_1979133` | Preparation and In Vitro Simulated Digestion Stu | 康达学院/药学部 | 仅摘要（非全文批判） | 683/604/530 | 低 | 有条件可引用 |
-| 109 | `10.1155_np_8425060` | Effect of tDCS Concurrent With VR-Based Robotic  | 康复医学院/ | 仅摘要（非全文批判） | 704/704/704 | 低 | 可引用 |
-| 110 | `10.1177_00220345261491310` | Single-Cell Atlas of Human Orthodontic Tooth Mov | 南京医科大学附属口腔医院（江/口腔正畸科 | 仅摘要（非全文批判） | 671/679/682 | 中 | 未写明 |
-| 111 | `10.1186_s10020-026-01571-9` | Single-cell transcriptomic profiling reveals PDK | 南京医科大学附属南京医院（南/心血管内科 | 仅摘要（非全文批判） | 487/545/409 | 低 | 有条件可引用 |
-| 112 | `10.1186_s12871-026-04235-7` | Preoperative inflammatory indices derived from b | 南京医科大学附属肿瘤医院（江/麻醉科 | 仅摘要（非全文批判） | 635/650/623 | 中 | 未写明 |
-| 113 | `10.1186_s12876-026-05012-z` | Primary multifocal gastrointestinal epithelioid  | 南京医科大学第二附属医院/普外科 | 仅摘要（非全文批判） | 602/627/642 | 中 | 未写明 |
-| 114 | `10.1186_s12876-026-05143-3` | Associations of abnormal blood lipid levels with | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 734/709/800 | 低 | 需取得全文后再评 |
-| 115 | `10.1186_s12876-026-05286-3` | Construction and validation of sessile serrated  | 南京医科大学附属无锡人民医院/内科学（消化病学 | 仅摘要（非全文批判） | 650/650/649 | 中 | 未写明 |
-| 116 | `10.1186_s12885-026-16592-0` | Editorial Expression of Concern: Aprepitant inhi | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 671/716/601 | 低 | 可引用 |
-| 117 | `10.1186_s12889-026-28703-4` | Indicator system for regional public health emer | 医政学院/ | 仅摘要（非全文批判） | 537/648/540 | 低 | 有条件可引用 |
-| 118 | `10.1186_s12916-026-05119-w` | JP1 peptide modulates oxidative stress and autop | 生殖医学与子代健康全国重点实/研究骨干 | 全文 | 858/859/802 | 中 | 有条件可引用 |
-| 119 | `10.1186_s12935-026-04360-w` | FGD3 as a prognostic and immunological biomarker | 南京医科大学附属淮安第一医院/肿瘤内科 | 仅摘要（非全文批判） | 590/559/519 | 低 | 有条件可引用 |
-| 120 | `10.1186_s12943-018-0761-9` | Long non-coding RNA XLOC_000647 suppresses progr | 医学影像学院/ | 仅摘要（非全文批判） | 544/649/644 | 低 | 有条件可引用 |
-| 121 | `10.1186_s12951-026-04536-6` | Enhanced treatment of ischemic stroke by scutell | 康达学院/药学部 | 仅摘要（非全文批判） | 513/555/549 | 低 | 有条件可引用 |
-| 122 | `10.1186_s12964-025-02617-x` | USP5 inhibition stimulates immunogenic ferroptos | 南京医科大学附属淮安第一医院/肿瘤内科 | 仅摘要（非全文批判） | 584/555/510 | 中 | 未写明 |
-| 123 | `10.1186_s13062-026-00848-7` | Deep learning-driven decoding of ubiquitination: | 南京医科大学第二附属医院/普外科 | 仅摘要（非全文批判） | 593/591/599 | 中 | 未写明 |
-| 124 | `10.1186_s13073-026-01776-x` | Cross-species molecular stratification enables T | 基础医学院/药理学系 | 全文 | 837/742/805 | 中 | 未写明 |
-| 125 | `10.1186_s13690-026-02125-5` | How do intertemporal preference and social signa | 医政学院/ | 仅摘要（非全文批判） | 578/585/529 | 中 | 不建议引用 |
-| 126 | `10.1186_s40035-026-00579-9` | Central nervous system lymphatic network: from t | 基础医学院/药理学系 | 全文 | 868/783/717 | 中 | 有条件可引用 |
-| 127 | `10.17305_bb.2026.13546` | Annexins and autoantibodies in autoimmune diseas | 南京医科大学附属妇产医院（南/产科 | 仅摘要（非全文批判） | 582/538/520 | 中 | 有条件可引用 |
-| 128 | `10.19746_j.cnki.issn1009-2137.2026.04.017` | [Clinical Characteristics and Survival Analysis  | 南京医科大学附属江宁医院（南/血液内科 | 仅摘要（非全文批判） | 626/659/700 | 低 | 不建议引用 |
-| 129 | `10.21037_jgo-2026-0689` | Development and preliminary validation of plasma | 生物医学工程与信息学院/生物医学工程系 | 仅摘要（非全文批判） | 528/623/542 | 低 | 有条件可引用 |
-| 130 | `10.21037_jtd-2025-2005` | Application of a predictive model for postoperat | 康复医学院/ | 仅摘要（非全文批判） | 607/632/611 | 低 | 可引用 |
-| 131 | `10.21037_jtd-2026-3168` | Comparison of invasive mechanical ventilation an | 南京医科大学附属南京医院（南/心血管内科 | 仅摘要（非全文批判） | 817/777/791 | 中 | 有条件可引用 |
-| 132 | `10.21037_tcr-2026-1-0320` | Adaptive radiotherapy based on nodal response to | 南京医科大学附属肿瘤医院（江/CT、MRI室 | 仅摘要（非全文批判） | 318/388/375 | 中 | 有条件可引用 |
-| 133 | `10.21037_tcr-2026-2403` | &lt;i&gt;SLC12A4&lt;/i&gt; promoter methylation  | 生物医学工程与信息学院/生物医学工程系 | 仅摘要（非全文批判） | 619/563/575 | 低 | 有条件可引用 |
-| 134 | `10.2147_dddt.s651414` | Adjunctive Oliceridine During Propofol or Ciprof | 公共卫生学院/流行病学系 | 全文 | 883/848/787 | 高 | 未写明 |
-| 135 | `10.2147_dddt.s664435` | Beyond Arousal: Rethinking Recovery Endpoints in | 南京医科大学附属无锡人民医院/麻醉学 | 全文 | 975/937/959 | 中 | 未写明 |
-| 136 | `10.2147_dmso.s557710` | Diagnostic Performance of Six Insulin Resistance | 南京医科大学附属淮安第一医院/老年医学科 | 全文 | 993/810/752 | 中 | 需修正后引用 |
-| 137 | `10.2147_dmso.s592044` | Polyethylene Glycol Loxenatide Selectively Reduc | 南京医科大学附属南京医院（南/内分泌代谢科 | 全文 | 906/749/839 | 中 | 需修正后引用 |
-| 138 | `10.2147_idr.s629250` | Refractory Bacterial Meningitis Associated with  | 南京医科大学附属儿童医院（南/神经内科 | 全文 | 761/816/627 | 中 | 有条件可引用 |
-| 139 | `10.2147_ijn.s636952` | Nanovaccination Against &lt;i&gt;Pseudomonas aer | 南京医科大学附属江宁医院（南/呼吸与危重症医学 | 全文 | 747/902/921 | 中 | 有条件可引用 |
-| 140 | `10.2147_ijwh.s582360` | Global and Regional Impact of Pelvic Inflammator | 南京医科大学附属妇产医院（南/妇科 | 全文 | 792/868/822 | 低 | 未写明 |
-| 141 | `10.2147_ijwh.s598761` | Diffuse Uterine Leiomyomatosis: A Retrospective  | 南京医科大学附属妇产医院（南/妇科 | 全文 | 823/955/919 | 低 | 未写明 |
-| 142 | `10.2147_ijwh.s640637` | Choriocarcinoma at an Abdominal Wall Cesarean Sc | 南京医科大学附属妇产医院（南/妇科 | 全文 | 755/730/665 | 低 | 有条件可引用 |
-| 143 | `10.2147_jmdh.s639261` | Emergency Non-Contrast CT-Based Risk Imaging Sco | 南京医科大学附属无锡人民医院/急诊医学科 | 全文 | 819/905/989 | 低 | 不建议引用 |
-| 144 | `10.2196_92184` | Effects of Digital Health Interventions on Breas | 护理学院/临床护理学系 | 仅摘要（非全文批判） | 506/649/507 | 中 | 有条件可引用 |
-| 145 | `10.2214_ajr.26.34512` | Paving the Way for Clinical Application of Inter | 南京医科大学附属肿瘤医院（江/CT、MRI室 | 仅摘要（非全文批判） | 649/629/630 | 低 | 可引用 |
-| 146 | `10.31083_j.jin2307137` | Differently Distributed Iron Deposition in Mild  | 南京医科大学附属江宁医院（南/神经内科 | 仅摘要（非全文批判） | 649/641/631 | 低 | 有条件可引用 |
-| 147 | `10.31083_jin47653` | Cerebellar iTBS Modulates Cortical Network Prope | 康复医学院/ | 仅摘要（非全文批判） | 577/553/551 | 低 | 有条件可引用 |
-| 148 | `10.31083_rcm54498` | Obesity-Related Atrial Fibrillation: Insights In | 南京医科大学附属无锡人民医院/内科学（心血管病 | 全文 | 740/773/757 | 中 | 可引用 |
-| 149 | `10.3389_fchem.2026.1761329` | Anthraquinone-based turn-on fluorescence probe f | 康达学院/药学部 | 仅摘要（非全文批判） | 479/541/462 | 低 | 有条件可引用 |
-| 150 | `10.3389_fcvm.2026.1931483` | Mechanistic insights into the learning curve of  | 南京医科大学附属无锡人民医院/内科学（心血管病 | 全文 | 893/787/851 | 中 | 需修正后引用 |
-| 151 | `10.3389_fendo.2026.1809146` | Dapagliflozin associates with heart rate variabi | 南京医科大学附属南京医院（南/内分泌代谢科 | 全文 | 997/992/991 | 低 | 有条件可引用 |
-| 152 | `10.3389_fendo.2026.1810786` | Efficacy of 12-week treatment with polyethylene  | 南京医科大学附属南京医院（南/内分泌代谢科 | 仅摘要（非全文批判） | 718/709/724 | 低 | 不建议引用 |
-| 153 | `10.3389_fendo.2026.1818156` | Regulatory networks of post-translational modifi | 南京医科大学附属无锡人民医院/内科学（内分泌病 | 全文 | 973/987/947 | 低 | 不建议引用 |
-| 154 | `10.3389_fendo.2026.1888206` | Muscle mass and function in patients with type 2 | 南京医科大学附属南京医院（南/内分泌代谢科 | 仅摘要（非全文批判） | 624/710/727 | 中 | 可引用 |
-| 155 | `10.3389_fendo.2026.1968894` | Benchmarking metabolic surrogate indices against | 南京医科大学附属无锡人民医院/疼痛科 | 全文 | 997/999/991 | 中 | 未写明 |
-| 156 | `10.3389_fimmu.2026.1642365` | Association and incremental predictive value of  | 南京医科大学附属淮安第一医院/肿瘤内科 | 全文 | 950/852/912 | 中 | 需修正后引用 |
-| 157 | `10.3389_fimmu.2026.1962099` | Eosinophils in autoimmune diseases: context-depe | 南京医科大学附属儿童医院（南/风湿免疫科 | 全文 | 907/917/850 | 中 | 需修正后引用 |
-| 158 | `10.3389_fimmu.2026.1966923` | Context-dependent trained immunity in respirator | 南京医科大学附属江宁医院（南/呼吸与危重症医学 | 全文 | 838/947/919 | 中 | 可引用 |
-| 159 | `10.3389_fimmu.2026.1989697` | BTNL9 suppresses lung adenocarcinoma progression | 基础医学院/免疫学系 | 全文 | 972/957/915 | 中 | 需修正后引用 |
-| 160 | `10.3389_fmed.2026.1836556` | Correlation between disability acceptance, copin | 南京医科大学附属淮安第一医院/神经内科 | 全文 | 824/994/717 | 低 | 不建议引用 |
-| 161 | `10.3389_fmed.2026.1887689` | Association between blood urea nitrogen-to-creat | 南京医科大学第二附属医院/麻醉科 | 全文 | 985/999/949 | 中 | 需修正后引用 |
-| 162 | `10.3389_fmed.2026.1899355` | Intravascular ultrasound analysis of spontaneous | 南京医科大学附属南京医院（南/心血管内科 | 全文 | 748/747/652 | 中 | 可引用 |
-| 163 | `10.3389_fmed.2026.1950396` | Comparison of piezosurgery vs. conventional bone | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 650/650/649 | 中 | 未写明 |
-| 164 | `10.3389_fmicb.2026.1912909` | Biological characterization of a clinical human  | 药学院/心脑血管重大疾病 | 全文 | 742/813/773 | 中 | 有条件可引用 |
-| 165 | `10.3389_fmicb.2026.2027955` | Effects of different prebiotics in patients with | 南京医科大学附属南京医院（南/急诊医学科 | 全文 | 945/996/987 | 低 | 不建议引用 |
-| 166 | `10.3389_fnagi.2025.1609793` | Multimodal DTI-ALPS and hippocampal microstructu | 医学影像学院/ | 仅摘要（非全文批判） | 685/567/630 | 中 | 未写明 |
-| 167 | `10.3389_fneur.2026.1790844` | Analysis of risk factors for relapse in pediatri | 南京医科大学附属儿童医院（南/神经内科 | 全文 | 829/760/748 | 中 | 有条件可引用 |
-| 168 | `10.3389_fneur.2026.1794260` | Acupuncture for post-stroke recovery: a retrospe | 南京医科大学附属无锡人民医院/针灸科 | 全文 | 867/907/897 | 低 | 不建议引用 |
-| 169 | `10.3389_fnins.2026.1962306` | Continuous performance tests in the assessment o | 南京医科大学附属儿童医院（南/康复医学科 | 全文 | 981/962/985 | 高 | 可引用 |
-| 170 | `10.3389_fnins.2026.1995076` | AI and multiomics in stem cell-based repair afte | 南京医科大学附属无锡人民医院/神经外科 | 全文 | 971/992/996 | 中 | 未写明 |
-| 171 | `10.3389_fnut.2026.1831436` | Editorial: Eating behavior and chronic diseases: | 南京医科大学附属妇产医院（南/产科 | 仅摘要（非全文批判） | 541/587/631 | 低 | 可引用 |
-| 172 | `10.3389_fnut.2026.1977295` | Association between plasma homocysteine levels a | 南京医科大学附属淮安第一医院/神经内科 | 全文 | 809/927/902 | 中 | 可引用 |
-| 173 | `10.3389_fnut.2026.2031910` | Factors influencing anti-inflammatory diet decis | 护理学院/临床护理学系 | 仅摘要（非全文批判） | 649/571/492 | 中 | 可引用 |
-| 174 | `10.3389_fonc.2020.01715` | Generation of Virtual Non-Contrast CT From Intra | 马克思主义学院/习近平新时代中国 | 仅摘要（非全文批判） | 608/603/619 | 中 | 未写明 |
-| 175 | `10.3389_fonc.2026.1795888` | MYO1B in human disease: an actin-based motor lin | 南京医科大学第二附属医院/普外科 | 全文 | 771/747/595 | 中 | 有条件可引用 |
-| 176 | `10.3389_fonc.2026.1863412` | Case Report: Early introduction of anti-GD2 immu | 南京医科大学附属儿童医院（南/血液科 | 全文 | 973/924/819 | 中 | 需修正后引用 |
-| 177 | `10.3389_fonc.2026.1991646` | Development and validation of PSMA PET and multi | 南京医科大学附属淮安第一医院/肿瘤放疗科 | 全文 | 978/975/997 | 中 | 需修正后引用 |
-| 178 | `10.3389_fped.2026.1795318` | Clinical characteristics and molecular genetic a | 南京医科大学附属儿童医院（南/神经内科 | 全文 | 661/638/606 | 中 | 有条件可引用 |
-| 179 | `10.3389_fped.2026.1853435` | Clinical phenotypes and genetic analysis of 30 c | 南京医科大学附属儿童医院（南/肾脏科 | 全文 | 753/721/813 | 中 | 需修正后引用 |
-| 180 | `10.3389_fped.2026.1874872` | A case report of Wilson's disease with rare fron | 南京医科大学附属儿童医院（南/神经内科 | 仅摘要（非全文批判） | 734/855/888 | 中 | 未写明 |
-| 181 | `10.3389_fphar.2026.1942911` | Mitochondrial dysfunction in aortic aneurysm and | 药学院/心脑血管重大疾病 | 全文 | 761/677/717 | 中 | 有条件可引用 |
-| 182 | `10.3389_fphar.2026.1972278` | Engineered &lt;i&gt;Mycobacterium smegmatis&lt;/ | 南京医科大学附属淮安第一医院/肿瘤内科 | 全文 | 855/707/706 | 中 | 需修正后引用 |
-| 183 | `10.3389_fpsyg.2020.569134` | A Pilot Study for Forgiveness Intervention in Ad | 马克思主义学院/应用心理学课程组 | 仅摘要（非全文批判） | 555/513/489 | 低 | 不建议引用 |
-| 184 | `10.3389_fpsyg.2021.732863` | The Older, the More Forgiving? Characteristics o | 马克思主义学院/应用心理学课程组 | 仅摘要（非全文批判） | 595/650/397 | 低 | 有条件可引用 |
-| 185 | `10.3389_fpsyg.2025.1459306` | Exploring the predictive role of personal identi | 马克思主义学院/应用心理学课程组 | 仅摘要（非全文批判） | 650/647/627 | 中 | 有条件可引用 |
-| 186 | `10.3389_fpsyg.2026.1796873` | Facilitators to and experience of psychological  | 护理学院/临床护理学系 | 全文 | 789/835/708 | 中 | 可引用 |
-| 187 | `10.3389_fpsyg.2026.1804412` | The relationship between parent-child relationsh | 医政学院/ | 全文 | 997/920/739 | 低 | 不建议引用 |
-| 188 | `10.3389_fpubh.2026.1830537` | Social alienation among older adults with cognit | 南京医科大学附属淮安第一医院/内分泌科 | 全文 | 994/999/992 | 中 | 需修正后引用 |
-| 189 | `10.3389_fpubh.2026.1880890` | The relationship between sleep and fatigue withi | 南京医科大学附属妇产医院（南/产科 | 全文 | 566/592/535 | 中 | 有条件可引用 |
-| 190 | `10.3389_fpubh.2026.1913689` | Study on the formation mechanism of the digital  | 公共卫生学院/ | 全文 | 892/980/841 | 低 | 不建议引用 |
-| 191 | `10.3389_fpubh.2026.1954409` | Characteristics of adverse events of inactivated | 公共卫生学院/流行病学系 | 全文 | 852/1000/840 | 中 | 不建议引用 |
-| 192 | `10.3389_fsurg.2026.1934784` | Multicenter development and external validation  | 南京医科大学附属无锡人民医院/普外科（胃肠） | 全文 | 808/997/934 | 中 | 需修正后引用 |
-| 193 | `10.3389_fsurg.2026.1956625` | Suzuki frame for chronic distal interphalangeal  | 南京医科大学附属南京医院（南/口腔科 | 全文 | 996/993/1000 | 中 | 有条件可引用 |
-| 194 | `10.3390_ijms262110347` | Xanthohumol Triggers Pyroptotic in Prostate Canc | 第二临床医学院/医疗-泌尿疾病中 | 仅摘要（非全文批判） | 458/454/437 | 中 | 可引用 |
-| 195 | `10.3390_jcdd13090472` | Cell-Surface Signatures and Targets of Modulated | 医政学院/ | 仅摘要（非全文批判） | 681/679/656 | 中 | 未写明 |
-| 196 | `10.3390_jcm15020575` | Evaluation of the Efficacy of an Artificial Inte | 马克思主义学院/应用心理学课程组 | 仅摘要（非全文批判） | 649/547/511 | 低 | 有条件可引用 |
-| 197 | `10.3390_nu18234105` | Integrating Prospect Theory into a Dual-Process  | 马克思主义学院/应用心理学课程组 | 全文 | 999/992/999 | 中 | 可引用 |
-| 198 | `10.3390_pharmaceutics18070816` | NIR-Responsive Gold-Decorated Phase-Change Nanod | 生物医学工程与信息学院/生物医学工程系 | 全文 | 758/741/721 | 中 | 未写明 |
-| 199 | `10.3390_vaccines14040311` | Development and Immunogenicity Evaluation of an  | 基础医学院/免疫学系 | 全文 | 848/800/739 | 中 | 未写明 |
-| 200 | `10.3760_cma.j.cn112144-20260402-00210` | [Combined strategy for surgery-first approach an | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 632/645/642 | 低 | 可引用 |
-| 201 | `10.3760_cma.j.cn112144-20260807-00429` | [A randomized controlled study on the effectiven | 南京医科大学附属口腔医院（江/口腔正畸科 | 仅摘要（非全文批判） | 635/649/510 | 中 | 可引用 |
-| 202 | `10.3760_cma.j.cn112144-20260810-00438` | [Factors associated with combined orthodontic-or | 南京医科大学附属口腔医院（江/口腔正畸科 | 仅摘要（非全文批判） | 707/704/652 | 中 | 未写明 |
-| 203 | `10.3791_69583` | Bloodletting Acupuncture at Sifeng Points (EX-UE | 南京医科大学附属江宁医院（南/呼吸与危重症医学 | 仅摘要（非全文批判） | 608/539/464 | 低 | 有条件可引用 |
-| 204 | `10.3791_70405` | Current Incidence and Risk Factors for Polymyxin | 南京医科大学附属南京医院（南/内分泌代谢科 | 仅摘要（非全文批判） | 650/649/606 | 低 | 不建议引用 |
-| 205 | `10.3791_71288` | Effectiveness of Topical Huzhang Sanhuang with S | 护理学院/临床护理学系 | 仅摘要（非全文批判） | 559/579/525 | 中 | 有条件可引用 |
-| 206 | `10.3803_enm.2025.2479` | Distinct Pituitary-Adrenal Responses to Hypoglyc | 南京医科大学附属无锡人民医院/内科学（内分泌病 | 全文 | 760/732/739 | 中 | 有条件可引用 |
-| 207 | `10.3892_etm.2025.13052` | Association of thrombocytopenia with deep vein t | 南京医科大学附属江宁医院（南/呼吸与危重症医学 | 仅摘要（非全文批判） | 650/649/627 | 低 | 有条件可引用 |
-| 208 | `10.3892_ol.2026.15696` | Comprehensive bioinformatics analysis of NCAPH e | 南京医科大学附属淮安第一医院/肿瘤内科 | 仅摘要（非全文批判） | 525/547/472 | 低 | 需修正后引用 |
-| 209 | `10.3961_jpmph.26.200` | Global, Regional, and National Burden of Heart F | 南京医科大学附属妇产医院（南/产科 | 仅摘要（非全文批判） | 584/601/525 | 低 | 不建议引用 |
-| 210 | `10.3967_bes2026.078` | Associations of Maternal Phthalate Exposure in t | 公共卫生学院/流行病学系 | 仅摘要（非全文批判） | 689/681/577 | 中 | 未写明 |
-| 211 | `10.3967_bes2026.117` | Associations of Genetic Risk, Clinical Blood Bio | 公共卫生学院/ | 仅摘要（非全文批判） | 580/583/482 | 中 | 未写明 |
-| 212 | `10.4014_jmb.2605.05019` | Targeting Outer Membrane Vesicles of &lt;i&gt;Ps | 南京医科大学附属江宁医院（南/呼吸与危重症医学 | 全文 | 787/799/716 | 中 | 未写明 |
-| 213 | `10.4103_aja202635` | Onvansertib-mediated PLK1 inhibition impairs spe | 生殖医学与子代健康全国重点实/研究骨干 | 仅摘要（非全文批判） | 562/473/471 | 中 | 未写明 |
-| 214 | `10.4149_neo_2026_251111n476` | IL-17 promotes H1299 cell proliferation via LINC | 基础医学院/免疫学系 | 仅摘要（非全文批判） | 596/564/471 | 低 | 未写明 |
-| 215 | `10.4274_dir.2025.253640` | Texture analysis enhances diagnostic accuracy of | 医学影像学院/ | 仅摘要（非全文批判） | 624/544/502 | 中 | 有条件可引用 |
-| 216 | `10.7150_ijbs.135329` | Dysregulation of the Upb1-3-ureidopropionate Pat | 南京医科大学附属儿童医院（南/肾脏科 | 仅摘要（非全文批判） | 660/715/491 | 中 | 未写明 |
-| 217 | `10.7189_jogh.16.04120` | Association between hearing aid use and cognitiv | 医政学院/ | 仅摘要（非全文批判） | 698/690/630 | 中 | 未写明 |
-| 218 | `10.7189_jogh.16.04302` | PANoptosis gene signatures identify candidate bi | 南京医科大学附属淮安第一医院/呼吸与危重医学科 | 全文 | 857/911/933 | 低 | 不建议引用 |
-| 219 | `10.7555_jbr.39.20250533` | Bisphenol A impairs contractile function and vas | 生殖医学与子代健康全国重点实/研究骨干 | 仅摘要（非全文批判） | 603/630/629 | 中 | 未写明 |
-| 220 | `10.7555_jbr.40.20260002` | Paeoniflorin elevates the expression of SOCS3 in | 基础医学院/药理学系 | 仅摘要（非全文批判） | 585/572/531 | 中 | 需取得全文后再评 |
+| 1 | `10.1002_advs.76381` | Mapping Steroidogenic Perturbations Under Endocr | 公共卫生学院/ | 仅摘要（非全文批判） | 649/634/627 | 中 | 未写明 |
+| 2 | `10.1002_advs.76949` | AARS1-Mediated RUNX3 K193 Lactylation Enhances t | 公共卫生学院/ | 仅摘要（非全文批判） | 649/645/638 | 中 | 未写明 |
+| 3 | `10.1002_advs.77666` | FTSJ3-Mediated 2'-O-Methylation of HSPA5 mRNA St | 南京医科大学附属肿瘤医院（江/内科（肺癌组） | 仅摘要（非全文批判） | 641/639/536 | 中 | 未写明 |
+| 4 | `10.1002_advs.78662` | TFAP2-Dependent Super-Enhancer Activation of PAX | 南京医科大学附属口腔医院（江/口腔正畸科 | 仅摘要（非全文批判） | 644/647/593 | 中 | 未写明 |
+| 5 | `10.1002_advs.79003` | Spermine-Enabled Mg&lt;sup&gt;2&lt;/sup&gt; &lt; | 南京医科大学附属江宁医院（南/呼吸与危重症医学 | 仅摘要（非全文批判） | 390/440/404 | 中 | 有条件可引用 |
+| 6 | `10.1002_anie.5890029` | Anion-π Interaction-Regulated Ion Generation and | 生物医学工程与信息学院/生物医学工程系 | 仅摘要（非全文批判） | 651/596/495 | 中 | 有条件可引用 |
+| 7 | `10.1002_brb3.70290` | Exploring the Interplay Between Self-Identity, A | 马克思主义学院/应用心理学课程组 | 仅摘要（非全文批判） | 682/578/654 | 低 | 有条件可引用 |
+| 8 | `10.1002_brb3.71613` | Atherogenic Index of Plasma for the Prediction o | 南京医科大学附属无锡人民医院/麻醉学 | 仅摘要（非全文批判） | 670/674/610 | 中 | 未写明 |
+| 9 | `10.1002_cam4.72315` | Mitochondrial Genomic Alterations in Pediatric A | 南京医科大学附属肿瘤医院（江/CT、MRI室 | 仅摘要（非全文批判） | 637/644/555 | 中 | 有条件可引用 |
+| 10 | `10.1002_cam4.72463` | Discordant Primary Tumor and Nodal Response Afte | 南京医科大学附属肿瘤医院（江/胸外科 | 仅摘要（非全文批判） | 610/673/604 | 中 | 不建议引用 |
+| 11 | `10.1002_ccr3.73738` | Severe Intraoperative Airway Leak Revealing Undi | 南京医科大学附属无锡人民医院/麻醉学 | 仅摘要（非全文批判） | 642/646/643 | 中 | 可引用 |
+| 12 | `10.1002_cphc.202500912` | Metal-Organic Framework-Derived ZnCoP Nanopolyhe | 康达学院/药学部 | 仅摘要（非全文批判） | 529/568/589 | 低 | 未写明 |
+| 13 | `10.1002_ctm2.70898` | Serpina3n deficiency exacerbates sepsis-induced  | 南京医科大学附属南京医院（南/心血管内科 | 仅摘要（非全文批判） | 650/573/554 | 中 | 需取得全文后再评 |
+| 14 | `10.1002_glia.70203` | VPS35 Regulates Microglial Lipid Droplet Accumul | 基础医学院/药理学系 | 仅摘要（非全文批判） | 542/484/468 | 中 | 有条件可引用 |
+| 15 | `10.1002_jssc.70596` | A Rapid Liquid Chromatography-Tandem Mass Spectr | 药学院/临床药学系 | 仅摘要（非全文批判） | 636/645/648 | 中 | 有条件可引用 |
+| 16 | `10.1002_mgg3.70221` | COQ2-Associated Primary Coenzyme Q10 Deficiency  | 南京医科大学附属儿童医院（南/肾脏科 | 仅摘要（非全文批判） | 649/649/647 | 中 | 未写明 |
+| 17 | `10.1002_mgg3.70277` | Rare Biallelic CTU2 Variants in an Individual Wi | 南京医科大学附属儿童医院（南/肾脏科 | 仅摘要（非全文批判） | 643/646/520 | 中 | 可引用 |
+| 18 | `10.1002_mgg3.70293` | Phenotypic and Genotypic Landscape of Sitosterol | 南京医科大学附属儿童医院（南/肾脏科 | 仅摘要（非全文批判） | 650/650/647 | 中 | 有条件可引用 |
+| 19 | `10.1002_mgg3.70306` | Monoallelic SH2B1 Variants in Neurodevelopmental | 南京医科大学附属儿童医院（南/肾脏科 | 仅摘要（非全文批判） | 560/527/499 | 中 | 需取得全文后再评 |
+| 20 | `10.1002_nau.70559` | Sulforaphane Activates Nrf2 to Attenuate Diabeti | 南京医科大学第二附属医院/泌尿疾病中心 | 仅摘要（非全文批判） | 574/594/522 | 低 | 有条件可引用 |
+| 21 | `10.1002_oby.70153` | Effect of Calorie Restricted Diet Versus Liraglu | 南京医科大学附属无锡人民医院/内科学（内分泌病 | 仅摘要（非全文批判） | 592/637/500 | 低 | 有条件可引用 |
+| 22 | `10.1002_ueg2.70235` | Cap Polyposis Mimicking Rectal Neoplasia in an A | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 594/590/637 | 低 | 需取得全文后再评 |
+| 23 | `10.1007_s00018-026-06328-5` | The degradation of maternal RNA-binding protein  | 生殖医学与子代健康全国重点实/研究骨干 | 仅摘要（非全文批判） | 626/528/552 | 中 | 有条件可引用 |
+| 24 | `10.1007_s00216-026-06760-3` | Green electrochemical determination of capsaicin | 康达学院/药学部 | 仅摘要（非全文批判） | 620/579/544 | 中 | 有条件可引用 |
+| 25 | `10.1007_s00408-026-00904-z` | Salvinorin A Alleviates Bleomycin-Induced Pulmon | 南京医科大学附属无锡人民医院/麻醉学 | 仅摘要（非全文批判） | 493/465/495 | 低 | 不建议引用 |
+| 26 | `10.1007_s00784-026-07188-w` | The spatial mandibular triangle framework for qu | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 636/641/603 | 中 | 可引用 |
+| 27 | `10.1007_s10278-026-02286-3` | Locate Then Classify: A Heterogeneous Dual-Teach | 南京医科大学附属肿瘤医院（江/CT、MRI室 | 仅摘要（非全文批判） | 581/623/620 | 中 | 需取得全文后再评 |
+| 28 | `10.1007_s10620-026-10006-8` | Benign Lymphoid Follicular Polyp of the Rectum S | 南京医科大学附属无锡人民医院/内科学（消化病学 | 仅摘要（非全文批判） | 603/639/527 | 低 | 可引用 |
+| 29 | `10.1007_s11064-026-04794-8` | Body weight-supported treadmill training enhance | 康复医学院/ | 仅摘要（非全文批判） | 671/538/532 | 中 | 可引用 |
+| 30 | `10.1007_s11096-025-02064-1` | Multilevel determinants of medication adherence  | 马克思主义学院/应用心理学课程组 | 仅摘要（非全文批判） | 640/616/519 | 中 | 有条件可引用 |
+| 31 | `10.1007_s11096-026-02239-4` | Community pharmacists' views of hospital-communi | 药学院/临床药学系 | 全文 | 897/930/742 | 中 | 不建议引用 |
+| 32 | `10.1007_s12264-025-01534-w` | Oligodendrocyte Egr2 Mediates the Beneficial Eff | 基础医学院/药理学系 | 全文 | 759/863/610 | 中 | 未写明 |
+| 33 | `10.1007_s12265-025-10723-x` | Single-cell Transcriptomic Profiling Reveals Dia | 生物医学工程与信息学院/生物医学工程系 | 全文 | 869/949/865 | 低 | 有条件可引用 |
+| 34 | `10.1007_s12672-026-04831-6` | Identification of a biologically coherent three  | 南京医科大学附属淮安第一医院/肿瘤内科 | 仅摘要（非全文批判） | 614/561/500 | 低 | 有条件可引用 |
+| 35 | `10.1007_s43032-021-00700-5` | Aberrant H19 Expression Disrupts Ovarian Cyp17 a | 南京医科大学附属妇产医院（南/产科 | 仅摘要（非全文批判） | 617/566/586 | 中 | 需修正后引用 |
+| 36 | `10.1016_j.ajg.2026.11.002` | NR1I2 rs3732356 polymorphism and anti-tuberculos | 公共卫生学院/ | 仅摘要（非全文批判） | 626/591/618 | 低 | 有条件可引用 |
+| 37 | `10.1016_j.ajog.2023.03.005` | Whole genome sequencing vs chromosomal microarra | 南京医科大学附属妇产医院（南/计划生育科 | 仅摘要（非全文批判） | 666/699/685 | 中 | 需全文核实后引用 |
+| 38 | `10.1016_j.apsb.2026.05.031` | Exendin-4 alleviates anxiety-like behaviors in c | 基础医学院/药理学系 | 仅摘要（非全文批判） | 612/601/593 | 中 | 可引用 |
+| 39 | `10.1016_j.brainres.2026.150220` | Brain network differences between priming and no | 康复医学院/ | 仅摘要（非全文批判） | 625/540/524 | 中 | 有条件可引用 |
+| 40 | `10.1016_j.canlet.2026.218446` | Genome-wide CRISPR/Cas9 screen identified MCL1 a | 南京医科大学附属淮安第一医院/肿瘤内科 | 仅摘要（非全文批判） | 629/649/605 | 中 | 未写明 |
+| 41 | `10.1016_j.ccell.2026.07.016` | Intratumoral Bacillus cereus orchestrates stem-l | 基础医学院/免疫学系 | 仅摘要（非全文批判） | 560/609/570 | 中 | 未写明 |
+| 42 | `10.1016_j.cellsig.2026.112722` | Targeting lipoprotein lipase-positive macrophage | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 608/642/541 | 低 | 未写明 |
+| 43 | `10.1016_j.celrep.2026.118329` | A periodontal Piezo1-dependent brain-bone intero | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 556/599/586 | 中 | 需取得全文后再评 |
+| 44 | `10.1016_j.celrep.2026.118395` | CRYAB drives ER-mitochondria crosstalk to escape | 南京医科大学附属肿瘤医院（江/胸外科 | 仅摘要（非全文批判） | 522/464/472 | 中 | 未写明 |
+| 45 | `10.1016_j.ejon.2026.103308` | Trajectory of acute postoperative pain and influ | 护理学院/临床护理学系 | 仅摘要（非全文批判） | 549/554/561 | 中 | 未写明 |
+| 46 | `10.1016_j.ejpn.2026.12.001` | Clinical features, prognostic factors and geneti | 南京医科大学附属儿童医院（南/神经内科 | 仅摘要（非全文批判） | 540/656/558 | 低 | 不建议引用 |
+| 47 | `10.1016_j.ejrad.2026.113207` | Feasibility of left atrial and left ventricular  | 南京医科大学附属南京医院（南/心血管内科 | 仅摘要（非全文批判） | 531/539/471 | 中 | 可引用 |
+| 48 | `10.1016_j.envint.2026.110250` | Relationship between pesticide exposure, gut mic | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 649/644/609 | 中 | 不建议引用 |
+| 49 | `10.1016_j.envint.2026.110482` | Bisphenol mixture impairs offspring social memor | 公共卫生学院/ | 仅摘要（非全文批判） | 591/648/498 | 中 | 有条件可引用 |
+| 50 | `10.1016_j.envpol.2024.124764` | YAP O-GlcNAcylation contributes to corneal epith | 南京医科大学附属无锡人民医院/病理科学 | 仅摘要（非全文批判） | 624/594/595 | 中 | 需修正后引用 |
+| 51 | `10.1016_j.envres.2023.115695` | Environment pollutants exposure affects the endo | 公共卫生学院/流行病学 | 仅摘要（非全文批判） | 631/616/594 | 低 | 需取得全文后再评 |
+| 52 | `10.1016_j.eprac.2026.08.015` | Effect of vitamin D combined with probiotic-assi | 南京医科大学附属妇产医院（南/产科 | 仅摘要（非全文批判） | 649/649/637 | 低 | 有条件可引用 |
+| 53 | `10.1016_j.heares.2026.109614` | Neural processing of speech in noise recognition | 南京医科大学附属妇产医院（南/妇科 | 仅摘要（非全文批判） | 600/541/464 | 低 | 未写明 |
+| 54 | `10.1016_j.ibneur.2026.03.013` | Prediction of early neurological deterioration u | 南京医科大学附属江宁医院（南/神经内科 | 仅摘要（非全文批判） | 643/629/555 | 低 | 不建议引用 |
+| 55 | `10.1016_j.ibneur.2026.09.001` | Lower lipoprotein(a) levels in patients with acu | 南京医科大学附属南京医院（南/神经内科 | 仅摘要（非全文批判） | 566/646/563 | 中 | 有条件可引用 |
+| 56 | `10.1016_j.ijbiomac.2026.153810` | Retraction notice to "Cancer-associated fibrobla | 南京医科大学附属肿瘤医院（江/CT、MRI室 | 仅摘要（非全文批判） | 630/576/541 | 低 | 有条件可引用 |
+| 57 | `10.1016_j.imbio.2020.151936` | Immunomodulatory significance of natural peptide | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 575/555/576 | 低 | 需取得全文后再评 |
+| 58 | `10.1016_j.isci.2026.118369` | CCL2 contributes to impaired hippocampal dendrit | 南京医科大学附属儿童医院（南/心胸外科 | 仅摘要（非全文批判） | 578/647/615 | 中 | 未写明 |
+| 59 | `10.1016_j.isci.2026.118444` | Psoriasis and psoriasiform inflammation exacerba | 基础医学院/免疫学系 | 仅摘要（非全文批判） | 673/680/607 | 中 | 未写明 |
+| 60 | `10.1016_j.jconrel.2025.114427` | Integrin/CD44-targeted liposomes remodel the pul | 南京医科大学附属江宁医院（南/呼吸与危重症医学 | 仅摘要（非全文批判） | 641/642/647 | 中 | 未写明 |
+| 61 | `10.1016_j.jprot.2025.105383` | A combined proteomic and metabolomic analysis of | 南京医科大学附属江宁医院（南/妇产科 | 仅摘要（非全文批判） | 647/554/620 | 中 | 需修正后引用 |
+| 62 | `10.1016_j.medcli.2024.10.006` | Fecal occult blood is associated with an increas | 南京医科大学附属江宁医院（南/神经内科 | 仅摘要（非全文批判） | 571/642/528 | 低 | 未写明 |
+| 63 | `10.1016_j.nepr.2026.104970` | Psychometric properties of clinical nurse precep | 护理学院/临床护理学系 | 仅摘要（非全文批判） | 640/682/635 | 中 | 有条件可引用 |
+| 64 | `10.1016_j.neuropharm.2026.111193` | AA-2βG attenuates nigrostriatal degeneration and | 基础医学院/药理学系 | 仅摘要（非全文批判） | 327/441/396 | 中 | 有条件可引用 |
+| 65 | `10.1016_j.neuroscience.2025.12.056` | Optimizing plasticity: the impact of time interv | 康复医学院/ | 仅摘要（非全文批判） | 685/612/674 | 中 | 有条件可引用 |
+| 66 | `10.1016_j.phymed.2026.158492` | Bushen Huoxue Decoction alleviates osteoporosis  | 南京医科大学附属妇产医院（南/产科 | 仅摘要（非全文批判） | 469/497/506 | 中 | 需取得全文后再评 |
+| 67 | `10.1016_j.phymed.2026.158710` | FA receptor-targeted pH-sensitive polymeric mice | 康达学院/药学部 | 仅摘要（非全文批判） | 636/680/663 | 中 | 有条件可引用 |
+| 68 | `10.1016_j.phymed.2026.158902` | Timosaponin AⅢ alleviates rheumatoid arthritis b | 护理学院/基础与社区护理学 | 仅摘要（非全文批判） | 643/642/645 | 中 | 未写明 |
+| 69 | `10.1016_j.prdoa.2026.100503` | Longitudinal characterization of biomechanical a | 基础医学院/药理学系 | 仅摘要（非全文批判） | 591/642/608 | 中 | 有条件可引用 |
+| 70 | `10.1016_j.psychres.2026.117632` | Washed microbiota transplantation improves multi | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 495/456/466 | 低 | 未写明 |
+| 71 | `10.1016_j.redox.2026.104358` | A glucose metabolism-targeted nanoplatform ampli | 生物医学工程与信息学院/生物医学工程系 | 仅摘要（非全文批判） | 543/599/531 | 中 | 需取得全文后再评 |
+| 72 | `10.1016_j.redox.2026.104377` | Macrophage SELENOP controls neutrophil homeostas | 南京医科大学附属无锡人民医院/内科学（消化病学 | 仅摘要（非全文批判） | 579/643/571 | 中 | 不建议引用 |
+| 73 | `10.1016_j.redox.2026.104490` | Dual-layer regulation of macrophage grancalcin l | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 404/358/387 | 中 | 有条件可引用 |
+| 74 | `10.1016_j.xcrm.2026.103226` | Longitudinal analysis reveals microbiome-associa | 南京医科大学附属江宁医院（南/心血管内科 | 仅摘要（非全文批判） | 535/468/545 | 中 | 未写明 |
+| 75 | `10.1021_acs.analchem.6c02156` | RAMAD: From LLM-Assisted Experimental Design to  | 药学院/心脑血管重大疾病 | 仅摘要（非全文批判） | 649/631/643 | 低 | 未写明 |
+| 76 | `10.1021_acs.jcim.5c03239` | MechMemDyn: Coupling Frustration Analysis with M | 药学院/心脑血管重大疾病 | 仅摘要（非全文批判） | 644/649/629 | 中 | 未写明 |
+| 77 | `10.1021_acs.jpcb.6c06854` | A Molecular Switch Governing Piezo1 Gating beyon | 药学院/心脑血管重大疾病 | 仅摘要（非全文批判） | 640/620/599 | 中 | 未写明 |
+| 78 | `10.1021_acsami.6c02880` | Genetically Engineered Membrane-Mimetic Liposome | 南京医科大学第二附属医院/普外科 | 仅摘要（非全文批判） | 590/591/650 | 中 | 未写明 |
+| 79 | `10.1021_acsnano.5c15064` | Oral Bacterial Predator with "Catch-and-Kill" Fu | 南京医科大学附属江宁医院（南/神经内科 | 仅摘要（非全文批判） | 681/697/692 | 中 | 未写明 |
+| 80 | `10.1038_s41380-026-03836-5` | A prefrontal cortex-piriform cortex circuit medi | 南京医科大学附属淮安第一医院/神经内科 | 仅摘要（非全文批判） | 613/623/628 | 中 | 未写明 |
+| 81 | `10.1038_s41387-026-00411-3` | Heterogeneous effect of saxagliptin on glucose f | 南京医科大学附属南京医院（南/内分泌代谢科 | 全文 | 794/758/729 | 中 | 需修正后引用 |
+| 82 | `10.1038_s41418-026-01750-5` | Transcriptional and ubiquitinative suppression o | 南京医科大学附属无锡人民医院/内科学（消化病学 | 仅摘要（非全文批判） | 603/592/563 | 中 | 未写明 |
+| 83 | `10.1038_s41419-026-08886-9` | Metabolomic profiling delineates the role of ade | 生殖医学与子代健康全国重点实/研究骨干 | 全文 | 715/751/705 | 高 | 可引用 |
+| 84 | `10.1038_s41420-026-03502-3` | Retraction Note: Aquaporin 3 facilitates chemore | 公共卫生学院/劳动卫生与环境卫 | 全文 | 700/695/690 | 中 | 可引用 |
+| 85 | `10.1038_s41467-026-68554-6` | Double-dose firmonertinib as first-line treatmen | 南京医科大学附属肿瘤医院（江/CT、MRI室 | 仅摘要（非全文批判） | 483/558/466 | 中 | 有条件可引用 |
+| 86 | `10.1038_s41591-026-04585-2` | Large-scale whole-genome sequencing reveals the  | 公共卫生学院/流行病学系 | 全文 | 844/740/638 | 中 | 未写明 |
+| 87 | `10.1038_s41598-026-48843-2` | Effects of mulberry twig alkaloids and canaglifl | 南京医科大学附属南京医院（南/内分泌代谢科 | 全文 | 708/771/905 | 中 | 需修正后引用 |
+| 88 | `10.1038_s42255-026-01617-6` | Maternal obesity imprints methylation marks in o | 生殖医学与子代健康全国重点实/研究骨干 | 仅摘要（非全文批判） | 673/689/691 | 低 | 未写明 |
+| 89 | `10.1038_srep26378` | LASSO-based NTCP model for radiation-induced tem | 第四临床医学院/附属肿瘤医院 | 仅摘要（非全文批判） | 517/491/434 | 中 | 可引用 |
+| 90 | `10.1039_d5ay02099a` | Raman mapping as a quantitative tool for the vis | 康达学院/药学部 | 仅摘要（非全文批判） | 622/543/584 | 中 | 需取得全文后再评 |
+| 91 | `10.1039_d5lc01178g` | A lymphatic organ-on-a-chip reveals flow-respons | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 559/587/514 | 中 | 未写明 |
+| 92 | `10.1039_d6dt00460a` | Synthesis, crystal structures and urease inhibit | 康达学院/药学部 | 仅摘要（非全文批判） | 687/689/690 | 中 | 未写明 |
+| 93 | `10.1039_d6tb01076h` | Tanshinone IIA nano-liposomes ameliorate cerebra | 南京医科大学附属江宁医院（南/神经内科 | 仅摘要（非全文批判） | 673/677/667 | 中 | 未写明 |
+| 94 | `10.1080_07853890.2026.2757873` | Response to letter regarding distinguishing clin | 南京医科大学附属肿瘤医院（江/麻醉科 | 仅摘要（非全文批判） | 635/609/664 | 低 | 不建议引用 |
+| 95 | `10.1080_0886022x.2026.2736906` | GABA ameliorates diabetic kidney disease-induced | 南京医科大学附属儿童医院（南/肾脏科 | 仅摘要（非全文批判） | 505/465/516 | 中 | 需取得全文后再评 |
+| 96 | `10.1080_13813455.2026.2771428` | Efficacy of ultrasound-indicated cerclage in ove | 南京医科大学附属妇产医院（南/妇科 | 仅摘要（非全文批判） | 635/644/607 | 中 | 需取得全文后再评 |
+| 97 | `10.1080_14647273.2026.2767992` | Metal mixture inflammatory index and risk of inf | 南京医科大学附属妇产医院（南/妇科 | 仅摘要（非全文批判） | 656/665/681 | 中 | 未写明 |
+| 98 | `10.1080_14737159.2026.2769057` | Positive serum &lt;i&gt;Herpes simplex&lt;/i&gt; | 南京医科大学附属淮安第一医院/神经内科 | 仅摘要（非全文批判） | 496/527/495 | 中 | 未写明 |
+| 99 | `10.1080_14767058.2026.2640649` | A novel &lt;i&gt;KDM6A&lt;/i&gt; c.2429dup mutat | 南京医科大学附属妇产医院（南/遗传医学中心 | 仅摘要（非全文批判） | 583/548/565 | 中 | 需修正后引用 |
+| 100 | `10.1088_1741-2552_ae730b` | Development and feasibility of a motor imagery-b | 康复医学院/ | 仅摘要（非全文批判） | 636/642/565 | 中 | 有条件可引用 |
+| 101 | `10.1088_2057-1976_aea7a1` | SSCA-DIPNet: structured sparse and channel-atten | 生物医学工程与信息学院/生物医学工程系 | 仅摘要（非全文批判） | 536/489/516 | 中 | 未写明 |
+| 102 | `10.1093_ajrccm_aamag380` | Reply to Zhou et al.: Hypoxic niche as an early  | 南京医科大学附属肿瘤医院（江/胸外科 | 仅摘要（非全文批判） | 673/703/699 | 低 | 可引用 |
+| 103 | `10.1093_jmcb_mjag003` | Sublytic C5b-9 induces S100A8/A9 expression via  | 基础医学院/免疫学系 | 仅摘要（非全文批判） | 644/616/545 | 中 | 未写明 |
+| 104 | `10.1093_nar_gkag1066` | MetabHub: an integrative platform for plasma nuc | 生物医学工程与信息学院/生物医学工程系 | 仅摘要（非全文批判） | 635/635/649 | 中 | 有条件可引用 |
+| 105 | `10.1093_nar_gkag173` | Nascent transcriptome of embryonic genome activa | 生殖医学与子代健康全国重点实/研究骨干 | 仅摘要（非全文批判） | 649/664/648 | 中 | 有条件可引用 |
+| 106 | `10.1111_1751-7915.70336` | Relationship Between Gut Microbiota and Cancer N | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 634/650/618 | 中 | 未写明 |
+| 107 | `10.1111_1751-7915.70431` | Feasibility and Safety of Washed Microbiota Tran | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 525/607/609 | 低 | 需取得全文后再评 |
+| 108 | `10.1111_acel.70681` | hTERT Immortalization Stabilizes Human Umbilical | 生殖医学与子代健康全国重点实/研究骨干 | 仅摘要（非全文批判） | 659/589/648 | 中 | 未写明 |
+| 109 | `10.1111_add.70713` | Novel insight into genetic predisposition and et | 公共卫生学院/ | 仅摘要（非全文批判） | 608/494/539 | 中 | 需取得全文后再评 |
+| 110 | `10.1111_cas.70536` | Advances in Spatial Heterogeneity and Cellular L | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 640/635/625 | 中 | 需取得全文后再评 |
+| 111 | `10.1111_eos.70129` | CD73 is associated with glycolysis-related metab | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 650/649/585 | 中 | 有条件可引用 |
+| 112 | `10.1111_irv.70346` | A Bayesian Latent-Class Model Framework to Estim | 公共卫生学院/ | 全文 | 800/800/894 | 中 | 有条件可引用 |
+| 113 | `10.1111_jan.70675` | Work Fatigue Is Not One Size Fits All Among Hosp | 医政学院/ | 仅摘要（非全文批判） | 625/586/578 | 中 | 有条件可引用 |
+| 114 | `10.1111_jdi.70506` | The miR-1226-3p/MAPK1/mTOR axis accelerates diab | 药学院/心脑血管重大疾病 | 仅摘要（非全文批判） | 524/584/513 | 中 | 有条件可引用 |
+| 115 | `10.1111_mcn.70225` | The Expanded Biopsychosocial Model Elucidates th | 南京医科大学附属妇产医院（南/遗传医学中心 | 仅摘要（非全文批判） | 462/478/512 | 中 | 可引用 |
+| 116 | `10.1111_tmi.70192` | Antidiabetic Drug Use and Expenditure Trends Aft | 医政学院/ | 仅摘要（非全文批判） | 608/588/620 | 中 | 未写明 |
+| 117 | `10.1136_bmjopen-2025-110448` | The neglected second wound: a qualitative study  | 护理学院/临床护理学系 | 仅摘要（非全文批判） | 639/687/653 | 中 | 有条件可引用 |
+| 118 | `10.1136_bmjopen-2026-120615` | Digital health literacy, proactive health behavi | 医政学院/ | 仅摘要（非全文批判） | 631/588/526 | 中 | 未写明 |
+| 119 | `10.1136_bmjopen-2026-121745` | Protocol for a mixed-methods evaluation of a vil | 公共卫生学院/ | 仅摘要（非全文批判） | 598/573/487 | 低 | 需取得全文后再评 |
+| 120 | `10.1148_radiol.250757` | &lt;i&gt;Radiology&lt;/i&gt; In A Minute: An Inn | 医学影像学院/ | 仅摘要（非全文批判） | 645/590/570 | 低 | 有条件可引用 |
+| 121 | `10.1148_radiol.253968` | Intended Thrombectomy for Basilar Artery Occlusi | 南京医科大学附属淮安第一医院/神经内科 | 仅摘要（非全文批判） | 535/537/488 | 中 | 需修正后引用 |
+| 122 | `10.1155_humu_1943814` | Bioinformatics Combined With Biological Experime | 南京医科大学第二附属医院/普外科 | 仅摘要（非全文批判） | 576/579/499 | 低 | 不建议引用 |
+| 123 | `10.1155_ijfo_1979133` | Preparation and In Vitro Simulated Digestion Stu | 康达学院/药学部 | 仅摘要（非全文批判） | 683/604/530 | 低 | 有条件可引用 |
+| 124 | `10.1155_np_8425060` | Effect of tDCS Concurrent With VR-Based Robotic  | 康复医学院/ | 仅摘要（非全文批判） | 704/704/704 | 低 | 可引用 |
+| 125 | `10.1177_00220345261491310` | Single-Cell Atlas of Human Orthodontic Tooth Mov | 南京医科大学附属口腔医院（江/口腔正畸科 | 仅摘要（非全文批判） | 671/679/682 | 中 | 未写明 |
+| 126 | `10.1177_13872877251378007` | HIF-1α-induced microglia-mediated neuroinflammat | 康复医学院/ | 仅摘要（非全文批判） | 688/707/667 | 中 | 有条件可引用 |
+| 127 | `10.1177_1533034616649530` | Application of Metal Implant 16-Bit Imaging: New | 马克思主义学院/习近平新时代中国 | 仅摘要（非全文批判） | 542/595/649 | 中 | 未写明 |
+| 128 | `10.1186_s10020-026-01571-9` | Single-cell transcriptomic profiling reveals PDK | 南京医科大学附属南京医院（南/心血管内科 | 仅摘要（非全文批判） | 487/545/409 | 低 | 有条件可引用 |
+| 129 | `10.1186_s12871-026-04235-7` | Preoperative inflammatory indices derived from b | 南京医科大学附属肿瘤医院（江/麻醉科 | 仅摘要（非全文批判） | 635/650/623 | 中 | 未写明 |
+| 130 | `10.1186_s12876-026-05012-z` | Primary multifocal gastrointestinal epithelioid  | 南京医科大学第二附属医院/普外科 | 仅摘要（非全文批判） | 602/627/642 | 中 | 未写明 |
+| 131 | `10.1186_s12876-026-05143-3` | Associations of abnormal blood lipid levels with | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 734/709/800 | 低 | 需取得全文后再评 |
+| 132 | `10.1186_s12876-026-05286-3` | Construction and validation of sessile serrated  | 南京医科大学附属无锡人民医院/内科学（消化病学 | 仅摘要（非全文批判） | 650/650/649 | 中 | 未写明 |
+| 133 | `10.1186_s12885-026-16592-0` | Editorial Expression of Concern: Aprepitant inhi | 南京医科大学第二附属医院/消化内科 | 仅摘要（非全文批判） | 671/716/601 | 低 | 可引用 |
+| 134 | `10.1186_s12889-026-28703-4` | Indicator system for regional public health emer | 医政学院/ | 仅摘要（非全文批判） | 537/648/540 | 低 | 有条件可引用 |
+| 135 | `10.1186_s12916-026-05119-w` | JP1 peptide modulates oxidative stress and autop | 生殖医学与子代健康全国重点实/研究骨干 | 全文 | 858/859/802 | 中 | 有条件可引用 |
+| 136 | `10.1186_s12920-026-02431-5` | Identification and functional characterization o | 南京医科大学附属儿童医院（南/肾脏科 | 仅摘要（非全文批判） | 639/648/624 | 中 | 可引用 |
+| 137 | `10.1186_s12935-026-04360-w` | FGD3 as a prognostic and immunological biomarker | 南京医科大学附属淮安第一医院/肿瘤内科 | 仅摘要（非全文批判） | 590/559/519 | 低 | 有条件可引用 |
+| 138 | `10.1186_s12943-018-0761-9` | Long non-coding RNA XLOC_000647 suppresses progr | 医学影像学院/ | 仅摘要（非全文批判） | 544/649/644 | 低 | 有条件可引用 |
+| 139 | `10.1186_s12951-026-04536-6` | Enhanced treatment of ischemic stroke by scutell | 康达学院/药学部 | 仅摘要（非全文批判） | 513/555/549 | 低 | 有条件可引用 |
+| 140 | `10.1186_s12964-025-02617-x` | USP5 inhibition stimulates immunogenic ferroptos | 南京医科大学附属淮安第一医院/肿瘤内科 | 仅摘要（非全文批判） | 584/555/510 | 中 | 未写明 |
+| 141 | `10.1186_s13019-026-04526-7` | Emergency thoracoscopic management of early abla | 南京医科大学附属肿瘤医院（江/胸外科 | 仅摘要（非全文批判） | 642/649/646 | 中 | 未写明 |
+| 142 | `10.1186_s13062-026-00848-7` | Deep learning-driven decoding of ubiquitination: | 南京医科大学第二附属医院/普外科 | 仅摘要（非全文批判） | 593/591/599 | 中 | 未写明 |
+| 143 | `10.1186_s13073-026-01776-x` | Cross-species molecular stratification enables T | 基础医学院/药理学系 | 全文 | 837/742/805 | 中 | 未写明 |
+| 144 | `10.1186_s13690-026-02125-5` | How do intertemporal preference and social signa | 医政学院/ | 仅摘要（非全文批判） | 578/585/529 | 中 | 不建议引用 |
+| 145 | `10.1186_s40035-026-00579-9` | Central nervous system lymphatic network: from t | 基础医学院/药理学系 | 全文 | 868/783/717 | 中 | 有条件可引用 |
+| 146 | `10.1186_s40510-026-00635-0` | DMXAA accelerates orthodontic tooth movement via | 南京医科大学附属口腔医院（江/口腔正畸科 | 全文 | 685/681/613 | 中 | 未写明 |
+| 147 | `10.1186_s41747-026-00776-1` | Topography of Juxtaventricular white matter hype | 南京医科大学附属淮安第一医院/神经内科 | 全文 | 722/810/748 | 低 | 需修正后引用 |
+| 148 | `10.15326_jcopdf.2026.0775` | Nonlinear Association Between Erythrocyte Distri | 南京医科大学附属无锡人民医院/内科学（心血管病 | 仅摘要（非全文批判） | 639/647/587 | 中 | 需修正后引用 |
+| 149 | `10.17235_reed.2024.10976_2024` | Phytobezoar-induced intestinal obstruction relie | 南京医科大学附属无锡人民医院/内科学（消化病学 | 仅摘要（非全文批判） | 574/609/639 | 低 | 有条件可引用 |
+| 150 | `10.17305_bb.2026.13546` | Annexins and autoantibodies in autoimmune diseas | 南京医科大学附属妇产医院（南/产科 | 仅摘要（非全文批判） | 582/538/520 | 中 | 有条件可引用 |
+| 151 | `10.19746_j.cnki.issn1009-2137.2026.04.017` | [Clinical Characteristics and Survival Analysis  | 南京医科大学附属江宁医院（南/血液内科 | 仅摘要（非全文批判） | 626/659/700 | 低 | 不建议引用 |
+| 152 | `10.21037_jgo-2026-0689` | Development and preliminary validation of plasma | 生物医学工程与信息学院/生物医学工程系 | 仅摘要（非全文批判） | 528/623/542 | 低 | 有条件可引用 |
+| 153 | `10.21037_jtd-2025-2005` | Application of a predictive model for postoperat | 康复医学院/ | 仅摘要（非全文批判） | 607/632/611 | 低 | 可引用 |
+| 154 | `10.21037_jtd-2026-3168` | Comparison of invasive mechanical ventilation an | 南京医科大学附属南京医院（南/心血管内科 | 仅摘要（非全文批判） | 817/777/791 | 中 | 有条件可引用 |
+| 155 | `10.21037_tcr-2026-1-0320` | Adaptive radiotherapy based on nodal response to | 南京医科大学附属肿瘤医院（江/CT、MRI室 | 仅摘要（非全文批判） | 318/388/375 | 中 | 有条件可引用 |
+| 156 | `10.21037_tcr-2026-2403` | &lt;i&gt;SLC12A4&lt;/i&gt; promoter methylation  | 生物医学工程与信息学院/生物医学工程系 | 仅摘要（非全文批判） | 619/563/575 | 低 | 有条件可引用 |
+| 157 | `10.2147_cmar.s569802` | Combined Use of Radioactive &lt;sup&gt;125&lt;/s | 南京医科大学附属淮安第一医院/肿瘤内科 | 全文 | 790/737/792 | 低 | 有条件可引用 |
+| 158 | `10.2147_dddt.s651414` | Adjunctive Oliceridine During Propofol or Ciprof | 公共卫生学院/流行病学系 | 全文 | 883/848/787 | 高 | 未写明 |
+| 159 | `10.2147_dddt.s664435` | Beyond Arousal: Rethinking Recovery Endpoints in | 南京医科大学附属无锡人民医院/麻醉学 | 全文 | 975/937/959 | 中 | 未写明 |
+| 160 | `10.2147_dmso.s557710` | Diagnostic Performance of Six Insulin Resistance | 南京医科大学附属淮安第一医院/老年医学科 | 全文 | 993/810/752 | 中 | 需修正后引用 |
+| 161 | `10.2147_dmso.s592044` | Polyethylene Glycol Loxenatide Selectively Reduc | 南京医科大学附属南京医院（南/内分泌代谢科 | 全文 | 906/749/839 | 中 | 需修正后引用 |
+| 162 | `10.2147_idr.s629250` | Refractory Bacterial Meningitis Associated with  | 南京医科大学附属儿童医院（南/神经内科 | 全文 | 761/816/627 | 中 | 有条件可引用 |
+| 163 | `10.2147_ijgm.s472316` | Neutrophil Lymphocyte Ratio Predicts Early Neuro | 南京医科大学附属江宁医院（南/神经内科 | 仅摘要（非全文批判） | 601/569/536 | 中 | 未写明 |
+| 164 | `10.2147_ijn.s636952` | Nanovaccination Against &lt;i&gt;Pseudomonas aer | 南京医科大学附属江宁医院（南/呼吸与危重症医学 | 全文 | 747/902/921 | 中 | 有条件可引用 |
+| 165 | `10.2147_ijwh.s582360` | Global and Regional Impact of Pelvic Inflammator | 南京医科大学附属妇产医院（南/妇科 | 全文 | 792/868/822 | 低 | 未写明 |
+| 166 | `10.2147_ijwh.s598761` | Diffuse Uterine Leiomyomatosis: A Retrospective  | 南京医科大学附属妇产医院（南/妇科 | 全文 | 823/955/919 | 低 | 未写明 |
+| 167 | `10.2147_ijwh.s640637` | Choriocarcinoma at an Abdominal Wall Cesarean Sc | 南京医科大学附属妇产医院（南/妇科 | 全文 | 755/730/665 | 低 | 有条件可引用 |
+| 168 | `10.2147_jmdh.s639261` | Emergency Non-Contrast CT-Based Risk Imaging Sco | 南京医科大学附属无锡人民医院/急诊医学科 | 全文 | 819/905/989 | 低 | 不建议引用 |
+| 169 | `10.2147_ppa.s625768` | Pro-Rich Inequality in Health-Related Quality of | 医政学院/ | 全文 | 889/861/760 | 中 | 有条件可引用 |
+| 170 | `10.2196_92184` | Effects of Digital Health Interventions on Breas | 护理学院/临床护理学系 | 仅摘要（非全文批判） | 506/649/507 | 中 | 有条件可引用 |
+| 171 | `10.2214_ajr.26.34512` | Paving the Way for Clinical Application of Inter | 南京医科大学附属肿瘤医院（江/CT、MRI室 | 仅摘要（非全文批判） | 649/629/630 | 低 | 可引用 |
+| 172 | `10.31083_j.jin2307137` | Differently Distributed Iron Deposition in Mild  | 南京医科大学附属江宁医院（南/神经内科 | 仅摘要（非全文批判） | 649/641/631 | 低 | 有条件可引用 |
+| 173 | `10.31083_jin47653` | Cerebellar iTBS Modulates Cortical Network Prope | 康复医学院/ | 仅摘要（非全文批判） | 577/553/551 | 低 | 有条件可引用 |
+| 174 | `10.31083_rcm46493` | A Novel ApoB/ApoA1 Ratio-Integrated Nomogram to  | 南京医科大学附属南京医院（南/心血管内科 | 全文 | 822/775/754 | 中 | 未写明 |
+| 175 | `10.31083_rcm54498` | Obesity-Related Atrial Fibrillation: Insights In | 南京医科大学附属无锡人民医院/内科学（心血管病 | 全文 | 740/773/757 | 中 | 可引用 |
+| 176 | `10.32604_or.2025.070893` | A Retrospective Real-World Study: The Efficacy a | 南京医科大学附属肿瘤医院（江/内科（肺癌组） | 全文 | 717/647/594 | 低 | 未写明 |
+| 177 | `10.3389_fchem.2026.1761329` | Anthraquinone-based turn-on fluorescence probe f | 康达学院/药学部 | 仅摘要（非全文批判） | 479/541/462 | 低 | 有条件可引用 |
+| 178 | `10.3389_fcvm.2026.1931483` | Mechanistic insights into the learning curve of  | 南京医科大学附属无锡人民医院/内科学（心血管病 | 全文 | 893/787/851 | 中 | 需修正后引用 |
+| 179 | `10.3389_fendo.2026.1809146` | Dapagliflozin associates with heart rate variabi | 南京医科大学附属南京医院（南/内分泌代谢科 | 全文 | 997/992/991 | 低 | 有条件可引用 |
+| 180 | `10.3389_fendo.2026.1810786` | Efficacy of 12-week treatment with polyethylene  | 南京医科大学附属南京医院（南/内分泌代谢科 | 仅摘要（非全文批判） | 718/709/724 | 低 | 不建议引用 |
+| 181 | `10.3389_fendo.2026.1818156` | Regulatory networks of post-translational modifi | 南京医科大学附属无锡人民医院/内科学（内分泌病 | 全文 | 973/987/947 | 低 | 不建议引用 |
+| 182 | `10.3389_fendo.2026.1888206` | Muscle mass and function in patients with type 2 | 南京医科大学附属南京医院（南/内分泌代谢科 | 仅摘要（非全文批判） | 624/710/727 | 中 | 可引用 |
+| 183 | `10.3389_fendo.2026.1968894` | Benchmarking metabolic surrogate indices against | 南京医科大学附属无锡人民医院/疼痛科 | 全文 | 997/999/991 | 中 | 未写明 |
+| 184 | `10.3389_fimmu.2026.1642365` | Association and incremental predictive value of  | 南京医科大学附属淮安第一医院/肿瘤内科 | 全文 | 950/852/912 | 中 | 需修正后引用 |
+| 185 | `10.3389_fimmu.2026.1962099` | Eosinophils in autoimmune diseases: context-depe | 南京医科大学附属儿童医院（南/风湿免疫科 | 全文 | 907/917/850 | 中 | 需修正后引用 |
+| 186 | `10.3389_fimmu.2026.1966923` | Context-dependent trained immunity in respirator | 南京医科大学附属江宁医院（南/呼吸与危重症医学 | 全文 | 838/947/919 | 中 | 可引用 |
+| 187 | `10.3389_fimmu.2026.1989697` | BTNL9 suppresses lung adenocarcinoma progression | 基础医学院/免疫学系 | 全文 | 972/957/915 | 中 | 需修正后引用 |
+| 188 | `10.3389_fmed.2026.1836556` | Correlation between disability acceptance, copin | 南京医科大学附属淮安第一医院/神经内科 | 全文 | 824/994/717 | 低 | 不建议引用 |
+| 189 | `10.3389_fmed.2026.1887689` | Association between blood urea nitrogen-to-creat | 南京医科大学第二附属医院/麻醉科 | 全文 | 985/999/949 | 中 | 需修正后引用 |
+| 190 | `10.3389_fmed.2026.1899355` | Intravascular ultrasound analysis of spontaneous | 南京医科大学附属南京医院（南/心血管内科 | 全文 | 748/747/652 | 中 | 可引用 |
+| 191 | `10.3389_fmed.2026.1950396` | Comparison of piezosurgery vs. conventional bone | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 650/650/649 | 中 | 未写明 |
+| 192 | `10.3389_fmicb.2026.1912909` | Biological characterization of a clinical human  | 药学院/心脑血管重大疾病 | 全文 | 742/813/773 | 中 | 有条件可引用 |
+| 193 | `10.3389_fmicb.2026.2027955` | Effects of different prebiotics in patients with | 南京医科大学附属南京医院（南/急诊医学科 | 全文 | 945/996/987 | 低 | 不建议引用 |
+| 194 | `10.3389_fnagi.2025.1609793` | Multimodal DTI-ALPS and hippocampal microstructu | 医学影像学院/ | 仅摘要（非全文批判） | 685/567/630 | 中 | 未写明 |
+| 195 | `10.3389_fneur.2026.1790844` | Analysis of risk factors for relapse in pediatri | 南京医科大学附属儿童医院（南/神经内科 | 全文 | 829/760/748 | 中 | 有条件可引用 |
+| 196 | `10.3389_fneur.2026.1794260` | Acupuncture for post-stroke recovery: a retrospe | 南京医科大学附属无锡人民医院/针灸科 | 全文 | 867/907/897 | 低 | 不建议引用 |
+| 197 | `10.3389_fnins.2026.1962306` | Continuous performance tests in the assessment o | 南京医科大学附属儿童医院（南/康复医学科 | 全文 | 981/962/985 | 高 | 可引用 |
+| 198 | `10.3389_fnins.2026.1995076` | AI and multiomics in stem cell-based repair afte | 南京医科大学附属无锡人民医院/神经外科 | 全文 | 971/992/996 | 中 | 未写明 |
+| 199 | `10.3389_fnut.2026.1831436` | Editorial: Eating behavior and chronic diseases: | 南京医科大学附属妇产医院（南/产科 | 仅摘要（非全文批判） | 541/587/631 | 低 | 可引用 |
+| 200 | `10.3389_fnut.2026.1977295` | Association between plasma homocysteine levels a | 南京医科大学附属淮安第一医院/神经内科 | 全文 | 809/927/902 | 中 | 可引用 |
+| 201 | `10.3389_fnut.2026.2031910` | Factors influencing anti-inflammatory diet decis | 护理学院/临床护理学系 | 仅摘要（非全文批判） | 649/571/492 | 中 | 可引用 |
+| 202 | `10.3389_fonc.2020.01715` | Generation of Virtual Non-Contrast CT From Intra | 马克思主义学院/习近平新时代中国 | 仅摘要（非全文批判） | 608/603/619 | 中 | 未写明 |
+| 203 | `10.3389_fonc.2026.1795888` | MYO1B in human disease: an actin-based motor lin | 南京医科大学第二附属医院/普外科 | 全文 | 771/747/595 | 中 | 有条件可引用 |
+| 204 | `10.3389_fonc.2026.1863412` | Case Report: Early introduction of anti-GD2 immu | 南京医科大学附属儿童医院（南/血液科 | 全文 | 973/924/819 | 中 | 需修正后引用 |
+| 205 | `10.3389_fonc.2026.1991646` | Development and validation of PSMA PET and multi | 南京医科大学附属淮安第一医院/肿瘤放疗科 | 全文 | 978/975/997 | 中 | 需修正后引用 |
+| 206 | `10.3389_fped.2025.1694332` | Risk factors for residual acetabular dysplasia a | 南京医科大学附属妇产医院（南/产科 | 仅摘要（非全文批判） | 649/627/610 | 中 | 需修正后引用 |
+| 207 | `10.3389_fped.2026.1795318` | Clinical characteristics and molecular genetic a | 南京医科大学附属儿童医院（南/神经内科 | 全文 | 661/638/606 | 中 | 有条件可引用 |
+| 208 | `10.3389_fped.2026.1853435` | Clinical phenotypes and genetic analysis of 30 c | 南京医科大学附属儿童医院（南/肾脏科 | 全文 | 753/721/813 | 中 | 需修正后引用 |
+| 209 | `10.3389_fped.2026.1874872` | A case report of Wilson's disease with rare fron | 南京医科大学附属儿童医院（南/神经内科 | 仅摘要（非全文批判） | 734/855/888 | 中 | 未写明 |
+| 210 | `10.3389_fphar.2026.1942911` | Mitochondrial dysfunction in aortic aneurysm and | 药学院/心脑血管重大疾病 | 全文 | 761/677/717 | 中 | 有条件可引用 |
+| 211 | `10.3389_fphar.2026.1972278` | Engineered &lt;i&gt;Mycobacterium smegmatis&lt;/ | 南京医科大学附属淮安第一医院/肿瘤内科 | 全文 | 855/707/706 | 中 | 需修正后引用 |
+| 212 | `10.3389_fpsyg.2020.569134` | A Pilot Study for Forgiveness Intervention in Ad | 马克思主义学院/应用心理学课程组 | 仅摘要（非全文批判） | 555/513/489 | 低 | 不建议引用 |
+| 213 | `10.3389_fpsyg.2021.732863` | The Older, the More Forgiving? Characteristics o | 马克思主义学院/应用心理学课程组 | 仅摘要（非全文批判） | 595/650/397 | 低 | 有条件可引用 |
+| 214 | `10.3389_fpsyg.2025.1459306` | Exploring the predictive role of personal identi | 马克思主义学院/应用心理学课程组 | 仅摘要（非全文批判） | 650/647/627 | 中 | 有条件可引用 |
+| 215 | `10.3389_fpsyg.2026.1796873` | Facilitators to and experience of psychological  | 护理学院/临床护理学系 | 全文 | 789/835/708 | 中 | 可引用 |
+| 216 | `10.3389_fpsyg.2026.1804412` | The relationship between parent-child relationsh | 医政学院/ | 全文 | 997/920/739 | 低 | 不建议引用 |
+| 217 | `10.3389_fpubh.2026.1830537` | Social alienation among older adults with cognit | 南京医科大学附属淮安第一医院/内分泌科 | 全文 | 994/999/992 | 中 | 需修正后引用 |
+| 218 | `10.3389_fpubh.2026.1880890` | The relationship between sleep and fatigue withi | 南京医科大学附属妇产医院（南/产科 | 全文 | 566/592/535 | 中 | 有条件可引用 |
+| 219 | `10.3389_fpubh.2026.1913689` | Study on the formation mechanism of the digital  | 公共卫生学院/ | 全文 | 892/980/841 | 低 | 不建议引用 |
+| 220 | `10.3389_fpubh.2026.1954409` | Characteristics of adverse events of inactivated | 公共卫生学院/流行病学系 | 全文 | 852/1000/840 | 中 | 不建议引用 |
+| 221 | `10.3389_fsurg.2026.1934784` | Multicenter development and external validation  | 南京医科大学附属无锡人民医院/普外科（胃肠） | 全文 | 808/997/934 | 中 | 需修正后引用 |
+| 222 | `10.3389_fsurg.2026.1956625` | Suzuki frame for chronic distal interphalangeal  | 南京医科大学附属南京医院（南/口腔科 | 全文 | 996/993/1000 | 中 | 有条件可引用 |
+| 223 | `10.3390_ijms262110347` | Xanthohumol Triggers Pyroptotic in Prostate Canc | 第二临床医学院/医疗-泌尿疾病中 | 仅摘要（非全文批判） | 458/454/437 | 中 | 可引用 |
+| 224 | `10.3390_jcdd13090472` | Cell-Surface Signatures and Targets of Modulated | 医政学院/ | 仅摘要（非全文批判） | 681/679/656 | 中 | 未写明 |
+| 225 | `10.3390_jcm15020575` | Evaluation of the Efficacy of an Artificial Inte | 马克思主义学院/应用心理学课程组 | 仅摘要（非全文批判） | 649/547/511 | 低 | 有条件可引用 |
+| 226 | `10.3390_nu18234105` | Integrating Prospect Theory into a Dual-Process  | 马克思主义学院/应用心理学课程组 | 全文 | 999/992/999 | 中 | 可引用 |
+| 227 | `10.3390_pharmaceutics18070816` | NIR-Responsive Gold-Decorated Phase-Change Nanod | 生物医学工程与信息学院/生物医学工程系 | 全文 | 758/741/721 | 中 | 未写明 |
+| 228 | `10.3390_vaccines14040311` | Development and Immunogenicity Evaluation of an  | 基础医学院/免疫学系 | 全文 | 848/800/739 | 中 | 未写明 |
+| 229 | `10.3760_cma.j.cn112144-20260402-00210` | [Combined strategy for surgery-first approach an | 南京医科大学附属口腔医院（江/口腔颌面外科 | 仅摘要（非全文批判） | 632/645/642 | 低 | 可引用 |
+| 230 | `10.3760_cma.j.cn112144-20260807-00429` | [A randomized controlled study on the effectiven | 南京医科大学附属口腔医院（江/口腔正畸科 | 仅摘要（非全文批判） | 635/649/510 | 中 | 可引用 |
+| 231 | `10.3760_cma.j.cn112144-20260810-00438` | [Factors associated with combined orthodontic-or | 南京医科大学附属口腔医院（江/口腔正畸科 | 仅摘要（非全文批判） | 707/704/652 | 中 | 未写明 |
+| 232 | `10.3791_69583` | Bloodletting Acupuncture at Sifeng Points (EX-UE | 南京医科大学附属江宁医院（南/呼吸与危重症医学 | 仅摘要（非全文批判） | 608/539/464 | 低 | 有条件可引用 |
+| 233 | `10.3791_70405` | Current Incidence and Risk Factors for Polymyxin | 南京医科大学附属南京医院（南/内分泌代谢科 | 仅摘要（非全文批判） | 650/649/606 | 低 | 不建议引用 |
+| 234 | `10.3791_71288` | Effectiveness of Topical Huzhang Sanhuang with S | 护理学院/临床护理学系 | 仅摘要（非全文批判） | 559/579/525 | 中 | 有条件可引用 |
+| 235 | `10.3803_enm.2025.2479` | Distinct Pituitary-Adrenal Responses to Hypoglyc | 南京医科大学附属无锡人民医院/内科学（内分泌病 | 全文 | 760/732/739 | 中 | 有条件可引用 |
+| 236 | `10.3892_etm.2025.13052` | Association of thrombocytopenia with deep vein t | 南京医科大学附属江宁医院（南/呼吸与危重症医学 | 仅摘要（非全文批判） | 650/649/627 | 低 | 有条件可引用 |
+| 237 | `10.3892_ol.2026.15696` | Comprehensive bioinformatics analysis of NCAPH e | 南京医科大学附属淮安第一医院/肿瘤内科 | 仅摘要（非全文批判） | 525/547/472 | 低 | 需修正后引用 |
+| 238 | `10.3961_jpmph.26.200` | Global, Regional, and National Burden of Heart F | 南京医科大学附属妇产医院（南/产科 | 仅摘要（非全文批判） | 584/601/525 | 低 | 不建议引用 |
+| 239 | `10.3967_bes2026.078` | Associations of Maternal Phthalate Exposure in t | 公共卫生学院/流行病学系 | 仅摘要（非全文批判） | 689/681/577 | 中 | 未写明 |
+| 240 | `10.3967_bes2026.117` | Associations of Genetic Risk, Clinical Blood Bio | 公共卫生学院/ | 仅摘要（非全文批判） | 580/583/482 | 中 | 未写明 |
+| 241 | `10.4014_jmb.2605.05019` | Targeting Outer Membrane Vesicles of &lt;i&gt;Ps | 南京医科大学附属江宁医院（南/呼吸与危重症医学 | 全文 | 787/799/716 | 中 | 未写明 |
+| 242 | `10.4103_aja202635` | Onvansertib-mediated PLK1 inhibition impairs spe | 生殖医学与子代健康全国重点实/研究骨干 | 仅摘要（非全文批判） | 562/473/471 | 中 | 未写明 |
+| 243 | `10.4149_neo_2026_251111n476` | IL-17 promotes H1299 cell proliferation via LINC | 基础医学院/免疫学系 | 仅摘要（非全文批判） | 596/564/471 | 低 | 未写明 |
+| 244 | `10.4274_dir.2025.253640` | Texture analysis enhances diagnostic accuracy of | 医学影像学院/ | 仅摘要（非全文批判） | 624/544/502 | 中 | 有条件可引用 |
+| 245 | `10.7150_ijbs.135329` | Dysregulation of the Upb1-3-ureidopropionate Pat | 南京医科大学附属儿童医院（南/肾脏科 | 仅摘要（非全文批判） | 660/715/491 | 中 | 未写明 |
+| 246 | `10.7189_jogh.16.04120` | Association between hearing aid use and cognitiv | 医政学院/ | 仅摘要（非全文批判） | 698/690/630 | 中 | 未写明 |
+| 247 | `10.7189_jogh.16.04302` | PANoptosis gene signatures identify candidate bi | 南京医科大学附属淮安第一医院/呼吸与危重医学科 | 全文 | 857/911/933 | 低 | 不建议引用 |
+| 248 | `10.7555_jbr.39.20250533` | Bisphenol A impairs contractile function and vas | 生殖医学与子代健康全国重点实/研究骨干 | 仅摘要（非全文批判） | 603/630/629 | 中 | 未写明 |
+| 249 | `10.7555_jbr.40.20260002` | Paeoniflorin elevates the expression of SOCS3 in | 基础医学院/药理学系 | 仅摘要（非全文批判） | 585/572/531 | 中 | 需取得全文后再评 |
+| 250 | `10.7555_jbr.40.20260283` | Low bone mineral density and handgrip strength a | 公共卫生学院/流行病学系 | 仅摘要（非全文批判） | 608/607/606 | 中 | 有条件可引用 |

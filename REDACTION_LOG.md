@@ -29,3 +29,4 @@
 
 说明：`papers/oa/**/*.pdf` 为期刊/平台发布的开放获取全文，作者联系方式存在于原文中，属原出版物内容；本仓未新增、未整理、未导出任何联系方式。
 | 2026-12-19 | metadata/、critiques/（第 8 批判批新增） | 字符串内 | email / phone | masked（14 处邮箱、3 处手机号） | automated-scan |
+| 2026-12-19 | metadata/、critiques/（第 9 批判批新增） | 字符串内 | email / phone | masked（14 处邮箱、4 处手机号） | automated-scan |
