@@ -7,19 +7,19 @@ RIGHTS.md,,,,n/a,none,2026-12-19,md,,1511,,,core-01
 roster/roster.csv,,,,n/a,none,2026-12-19,csv,,1503286,,,core-01
 roster/roster.jsonl,,,,n/a,none,2026-12-19,jsonl,,2221062,,,core-01
 metadata/author_matches.jsonl,,,,n/a,masked,2026-12-19,jsonl,,5979351,,,core-01
-metadata/oa_failures.csv,,,,n/a,none,2026-12-19,csv,,183601,,,core-01
-metadata/papers.jsonl,,,,n/a,masked,2026-12-19,jsonl,,36580173,,,core-01
+metadata/oa_failures.csv,,,,n/a,none,2026-12-19,csv,,214135,,,core-01
+metadata/papers.jsonl,,,,n/a,masked,2026-12-19,jsonl,,36581962,,,core-01
 metadata/person_papers.jsonl,,,,n/a,masked,2026-12-19,jsonl,,42852146,,,core-01
 metadata/representatives.jsonl,,,,n/a,none,2026-12-19,jsonl,,3690832,,,core-01
 .github/workflows/isolation.yml,,,,n/a,none,2026-12-19,other,,323,,,core-01
-profile/department_metrics.csv,,,,n/a,none,2026-12-19,csv,,229580,,,core-01
-profile/hospital_metrics.csv,,,,n/a,none,2026-12-19,csv,,11003,,,core-01
-profile/person_metrics.csv,,,,n/a,none,2026-12-19,csv,,1037933,,,core-01
+profile/department_metrics.csv,,,,n/a,none,2026-12-19,csv,,229586,,,core-01
+profile/hospital_metrics.csv,,,,n/a,none,2026-12-19,csv,,11005,,,core-01
+profile/person_metrics.csv,,,,n/a,none,2026-12-19,csv,,1048057,,,core-01
 profile/profile.md,,,,n/a,none,2026-12-19,md,,13165,,,core-01
 reports/calibration_report.md,,,,n/a,none,2026-12-19,md,,10943,,,core-01
 reports/calibration_review.csv,,,,n/a,masked,2026-12-19,csv,,20546,,,core-01
 reports/calibration_sample.jsonl,,,,n/a,masked,2026-12-19,jsonl,,62689,,,core-01
-reports/critique_pilot_report.md,,,,n/a,none,2026-12-19,md,,3862,,,core-01
+reports/critique_pilot_report.md,,,,n/a,none,2026-12-19,md,,3863,,,core-01
 reports/harvest_report.md,,,,n/a,none,2026-12-19,md,,8472,,,core-01
 reports/representatives_report.md,,,,n/a,none,2026-12-19,md,,1704,,,core-01
 scripts/annotate_peer_review.py,,,,n/a,none,2026-12-19,py,,3808,,,core-01
@@ -89,7 +89,9 @@ papers/oa/2026/10.1038_s41419-026-09221-y.pdf,https://doi.org/10.1038/s41419-026
 papers/oa/2026/10.1038_s41420-026-03210-y.pdf,https://doi.org/10.1038/s41420-026-03210-y,,cc by,oa,none,2026-12-19,pdf,c05872d4bbc9793734f41bd43c89c722ef9f8c922117b81a38df48e8413d6ba8,3010137,true,yes,pdf-01
 papers/oa/2026/10.1038_s41420-026-03502-3.pdf,https://doi.org/10.1038/s41420-026-03502-3,,cc by,oa,none,2026-12-19,pdf,155822dff2642afaba12496d2fec5f9ccf9f88a818a4b835fca1f395f4646636,224478,true,yes,pdf-01
 papers/oa/2026/10.1038_s41440-026-02684-8.pdf,https://doi.org/10.1038/s41440-026-02684-8,,cc by,oa,none,2026-12-19,pdf,539bcdcb20eb8ff57e25e0fdd19b481510692a22681763fa54928bc0c31d7716,1789141,true,yes,pdf-01
+papers/oa/2026/10.1038_s41467-026-68554-6.pdf,https://doi.org/10.1038/s41467-026-68554-6,,cc by-nc-nd,oa,none,2026-12-19,pdf,4bc426d6018fa20bce8046b2ddbe2a482c2d3b78cd0237dc68407ea62bfbb02d,1472229,true,yes,pdf-01
 papers/oa/2026/10.1038_s41467-026-70025-x.pdf,https://doi.org/10.1038/s41467-026-70025-x,,cc by-nc-nd,oa,none,2026-12-19,pdf,0eb2a8375ecb26fe746ef5b3242a6220869d5a33c8dd0c1e639e7ef0ddf03e25,7485487,true,yes,pdf-01
+papers/oa/2026/10.1038_s41467-026-74119-4.pdf,https://doi.org/10.1038/s41467-026-74119-4,,cc by-nc-nd,oa,none,2026-12-19,pdf,3f084b3e46a055866ec85a4f9fdfd927f132c780137d0b7da17e280b7dfb3a8c,7551263,true,yes,pdf-01
 papers/oa/2026/10.1038_s41467-026-74964-3.pdf,https://doi.org/10.1038/s41467-026-74964-3,,cc by-nc-nd,oa,none,2026-12-19,pdf,397c33a3219c61ecbe82feedc3a9875b8fcff2cc235585719117abb93af1cd33,1477032,true,yes,pdf-01
 papers/oa/2026/10.1038_s41467-026-75641-1.pdf,https://doi.org/10.1038/s41467-026-75641-1,,cc by,oa,none,2026-12-19,pdf,1271343037f865d99937f39d5f816d57975fe0f13c8a8db761a6969c264a2beb,333864,true,yes,pdf-01
 papers/oa/2026/10.1038_s41523-026-00914-3.pdf,https://doi.org/10.1038/s41523-026-00914-3,,cc by-nc-nd,oa,none,2026-12-19,pdf,8140afd7d70cc88aaf41dc5f57866b2263e97eea4ab080897193c9d445cef7e9,1340985,true,yes,pdf-01
@@ -113,6 +115,7 @@ papers/oa/2026/10.1038_s41598-026-49512-0.pdf,https://doi.org/10.1038/s41598-026
 papers/oa/2026/10.1038_s41598-026-49875-4.pdf,https://doi.org/10.1038/s41598-026-49875-4,,cc by-nc-nd,oa,none,2026-12-19,pdf,5c8bd72bf0de276f71d368c7bc9247459af7a06440f26657fd49c2daa6cf1782,2531600,true,yes,pdf-01
 papers/oa/2026/10.1038_s41598-026-51478-y.pdf,https://doi.org/10.1038/s41598-026-51478-y,,cc by-nc-nd,oa,none,2026-12-19,pdf,dfb53b06bc6be69ddafb6a1caecfc1c550c9bd5ca0502ce3f3b0e138e3e89121,1968847,true,yes,pdf-01
 papers/oa/2026/10.1038_s41598-026-56388-7.pdf,https://doi.org/10.1038/s41598-026-56388-7,,cc by-nc-nd,oa,none,2026-12-19,pdf,3137e6a452e314231fa0435e7024bced5aa61d9301435f823cbbbe6bcaccf4eb,3934708,true,yes,pdf-01
+papers/oa/2026/10.1038_s41598-026-57328-1.pdf,https://doi.org/10.1038/s41598-026-57328-1,,cc by-nc-nd,oa,none,2026-12-19,pdf,98904c85095fec340e2bb469710401c391cb1bbcda2a581f88e5818a52117fda,768027,true,yes,pdf-01
 papers/oa/2026/10.1038_s41598-026-58775-6.pdf,https://doi.org/10.1038/s41598-026-58775-6,,cc by,oa,none,2026-12-19,pdf,9570a74f7339fbcebf6d18f49bbf3191e83c1e256588905f4bbb8a819a046b0a,2854225,true,yes,pdf-01
 papers/oa/2026/10.1038_s41698-026-01358-5.pdf,https://doi.org/10.1038/s41698-026-01358-5,,cc by-nc-nd,oa,none,2026-12-19,pdf,3bcb2f103403f4e970fd9d0373a9936fb25e7ebe19e90fc3b64532222d0268c6,4428596,true,yes,pdf-01
 papers/oa/2026/10.1038_s41698-026-01548-1.pdf,https://doi.org/10.1038/s41698-026-01548-1,,cc by-nc-nd,oa,none,2026-12-19,pdf,264e5da121c0ba99065c07bed9d898cdd3fccb360ef2fcc4ab8d4bc413fc88e4,5393499,true,yes,pdf-01
@@ -129,11 +132,13 @@ papers/oa/2026/10.1111_irv.70346.pdf,https://doi.org/10.1111/irv.70346,,cc by-nc
 papers/oa/2026/10.1111_mcn.70168.pdf,https://doi.org/10.1111/mcn.70168,,cc by-nc-nd,oa,none,2026-12-19,pdf,d69ca8ede32f869b7469101ee94bc08c171f7fc2b6f1dba5c775c2e880c7f917,770865,true,yes,pdf-01
 papers/oa/2026/10.1126_sciadv.aec4368.pdf,https://doi.org/10.1126/sciadv.aec4368,,cc by-nc,oa,none,2026-12-19,pdf,b05836e0784b4c5ae9886677f039b510bbc1bda8bf38d6485d0521a86044ab39,2486308,true,yes,pdf-01
 papers/oa/2026/10.1172_jci.insight.191979.pdf,https://doi.org/10.1172/jci.insight.191979,,cc by,oa,none,2026-12-19,pdf,0ea284f028d9ada378cf07e16b272920e748c6bc0945dda67f54f55f6c8ffdc3,26515627,true,yes,pdf-01
+papers/oa/2026/10.1172_jci.insight.203575.pdf,https://doi.org/10.1172/jci.insight.203575,,cc by,oa,none,2026-12-19,pdf,4039340d20c105da5584103c528bf1cd99a98bc20d1d8a97621c5a2f7c98c334,11190318,true,yes,pdf-01
 papers/oa/2026/10.1172_jci196094.pdf,https://doi.org/10.1172/jci196094,,cc by,oa,none,2026-12-19,pdf,7a84fcc3c34364371824a59a86d06489fb88b91a4f4ef14adfad295782ea35b2,12710463,true,yes,pdf-01
 papers/oa/2026/10.1186_s12871-026-03822-y.pdf,https://doi.org/10.1186/s12871-026-03822-y,,cc by-nc-nd,oa,none,2026-12-19,pdf,e127d79a938539729df9c4976e7fae2059c89090c52644156f0b9bfc3e79ed3f,1197424,true,yes,pdf-01
 papers/oa/2026/10.1186_s12872-025-05344-w.pdf,https://doi.org/10.1186/s12872-025-05344-w,,cc by-nc-nd,oa,none,2026-12-19,pdf,257ebf761785e05db012ce55cd82f1134d6ea162c7503dcd73ab5a0da45d970f,1302432,true,yes,pdf-01
 papers/oa/2026/10.1186_s12872-026-06411-6.pdf,https://doi.org/10.1186/s12872-026-06411-6,,cc by,oa,none,2026-12-19,pdf,50ef5ad6f239b0b9efe022042d0a93ed35924e3b3a2214fbea635bdda5d61a3c,513306,true,yes,pdf-01
 papers/oa/2026/10.1186_s12874-026-02860-x.pdf,https://doi.org/10.1186/s12874-026-02860-x,,cc by-nc-nd,oa,none,2026-12-19,pdf,4c0013ab435b51e6d50c31be108c4c78ee653235631636d2ec7613166a794b4f,1859468,true,yes,pdf-01
+papers/oa/2026/10.1186_s12876-026-04820-7.pdf,https://doi.org/10.1186/s12876-026-04820-7,,cc by-nc-nd,oa,none,2026-12-19,pdf,ce1a5c1dfc7c07d11f7c4054622cbba734eb43e8eb497a094d362a4eb5bda43a,1756616,true,yes,pdf-01
 papers/oa/2026/10.1186_s12876-026-05143-3.pdf,https://doi.org/10.1186/s12876-026-05143-3,,cc by,oa,none,2026-12-19,pdf,0a236c19253311f63e4320964dbb7149cb708de99f69c687c43fccad74abe9e5,384844,false,yes,pdf-01
 papers/oa/2026/10.1186_s12877-026-07811-1.pdf,https://doi.org/10.1186/s12877-026-07811-1,,cc by-nc-nd,oa,none,2026-12-19,pdf,73e88fb85c241f1a656728ef6bf9cd59d113995d3fc9b4abb970df7cd1926e60,2014980,true,yes,pdf-01
 papers/oa/2026/10.1186_s12877-026-07961-2.pdf,https://doi.org/10.1186/s12877-026-07961-2,,cc by-nc-nd,oa,none,2026-12-19,pdf,b13c58ab330a17954b7be0532ce7d574ef2159c34d25ad813e38feec3727b802,616626,true,yes,pdf-01
@@ -345,6 +350,7 @@ papers/oa/2026/10.3389_fimmu.2026.1978654.pdf,https://doi.org/10.3389/fimmu.2026
 papers/oa/2026/10.3389_fimmu.2026.1989697.pdf,https://doi.org/10.3389/fimmu.2026.1989697,,cc by,oa,none,2026-12-19,pdf,ed2b0500a7cbfd0533706e1662a8b8b0f62ef343feb2dbe3695c0ab7f95f85f6,6931164,true,yes,pdf-01
 papers/oa/2026/10.3389_fimmu.2026.1990906.pdf,https://doi.org/10.3389/fimmu.2026.1990906,,cc by,oa,none,2026-12-19,pdf,9540e04ad954d8025eb0814fee68ad04d778c629515fbd310e60aee45ad6670b,6827537,true,yes,pdf-01
 papers/oa/2026/10.3389_fimmu.2026.2004373.pdf,https://doi.org/10.3389/fimmu.2026.2004373,,cc by,oa,none,2026-12-19,pdf,b904dc9d82bce7e02eb83bf5ba37a1d5fd8163cfd268b892daf487edad50b4f1,5247570,true,yes,pdf-01
+papers/oa/2026/10.3389_fimmu.2026.2024560.pdf,https://doi.org/10.3389/fimmu.2026.2024560,,cc by,oa,none,2026-12-19,pdf,ac57997e295f5b31229e79924c3879bfae8250e1de524b4fad84cd40a0a06be2,642216,true,yes,pdf-01
 papers/oa/2026/10.3389_fimmu.2026.2029993.pdf,https://doi.org/10.3389/fimmu.2026.2029993,,cc by,oa,none,2026-12-19,pdf,28d19b04e55b96d6467334c90560a570491e7cbe5818ed2585057a200d2efeea,955076,true,yes,pdf-01
 papers/oa/2026/10.3389_fmed.2026.1716648.pdf,https://doi.org/10.3389/fmed.2026.1716648,,cc by,oa,none,2026-12-19,pdf,6d92f8512450087aa681614c5355089bb8dc5bda17c258cffa9ecba7454be88b,1201203,true,yes,pdf-01
 papers/oa/2026/10.3389_fmed.2026.1742763.pdf,https://doi.org/10.3389/fmed.2026.1742763,,cc by,oa,none,2026-12-19,pdf,bd6af5be717f6ea061a3b54b1120158841f813ded7af050c2eca873a98d75514,3889001,true,yes,pdf-01
@@ -381,6 +387,7 @@ papers/oa/2026/10.3389_fmicb.2026.1971060.pdf,https://doi.org/10.3389/fmicb.2026
 papers/oa/2026/10.3389_fmicb.2026.2027955.pdf,https://doi.org/10.3389/fmicb.2026.2027955,,cc by,oa,none,2026-12-19,pdf,ba4126909db72ed4fd1b340ce49b852f40ee70d607b0876467ca7d4f80c9376b,5536084,true,yes,pdf-01
 papers/oa/2026/10.3389_fmolb.2026.1745458.pdf,https://doi.org/10.3389/fmolb.2026.1745458,,cc by,oa,none,2026-12-19,pdf,e7b27717f7b8557294c5f157c7c1c9b9fe96f47e058ec1a0f6f675eb5b4f8164,1488903,true,yes,pdf-01
 papers/oa/2026/10.3389_fnagi.2026.1807979.pdf,https://doi.org/10.3389/fnagi.2026.1807979,,cc by,oa,none,2026-12-19,pdf,d98cfdc588ac8151a1abd3fe4020b8253f1da04894ea9a757ac39fb6e154c64f,2076168,true,yes,pdf-01
+papers/oa/2026/10.3389_fnagi.2026.1839899.pdf,https://doi.org/10.3389/fnagi.2026.1839899,,cc by,oa,none,2026-12-19,pdf,2a2b5f0497a9ad62b7b05fbe5e24a1e26012905c89660307326c4efd2cb3118c,5322035,true,yes,pdf-01
 papers/oa/2026/10.3389_fneur.2026.1699872.pdf,https://doi.org/10.3389/fneur.2026.1699872,,cc by,oa,none,2026-12-19,pdf,d4996830f81a3e16bc4d10bb0b4eda5e06c0fc75762825755fd7904e205a2492,951755,true,yes,pdf-01
 papers/oa/2026/10.3389_fneur.2026.1751043.pdf,https://doi.org/10.3389/fneur.2026.1751043,,cc by,oa,none,2026-12-19,pdf,365e0bcae2be62f0f70a7422459c990c5b342edcd90227d966d0ec945354e649,1615473,true,yes,pdf-01
 papers/oa/2026/10.3389_fneur.2026.1753649.pdf,https://doi.org/10.3389/fneur.2026.1753649,,cc by,oa,none,2026-12-19,pdf,559d2468ed42827bfd6066262d54ccfa4c965d7569d0c99e4acd923e62721c6a,356739,true,yes,pdf-01
@@ -468,6 +475,7 @@ papers/oa/2026/10.3389_fpsyg.2026.1773921.pdf,https://doi.org/10.3389/fpsyg.2026
 papers/oa/2026/10.3389_fpsyg.2026.1796873.pdf,https://doi.org/10.3389/fpsyg.2026.1796873,,cc by,oa,none,2026-12-19,pdf,602e8f95d58a82f27a03ae59edb3fd1b12dbc2619c025be4681e6a1dcb2bd3d0,516798,true,yes,pdf-01
 papers/oa/2026/10.3389_fpsyg.2026.1804412.pdf,https://doi.org/10.3389/fpsyg.2026.1804412,,cc by,oa,none,2026-12-19,pdf,727fa708b00fae3a2b4aa0d444326bdb5b48e17ab3d7b7d48fca3a1f1d15552a,918493,true,yes,pdf-01
 papers/oa/2026/10.3389_fpsyg.2026.1964381.pdf,https://doi.org/10.3389/fpsyg.2026.1964381,,cc by,oa,none,2026-12-19,pdf,3d1a01d165b0cfa681d323031f608dfc61eca655fb985b3db43729923915639c,4492481,true,yes,pdf-01
+papers/oa/2026/10.3389_fpsyt.2026.1781963.pdf,https://doi.org/10.3389/fpsyt.2026.1781963,,cc by,oa,none,2026-12-19,pdf,8fa3a3f6876e169e2a0665126d46c2c3b6e907332030dd4e6111a8426ca97ff1,297468,true,yes,pdf-01
 papers/oa/2026/10.3389_fpsyt.2026.1782288.pdf,https://doi.org/10.3389/fpsyt.2026.1782288,,cc by,oa,none,2026-12-19,pdf,3999d5e9554060637f0f5f122319a51c7e7693e9fd117b370110db2ecc6ff451,3748723,true,yes,pdf-01
 papers/oa/2026/10.3389_fpsyt.2026.1793066.pdf,https://doi.org/10.3389/fpsyt.2026.1793066,,cc by,oa,none,2026-12-19,pdf,e8af664b86dd6f5f11e4e9bd8aa8c7c2e7236d2c841caceaf6f5cdeadd07bb37,904099,true,yes,pdf-01
 papers/oa/2026/10.3389_fpsyt.2026.1827974.pdf,https://doi.org/10.3389/fpsyt.2026.1827974,,cc by,oa,none,2026-12-19,pdf,384dc9801df9610fe7cfb7d145258aa303b0c181c29c6b6169b6184e1f0eb3d8,1232736,true,yes,pdf-01
@@ -565,8 +573,8 @@ papers/oa/2026/10.7555_jbr.39.20250247.pdf,https://doi.org/10.7555/jbr.39.202502
 papers/oa/2026/10.7555_jbr.39.20250294.pdf,https://doi.org/10.7555/jbr.39.20250294,,cc by,oa,none,2026-12-19,pdf,70e7b8e9d3445d2d7a9f55363c8cd068586daf48617d8ad5e7afe7dfc8c0a91c,3718533,true,yes,pdf-01
 papers/oa/2026/10.7759_cureus.105111.pdf,https://doi.org/10.7759/cureus.105111,,cc by,oa,none,2026-12-19,pdf,68a9d3309cd3f9c24422f793828f5d29866459dcbd8f269fa37690beae91c7aa,3658516,true,yes,pdf-01
 papers/oa/2026/10.7759_cureus.106596.pdf,https://doi.org/10.7759/cureus.106596,,cc by,oa,none,2026-12-19,pdf,a9855766fc3152b7c423c90d32e52b6a8c3897b598fc67fa81b76e434df386f5,2675229,true,yes,pdf-01
-critiques/.state.json,,,,n/a,none,2026-12-19,json,,7496,,,core-01
-critiques/index.md,,,,n/a,none,2026-12-19,md,,50533,,,core-01
+critiques/.state.json,,,,n/a,none,2026-12-19,json,,8421,,,core-01
+critiques/index.md,,,,n/a,none,2026-12-19,md,,56602,,,core-01
 critiques/pilot_manifest.json,,,,n/a,none,2026-12-19,json,,10634,,,core-01
 critiques/10.1002_advs.76949/pass1.md,,,,n/a,none,2026-12-19,md,,2633,,,core-01
 critiques/10.1002_advs.76949/pass2.md,,,,n/a,none,2026-12-19,md,,2664,,,core-01
@@ -576,6 +584,14 @@ critiques/10.1148_radiol.250757/pass1.md,,,,n/a,none,2026-12-19,md,,2382,,,core-
 critiques/10.1148_radiol.250757/pass2.md,,,,n/a,none,2026-12-19,md,,2299,,,core-01
 critiques/10.1148_radiol.250757/pass3.md,,,,n/a,none,2026-12-19,md,,2154,,,core-01
 critiques/10.1148_radiol.250757/verdict.md,,,,n/a,none,2026-12-19,md,,3006,,,core-01
+critiques/10.3389_fimmu.2026.1933038/pass1.md,,,,n/a,none,2026-12-19,md,,3287,,,core-01
+critiques/10.3389_fimmu.2026.1933038/pass2.md,,,,n/a,none,2026-12-19,md,,3273,,,core-01
+critiques/10.3389_fimmu.2026.1933038/pass3.md,,,,n/a,none,2026-12-19,md,,3458,,,core-01
+critiques/10.3389_fimmu.2026.1933038/verdict.md,,,,n/a,none,2026-12-19,md,,3578,,,core-01
+critiques/10.3390_cells15191722/pass1.md,,,,n/a,none,2026-12-19,md,,2521,,,core-01
+critiques/10.3390_cells15191722/pass2.md,,,,n/a,none,2026-12-19,md,,2359,,,core-01
+critiques/10.3390_cells15191722/pass3.md,,,,n/a,none,2026-12-19,md,,1971,,,core-01
+critiques/10.3390_cells15191722/verdict.md,,,,n/a,none,2026-12-19,md,,3345,,,core-01
 critiques/10.1016_j.brainres.2026.150220/pass1.md,,,,n/a,none,2026-12-19,md,,2406,,,core-01
 critiques/10.1016_j.brainres.2026.150220/pass2.md,,,,n/a,none,2026-12-19,md,,2051,,,core-01
 critiques/10.1016_j.brainres.2026.150220/pass3.md,,,,n/a,none,2026-12-19,md,,2121,,,core-01
@@ -700,6 +716,14 @@ critiques/10.1155_np_8425060/pass1.md,,,,n/a,none,2026-12-19,md,,2626,,,core-01
 critiques/10.1155_np_8425060/pass2.md,,,,n/a,none,2026-12-19,md,,2579,,,core-01
 critiques/10.1155_np_8425060/pass3.md,,,,n/a,none,2026-12-19,md,,2607,,,core-01
 critiques/10.1155_np_8425060/verdict.md,,,,n/a,none,2026-12-19,md,,4097,,,core-01
+critiques/10.2147_dddt.s593587/pass1.md,,,,n/a,none,2026-12-19,md,,3247,,,core-01
+critiques/10.2147_dddt.s593587/pass2.md,,,,n/a,none,2026-12-19,md,,3295,,,core-01
+critiques/10.2147_dddt.s593587/pass3.md,,,,n/a,none,2026-12-19,md,,3881,,,core-01
+critiques/10.2147_dddt.s593587/verdict.md,,,,n/a,none,2026-12-19,md,,4949,,,core-01
+critiques/10.31083_fbl54785/pass1.md,,,,n/a,none,2026-12-19,md,,2333,,,core-01
+critiques/10.31083_fbl54785/pass2.md,,,,n/a,none,2026-12-19,md,,2327,,,core-01
+critiques/10.31083_fbl54785/pass3.md,,,,n/a,none,2026-12-19,md,,2142,,,core-01
+critiques/10.31083_fbl54785/verdict.md,,,,n/a,none,2026-12-19,md,,4265,,,core-01
 critiques/10.1016_j.jconrel.2025.114427/pass1.md,,,,n/a,none,2026-12-19,md,,2601,,,core-01
 critiques/10.1016_j.jconrel.2025.114427/pass2.md,,,,n/a,none,2026-12-19,md,,2556,,,core-01
 critiques/10.1016_j.jconrel.2025.114427/pass3.md,,,,n/a,none,2026-12-19,md,,2650,,,core-01
@@ -716,6 +740,10 @@ critiques/10.1111_add.70713/pass1.md,,,,n/a,none,2026-12-19,md,,2313,,,core-01
 critiques/10.1111_add.70713/pass2.md,,,,n/a,none,2026-12-19,md,,1928,,,core-01
 critiques/10.1111_add.70713/pass3.md,,,,n/a,none,2026-12-19,md,,2119,,,core-01
 critiques/10.1111_add.70713/verdict.md,,,,n/a,none,2026-12-19,md,,3108,,,core-01
+critiques/10.1002_advs.202524090/pass1.md,,,,n/a,none,2026-12-19,md,,2597,,,core-01
+critiques/10.1002_advs.202524090/pass2.md,,,,n/a,none,2026-12-19,md,,2288,,,core-01
+critiques/10.1002_advs.202524090/pass3.md,,,,n/a,none,2026-12-19,md,,2130,,,core-01
+critiques/10.1002_advs.202524090/verdict.md,,,,n/a,none,2026-12-19,md,,3955,,,core-01
 critiques/10.1111_1751-7915.70431/pass1.md,,,,n/a,none,2026-12-19,md,,2312,,,core-01
 critiques/10.1111_1751-7915.70431/pass2.md,,,,n/a,none,2026-12-19,md,,2428,,,core-01
 critiques/10.1111_1751-7915.70431/pass3.md,,,,n/a,none,2026-12-19,md,,2516,,,core-01
@@ -724,6 +752,10 @@ critiques/10.1038_s41591-026-04585-2/pass1.md,,,,n/a,none,2026-12-19,md,,3869,,,
 critiques/10.1038_s41591-026-04585-2/pass2.md,,,,n/a,none,2026-12-19,md,,3355,,,core-01
 critiques/10.1038_s41591-026-04585-2/pass3.md,,,,n/a,none,2026-12-19,md,,3056,,,core-01
 critiques/10.1038_s41591-026-04585-2/verdict.md,,,,n/a,none,2026-12-19,md,,3375,,,core-01
+critiques/10.1186_s12877-026-08261-5/pass1.md,,,,n/a,none,2026-12-19,md,,2272,,,core-01
+critiques/10.1186_s12877-026-08261-5/pass2.md,,,,n/a,none,2026-12-19,md,,2413,,,core-01
+critiques/10.1186_s12877-026-08261-5/pass3.md,,,,n/a,none,2026-12-19,md,,2033,,,core-01
+critiques/10.1186_s12877-026-08261-5/verdict.md,,,,n/a,none,2026-12-19,md,,3759,,,core-01
 critiques/10.1155_ijfo_1979133/pass1.md,,,,n/a,none,2026-12-19,md,,2442,,,core-01
 critiques/10.1155_ijfo_1979133/pass2.md,,,,n/a,none,2026-12-19,md,,2129,,,core-01
 critiques/10.1155_ijfo_1979133/pass3.md,,,,n/a,none,2026-12-19,md,,1992,,,core-01
@@ -745,6 +777,7 @@ critiques/_batches/batch_06.json,,,,n/a,none,2026-12-19,json,,11608,,,core-01
 critiques/_batches/batch_07.json,,,,n/a,none,2026-12-19,json,,11519,,,core-01
 critiques/_batches/batch_08.json,,,,n/a,none,2026-12-19,json,,11725,,,core-01
 critiques/_batches/batch_09.json,,,,n/a,none,2026-12-19,json,,11822,,,core-01
+critiques/_batches/batch_10.json,,,,n/a,none,2026-12-19,json,,11408,,,core-01
 critiques/10.1186_s12876-026-05012-z/pass1.md,,,,n/a,none,2026-12-19,md,,2574,,,core-01
 critiques/10.1186_s12876-026-05012-z/pass2.md,,,,n/a,none,2026-12-19,md,,2640,,,core-01
 critiques/10.1186_s12876-026-05012-z/pass3.md,,,,n/a,none,2026-12-19,md,,2748,,,core-01
@@ -853,6 +886,14 @@ critiques/10.1111_jan.70675/pass1.md,,,,n/a,none,2026-12-19,md,,2452,,,core-01
 critiques/10.1111_jan.70675/pass2.md,,,,n/a,none,2026-12-19,md,,2305,,,core-01
 critiques/10.1111_jan.70675/pass3.md,,,,n/a,none,2026-12-19,md,,2273,,,core-01
 critiques/10.1111_jan.70675/verdict.md,,,,n/a,none,2026-12-19,md,,3534,,,core-01
+critiques/10.1080_15548627.2026.2676795/pass1.md,,,,n/a,none,2026-12-19,md,,2673,,,core-01
+critiques/10.1080_15548627.2026.2676795/pass2.md,,,,n/a,none,2026-12-19,md,,2339,,,core-01
+critiques/10.1080_15548627.2026.2676795/pass3.md,,,,n/a,none,2026-12-19,md,,2293,,,core-01
+critiques/10.1080_15548627.2026.2676795/verdict.md,,,,n/a,none,2026-12-19,md,,3812,,,core-01
+critiques/10.1007_s00464-026-13385-1/pass1.md,,,,n/a,none,2026-12-19,md,,2578,,,core-01
+critiques/10.1007_s00464-026-13385-1/pass2.md,,,,n/a,none,2026-12-19,md,,2461,,,core-01
+critiques/10.1007_s00464-026-13385-1/pass3.md,,,,n/a,none,2026-12-19,md,,2706,,,core-01
+critiques/10.1007_s00464-026-13385-1/verdict.md,,,,n/a,none,2026-12-19,md,,3477,,,core-01
 critiques/10.3389_fpubh.2026.1830537/pass1.md,,,,n/a,none,2026-12-19,md,,3857,,,core-01
 critiques/10.3389_fpubh.2026.1830537/pass2.md,,,,n/a,none,2026-12-19,md,,3764,,,core-01
 critiques/10.3389_fpubh.2026.1830537/pass3.md,,,,n/a,none,2026-12-19,md,,3809,,,core-01
@@ -865,6 +906,10 @@ critiques/10.2147_dddt.s664435/pass1.md,,,,n/a,none,2026-12-19,md,,3758,,,core-0
 critiques/10.2147_dddt.s664435/pass2.md,,,,n/a,none,2026-12-19,md,,3594,,,core-01
 critiques/10.2147_dddt.s664435/pass3.md,,,,n/a,none,2026-12-19,md,,3936,,,core-01
 critiques/10.2147_dddt.s664435/verdict.md,,,,n/a,none,2026-12-19,md,,3219,,,core-01
+critiques/10.1016_j.aca.2026.345391/pass1.md,,,,n/a,none,2026-12-19,md,,2329,,,core-01
+critiques/10.1016_j.aca.2026.345391/pass2.md,,,,n/a,none,2026-12-19,md,,2428,,,core-01
+critiques/10.1016_j.aca.2026.345391/pass3.md,,,,n/a,none,2026-12-19,md,,2274,,,core-01
+critiques/10.1016_j.aca.2026.345391/verdict.md,,,,n/a,none,2026-12-19,md,,4056,,,core-01
 critiques/10.1111_jdi.70506/pass1.md,,,,n/a,none,2026-12-19,md,,2365,,,core-01
 critiques/10.1111_jdi.70506/pass2.md,,,,n/a,none,2026-12-19,md,,2372,,,core-01
 critiques/10.1111_jdi.70506/pass3.md,,,,n/a,none,2026-12-19,md,,2323,,,core-01
@@ -873,6 +918,10 @@ critiques/10.1038_s41387-026-00411-3/pass1.md,,,,n/a,none,2026-12-19,md,,3897,,,
 critiques/10.1038_s41387-026-00411-3/pass2.md,,,,n/a,none,2026-12-19,md,,3743,,,core-01
 critiques/10.1038_s41387-026-00411-3/pass3.md,,,,n/a,none,2026-12-19,md,,3425,,,core-01
 critiques/10.1038_s41387-026-00411-3/verdict.md,,,,n/a,none,2026-12-19,md,,4297,,,core-01
+critiques/10.3389_fphys.2026.1976783/pass1.md,,,,n/a,none,2026-12-19,md,,3377,,,core-01
+critiques/10.3389_fphys.2026.1976783/pass2.md,,,,n/a,none,2026-12-19,md,,3077,,,core-01
+critiques/10.3389_fphys.2026.1976783/pass3.md,,,,n/a,none,2026-12-19,md,,3391,,,core-01
+critiques/10.3389_fphys.2026.1976783/verdict.md,,,,n/a,none,2026-12-19,md,,3347,,,core-01
 critiques/10.1016_j.phymed.2026.158710/pass1.md,,,,n/a,none,2026-12-19,md,,2950,,,core-01
 critiques/10.1016_j.phymed.2026.158710/pass2.md,,,,n/a,none,2026-12-19,md,,2745,,,core-01
 critiques/10.1016_j.phymed.2026.158710/pass3.md,,,,n/a,none,2026-12-19,md,,2777,,,core-01
@@ -909,6 +958,10 @@ critiques/10.1148_radiol.253968/pass1.md,,,,n/a,none,2026-12-19,md,,2339,,,core-
 critiques/10.1148_radiol.253968/pass2.md,,,,n/a,none,2026-12-19,md,,2205,,,core-01
 critiques/10.1148_radiol.253968/pass3.md,,,,n/a,none,2026-12-19,md,,2214,,,core-01
 critiques/10.1148_radiol.253968/verdict.md,,,,n/a,none,2026-12-19,md,,2341,,,core-01
+critiques/10.3389_fbioe.2025.1576524/pass1.md,,,,n/a,none,2026-12-19,md,,2431,,,core-01
+critiques/10.3389_fbioe.2025.1576524/pass2.md,,,,n/a,none,2026-12-19,md,,2521,,,core-01
+critiques/10.3389_fbioe.2025.1576524/pass3.md,,,,n/a,none,2026-12-19,md,,2264,,,core-01
+critiques/10.3389_fbioe.2025.1576524/verdict.md,,,,n/a,none,2026-12-19,md,,3943,,,core-01
 critiques/10.1021_acsami.6c02880/pass1.md,,,,n/a,none,2026-12-19,md,,2625,,,core-01
 critiques/10.1021_acsami.6c02880/pass2.md,,,,n/a,none,2026-12-19,md,,2778,,,core-01
 critiques/10.1021_acsami.6c02880/pass3.md,,,,n/a,none,2026-12-19,md,,3014,,,core-01
@@ -921,6 +974,10 @@ critiques/10.1016_j.celrep.2026.118329/pass1.md,,,,n/a,none,2026-12-19,md,,2233,
 critiques/10.1016_j.celrep.2026.118329/pass2.md,,,,n/a,none,2026-12-19,md,,2291,,,core-01
 critiques/10.1016_j.celrep.2026.118329/pass3.md,,,,n/a,none,2026-12-19,md,,2476,,,core-01
 critiques/10.1016_j.celrep.2026.118329/verdict.md,,,,n/a,none,2026-12-19,md,,4084,,,core-01
+critiques/10.1007_s12072-026-11039-x/pass1.md,,,,n/a,none,2026-12-19,md,,2510,,,core-01
+critiques/10.1007_s12072-026-11039-x/pass2.md,,,,n/a,none,2026-12-19,md,,2261,,,core-01
+critiques/10.1007_s12072-026-11039-x/pass3.md,,,,n/a,masked,2026-12-19,md,,2410,,,core-01
+critiques/10.1007_s12072-026-11039-x/verdict.md,,,,n/a,masked,2026-12-19,md,,3069,,,core-01
 critiques/10.1093_nar_gkag1066/pass1.md,,,,n/a,none,2026-12-19,md,,2495,,,core-01
 critiques/10.1093_nar_gkag1066/pass2.md,,,,n/a,none,2026-12-19,md,,2752,,,core-01
 critiques/10.1093_nar_gkag1066/pass3.md,,,,n/a,none,2026-12-19,md,,2734,,,core-01
@@ -977,6 +1034,10 @@ critiques/10.1002_brb3.71613/pass1.md,,,,n/a,none,2026-12-19,md,,2915,,,core-01
 critiques/10.1002_brb3.71613/pass2.md,,,,n/a,none,2026-12-19,md,,2909,,,core-01
 critiques/10.1002_brb3.71613/pass3.md,,,,n/a,none,2026-12-19,md,,2750,,,core-01
 critiques/10.1002_brb3.71613/verdict.md,,,,n/a,none,2026-12-19,md,,2436,,,core-01
+critiques/10.1016_j.smrv.2026.102301/pass1.md,,,,n/a,none,2026-12-19,md,,2356,,,core-01
+critiques/10.1016_j.smrv.2026.102301/pass2.md,,,,n/a,none,2026-12-19,md,,2277,,,core-01
+critiques/10.1016_j.smrv.2026.102301/pass3.md,,,,n/a,none,2026-12-19,md,,2328,,,core-01
+critiques/10.1016_j.smrv.2026.102301/verdict.md,,,,n/a,none,2026-12-19,md,,4759,,,core-01
 critiques/10.1002_ccr3.73738/pass1.md,,,,n/a,none,2026-12-19,md,,2438,,,core-01
 critiques/10.1002_ccr3.73738/pass2.md,,,,n/a,none,2026-12-19,md,,2529,,,core-01
 critiques/10.1002_ccr3.73738/pass3.md,,,,n/a,none,2026-12-19,md,,2574,,,core-01
@@ -1041,6 +1102,10 @@ critiques/10.1002_advs.78662/pass1.md,,,,n/a,none,2026-12-19,md,,2602,,,core-01
 critiques/10.1002_advs.78662/pass2.md,,,,n/a,none,2026-12-19,md,,2552,,,core-01
 critiques/10.1002_advs.78662/pass3.md,,,,n/a,none,2026-12-19,md,,2387,,,core-01
 critiques/10.1002_advs.78662/verdict.md,,,,n/a,none,2026-12-19,md,,3860,,,core-01
+critiques/10.3389_fneur.2026.1903721/pass1.md,,,,n/a,none,2026-12-19,md,,3530,,,core-01
+critiques/10.3389_fneur.2026.1903721/pass2.md,,,,n/a,none,2026-12-19,md,,3822,,,core-01
+critiques/10.3389_fneur.2026.1903721/pass3.md,,,,n/a,none,2026-12-19,md,,3538,,,core-01
+critiques/10.3389_fneur.2026.1903721/verdict.md,,,,n/a,none,2026-12-19,md,,3766,,,core-01
 critiques/10.3389_fpubh.2026.1880890/pass1.md,,,,n/a,none,2026-12-19,md,,2451,,,core-01
 critiques/10.3389_fpubh.2026.1880890/pass2.md,,,,n/a,none,2026-12-19,md,,2439,,,core-01
 critiques/10.3389_fpubh.2026.1880890/pass3.md,,,,n/a,none,2026-12-19,md,,2325,,,core-01
@@ -1081,6 +1146,10 @@ critiques/10.1007_s00784-026-07188-w/pass1.md,,,,n/a,none,2026-12-19,md,,2752,,,
 critiques/10.1007_s00784-026-07188-w/pass2.md,,,,n/a,none,2026-12-19,md,,2722,,,core-01
 critiques/10.1007_s00784-026-07188-w/pass3.md,,,,n/a,none,2026-12-19,md,,2812,,,core-01
 critiques/10.1007_s00784-026-07188-w/verdict.md,,,,n/a,none,2026-12-19,md,,3047,,,core-01
+critiques/10.1096_fj.202504165r/pass1.md,,,,n/a,none,2026-12-19,md,,2463,,,core-01
+critiques/10.1096_fj.202504165r/pass2.md,,,,n/a,none,2026-12-19,md,,2005,,,core-01
+critiques/10.1096_fj.202504165r/pass3.md,,,,n/a,none,2026-12-19,md,,2092,,,core-01
+critiques/10.1096_fj.202504165r/verdict.md,,,,n/a,none,2026-12-19,md,,3511,,,core-01
 critiques/10.3389_fsurg.2026.1956625/pass1.md,,,,n/a,none,2026-12-19,md,,4100,,,core-01
 critiques/10.3389_fsurg.2026.1956625/pass2.md,,,,n/a,none,2026-12-19,md,,4128,,,core-01
 critiques/10.3389_fsurg.2026.1956625/pass3.md,,,,n/a,none,2026-12-19,md,,3822,,,core-01
@@ -1105,6 +1174,10 @@ critiques/10.3389_fpubh.2026.1954409/pass1.md,,,,n/a,none,2026-12-19,md,,3454,,,
 critiques/10.3389_fpubh.2026.1954409/pass2.md,,,,n/a,none,2026-12-19,md,,3717,,,core-01
 critiques/10.3389_fpubh.2026.1954409/pass3.md,,,,n/a,none,2026-12-19,md,,3519,,,core-01
 critiques/10.3389_fpubh.2026.1954409/verdict.md,,,,n/a,none,2026-12-19,md,,3695,,,core-01
+critiques/10.1186_s12883-026-05219-3/pass1.md,,,,n/a,none,2026-12-19,md,,2292,,,core-01
+critiques/10.1186_s12883-026-05219-3/pass2.md,,,,n/a,none,2026-12-19,md,,2460,,,core-01
+critiques/10.1186_s12883-026-05219-3/pass3.md,,,,n/a,none,2026-12-19,md,,2233,,,core-01
+critiques/10.1186_s12883-026-05219-3/verdict.md,,,,n/a,none,2026-12-19,md,,4276,,,core-01
 critiques/10.1016_j.medcli.2024.10.006/pass1.md,,,,n/a,none,2026-12-19,md,,2450,,,core-01
 critiques/10.1016_j.medcli.2024.10.006/pass2.md,,,,n/a,none,2026-12-19,md,,2562,,,core-01
 critiques/10.1016_j.medcli.2024.10.006/pass3.md,,,,n/a,none,2026-12-19,md,,2394,,,core-01
@@ -1181,6 +1254,7 @@ critiques/10.1186_s12964-025-02617-x/pass1.md,,,,n/a,none,2026-12-19,md,,2482,,,
 critiques/10.1186_s12964-025-02617-x/pass2.md,,,,n/a,none,2026-12-19,md,,2293,,,core-01
 critiques/10.1186_s12964-025-02617-x/pass3.md,,,,n/a,none,2026-12-19,md,,2217,,,core-01
 critiques/10.1186_s12964-025-02617-x/verdict.md,,,,n/a,none,2026-12-19,md,,4154,,,core-01
+critiques/_texts/10.1002_advs.202524090.txt,,,,n/a,none,2026-12-19,other,,3678,,,core-01
 critiques/_texts/10.1002_advs.76381.txt,,,,n/a,none,2026-12-19,other,,2013,,,core-01
 critiques/_texts/10.1002_advs.76949.txt,,,,n/a,none,2026-12-19,other,,2728,,,core-01
 critiques/_texts/10.1002_advs.77666.txt,,,,n/a,none,2026-12-19,other,,2242,,,core-01
@@ -1206,19 +1280,25 @@ critiques/_texts/10.1002_ueg2.70235.txt,,,,n/a,none,2026-12-19,other,,490,,,core
 critiques/_texts/10.1007_s00018-026-06328-5.txt,,,,n/a,none,2026-12-19,other,,2562,,,core-01
 critiques/_texts/10.1007_s00216-026-06760-3.txt,,,,n/a,none,2026-12-19,other,,2010,,,core-01
 critiques/_texts/10.1007_s00408-026-00904-z.txt,,,,n/a,none,2026-12-19,other,,2853,,,core-01
+critiques/_texts/10.1007_s00464-026-13385-1.txt,,,,n/a,none,2026-12-19,other,,2409,,,core-01
 critiques/_texts/10.1007_s00784-026-07188-w.txt,,,,n/a,none,2026-12-19,other,,3555,,,core-01
 critiques/_texts/10.1007_s10278-026-02286-3.txt,,,,n/a,none,2026-12-19,other,,2179,,,core-01
 critiques/_texts/10.1007_s10620-026-10006-8.txt,,,,n/a,none,2026-12-19,other,,644,,,core-01
 critiques/_texts/10.1007_s11064-026-04794-8.txt,,,,n/a,none,2026-12-19,other,,2371,,,core-01
 critiques/_texts/10.1007_s11096-025-02064-1.txt,,,,n/a,none,2026-12-19,other,,3209,,,core-01
 critiques/_texts/10.1007_s11096-026-02239-4.txt,,,,n/a,none,2026-12-19,other,,45228,,,core-01
+critiques/_texts/10.1007_s11701-026-03747-1.txt,,,,n/a,none,2026-12-19,other,,3251,,,core-01
+critiques/_texts/10.1007_s12072-026-11039-x.txt,,,,n/a,none,2026-12-19,other,,568,,,core-01
 critiques/_texts/10.1007_s12264-025-01534-w.txt,,,,n/a,none,2026-12-19,other,,76323,,,core-01
 critiques/_texts/10.1007_s12265-025-10723-x.txt,,,,n/a,none,2026-12-19,other,,68356,,,core-01
 critiques/_texts/10.1007_s12672-026-04831-6.txt,,,,n/a,none,2026-12-19,other,,2952,,,core-01
+critiques/_texts/10.1007_s40615-026-03179-5.txt,,,,n/a,none,2026-12-19,other,,2532,,,core-01
 critiques/_texts/10.1007_s43032-021-00700-5.txt,,,,n/a,none,2026-12-19,other,,2576,,,core-01
+critiques/_texts/10.1016_j.aca.2026.345391.txt,,,,n/a,none,2026-12-19,other,,2727,,,core-01
 critiques/_texts/10.1016_j.ajg.2026.11.002.txt,,,,n/a,none,2026-12-19,other,,2601,,,core-01
 critiques/_texts/10.1016_j.ajog.2023.03.005.txt,,,,n/a,none,2026-12-19,other,,3695,,,core-01
 critiques/_texts/10.1016_j.apsb.2026.05.031.txt,,,,n/a,none,2026-12-19,other,,1979,,,core-01
+critiques/_texts/10.1016_j.bmcl.2025.130502.txt,,,,n/a,none,2026-12-19,other,,1996,,,core-01
 critiques/_texts/10.1016_j.brainres.2026.150220.txt,,,,n/a,none,2026-12-19,other,,3148,,,core-01
 critiques/_texts/10.1016_j.canlet.2026.218446.txt,,,,n/a,none,2026-12-19,other,,3368,,,core-01
 critiques/_texts/10.1016_j.ccell.2026.07.016.txt,,,,n/a,none,2026-12-19,other,,1940,,,core-01
@@ -1238,12 +1318,14 @@ critiques/_texts/10.1016_j.ibneur.2026.03.013.txt,,,,n/a,none,2026-12-19,other,,
 critiques/_texts/10.1016_j.ibneur.2026.09.001.txt,,,,n/a,none,2026-12-19,other,,2641,,,core-01
 critiques/_texts/10.1016_j.ijbiomac.2026.153810.txt,,,,n/a,none,2026-12-19,other,,767,,,core-01
 critiques/_texts/10.1016_j.imbio.2020.151936.txt,,,,n/a,none,2026-12-19,other,,1744,,,core-01
+critiques/_texts/10.1016_j.isci.2025.114614.txt,,,,n/a,none,2026-12-19,other,,2306,,,core-01
 critiques/_texts/10.1016_j.isci.2026.118369.txt,,,,n/a,none,2026-12-19,other,,1415,,,core-01
 critiques/_texts/10.1016_j.isci.2026.118444.txt,,,,n/a,none,2026-12-19,other,,2459,,,core-01
 critiques/_texts/10.1016_j.jconrel.2025.114427.txt,,,,n/a,none,2026-12-19,other,,2611,,,core-01
 critiques/_texts/10.1016_j.jprot.2025.105383.txt,,,,n/a,none,2026-12-19,other,,3385,,,core-01
 critiques/_texts/10.1016_j.medcli.2024.10.006.txt,,,,n/a,none,2026-12-19,other,,2391,,,core-01
 critiques/_texts/10.1016_j.nepr.2026.104970.txt,,,,n/a,none,2026-12-19,other,,2520,,,core-01
+critiques/_texts/10.1016_j.neulet.2024.137952.txt,,,,n/a,none,2026-12-19,other,,1720,,,core-01
 critiques/_texts/10.1016_j.neuropharm.2026.111193.txt,,,,n/a,none,2026-12-19,other,,2739,,,core-01
 critiques/_texts/10.1016_j.neuroscience.2025.12.056.txt,,,,n/a,none,2026-12-19,other,,2261,,,core-01
 critiques/_texts/10.1016_j.phymed.2026.158492.txt,,,,n/a,none,2026-12-19,other,,3184,,,core-01
@@ -1254,6 +1336,7 @@ critiques/_texts/10.1016_j.psychres.2026.117632.txt,,,,n/a,none,2026-12-19,other
 critiques/_texts/10.1016_j.redox.2026.104358.txt,,,,n/a,none,2026-12-19,other,,2379,,,core-01
 critiques/_texts/10.1016_j.redox.2026.104377.txt,,,,n/a,none,2026-12-19,other,,2407,,,core-01
 critiques/_texts/10.1016_j.redox.2026.104490.txt,,,,n/a,none,2026-12-19,other,,2993,,,core-01
+critiques/_texts/10.1016_j.smrv.2026.102301.txt,,,,n/a,none,2026-12-19,other,,3168,,,core-01
 critiques/_texts/10.1016_j.xcrm.2026.103226.txt,,,,n/a,none,2026-12-19,other,,1960,,,core-01
 critiques/_texts/10.1021_acs.analchem.6c02156.txt,,,,n/a,none,2026-12-19,other,,2252,,,core-01
 critiques/_texts/10.1021_acs.jcim.5c03239.txt,,,,n/a,none,2026-12-19,other,,2529,,,core-01
@@ -1262,6 +1345,7 @@ critiques/_texts/10.1021_acsami.6c02880.txt,,,,n/a,none,2026-12-19,other,,2933,,
 critiques/_texts/10.1021_acsnano.5c15064.txt,,,,n/a,none,2026-12-19,other,,2069,,,core-01
 critiques/_texts/10.1038_s41380-026-03836-5.txt,,,,n/a,none,2026-12-19,other,,2908,,,core-01
 critiques/_texts/10.1038_s41387-026-00411-3.txt,,,,n/a,none,2026-12-19,other,,46536,,,core-01
+critiques/_texts/10.1038_s41401-025-01667-8.txt,,,,n/a,none,2026-12-19,other,,2080,,,core-01
 critiques/_texts/10.1038_s41418-026-01750-5.txt,,,,n/a,none,2026-12-19,other,,2249,,,core-01
 critiques/_texts/10.1038_s41419-026-08886-9.txt,,,,n/a,none,2026-12-19,other,,99614,,,core-01
 critiques/_texts/10.1038_s41420-026-03502-3.txt,,,,n/a,none,2026-12-19,other,,2796,,,core-01
@@ -1280,12 +1364,14 @@ critiques/_texts/10.1080_13813455.2026.2771428.txt,,,,n/a,none,2026-12-19,other,
 critiques/_texts/10.1080_14647273.2026.2767992.txt,,,,n/a,none,2026-12-19,other,,2470,,,core-01
 critiques/_texts/10.1080_14737159.2026.2769057.txt,,,,n/a,none,2026-12-19,other,,2242,,,core-01
 critiques/_texts/10.1080_14767058.2026.2640649.txt,,,,n/a,none,2026-12-19,other,,2793,,,core-01
+critiques/_texts/10.1080_15548627.2026.2676795.txt,,,,n/a,none,2026-12-19,other,,2938,,,core-01
 critiques/_texts/10.1088_1741-2552_ae730b.txt,,,,n/a,none,2026-12-19,other,,2627,,,core-01
 critiques/_texts/10.1088_2057-1976_aea7a1.txt,,,,n/a,none,2026-12-19,other,,2116,,,core-01
 critiques/_texts/10.1093_ajrccm_aamag380.txt,,,,n/a,none,2026-12-19,other,,1365,,,core-01
 critiques/_texts/10.1093_jmcb_mjag003.txt,,,,n/a,none,2026-12-19,other,,2343,,,core-01
 critiques/_texts/10.1093_nar_gkag1066.txt,,,,n/a,none,2026-12-19,other,,2221,,,core-01
 critiques/_texts/10.1093_nar_gkag173.txt,,,,n/a,none,2026-12-19,other,,2069,,,core-01
+critiques/_texts/10.1096_fj.202504165r.txt,,,,n/a,none,2026-12-19,other,,2880,,,core-01
 critiques/_texts/10.1111_1751-7915.70336.txt,,,,n/a,none,2026-12-19,other,,1908,,,core-01
 critiques/_texts/10.1111_1751-7915.70431.txt,,,,n/a,none,2026-12-19,other,,2580,,,core-01
 critiques/_texts/10.1111_acel.70681.txt,,,,n/a,none,2026-12-19,other,,2716,,,core-01
@@ -1313,6 +1399,8 @@ critiques/_texts/10.1186_s12871-026-04235-7.txt,,,,n/a,none,2026-12-19,other,,45
 critiques/_texts/10.1186_s12876-026-05012-z.txt,,,,n/a,none,2026-12-19,other,,2186,,,core-01
 critiques/_texts/10.1186_s12876-026-05143-3.txt,,,,n/a,none,2026-12-19,other,,37034,,,core-01
 critiques/_texts/10.1186_s12876-026-05286-3.txt,,,,n/a,none,2026-12-19,other,,3457,,,core-01
+critiques/_texts/10.1186_s12877-026-08261-5.txt,,,,n/a,none,2026-12-19,other,,3015,,,core-01
+critiques/_texts/10.1186_s12883-026-05219-3.txt,,,,n/a,none,2026-12-19,other,,2650,,,core-01
 critiques/_texts/10.1186_s12885-026-16592-0.txt,,,,n/a,none,2026-12-19,other,,4554,,,core-01
 critiques/_texts/10.1186_s12889-026-28703-4.txt,,,,n/a,none,2026-12-19,other,,2592,,,core-01
 critiques/_texts/10.1186_s12916-026-05119-w.txt,,,,n/a,none,2026-12-19,other,,88904,,,core-01
@@ -1328,6 +1416,8 @@ critiques/_texts/10.1186_s13690-026-02125-5.txt,,,,n/a,none,2026-12-19,other,,31
 critiques/_texts/10.1186_s40035-026-00579-9.txt,,,,n/a,none,2026-12-19,other,,121481,,,core-01
 critiques/_texts/10.1186_s40510-026-00635-0.txt,,,,n/a,none,2026-12-19,other,,74842,,,core-01
 critiques/_texts/10.1186_s41747-026-00776-1.txt,,,,n/a,none,2026-12-19,other,,59050,,,core-01
+critiques/_texts/10.1371_journal.pone.0323683.txt,,,,n/a,none,2026-12-19,other,,2649,,,core-01
+critiques/_texts/10.1515_jpem-2025-0557.txt,,,,n/a,none,2026-12-19,other,,2308,,,core-01
 critiques/_texts/10.15326_jcopdf.2026.0775.txt,,,,n/a,none,2026-12-19,other,,2723,,,core-01
 critiques/_texts/10.17235_reed.2024.10976_2024.txt,,,,n/a,none,2026-12-19,other,,1027,,,core-01
 critiques/_texts/10.17305_bb.2026.13546.txt,,,,n/a,none,2026-12-19,other,,2503,,,core-01
@@ -1338,6 +1428,7 @@ critiques/_texts/10.21037_jtd-2026-3168.txt,,,,n/a,none,2026-12-19,other,,41282,
 critiques/_texts/10.21037_tcr-2026-1-0320.txt,,,,n/a,none,2026-12-19,other,,2845,,,core-01
 critiques/_texts/10.21037_tcr-2026-2403.txt,,,,n/a,none,2026-12-19,other,,3847,,,core-01
 critiques/_texts/10.2147_cmar.s569802.txt,,,,n/a,none,2026-12-19,other,,24916,,,core-01
+critiques/_texts/10.2147_dddt.s593587.txt,,,,n/a,none,2026-12-19,other,,83681,,,core-01
 critiques/_texts/10.2147_dddt.s651414.txt,,,,n/a,none,2026-12-19,other,,52271,,,core-01
 critiques/_texts/10.2147_dddt.s664435.txt,,,,n/a,none,2026-12-19,other,,9740,,,core-01
 critiques/_texts/10.2147_dmso.s557710.txt,,,,n/a,none,2026-12-19,other,,68435,,,core-01
@@ -1352,12 +1443,15 @@ critiques/_texts/10.2147_jmdh.s639261.txt,,,,n/a,none,2026-12-19,other,,54658,,,
 critiques/_texts/10.2147_ppa.s625768.txt,,,,n/a,none,2026-12-19,other,,71017,,,core-01
 critiques/_texts/10.2196_92184.txt,,,,n/a,none,2026-12-19,other,,4013,,,core-01
 critiques/_texts/10.2214_ajr.26.34512.txt,,,,n/a,none,2026-12-19,other,,661,,,core-01
+critiques/_texts/10.31083_fbl54785.txt,,,,n/a,none,2026-12-19,other,,2024,,,core-01
 critiques/_texts/10.31083_j.jin2307137.txt,,,,n/a,none,2026-12-19,other,,2785,,,core-01
 critiques/_texts/10.31083_jin47653.txt,,,,n/a,none,2026-12-19,other,,1752,,,core-01
 critiques/_texts/10.31083_rcm46493.txt,,,,n/a,none,2026-12-19,other,,38798,,,core-01
 critiques/_texts/10.31083_rcm54498.txt,,,,n/a,none,2026-12-19,other,,64746,,,core-01
 critiques/_texts/10.32604_or.2025.070893.txt,,,,n/a,none,2026-12-19,other,,43978,,,core-01
+critiques/_texts/10.3389_fbioe.2025.1576524.txt,,,,n/a,none,2026-12-19,other,,2086,,,core-01
 critiques/_texts/10.3389_fchem.2026.1761329.txt,,,,n/a,none,2026-12-19,other,,2137,,,core-01
+critiques/_texts/10.3389_fcimb.2026.1731736.txt,,,,n/a,none,2026-12-19,other,,2605,,,core-01
 critiques/_texts/10.3389_fcvm.2026.1931483.txt,,,,n/a,none,2026-12-19,other,,61540,,,core-01
 critiques/_texts/10.3389_fendo.2026.1809146.txt,,,,n/a,none,2026-12-19,other,,64248,,,core-01
 critiques/_texts/10.3389_fendo.2026.1810786.txt,,,,n/a,none,2026-12-19,other,,48238,,,core-01
@@ -1365,6 +1459,8 @@ critiques/_texts/10.3389_fendo.2026.1818156.txt,,,,n/a,none,2026-12-19,other,,85
 critiques/_texts/10.3389_fendo.2026.1888206.txt,,,,n/a,none,2026-12-19,other,,75858,,,core-01
 critiques/_texts/10.3389_fendo.2026.1968894.txt,,,,n/a,none,2026-12-19,other,,52045,,,core-01
 critiques/_texts/10.3389_fimmu.2026.1642365.txt,,,,n/a,none,2026-12-19,other,,74419,,,core-01
+critiques/_texts/10.3389_fimmu.2026.1756687.txt,,,,n/a,none,2026-12-19,other,,76560,,,core-01
+critiques/_texts/10.3389_fimmu.2026.1933038.txt,,,,n/a,none,2026-12-19,other,,54538,,,core-01
 critiques/_texts/10.3389_fimmu.2026.1962099.txt,,,,n/a,none,2026-12-19,other,,122301,,,core-01
 critiques/_texts/10.3389_fimmu.2026.1966923.txt,,,,n/a,none,2026-12-19,other,,121906,,,core-01
 critiques/_texts/10.3389_fimmu.2026.1989697.txt,,,,n/a,none,2026-12-19,other,,57962,,,core-01
@@ -1377,6 +1473,7 @@ critiques/_texts/10.3389_fmicb.2026.2027955.txt,,,,n/a,none,2026-12-19,other,,43
 critiques/_texts/10.3389_fnagi.2025.1609793.txt,,,,n/a,none,2026-12-19,other,,2946,,,core-01
 critiques/_texts/10.3389_fneur.2026.1790844.txt,,,,n/a,none,2026-12-19,other,,39502,,,core-01
 critiques/_texts/10.3389_fneur.2026.1794260.txt,,,,n/a,none,2026-12-19,other,,64072,,,core-01
+critiques/_texts/10.3389_fneur.2026.1903721.txt,,,,n/a,none,2026-12-19,other,,71016,,,core-01
 critiques/_texts/10.3389_fnins.2026.1962306.txt,,,,n/a,none,2026-12-19,other,,105703,,,core-01
 critiques/_texts/10.3389_fnins.2026.1995076.txt,,,,n/a,none,2026-12-19,other,,113996,,,core-01
 critiques/_texts/10.3389_fnut.2026.1831436.txt,,,,n/a,none,2026-12-19,other,,528,,,core-01
@@ -1392,6 +1489,7 @@ critiques/_texts/10.3389_fped.2026.1853435.txt,,,,n/a,none,2026-12-19,other,,502
 critiques/_texts/10.3389_fped.2026.1874872.txt,,,,n/a,none,2026-12-19,other,,24455,,,core-01
 critiques/_texts/10.3389_fphar.2026.1942911.txt,,,,n/a,none,2026-12-19,other,,102995,,,core-01
 critiques/_texts/10.3389_fphar.2026.1972278.txt,,,,n/a,none,2026-12-19,other,,58531,,,core-01
+critiques/_texts/10.3389_fphys.2026.1976783.txt,,,,n/a,none,2026-12-19,other,,51243,,,core-01
 critiques/_texts/10.3389_fpsyg.2020.569134.txt,,,,n/a,none,2026-12-19,other,,2123,,,core-01
 critiques/_texts/10.3389_fpsyg.2021.732863.txt,,,,n/a,none,2026-12-19,other,,2382,,,core-01
 critiques/_texts/10.3389_fpsyg.2025.1459306.txt,,,,n/a,none,2026-12-19,other,,1765,,,core-01
@@ -1403,12 +1501,15 @@ critiques/_texts/10.3389_fpubh.2026.1913689.txt,,,,n/a,none,2026-12-19,other,,89
 critiques/_texts/10.3389_fpubh.2026.1954409.txt,,,,n/a,none,2026-12-19,other,,65831,,,core-01
 critiques/_texts/10.3389_fsurg.2026.1934784.txt,,,,n/a,none,2026-12-19,other,,109717,,,core-01
 critiques/_texts/10.3389_fsurg.2026.1956625.txt,,,,n/a,none,2026-12-19,other,,67245,,,core-01
+critiques/_texts/10.3390_cells15191722.txt,,,,n/a,none,2026-12-19,other,,2599,,,core-01
+critiques/_texts/10.3390_healthcare14203401.txt,,,,n/a,none,2026-12-19,other,,2847,,,core-01
 critiques/_texts/10.3390_ijms262110347.txt,,,,n/a,none,2026-12-19,other,,2454,,,core-01
 critiques/_texts/10.3390_jcdd13090472.txt,,,,n/a,none,2026-12-19,other,,2916,,,core-01
 critiques/_texts/10.3390_jcm15020575.txt,,,,n/a,none,2026-12-19,other,,2815,,,core-01
 critiques/_texts/10.3390_nu18234105.txt,,,,n/a,none,2026-12-19,other,,77993,,,core-01
 critiques/_texts/10.3390_pharmaceutics18070816.txt,,,,n/a,none,2026-12-19,other,,63203,,,core-01
 critiques/_texts/10.3390_vaccines14040311.txt,,,,n/a,none,2026-12-19,other,,59378,,,core-01
+critiques/_texts/10.3724_zdxbyxb-2026-0380.txt,,,,n/a,none,2026-12-19,other,,2181,,,core-01
 critiques/_texts/10.3760_cma.j.cn112144-20260402-00210.txt,,,,n/a,none,2026-12-19,other,,949,,,core-01
 critiques/_texts/10.3760_cma.j.cn112144-20260807-00429.txt,,,,n/a,none,2026-12-19,other,,3534,,,core-01
 critiques/_texts/10.3760_cma.j.cn112144-20260810-00438.txt,,,,n/a,none,2026-12-19,other,,3527,,,core-01
@@ -1417,6 +1518,7 @@ critiques/_texts/10.3791_70405.txt,,,,n/a,none,2026-12-19,other,,1733,,,core-01
 critiques/_texts/10.3791_71288.txt,,,,n/a,none,2026-12-19,other,,2237,,,core-01
 critiques/_texts/10.3803_enm.2025.2479.txt,,,,n/a,none,2026-12-19,other,,45444,,,core-01
 critiques/_texts/10.3892_etm.2025.13052.txt,,,,n/a,none,2026-12-19,other,,3381,,,core-01
+critiques/_texts/10.3892_ijmm.2025.5725.txt,,,,n/a,none,2026-12-19,other,,111834,,,core-01
 critiques/_texts/10.3892_ol.2026.15696.txt,,,,n/a,none,2026-12-19,other,,3340,,,core-01
 critiques/_texts/10.3961_jpmph.26.200.txt,,,,n/a,none,2026-12-19,other,,2326,,,core-01
 critiques/_texts/10.3967_bes2026.078.txt,,,,n/a,none,2026-12-19,other,,2130,,,core-01
@@ -1428,9 +1530,14 @@ critiques/_texts/10.4274_dir.2025.253640.txt,,,,n/a,none,2026-12-19,other,,2957,
 critiques/_texts/10.7150_ijbs.135329.txt,,,,n/a,none,2026-12-19,other,,92968,,,core-01
 critiques/_texts/10.7189_jogh.16.04120.txt,,,,n/a,none,2026-12-19,other,,2435,,,core-01
 critiques/_texts/10.7189_jogh.16.04302.txt,,,,n/a,none,2026-12-19,other,,61705,,,core-01
+critiques/_texts/10.7555_jbr.39.20250205.txt,,,,n/a,none,2026-12-19,other,,2807,,,core-01
 critiques/_texts/10.7555_jbr.39.20250533.txt,,,,n/a,none,2026-12-19,other,,2089,,,core-01
 critiques/_texts/10.7555_jbr.40.20260002.txt,,,,n/a,none,2026-12-19,other,,2485,,,core-01
 critiques/_texts/10.7555_jbr.40.20260283.txt,,,,n/a,none,2026-12-19,other,,2374,,,core-01
+critiques/10.1016_j.neulet.2024.137952/pass1.md,,,,n/a,none,2026-12-19,md,,2739,,,core-01
+critiques/10.1016_j.neulet.2024.137952/pass2.md,,,,n/a,none,2026-12-19,md,,2138,,,core-01
+critiques/10.1016_j.neulet.2024.137952/pass3.md,,,,n/a,none,2026-12-19,md,,2170,,,core-01
+critiques/10.1016_j.neulet.2024.137952/verdict.md,,,,n/a,none,2026-12-19,md,,3580,,,core-01
 critiques/10.1186_s12951-026-04536-6/pass1.md,,,,n/a,none,2026-12-19,md,,2161,,,core-01
 critiques/10.1186_s12951-026-04536-6/pass2.md,,,,n/a,none,2026-12-19,md,,2234,,,core-01
 critiques/10.1186_s12951-026-04536-6/pass3.md,,,,n/a,none,2026-12-19,md,,2258,,,core-01
@@ -1439,6 +1546,10 @@ critiques/10.3389_fpsyg.2025.1459306/pass1.md,,,,n/a,none,2026-12-19,md,,2639,,,
 critiques/10.3389_fpsyg.2025.1459306/pass2.md,,,,n/a,none,2026-12-19,md,,2636,,,core-01
 critiques/10.3389_fpsyg.2025.1459306/pass3.md,,,,n/a,none,2026-12-19,md,,2542,,,core-01
 critiques/10.3389_fpsyg.2025.1459306/verdict.md,,,,n/a,none,2026-12-19,md,,3206,,,core-01
+critiques/10.7555_jbr.39.20250205/pass1.md,,,,n/a,none,2026-12-19,md,,2534,,,core-01
+critiques/10.7555_jbr.39.20250205/pass2.md,,,,n/a,none,2026-12-19,md,,2360,,,core-01
+critiques/10.7555_jbr.39.20250205/pass3.md,,,,n/a,none,2026-12-19,md,,2234,,,core-01
+critiques/10.7555_jbr.39.20250205/verdict.md,,,,n/a,none,2026-12-19,md,,3966,,,core-01
 critiques/10.1136_bmjopen-2025-110448/pass1.md,,,,n/a,none,2026-12-19,md,,2521,,,core-01
 critiques/10.1136_bmjopen-2025-110448/pass2.md,,,,n/a,none,2026-12-19,md,,2484,,,core-01
 critiques/10.1136_bmjopen-2025-110448/pass3.md,,,,n/a,none,2026-12-19,md,,2656,,,core-01
@@ -1475,6 +1586,10 @@ critiques/10.1136_bmjopen-2026-120615/pass1.md,,,,n/a,none,2026-12-19,md,,2431,,
 critiques/10.1136_bmjopen-2026-120615/pass2.md,,,,n/a,none,2026-12-19,md,,2257,,,core-01
 critiques/10.1136_bmjopen-2026-120615/pass3.md,,,,n/a,none,2026-12-19,md,,2033,,,core-01
 critiques/10.1136_bmjopen-2026-120615/verdict.md,,,,n/a,none,2026-12-19,md,,3381,,,core-01
+critiques/10.1007_s40615-026-03179-5/pass1.md,,,,n/a,none,2026-12-19,md,,2418,,,core-01
+critiques/10.1007_s40615-026-03179-5/pass2.md,,,,n/a,none,2026-12-19,md,,2215,,,core-01
+critiques/10.1007_s40615-026-03179-5/pass3.md,,,,n/a,none,2026-12-19,md,,1992,,,core-01
+critiques/10.1007_s40615-026-03179-5/verdict.md,,,,n/a,none,2026-12-19,md,,3406,,,core-01
 critiques/10.2147_jmdh.s639261/pass1.md,,,,n/a,none,2026-12-19,md,,3867,,,core-01
 critiques/10.2147_jmdh.s639261/pass2.md,,,,n/a,none,2026-12-19,md,,4125,,,core-01
 critiques/10.2147_jmdh.s639261/pass3.md,,,,n/a,none,2026-12-19,md,,4484,,,core-01
@@ -1543,6 +1658,10 @@ critiques/10.1039_d6tb01076h/pass1.md,,,,n/a,none,2026-12-19,md,,2804,,,core-01
 critiques/10.1039_d6tb01076h/pass2.md,,,,n/a,none,2026-12-19,md,,3015,,,core-01
 critiques/10.1039_d6tb01076h/pass3.md,,,,n/a,none,2026-12-19,md,,2944,,,core-01
 critiques/10.1039_d6tb01076h/verdict.md,,,,n/a,none,2026-12-19,md,,2860,,,core-01
+critiques/10.1016_j.isci.2025.114614/pass1.md,,,,n/a,none,2026-12-19,md,,2137,,,core-01
+critiques/10.1016_j.isci.2025.114614/pass2.md,,,,n/a,none,2026-12-19,md,,2115,,,core-01
+critiques/10.1016_j.isci.2025.114614/pass3.md,,,,n/a,none,2026-12-19,md,,2317,,,core-01
+critiques/10.1016_j.isci.2025.114614/verdict.md,,,,n/a,none,2026-12-19,md,,4166,,,core-01
 critiques/10.1016_j.neuroscience.2025.12.056/pass1.md,,,,n/a,none,2026-12-19,md,,2930,,,core-01
 critiques/10.1016_j.neuroscience.2025.12.056/pass2.md,,,,n/a,none,2026-12-19,md,,2430,,,core-01
 critiques/10.1016_j.neuroscience.2025.12.056/pass3.md,,,,n/a,none,2026-12-19,md,,2595,,,core-01
@@ -1595,6 +1714,14 @@ critiques/10.7555_jbr.39.20250533/pass1.md,,,,n/a,none,2026-12-19,md,,2676,,,cor
 critiques/10.7555_jbr.39.20250533/pass2.md,,,,n/a,none,2026-12-19,md,,2517,,,core-01
 critiques/10.7555_jbr.39.20250533/pass3.md,,,,n/a,none,2026-12-19,md,,2715,,,core-01
 critiques/10.7555_jbr.39.20250533/verdict.md,,,,n/a,none,2026-12-19,md,,4366,,,core-01
+critiques/10.1515_jpem-2025-0557/pass1.md,,,,n/a,none,2026-12-19,md,,2597,,,core-01
+critiques/10.1515_jpem-2025-0557/pass2.md,,,,n/a,none,2026-12-19,md,,2682,,,core-01
+critiques/10.1515_jpem-2025-0557/pass3.md,,,,n/a,none,2026-12-19,md,,2648,,,core-01
+critiques/10.1515_jpem-2025-0557/verdict.md,,,,n/a,none,2026-12-19,md,,3662,,,core-01
+critiques/10.1007_s11701-026-03747-1/pass1.md,,,,n/a,none,2026-12-19,md,,2604,,,core-01
+critiques/10.1007_s11701-026-03747-1/pass2.md,,,,n/a,none,2026-12-19,md,,2247,,,core-01
+critiques/10.1007_s11701-026-03747-1/pass3.md,,,,n/a,none,2026-12-19,md,,2413,,,core-01
+critiques/10.1007_s11701-026-03747-1/verdict.md,,,,n/a,none,2026-12-19,md,,3688,,,core-01
 critiques/10.1007_s11064-026-04794-8/pass1.md,,,,n/a,none,2026-12-19,md,,2529,,,core-01
 critiques/10.1007_s11064-026-04794-8/pass2.md,,,,n/a,none,2026-12-19,md,,1969,,,core-01
 critiques/10.1007_s11064-026-04794-8/pass3.md,,,,n/a,none,2026-12-19,md,,2038,,,core-01
@@ -1627,6 +1754,14 @@ critiques/10.1038_s41419-026-08886-9/pass1.md,,,,n/a,none,2026-12-19,md,,3112,,,
 critiques/10.1038_s41419-026-08886-9/pass2.md,,,,n/a,none,2026-12-19,md,,3100,,,core-01
 critiques/10.1038_s41419-026-08886-9/pass3.md,,,,n/a,none,2026-12-19,md,,3446,,,core-01
 critiques/10.1038_s41419-026-08886-9/verdict.md,,,,n/a,none,2026-12-19,md,,4291,,,core-01
+critiques/10.3390_healthcare14203401/pass1.md,,,,n/a,none,2026-12-19,md,,2346,,,core-01
+critiques/10.3390_healthcare14203401/pass2.md,,,,n/a,none,2026-12-19,md,,2367,,,core-01
+critiques/10.3390_healthcare14203401/pass3.md,,,,n/a,none,2026-12-19,md,,2029,,,core-01
+critiques/10.3390_healthcare14203401/verdict.md,,,,n/a,none,2026-12-19,md,,3628,,,core-01
+critiques/10.1016_j.bmcl.2025.130502/pass1.md,,,,n/a,none,2026-12-19,md,,2506,,,core-01
+critiques/10.1016_j.bmcl.2025.130502/pass2.md,,,,n/a,none,2026-12-19,md,,2350,,,core-01
+critiques/10.1016_j.bmcl.2025.130502/pass3.md,,,,n/a,none,2026-12-19,md,,2198,,,core-01
+critiques/10.1016_j.bmcl.2025.130502/verdict.md,,,,n/a,none,2026-12-19,md,,3831,,,core-01
 critiques/10.3389_fimmu.2026.1989697/pass1.md,,,,n/a,none,2026-12-19,md,,4678,,,core-01
 critiques/10.3389_fimmu.2026.1989697/pass2.md,,,,n/a,none,2026-12-19,md,,4106,,,core-01
 critiques/10.3389_fimmu.2026.1989697/pass3.md,,,,n/a,none,2026-12-19,md,,4248,,,core-01
@@ -1695,6 +1830,10 @@ critiques/10.1186_s12916-026-05119-w/pass1.md,,,,n/a,none,2026-12-19,md,,4172,,,
 critiques/10.1186_s12916-026-05119-w/pass2.md,,,,n/a,none,2026-12-19,md,,3698,,,core-01
 critiques/10.1186_s12916-026-05119-w/pass3.md,,,,n/a,none,2026-12-19,md,,4318,,,core-01
 critiques/10.1186_s12916-026-05119-w/verdict.md,,,,n/a,none,2026-12-19,md,,3895,,,core-01
+critiques/10.1371_journal.pone.0323683/pass1.md,,,,n/a,none,2026-12-19,md,,2733,,,core-01
+critiques/10.1371_journal.pone.0323683/pass2.md,,,,n/a,none,2026-12-19,md,,2543,,,core-01
+critiques/10.1371_journal.pone.0323683/pass3.md,,,,n/a,none,2026-12-19,md,,2607,,,core-01
+critiques/10.1371_journal.pone.0323683/verdict.md,,,,n/a,none,2026-12-19,md,,3489,,,core-01
 critiques/10.1002_advs.79003/pass1.md,,,,n/a,none,2026-12-19,md,,1586,,,core-01
 critiques/10.1002_advs.79003/pass2.md,,,,n/a,none,2026-12-19,md,,1690,,,core-01
 critiques/10.1002_advs.79003/pass3.md,,,,n/a,none,2026-12-19,md,,1629,,,core-01
@@ -1747,6 +1886,10 @@ critiques/10.3389_fmed.2026.1950396/pass1.md,,,,n/a,none,2026-12-19,md,,2486,,,c
 critiques/10.3389_fmed.2026.1950396/pass2.md,,,,n/a,none,2026-12-19,md,,2498,,,core-01
 critiques/10.3389_fmed.2026.1950396/pass3.md,,,,n/a,none,2026-12-19,md,,2613,,,core-01
 critiques/10.3389_fmed.2026.1950396/verdict.md,,,,n/a,none,2026-12-19,md,,3719,,,core-01
+critiques/10.1038_s41401-025-01667-8/pass1.md,,,,n/a,none,2026-12-19,md,,2133,,,core-01
+critiques/10.1038_s41401-025-01667-8/pass2.md,,,,n/a,none,2026-12-19,md,,2104,,,core-01
+critiques/10.1038_s41401-025-01667-8/pass3.md,,,,n/a,none,2026-12-19,md,,2205,,,core-01
+critiques/10.1038_s41401-025-01667-8/verdict.md,,,,n/a,none,2026-12-19,md,,3265,,,core-01
 critiques/10.1111_mcn.70225/pass1.md,,,,n/a,none,2026-12-19,md,,2187,,,core-01
 critiques/10.1111_mcn.70225/pass2.md,,,,n/a,none,2026-12-19,md,,1968,,,core-01
 critiques/10.1111_mcn.70225/pass3.md,,,,n/a,none,2026-12-19,md,,2104,,,core-01
@@ -1763,6 +1906,14 @@ critiques/10.1016_j.ijbiomac.2026.153810/pass1.md,,,,n/a,none,2026-12-19,md,,266
 critiques/10.1016_j.ijbiomac.2026.153810/pass2.md,,,,n/a,none,2026-12-19,md,,2336,,,core-01
 critiques/10.1016_j.ijbiomac.2026.153810/pass3.md,,,,n/a,none,2026-12-19,md,,2421,,,core-01
 critiques/10.1016_j.ijbiomac.2026.153810/verdict.md,,,,n/a,none,2026-12-19,md,,2564,,,core-01
+critiques/10.3389_fcimb.2026.1731736/pass1.md,,,,n/a,none,2026-12-19,md,,2316,,,core-01
+critiques/10.3389_fcimb.2026.1731736/pass2.md,,,,n/a,none,2026-12-19,md,,1953,,,core-01
+critiques/10.3389_fcimb.2026.1731736/pass3.md,,,,n/a,none,2026-12-19,md,,2185,,,core-01
+critiques/10.3389_fcimb.2026.1731736/verdict.md,,,,n/a,none,2026-12-19,md,,3082,,,core-01
+critiques/10.3892_ijmm.2025.5725/pass1.md,,,,n/a,none,2026-12-19,md,,3649,,,core-01
+critiques/10.3892_ijmm.2025.5725/pass2.md,,,,n/a,none,2026-12-19,md,,3669,,,core-01
+critiques/10.3892_ijmm.2025.5725/pass3.md,,,,n/a,none,2026-12-19,md,,3600,,,core-01
+critiques/10.3892_ijmm.2025.5725/verdict.md,,,,n/a,none,2026-12-19,md,,4068,,,core-01
 critiques/10.1007_s12264-025-01534-w/pass1.md,,,,n/a,none,2026-12-19,md,,3287,,,core-01
 critiques/10.1007_s12264-025-01534-w/pass2.md,,,,n/a,none,2026-12-19,md,,3485,,,core-01
 critiques/10.1007_s12264-025-01534-w/pass3.md,,,,n/a,none,2026-12-19,md,,2738,,,core-01
@@ -1771,6 +1922,10 @@ critiques/10.1038_s41418-026-01750-5/pass1.md,,,,n/a,none,2026-12-19,md,,2456,,,
 critiques/10.1038_s41418-026-01750-5/pass2.md,,,,n/a,none,2026-12-19,md,,2387,,,core-01
 critiques/10.1038_s41418-026-01750-5/pass3.md,,,,n/a,none,2026-12-19,md,,2493,,,core-01
 critiques/10.1038_s41418-026-01750-5/verdict.md,,,,n/a,none,2026-12-19,md,,4345,,,core-01
+critiques/10.3724_zdxbyxb-2026-0380/pass1.md,,,,n/a,none,2026-12-19,md,,2389,,,core-01
+critiques/10.3724_zdxbyxb-2026-0380/pass2.md,,,,n/a,none,2026-12-19,md,,2232,,,core-01
+critiques/10.3724_zdxbyxb-2026-0380/pass3.md,,,,n/a,none,2026-12-19,md,,2492,,,core-01
+critiques/10.3724_zdxbyxb-2026-0380/verdict.md,,,,n/a,none,2026-12-19,md,,4339,,,core-01
 critiques/10.1002_ctm2.70898/pass1.md,,,,n/a,none,2026-12-19,md,,2602,,,core-01
 critiques/10.1002_ctm2.70898/pass2.md,,,,n/a,none,2026-12-19,md,,2157,,,core-01
 critiques/10.1002_ctm2.70898/pass3.md,,,,n/a,none,2026-12-19,md,,2146,,,core-01
@@ -1791,6 +1946,10 @@ critiques/10.31083_rcm46493/pass1.md,,,,n/a,none,2026-12-19,md,,3788,,,core-01
 critiques/10.31083_rcm46493/pass2.md,,,,n/a,none,2026-12-19,md,,3611,,,core-01
 critiques/10.31083_rcm46493/pass3.md,,,,n/a,none,2026-12-19,md,,3415,,,core-01
 critiques/10.31083_rcm46493/verdict.md,,,,n/a,none,2026-12-19,md,,4601,,,core-01
+critiques/10.3389_fimmu.2026.1756687/pass1.md,,,,n/a,none,2026-12-19,md,,3898,,,core-01
+critiques/10.3389_fimmu.2026.1756687/pass2.md,,,,n/a,none,2026-12-19,md,,3598,,,core-01
+critiques/10.3389_fimmu.2026.1756687/pass3.md,,,,n/a,none,2026-12-19,md,,3519,,,core-01
+critiques/10.3389_fimmu.2026.1756687/verdict.md,,,,n/a,none,2026-12-19,md,,3805,,,core-01
 critiques/10.2147_ijn.s636952/pass1.md,,,,n/a,none,2026-12-19,md,,2953,,,core-01
 critiques/10.2147_ijn.s636952/pass2.md,,,,n/a,none,2026-12-19,md,,3880,,,core-01
 critiques/10.2147_ijn.s636952/pass3.md,,,,n/a,none,2026-12-19,md,,4083,,,core-01

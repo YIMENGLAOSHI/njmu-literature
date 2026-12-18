@@ -1,0 +1,1524 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42039174），MEDLINE 只收录期刊论文
+# TITLE: Multi-omics analysis identifies oxidative stress-related biomarkers and therapeutic targets linking periodontitis and ulcerative colitis via the oral-gut axis.
+# JOURNAL: Frontiers in immunology (2026)
+# DOI: 10.3389/fimmu.2026.1756687
+# AFFILIATIONS: State Key Laboratory Cultivation Base of Research, Prevention and Treatment for Oral Diseases, Nanjing Medical University, Nanjing, Jiangsu, China. | Department of Oral and Maxillofacial Surgery, The Affiliated Stomatological Hospital of Nanjing Medical University, Nanjing, Jiangsu, China. | Department of Oral Implantology, The Affiliated Stomatological Hospital of Nanjing Medical University, Nanjing, Jiangsu, China. | State Key Laboratory Cultivation Base of Research, Prevention and Treatment for Oral Diseases, Nanjing Medical University, Nanjing, Jiangsu, China.
+# MATCHED: 丁旭(南京医科大学附属口腔医院（江苏省口腔医院）/口腔颌面外科,high); 汤春波(南京医科大学附属口腔医院（江苏省口腔医院）/口腔种植科,high)
+
+TYPE Original Research
+PUBLISHED 10 April 2026
+DOI 10.3389/fimmu.2026.1756687
+
+OPEN ACCESS
+EDITED BY
+
+Takao Fukuda,
+Kyushu University, Japan
+REVIEWED BY
+
+Xuesong He,
+The Forsyth Institute, United States
+Xinjian Ye,
+Zhejiang University, China
+*CORRESPONDENCE
+
+Xu Ding
+[email-redacted]
+Chunbo Tang
+[email-redacted]
+Jin Wu
+[email-redacted]
+†
+
+These authors have contributed equally
+to this work
+RECEIVED 29 November 2025
+REVISED 18 March 2026
+ACCEPTED 20 March 2026
+PUBLISHED 10 April 2026
+CITATION
+
+Wang L, Gu Q, Ding X, Tang C and Wu J
+(2026) Multi-omics analysis identiﬁes
+oxidative stress-related biomarkers and
+therapeutic targets linking periodontitis
+and ulcerative colitis via the oral-gut
+axis.
+Front. Immunol. 17:1756687.
+doi: 10.3389/fimmu.2026.1756687
+COPYRIGHT
+
+© 2026 Wang, Gu, Ding, Tang and Wu.
+This is an open-access article distributed
+under the terms of the Creative
+Commons Attribution License (CC BY).
+The use, distribution or reproduction in
+other forums is permitted, provided the
+original author(s) and the copyright
+owner(s) are credited and that the
+original publication in this journal is
+cited, in accordance with accepted
+academic practice. No use, distribution
+or reproduction is permitted which does
+not comply with these terms.
+
+Multi-omics analysis identiﬁes
+oxidative stress-related
+biomarkers and therapeutic
+targets linking periodontitis
+and ulcerative colitis via
+the oral-gut axis
+Lingxu Wang 1,2†, Qiule Gu 1,2†, Xu Ding 2,3*,
+Chunbo Tang 1,2* and Jin Wu 1,2*
+1
+Department of Oral Implantology, The Afﬁliated Stomatological Hospital of Nanjing Medical
+University, Nanjing, Jiangsu, China, 2 State Key Laboratory Cultivation Base of Research, Prevention and
+Treatment for Oral Diseases, Nanjing Medical University, Nanjing, Jiangsu, China, 3 Department of Oral
+and Maxillofacial Surgery, The Afﬁliated Stomatological Hospital of Nanjing Medical University, Nanjing,
+Jiangsu, China
+
+Periodontitis (PD) and ulcerative colitis (UC) are two common chronic
+inﬂammatory diseases increasingly connected via the “oral-gut axis,” yet their
+shared molecular mechanisms remain unclear. Oxidative stress, driven by
+excessive reactive oxygen species (ROS), represents a key pathogenic
+mechanism common to both PD and UC. In this study, we integrated
+transcriptomic datasets from patients with PD and UC to identify oxidative
+stress-related genes underlying their comorbidity. By combining weighted gene
+co-expression network analysis (WGCNA), machine learning, and single-cell RNA
+sequencing, we identiﬁed and validated a set of comorbidity-associated
+diagnostic biomarkers: CXCL1, XBP1, CD93, FYN, SELP, and CXCR4. These
+genes demonstrated high diagnostic accuracy across independent datasets,
+and gene set enrichment analysis (GSEA) revealed their involvement in
+inﬂammatory and immune-related pathways. Single-cell analysis further
+demonstrated endothelial-speciﬁc co-expression of SELP and CD93,
+highlighting their potential roles in intercellular communication and chronic
+inﬂammation. Moreover, molecular docking identiﬁed candidate therapeutic
+compounds with strong binding afﬁnities for these targets. Collectively, our
+ﬁndings elucidate shared oxidative stress–driven mechanisms linking PD and
+UC and propose novel biomarkers and therapeutic targets for these
+interconnected diseases.
+KEYWORDS
+
+bioinformatics, machine learning, oral-gut axis, oxidative stress, periodontitis,
+ulcerative colitis
+
+Frontiers in Immunology
+
+01
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+In this study, we employed an integrative bioinformatics
+strategy to systematically explore the molecular mechanisms
+underlying the comorbidity of PD and UC. Through integrated
+analysis of cross-tissue transcriptomic datasets, we identiﬁed shared
+oxidative stress-related differentially expressed genes and further
+pinpointed key functional modules and hub genes using Weighted
+Gene Co-expression Network Analysis (WGCNA). Machine
+learning algorithms, including Random Forest (RF) and Least
+Absolute Shrinkage and Selection Operator (LASSO) regression,
+were then utilized to screen for robust diagnostic biomarkers.
+Cellular-level validation was performed via single-cell RNA
+sequencing, and molecular docking was employed to predict
+therapeutic compounds targeting the identiﬁed key proteins. This
+study aims to provide new insights into the comorbidity mechanism
+of PD and UC from an oxidative stress perspective, and to identify
+potential targets for developing common intervention strategies for
+both diseases. The methodological workﬂow of this study is
+summarized in Figure 1.
+
+1 Introduction
+Periodontitis (PD) and ulcerative colitis (UC) are major chronic
+inﬂammatory diseases that contribute signiﬁcantly to the global
+health burden. Substantial epidemiological evidence has identiﬁed
+periodontitis as an independent risk factor for UC, with risk further
+ampliﬁed in speciﬁc populations such as elderly smokers. Clinically,
+this association manifests as an increased prevalence and severity of
+periodontal disease in UC patients relative to the general population
+(1, 2). These observations suggest shared pathophysiological
+mechanisms, conceptualized in the “oral–gut axis” hypothesis,
+whereby oral inﬂammation and microbial dysbiosis disrupt gut
+homeostasis, and intestinal inﬂammation, in turn, may exacerbate
+periodontal damage (3–6). Host-associated microbiomes are central
+to this interplay, as periodontal pathogens such as Porphyromonas
+gingivalis can translocate via the oral–gut axis and gut barrier
+disruption facilitates their colonization. This microbial shift acts
+as a primary trigger, activating pro-inﬂammatory cascades and
+mucosal impairment that collectively establish a state of sustained
+cellular stress (7, 8). Animal studies have provided further
+mechanistic support for this model, demonstrating that
+experimental PD can aggravate intestinal inﬂammation through
+various pathways, including microbial translocation, immune cell
+activation and systemic inﬂammation (3).
+Oxidative stress, a critical pathological process characterized by
+an imbalance between reactive oxygen species (ROS) production
+and clearance, drives cellular damage, tissue destruction, and
+sustained chronic inﬂammation. Accumulating evidence
+highlights its central role in both the onset and progression of PD
+and UC. In PD, oxidative stress ampliﬁes inﬂammatory responses
+and promotes periodontal tissue breakdown through excessive ROS
+accumulation and compromised antioxidant defenses, often
+involving suppression of the NRF2 signaling pathway (9, 10).
+While in UC, oxidative stress similarly disrupts intestinal barrier
+integrity, activates pro-inﬂammatory cascades, and impairs redox
+homeostasis. Consequently, oxidative stress functions as both an
+initiating trigger of inﬂammation and a key contributor to disease
+persistence and progression (11). However, the molecular basis
+underlying PD–UC comorbidity, particularly the speciﬁc regulatory
+mechanisms involving oxidative stress–related signaling pathways,
+remains to be systematically elucidated.
+
+2 Method
+2.1 Data collection and processing
+To explore the potential molecular connections between PD
+and UC, we systematically collected transcriptomic datasets
+representing both disease contexts from the GEO database
+(https://www.ncbi.nlm.nih.gov/geo/), including GSE10334,
+GSE117993, and GSE126124. Speciﬁcally, the PD-related
+transcriptomic dataset GSE10334 comprised gingival tissues from
+183 diseased sites and 64 healthy sites, while an internal dataset
+from our previous study (12) included 7 PD and 7 healthy gingival
+samples. For the UC cohort, intestinal tissue transcriptomes were
+obtained from GSE117993 (43 UC and 55 non-IBD samples) and
+GSE126124 (18 UC and 21 healthy samples). Together, these
+datasets provide a comprehensive foundation for cross-tissue
+comparative analyses between oral and intestinal inﬂammatory
+diseases. Detailed information of these datasets is provided in
+Supplementary Table 1.
+
+2.2 Identiﬁcation and visualization of
+differentially expressed genes
+Differential expression analyses were performed on both PD
+and UC datasets using the limma R package (13). Differentially
+expressed genes (DEGs) were deﬁned with a signiﬁcance threshold
+of an adjusted P-value (FDR) < 0.05 using the Benjamini-Hochberg
+method and an absolute log2 fold change (|log2FC|) > 0.5. For
+multiple datasets corresponding to the same disease model,
+overlapping upregulated and downregulated genes were extracted
+to determine consistently dysregulated genes across datasets.
+Subsequently, to identify co-oxidative stress-related differentially
+expressed genes (co-OSR-DEGs), the overlapping DEGs between
+PD and UC were intersected with a comprehensive list of oxidative
+stress-related genes (OSRGs) retrieved from GeneCards. The
+extracting genes from the GeneCards database all have a
+
+Abbreviations: PD, Periodontitis; UC, Ulcerative Colitis; ROS, Reactive oxygen
+species; WGCNA, Weighted Gene Co-expression Network Analysis; RF, Random
+Forest; LASSO, Least Absolute Shrinkage and Selection Operator; DEGs,
+Differentially expressed genes; OSRG, Oxidative stress-related gene; MAD,
+Median absolute deviation; TOM, Topological overlap matrix; MEs, Module
+eigengenes; GS, Gene signiﬁcance; MM, Module membership; PPI, Proteinprotein interaction; KEGG, Kyoto Encyclopedia of Genes and Genomes; GO,
+Gene Ontology; OOB, Out-of-Bag; ROC, Receiver operating characteristic; AUC,
+Area under the curve; BH, Benjamini–Hochberg; BSEA, Gene Set Enrichment
+Analysis; PCA, Principal component analysis; CTD, Comparative
+Toxicogenomics Database; SD, Standard deviation; ANOVA, Analysis of
+variance; OS, Oxidative stress; IBD, Inﬂammatory bowel disease; Treg,
+regulatory T cell; Tfh, follicular helper T cell; EC, Endothelial cell.
+
+Frontiers in Immunology
+
+02
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+FIGURE 1
+
+Flowchart depicting the study design.
+
+relevance score≥ 7. To investigate the potential roles of oxidative
+stress-related key genes in PD and UC, we then submitted PD and
+UC Shared Oxidative Stress genes and previously reported oxidative
+stress-related comorbidity-associated genes (9, 14, 15) to the
+STRING database (https://www.string-db.org) (16).
+
+and combined gene signiﬁcance (GS) with module membership
+(MM) to identify potential key modules and hub genes.
+
+2.4 PPI and MCODE analysis
+We constructed the protein-protein interaction (PPI) network
+using a medium conﬁdence threshold (interaction score > 0.4) and
+removed disconnected nodes to ensure network connectivity. The
+results of PPI network into Cytoscape (version 3.10.3) was used for
+visualization. Using the MCODE plugin, we identiﬁed signiﬁcant
+cluster modules in the network and selected the two highest-scoring
+modules as candidate core gene clusters for subsequent analysis.
+
+2.3 Construction of weighted gene coexpression network analysis
+WGCNA constructs co-expression networks based on gene
+expression patterns to systematically identify functionally related
+gene modules and associate them with phenotypic traits. This
+approach enables a more comprehensive discovery of potential
+key regulatory genes (17–21). Accordingly, we applied WGCNA to
+the PD dataset GSE16134 (241 PD and 69 control sites) and the
+UC-related dataset GSE59071 (97 UC and 11 healthy intestinal
+tissue samples) to further explore gene co-expression patterns
+under different disease states. Comprehensive details regarding
+these datasets are summarized in Supplementary Table 1. Initially,
+we calculated the median absolute deviation (MAD) for each gene
+and selected the top 5,000 genes with the highest variation for
+network construction. We then performed quality control on the
+raw expression matrix by removing low-expression genes and
+excluding missing or abnormal samples. Using Pearson
+correlation coefﬁcients, we assessed gene expression similarity and
+selected an appropriate soft-thresholding power to construct a
+weighted adjacency matrix. We identiﬁed co-expression modules
+based on a topological overlap matrix (TOM) and dynamic tree
+cutting. Subsequently, we merged similar modules according to the
+correlation of module eigengenes (MEs). Finally, we correlated MEs
+with clinical phenotypes (disease status and oxidative stress scores)
+
+Frontiers in Immunology
+
+2.5 Gene ontology and KEGG pathway
+enrichment analysis
+We performed functional annotation and pathway enrichment
+analysis of candidate core genes using the clusterProﬁler package.
+The analysis utilized the Kyoto Encyclopedia of Genes and
+Genomes (KEGG) to obtain functional pathway information and
+incorporated the Gene Ontology (GO) database for biological
+function annotation (22). The signiﬁcance threshold was set at an
+adjusted P-value < 0.05 to identify statistically signiﬁcant
+enrichment terms and pathways. Finally, we visualized the top 20
+signiﬁcantly enriched GO terms and KEGG pathways using the
+ggplot2 package.
+
+2.6 Machine learning
+To further identify oxidative stress-associated hub genes shared
+between PD and UC, we applied two machine learning algorithms:
+
+03
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+datasets GSE171213 (gingival tissues from 4 healthy controls and 5
+PD patients) and GSE231993 (intestinal tissues from 4 healthy
+controls and 4 UC patients). Raw data was processed into Seurat
+objects using the Seurat R package and applied quality control ﬁlters
+to ensure data reliability. For GSE171213, we retained cells with
+more than 200 detected genes and a mitochondrial gene ratio below
+40% (31). For GSE231993, we kept cells with 200–6000 detected
+genes and a mitochondrial gene ratio under 25% (32). After quality
+control, 32,750 and 32,430 cells remained for subsequent analysis,
+respectively. We then normalized the data and identiﬁed highly
+variable genes. Principal component analysis (PCA) reduced
+dimensionality and integrated the datasets. Cell clustering was
+performed using the FindNeighbors and FindClusters functions,
+and we annotated cell types based on established marker genes.
+
+RF and LASSO regression (23–27). Using the random Forest
+package, we built an RF model containing 1000 decision trees
+based on gene expression data from disease and control groups.
+The model evaluated gene importance using the Mean Decrease
+Gini index. We selected the top 15 genes with the highest
+importance scores as candidate biomarkers and assessed model
+robustness via the Out-of-Bag (OOB) error, visualizing error rates
+across tree numbers. Subsequently, we constructed a LASSO logistic
+regression model using the glmnet package, with key module genes
+as independent variables and disease status (PD or UC) as the
+binary response. A 10-fold cross-validation determined the optimal
+regularization parameter l (lambda.min), retaining only genes with
+non-zero coefﬁcients as ﬁnal potential diagnostic markers.
+Candidate diagnostic genes were identiﬁed by integrating
+comorbidity-associated genes from PD and UC derived using two
+machine learning approaches. Finally, the pROC package generated
+receiver operating characteristic (ROC) curves (28), and the area
+under the curve (AUC) was calculated to evaluate the diagnostic
+performance of these candidate genes.
+
+2.10 Trajectory analysis
+To further investigate the dynamic expression of key genes
+within speciﬁc cell subsets, we performed pseudotemporal analysis
+(33, 34). First, Seurat was used to identify highly variable genes and
+conduct initial clustering, constructing a single-cell expression
+matrix. The raw count matrix was then converted into a
+CellDataSet object for Monocle2 (35), followed by data
+normalization and dispersion estimation. We selected genes
+expressed in at least ﬁve cells as ordering genes and performed
+differential analysis using cluster information as grouping variables
+to identify key genes for pseudotime reconstruction. Using the
+DDRTree method, we embedded cells into a two-dimensional space
+and ordered them along a pseudotemporal trajectory to reconstruct
+cell developmental dynamics. For visualization, we generated cell
+distribution maps colored by cluster, state, or pseudotime, along
+with expression gradient plots of key genes across the trajectory.
+These visualizations facilitate observation of cell fate transitions and
+dynamic gene expression changes during the process.
+
+2.7 Immune inﬁltration proﬁling analysis
+To evaluate immune cell inﬁltration in PD and UC samples, we
+employed the CIBERSORT (29) deconvolution algorithm. Using
+the LM22 signature matrix with 1,000 permutations and without
+quantile normalization, we estimated the relative proportions of 22
+immune cell subsets. An immune inﬁltration matrix from these
+results was constructed for subsequent intergroup difference and
+correlation analyses. The Wilcoxon rank-sum test was used to
+assessed differences in relative immune cell proportions between
+groups. Then we calculated Pearson correlation coefﬁcients between
+expression levels of candidate key biomarkers and relative immune
+cell abundances. To control the false discovery rate in multiple
+hypothesis testing, we applied the Benjamini–Hochberg (BH)
+procedure for P-value adjustment. Based on these data, we
+visualized the correlation results to clearly demonstrate
+their differences.
+
+2.11 Interactions between intercellular
+communication
+
+2.8 Gene set enrichment analysis
+
+We employed the CellChat (36) package to analyze cell-cell
+communication using single-cell RNA-seq data, systematically
+characterizing potential interactions between different cell types
+and their signaling pathway features. After constructing the
+CellChat object, we applied the human ligand-receptor
+interaction database (CellChatDB.human) to identify highly
+expressed genes and detect signiﬁcant ligand-receptor pairs. Then
+the expression data was projected onto a PPI network to enhance
+the accuracy of signal prediction, and we calculated both
+intercellular communication probabilities and signaling pathway
+strengths. Furthermore, we used the computeCommunProbPathway
+function to integrate communication information for each pathway
+and quantify the number and intensity of network communications.
+
+Gene Set Enrichment Analysis (GSEA) was performed to identify
+pathways associated with the hub genes (30). Using the org.Hs.eg.db
+and clusterProﬁler packages, we calculated Pearson correlation
+coefﬁcients between the expression levels of key feature genes and
+the genome-wide expression matrix. We then ranked genes based on
+these correlation scores. Next, enrichment analysis was then
+conducted using the gseKEGG function against the KEGG pathway
+database (parameters: nPerm = 1000, pvalueCutoff = 0.05) to identify
+signaling pathways signiﬁcantly associated with the disease status.
+The enrichment results were visualized using the enrichplot package.
+
+2.9 Single-cell RNA sequencing data
+analysis
+
+2.12 Patient recruitment and sample
+collection
+
+To investigate cell-type-speciﬁc transcriptional alterations
+associated with PD and UC, single-cell RNA sequencing (scRNAseq) data were obtained from the GEO database (21), comprising
+
+Frontiers in Immunology
+
+To validate of the key genes in clinical samples, we collected
+gingival samples from 5 patients with PD and 5 healthy controls, as
+
+04
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+peroxide. Non-speciﬁc binding sites were blocked with 5% BSA
+(Servicebio, China) for 1 hour at room temperature.
+For IF, sections were incubated overnight at 4 °C with primary
+antibodies targeting SELP, CD93, and CD31. After thorough
+washing, ﬂuorochrome-conjugated secondary antibodies were
+applied for 1 hour at room temperature, and nuclei were
+counterstained with DAPI prior to imaging on a Leica
+DM6 Microscope.
+IHC was performed by incubating sections overnight at 4 °C
+with primary antibodies against CD93 and SELP. The following
+day, an HRP-conjugated IgG polymer was applied, and the signal
+was visualized using 3,3′-diaminobenzidine (DAB, MX, China).
+Nuclei were lightly counterstained with hematoxylin. A complete
+list of antibodies is provided in Supplementary Table 3.
+
+well as intestinal mucosal samples from 5 patients with UC and 5
+healthy controls. The inclusion criteria for PD patients were: age
+between 18 and 65 years, a clinical diagnosis of PD (based on
+gingival bleeding, periodontal pocket depth ≥ 4 mm, and clinical
+attachment loss), no systemic diseases, no recent use of antibiotics
+or anti-inﬂammatory drugs, and no prior periodontal surgery. For
+UC patients, the inclusion criteria required: age 18–65 years, a
+conﬁrmed diagnosis of UC by endoscopy and histopathology,
+absence of severe comorbidities (such as infection or cardiac,
+hepatic, or renal dysfunction), and no recent use of
+immunosuppressants or biologics. We selected healthy controls to
+match the patients in age and sex, with no history of PD or
+intestinal diseases. This study was approved by the Institutional
+Review Board (IRB) of Nanjing Medical University. Speciﬁcally, the
+collection of periodontal tissues was approved under Approval No.
+PJ2023-089-001, and the collection of intestinal tissues was
+approved under Approval No. 2023-SR-035. Written informed
+consent was obtained from all participants.
+
+2.16 Molecular docking
+The Comparative Toxicogenomics Database (CTD; https://
+ctdbase.org/) is an innovative digital ecosystem that includes
+chemical-gene, chemical-phenotype, chemical-disease, genedisease and chemical-exposure interactions to advance
+understanding about human health (37). “Periodontitis”,
+“Ulcerative”, “CD93”, and “SELP” were employed as keywords to
+screen compounds associated with the two diseases and genes in
+this database. Overlapping molecules were identiﬁed using Venny
+2.1.0 (https://bioinfogp.cnb.csic.es/tools/venny) for subsequent
+molecular docking analysis (38). Three-dimensional structures of
+the selected small molecules were retrieved from PubChem (https://
+pubchem.ncbi.nlm.nih.gov), and target protein structures were
+obtained from the Protein Data Bank (PDB; https://
+www.rcsb.org). Water molecules and heteroions were removed,
+and hydrogen atoms were added to the receptors using PyMOL
+(v2.6). Atomic charges were then calculated with AutoDock (v1.5.7)
+(39). After deﬁning the docking grid parameters based on the
+binding regions of the receptors and ligands, we conducted
+molecular docking using AutoDock Vina (v1.1.2) and computed
+the binding free energy (in kcal/mol).
+
+2.13 Reactive oxygen species detection
+ROS levels were detected in frozen sections of periodontal tissue
+from PD patients and HC, as well as in intestinal mucosa from UC
+patients using the ﬂuorescent probe 2′, 7′-dichlorodihydroﬂuorescein
+diacetate (DCFH-DA, Beyotime, China). Brieﬂy, frozen sections (8
+mm thickness) were prepared using a cryostat microtome, ﬁxed in 4%
+paraformaldehyde for 15 minutes, and washed with phosphatebuffered saline (PBS, Gibco, USA). The sections were then
+incubated with 10 mM DCFH-DA at 37°C for 30 minutes in the
+dark. After incubation, the samples were rinsed three times with PBS
+to remove excess probe. Nuclei were counterstained with 4’,6diamidino-2-phenylindole (DAPI, Beyotime, China). Fluorescence
+images were acquired using a Leica DM6 Microsystems (German),
+and ROS-positive regions were quantiﬁed based on ﬂuorescence
+intensity using ImageJ software.
+
+2.14 Quantitative real-time polymerase
+chain reaction
+
+2.17 Statistical analysis
+Total RNA was extracted from homogenized human gingival
+and intestinal tissue samples using TRIzol reagent (Invitrogen,
+USA). We synthesized cDNA with the Primescript RT Reagent
+(Vazyme, China). Quantitative real-time PCR (qRT-PCR) was
+performed on a QuantStudio Q7 Real-Time PCR System
+(Thermo Fisher Scientiﬁc, USA) using SYBR Premix Ex Taq
+(Vazyme). We normalized the expression levels of target genes to
+Gapdh as an internal control and calculated relative quantiﬁcation
+using the 2–DDCt method. The primer sequences used in this study
+are listed in Supplementary Table 2.
+
+All bioinformatics analyses were performed using R version 4.3.3.
+Statistical analyses were performed using GraphPad Prism 9. Data are
+presented as mean ± standard deviation (SD). Comparisons between
+two groups were conducted with a two-tailed unpaired Student’s t-test,
+while comparisons involving more than two groups were analyzed
+using one-way analysis of variance (ANOVA) followed by Tukey’s
+post-hoc test. A P-value < 0.05 was considered statistically signiﬁcant.
+
+3 Results
+
+2.15 Immunoﬂuorescence and
+immunohistochemistry staining
+
+3.1 Identiﬁcation of OS-related DEGs in PD
+and UC
+
+For both immunoﬂuorescence (IF) and immunohistochemistry
+(IHC) staining, fresh-frozen tissue sections were ﬁxed, air-dried,
+and subsequently permeabilized. To mitigate endogenous
+peroxidase activity, sections were treated with 3% hydrogen
+
+Frontiers in Immunology
+
+We performed a comparative transcriptomic analysis across
+multiple datasets to explore shared molecular mechanisms
+
+05
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+co-expression networks may play key regulatory roles in disease
+pathogenesis. Overall, the WGCNA analysis identiﬁed phenotypeand OS-related co-expression modules across PD and UC,
+providing candidate gene sets for further mechanistic and
+therapeutic investigation.
+
+underlying PD and UC. From the PD datasets GSE10334
+(Figures 2A, B) and our own datasets (Figures 2C, D), we
+identiﬁed 504 signiﬁcantly dysregulated genes (Figure 2E). In the
+UC datasets GSE117993 (Figures 2F, G) and GSE126124
+(Figures 2H, I), 723 differentially expressed genes were detected
+(Figure 2J). All genes were ﬁltered using consistent thresholds (|
+log2FC| > 0.5 and adjusted P-value < 0.05). Further analysis
+revealed 62 genes that were commonly dysregulated in both PD
+and UC (Figure 2K), suggesting their potential involvement in
+shared pathogenic pathways.
+To further investigate whether these shared transcriptional
+changes reﬂect a common oxidative stress signature, we
+constructed a high-conﬁdence oxidative stress reference gene set
+by extracting genes with a relevance score ≥ 7 from the GeneCards
+database. Intersection of this curated gene set with the 62 shared
+DEGs yielded six high-priority candidate genes implicated in
+oxidative stress pathways. These candidates exhibited consistent
+expression trends across both disease models (Supplementary
+Figures 1A–D), reinforcing their potential role in PD-UC
+comorbidity. Together, by integrating cross-disease
+transcriptomics with a high-conﬁdence oxidative stress gene set,
+we highlight six oxidative stress-related genes that may play a
+central role in the shared pathophysiology of PD and UC.
+
+3.3 PPI network construction and
+enrichment analysis
+The epidemiological link between PD and UC suggests shared
+pathophysiological mechanisms, potentially involving chronic
+inﬂammation, immune dysregulation, and mucosal barrier injury
+(8, 40). To explore functional interactions among co-expressed
+genes identiﬁed in the aforementioned analyses, we constructed a
+PPI network using the STRING database. The analysis integrated
+439 overlapping genes from the PD MEpurple and UC MEblack
+modules with 6 previously identiﬁed OS-related comorbidity genes.
+The conﬁdence score threshold was set to 0.4 (Figure 4A). The
+resulting PPI network was imported into Cytoscape (version 3.9.1)
+for topological analysis and module identiﬁcation. We identiﬁed 10
+highly interconnected protein modules using the MCODE
+clustering algorithm. Based on their strong connectivity and
+functional coherence, we selected the two most signiﬁcant
+modules as candidate core gene sets for functional enrichment
+analysis: Module 1 with 34 genes and Module 2 containing 36 genes,
+totaling 70 genes (Figures 4B, C). Subsequent KEGG and GO
+analyses revealed these genes to be signiﬁcantly enriched in key
+inﬂammatory and immune pathways, particularly cytokine receptor
+interaction and NF-kB signaling (Figures 4D, E). These pathways
+are closely associated with ROS production, and their activation,
+together with processes such as leukocyte migration and immune
+cell activation, may contribute to ROS generation and regulation,
+establishing a feed-forward loop that exacerbates tissue damage and
+sustains inﬂammatory responses.
+
+3.2 Weighted gene co-expression network
+analysis of PD and UC
+To uncover additional oxidative stress–associated genes and
+coordinated regulatory patterns not captured by differential
+expression analysis, we applied WGCNA. This method constructs
+a network based on pairwise correlations between genes and
+identiﬁes modules of co-expressed genes, which often correspond
+to functional pathways or cell-type-speciﬁc signatures. This analysis
+was conducted on two independent datasets, GSE16134 (PD) and
+GSE59071 (UC), to explore associations between gene networks and
+clinical phenotypes (including PD and UC), as well as OS scores.
+After correcting for batch effects (Supplementary Figures 2A–D),
+cluster analysis grouped samples according to their intrinsic gene
+expression patterns, with each cluster representing a distinct set of
+samples. Optimal soft-thresholding powers were determined as 9
+and 13 for the two datasets, resulting in 13 and 9 gene modules,
+respectively (Figures 3A, B). And then we identiﬁed gene modules
+in PD and UC datasets based on hierarchical clustering of gene
+expression proﬁles.
+To identify gene co-expression modules associated with disease
+status and oxidative stress, we ﬁrst calculated OS scores for each
+sample using ssGSEA. Gene signiﬁcance scores for each module
+were then computed by correlating module genes with OS scores
+and phenotypic traits. In PD, the MEpurple module showed
+signiﬁcant positive correlations with both disease phenotype and
+OS levels (Figures 3E, G); while in UC, the MEblack and MEbrown
+modules were signiﬁcantly associated with disease traits and OS
+scores (Figures 3F, H, I). Notably, the MEpurple (PD) and MEblack
+(UC) modules shared the largest number of genes, totaling 433
+(Figure 3J), highlighting their potential involvement in disease
+comorbidity. These results suggest that core genes within these
+
+Frontiers in Immunology
+
+3.4 Machine learning screening of potential
+shared hub genes
+To identify robust diagnostic biomarkers for both PD and UC,
+we employed two machine learning algorithms, RF and LASSO, to
+further reﬁne hub genes from the candidate pools of Module 1 and
+Module 2 derived from the PPI network analysis.
+In the PD dataset, we constructed an RF model using 70
+candidate genes. As the number of trees increased, OOB error
+gradually stabilized, and the top 15 genes with the highest mean
+decrease in Gini index were selected as key pathogenic candidates
+(Figures 5A, B). Simultaneously, LASSO regression with ten-fold
+cross validation determined the optimal penalty parameter (l) and
+identiﬁed genes with non-zero coefﬁcients (Figures 5C, D). The
+same analytical workﬂow was applied to the UC dataset
+(Figures 5E–H).
+Subsequently, the gene sets identiﬁed by both algorithms for PD
+and UC were integrated. The RF model identiﬁed ﬁve potential
+comorbidity-related genes, while LASSO regression selected three
+genes (Figure 5I). To enhance candidate coverage and improve
+identiﬁcation robustness, the results from both methods were
+
+06
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+FIGURE 2
+
+Identiﬁcation of oxidative stress-related DEGs in PD and UC. (A, B). Volcano plot and heatmap showing the distribution of DEGs in PD-GSE10334.
+Orange: upregulated; blue: down-regulated. (C, D). Volcano plot and heatmap of DEGs in PD cohort from our dataset. (E). Venn diagram depicting
+overlapping DEGs in PD. (F, G). Volcano plot and heatmap of DEGs in UC-GSE117993. (H, I) Volcano plot and heatmap of DEGs in UC-GSE126124. J.
+Venn diagram depicting overlapping DEGs in UC. K. Venn diagram showing overlapping DEGs among PD, UC, and oxidative stress-related genes (OSRGs).
+
+combined, yielding a ﬁnal set of eight candidate genes: CXCL1,
+XBP1, CD93, FYN, SELP, CXCR4, ETFDH, and HCST. Expression
+validation conﬁrmed these hub genes were signiﬁcantly
+dysregulated in both PD and UC compared with healthy controls
+(Figures 5J, K), implying their potential involvement in the shared
+pathogenic mechanisms underlying the two diseases.
+
+Frontiers in Immunology
+
+To further evaluate the diagnostic potential of these hub genes,
+ROC curve analysis was performed for each gene in both disease
+contexts. All sixteen ROC curves demonstrated high discriminatory
+power, with AUC values exceeding 0.70 (Supplementary
+Figures 3A–P), indicating robust diagnostic efﬁcacy and
+underscoring their potential as biomarkers for PD and UC.
+
+07
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+FIGURE 3
+
+Weighted gene co-expression network analysis of PD and UC. (A, B). Determination of the optimal soft-thresholding power for constructing scale-free
+networks in PD and UC datasets. (C, D). Identiﬁcation of gene modules in PD and UC datasets based on hierarchical clustering of gene expression
+proﬁles. (E, F). Module–trait relationship heatmaps showing correlations between gene modules and disease phenotypes (PD or UC) as well as OS score.
+(G–I). Scatterplots of MM versus disease phenotypes and OS score for the PD-MEpurple, UC-MEblack and UC-MEbrown modules, indicating that genes
+with high MM, representing core module genes, are strongly associated with the corresponding traits. (J). Dot plot showing the number of overlapping
+genes between key modules in PD and UC, highlighting that PD-MEpurple and UC-MEblack share the largest number of common genes.
+
+3.5 Immune cell inﬁltration and correlation
+with shared hub genes
+
+pathways observed in our analysis, we next investigated whether PD
+and UC exhibit similar immune inﬁltration characteristics. We
+employed CIBERSORT to analyze the composition of 22 immune
+cell subsets in PD (dataset GSE10334) and UC (dataset GSE117993)
+datasets. The analysis revealed an increased proportion of M1
+
+PD and UC are immune-mediated diseases characterized by
+chronic inﬂammation. Given the enrichment of immune-related
+
+Frontiers in Immunology
+
+08
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+FIGURE 4
+
+PPI network construction and enrichment analysis. (A). STRING-based PPI network of the identiﬁed feature genes. (B, C). PPI networks of genes
+from the top two high-scoring modules identiﬁed by MCODE analysis in Cytoscape. Each node represents a gene, and node size indicates its degree
+of centrality within the network. (D, E). Dot plots illustrating the top 20 signiﬁcantly enriched pathways in KEGG and GO analyses.
+
+macrophages but a decrease in M2 macrophages in PD, indicating
+a shift in macrophage polarization towards a pro-inﬂammatory
+phenotype. A reduction in regulatory T cells (Tregs) may weaken
+immunosuppression, thereby sustaining the chronic
+inﬂammatory state (Figure 6A). In UC, we observed a
+signiﬁcant increase in M1 macrophages and activated dendritic
+cells, suggesting enhanced antigen-presenting activity. The rise in
+follicular helper T cells (Tfh) indicates activation of adaptive
+immunity, which may drive antigen-mediated inﬂammatory
+responses. Concurrently, a signiﬁcant enrichment of plasma
+cells reﬂects active humoral immunity (Figure 6B). Overall, the
+immune cell inﬁltration patterns in PD and UC appear to share
+key characteristics, including sustained activation of adaptive
+immunity, a shift of innate immunity toward pro-inﬂammatory
+states, and a reduction in immunosuppressive function. This
+shared immune imbalance may be a key driver of chronic
+inﬂammation and the common pathological mechanism in
+both diseases.
+Although differences in immune cell proportions provide initial
+clues to the shared pathology of PD and UC, the direct association
+between the shared hub genes and peripheral immune inﬁltration
+requires further validation. We therefore performed Pearson
+correlation analysis to evaluate the relationships between eight
+shared hub genes and immune cells in PD. The results showed
+
+Frontiers in Immunology
+
+that CXCR4, SELP, CXCL1, XBP1, CD93, FYN, and HCST
+correlated positively with multiple cell types, including M1
+macrophages, activated CD4 + T cells, and plasma cells.
+Conversely, these genes showed signiﬁcant negative correlations
+with M2 macrophages and Tregs (Figure 6C). Similarly, in UC,
+most shared hub genes (except ETFDH) correlated positively with
+neutrophils and Tfh cells, while correlating negatively with Tregs
+(Figure 6D), further underscoring the central role of immune cells
+in UC pathogenesis.
+In order to gain deeper insight into the potential functional
+roles of these hub genes in signaling pathways, we performed GSEA
+and visualized the top ﬁve enriched pathways. Notably, in both PD
+and UC datasets, high-expression groups of CXCR4, SELP, CXCL1,
+XBP1, CD93, and FYN were predominantly enriched in
+inﬂammation-related pathways, such as Th1 and Th2 cell
+differentiation, B cell receptor signaling pathway, NF-kB signaling
+pathway, Cytokine-cytokine receptor interaction, and Th17 cell
+differentiation. In contrast, ETFDH associated with ribosomal
+biogenesis and protein synthesis pathways, such as Ribosome
+biogenesis and Aminoacyl-tRNA biosynthesis; while HCST
+involved in multiple regulatory processes, including signal
+transduction (Inositol phosphate metabolism), epigenetic
+regulation (Polycomb repressive complex), tissue organization
+(Hematopoietic cell lineage), and immune function (Natural killer
+
+09
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+FIGURE 5
+
+Random forest and LASSO screening for hub genes. (A, B). Mean decrease in Gini index of 70 candidate genes in the PD dataset using the RF
+algorithm. The top 15 genes contributing most to PD classiﬁcation are highlighted. (C, D). Identiﬁcation of the minimum binomial deviance and
+selection of the optimal l value for diagnostic biomarker selection using LASSO logistic regression in the PD dataset. (E–H). Application of RF and
+LASSO analyses to the UC dataset. (I). Identiﬁcation of overlapping hub genes between PD and UC based on the results of both algorithms. (J, K).
+Expression validation of the ﬁnal candidate comorbidity genes in PD and UC datasets. ****P < 0.0001.
+
+cell mediated cytotoxicity) (Figures 6E–J, Supplementary
+Figures 4A–J).
+Based on these analyses, we ﬁnally selected six hub genes for
+subsequent investigation, including CXCR4, SELP, CXCL1,
+XBP1, CD93, and FYN. Collectively, these shared hub genes
+
+Frontiers in Immunology
+
+show signiﬁcant enrichment in inﬂammation-related pathways
+like cytokine signaling and T cell differentiation, while each
+also maintains distinct functional properties, participating
+variously in immune activation, signal transduction, and
+tissue remodeling.
+
+10
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+FIGURE 6
+
+Immune cell inﬁltration and correlation with shared hub genes. (A, B). Comparison of immune cell proportions in PD (GSE10334) and UC
+(GSE117993) samples estimated using CIBERSORT. (C, D). Pearson correlation analysis between the shared hub genes and immune cell subsets in PD
+and UC. (E–J). GSEA results for the hub genes in UC dataset, showing the signiﬁcantly enriched biological pathways associated with inﬂammatory
+processes. *P<0.05, **P<0.01, ***P<0.001, ****P<0.0001.
+
+3.6 Single-cell analysis of cellular
+localization and signaling roles of shared
+hub genes
+
+expression patterns, we examined two independent single-cell
+RNA-seq datasets, GSE171213 (PD) and GSE231993 (UC). In the
+PD dataset, dimensionality reduction, clustering, and normalization
+identiﬁed 14 cell subsets (Figures 7A, B). Using classical marker
+genes, we annotated nine major cell types: T cells, B cells, plasma
+cells, endothelial cells, neutrophils, monocytes, ﬁbroblasts, mast
+
+To investigate the cellular basis of shared inﬂammatory
+mechanisms in PD and UC and to capture cell type-speciﬁc
+
+Frontiers in Immunology
+
+11
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+FIGURE 7
+
+Single-cell RNA-seq analysis validating hub gene expression and cellular localization. (A) Distribution of nFeature_RNA, nCount_RNA, and percent.mt
+in gingival samples from HC and PD patients. (B) UMAP visualization showing the classiﬁcation of cells into 14 distinct clusters. (C) Violin plots of
+canonical marker genes for cell type annotation. (D) UMAP visualization comparing cell type composition between HC and PD samples. (E)
+Expression patterns of CXCR4, SELP, CXCL1, XBP1, CD93, and FYN across different cell types. (F) Dot plot showing predominant expression of SELP
+and CD93 in endothelial cells within the PD microenvironment. (G) UMAP visualization comparing cell type composition between HC and UC
+samples. (H) Predominant expression of SELP and CD93 in endothelial cells within UC microenvironment.
+
+cells, and epithelial cells (Figures 7C, D). UMAP-based gene
+expression analysis revealed distinct distribution patterns of
+CXCR4, SELP, CXCL1, XBP1, CD93, and FYN across cell types:
+CXCR4 was highly expressed in T and B cells; SELP and CD93
+localized mainly to endothelial cells; CXCL1 predominated in
+epithelial cells; XBP1 was elevated in plasma cells; and FYN was
+detected in T cells (Figure 7E). A bubble plot further conﬁrmed
+marked co-expression of SELP and CD93 in endothelial cells
+(Figure 7F), suggesting their potential cooperative role in
+endothelial regulation. Analysis of the UC dataset using the same
+
+Frontiers in Immunology
+
+single-cell workﬂow identiﬁed nine major cell clusters
+(Supplementary Figures 5A–C; Figure 7G). Both UMAP and
+bubble plots again revealed strong co-expression of SELP and
+CD93 in endothelial cells (Supplementary Figure 5D; Figure 7H),
+indicating this pattern is conserved across PD and UC and may
+reﬂect a shared pathogenic mechanism.
+Vascular endothelial cells play central roles in inﬂammatory
+responses and barrier regulation, and their dysfunction underlies
+multiple chronic inﬂammatory diseases (41). While they are not the
+most numerically dominant cell type, endothelial cells are uniquely
+
+12
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+predominant localization in vascular endothelial cells. Consistently,
+IHC results further revealed enhanced expression of SELP and
+CD93 speciﬁcally within the vascular endothelium of diseased
+tissues (Figures 9G–I), reinforcing their endothelial-enriched
+expression under pathological conditions.
+Collectively, these experimental results form a coherent
+narrative with our preceding analyses: earlier bioinformatic
+ﬁndings indicated enrichment of SELP and CD93 in endothelial
+activation pathways shared by PD and UC, while the current multitechnique validation demonstrates their disease-speciﬁc
+upregulation at both transcript and protein levels, along with
+deﬁnitive endothelial localization. The observed perivascular ROS
+accumulation further suggests oxidative stress as a potential
+upstream regulator of endothelial activation and core gene
+expression, thereby laying the groundwork for future
+investigation into the “oxidative stress-SELP/CD93-endothelial
+dysfunction” axis in the comorbidity of PD and UC.
+
+positioned to modulate leukocyte recruitment and the systemic
+translocation of inﬂammatory mediators, processes central to the
+oral–gut axis. To explore the potential involvement of shared hub
+genes in endothelial pathology, we examined the dynamic
+expression of SELP and CD93 during endothelial differentiation
+in PD using pseudotime trajectory analysis. Both genes exhibited
+coordinated upregulation, peaking at a common terminal stage
+(Figures 8A–C), which may represent a pathologically activated
+endothelial state with pro-inﬂammatory and dysregulated
+angiogenic features. Speciﬁcally, high SELP expression may
+facilitate leukocyte adhesion and recruitment during
+inﬂammation (42). Notably, CD93 is implicated in endothelial
+cell migration, angiogenesis, and maintenance of vascular
+integrity (43). However, under pathological conditions, the CD93high subpopulation may contribute to impaired neovascular barrier
+function, highlighting a potential mechanism underlying vascular
+dysfunction in chronic inﬂammatory diseases (44).
+Furthermore, cell–cell communication analysis based on
+ligand–receptor pairs revealed that SELP-high and CD93-high
+endothelial cells in PD signiﬁcantly engaged in bidirectional
+signaling with multiple immune cell types, exhibiting increased
+interaction numbers and intensity (Figures 8D–I). SELP and CD93
+acted as central nodes in these networks, indicating they may help
+amplify and sustain inﬂammatory signals by modulating
+endothelial-immune crosstalk.
+In conclusion, our single-cell analyses identify characteristic
+endothelial overexpression of SELP and CD93 in both PD and UC,
+and highlight their involvement in enhanced intercellular
+communication networks associated with disease-related immune
+responses. These ﬁndings provide new cellular evidence for
+exploring endothelial dysfunction as a shared mechanism in these
+two chronic inﬂammatory conditions.
+
+3.8 In silico validation of the targets using
+molecular docking
+To further identify potential therapeutic strategies targeting the
+pro-inﬂammatory phenotype associated with PD and UC, we
+queried the CTD with “Periodontitis”, “Ulcerative”, “CD93”, and
+“SELP”, identifying 2549, 5995, 195, 110 compounds respectively.
+And the Venn diagram program revealed 47 compounds associated
+with CD93 and SELP among the two diseases. After screening out
+environmental contaminants, laboratory chemicals, and other
+complex mixtures from these compounds, we identiﬁed 9
+compounds as the therapeutic candidates, including Quercetin,
+Tretinoin, Estradiol, Testosterone, Acetaminophen,
+Propylthiouracil, Fenretinide, Ethinyl Estradiol and Valproic Acid.
+Then we conducted molecular docking analyses to assess the
+binding interactions between nine selected small-molecule
+compounds and two hub genes, SELP and CD93 (Figures 10A–I).
+Binding afﬁnity was evaluated based on binding free energy values,
+where lower values (typically < -5 kcal/mol) indicate stronger
+binding capacity (45). All compounds except acetaminophen,
+propylthiouracil, and valproic acid exhibited binding afﬁnities
+below -5 kcal/mol with both targets (Figure 10J), suggesting their
+potential for effective binding. The molecular docking results were
+visualized using PyMOL for structural analysis.
+Among these candidates, Fenretinide and Ethinyl Estradiol
+stand out as the optimal compounds. For Fenretinide, its binding
+energies with SELP and CD93 are signiﬁcantly below -5 kcal/mol
+(Figure 10J), and the corresponding regions in the heatmap
+(Figure 10K) are very light, indicating strong and top-tier binding
+potential; it binds to both SELP and CD93, the key mediators of
+pro-inﬂammatory phenotypes, making it a core candidate for
+regulating activated endothelial cell subtypes. Ethinyl Estradiol
+shows binding energies below -5 kcal/mol with both SELP and
+CD93 (Figure 10J), and the regions for both targets in the heatmap
+(Figure 10K) are relatively light, demonstrating high and tight
+binding afﬁnity; it can potentially alleviate the pro-inﬂammatory
+phenotype by regulating SELP and CD93, serving as an important
+therapeutic candidate.
+
+3.7 Validation of the key genes in clinical
+samples
+To demonstrate the potential link between oxidative stress and
+endothelial activation, we assessed ROS levels in lesional tissues
+from PD and UC patients using ﬂuorescence staining. Both PD
+gingival (Figure 9A) and UC intestinal tissues (Figure 9B) exhibited
+elevated ROS levels compared to healthy controls. Interestingly,
+ROS signals were enriched in perivascular regions, suggesting a
+spatial association with endothelial regions. These ﬁndings provide
+morphological evidence that oxidative stress may contribute to
+microvascular endothelial dysfunction in inﬂammatory conditions.
+We next validated the mRNA expression patterns of shared hub
+genes previously identiﬁed through bioinformatics screening,
+including CXCR4, SELP, CXCL1, XBP1, CD93, and FYN. qRTPCR analysis conﬁrmed signiﬁcant upregulation of these genes in
+both PD (Figure 9C) and UC (Figure 9D) lesions compared with
+healthy tissues, supporting their involvement in disease pathogenesis.
+To further characterize the protein-level expression and cellular
+localization of endothelial-speciﬁc targets, we performed IF and
+IHC assays. IF staining demonstrated clear colocalization of SELP
+and CD93 with the endothelial marker CD31 in both PD gingival
+(Figure 9E) and UC intestinal lesions (Figure 9F), conﬁrming their
+
+Frontiers in Immunology
+
+13
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+FIGURE 8
+
+Cell trajectory and intercellular communication analysis of SELPhigh and CD93high endothelial cells in PD lesions. (A, B). Quasitemporal trajectory
+analysis revealed the expression patterns of SELP and CD93 across endothelial cells, suggesting a coordinated progression along the differentiation
+path. (C). Two-dimensional pseudotime plots depicting dynamic changes in SELP and CD93 expression during PD progression. (D–G). Circle plots
+showing the numbers and strengths of intercellular communication events among SELPhigh endothelial cells, SELPlow endothelial cells, CD93high
+endothelial cells, CD93low endothelial cells, and other cell types within the PD microenvironment. Colors denote interacting cell types, and edge
+width represents relative interaction strength. (H, I). Scatter plots depicting the outgoing and incoming interaction strengths of SELPhigh endothelial
+cells, SELPlow endothelial cells, CD93high endothelial cells, and CD93low endothelial cell subsets.
+
+4 Discussion
+
+chronic inﬂammatory disorder of the colon and rectum with
+variable severity among individuals. A heightened co-occurrence
+of PD and UC has been increasingly documented (46, 47).
+Periodontal pathogens have been shown to exacerbate UC under
+
+PD is an inﬂammatory disease driven by dental plaque bioﬁlm,
+which progressively destroys tooth-supporting tissues. UC is a
+
+Frontiers in Immunology
+
+14
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+FIGURE 9
+
+Validation of oxidative stress and the expression of SELP and CD93 in clinical samples. (A) Representative ﬂuorescence images and quantitative
+analysis of ROS levels in gingival tissues from PD patients and healthy controls. (B) ROS levels in intestinal tissues from UC patients and healthy
+controls. (C, D). qRT-PCR analysis of hub gene expression in gingival tissues from PD patients and intestinal tissues from UC patients, compared with
+healthy controls. (E, F). IF staining showing colocalization of SELP/CD93 (red) with the endothelial marker CD31 (green) in PD gingival lesions. Nuclei
+were counterstained with DAPI (blue). (G–I). IHC staining and quantitative assessment of SELP and CD93 expression in healthy and PD samples.
+Scale bar = 50 mm. Data are presented as mean ± SD (n = 5); *P < 0.05.
+
+certain conditions (40). However, these ﬁndings largely rely on
+clinical or serological assessments, and their genetic underpinnings
+remain unclear (46, 48, 49). As a result, targeted therapies
+addressing speciﬁc genes and pathways are urgently needed. And
+further research is essential to reveal the distinct cellular and
+molecular features of these diseases.
+Using a machine learning-aided bioinformatics approach, we
+discovered that although PD and UC are chronic inﬂammatory
+
+Frontiers in Immunology
+
+diseases of distinct anatomical locations, they share several core
+molecular pathways—especially in inﬂammatory response and
+oxidative stress. This supports the established hypothesis linking
+inﬂammatory bowel disease to systemic inﬂammation. Meanwhile,
+it also provides molecular evidence for the “oral-gut axis”.
+We analyze the shared DEGs between PD and UC and integrate
+oxidative stress-related gene sets from the GEO databases. Through
+WGCNA, PPI network analysis and machine learning methods—
+
+15
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+FIGURE 10
+
+In silico validation of the targets using molecular docking. (A–I). Two-dimensional interaction diagrams of the nine candidate small-molecule
+compounds docked with SELP and CD93. (J). The binding afﬁnities (kcal/mol) of the nine compounds for SELP and CD93. The dashed line
+represents the -5 kcal/mol threshold, with values below this threshold indicating favorable binding potential. (K). Heatmap summarizing the binding
+energies from the molecular docking analysis. Lighter colors denote lower binding energy values, indicating stronger predicted binding afﬁnities.
+
+including RF and LASSO regression—we selected six core genes:
+CXCL1, XBP1, CD93, FYN, SELP, and CXCR4. These genes are
+consistently dysregulated in both diseases, which indicates their
+involvement in a shared oxidative stress mechanism. This shared
+oxidative stress mechanism may contribute to tissue damage and
+
+Frontiers in Immunology
+
+disease progression in PD and UC. Moreover, the consistent
+expression pattern of these oxidative stress-related genes further
+suggests that oxidative stress serves as a common pathological link
+between the two conditions. ROC curve analysis conﬁrmed that
+these genes effectively distinguish disease states (AUC > 0.70),
+
+16
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+underscore the potential of targeting oral health as an integrative
+strategy to manage systemic inﬂammatory burden.
+Taken together, in contrast to previous studies that have largely
+focused on individual disease mechanisms (54, 55), our study offers
+a transcriptome-level comparative analysis of PD and UC, aiming
+to identify shared pathogenic pathways beyond localized
+inﬂammatory processes. Comprehensive transcriptomic
+comparison highlighted overlapping inﬂammation and oxidative
+stress pathways in PD and UC. Importantly, a multi-gene panel
+encompassing these targets demonstrated potential for both
+diagnostic and therapeutic applications, offering advantages over
+traditional single-molecule biomarkers and providing insights into
+endothelial involvement in the comorbidity of PD and UC.
+Nevertheless, certain limitations should be considered when
+interpreting the ﬁndings of this study. The transcriptomic datasets
+were derived from independent cohorts and lack comorbidity
+annotations, precluding direct investigation of patient-level cooccurrence; therefore, the shared molecular signatures identiﬁed
+here reﬂect potential biological commonalities rather than direct
+evidence of co-occurrence. In addition, publicly available datasets
+may include variations in sample processing, platform technologies,
+and patient demographics, which could affect reproducibility.
+Experimental validation in well-controlled clinical cohorts is
+needed to strengthen the reliability and generalizability of these
+signatures. Future studies should also prioritize integrated cohorts
+including patients with concurrent PD and UC to validate the
+biomarkers and further elucidate causal mechanisms along the
+oral–gut axis. Finally, the predicted small-molecule compounds
+require in vitro and in vivo assessment to conﬁrm their efﬁcacy
+and biosafety.
+
+highlighting their potential as cross-disease biomarkers. And these
+ﬁndings may aid in early diagnosis, patient stratiﬁcation and
+treatment response evaluation of these two diseases.
+In this study, our single-cell analysis and validation focused on
+vascular endothelial cells. While epithelial cells and ﬁbroblasts are
+traditionally considered the primary cell types in periodontal
+pathophysiology due to their roles in barrier maintenance and
+tissue remodeling, our data-driven ﬁndings highlighted the
+endothelial compartment as a critical interface between PD and
+UC. Endothelial cells are uniquely positioned to regulate systemic
+leukocyte recruitment and the translocation of inﬂammatory
+mediators, making them central to the oral–gut axis and the
+dissemination of oral-derived signals to distant intestinal tissues.
+Moreover, they are preferentially targeted by oxidative stress,
+forming a pro-inﬂammatory feedforward loop central to this
+study (31, 50). These observations support the rationale for
+focusing on endothelial cells as a pivotal node.
+Using single-cell transcriptomics, we identiﬁed that genes such
+as SELP and CD93 showed high EC-speciﬁc expression and were
+upregulated upon inﬂammatory activation. This suggests the
+presence of an inﬂammation-activated endothelial subpopulation
+that may sustain chronic inﬂammation by enhancing immune cell
+recruitment and vascular permeability. Cell–cell communication
+analysis highlighted strengthened interactions between ECs and
+immune cells, with SELP and CD93 as central nodes. Using the
+SELP–CD93 signature, we screened the Connectivity Map and
+identiﬁed candidate compounds to reverse this pro-inﬂammatory
+phenotype. Collectively, these ﬁndings elucidate shared
+mechanisms between PD and UC and suggest that ECs, as well as
+genes such as SELP and CD93, may represent promising
+therapeutic targets for chronic inﬂammatory diseases. Notably,
+the functional role of CD93 appears context-dependent. Previous
+studies have reported that CD93 supports tissue repair during acute
+inﬂammation by promoting angiogenesis and clearing apoptotic
+cells; however, chronic or sustained overexpression may impair
+vascular maturation and disrupt the immune microenvironment
+(51). Therefore, therapeutic strategies targeting CD93 should be
+carefully designed to preserve its beneﬁcial functions while
+mitigating potential detrimental effects.
+The link between PD and UC should be viewed within the
+broader context of the oral–gut axis, a critical conduit linking oral
+dysbiosis to systemic health. Recent evidence indicates that
+periodontal pathogens and their metabolites extend beyond
+localized tissue destruction, engaging in complex immune–
+metabolic crosstalk and translocating to the gut and systemic
+circulation. These processes can trigger inﬂammatory cascades that
+contribute not only to intestinal inﬂammation but also to systemic
+conditions, including metabolic and cardiovascular disorders (52, 53).
+In our study, the identiﬁcation of endothelial dysfunction as a shared
+feature further reinforces this mechanistic link, suggesting that the
+vascular compartment may facilitate the systemic dissemination of
+oral-derived inﬂammatory signals. By situating the PD–UC
+connection within this oral–gut–systemic framework, our ﬁndings
+
+Frontiers in Immunology
+
+5 Conclusion
+In conclusion, this study integrated an multiple bioinformatics
+framework, combining differential expression analysis, WGCNA,
+PPI network construction, and machine learning modeling, to
+systematically elucidate shared molecular mechanisms of
+inﬂammation and oxidative stress in PD and UC. We identiﬁed
+six common hub genes with high diagnostic potential, including
+CXCL1, XBP1, CD93, FYN, SELP, and CXCR4, which may serve as
+auxiliary biomarkers for both diseases. The pathways associated
+with these genes, including oxidative stress, cytokine signaling, and
+immune regulation, provide mechanistic insights into the shared
+pathophysiology of PD and UC. Single-cell transcriptomic analysis
+further highlighted endothelial cells as central mediators of immune
+recruitment and chronic inﬂammation, with SELP and CD93
+representing promising therapeutic targets. Together, these
+ﬁndings advance our understanding of PD–UC comorbidity and
+offer a foundation for the development of multi-gene diagnostic
+tools and targeted therapeutic strategies, revealing a close molecular
+association and shared pathological basis between PD and UC.
+
+17
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+Data availability statement
+
+Conﬂict of interest
+
+The raw data supporting the conclusions of this article will be
+made available by the authors, without undue reservation.
+
+The author(s) declared that this work was conducted in the
+absence of any commercial or ﬁnancial relationships that could be
+construed as a potential conﬂict of interest.
+
+Ethics statement
+Generative AI statement
+The studies involving humans were approved by Ethics
+Review Committee of Jiangsu Provincial Stomatological
+Hospital. The studies were conducted in accordance with the
+local legislation and institutional requirements. The participants
+provided their written informed consent to participate in
+this study.
+
+The author(s) declared that generative AI was used in the
+creation of this manuscript. During the preparation of this work
+the used ChatGPT authors language. After using this tool, the
+authors reviewed and edited the content as needed and take full
+responsibility for the content of the publication.
+Any alternative text (alt text) provided alongside ﬁgures in this
+article has been generated by Frontiers with the support of artiﬁcial
+intelligence and reasonable efforts have been made to ensure
+accuracy, including review by the authors wherever possible. If
+you identify any issues, please contact us.
+
+Author contributions
+LW: Data curation, Formal Analysis, Investigation,
+Methodology, Writing – original draft. QG: Data curation,
+Formal Analysis, Methodology, Software, Writing – original draft.
+XD: Writing – review & editing. CT: Funding acquisition, Project
+administration, Supervision, Writing – review & editing. JW:
+Project administration, Supervision, Writing – review & editing.
+
+Publisher’s note
+All claims expressed in this article are solely those of the authors
+and do not necessarily represent those of their afﬁliated organizations,
+or those of the publisher, the editors and the reviewers. Any product
+that may be evaluated in this article, or claim that may be made by its
+manufacturer, is not guaranteed or endorsed by the publisher.
+
+Funding
+The author(s) declared that ﬁnancial support was received for
+this work and/or its publication. Funding was provided by the
+National Natural Science Foundation of China (number:
+82501112), National Natural Science Foundation of China
+(number: 82170993), Natural Science Foundation of Jiangsu
+Province (number: BK20250583) and China Postdoctoral Science
+Foundation under grant (number: 2025M771764).
+
+Supplementary material
+The Supplementary Material for this article can be found online at:
+https://www.frontiersin.org/articles/10.3389/ﬁmmu.2026.1756687/
+full#supplementary-material
+
+References
+1. Le Berre C, Honap S, Peyrin-Biroulet L. Ulcerative colitis. Lancet. (2023) 402:571–
+84. doi: 10.1016/S0140-6736(23)00966-2
+
+7. Jia L, Jiang Y, Wu L, Fu J, Du J, Luo Z, et al. Porphyromonas gingivalis aggravates
+colitis via a gut microbiota-linoleic acid metabolism-Th17/Treg cell balance axis. Nat
+Commun. (2024) 15:1617. doi: 10.1038/s41467-024-45473-y
+
+2. Trindade D, Carvalho R, MaChado V, Chambrone L, Mendes JJ, Botelho J.
+Prevalence of periodontitis in dentate people between 2011 and 2020: A systematic
+review and meta‐analysis of epidemiological studies. J Clin Periodontol. (2023) 50:604–
+26. doi: 10.1111/jcpe.13769
+
+8. Zhang X, Cheng S, Chen S, Wang Q, Zhou J, Wang H, et al. Periodontitis-associated
+Fusobacterium nucleatum promotes ulcerative colitis by ferroptosis-mediated gut
+barrier disruption. NPJ Bioﬁlms Microbiomes. (2025) 11:155. doi: 10.1038/s41522025-00763-1
+
+3. Tanwar H, Gnanasekaran JM, Allison D, Chuang L, He X, Aimetti M, et al.
+Unravelling the oral–gut axis: Interconnection between periodontitis and
+inﬂammatory bowel disease, current challenges, and future perspective. J Crohns
+Colitis. (2024) 18:1319–41. doi: 10.1093/ecco-jcc/jjae028
+
+9. Guo S, Fu L, Yin C, Shao W, Sun Q, Chen L, et al. ROS-induced gingival ﬁbroblast
+senescence: Implications in exacerbating inﬂammatory responses in periodontal
+disease. Inﬂammation. (2024) 47:1918–35. doi: 10.1007/s10753-024-02014-5
+
+4. Yamazaki K, Kamada N. Exploring the oral-gut linkage: Interrelationship between
+oral and systemic diseases. Mucosal Immunol. (2024) 17:147–53. doi: 10.1016/
+j.mucimm.2023.11.006
+
+10. Gou H, Chen X, Zhu X, Li L, Hou L, Zhou Y, et al. Sequestered SQSTM1/p62
+crosstalk with Keap1/NRF2 axis in hPDLCs promotes oxidative stress injury induced
+by periodontitis. Free Radic Biol Med. (2022) 190:62–74. doi: 10.1016/
+j.freeradbiomed.2022.08.001
+
+5. Newman KL, Kamada N. Pathogenic associations between oral and gastrointestinal
+diseases. Trends Mol Med. (2022) 28:1030–9. doi: 10.1016/j.molmed.2022.05.006
+
+11. Sahoo DK, Heilmann RM, Paital B, Patel A, Yadav VK, Wong D, et al. Oxidative
+stress, hormones, and effects of natural antioxidants on intestinal inﬂammation in
+inﬂammatory bowel disease. Front Endocrinol. (2023) 14:1217165. doi: 10.3389/
+fendo.2023.1217165
+
+6. Kang EA, Chun J, Kim JH, Han K, Soh H, Park S, et al. Periodontitis combined with
+smoking increases risk of the ulcerative colitis: A national cohort study. World J
+Gastroenterol. (2020) 26:5661–72. doi: 10.3748/wjg.v26.i37.5661
+
+Frontiers in Immunology
+
+18
+
+frontiersin.org
+
+Wang et al.
+
+10.3389/fimmu.2026.1756687
+
+12. Zhao T, Chu Z, Chu CH, Dong S, Li G, Wu J, et al. Macrophages induce gingival
+destruction via Piezo1-mediated MMPs-degrading collagens in periodontitis. Front
+Immunol. (2023) 14:1194662. doi: 10.3389/ﬁmmu.2023.1194662
+
+33. Li R, Zhao M, Miao C, Shi X, Lu J. Identiﬁcation and validation of key biomarkers
+associated with macrophages in nonalcoholic fatty liver disease based on hdWGCNA
+and machine learning. Aging. (2023) 15:15451–72. doi: 10.18632/aging.205374
+
+13. Langfelder P, Horvath S. WGCNA: An R package for weighted correlation network
+analysis. BMC Bioinf. (2008) 9:559. doi: 10.1186/1471-2105-9-559
+
+34. Yang H, Li Z, Zhu S, Wang W, Zhang J, Zhao D, et al. Molecular mechanisms of
+pancreatic cancer liver metastasis: The role of PAK2. Front Immunol. (2024)
+15:1347683. doi: 10.3389/ﬁmmu.2024.1347683
+
+14. Tian T, Wang Z, Zhang J. Pathomechanisms of oxidative stress in inﬂammatory
+bowel disease and potential antioxidant therapies. Oxid Med Cell Longev. (2017)
+2017:4535194. doi: 10.1155/2017/4535194
+
+35. Zou Y, Ye F, Kong Y, Hu X, Deng X, Xie J, et al. The single‐cell landscape of
+intratumoral heterogeneity and the immunosuppressive microenvironment in liver and
+brain metastases of breast cancer. Adv Sci. (2023) 10:2203699. doi: 10.1002/advs.202203699
+
+15. Zhan C, Zhou Z, Huang Y, Huang S, Lin Z, He F, et al. Exploration of the shared
+gene signatures and molecular mechanisms between periodontitis and inﬂammatory
+bowel disease: Evidence from transcriptome data. Gastroenterol Rep. (2022) 11:
+goad041. doi: 10.1093/gastro/goad041
+
+36. Jin S, Guerrero-Juarez CF, Zhang L, Chang I, Ramos R, Kuan C-H, et al. Inference
+and analysis of cell-cell communication using CellChat. Nat Commun. (2021) 12:1088.
+doi: 10.1038/s41467-021-21246-9
+
+16. Szklarczyk D, Kirsch R, Koutrouli M, Nastou K, Mehryary F, Hachilif R, et al. The
+STRING database in 2023: Protein–protein association networks and functional
+enrichment analyses for any sequenced genome of interest. Nucleic Acids Res. (2023)
+51:D638–46. doi: 10.1093/nar/gkac1000
+
+37. Davis AP, Grondin CJ, Johnson RJ, Sciaky D, Wiegers J, Wiegers TC, et al.
+Comparative toxicogenomics database (CTD): update 2021. Nucleic Acids Res. (2021)
+49:D1138–43. doi: 10.1093/nar/gkaa891
+38. Zhuo C, Li C, Zhang Q, Yang L, Zhang Y, Chen X, et al. Molecular targets of
+vortioxetine mediating glioblastoma suppression revealed by gene and protein network
+analyses and molecular docking simulations. Int J Neuropsychopharmacol. (2025) 28:
+pyaf029. doi: 10.1093/ijnp/pyaf029
+
+17. Xu X, Ying H, Wang X, Hong W, Zhang M. Identiﬁcation of angiogenesis-related
+gene signatures and prediction of potential therapeutic targets in ulcerative colitis using
+integrated bioinformatics. J Inﬂammation Res. (2024) 17:11699–717. doi: 10.2147/
+JIR.S478880
+
+39. Morris GM, Huey R, Lindstrom W, Sanner MF, Belew RK, Goodsell DS, et al.
+AutoDock4 and AutoDockTools4: Automated docking with selective receptor
+ﬂexibility. J Comput Chem. (2009) 30:2785–91. doi: 10.1002/jcc.21256
+
+18. Luo Z, Huang C, Chen J, Chen Y, Yang H, Wu Q, et al. Potential diagnostic
+markers and therapeutic targets for non-alcoholic fatty liver disease and ulcerative
+colitis based on bioinformatics analysis and machine learning. Front Med. (2024)
+11:1323859. doi: 10.3389/fmed.2024.1323859
+
+40. Qian J, Lu J, Huang Y, Wang M, Chen B, Bao J, et al. Periodontitis salivary microbiota
+worsens colitis. J Dent Res. (2022) 101:559–68. doi: 10.1177/00220345211049781
+
+19. Lin Y, Su J, Tang S, Jiang J, Wei W, Chen J, et al. Transcriptomic analysis reveals
+C-C motif chemokine receptor 1 as a critical pathogenic hub linking Sjögren’s
+syndrome and periodontitis. Curr Issues Mol Biol. (2025) 47:523. doi: 10.3390/
+cimb47070523
+
+41. Hellenthal KEM, Brabenec L, Wagner N-M. Regulation and dysregulation of
+endothelial permeability during systemic inﬂammation. Cells. (2022) 11:1935.
+doi: 10.3390/cells11121935
+42. Lorant DE, Topham MK, Whatley RE, McEver RP, McIntyre TM, Prescott SM, et al.
+Inﬂammatory roles of P-selectin. J Clin Invest. (1993) 92:559–70. doi: 10.1172/JCI116623
+
+20. Jin Y, Wang Y, Lin X. Identiﬁcation of key gene targets for periodontitis treatment
+by bioinformatics analysis. BioMed Res Int. (2022) 2022:7992981. doi: 10.1155/2022/
+7992981
+
+43. Vemuri K, De Alves Pereira B, Fuenzalida P, Subashi Y, Barbera S, Van Hooren L,
+et al. CD93 maintains endothelial barrier function and limits metastatic dissemination.
+JCI Insight. (2024) 9:e169830. doi: 10.1172/jci.insight.169830
+
+21. Ding Y, Deng A, Yu H, Zhang H, Qi T, He J, et al. Integrative multi-omics analysis
+of Crohn’s disease and metabolic syndrome: Unveiling the underlying molecular
+mechanisms of comorbidity. Comput Biol Med. (2025) 184:109365. doi: 10.1016/
+j.compbiomed.2024.109365
+
+44. Tossetta G, Piani F, Borghi C, Marzioni D. Role of CD93 in health and disease.
+Cells. (2023) 12:1778. doi: 10.3390/cells12131778
+
+22. Kanehisa M, Furumichi M, Sato Y, Kawashima M, Ishiguro-Watanabe M. KEGG
+for taxonomy-based analysis of pathways and genomes. Nucleic Acids Res. (2023) 51:
+D587–92. doi: 10.1093/nar/gkac963
+
+45. Ferreira L, Dos Santos R, Oliva G, Andricopulo A. Molecular docking and
+structure-based drug design strategies. Molecules. (2015) 20:13384–421. doi: 10.3390/
+molecules200713384
+
+23. Hu C, Ge M, Liu Y, Tan W, Zhang Y, Zou M, et al. From inﬂammation to
+depression: Key biomarkers for IBD-related major depressive disorder. J Transl Med.
+(2024) 22:997. doi: 10.1186/s12967-024-05758-8
+
+46. Kitamoto S, Nagao-Kitamoto H, Jiao Y, Gillilland MG, Hayashi A, Imai J, et al. The
+intermucosal connection between the mouth and gut in commensal pathobiont-driven
+colitis. Cell. (2020) 182:447–462.e14. doi: 10.1016/j.cell.2020.05.048
+
+24. Ivarsson Orrelid C, Rosberg O, Weiner S, Johansson FD, Gobom J, Zetterberg H,
+et al. Applying machine learning to high-dimensional proteomics datasets for the
+identiﬁcation of Alzheimer’s disease biomarkers. Fluids Barriers CNS. (2025) 22:23.
+doi: 10.1186/s12987-025-00634-z
+
+47. Wang A, Zhai Z, Ding Y, Wei J, Wei Z, Cao H. The oral-gut microbiome axis in
+inﬂammatory bowel disease: From inside to insight. Front Immunol. (2024)
+15:1430001. doi: 10.3389/ﬁmmu.2024.1430001
+48. Hajishengallis G, Chavakis T. Local and systemic mechanisms linking periodontal
+disease and inﬂammatory comorbidities. Nat Rev Immunol. (2021) 21:426–40.
+doi: 10.1038/s41577-020-00488-6
+
+25. Kebschull M, Demmer RT, Grün B, Guarnieri P, Pavlidis P, Papapanou PN.
+Gingival tissue transcriptomes identify distinct periodontitis phenotypes. J Dent Res.
+(2014) 93:459–68. doi: 10.1177/0022034514527288
+
+49. Villoria GEM, Fischer RG, Tinoco EMB, Meyle J, Loos BG. Periodontal disease: A
+systemic condition. Periodontol 2000. (2024) 96:7–19. doi: 10.1111/prd.12616
+
+26. Lalman C, Yang Y, Walker JL. Artiﬁcial intelligence in ocular transcriptomics:
+Applications of unsupervised and supervised learning. Cells. (2025) 14:1315.
+doi: 10.3390/cells14171315
+
+50. Li Y, Zhang B, Li D, Zhang Y, Xue Y, Hu K. Machine learning and Mendelian
+randomization reveal molecular mechanisms and causal relationships of immune‐
+related biomarkers in periodontitis. Mediators Inﬂammation. (2024) 2024:9983323.
+doi: 10.1155/mi/9983323
+
+27. Zhao Z, Wang S, Zucknick M, Aittokallio T. Tissue-speciﬁc identiﬁcation of multiomics features for pan-cancer drug response prediction. iScience. (2022) 25:104767.
+doi: 10.1016/j.isci.2022.104767
+
+51. Cai M, Zhou X, Wang S, Huang X, Chen W, Chen Y, et al. CD93 in health and
+disease: Bridging physiological functions and clinical applications. Int J Mol Sci. (2025)
+26:8617. doi: 10.3390/ijms26178617
+
+28. Nahm FS. Receiver operating characteristic curve: Overview and practical use for
+clinicians. Korean J Anesthesiol. (2022) 75:25–36. doi: 10.4097/kja.21209
+29. Newman AM, Liu CL, Green MR, Gentles AJ, Feng W, Xu Y, et al. Robust
+enumeration of cell subsets from tissue expression proﬁles. Nat Methods. (2015)
+12:453–7. doi: 10.1038/nmeth.3337
+
+52. Ye X, Liu B, Bai Y, Cao Y, Lin S, Lyu L, et al. Genetic evidence strengthens the
+bidirectional connection between gut microbiota and periodontitis: Insights from a
+two-sample Mendelian randomization study. J Transl Med. (2023) 21:674. doi: 10.1186/
+s12967-023-04559-9
+
+30. Subramanian A, Tamayo P, Mootha VK, Mukherjee S, Ebert BL, Gillette MA, et al.
+Gene set enrichment analysis: A knowledge-based approach for interpreting genomewide expression proﬁles. Proc Natl Acad Sci. (2005) 102:15545–50. doi: 10.1073/
+pnas.0506580102
+
+53. Ye X, Liu B, Liu Z, Zheng T, Fan Y, Ni J, et al. Genetic susceptibility and metabolic
+pathways linking oral health to metabolic dysfunction‐associated steatotic liver disease.
+J Periodontol. (2025) 1-14. doi: 10.1002/jper.70029
+
+31. Chen Y, Wang H, Yang Q, Zhao W, Chen Y, Ni Q, et al. Single-cell RNA landscape
+of the osteoimmunology microenvironment in periodontitis. Theranostics. (2022)
+12:1074–96. doi: 10.7150/thno.65694
+
+54. Li H, Li P, Guo X, Zhou Y, Ma S, Gao X. Shared immune-inﬂammatory
+mechanisms between ulcerative colitis and periodontitis: A multi-omics analysis.
+Front Immunol. (2025) 16:1668277. doi: 10.3389/ﬁmmu.2025.1668277
+
+32. Du J, Zhang J, Wang L, Wang X, Zhao Y, Lu J, et al. Selective oxidative protection
+leads to tissue topological changes orchestrated by macrophage during ulcerative
+colitis. Nat Commun. (2023) 14:3675. doi: 10.1038/s41467-023-39173-2
+
+55. Lundmark A, Davanian H, Båge T, Johannsen G, Koro C, Lundeberg J, et al. Transcriptome
+analysis reveals mucin 4 to be highly associated with periodontitis and identiﬁes pleckstrin as a
+link to systemic diseases. Sci Rep. (2015) 5:18475. doi: 10.1038/srep18475
+
+Frontiers in Immunology
+
+19
+
+frontiersin.org
+
+

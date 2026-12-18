@@ -1,0 +1,896 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43162691），MEDLINE 只收录期刊论文
+# TITLE: Neoadjuvant PD-1 blockade increases susceptibility to mechanical ventilation-induced lung injury in an orthotopic lung cancer model.
+# JOURNAL: Frontiers in physiology (2026)
+# DOI: 10.3389/fphys.2026.1976783
+# AFFILIATIONS: Department of Anesthesiology, Jiangsu Key Laboratory of Innovative Cancer Diagnosis & Therapeutics, Jiangsu Cancer Hospital & Nanjing Medical University Affiliated Cancer Hospital & Jiangsu Institute of Cancer Research, Nanjing, China. | Xuzhou Medical University, Jiangsu Province Key Laboratory of Anesthesiology, Xuzhou, China.
+# MATCHED: 谭婧(南京医科大学附属肿瘤医院（江苏省肿瘤医院）/麻醉科,high)
+
+TYPE Original Research
+PUBLISHED 25 November 2026
+DOI 10.3389/fphys.2026.1976783
+
+OPEN ACCESS
+EDITED BY
+
+Vasileios Kouritas,
+Norfolk and Norwich University Hospital
+NHS Foundation Trust, United Kingdom
+REVIEWED BY
+
+Zhimin Tao,
+Jiangsu University, China
+Ana Rita Pedrosa,
+Queen Mary University of London,
+United Kingdom
+*CORRESPONDENCE
+
+Lianbing Gu
+[email-redacted]
+Jing Tan
+[email-redacted]
+†
+These authors have contributed equally
+to this work
+
+RECEIVED 24 August 2026
+REVISED 23 October 2026
+ACCEPTED 31 October 2026
+PUBLISHED 25 November 2026
+CITATION
+
+Bao Q, Wang J, Zhu M, Huang S,
+Zhang L, Wang W, Gu L and Tan J (2026)
+Neoadjuvant PD-1 blockade increases
+susceptibility to mechanical ventilationinduced lung injury in an orthotopic lung
+cancer model.
+Front. Physiol. 17:1976783.
+doi: 10.3389/fphys.2026.1976783
+COPYRIGHT
+
+© 2026 Bao, Wang, Zhu, Huang, Zhang,
+Wang, Gu and Tan. This is an openaccess article distributed under the terms
+of the Creative Commons Attribution
+License (CC BY). The use, distribution or
+reproduction in other forums is
+permitted, provided the original
+author(s) and the copyright owner(s) are
+credited and that the original publication
+in this journal is cited, in accordance
+with accepted academic practice. No
+use, distribution or reproduction is
+permitted which does not comply with
+these terms.
+
+Frontiers in Physiology
+
+Neoadjuvant PD-1 blockade
+increases susceptibility to
+mechanical ventilation-induced
+lung injury in an orthotopic lung
+cancer model
+Qinyu Bao 1,2†, Jing Wang 1,2†, Mengyue Zhu 1,2, Shiyi Huang 1,2,
+Lin Zhang 1, Weiyi Wang 1, Lianbing Gu 1,2* and Jing Tan 1,2*
+1
+Department of Anesthesiology, Jiangsu Key Laboratory of Innovative Cancer Diagnosis &
+Therapeutics, Jiangsu Cancer Hospital & Nanjing Medical University Afﬁliated Cancer Hospital &
+Jiangsu Institute of Cancer Research, Nanjing, China, 2 Xuzhou Medical University, Jiangsu Province
+Key Laboratory of Anesthesiology, Xuzhou, China
+
+Objective: Neoadjuvant programmed death-1 (PD-1) blockade is now a
+cornerstone therapy for resectable non-small cell lung cancer (NSCLC).
+Whether pulmonary changes associated with PD-1 blockade inﬂuence the
+response to subsequent mechanical ventilation (MV) remains incompletely
+understood. This study established an orthotopic lung cancer mouse model to
+characterize pulmonary injury after anti-PD-1 treatment and MV.
+Methods: An orthotopic lung cancer model was established in C57BL/6 mice
+using luciferase-expressing Lewis lung carcinoma (LLC-Luc) cells. Mice were
+randomized into ﬁve groups: Blank, Con, Anti-PD-1, Con+MV, and Anti-PD-1
++MV. After conﬁrming tumor engraftment, the Anti-PD-1 groups received a
+clinical-mimetic course of anti-PD-1 antibody (200 mg/dose, q2d×4).
+Subsequently, MV was performed on day 28 for 4 hours (VT 6 mL/kg). We
+comprehensively evaluated respiratory mechanics (PEF, Penh), alveolar-capillary
+barrier integrity (BALF protein, W/D ratio), histopathology, and parenchymal
+apoptosis (TUNEL).
+Results: Orthotopic tumors were successfully established without baseline
+respiratory distress. Anti-PD-1 treatment alone was associated with measurable
+alterations in pulmonary structure and function. Mechanical ventilation produced
+relatively limited changes in control mice but was associated with more
+pronounced lung injury in anti-PD-1-pretreated mice. The Anti-PD-1+MV
+group showed a marked reduction in peak expiratory ﬂow (PEF) and an
+increase in enhanced pause (Penh), together with increased bronchoalveolar
+lavage ﬂuid (BALF) cellularity and protein levels, an elevated lung wet-to-dry
+weight ratio, and more severe alveolar wall thickening and hemorrhage. TUNEL
+
+01
+
+frontiersin.org
+
+Bao et al.
+
+10.3389/fphys.2026.1976783
+
+staining also revealed an increased number of TUNEL-positive cells in the
+combined-treatment group.
+Conclusions: In this orthotopic lung cancer model, anti-PD-1 treatment was
+associated with pre-existing pulmonary abnormalities, while subsequent
+mechanical ventilation was associated with more severe lung injury. These
+ﬁndings support further investigation of perioperative pulmonary vulnerability
+following immune checkpoint blockade.
+KEYWORDS
+
+immune priming, immunotherapy, lung cancer, mechanical ventilation, PD-1
+blockade, ventilator-induced lung Injury
+
+Introduction
+
+is sequenced with EGFR-TKIs suggests that ICI-induced immune
+reprogramming can transform otherwise manageable pharmacological or physiological stressors into severe organ-speciﬁc injuries
+(Schoenfeld et al., 2019). Consequently, secondary physiological
+stressors—which would otherwise be well-tolerated under normal
+homeostatic conditions—may trigger a disproportionate and deleterious inﬂammatory cascade in the PD-1-primed lung.
+In the context of thoracic surgery, although non-intubated
+techniques are gaining traction, the majority of oncologic resections
+necessitate one-lung mechanical ventilation (OLV) (Bin et al.,
+2023).Even when adhering to lung-protective ventilation (LPV)
+strategies designed to mitigate ventilator-induced lung injury
+(VILI), the mechanical stretch inherent to ventilation can initiate
+a cascade of pro-inﬂammatory signaling and transiently compromise the alveolar–capillary barrier (Yoshida et al., 2012; Beitler
+et al., 2016).Moreover, cumulative mechanical power may exacerbate pre-existing pulmonary vulnerability despite protective ventilation strategies (Borges et al., 2020).Recent single-cell
+transcriptomic insights have revealed that neoadjuvant PD-1 inhibition profoundly reconﬁgures the pulmonary and tumor microenvironments, characterized by the expansion of exhausted-like
+CD8+ T cells and the reprogramming of myeloid-derived suppressor cells (Hu et al., 2023). It is highly plausible that such a
+remodeled immune landscape alters the lung’s resilience to subsequent mechanical stress.
+Clinically, this sequence—neoadjuvant immunotherapy followed by surgical ventilation—creates a quintessential “secondhit” scenario (Hu et al., 2023). We hypothesize that PD-1 blockade
+acts as an immunological “prime” that increases pulmonary vulnerability to ventilatory stress, potentially transforming otherwise
+protective mechanical ventilation into a pro-inﬂammatory stimulus, thereby acting as a secondary insult that further exacerbates
+lung injury. However, experimental frameworks that faithfully
+recapitulate this tripartite interaction—tumor burden, systemic
+PD-1 blockade, and surgical-grade ventilation—are conspicuously
+lacking in the current literature.
+Therefore, the present study established a clinically relevant
+orthotopic lung cancer murine model to simulate the perioperative
+environment of patients receiving neoadjuvant immunotherapy. By
+integrating clinical-mimetic PD-1 inhibition with protective mechanical ventilation, we aimed to determine whether PD-1 blockade
+increases susceptibility to lung injury and to delineate the underlying inﬂammatory and endothelial barrier responses.
+
+Immune checkpoint inhibitors (ICIs), particularly those targeting the programmed cell death protein 1 (PD-1) pathway, have
+fundamentally redeﬁned the therapeutic paradigm for non-small
+cell lung cancer (NSCLC) (Akers et al., 2024). Beyond their
+established efﬁcacy in metastatic disease, PD-1 blockade has rapidly
+moved into the neoadjuvant setting for resectable lung cancer,
+signiﬁcantly enhancing pathological complete response rates and
+long-term survival (Forde et al., 2022; Horita, 2024; Cascone, 2025).
+Consequently, thoracic surgeons are increasingly encountering a
+distinct patient population: those undergoing complex pulmonary
+resections following systemic immune reprogramming.
+Despite these oncological gains, the “double-edged sword” of
+immune activation is manifest in immune-related adverse events
+(irAEs), with ICI-associated pneumonitis posing a formidable
+clinical challenge due to its unpredictable onset and potential
+fatality (Ramos-Casals et al., 2020). While much research has
+focused on spontaneous pulmonary toxicity, the mechanisms governing subclinical immune-mediated sensitization remain elusive.
+Emerging evidence suggests that the lung’s inﬂammatory threshold
+may be lowered during PD-1 blockade, creating a state of “immune
+priming” where the organ becomes hyper-responsive to secondary
+insults (Mohammed et al., 2023).Clinical observations support this
+“threshold-lowering” effect: for instance, PD-1 inhibition has been
+shown to amplify Th1-mediated inﬂammatory responses in patients
+with acute exacerbations of COPD (Tan et al., 2018), and can trigger
+radiation recall pneumonitis (RRP) by re-activating inﬂammatory
+memory in previously irradiated lung tissues (Teng et al., 2020).
+Furthermore, the heightened toxicity observed when PD-1 blockade
+
+Abbreviations: NSCLC, Non-small cell lung cancer; PD-1, Programmed cell
+death protein 1; PD-L1, Programmed death-ligand 1; ICI(s), Immune checkpoint
+inhibitor(s); irAEs, Immune-related adverse events; MV, Mechanical ventilation;
+OLV, One-lung ventilation; LPV, Lung-protective ventilation; VILI, Ventilatorinduced lung injury; PEF, Peak expiratory ﬂow; Penh, Enhanced pause; EF50,
+Expiratory ﬂow at 50% tidal volume; BALF, Bronchoalveolar lavage ﬂuid; W/D
+ratio, Wet-to-dry weight ratio; H&E, Hematoxylin and eosin; TUNEL, Terminal
+deoxynucleotidyl transferase dUTP nick-end labelling; WBP, Whole-body plethysmography; CT, Computed tomography; IVIS, In vivo imaging system; LLC,
+Lewis lung carcinoma.
+
+Frontiers in Physiology
+
+02
+
+frontiersin.org
+
+Bao et al.
+
+10.3389/fphys.2026.1976783
+
+antibody (Innovent Biologics, Suzhou, China) or an equivalent
+volume of sterile saline. Commencing 14 days post-implantation,
+the anti-PD-1 antibody (200mg/dose) was administered intraperitoneally (i.p.) every two days for a total of four doses (q2d×4) (Gao
+et al., 2020; Bouguerra et al., 2025). This regimen was designed to
+achieve robust systemic immune checkpoint inhibition prior to
+mechanical stress.
+
+Materials and methods
+Animals
+Male C57BL/6J mice (5 weeks old, 20–25 g) were obtained from
+GemPharmatech (Nanjing, China). Mice were acclimated for one
+week under speciﬁc pathogen-free (SPF) conditions with a 12-h
+light/dark cycle and ad libitum access to standard chow and water.
+All experimental protocols were reviewed and approved by the
+Institutional Animal Care and Use Committee (IACUC) of Nanjing
+Medical University (Protocol No. IACUC-2406123). Animal care
+followed the guidelines for animal welfare and ethical review in
+China (GB/T 35892-2018) (Macarthur Clark and Sun, 2020).
+We planned ﬁve evaluable mice per group for the main experiment based on preliminary data, without formal a priori power
+calculation. Animals that died before the predeﬁned experimental
+endpoint were excluded from quantitative analysis. Con and AntiPD-1 groups had n=5 evaluable mice (all enrolled animals survived).
+Seven mice were initially enrolled for Con+MV and Anti-PD-1+MV
+groups, respectively; two animals in each group died prior to
+endpoint and were excluded, resulting in ﬁnal n=5 evaluable mice
+for both groups. Pre-endpoint mortality may introduce attrition bias.
+
+Protective mechanical ventilation
+Mice received the ﬁnal anti-PD-1 dose on Day 20 and underwent mechanical ventilation on Day 28. Anesthesia was induced
+with Avertin (20 mg/mL tribromoethanol, intraperitoneally, 280–
+300 mg/kg body weight). Adequate anesthesia was conﬁrmed by the
+absence of pedal withdrawal and corneal reﬂexes before
+manipulation.A small-animal laryngoscope was used to expose
+the glottis, and oral secretions were gently removed using a small
+cotton-tipped applicator held with ophthalmic forceps. A 20-G
+catheter was then inserted into the trachea. After tracheal intubation was conﬁrmed, each mouse was placed in the supine position
+and secured with adhesive tape to a temperature-controlled heating pad.
+The endotracheal catheter was connected to the animal-side
+port of the distal Y-connector in the ventilation circuit of a smallanimal ventilator (RWD Life Science, Shenzhen, China). The
+inspiratory and expiratory limbs of the circuit were connected to
+their respective ports on the ventilator. Compressed air from an air
+pump and oxygen from an oxygen concentrator were premixed
+through a T-connector, and the resulting gas mixture was delivered
+through a single tube to the ventilator gas inlet. The ventilator
+settings were as follows: tidal volume (VT), 6 mL/kg; respiratory
+rate, 120 breaths/min; inspiratory-to-expiratory ratio (I:E), 1:2;
+and fraction of inspired oxygen (FiO 2 ),0.4. Mouse body
+temperature was maintained at 37 °C using the heating pad,
+and mechanical ventilation was continued for 4 h (Gharib et al.,
+2009). The ventilation apparatus, intubation setup, animal positioning, and tubing connections are illustrated in Supplementary
+Figure S1.
+Following extubation, mice were monitored for 24 h before
+euthanasia by gradual-ﬁll CO2 inhalation at a ﬂow rate of 30%–70%
+of the chamber volume per minute, in accordance with institutional
+animal care guidelines. After respiration ceased, CO2 exposure was
+maintained for at least 2 min. Death was subsequently conﬁrmed by
+cervical dislocation before tissue collection.
+
+Orthotopic lung tumor model and
+multimodal imaging
+To simulate the lung cancer microenvironment, an orthotopic
+tumor model was established using luciferase-expressing Lewis lung
+carcinoma (LLC-Luc) cells. Mice were anesthetized with Avertin
+(20 mg/mL tribromoethanol) administered intraperitoneally at a
+dose of 280–300 mg/kg body weight. Adequate surgical-plane
+anesthesia was conﬁrmed by loss of pedal withdrawal and corneal
+reﬂexes prior to surgery. Anesthetized mice were positioned in the
+left lateral decubitus.A 10mL cell suspension (5 × 105 of cells in 10
+mL of a 1:1 DMEM/Matrigel mixture) was percutaneously injected
+into the right lung parenchyma via the 4th–5th intercostal space
+using a insulin syringe (Wilson et al., 2022).To ensure the reliability
+of the model, tumor engraftment and progression were monitored
+through a multimodal imaging approach. Non-invasive Micro-CT
+scans (SkyScan 1176, Bruker) were performed on days 7, 14, and 28
+post-implantation (the day-28 scan acquired before mechanical
+ventilation) to longitudinally visualize the development of pulmonary opacities and soft-tissue masses within the thoracic cavity. To
+minimize motion artifacts during CT acquisition, mice were maintained under isoﬂurane anesthesia (Sosa Iglesias et al., 2019). In
+parallel, tumor metabolic activity and burden were quantiﬁed via
+bioluminescence imaging (IVIS Spectrum, PerkinElmer) following
+intraperitoneal injection of D-luciferin (150 mg/kg). Photon ﬂux
+from the thoracic region was quantiﬁed using Living Image software
+to provide a longitudinal correlate to the structural changes observed on CT (Yamada-Hara et al., 2024).
+
+Assessment of respiratory mechanics
+Pulmonary function was dynamically evaluated using noninvasive whole-body plethysmography (WBP, DSI FinePointe) on
+Days 0, 14, and 28 (the latter measurement was performed before
+mechanical ventilation). Conscious mice were acclimated to the
+chamber for 5 min, followed by 30 min of continuous signal
+acquisition. Key parameters, including enhanced pause (Penh),
+peak expiratory ﬂow (PEF), and EF50, were derived from the
+respiratory waveforms to characterize changes in respiratory function (Hoymann, 2012; Glaab and Braun, 2021).
+
+PD-1 blockade and perioperative mimicry
+To simulate neoadjuvant immunotherapy, tumor-bearing mice
+were randomized to receive either an anti-PD-1 monoclonal
+
+Frontiers in Physiology
+
+03
+
+frontiersin.org
+
+Bao et al.
+
+10.3389/fphys.2026.1976783
+
+For the quantiﬁcation of TUNEL-positive cells, ﬁve non-overlapping ﬁelds were randomly selected from each section and imaged
+using a 40× objective. Digital image analysis was performed using
+ImageJ software (NIH, USA).To ensure objective quantiﬁcation,
+ﬂuorescence images were converted to 8-bit grayscale, and a
+constant threshold was applied to distinguish positive signals
+from the background. The “Analyze Particles” plugin was utilized
+to automatically count the number of TUNEL-positive apoptotic
+bodies in each ﬁeld.The results were expressed as the average
+number of TUNEL-positive nuclei per high-power ﬁeld.
+
+Assessment of pulmonary inﬂammation
+and barrier integrity
+To evaluate the impact of mechanical ventilation and PD-1
+inhibition on the alveolar-capillary barrier, lung vascular permeability was assessed through protein quantiﬁcation and edema
+measurement.The bronchoalveolar lavage ﬂuid (BALF) was collected by ﬂushing the right lung three times with 0.5 mL of ice-cold
+PBS via a tracheal cannula. The recovered ﬂuid was centrifuged at
+1000g for 10 min at 4 °C. The total protein concentration in the
+supernatant was determined using a BCA Protein Assay Kit
+(Beyotime, China) to reﬂect the extent of protein leakage into the
+alveolar space.In parallel, pulmonary edema was quantiﬁed using
+the lung wet-to-dry (W/D) weight ratio. The superior lobe of the
+right lung was harvested immediately after sacriﬁce and weighed to
+obtain the wet weight. The tissue was then dried in an oven at 60 °C
+for 72 h until a constant weight was reached to record the dry
+weight. The W/D ratio was calculated as an index of pulmonary
+ﬂuid accumulation.
+
+Statistical analysis
+All quantitative data were derived from ﬁve biological replicates
+per group (n=5) and are presented as the mean ± standard deviation
+(SD).Statistical analyses were performed using GraphPad Prism
+10.0 (GraphPad Software, San Diego, CA, USA) and R software.
+Normality was assessed using the Shapiro–Wilk test. For the
+ﬁve pulmonary injury endpoints, normality was assessed based on
+the residuals of the ANOVA models, and homogeneity of variance
+was evaluated using Levene’s test. The corresponding diagnostic
+results are presented in Supplementary Table S3. Normality of the
+respiratory-function and bioluminescence data was also assessed
+using the Shapiro–Wilk test. Given the small sample size (n = 5 per
+group), these diagnostic tests may have limited power to detect
+departures from the underlying assumptions; therefore, nonsignificant results were not interpreted as deﬁnitive evidence that the
+assumptions were satisﬁed.
+The four tumor-bearing groups (Con, Anti-PD-1, Con+MV, and
+Anti-PD-1+MV) were analyzed using a 2 × 2 factorial analysis of
+variance (ANOVA), with PD-1 blockade (absent or present) and
+mechanical ventilation (MV; absent or present) as the two factors.
+Type III sums of squares were used to evaluate the main effects of PD1 blockade and MV, as well as their interaction (PD-1 blockade ×
+MV). Generalized eta-squared (hg²) was reported as an effect-size
+measure (Supplementary Table S1). Pairwise comparisons among the
+four tumor-bearing groups were performed using Š ı́dá k-adjusted post
+hoc tests. Adjusted P values and 95% conﬁdence intervals (CIs) for
+mean differences are reported in Supplementary Table S2. Diagnostic
+assessments of ANOVA assumptions, including Shapiro–Wilk normality tests and Levene’s test for homogeneity of variance, are
+presented in Supplementary Table S3.The Blank group was included
+for graphical reference but excluded from the factorial analysis.
+Respiratory-function parameters, including peak expiratory ﬂow
+(PEF), EF50, and enhanced pause (Penh), were measured on days 0,
+14, and 28 and analyzed using two-way repeated-measures ANOVA,
+with group as the between-subject factor and time as the withinsubject factor. Between-group comparisons at individual time points
+were performed using Tukey-adjusted multiple comparisons.
+Longitudinal bioluminescence signals in the Con and Anti-PD1 groups, measured on days 7, 14, and 28, were analyzed using twoway repeated-measures ANOVA. Between-group comparisons at
+individual time points were performed using independent-samples
+t-tests with Š ı́dá k correction for multiple comparisons.
+All statistical tests were two-sided, and P < 0.05 was considered
+statistically signiﬁcant. Signiﬁcance levels are indicated as *P < 0.05,
+**P < 0.01, and ***P < 0.001.
+
+Histopathological Analysis and Lung Injury
+Scoring
+For histological assessment, lung tissues were harvested 24 h
+post-ventilation. To ensure uniform alveolar expansion and prevent
+atelectasis-induced artifacts, the lungs were ﬁxed in situ with 4%
+paraformaldehyde at a constant transpulmonary pressure of 20
+cmH2O. Following ﬁxation, the tissues were dehydrated, embedded
+in parafﬁn, and coronally sectioned at a thickness of 4 mm. The
+sections were then stained with hematoxylin and eosin (H&E)
+according to standard protocols.Pathological alterations were examined under light microscopy at both low (20×) and high (40×)
+magniﬁcations. To quantitatively evaluate the severity of lung
+injury, a standardized semi-quantitative scoring system was employed by two independent pathologists blinded to the experimental
+groups. The lung injury score was calculated based on four
+characteristic domains: (i) alveolar wall thickening, (ii) intra-alveolar hemorrhage, (iii) inﬂammatory cell inﬁltration, and (iv) the
+presence of proteinaceous debris or hyaline membranes. Each
+domain was graded on a 5-point scale (0 = normal; 1 = minimal;
+2 = moderate; 3 = severe; 4 = maximal), and the scores were
+summated to provide a total lung injury index for each mouse
+(Matute-Bello et al., 2011).
+
+TUNEL assay and quantiﬁcation of TUNELpositive cells
+To assess DNA fragmentation within the lung parenchyma, a
+terminal deoxynucleotidyl transferase dUTP nick-end labeling
+(TUNEL) assay was performed using a ﬂuorometric detection kit
+(KeyGene, China) following the manufacturer’s protocol. Brieﬂy, 4mm-thick parafﬁn sections were deparafﬁnized, rehydrated, and
+subjected to heat-induced antigen retrieval. After permeabilization
+with proteinase K (20 mg/mL), the sections were incubated with the
+TdT reaction mixture in a humidiﬁed dark chamber at 37 °C for 1 h.
+Nuclei were subsequently counterstained with DAPI to visualize the
+total cell population.
+
+Frontiers in Physiology
+
+04
+
+frontiersin.org
+
+Bao et al.
+
+10.3389/fphys.2026.1976783
+
+(P = 0.0562). The Anti-PD-1+MV group showed substantially
+higher cell counts than both the Con+MV group and the AntiPD-1 group (both P < 0.0001) (Figure 2D).
+Consistently, BALF protein concentration, a marker of alveolar–capillary barrier disruption, was elevated by MV alone
+(P = 0.0350) and by anti-PD-1 alone (P = 0.0242), and was further
+increased in the Anti-PD-1+MV group compared with both the
+Con+MV and Anti-PD-1 groups (both P < 0.0001)(Figure 2E).
+TUNEL staining showed a similar pattern. Anti-PD-1 alone
+increased the number of TUNEL-positive cells (P = 0.0341),
+whereas MV alone showed a non-signiﬁcant increase
+(P = 0.0881). The Anti-PD-1+MV group had substantially more
+TUNEL-positive cells than both the Con+MV and Anti-PD-1
+groups (both P < 0.0001)(Figures 2F, G).
+Together, these ﬁndings indicate that PD-1 blockade is associated with pulmonary abnormalities before ventilation and more
+severe lung injury following MV. Two-way factorial ANOVA
+identiﬁed signiﬁcant main effects of PD-1 blockade and MV, as
+well as a signiﬁcant PD-1 × MV interaction for lung injury score,
+lung wet-to-dry ratio, BALF total cell count, BALF protein concentration, and TUNEL-positive cell count (all interaction P < 0.01;
+Supplementary Table S1). These results indicate that the association
+between PD-1 blockade and lung injury differed according to
+MV exposure.
+
+Results
+Orthotopic tumor progression and the
+distinct impacts of PD-1 blockade on
+tumor burden and pulmonary function
+To investigate the effects of immunotherapy in NSCLC, we
+established an orthotopic lung tumor model and monitored disease
+progression over 28 days (Figure 1A).Longitudinal bioluminescence
+imaging demonstrated progressive tumor-associated signals in both
+tumor-bearing groups, with lower signal intensity in the Anti-PD-1
+group at later time points (Figure 1D). At Day 28, total photon ﬂux
+was signiﬁcantly reduced in the Anti–PD-1 group compared with
+the Control group (P = 0.0002), indicating effective tumor growth
+suppression (Figure 1E).
+We next examined pulmonary structural changes using longitudinal micro-CT imaging. Representative micro-CT images
+showed focal pulmonary lesions in both the Con and Anti–PD-1
+groups, with changes in lesion appearance over time (Figure 1B).
+Histological examination of lung tissues harvested on Day 29
+conﬁrmed the presence of tumor tissue within the lung parenchyma
+in both groups (Figure 1C).To further dissect functional changes,
+respiratory mechanics were analyzed longitudinally (Figures 1F–H).
+No differences were observed among groups at baseline. By Day 14,
+both tumor-bearing groups showed reduced peak expiratory ﬂow
+(PEF) compared with Blank controls (P < 0.05). At Day 28, this
+impairment was further accentuated in the Anti–PD-1 group, with
+signiﬁcantly lower PEF compared with both Blank (P < 0.0001) and
+Control groups (P = 0.0447) (Figure 1F). A similar trend was
+observed for EF50 (Figure 1G). In addition, Penh was signiﬁcantly
+increased in the Anti–PD-1 group, suggesting altered airway
+mechanics and increased ventilatory effort (Figure 1H).
+Collectively, these ﬁndings indicate that while PD-1 blockade
+reduces tumor burden, it is associated with concurrent alterations in
+pulmonary imaging ﬁndings and baseline pulmonary function.
+
+Discussion
+In the present study, we established an orthotopic lung cancer
+model to investigate the impact of PD-1 blockade on susceptibility
+to ventilator-induced lung injury (VILI). Our ﬁndings demonstrate
+a functional paradox: although Anti-PD-1 treatment effectively
+attenuated tumor growth (as evidenced by bioluminescence and
+CT), it was accompanied by a signiﬁcant deterioration in baseline
+respiratory mechanics. By Day 28, the Anti-PD-1 group exhibited
+signiﬁcantly lower peak expiratory ﬂow (PEF) than tumor-bearing
+controls, even before mechanical ventilation. These ﬁndings suggest
+that PD-1 blockade was associated with pre-existing pulmonary
+abnormalities and more severe lung injury following subsequent
+mechanical ventilation.
+The mechanisms underlying this increased susceptibility
+remain unclear. Disruption of epithelial or endothelial barrier
+integrity and altered cellular responses to mechanical stretch may
+contribute to the observed phenotype. Mechanical ventilation
+imposes cyclic stretch on the alveolar epithelium and endothelium,
+and intact intercellular junctions help maintain barrier integrity
+under mechanical stress (Zhang et al., 2025). Previous studies have
+suggested that alterations in cellular junctions and cytoskeletal
+organization may affect cellular responses to mechanical forces
+(Paillon et al., 2023; Chmiest et al., 2024). Mechanosensitive ion
+channels, including PIEZO1, and downstream inﬂammatory signaling pathways have also been implicated in mechanically induced
+tissue injury (Zhang et al., 2021; Liu et al., 2024). However, these
+pathways were not directly investigated in the present study, and
+their potential involvement in the observed phenotype remains
+speculative. Our ﬁndings are consistent with the hypothesis
+
+PD-1 blockade is associated with more
+severe lung injury following mechanical
+ventilation
+We next examined whether PD-1 blockade alters susceptibility
+to mechanical ventilation (MV)-induced lung injury. Representative
+H&E-stained lung sections from each group are shown in Figure 2A.
+Histological analysis showed that MV alone induced mild injury in
+control mice (P = 0.0301 vs. Con), and Anti-PD-1 treatment was also
+associated with increased lung injury scores before ventilation
+(P = 0.0047 vs. Con; Figure 2B).
+Following MV, lung injury was markedly aggravated in Anti–
+PD-1-treated mice, with the Anti–PD-1+MV group exhibiting the
+most severe histopathological damage among all groups.This pattern was consistently reﬂected in indicators of pulmonary edema
+and inﬂammation. The lung wet-to-dry ratio was highest in the
+Anti–PD-1+MV group, indicating pronounced edema (Figure 2C).
+Similarly,bronchoalveolar lavage ﬂuid (BALF) analysis showed that
+anti-PD-1 alone increased total cell counts compared with Con
+(P = 0.0366), whereas MV alone showed a non-signiﬁcant increase
+
+Frontiers in Physiology
+
+05
+
+frontiersin.org
+
+Bao et al.
+
+10.3389/fphys.2026.1976783
+
+FIGURE 1
+
+Anti–PD-1 therapy reduces tumor burden but is associated with pulmonary dysfunction in a murine model of lung cancer. (A) Schematic diagram of
+the experimental design. LLC-Luc cells were implanted into C57BL/6 mice, followed by intraperitoneal administration of anti-PD-1 antibody (200 mg/
+dose, every 2 days for four doses on Days 14, 16, 18, and 20). Pulmonary function was assessed on Days 0, 14, and 28, with the Day 28
+measurement performed before mechanical ventilation. Mechanical ventilation (MV) was performed on Day 28, and lung tissues were collected on
+Day 29. (B) Representative longitudinal micro-CT images showing focal pulmonary lesions in the Con and Anti–PD-1 groups on Days 7, 14, and 28
+after tumor implantation. (C) Representative H&E-stained lung sections collected on Day 29 from the Con and Anti–PD-1 groups, showing tumor
+tissue within the lung parenchyma. Low- and high-magniﬁcation images are shown, with scale bars indicated. (D) Representative bioluminescence
+images of tumor-bearing mice at the indicated time points. (E) Quantiﬁcation of bioluminescence intensity, showing reduced tumor burden in the
+Anti–PD-1 group at Day 28. (F–H) Pulmonary function parameters, including peak expiratory ﬂow (PEF), forced expiratory ﬂow at 50% (EF50), and
+enhanced pause (Penh), respectively. Data are presented as mean ± SEM. *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001; ns, not signiﬁcant.
+
+Frontiers in Physiology
+
+06
+
+frontiersin.org
+
+Bao et al.
+
+10.3389/fphys.2026.1976783
+
+FIGURE 2
+
+PD-1 blockade is associated with more severe lung injury following mechanical ventilation. (A) Representative H&E staining of lung tissues from each
+group (Blank, Con, Con+MV, Anti–PD-1, Anti–PD-1+MV). MV and Anti–PD-1 treatment induced alveolar structure disruption, inﬂammatory
+inﬁltration, and edema, which were most severe in the Anti–PD-1+MV group. (B) Lung injury scores showing stepwise aggravation across groups,
+with the highest scores observed in the Anti–PD-1+MV group. (C) Lung wet-to-dry (W/D) ratio indicating pulmonary edema. (D) Total cell counts in
+bronchoalveolar lavage ﬂuid (BALF). (E) Protein concentration in BALF reﬂecting vascular permeability. (F) Representative TUNEL staining images
+showing increased TUNEL positivity following anti-PD-1 treatment and mechanical ventilation. (G) Quantiﬁcation of TUNEL-positive cells. The
+combination of anti-PD-1 treatment and mechanical ventilation was associated with the most severe pulmonary injury phenotype and the highest
+TUNEL positivity among the groups. Data are presented as mean ± SD. Individual data points represent individual mice. The four tumor-bearing
+́ á kgroups were analyzed using two-way factorial ANOVA to assess the main effects of PD-1 blockade and MV and their interaction, followed by Š ıd
+adjusted post hoc comparisons. The Blank group was included for graphical reference but excluded from the factorial analysis.
+
+Frontiers in Physiology
+
+07
+
+frontiersin.org
+
+Bao et al.
+
+10.3389/fphys.2026.1976783
+
+although its speciﬁc contribution to the pulmonary ﬁndings observed here remains uncertain.
+In the perioperative setting, mechanical ventilation represents
+an important physical stressor. Our ﬁndings suggest that mechanical ventilation under the conditions tested was associated with
+more severe lung injury in tumor-bearing mice treated with PD-1
+blockade. The signiﬁcant PD-1 × MV interaction observed across
+multiple pulmonary injury endpoints supports an interaction between treatment status and ventilation exposure in this model,
+although the underlying biological mechanisms remain to be
+elucidated. This observation raises the possibility that preoperative
+pulmonary assessment alone may not fully capture susceptibility to
+intraoperative ventilatory stress in patients receiving neoadjuvant
+immunotherapy. Nevertheless, this potential clinical implication
+requires validation in studies that more closely reproduce thoracic
+surgical conditions.
+Several limitations should be acknowledged. First, tumor-bearing control mice received sterile saline rather than an isotypematched control antibody. Although antibody delivery and Fcmediated effects cannot be excluded, their contribution to the
+observed phenotype remains uncertain; future studies should include an appropriate isotype control. Second, the ventilation protocol used conventional bilateral ventilation without pulmonary
+resection or one-lung ventilation. In addition, intraoperative parameters such as positive end-expiratory pressure (PEEP), plateau
+pressure, driving pressure, and arterial blood gases were not
+recorded. Therefore, the model should not be considered a complete
+reproduction of clinical intraoperative ventilation, and validation in
+a dedicated thoracotomy or one-lung ventilation model would
+strengthen its translational relevance. Third, because tumors were
+implanted in the right lung, local tumor burden and treatmentassociated tumor regression may have inﬂuenced measurements
+obtained from the right lung. Analysis of the contralateral nontumor-bearing lung would help distinguish diffuse pulmonary
+changes from local tumor-associated effects. Fourth, the study
+included ﬁve biological replicates per group, and no formal a
+priori sample-size calculation was performed. Although effect
+sizes and conﬁdence intervals are reported to aid interpretation,
+the limited sample size reduces the precision of estimates and the
+ability to detect departures from statistical assumptions. Finally, the
+proposed mechanisms, including alterations in intercellular junctions, mechanotransduction, PIEZO1 activity, and NF-kB-associated signaling, were not directly assessed. Further studies
+incorporating immune-cell characterization, cell-speciﬁc assessment of apoptosis, and analyses of relevant signaling pathways
+are warranted to clarify the mechanisms underlying the observed
+interaction between PD-1 blockade and mechanical ventilation.
+
+that PD-1 blockade-associated pulmonary abnormalities may increase susceptibility to subsequent ventilation-associated injury,
+although the underlying mechanisms require direct experimental validation.
+Immune checkpoint inhibitors (ICIs), particularly PD-1/PD-L1
+blockade, have become a cornerstone of treatment for non-small
+cell lung cancer (Mok et al., 2019). However, immune-related
+pneumonitis remains a critical clinical concern (Wang et al.,
+2023). In our model, PD-1 blockade alone was associated with
+measurable pulmonary abnormalities, including progressive CT
+opacities, reduced PEF and EF50, increased Penh, and elevated
+BALF cellularity and protein concentration. These ﬁndings are
+consistent with a pulmonary inﬂammatory phenotype that may
+resemble early checkpoint inhibitor-related pneumonitis.
+Mechanical ventilation may therefore have aggravated pre-existing
+pulmonary abnormalities rather than acting exclusively on a clinically silent or subclinical lung. Accordingly, the term “priming,”
+when used to describe our ﬁndings, refers to the altered baseline
+pulmonary state associated with PD-1 blockade rather than to a
+purely subclinical condition.
+Clinically, stress-dependent pulmonary complications have
+been described in the context of immune checkpoint inhibition,
+including reports of radiation recall pneumonitis in previously
+irradiated lungs (Teng et al., 2020; Yerolatsite et al., 2025).
+Preclinical studies have also demonstrated that PD-1 blockade
+can exacerbate inﬂammatory myocardial injury and endothelial
+dysfunction under additional hemodynamic stress (Cunningham
+and Cooper, 2023). Furthermore, recent meta-analyses underscore
+the increased risk of cardiovascular toxicities when ICIs are combined with other stressors (Liu et al., 2022). Collectively, these
+ﬁndings suggest that immune checkpoint disruption may inﬂuence
+tissue responses to additional physiological stressors across different
+organ systems. However, whether similar mechanisms contribute to
+ventilation-associated lung injury in patients receiving neoadjuvant
+immunotherapy remains to be established.
+The increased TUNEL positivity observed in lung tissue suggests
+greater DNA fragmentation in association with the pulmonary injury
+phenotype. However, TUNEL staining alone cannot deﬁnitively
+distinguish apoptosis from other processes associated with DNA
+fragmentation, nor can it identify the speciﬁc cell populations
+affected. Accordingly, the present ﬁndings should not be interpreted
+as deﬁnitive evidence of alveolar epithelial apoptosis. Complementary
+assays, such as cleaved caspase-3 staining and co-localization with
+epithelial or endothelial markers, would be required to conﬁrm
+apoptosis and deﬁne the affected cell types.
+A notable ﬁnding was the substantially increased TUNEL
+positivity in the Anti-PD-1+MV group, consistent with the significant PD-1 × MV interaction observed for this endpoint.TUNEL
+positivity was signiﬁcantly higher in the Anti-PD-1+MV group
+than in either the Con+MV or Anti-PD-1 group (both P < 0.0001).
+This pattern coincided with increased BALF protein concentration
+and pulmonary edema; however, the present data do not establish a
+causal relationship between DNA fragmentation and barrier injury.
+Previous studies have implicated the PD-1/PD-L1 axis in the
+regulation of inﬂammatory responses and vascular integrity under
+certain pathological conditions (Thanabalasuriar et al., 2021),
+
+Frontiers in Physiology
+
+Conclusion
+In conclusion, we established an orthotopic lung cancer model
+to investigate the effects of neoadjuvant PD-1 blockade on susceptibility to ventilator-induced lung injury (VILI). Although PD-1
+blockade attenuated tumor burden, it was associated with impaired
+
+08
+
+frontiersin.org
+
+Bao et al.
+
+10.3389/fphys.2026.1976783
+
+Qunfeng Project of Jiangsu Cancer Hospital (No.DFXK202503) and
+the Scientiﬁc Research Project of the Jiangsu Provincial Health
+Commission (No. H2023074).
+
+baseline respiratory function and more severe lung injury following
+mechanical ventilation. This injury phenotype was characterized by
+increased alveolar–capillary barrier disruption, pulmonary edema,
+inﬂammation, and TUNEL positivity. These ﬁndings suggest that
+pre-existing pulmonary abnormalities associated with PD-1 blockade may increase susceptibility to ventilation-associated lung injury,
+warranting further investigation in models that more closely reﬂect
+clinical thoracic surgery.
+
+Conﬂict of interest
+The author(s) declared that this work was conducted in the
+absence of any commercial or ﬁnancial relationships that could be
+construed as a potential conﬂict of interest.
+
+Data availability statement
+The raw data supporting the conclusions of this article will be
+made available by the authors, without undue reservation.
+
+Generative AI statement
+The author(s) declared that generative AI was used in the
+creation of this manuscript. Generative AI tools were used to
+assist with language editing and manuscript preparation. The
+authors reviewed and veriﬁed all content and remain fully responsible for the accuracy and integrity of the manuscript.
+Any alternative text (alt text) provided alongside ﬁgures in this
+article has been generated by Frontiers with the support of artiﬁcial
+intelligence and reasonable efforts have been made to ensure
+accuracy, including review by the authors wherever possible. If
+you identify any issues, please contact us.
+
+Ethics statement
+The animal study was approved by the Institutional Animal
+Care and Use Committee (IACUC) of Nanjing Medical University
+(Protocol No. IACUC-2406123). The study was conducted in
+accordance with the local legislation and institutional requirements.
+
+Author contributions
+Publisher’s note
+
+QB: Software, Formal analysis, Writing – original draft, Data
+curation. JW: Data curation, Writing – review & editing,
+Methodology. MZ: Data curation, Writing – original draft,
+Software. SH: Formal analysis, Writing – original draft, Data
+curation. LZ: Writing – review & editing. WW: Data curation,
+Writing – original draft, Software. LG: Writing – review & editing,
+Supervision, Data curation. JT: Funding acquisition, Writing –
+review & editing, Supervision.
+
+All claims expressed in this article are solely those of the authors
+and do not necessarily represent those of their afﬁliated organizations,
+or those of the publisher, the editors and the reviewers. Any product
+that may be evaluated in this article, or claim that may be made by its
+manufacturer, is not guaranteed or endorsed by the publisher.
+
+Supplementary material
+Funding
+The Supplementary Material for this article can be found online
+at: https://www.frontiersin.org/articles/10.3389/fphys.2026.1976783/
+full#supplementary-material
+
+The author(s) declared that ﬁnancial support was received for
+this work and/or its publication. This work was supported by the
+
+References
+Akers, K. G. O. S., Zhao, B., Frederickson, A. M., and Arunachalam, A. (2024). Clinical
+outcomes of PD-1/PD-L1 inhibitors among patients with advanced or metastatic nonsmall cell lung cancer with BRAF, ERBB2/HER2, MET , or RET alterations: a
+systematic literature review. J. Immunother. 47, 128–138. doi: 10.1097/
+cji.0000000000000500
+
+perfusion in experimental lung injury. Intensive Care Med. Exp. 8 (1), 10. doi: 10.1186/
+s40635-020-0298-2
+Bouguerra, R., El Hajji, S., Wassmer, C. H., Bakaric, A., Slits, F., Moeckli, B., et al.
+(2025). Hepatectomy alters adjuvant anti-PD-1 action in a mouse model of HCC but
+does not compromise neoadjuvant efﬁcacy. Hepatol. (Baltimore Md). doi: 10.1097/
+HEP.0000000000001575
+
+Beitler, J. R., Malhotra, A., and Thompson, B. T. (2016). Ventilator-induced lung injury.
+Clin. Chest Med. 37, 633–646. doi: 10.1016/j.ccm.2016.07.004
+Bin, G. W. L., Yu, G., Zhipeng, X., Binbin, Z., and Lina, Y. (2023). Non-intubated videoassisted thoracoscopic surgery. J. Vis. Exp. doi: 10.3791/65235-v
+
+Cascone, T. W. W. J. (2025). Perioperative nivolumab results in favourable long-term
+outcomes in patients with locally advanced resectable non-small-cell lung cancer. Nat.
+Rev. Clin. Oncol. 22, 81–82. doi: 10.1038/s41571-024-00976-x
+
+Borges, J. B., Cronin, J. N., Crockett, D. C., Hedenstierna, G., Larsson, A., and Formenti,
+F.. (2020). Real-time effects of PEEP and tidal volume on regional ventilation and
+
+Chmiest, D., Podavini, S., Ioannidou, K., Vallois, D., Dé caillet, C., Gonzalez, M., et al.
+(2024). PD1 inhibits PKCq-dependent phosphorylation of cytoskeleton-related
+
+Frontiers in Physiology
+
+09
+
+frontiersin.org
+
+Bao et al.
+
+10.3389/fphys.2026.1976783
+
+proteins and immune synapse formation. Blood Adv. 8, 2908–2923. doi: 10.1182/
+bloodadvances.2023011901
+
+Paillon, N., Mouro, V., Dogniaux, S., Maurin, M., Saez Pons, J. J., Ferran, H., et al.
+(2023). PD-1 inhibits T cell actin remodeling at the immunological synapse independently of its signaling motifs. Sci. Signaling 16 (813), eadh2456. doi: 10.1126/
+scisignal.adh2456
+
+Cunningham, M. W., and Cooper, L. T. (2023). PD-1 checkmate and the 2-edged sword
+of the immune system: what next? JACC Basic Transl. Sci. 8, 1518–1520. doi: 10.1016/
+j.jacbts.2023.10.006
+
+Ramos-Casals, M., Brahmer, J. R., Callahan, M. K., Flores-Chá vez, A., Keegan, N., and
+Khamashta, M. A. (2020). Immune-related adverse events of checkpoint inhibitors.
+Nat. Rev. Dis. Primers 6, 38. doi: 10.1038/s41572-020-0160-6
+
+Forde, P. M., Spicer, J., Lu, S., Provencio, M., Mitsudomi, T., Awad, M. M., et al. (2022).
+Neoadjuvant nivolumab plus chemotherapy in resectable lung cancer. N. Engl. J. Med.
+386, 1973–1985. doi: 10.1056/nejmoa2202170
+
+Schoenfeld, A. J., Arbour, K. C., Rizvi, H., Iqbal, A. N., Gadgeel, S. M., and Girshman, J.
+(2019). Severe immune-related adverse events are common with sequential PD-(L)1
+blockade and osimertinib. Ann. Oncol. 30, 839–844. doi: 10.1093/annonc/mdz077
+
+Gao, M., Wang, T., Ji, L., Bai, S., Tian, L., and Song, H. (2020). Therapy with carboplatin
+and anti-PD-1 antibodies before surgery demonstrates sustainable anti-tumor effects
+for secondary cancers in mice with triple-negative breast cancer. Front. Immunol. 11,
+366. doi: 10.3389/ﬁmmu.2020.00366
+
+Sosa Iglesias, V., Van Hoof, S. J., Vaniqui, A., Schyns, L. E., Lieuwes, N., Yaromina, A.,
+et al. (2019). An orthotopic non-small cell lung cancer model for image-guided small
+animal radiotherapy platforms 92, 20180476. doi: 10.1259/bjr.20180476
+
+Gharib, S. A., Liles, W. C., Klaff, L. S., and Altemeier, W. A. (2009). Noninjurious
+mechanical ventilation activates a proinﬂammatory transcriptional program in the
+lung. Physiol. Genomics 37, 239–248. doi: 10.1152/physiolgenomics.00027.2009
+
+Tan, D. B. A., Teo, T. H., Setiawan, A. M., Ong, N. E., Zimmermann, M., Hsu, A. C.,
+et al. (2018). Impaired Th1 responses in patients with acute exacerbations of COPD are
+improved with PD-1 blockade. Clin. Immunol. (Orlando Fla) 188, 64–66. doi: 10.1016/
+j.clim.2017.12.007
+
+Glaab, T., and Braun, A. (2021). Noninvasive measurement of pulmonary function in
+experimental mouse models of airway disease. Lung 199, 255–261. doi: 10.1007/s00408021-00443-9
+
+Teng, F., Li, M., and Yu, J. (2020). Radiation recall pneumonitis induced by PD-1/PDL1 blockades: mechanisms and therapeutic implications. BMC Med. 18, 275.
+doi: 10.1186/s12916-020-01718-3
+
+Horita, N., and Fujiwara, Y. (2024). Perioperative durvalumab for resectable non-smallcell lung cancer. N. Engl. J. Med. 390, 287. doi: 10.1056/NEJMc2313778
+Hoymann, H. G. (2012). Lung function measurements in rodents in safety pharmacology studies. Front. Pharmacol. 3, 156. doi: 10.3389/fphar.2012.00156
+
+Thanabalasuriar, A., Chiang, A. J., Morehouse, C., Camara, M., Hawkins, S., and Keller,
+A. E. (2021). PD-L1+ neutrophils contribute to injury-induced infection susceptibility.
+Sci. Adv. 7 (10). doi: 10.1126/sciadv.abd9436
+
+Hu, J., Zhang, L., Xia, H., Yan, Y., Zhu, X., Sun, F., et al. (2023). Tumor microenvironment remodeling after neoadjuvant immunotherapy in non-small cell lung cancer
+revealed by single-cell RNA sequencing. Genome Med. 15, 14. doi: 10.1186/s13073-02301164-9
+
+Wang, L., Zhao, W., Ning, X., Wang, C., and Liang, S. (2023). Effect of X-ray irradiation
+combined with PD-1 inhibitor treatment on lung tissue injury in mice. Int.
+Immunopharmacol. 123, 110775. doi: 10.1016/j.intimp.2023.110775
+Wilson, A. N., Chen, B., Liu, X., Kurie, J. M., and Kim, J. (2022). A method for
+orthotopic transplantation of lung cancer in mice. Methods Mol. Biol. (Clifton, N.J.)
+2374, 231–242. doi: 10.1007/978-1-0716-1701-4_20
+
+Liu, G., Dong, B., Devanarayana, S., Chen, R. C., and Liu, Q. (2024). Emerging roles of
+mechanosensitive ion channels in ventilator induced lung injury: a systematic review.
+Front. Immunol. 15, 1479230. doi: 10.3389/ﬁmmu.2024.1479230
+
+Yamada-Hara, M., Takahashi, N., Byun, J. W., Zeng, L., Wang, Z., and Tanaka, A.
+(2024). In vivo bioluminescence imaging of tumor progression in the Lewis lung
+carcinoma orthotopic mouse model: a comparison between the tail vein injection and
+intranasal instillation methods. Curr. Protoc. 4, e70071. doi: 10.1002/cpz1.70071
+
+Liu, S., Gao, W., Ning, Y., Zou, X., Zhang, W., and Zeng, L. (2022). Cardiovascular
+toxicity with PD-1/PD-L1 inhibitors in cancer patients: a systematic review and metaanalysis. Front. Immunol. 13, 908173. doi: 10.3389/ﬁmmu.2022.908173
+Macarthur Clark, J. A., and Sun, D. (2020). Guidelines for the ethical review of
+laboratory animal welfare People’s Republic of China National Standard GB/T 358922018 [Issued 6 February 2018 Effective from 1 September 2018. Anim. Model. Exp. Med.
+3, 103–113. doi: 10.1002/ame2.12111
+
+Yerolatsite, M., Torounidou, N., Amylidi, A.-L., Rapti, I.-C., Zarkavelis, G., and
+Kampletsas, E. (2025). A systematic review of pneumonitis following treatment with
+immune checkpoint inhibitors and radiotherapy. Biomedicines 13 (4), 946.
+doi: 10.3390/biomedicines13040946
+
+Matute-Bello, G., Downey, G., Moore, B. B., Groshong, S. D., Matthay, M. A., and
+Slutsky, A. S. (2011). An ofﬁcial American Thoracic Society workshop report: features
+and measurements of experimental acute lung injury in animals. Am. J. Respir. Cell
+Mol. Biol. 44, 725–738. doi: 10.1165/rcmb.2009-0210st
+
+Yoshida, T., Uchiyama, A., Matsuura, N., Mashimo, T., and Fujino, Y. (2012).
+Spontaneous breathing during lung-protective ventilation in an experimental acute
+lung injury model: high transpulmonary pressure associated with strong spontaneous
+breathing effort may worsen lung injury. Crit. Care Med. 40, 1578–1585. doi: 10.1097/
+ccm.0b013e3182451c40
+
+Mohammed, N., Xiao, E. H., Mohsen, S., Xiong, Z., and Zhou, R. (2023). PD-1/PD-L1
+inhibitor treatment and its impact on clinical imaging in non-small cell lung cancer: a
+systematic review and meta-analysis of immune-related adverse events. Front. Oncol.
+13, 1191681. doi: 10.3389/fonc.2023.1191681
+
+Zhang, Y., Gu, C., Zhao, L., Wang, B., Sun, Y., and Lou, Y. (2025). Obesity-associated
+reduction of miR-150-5p in extracellular vesicles promotes ventilator-induced lung
+injury by modulating the lysosomal degradation of VE-cadherin. Cell. Death Discov. 11,
+220. doi: 10.1038/s41420-025-02499-5
+
+Mok, T. S. K., Wu, Y. L., Kudaba, I., Kowalski, D. M., Cho, B. C., Turna, H. Z., et al.
+(2019). Pembrolizumab versus chemotherapy for previously untreated, PD-L1-expressing, locally advanced or metastatic non-small-cell lung cancer (KEYNOTE-042): a
+randomised, open-label, controlled, phase 3 trial. Lancet (London England) 393, 1819–
+1830. doi: 10.1016/s0140-6736(18)32409-7
+
+Frontiers in Physiology
+
+Zhang, Y., Jiang, L., Huang, T., Lu, D., Song, Y., and Wang, L. (2021). Mechanosensitive
+cation channel Piezo1 contributes to ventilator-induced lung injury by activating RhoA/
+ROCK1 in rats. Respir. Res. 22, 250. doi: 10.1186/s12931-021-01844-3
+
+10
+
+frontiersin.org
+
+

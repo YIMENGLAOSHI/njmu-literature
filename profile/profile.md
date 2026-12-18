@@ -78,8 +78,8 @@
 | 沈冲 | 公共卫生学院 | 流行病学系 | high | 179 | 2016–2026 | 48.6% | Biomedical and environmental sciences : BES(6); Chronic diseases and translational medicine(6); Journal of diabetes(5) |
 | 孔祥清 | 南京医科大学附属江宁医院（南京市江宁医院） | 心血管内科 | high | 174 | 2016–2026 | 55.2% | Frontiers in cardiovascular medicine(14); Journal of clinical hypertension (Greenwich, Conn.)(6); Journal of the American Heart Association(4) |
 | 王峰 | 南京医科大学附属南京医院（南京市第一医院） | 核医学科 | high | 171 | 2016–2026 | 56.7% | Journal of medicinal chemistry(9); European journal of nuclear medicine and molecular imaging(8); Journal of nuclear medicine : official publication, Society of Nuclear Medicine(6) |
-| 殷信道 | 南京医科大学附属南京医院（南京市第一医院） | 医学影像科 | high | 169 | 2016–2026 | 56.8% | Brain imaging and behavior(17); Quantitative imaging in medicine and surgery(15); Frontiers in aging neuroscience(12) |
 | 殷信道 | 南京医科大学附属江宁医院（南京市江宁医院） | 医学影像科 | high | 169 | 2016–2026 | 56.8% | Brain imaging and behavior(17); Quantitative imaging in medicine and surgery(15); Frontiers in aging neuroscience(12) |
+| 殷信道 | 南京医科大学附属南京医院（南京市第一医院） | 医学影像科 | high | 169 | 2016–2026 | 56.8% | Brain imaging and behavior(17); Quantitative imaging in medicine and surgery(15); Frontiers in aging neuroscience(12) |
 | 马建华 | 南京医科大学附属南京医院（南京市第一医院） | 内分泌代谢科 | high | 162 | 2016–2026 | 65.4% | Frontiers in endocrinology(18); Diabetes, obesity & metabolism(13); Diabetes therapy : research, treatment and education of diabetes and related disorders(12) |
 | 陈峰 | 公共卫生学院 | 卫生统计学 | high | 160 | 2016–2026 | 61.9% | Zhonghua liu xing bing xue za zhi = Zhonghua liuxingbingxue zazhi(18); Molecular oncology(7); Journal of biomedical research(5) |
 
@@ -92,8 +92,8 @@
 
 ## 五点五、批判结果并入
 
-- 已并入批判的教师：**355** 人；教师名下被批判论文合计 497 篇（同一篇被多教师命中时各计一次）。
-- 批判评级分布（按人-论文计）：{'中': 352, '低': 141, '高': 4}；评级“低”表示该篇结论不可直接采信，不代表教师整体水平。
+- 已并入批判的教师：**393** 人；教师名下被批判论文合计 559 篇（同一篇被多教师命中时各计一次）。
+- 批判评级分布（按人-论文计）：{'中': 402, '低': 151, '高': 6}；评级“低”表示该篇结论不可直接采信，不代表教师整体水平。
 - 教师层 CSV 增加 `已批判篇数`、`批判评级分布`、`批判要点` 三列；科室/单位层增加 `已批判篇数`。逐篇细节仍以 `critiques/<pid>/` 为准。
 
 ## 六、文件
