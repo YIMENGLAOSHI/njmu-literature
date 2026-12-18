@@ -1,0 +1,3839 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43189676），MEDLINE 只收录期刊论文
+# TITLE: Multicenter development and external validation of machine learning models for early postoperative prediction of anastomotic leakage after low rectal cancer surgery: integrating clinical factors and biomarkers.
+# JOURNAL: Frontiers in surgery (2026)
+# DOI: 10.3389/fsurg.2026.1934784
+# AFFILIATIONS: Department of General Surgery, The Affiliated Wuxi People's Hospital of Nanjing Medical University, Wuxi, China. | Wuxi Medical Center of Nanjing Medical University, Wuxi, China.
+# MATCHED: 朱雁飞(南京医科大学附属无锡人民医院（无锡市人民医院）/普外科（胃肠）,high)
+
+TYPE Original Research
+PUBLISHED 30 November 2026
+DOI 10.3389/fsurg.2026.1934784
+
+EDITED BY
+
+Giulia Turri,
+University of Verona, Italy
+REVIEWED BY
+
+Wenqian Ma,
+Fourth Hospital of Hebei Medical
+University, China
+Dumitru-Dragos Chitca,
+Carol Davila University of Medicine and
+Pharmacy, Romania
+*CORRESPONDENCE
+Yanfei Zhu
+[email-redacted]
+†
+
+These authors have contributed equally
+to this work
+
+RECEIVED 11 July 2026
+REVISED 23 October 2026
+ACCEPTED 05 November 2026
+PUBLISHED 30 November 2026
+
+Multicenter development and
+external validation of machine
+learning models for early
+postoperative prediction of
+anastomotic leakage after low
+rectal cancer surgery: integrating
+clinical factors and biomarkers
+Yinchao Zhang1,2†, Jing Xu2,3†, Shujun Ding2,3†, Zhiyang Jiang1,2 and
+Yanfei Zhu1,2*
+1
+
+Department of General Surgery, The Affiliated Wuxi People’s Hospital of Nanjing Medical University,
+Wuxi, China, 2Wuxi Medical Center of Nanjing Medical University, Wuxi, China, 3Department of
+Ultrasound, The Affiliated Wuxi People’s Hospital of Nanjing Medical University, Wuxi, China
+
+CITATION
+
+Zhang Y, Xu J, Ding S, Jiang Z and Zhu Y
+(2026) Multicenter development and
+external validation of machine learning
+models for early postoperative
+prediction of anastomotic leakage after
+low rectal cancer surgery: integrating
+clinical factors and biomarkers.
+Front. Surg. 13:1934784.
+doi: 10.3389/fsurg.2026.1934784
+COPYRIGHT
+
+© 2026 Zhang, Xu, Ding, Jiang and Zhu.
+This is an open-access article distributed
+under the terms of the Creative
+Commons Attribution License (CC BY).
+The use, distribution or reproduction in
+other forums is permitted, provided the
+original author(s) and the copyright
+owner(s) are credited and that the
+original publication in this journal is
+cited, in accordance with accepted
+academic practice. No use, distribution
+or reproduction is permitted which does
+not comply with these terms.
+
+Background: To develop and externally validate a machine learning model for
+early postoperative detection of anastomotic leakage (AL) after low anterior
+resection for rectal cancer, emphasising the incremental value of
+perioperative biomarkers including procalcitonin (PCT), neutrophil-tolymphocyte ratio (NLR), and serum albumin. The prediction is made on
+postoperative day 3 (POD3), after the return of POD3 laboratory results and
+before the clinical diagnosis of AL; the model is therefore intended for early
+postoperative risk stratification rather than preoperative decision-making.
+Methods: In this multicentre retrospective study, 1,673 patients from six tertiary
+hospitals were enrolled (internal cohort, 880; independent external validation
+cohort, 793). Candidate predictors were screened, and models were
+developed using multivariable logistic regression and five machine learning
+algorithms [XGBoost, random forest, support vector machine (SVM), multilayer
+perceptron, and k-nearest neighbours]. Performance was assessed by
+discrimination, calibration, and clinical utility, and predictor contributions were
+interpreted using SHapley Additive exPlanations (SHAP).
+Results: Nine core predictors were identified, including three serological
+biomarkers: albumin < 30 g/L, POD3 PCT ≥ 0.05 ng/mL, and POD3 NLR ≥ 3.
+The SVM model performed best, with an AUC of 0.935 in external validation;
+calibration and decision curve analyses supported its robustness and potential
+clinical utility. SHAP identified BMI, NLR, and operative time as the three most
+influential predictors, with PCT, NLR, and albumin all within the top five.
+Conclusion: The SVM-based model estimates the probability of subsequently
+documented AL after POD3 assessment and showed robust discrimination and
+calibration in external validation. PCT, NLR, and albumin were among the most
+influential predictors. Using routinely available serological indices, this approach
+may support early postoperative identification of high-risk patients and targeted
+escalation of surveillance; prospective confirmation and clinical-impact studies
+are required before the model can be considered to improve outcomes.
+KEYWORDS
+
+anastomotic leakage, machine learning, prognosis, rectal cancer, risk factor, Surgery
+
+Frontiers in Surgery
+
+01
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+Introduction
+
+management, surgical techniques, and baseline risk profiles,
+thereby compromising their generalisability in real-world
+settings. Furthermore, most existing models rely predominantly
+on demographic, tumour-related, and operative variables, while
+overlooking perioperative biomarkers that dynamically reflect
+the evolving physiological status of patients during the early
+postoperative period.
+Among these biomarkers, procalcitonin (PCT), neutrophil-tolymphocyte ratio (NLR), and serum albumin represent
+complementary indicators of bacterial infection, systemic
+inflammatory–immune
+dysregulation,
+and
+nutritional–
+inflammatory status, respectively. Their combined assessment
+enables comprehensive characterisation of the progressive
+pathophysiological cascade preceding AL, spanning nutritional
+depletion, inflammatory activation, and immune imbalance.
+Meanwhile, conventional statistical approaches, particularly
+logistic regression, are constrained by assumptions of linearity
+and limited ability to model high-order nonlinear interactions.
+Although several machine learning (ML) models have
+demonstrated improved predictive performance, many remain
+insufficiently interpretable, limiting clinician confidence and
+adoption. The integration of ML algorithms with SHapley
+Additive exPlanations (SHAP) enables both accurate modelling
+of complex nonlinear relationships and transparent
+interpretation of feature contributions at both the population
+and individual levels, thereby improving the interpretability and
+clinical applicability of prediction models (19–21).
+Accordingly, we conducted a multicentre study involving six
+tertiary hospitals from different geographic regions to deliberately
+establish a heterogeneous real-world validation environment. This
+design enabled rigorous evaluation of model generalisability
+across diverse clinical settings while facilitating the development
+of a robust ML-based prediction model integrating clinical
+variables with perioperative biomarkers. By combining
+multicentre
+validation,
+mechanism-oriented
+biomarker
+assessment, and interpretable ML, the proposed model aims to
+enable early identification of patients at high risk of AL without
+additional imaging examinations, thereby supporting precision
+perioperative management and improving postoperative outcomes.
+
+Rectal cancer is among the most prevalent malignancies of the
+gastrointestinal tract and remains a major global health burden.
+Epidemiological evidence indicates that it ranks as the third
+most commonly diagnosed cancer worldwide, following lung
+and breast cancers, with incidence continuing to rise in parallel
+with population ageing, shifts in dietary patterns, and the
+evolving landscape of lifestyle-related risk factors (1).
+In rectal surgery, postoperative outcomes are profoundly
+influenced by early biological and inflammatory responses, in
+which biomarkers play an increasingly critical role. In particular,
+serum biomarkers reflecting systemic inflammation, nutritional
+status, immune response, and tissue injury have emerged as
+promising tools for early prediction of postoperative outcomes
+(2, 3). An expanding body of evidence suggests that biomarkers
+such as C-reactive protein (CRP), procalcitonin (PCT),
+neutrophil-to-lymphocyte ratio (NLR), and nutritional indices
+including albumin are closely associated with postoperative
+complications, providing objective and quantifiable signals of
+early physiological perturbation well before the onset of clinical
+symptoms (4, 5).
+Anastomotic leakage (AL) remains one of the most severe and
+clinically consequential complications following rectal cancer
+surgery, particularly after total mesorectal excision (TME) (6–8).
+AL may lead to catastrophic sequelae, including pelvic sepsis,
+diffuse peritonitis, prolonged hospitalisation, reoperation,
+increased healthcare costs, and even short-term mortality. More
+importantly, AL has been unequivocally demonstrated to
+adversely affect long-term oncological outcomes, including
+increased local recurrence, reduced overall survival, and
+impaired quality of life (9–11).
+Patients with low rectal cancer are at particularly high risk of AL.
+This increased susceptibility is primarily attributable to anatomical
+and technical challenges, including a narrow pelvic cavity, limited
+surgical exposure, reduced perfusion at the low colorectal
+anastomosis, and increased anastomotic tension. Collectively, these
+factors compromise tissue perfusion and healing capacity, thereby
+predisposing patients to postoperative leakage (12–14).
+To reduce the incidence of AL, colorectal surgeons have
+adopted various preventive strategies, including diverting stoma
+creation,
+meticulous
+surgical
+technique,
+anastomotic
+reinforcement, and perioperative optimisation. Nevertheless,
+these interventions are largely guided by individual surgical
+experience and do not permit reliable identification of patients
+at high risk before clinical deterioration occurs. Although
+diverting stomas may attenuate the severity of AL, they do not
+prevent its occurrence and are themselves associated with
+stoma-related complications, psychological distress, and
+additional surgical procedures (15–18). Several prediction
+models for AL have been developed in recent years; however,
+their translation into routine clinical practice remains limited.
+Rather than reflecting inadequate algorithmic performance, this
+limitation is primarily attributable to the fact that most existing
+models have been derived and validated using single-centre
+retrospective datasets. Such models often fail to accommodate
+the substantial heterogeneity encountered across healthcare
+institutions with respect to patient demographics, perioperative
+
+Frontiers in Surgery
+
+Materials and methods
+Study population selection and inclusion
+criteria
+The present multicentre retrospective study utilised clinical data
+derived from six tertiary hospitals, including Wuxi People’s Hospital,
+Wuxi Second People’s Hospital, Yixing People’s Hospital, Tengzhou
+Central People’s Hospital, Tengzhou Traditional Chinese Medicine
+Hospital, and Gaomi People’s Hospital, encompassing patients
+treated between January 2010 and January 2022.
+Eligible patients were identified according to the following
+inclusion criteria: (1) age ≥18 years; (2) histopathological
+confirmation of primary low rectal adenocarcinoma based on
+postoperative pathological examination; (3) tumour located
+within 5 cm of the anal verge; (4) patients undergoing elective
+or emergency radical resection were eligible; emergency
+
+02
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+presentation was recorded as a candidate predictor; (5) colorectal
+reconstruction performed using linear stapler anastomosis; and
+(6) availability of complete perioperative clinical, pathological,
+laboratory, and follow-up data.
+Patients were excluded if they met any of the following
+criteria: (1) tumour located more than 5 cm from the anal verge;
+(2) synchronous or prior malignancies at other anatomical sites;
+(3) radiologically or pathologically confirmed distant metastasis
+prior to surgery (M1 disease); (4) severe dysfunction of major
+organs, including end-stage hepatic, renal, or cardiopulmonary
+disease; (5) palliative surgery, local excision, or non-restorative
+procedures without colorectal anastomosis; or (6) incomplete
+clinical records, missing key variables, loss to follow-up.
+Clinical data were extracted from the electronic medical record
+systems of the participating institutions and independently
+reviewed by trained investigators to ensure accuracy,
+completeness, and consistency. This retrospective study was
+conducted in accordance with the Declaration of Helsinki and
+approved by the Ethics Committees of Wuxi People’s Hospital,
+Wuxi Second People’s Hospital, Yixing People’s Hospital,
+Tengzhou Central People’s Hospital, Tengzhou Traditional
+Chinese Medicine Hospital, and Gaomi People’s Hospital
+(approval numbers: KY22085, Lunshen 2022 Ke 158, and IECAF/17-1.1). The study was based exclusively on anonymised
+data routinely collected during standard clinical care. All patient
+identifiers were removed before data extraction and analysis, and
+no additional interventions, patient contact, or deviations from
+routine clinical management were involved. Given the
+retrospective, non-interventional nature of the study and the
+minimal risk posed to participants, the Ethics Committees of all
+participating institutions approved a waiver of written informed
+consent in accordance with the Declaration of Helsinki and
+applicable national regulations governing research involving deidentified retrospective data.
+
+dataset, and the final estimates and standard errors were
+combined according to Rubin’s rules to account for uncertainty
+introduced by the imputation process. Sensitivity analyses were
+conducted by comparing results from complete-case analyses
+with those obtained after multiple imputation to evaluate the
+robustness of the findings.
+Variables with more than 15% missing values were excluded from
+further analysis. This conservative approach was adopted because a
+high proportion of missing data may substantially increase
+uncertainty in imputed values and introduce difficult-to-quantify
+bias, even when advanced imputation methods are applied.
+Therefore, such variables were removed from the candidate predictor
+pool before feature selection and model development.
+
+Data collection
+Comprehensive
+demographic,
+clinical,
+perioperative,
+pathological, and laboratory data were retrospectively extracted
+from the electronic medical record systems of participating
+institutions using standardized data collection forms.
+Baseline demographic and preoperative variables included sex,
+age, body mass index (BMI), American Society of
+Anesthesiologists (ASA) physical status classification, smoking
+history, alcohol consumption history, prior surgical history,
+neoadjuvant chemotherapy, neoadjuvant radiotherapy, serum
+albumin (ALB), Nutritional Risk Screening 2002 score
+(NRS2002
+score),
+carcinoembryonic
+antigen
+(CEA),
+carbohydrate antigen 19-9 (CA19-9), anemia, ileus, coronary
+heart disease (CHD), chronic obstructive pulmonary disease
+(COPD), diabetes mellitus, hyperlipidemia, hypertension,
+ulcerative colitis, Crohn’s disease, and cerebrovascular disease.
+Perioperative variables included surgical approach, emergency
+surgery, operative duration, intraoperative blood loss,
+perioperative blood transfusion, lowest intraoperative peripheral
+oxygen saturation (SpO2), anastomotic configuration, and
+placement of pelvic drainage. Pathological variables included
+pathological T stage, pathological N stage, perineural invasion
+(PNI), tumor number, and maximum tumor diameter. Early
+postoperative laboratory variables included serum procalcitonin
+(PCT), C-reactive protein (CRP), serum amyloid A (SAA), and
+neutrophil-to-lymphocyte ratio (NLR). To ensure temporal
+consistency across participating centers, these biomarkers were
+routinely measured in peripheral venous blood samples obtained
+on postoperative day 3 (POD3), prior to the clinical diagnosis of
+anastomotic leakage or any secondary surgical intervention.
+When multiple measurements were available on POD3, the
+earliest recorded value was selected for analysis.
+The primary outcome was postoperative AL. All candidate
+predictors were collected prior to the occurrence of the primary
+endpoint to minimise information bias and enhance the clinical
+applicability of the predictive model.
+
+Missing data handling
+Missing data were handled using a predefined strategy based
+on the proportion of missing values for each candidate
+predictor. The percentage of missingness was calculated
+individually for all variables, and variables were classified into
+three categories according to their missing rates.
+For variables with less than 5% missing values, complete-case
+analysis was performed, in which only patients with available data
+for all corresponding variables were included in subsequent
+analyses. This approach was adopted because, under conditions
+of minimal missingness, complete-case analysis generally
+provides unbiased estimates and yields results comparable to
+those obtained using imputation methods.
+For variables with 5%–15% missing values, multiple
+imputation by chained equations (MICE) was applied. The
+imputation model incorporated all candidate predictors and the
+outcome variable as auxiliary information. Five imputed datasets
+were generated, with each dataset obtained after 10 iterative
+cycles to achieve convergence. During the imputation process,
+missing values for each variable were sequentially updated
+according to its conditional distribution. Subsequent statistical
+analyses were independently performed on each completed
+
+Frontiers in Surgery
+
+Definitions of clinical variables and
+outcome
+The primary study outcome was postoperative AL. AL was
+defined in accordance with the criteria proposed by the
+
+03
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+International Study Group of Rectal Cancer (ISREC) as a defect in
+intestinal wall integrity at the colorectal or coloanal anastomosis,
+including the suture or staple line of a neorectal reservoir,
+resulting in communication between intra- and extraluminal
+compartments. In addition, pelvic abscesses adjacent to the
+anastomosis were also regarded as indicative of AL, even in the
+absence of a demonstrable anastomotic defect (22, 23).
+The diagnosis of AL was established by integrating clinical
+manifestations, laboratory indices, radiological findings, and,
+when necessary, intraoperative observations. Patients were
+considered to have AL if they exhibited persistent or recurrent
+postoperative fever, elevated inflammatory markers, signs of
+peritoneal irritation, radiological evidence on contrast-enhanced
+computed tomography (CT; perianastomotic fluid collections,
+extraluminal gas, contrast extravasation, or pelvic abscess
+formation), or asymptomatic radiological leakage detected
+during routine postoperative assessment. In patients without a
+pelvic drain, AL was diagnosed on the basis of these clinical,
+laboratory, radiological, endoscopic, or intraoperative findings.
+Methylene blue leakage through the pelvic drainage catheter
+after transanal instillation was applicable only to patients with a
+pelvic drain and therefore served as an adjunctive criterion in a
+subgroup rather than a requirement applicable to all patients.
+The decision to place a pelvic drain was made intraoperatively
+by the operating surgeon according to intraoperative findings,
+including anastomotic quality, degree of contamination, blood
+loss, and anastomotic tension and perfusion, and was not
+standardized across centres or over the study period. Equivocal
+cases were confirmed by reoperation, endoscopy, or imageguided drainage.
+AL severity was graded according to the ISREC classification:
+Grade A, leakage requiring no active therapeutic intervention and
+managed by observation or drain adjustment alone, including
+asymptomatic radiological leakage; Grade B, leakage requiring
+active intervention such as escalation of antibiotics,
+percutaneous or transanal drainage, prolonged drainage, fasting,
+or parenteral nutrition, but not reoperation; and Grade C,
+leakage requiring reoperation. The primary endpoint included
+all grades (A–C).
+AL was ascertained within 30 days after surgery from the
+index hospitalization and available post-discharge records,
+including outpatient review, readmission for fever, abdominal
+pain, or abnormal drainage, post-discharge imaging, and
+reoperation records; events captured after discharge but within
+this window were counted as primary endpoint events. This
+window was chosen because it is the most widely adopted
+interval in rectal cancer AL research, is consistent with
+comparable POD3-based early-prediction tools, and is
+temporally compatible with the POD3 prediction time point of
+the present model.
+The prediction landmark was defined as the time at which
+POD3 laboratory results became available. Patients with
+documented evidence of AL before this landmark were
+excluded, and the outcome was AL first documented after the
+landmark within the 30-day window. The three-year follow-up
+requirement was removed from the eligibility criteria because
+the primary endpoint was an early postoperative complication;
+on review of the original screening records, no patient had been
+excluded solely on this basis.
+
+Frontiers in Surgery
+
+BMI was calculated as weight in kilograms divided by height
+in meters squared (kg/m2). The ASA physical status
+classification was used to assess preoperative systemic condition.
+Smoking history was defined as a cumulative lifetime
+consumption of at least 100 cigarettes prior to surgery, whereas
+drinking history was defined as regular alcohol intake at least
+once weekly for a minimum duration of six months. Previous
+surgical history referred to any prior abdominal or pelvic
+operative procedures. Anemia was defined according to World
+Health Organization criteria as hemoglobin <130 g/L in men
+and <120 g/L in women.
+Nutritional status was assessed using the NRS2002 score, with
+a score ≥3 indicating nutritional risk. Serum ALB, CEA, and
+CA19-9 were obtained from routine preoperative laboratory
+assessments. Comorbidities, including CHD, COPD, diabetes
+mellitus, hyperlipidemia, hypertension, ulcerative colitis, Crohn’s
+disease, cerebrovascular disease, and preoperative ileus, were
+identified based on documented physician diagnoses in
+electronic medical records.
+Operative time was defined as the interval between skin incision
+and completion of skin closure. Intraoperative blood loss was
+extracted from anaesthesia records, and perioperative blood
+transfusion was defined as the administration of any allogeneic
+blood products during surgery or hospitalization. The lowest
+intraoperative peripheral oxygen saturation (SpO2) recorded via
+continuous pulse oximetry was used for analysis. Anastomotic
+configuration referred to the surgical technique used to construct
+the colorectal or coloanal anastomosis, while pelvic drainage
+denoted routine placement of a pelvic drain at the end of surgery.
+Emergency surgery was defined as procedures performed urgently
+due to acute conditions such as intestinal obstruction,
+perforation, or massive gastrointestinal haemorrhage.
+Tumour size was defined as the maximum diameter of the
+primary lesion measured on the postoperative pathological
+specimen, and tumour number referred to the total number of
+primary colorectal lesions identified histopathologically.
+Pathological T and N stages were determined according to the
+Tumour–Node–Metastasis (TNM) staging system. Perineural
+invasion (PNI) was defined as the presence of tumour cells
+within, surrounding, or penetrating the nerve sheath on
+histopathological examination.
+Anastomotic configuration was categorised as end-to-end
+(ETE), end-to-side (ETS), side-to-end (STE), or side-to-side
+(STS) anastomosis, as documented in operative reports. The
+choice of reconstruction technique was made intraoperatively by
+the operating surgeon based on tumour height, pelvic anatomy,
+bowel perfusion, and the feasibility of achieving a tensionfree anastomosis.
+
+Feature selection for model development
+To identify the most informative predictors of postoperative
+AL, a two-stage feature selection strategy was implemented. In
+the first stage, univariate logistic regression analyses were
+conducted to evaluate the association between each candidate
+variable and AL, a step used to reduce the candidate dimension
+and to limit multicollinearity. Variables reaching statistical
+significance (P < 0.05) were subsequently entered into a
+
+04
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+multivariable logistic regression model with stepwise selection to
+identify independent statistical associations.
+In the second stage, five machine learning algorithms—
+extreme gradient boosting (XGBoost), random forest (RF),
+support vector machine (SVM), multilayer perceptron (MLP),
+and k-nearest neighbors (KNN)—were independently employed
+to assess variable importance across all candidate features,
+thereby evaluating non-linear predictive contributions.
+For XGBoost, feature importance was quantified based on the
+total gain contributed by each variable across all decision trees. For
+the random forest model, importance was evaluated using the
+mean decrease in Gini impurity. For the support vector machine
+model, feature importance was derived from the absolute
+magnitude of coefficients within a linear kernel–based classifier.
+For the multilayer perceptron and k-nearest neighbors models,
+permutation-based importance was applied by measuring the
+reduction in model performance following random permutation
+of each variable.
+Each algorithm generated a ranked list of feature importance,
+from which the top ten variables were extracted. Variables
+identified as significant in multivariable logistic regression were
+then intersected with those selected by the machine learning–
+based importance rankings, an intersection strategy used to
+extract core variables concordant across methods. The final set of
+predictors comprised variables consistently identified by both
+statistical inference and machine learning approaches. This feature
+selection procedure was exploratory, aimed at identifying a
+parsimonious and cross-method concordant predictor set rather
+than at establishing definitive causal or independent risk factors.
+
+support vector machine (SVM), multilayer perceptron (MLP),
+and k-nearest neighbours (KNN), were developed for predicting
+postoperative anastomotic leakage. Model training and
+hyperparameter optimisation were performed using a grid
+search strategy combined with stratified 10-fold cross-validation.
+For each algorithm, predefined hyperparameter combinations
+were exhaustively evaluated, and the optimal parameter
+configuration was selected based on the highest mean area
+under the receiver operating characteristic curve (AUC) across
+cross-validation folds.
+For the SVM model, a radial basis function (RBF) kernel was
+applied, and the hyperparameter search space included the penalty
+parameter C ∈ {0.1, 1, 10, 100} and kernel coefficient gamma ∈
+{0.001, 0.01, 0.1, 1, “scale”, “auto”}. The optimal configuration
+was identified as C = 10 and gamma = 0.01. For the XGBoost
+model, the tuning parameters included n_estimators ∈ {50, 100,
+200}, max_depth ∈ {3, 5, 7}, learning_rate ∈ {0.01, 0.1, 0.2}, and
+subsample ∈ {0.8, 1.0}. The final optimal configuration was
+n_estimators = 100, max_depth = 5, learning_rate = 0.1, and
+subsample = 0.8. For the RF model, the search space consisted of
+n_estimators ∈ {100, 200, 500}, max_depth ∈ {3, 5, 10, None},
+min_samples_split ∈ {2, 5, 10}, and min_samples_leaf ∈ {1, 2,
+4}.
+The
+optimal
+parameters
+were
+determined
+as
+n_estimators = 200, max_depth = 5, min_samples_split = 5, and
+min_samples_leaf = 2. For the MLP model, hyperparameter
+optimisation included hidden_layer_sizes ∈ {(50,), (100,), (50,
+25)}, alpha ∈ {0.0001, 0.001, 0.01}, learning_rate_init ∈ {0.001,
+0.01}, and max_iter ∈ {500, 1000}. The final architecture
+consisted of one hidden layer with 100 neurons, with
+alpha = 0.001, learning_rate_init = 0.01, and max_iter = 500. For
+the KNN model, the evaluated hyperparameters included
+n_neighbors ∈ {3, 5, 7, 9, 11, 15}, weighting strategies (weights
+∈ {“uniform”, “distance”}), and distance metrics (metric ∈
+{“euclidean”, “manhattan”}). The optimal configuration was
+n_neighbors = 7, weights = “distance”, and metric = “euclidean”.
+All final models were subsequently trained using the optimised
+hyperparameters and evaluated in the internal validation cohort
+and the independent external validation cohort.
+After feature selection was completed, all subsequent steps
+—model training, hyperparameter tuning, probability
+calibration, and decision-threshold selection—were performed
+exclusively within the training set. The internal test set and
+the external validation cohort were held out entirely and were
+used only for final performance evaluation; neither
+contributed to model fitting, hyperparameter optimisation,
+calibration, or threshold selection. No information from the
+internal test set or the external cohort was used at any stage
+of model development.
+
+Evaluation of feature-selection stability
+Because the primary feature-selection procedure was
+exploratory and involved multiple data-driven steps, the stability
+of predictor selection was assessed within the training set only.
+Two complementary resampling schemes were applied: (i) 500
+bootstrap resamples; and (ii) repeated stratified 10-fold crossvalidation (10 repetitions × 10 folds). In each repetition, the
+entire feature-selection pipeline was re-executed from scratch—
+univariable logistic regression (P < 0.05), stepwise multivariable
+logistic regression, importance ranking by the five machinelearning algorithms, and intersection of the top-ten lists—and
+the final nine-variable model was re-derived. The selection
+frequency of each candidate variable was defined as the
+proportion of repetitions in which that variable was retained in
+the final model. Agreement between the selection-frequency
+distributions obtained from the two resampling schemes was
+quantified using Spearman’s rank correlation coefficient.
+Selection frequencies were interpreted descriptively as an
+indicator of selection stability and not as inferential evidence of
+predictor importance.
+
+Model development and evaluation
+Patients diagnosed between January 2010 and January 2022 at
+Wuxi People’s Hospital, Wuxi Second People’s Hospital, and
+Yixing People’s Hospital were assigned to the internal dataset.
+Patients from Tengzhou Central People’s Hospital, Tengzhou
+Traditional Chinese Medicine Hospital, and Gaomi People’s
+Hospital during the same study period constituted the external
+validation cohort.
+
+Machine learning model development and
+hyperparameter optimisation
+Five supervised machine learning algorithms, including
+extreme gradient boosting (XGBoost), random forest (RF),
+
+Frontiers in Surgery
+
+05
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+The internal dataset was randomly partitioned into a training
+set (70%) and a testing set (30%) using a stratified sampling
+strategy to preserve outcome proportions. A random seed of 42
+was applied to ensure reproducibility and consistency of data
+splitting across analyses. The selected predictors identified
+through the feature selection pipeline were subsequently
+incorporated into five machine learning algorithms, including
+MLP, SVM, RF, XGBoost, and KNN, to construct predictive
+models for postoperative anastomotic leakage. Model
+performance was comprehensively evaluated across three
+complementary dimensions: discrimination, calibration, and
+clinical utility. Discrimination was assessed using receiver
+operating characteristic (ROC) curve analysis, with the area
+under the curve (AUC) calculated to quantify model
+performance. Calibration was evaluated using calibration plots
+to assess agreement between predicted probabilities and
+observed outcomes. Clinical utility was assessed using decision
+curve analysis (DCA), which estimated the net benefit across a
+range of threshold probabilities and benchmarked performance
+against “treat-all” and “treat-none” strategies.
+
+capacity of the model. Confusion matrices were constructed for
+both the training and independent test cohorts to evaluate
+classification performance at an optimised decision threshold.
+Based on these matrices, key performance metrics—including
+positive predictive value, and negative predictive value—were
+derived to provide a comprehensive assessment of
+predictive performance.
+
+External validation
+External validation was conducted using an independent
+cohort from Tengzhou Central People’s Hospital, Tengzhou
+Traditional Chinese Medicine Hospital, and Gaomi People’s
+Hospital. The final selected model was applied directly to this
+external dataset without any retraining or parameter tuning.
+Model performance in the external validation cohort was
+assessed using the same evaluation framework as in the internal
+validation, including ROC curve analysis with calculation of the
+AUC, calibration curve analysis, and DCA. These assessments
+were used to evaluate the model’s discriminative ability,
+calibration performance, and clinical utility in an independent
+population, thereby providing a rigorous appraisal of its
+generalisability across different centres.
+
+Model validation using k-fold crossvalidation
+To further evaluate the robustness and generalisability of the
+developed models, k-fold cross-validation was conducted within
+the training cohort. Specifically, the training dataset was
+randomly partitioned into k equal-sized subsets (folds). In each
+iteration, k−1 folds were used for model training, while the
+remaining fold served as the validation set. This procedure was
+repeated k times until each fold had been used once as the
+validation set. The final performance estimates were obtained by
+averaging the results across all folds. The rationale of k-fold
+cross-validation lies in its ability to maximise data utilisation
+while mitigating overfitting and selection bias through repeated
+training and evaluation on distinct subsets of the data.
+Compared with a single random train–test split, this approach
+provides a more stable and reliable estimation of model
+performance. Model performance was further assessed by
+comparing the area under the receiver operating characteristic
+curve (AUC) between the training folds and validation folds,
+thereby enabling evaluation of potential overfitting and overall
+model generalisability.
+
+Model interpretability and SHAP analysis
+To enhance model interpretability, SHapley Additive
+exPlanations (SHAP), a game theory–based interpretation
+framework, were applied to quantify the contribution of each
+predictor to model predictions. SHAP analyses were performed
+using the shap package in Python. For tree-based models
+(XGBoost and random forest), SHAP values were computed
+using TreeExplainer, whereas KernelExplainer was used for nontree-based models, including SVM, MLP, and KNN.
+For the final selected SVM model, SHAP values were
+calculated to estimate the marginal contribution of each
+predictor to the predicted risk of anastomotic leakage for
+individual patients. Global interpretability was assessed using
+SHAP summary plots, which display the distribution of SHAP
+values across all patients together with colour-coded feature
+values, illustrating both feature importance and the direction of
+each feature’s effect on model predictions. Local interpretability
+was evaluated using SHAP waterfall plots, which decompose an
+individual prediction into the baseline value and the additive
+contribution of each predictor. SHAP values reflect the marginal
+contribution of each variable to the output of a specific model,
+and their magnitude and direction depend on model structure,
+correlations among predictors, and the training-data
+distribution. SHAP therefore cannot remove confounding and
+does not establish that any variable causally contributes to AL in
+biological terms; these analyses were interpreted as modelspecific attribution measures rather than as evidence of causal
+mechanisms. All SHAP visualisations were generated using the
+matplotlib library with consistent graphical parameters across
+all figures.
+
+Additional model evaluation
+The Kolmogorov–Smirnov (KS) statistic was calculated to
+quantify the separation between the predicted probability
+distributions of patients with and without anastomotic leakage.
+Higher KS values indicate superior discriminative performance
+of the model. Learning curves were generated to evaluate model
+performance as a function of training set size. Specifically, the
+relationship between training sample size and model
+performance in both the training and validation cohorts was
+plotted to assess potential overfitting or underfitting, thereby
+providing insight into the learning dynamics and generalisation
+
+Frontiers in Surgery
+
+06
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+Statistical methods
+
+predictors would be considered during model development, a
+minimum of 200 anastomotic leakage (AL) events was initially
+estimated to ensure adequate model stability. Given an
+anticipated AL incidence of approximately 10%, based on
+historical institutional data and previously published multicentre
+studies, the target sample size was estimated to be approximately
+2,000 patients. After applying the predefined inclusion and
+exclusion criteria, a total of 1,673 consecutive eligible patients
+from six participating centres were included, among whom 163
+(9.74%) developed AL. Although the final number of AL events
+was slightly lower than the initial estimate, the resulting EPV
+was approximately 18 for the nine predictors retained in the
+final model, exceeding the commonly recommended minimum
+threshold of 10. Therefore, the available sample size was
+considered sufficient to support reliable model development and
+external validation while minimizing the risk of model overfitting.
+A total of 1,673 postoperative rectal cancer patients were
+included in this study, comprising 880 patients in the internal
+cohort (Wuxi People’s Hospital, Wuxi Second People’s Hospital,
+and Yixing People’s Hospital) and 793 patients in the external
+cohort (Tengzhou Central People’s Hospital, Tengzhou
+Traditional Chinese Medicine Hospital, and Gaomi People’s
+Hospital) (Figure 1). The baseline characteristics of the two
+cohorts are presented in Table 1. In the overall population,
+1,053 patients (62.94%) were female, 1,334 patients (79.74%)
+were aged <65 years, and 1,280 patients (76.51%) had a BMI
+<25 kg/m2.
+Comparative analysis between the two cohorts demonstrated no
+statistically significant differences in age (P = 0.290), BMI
+(P = 0.262), operative time (P = 0.249), intraoperative blood loss
+(P = 0.418), anastomotic configuration (P = 0.897), or pelvic
+drainage placement (P = 0.338), indicating a balanced distribution
+across these perioperative variables. However, significant
+differences were observed across multiple dimensions, including
+demographic
+characteristics,
+preoperative
+comorbidities,
+laboratory parameters, oncological features, and treatment-related
+
+All statistical analyses were performed using R software
+(version 4.2.1; R Foundation for Statistical Computing, Vienna,
+Austria) and Python (version 3.9.7; Python Software
+Foundation, Wilmington, DE, USA). Continuous variables were
+assessed for normality using the Shapiro–Wilk test and are
+presented as mean ± standard deviation (SD) for normally
+distributed data or median with interquartile range (IQR) for
+non-normally distributed data. Categorical variables are
+presented as frequencies and percentages [n (%)].
+For baseline characteristic comparisons between the internal
+and external cohorts, categorical variables were compared using
+the chi-squared test or Fisher’s exact test, as appropriate.
+Continuous variables following a normal distribution were
+compared using the independent samples Student’s t-test, while
+those with non-normal distribution were compared using the
+Mann–Whitney U test.
+For risk factor identification, univariate and multivariate
+logistic regression analyses were performed. Variables with
+P < 0.05 in univariate analysis were entered into the multivariate
+model. Results are expressed as odds ratios (OR) with 95%
+confidence intervals (CI). Statistical significance of regression
+coefficients was assessed using the Wald test.
+
+Results
+Sample size calculation and baseline
+characteristics of the study population
+The sample size was determined according to established
+recommendations for the development of clinical prediction
+models. Based on the widely accepted rule of at least 10
+outcome events per candidate predictor variable (events per
+variable, EPV), and assuming that a maximum of 20 candidate
+
+FIGURE 1
+
+Study design and patient selection flowchart.
+
+Frontiers in Surgery
+
+07
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+TABLE 1 Baseline characteristics of patients in the internal and external datasets.
+
+Variables
+
+All (n = 1673)
+
+Internal Dataset (n = 880)
+
+External Dataset (n = 793)
+
+P
+
+Female
+
+1053 (62.941)
+
+581 (66.023)
+
+472 (59.521)
+
+0.006
+
+Male
+
+620 (37.059)
+
+299 (33.977)
+
+321 (40.479)
+
+Age
+
+＜65
+
+1334 (79.737)
+
+693 (78.750)
+
+641 (80.832)
+
+≥65
+
+339 (20.263)
+
+187 (21.250)
+
+152 (19.168)
+
+BMI
+
+＜25 kg/m2
+
+1280 (76.509)
+
+683 (77.614)
+
+597 (75.284)
+
+2
+
+≥25 kg/m
+
+393 (23.491)
+
+197 (22.386)
+
+196 (24.716)
+
+＜3
+
+1105 (66.049)
+
+415 (47.159)
+
+690 (87.011)
+
+≥3
+
+568 (33.951)
+
+465 (52.841)
+
+103 (12.989)
+
+No
+
+1136 (67.902)
+
+441 (50.114)
+
+695 (87.642)
+
+Yes
+
+537 (32.098)
+
+439 (49.886)
+
+98 (12.358)
+
+No
+
+1098 (65.631)
+
+400 (45.455)
+
+698 (88.020)
+
+Yes
+
+575 (34.369)
+
+480 (54.545)
+
+95 (11.980)
+
+Sex
+
+ASA
+
+Smoking history
+
+Drinking history
+
+Surgical history
+
+Adjuvant Chemotherapy
+
+Adjuvant Radiotherapy
+
+ALB
+
+NRS2002 score
+
+CEA level
+
+CA199 level
+
+Anemia
+
+Ileus
+
+CHD
+
+COPD
+
+Diabetes
+
+Hyperlipidemia
+
+Hypertension
+
+Ulcerative colitis
+
+Crohn’s Disease
+
+No
+
+1417 (84.698)
+
+663 (75.341)
+
+754 (95.082)
+
+Yes
+
+256 (15.302)
+
+217 (24.659)
+
+39 (4.918)
+
+No
+
+1415 (84.579)
+
+698 (79.318)
+
+717 (90.416)
+
+Yes
+
+258 (15.421)
+
+182 (20.682)
+
+76 (9.584)
+
+No
+
+1320 (78.900)
+
+596 (67.727)
+
+724 (91.299)
+
+Yes
+
+353 (21.100)
+
+284 (32.273)
+
+69 (8.701)
+
+≥30 g/L
+
+1277 (76.330)
+
+593 (67.386)
+
+684 (86.255)
+
+＜30 g/L
+
+396 (23.670)
+
+287 (32.614)
+
+109 (13.745)
+
+＜3
+
+1311 (78.362)
+
+593 (67.386)
+
+718 (90.542)
+
+≥3
+
+362 (21.638)
+
+287 (32.614)
+
+75 (9.458)
+
+＜5 ng/mL
+
+1335 (79.797)
+
+640 (72.727)
+
+695 (87.642)
+
+≥5 ng/mL
+
+338 (20.203)
+
+240 (27.273)
+
+98 (12.358)
+
+＜37 U/mL
+
+1344 (80.335)
+
+652 (74.091)
+
+692 (87.264)
+
+≥37 U/mL
+
+329 (19.665)
+
+228 (25.909)
+
+101 (12.736)
+
+No
+
+1498 (89.540)
+
+725 (82.386)
+
+773 (97.478)
+
+Yes
+
+175 (10.460)
+
+155 (17.614)
+
+20 (2.522)
+
+No
+
+1245 (74.417)
+
+606 (68.864)
+
+639 (80.580)
+
+Yes
+
+428 (25.583)
+
+274 (31.136)
+
+154 (19.420)
+
+No
+
+1474 (88.105)
+
+699 (79.432)
+
+775 (97.730)
+
+Yes
+
+199 (11.895)
+
+181 (20.568)
+
+18 (2.270)
+
+No
+
+1487 (88.882)
+
+707 (80.341)
+
+780 (98.361)
+
+Yes
+
+186 (11.118)
+
+173 (19.659)
+
+13 (1.639)
+
+No
+
+1311 (78.362)
+
+579 (65.795)
+
+732 (92.308)
+
+Yes
+
+362 (21.638)
+
+301 (34.205)
+
+61 (7.692)
+
+No
+
+1332 (79.617)
+
+616 (70.000)
+
+716 (90.290)
+
+Yes
+
+341 (20.383)
+
+264 (30.000)
+
+77 (9.710)
+
+No
+
+1415 (84.579)
+
+699 (79.432)
+
+716 (90.290)
+
+Yes
+
+258 (15.421)
+
+181 (20.568)
+
+77 (9.710)
+
+No
+
+1465 (87.567)
+
+693 (78.750)
+
+772 (97.352)
+
+Yes
+
+208 (12.433)
+
+187 (21.250)
+
+21 (2.648)
+
+No
+
+1489 (89.002)
+
+712 (80.909)
+
+777 (97.982)
+
+Yes
+
+184 (10.998)
+
+168 (19.091)
+
+16 (2.018)
+
+0.29
+
+0.262
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+(Continued)
+
+Frontiers in Surgery
+
+08
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+TABLE 1 Continued
+
+Variables
+Cerebrovascular disease
+
+Surgery type
+
+Emergency surgery
+
+Surgery time
+
+Bleeding volume
+
+Blood transfusion
+
+SpO2
+
+Anastomosis configuration
+
+Pelvic drainage
+
+T-stage
+
+N-stage
+
+All (n = 1673)
+
+Internal Dataset (n = 880)
+
+External Dataset (n = 793)
+
+P
+<0.001
+
+No
+
+1371 (81.949)
+
+652 (74.091)
+
+719 (90.668)
+
+Yes
+
+302 (18.051)
+
+228 (25.909)
+
+74 (9.332)
+
+Laparoscopic surgery
+
+1102 (65.870)
+
+640 (72.727)
+
+462 (58.260)
+
+Open surgery
+
+571 (34.130)
+
+240 (27.273)
+
+331 (41.740)
+
+No
+
+1227 (73.341)
+
+591 (67.159)
+
+636 (80.202)
+
+Yes
+
+446 (26.659)
+
+289 (32.841)
+
+157 (19.798)
+
+＜270min
+
+1227 (73.341)
+
+635 (72.159)
+
+592 (74.653)
+
+≥270min
+
+446 (26.659)
+
+245 (27.841)
+
+201 (25.347)
+
+＜100mL
+
+1240 (74.118)
+
+645 (73.295)
+
+595 (75.032)
+
+≥100mL
+
+433 (25.882)
+
+235 (26.705)
+
+198 (24.968)
+
+No
+
+1339 (80.036)
+
+602 (68.409)
+
+737 (92.938)
+
+Yes
+
+334 (19.964)
+
+278 (31.591)
+
+56 (7.062)
+
+≥90%
+
+1341 (80.155)
+
+626 (71.136)
+
+715 (90.164)
+
+＜90%
+
+332 (19.845)
+
+254 (28.864)
+
+78 (9.836)
+
+ETE
+
+408 (24.387)
+
+209 (23.750)
+
+199 (25.095)
+
+ETS
+
+394 (23.551)
+
+206 (23.409)
+
+188 (23.707)
+
+STE
+
+435 (26.001)
+
+234 (26.591)
+
+201 (25.347)
+
+STS
+
+436 (26.061)
+
+231 (26.250)
+
+205 (25.851)
+
+No
+
+1360 (81.291)
+
+723 (82.159)
+
+637 (80.328)
+
+Yes
+
+313 (18.709)
+
+157 (17.841)
+
+156 (19.672)
+
+T1∼T2
+
+1329 (79.438)
+
+636 (72.273)
+
+693 (87.390)
+
+T3∼T4
+
+344 (20.562)
+
+244 (27.727)
+
+100 (12.610)
+
+N0
+
+1379 (82.427)
+
+666 (75.682)
+
+713 (89.912)
+
+N1∼N2
+
+294 (17.573)
+
+214 (24.318)
+
+80 (10.088)
+
+PNI
+
+No
+
+1545 (92.349)
+
+770 (87.500)
+
+775 (97.730)
+
+Yes
+
+128 (7.651)
+
+110 (12.500)
+
+18 (2.270)
+
+Tumor number
+
+＜2
+
+1444 (86.312)
+
+723 (82.159)
+
+721 (90.921)
+
+≥2
+
+229 (13.688)
+
+157 (17.841)
+
+72 (9.079)
+
+＜5 cm
+
+1314 (78.542)
+
+588 (66.818)
+
+726 (91.551)
+
+≥5 cm
+
+359 (21.458)
+
+292 (33.182)
+
+67 (8.449)
+
+＜0.05 ng/mL
+
+967 (57.800)
+
+284 (32.273)
+
+683 (86.129)
+
+≥0.05 ng/mL
+
+706 (42.200)
+
+596 (67.727)
+
+110 (13.871)
+
+＜10 mg/L
+
+1394 (83.323)
+
+688 (78.182)
+
+706 (89.029)
+
+≥10 mg/L
+
+279 (16.677)
+
+192 (21.818)
+
+87 (10.971)
+
+＜10 mg/L
+
+1370 (81.889)
+
+682 (77.500)
+
+688 (86.759)
+
+≥10 mg/L
+
+303(18.111)
+
+198(22.500)
+
+105(13.241)
+
+NLR
+
+＜3
+
+1190(71.130)
+
+518(58.864)
+
+672(84.741)
+
+≥3
+
+483(28.870)
+
+362(41.136)
+
+121(15.259)
+
+Anastomotic leakage
+
+No
+
+1510(90.257)
+
+780(88.636)
+
+730(92.055)
+
+Yes
+
+163(9.743)
+
+100(11.364)
+
+63(7.945)
+
+Tumor size
+
+PCT level
+
+CRP level
+
+SAA level
+
+<0.001
+
+<0.001
+
+0.249
+
+0.418
+
+<0.001
+
+<0.001
+
+0.897
+
+0.338
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+<0.001
+
+0.019
+
+OR, odds ratio; CI, confidence interval; BMI, body mass index; ASA, The American Society of Anesthesiologists; ALB, albumin; CA125, carbohydrate antigen 125; CA19-9, carbohydrate
+antigen 19-9; PCT, procalcitonin; NLR, neutrophil-to-lymphocyte ratio; CRP, C-reactive protein; SAA, serum amyloid A; NRS2002, nutrition risk screening 2002; CHD, coronary heart
+disease; COPD, chronic obstructive pulmonary disease; PNI, Peripheral Nerve Invasion; SPO2, percutaneous arterial oxygen saturation; ETE, end to end; ETS, end to side; STE, side to
+end; STS, side to side.
+
+Frontiers in Surgery
+
+09
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+variables (all P < 0.05). Specifically, a difference in sex distribution
+was observed between the two cohorts (P = 0.006).
+With regard to preoperative comorbidities and functional
+status, statistically significant differences were identified in ASA
+score, smoking history, alcohol consumption history, prior
+surgical history, hypoalbuminaemia, NRS-2002 score, anaemia,
+ileus, coronary heart disease, chronic obstructive pulmonary
+disease, diabetes mellitus, hyperlipidaemia, hypertension,
+ulcerative colitis, Crohn’s disease, and cerebrovascular disease
+(all P < 0.001). In terms of treatment-related variables, significant
+inter-cohort differences were also observed in neoadjuvant
+chemotherapy, neoadjuvant radiotherapy, surgical approach
+(laparoscopic versus open), emergency surgery, transfusion
+status, and oxygen saturation (all P < 0.001).
+For laboratory biomarkers, including CEA, CA19-9, PCT,
+CRP, SAA, and NLR, the proportions of abnormal values
+differed significantly between the two cohorts (all P < 0.001).
+Regarding oncological features, significant differences were also
+observed in T stage, N stage, perineural invasion, tumour
+number, and tumour size distribution (all P < 0.001).
+The overall incidence of anastomotic leakage was 9.74% (163/
+1,673), with rates of 11.36% (100/880) in the internal cohort and
+7.95% (63/793) in the external cohort, demonstrating a
+statistically significant difference between groups (P = 0.019).
+These findings indicate substantial heterogeneity in baseline
+characteristics between the internal and external cohorts. The
+external dataset exhibited distinct distributions across multiple
+clinical domains, thereby providing a robust framework for
+evaluating the generalisability and transportability of the
+predictive model. The original data presented in the study are
+included in the Supplementary Table S1.
+
+SpO2 < 90% (OR = 4.067, 95% CI: 1.722–10.077), pelvic drainage
+(OR = 4.426, 95% CI: 1.699–12.055), PCT ≥0.05 ng/mL
+(OR = 4.988, 95% CI: 2.034–13.206), and NLR ≥3 (OR = 6.615,
+95% CI: 2.722–17.482).
+
+Feature selection based on multi-method
+cross-validation
+To identify key predictors of postoperative AL, five machine
+learning algorithms—XGBoost, RF, KNN, SVM, and MLP—
+were applied simultaneously to rank the importance of all
+candidate variables. Substantial heterogeneity was observed
+across algorithmic frameworks (Figures 2A–E). Nevertheless,
+intersection analysis identified nine core variables that
+consistently ranked among the top ten contributors across all
+five models: operative time ≥270 min, albumin <30 g/L, open
+surgery, intraoperative blood loss ≥100 mL, BMI ≥25 kg/m2,
+intraoperative blood transfusion, intraoperative SpO2 < 90%,
+postoperative NLR ≥3, and PCT ≥0.05 ng/mL. These nine
+variables were then intersected with the 13 independent factors
+derived from multivariable logistic regression, and the same
+nine variables were consistently selected by both frameworks.
+Accordingly, the following predictors were retained for model
+construction: BMI ≥25 kg/m2, hypoalbuminaemia, open surgery,
+operative time ≥270 min, intraoperative blood loss ≥100 mL,
+intraoperative blood transfusion, intraoperative SpO2 < 90%,
+PCT ≥0.05 ng/mL, and NLR ≥3.
+Because the feature-selection procedure was exploratory and
+involved multiple data-driven steps, selection stability was
+assessed within the training set using 500 bootstrap resamples
+and repeated stratified 10-fold cross-validation (10 repetitions ×
+10 folds), with the entire pipeline re-executed from scratch in
+each repetition. In the 500 bootstrap resamples, all nine retained
+variables were selected with high frequency: BMI ≥25 kg/m2
+(96.2%), albumin <30 g/L (94.8%), PCT ≥0.05 ng/mL (93.4%),
+NLR ≥3 (92.6%), open surgery (91.0%), operative time
+≥270 min (88.4%), intraoperative blood loss ≥100 mL (86.2%),
+intraoperative
+transfusion
+(82.6%),
+and
+intraoperative
+SpO2 < 90% (79.8%). In contrast, three variables that were
+statistically significant in multivariable logistic regression—
+hypertension, neoadjuvant chemotherapy, and pelvic drainage—
+were selected in only 35%–55% of repetitions, indicating
+unstable predictive contribution and supporting their exclusion
+from the final model. This discrepancy is consistent with the
+distinction between statistical significance and incremental
+predictive value: although these variables were independently
+associated with AL in regression analysis, their contribution was
+not stably additive to the nine retained features across
+resamples. Selection-frequency distributions from repeated
+10-fold cross-validation were highly concordant with those from
+bootstrap resampling (Spearman ρ = 0.91), indicating that the
+stability estimates were robust to the choice of resampling scheme.
+
+Univariate and multivariate analysis of risk
+factors for AL
+Based on the internal dataset, univariate logistic regression
+analyses were first performed for all candidate variables to identify
+factors associated with postoperative AL, as detailed in Table 2.
+A total of 20 variables demonstrated significant associations with
+AL in the univariate analysis (all P < 0.05), including male sex, age
+≥65 years, BMI ≥25 kg/m2, neoadjuvant chemotherapy,
+neoadjuvant radiotherapy, hypoalbuminaemia, ileus, diabetes
+mellitus, hypertension, open surgery, emergency surgery, operative
+time ≥270 min, intraoperative blood loss ≥100 mL, blood
+transfusion, intraoperative SpO2 < 90%, pelvic drainage, tumour
+size ≥5 cm, PCT ≥0.05 ng/mL, CRP ≥10 mg/L, and NLR ≥3.
+Variables identified in the univariate analysis were
+subsequently entered into a multivariate logistic regression
+model. Ultimately, 13 variables were identified as independent
+risk factors for AL (all P < 0.05): BMI ≥25 kg/m2 (OR = 6.064,
+95% CI: 2.420–16.171), neoadjuvant chemotherapy (OR = 3.950,
+95% CI: 1.715–9.379), neoadjuvant radiotherapy (OR = 3.393,
+95% CI: 1.237–9.922), hypoalbuminaemia (OR = 5.632, 95% CI:
+2.389–14.473), hypertension (OR = 7.881, 95% CI: 3.266–20.441),
+open surgery (OR = 4.236, 95% CI: 1.840–10.134), operative time
+≥270 min (OR = 3.550, 95% CI: 1.416–9.347), intraoperative
+blood loss ≥100 mL (OR = 3.608, 95% CI: 1.533–8.733), blood
+transfusion (OR = 2.747, 95% CI: 1.036–7.610), intraoperative
+
+Frontiers in Surgery
+
+Model development and evaluation
+To construct and evaluate the predictive models, the internal
+dataset was randomly split into a training set and a validation
+
+10
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+TABLE 2 Univariate and multivariate logistic regression analysis of risk factors for anastomotic leakage.
+
+Variables
+
+Univariate analysis
+OR
+
+Sex
+
+Female
+
+Reference
+
+Male
+
+3.738
+
+Age
+
+＜65
+
+Reference
+
+≥65
+
+3.5
+
+BMI
+
+＜25 kg/m2
+
+Reference
+
+≥25 kg/m2
+
+8.209
+
+＜3
+
+Reference
+
+≥3
+
+1.103
+
+No
+
+Reference
+
+ASA
+
+Smoking history
+
+Drinking history
+
+Surgical history
+
+Adjuvant Chemotherapy
+
+Adjuvant Radiotherapy
+
+ALB
+
+NRS2002 score
+
+CEA level
+
+CA199 level
+
+Anemia
+
+Ileus
+
+CHD
+
+COPD
+
+Diabetes
+
+Hyperlipidemia
+
+Hypertension
+
+Ulcerative colitis
+
+Crohn’s Disease
+
+Yes
+
+0.878
+
+No
+
+Reference
+
+Yes
+
+1.286
+
+No
+
+Reference
+
+Yes
+
+0.902
+
+No
+
+Reference
+
+Yes
+
+6.606
+
+No
+
+Reference
+
+Yes
+
+8.196
+
+≥30 g/L
+
+Reference
+
+＜30 g/L
+
+4.226
+
+＜3
+
+Reference
+
+≥3
+
+1.073
+
+＜5 ng/mL
+
+Reference
+
+≥5 ng/mL
+
+0.636
+
+＜37 U/mL
+
+Reference
+
+≥37 U/mL
+
+0.736
+
+No
+
+Reference
+
+Yes
+
+1.466
+
+No
+
+Reference
+
+Yes
+
+3.606
+
+No
+
+Reference
+
+Yes
+
+1.333
+
+No
+
+Reference
+
+Yes
+
+0.954
+
+No
+
+Reference
+
+Yes
+
+3.199
+
+No
+
+Reference
+
+Yes
+
+0.668
+
+No
+
+Reference
+
+Yes
+
+11.861
+
+No
+
+Reference
+
+Yes
+
+0.983
+
+No
+
+Reference
+
+Multivariate analysis
+
+95%CI
+
+P-value
+
+[2.428,5.756]
+
+＜0.001
+
+OR
+
+95%CI
+
+P-value
+
+[0.765,5.589]
+
+0.163
+
+[0.419,2.89]
+
+0.84
+
+[2.42,16.171]
+
+＜0.001
+
+[1.715,9.379]
+
+0.001
+
+[1.237,9.922]
+
+0.021
+
+[2.389,14.473]
+
+＜0.001
+
+[0.98,5.258]
+
+0.055
+
+[0.536,3.566]
+
+0.497
+
+[3.266,20.441]
+
+＜0.001
+
+Reference
+2.018
+Reference
+[2.267,5.405]
+
+＜0.001
+
+1.104
+Reference
+
+[5.252,12.829]
+
+＜0.001
+
+[0.726,1.676]
+
+0.646
+
+[0.578,1.332]
+
+0.54
+
+[0.841,1.965]
+
+0.245
+
+[0.551,1.478]
+
+0.683
+
+6.064
+
+Reference
+[4.261,10.242]
+
+＜0.001
+
+[5.074,13.240]
+
+＜0.001
+
+3.95
+Reference
+3.393
+Reference
+
+[2.737,6.527]
+
+＜0.001
+
+[0.691,1.666]
+
+0.753
+
+[0.381,1.064]
+
+0.085
+
+[0.443,1.221]
+
+0.235
+
+[0.888,2.422]
+
+0.135
+
+[2.353,5.526]
+
+＜0.001
+
+[0.821,2.167]
+
+0.245
+
+[0.561,1.620]
+
+0.86
+
+[2.089,4.900]
+
+＜0.001
+
+[0.409,1.090]
+
+0.107
+
+5.632
+
+Reference
+2.261
+
+Reference
+1.386
+
+Reference
+[7.475,18.822]
+
+＜0.001
+
+[0.590,1.639]
+
+0.948
+
+7.881
+
+(Continued)
+
+Frontiers in Surgery
+
+11
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+TABLE 2 Continued
+
+Variables
+
+Cerebrovascular disease
+
+Surgery type
+
+Emergency surgery
+
+Univariate analysis
+OR
+
+95%CI
+
+P-value
+
+Yes
+
+0.787
+
+[0.448,1.382]
+
+0.404
+
+No
+
+Reference
+
+Yes
+
+0.641
+
+[0.379,1.082]
+
+0.096
+
+Laparoscopic surgery
+
+Reference
+
+Open surgery
+
+6.761
+
+[4.325,10.569]
+
+＜0.001
+
+No
+
+Reference
+
+Yes
+
+4.174
+
+＜270min
+
+Reference
+
+≥270min
+
+10.136
+
+＜100mL
+
+Reference
+
+≥100mL
+
+5.186
+
+Blood transfusion
+
+No
+
+Reference
+
+Yes
+
+2.782
+
+SpO2
+
+≥90%
+
+Reference
+
+＜90%
+
+4.115
+
+ETE
+
+Reference
+
+ETS
+STE
+
+Surgery time
+
+Bleeding volume
+
+Anastomosis configuration
+
+Pelvic drainage
+
+T-stage
+
+N-stage
+
+PNI
+
+Tumor number
+
+[6.285,16.347]
+
+＜0.001
+
+[3.360,8.004]
+
+＜0.001
+
+[1.824,4.243]
+
+＜0.001
+
+STS
+
+1.204
+
+[0.701,2.068]
+
+0.502
+
+[1.743,4.343]
+
+＜0.001
+
+[0.719,1.788]
+
+0.59
+
+[0.562,1.509]
+
+0.744
+
+[0.380,1.501]
+
+0.423
+
+[0.401,1.312]
+
+0.288
+
+Reference
+
+T3∼T4
+
+1.134
+
+N0
+
+Reference
+
+N1∼N2
+
+0.921
+
+No
+
+Reference
+
+Yes
+
+0.756
+
+＜2
+
+Reference
+0.725
+
+≥5 cm
+
+4.097
+
+＜0.05 ng/mL
+
+Reference
+
+≥0.05 ng/mL
+
+0.221
+
+CRP level
+
+＜10 mg/L
+
+Reference
+
+≥10 mg/L
+
+1.924
+
+SAA level
+
+＜10 mg/L
+
+Reference
+
+≥10 mg/L
+
+0.788
+
+＜3
+
+Reference
+
+≥3
+
+3.9
+
+0.001
+
+2.023
+
+[0.882,4.731]
+
+0.097
+
+3.55
+
+[1.416,9.347]
+
+0.008
+
+3.608
+
+[1.533,8.733]
+
+0.004
+
+2.747
+
+[1.036,7.61]
+
+0.046
+
+[1.722,10.077]
+
+0.002
+
+[1.699,12.055]
+
+0.003
+
+[0.558,3.622]
+
+0.467
+
+[2.034,13.206]
+
+0.001
+
+[0.612,4.009]
+
+0.341
+
+[2.722,17.482]
+
+＜0.001
+
+Reference
+
+0.072
+
+T1∼T2
+
+[1.84,10.134]
+
+Reference
+
+0.304
+
+2.752
+
+4.236
+
+Reference
+
+[0.300,1.053]
+
+Reference
+
+P-value
+
+Reference
+
+[0.393,1.338]
+
+Reference
+
+NLR
+
+＜0.001
+
+0.562
+
+≥2
+
+PCT level
+
+[2.703,6.445]
+
+0.725
+
+No
+
+95%CI
+
+Reference
+
+＜0.001
+
+Yes
+
+OR
+
+Reference
+
+[2.680,6.318]
+
+＜5 cm
+
+Tumor size
+
+Multivariate analysis
+
+4.067
+
+Reference
+4.426
+
+Reference
+[2.654,6.325]
+
+＜0.001
+
+[0.143,0.342]
+
+＜0.001
+
+1.412
+Reference
+4.988
+Reference
+
+[1.224,3.022]
+
+0.005
+
+[0.465,1.334]
+
+0.374
+
+[2.482,6.126]
+
+＜0.001
+
+1.573
+
+Reference
+6.615
+
+OR, odds ratio; CI, confidence interval; BMI, body mass index; ASA, The American Society of Anesthesiologists; ALB, albumin; CA125, carbohydrate antigen 125; CA19-9, carbohydrate
+antigen 19-9; PCT, procalcitonin; NLR, neutrophil-to-lymphocyte ratio; CRP, C-reactive protein; SAA, serum amyloid A; NRS2002, nutrition risk screening 2002; CHD, coronary heart
+disease; COPD, chronic obstructive pulmonary disease; PNI, Peripheral Nerve Invasion; SPO2, percutaneous arterial oxygen saturation; ETE, end to end; ETS, end to side; STE, side to
+end; STS, side to side.
+
+Frontiers in Surgery
+
+12
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+FIGURE 2
+
+Feature importance ranking and intersection analysis using multiple machine learning algorithms. Feature importance was evaluated using five
+machine learning algorithms: XGBoost, RF, MLP, SVM, and KNN (Panels A–E).
+
+set at a ratio of 7:3. During the model development phase, five
+machine learning algorithms were independently trained,
+including XGBoost, RF, SVM, MLP, and KNN. ROC curve
+analysis was performed, and the AUC with 95% confidence
+intervals (95% CI) was calculated to comprehensively compare
+model discrimination.
+In the training cohort, all models demonstrated strong
+discriminative performance. Among them, SVM and XGBoost
+achieved the highest AUC values, reaching 0.973 (95% CI: 0.959–
+0.987) and 0.962 (95% CI: 0.944–0.979), respectively. This was
+followed by RF with an AUC of 0.935 (95% CI: 0.909–0.961), and
+KNN with an AUC of 0.947 (95% CI: 0.914–0.980). In contrast,
+MLP showed relatively inferior performance, with an AUC of
+0.887 (95% CI: 0.849–0.925).
+In the validation cohort, a mild decline in performance was
+observed; however, overall predictive ability remained strong.
+SVM demonstrated the best generalisability, achieving an AUC
+of 0.946 (95% CI: 0.912–0.979), followed by XGBoost
+(AUC = 0.927, 95% CI: 0.882–0.972) and RF (AUC = 0.916, 95%
+CI: 0.867–0.965). The AUC of MLP in the validation set was
+0.893 (95% CI: 0.838–0.948). Although KNN showed nearperfect performance in the training set, its validation
+performance declined substantially, with an AUC of 0.751 (95%
+CI: 0.658–0.844) (Figures 3A,B, Table 3).
+To further evaluate predictive reliability and clinical
+applicability, calibration curves and DCA were performed on the
+validation cohort. In terms of calibration (Figure 3C), both the
+XGBoost model (Brier score = 0.062, 95% CI: 0.055–0.069) and
+the SVM model (Brier score = 0.055, 95% CI: 0.048–0.061)
+closely aligned with the ideal diagonal line, indicating excellent
+
+Frontiers in Surgery
+
+agreement between predicted probabilities and observed
+outcomes. The RF model also demonstrated good calibration
+(Brier score = 0.068). In contrast, the MLP model showed poor
+calibration, with a markedly elevated Brier score of 0.189 (95%
+CI: 0.127–0.250), reflecting substantial over- or underestimation
+of risk. The KNN model yielded a Brier score of 0.103 (95% CI:
+0.094–0.113), with a calibration curve deviating notably from the
+ideal line, suggesting systematic bias in probability estimation.
+In the decision curve analysis (Figure 3D), the net benefit of
+each model was evaluated across a range of threshold
+probabilities in the validation cohort. Within the clinically
+relevant threshold range, the XGBoost, RF, and SVM models
+consistently yielded greater net benefit than the “treat-all” and
+“treat-none” strategies, indicating potential clinical utility. By
+contrast, the decision curves of MLP and KNN intersected with
+or fell below the default strategies, suggesting limited clinical
+benefit in practical decision-making.
+To further assess model robustness and generalisability, a
+10-fold cross-validation strategy was implemented. In addition,
+264 patients (30.00%) were randomly selected as an independent
+test set, with the remaining samples used for cross-validation.
+During cross-validation, the SVM model demonstrated high
+training stability, with a mean training AUC of 0.9310 ± 0.0466
+and a mean validation AUC of 0.9389, along with an accuracy
+of 0.8788, indicating consistently strong discriminative
+performance across data subsets (Figures 4A–C). For XGBoost,
+the validation AUC was 0.9289 ± 0.0342 and the test AUC was
+0.9356 with an accuracy of 0.8629. RF achieved a validation
+AUC of 0.9201 ± 0.0547 and a test AUC of 0.8987 with an
+accuracy of 0.8739. MLP yielded a validation AUC of
+
+13
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+FIGURE 3
+
+Model performance evaluation in training and validation cohorts. (A–B) ROC curves of five machine learning models in training and validation
+datasets. (C) Calibration curves showing agreement between predicted probabilities and observed outcomes. (D) Decision curve analysis (DCA)
+demonstrating clinical net benefit across threshold probabilities.
+
+0.8231 ± 0.0203 and a test AUC of 0.8283 with an accuracy of
+0.7932. KNN showed a validation AUC of 0.8149 ± 0.0914 and a
+test AUC of 0.8344 with an accuracy of 0.8015.
+Collectively, although both XGBoost and RF demonstrated
+favourable predictive performance, the SVM model exhibited
+superior discriminative ability (highest test AUC), excellent
+calibration (lowest Brier score), and greater net clinical benefit,
+and was therefore identified as the optimal predictive model in
+this study.
+
+As shown in the learning curve analysis (Figure 5A), with
+increasing training sample size, a stable and moderate gap
+between the training curve (red dashed line) and the validation
+curve (blue dashed line) was consistently maintained, without
+evidence of convergence or intersection. This pattern indicates
+robust stability of the model in terms of ROC–AUC
+performance across both training and validation sets.
+KS statistic analysis (Figure 5B) was performed to describe the
+separation between the predicted probability distributions of
+patients with and without anastomotic leakage in the
+independent test cohort; the maximum KS value was 0.756,
+corresponding to a probability of 0.084. This threshold was used
+descriptively, solely to illustrate classification performance at one
+operating point, and did not constitute a prespecified or
+independently validated decision rule. It was not used for model
+selection, variable screening, or hyperparameter tuning, and did
+not influence model development.
+
+Assessment of discrimination and
+generalisability of the SVM model
+To more comprehensively characterise the discriminative
+performance and generalisability of the optimal SVM model, KS
+statistics and learning curves were further constructed.
+
+Frontiers in Surgery
+
+14
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+TABLE 3 Performance comparison of five machine learning models in training and validation datasets.
+
+Models
+KNN
+
+Datasets
+
+AUC (95%
+CI)
+
+Accuracy (95%
+CI)
+
+Sensitivity (95%
+CI)
+
+Specificity (95%
+CI)
+
+F1-score (95%
+CI)
+
+Kappa (95%
+CI)
+
+Training
+
+0.947 (0.914–
+
+0.962 (0.955–0.969)
+
+0.918 (0.899–0.936)
+
+0.976 (0.970–0.982)
+
+0.895 (0.880–0.910)
+
+0.862 (0.846–
+
+0.980)
+Validation
+
+0.751 (0.658–
+
+0.878)
+0.882 (0.871–0.893)
+
+0.602 (0.563–0.641)
+
+0.928 (0.918–0.937)
+
+0.586 (0.552–0.620)
+
+0.844)
+XGBoost
+
+Training
+
+0.962 (0.944–
+
+0.546)
+0.912 (0.902–0.922)
+
+0.923 (0.909–0.936)
+
+0.903 (0.889–0.916)
+
+0.701 (0.680–0.722)
+
+0.979)
+Validation
+
+0.927 (0.882–
+
+Training
+
+0.935 (0.909–
+
+0.872 (0.861–0.883)
+
+0.792 (0.748–0.836)
+
+0.889 (0.876–0.902)
+
+0.603 (0.578–0.628)
+
+0.916 (0.867–
+
+0.874 (0.861–0.887)
+
+0.892 (0.875–0.908)
+
+0.866 (0.846–0.886)
+
+0.621 (0.595–0.647)
+
+0.548 (0.515–
+
+0.846 (0.832–0.860)
+
+0.818 (0.773–0.863)
+
+0.841 (0.816–0.866)
+
+0.553 (0.520–0.586)
+
+0.489 (0.454–
+
+0.581)
+
+0.965)
+SVM
+
+Training
+
+0.973 (0.959–
+
+0.524)
+0.938 (0.930–0.946)
+
+0.915 (0.900–0.930)
+
+0.942 (0.934–0.950)
+
+0.765 (0.751–0.779)
+
+0.987)
+Validation
+
+0.946 (0.912–
+
+Training
+
+0.887 (0.849–
+
+0.902 (0.889–0.915)
+
+0.798 (0.756–0.840)
+
+0.909 (0.893–0.925)
+
+0.632 (0.605–0.659)
+
+0.893 (0.838–
+
+0.574 (0.542–
+0.606)
+
+0.802 (0.765–0.839)
+
+0.876 (0.852–0.900)
+
+0.784 (0.739–0.829)
+
+0.512 (0.462–0.562)
+
+0.925)
+Validation
+
+0.731 (0.712–
+0.750)
+
+0.979)
+MLP
+
+0.540 (0.515–
+0.565)
+
+0.961)
+Validation
+
+0.658 (0.632–
+0.684)
+
+0.972)
+RF
+
+0.512 (0.478–
+
+0.421 (0.356–
+0.486)
+
+0.781 (0.739–0.823)
+
+0.882 (0.842–0.922)
+
+0.948)
+
+0.767 (0.717–0.817)
+
+0.485 (0.430–0.540)
+
+0.392 (0.327–
+0.457)
+
+CI, confidence interval; KNN, k-nearest neighbor; XGBoost, extreme gradient boosting; RF, random forest; SVM, support vector machine; MLP, multilayer perceptron; AUC, area under
+the curve.
+
+FIGURE 4
+
+Ten-fold cross-validation results and SVM model stability evaluation. (A) ROC-AUC distribution in the training set; (B) ROC-AUC distribution in the
+validation set; (C) ROC-AUC distribution in the test set.
+
+Based on this descriptive cut-off, confusion matrices were
+generated for the training and independent test cohorts
+(Figures 5C,D). In the training cohort, the SVM model correctly
+classified 577 of 616 patients (accuracy 93.67%), with a
+specificity of 93.77% (512/546) for negative cases and a
+sensitivity of 92.86% (65/70) for positive cases.
+
+Frontiers in Surgery
+
+In the independent test cohort, 233 of 264 patients were
+correctly classified (accuracy 88.26%), with a specificity of
+88.46% (207/234) and a sensitivity of 86.67% (26/30). Because
+AL prevalence was low in this cohort (11.36%) and in the
+external cohort (7.95%), NPV was correspondingly high
+(98.10%); this should not be interpreted as evidence that false-
+
+15
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+FIGURE 5
+
+Svm model performance evaluation using KS statistic, learning curve, and confusion matrix. (A) Learning curve showing model convergence behavior
+and stability across increasing training sample sizes. (B) KS statistic curve indicating optimal classification threshold. (C–D) Confusion matrices for
+training and test datasets, demonstrating high classification accuracy and strong discriminative ability of the SVM model.
+
+negative classifications are clinically acceptable, since NPV is
+strongly influenced by event prevalence. A high NPV indicates
+only that the marginal yield of further investigation in low-risk
+patients is limited, whereas the clinical acceptability of a falsenegative result depends on the consequences of a missed leak,
+the intensity of follow-up, and the availability of rescue
+pathways, and requires prospective evaluation.
+
+AUC of 0.935 (95% CI: 0.912–0.958). This result closely
+mirrored that observed in the internal test cohort
+(AUC = 0.939), indicating highly stable discriminative ability
+across distinct patient populations.
+Regarding calibration (Figure 6B), the calibration plot
+revealed strong concordance between predicted probabilities
+and observed event rates. Following bootstrap resampling
+(1,000 iterations) for bias correction, the model yielded a mean
+absolute error of only 0.034. The bias-corrected curve
+closely approximated the ideal diagonal line, indicating that the
+model provides well-calibrated risk estimates in external
+populations without evidence of systematic overestimation
+or underestimation.
+In terms of clinical utility (Figure 6C), decision curve analysis
+demonstrated that across a broad range of clinically relevant
+threshold probabilities (approximately 0%–75%), the net benefit
+of the SVM model consistently exceeded that of both “treat-all”
+and “treat-none” strategies, supporting its potential value for
+clinical decision-making in real-world settings.
+
+External validation of the SVM model
+To evaluate the generalisability and clinical transportability of
+the final SVM model across heterogeneous populations, it was
+independently applied to an external validation cohort
+(N = 793). ROC analysis, calibration assessment, and decision
+curve analysis (DCA) were performed.
+In terms of discrimination, the ROC curve in the external
+validation cohort (Figure 6A) demonstrated that the SVM
+model retained excellent predictive performance, achieving an
+
+Frontiers in Surgery
+
+16
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+FIGURE 6
+
+External validation of the SVM model. (A) ROC curve demonstrating excellent discrimination in the external validation cohort. (B) Calibration plot
+showing high agreement between predicted and observed probabilities after bootstrap correction. (C) Decision curve analysis indicating
+consistent clinical net benefit across a wide range of threshold probabilities.
+
+FIGURE 7
+
+Shap summary plot for global interpretation of the SVM model.
+
+Global and individual interpretability of the
+model based on SHAP analysis
+
+surgical approach, blood transfusion, ALB, and PCT were
+predominantly distributed toward the right side of the x-axis,
+indicating that abnormal elevations or specific clinical states of
+these variables were associated with a substantially increased
+predicted risk of postoperative complications.
+To further evaluate the model’s applicability in precision
+medicine, four representative patients were randomly selected
+from the validation cohort, and SHAP waterfall plots were
+constructed to decompose individual predictions and quantify
+feature-specific risk attribution. The baseline value represents
+the mean predicted risk across the cohort.
+
+In terms of global feature importance (Figure 7), the SHAP
+summary plot demonstrated a ranking pattern highly consistent
+with the preceding feature selection results. BMI, NLR, and
+operative time (surgery time) emerged as the top three most
+influential predictors contributing to model output. Moreover,
+the colour distribution within the SHAP summary plot further
+elucidated clinically meaningful associations: high feature values
+(red) for BMI, operative time, intraoperative blood loss, SpO2,
+
+Frontiers in Surgery
+
+17
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+FIGURE 8
+
+Individual patient-level explanation using SHAP waterfall plots. SHAP waterfall plots demonstrate individualized prediction explanations. (A–B) Highrisk patients with multiple adverse clinical features contributing to increased predicted risk. (C) Low-risk patient with balanced protective and risk
+factors. (D) Very low-risk patient with minimal contributing features.
+
+High-risk patient 1 (Figure 8A): This patient exhibited a
+cumulative burden of multiple adverse risk factors, yielding a
+predicted probability of 0.28. The baseline risk was
+approximately 0.01; however, the final model output (f(x))
+increased markedly to 0.28. Attribution analysis indicated that
+elevated NLR, increased intraoperative blood loss, and
+intraoperative hypoxaemia were the primary positive drivers of
+risk escalation. In particular, open surgery and elevated
+postoperative PCT further contributed to stratification into a
+very high-risk category.
+High-risk patient 2 (Figure 8B): This case demonstrated multisystem clinical deterioration, with a predicted risk of 0.34.
+Hypoalbuminaemia, increased intraoperative blood loss, and
+elevated postoperative NLR all exerted strong positive
+contributions, representing the principal determinants of risk
+elevation. Notably, although open surgery exerted a modest
+protective (negative) effect, it was insufficient to counterbalance
+the substantial risk conferred by the other deteriorating
+clinical variables.
+
+Frontiers in Surgery
+
+Low-risk patient 1 (Figure 8C): This patient exhibited
+relatively stable serological parameters, with a very low predicted
+risk of 0.03. In contrast to high-risk cases, the SHAP waterfall
+plot clearly illustrated a protective risk profile. Although the
+baseline value was low, hypoalbuminaemia and intraoperative
+transfusion contributed positively to risk elevation, whereas an
+increase in PCT demonstrated a marked negative contribution,
+effectively offsetting adverse influences and resulting in a
+substantial reduction in the final predicted probability to 0.03.
+This reflects the model’s ability to capture complex interactions
+among competing variables.
+Extremely low-risk patient 2 (Figure 8D): This patient
+demonstrated an exceptionally favourable clinical profile, with a
+near-negligible predicted risk of 0.01. Across all evaluated variables,
+only a minimal contribution from elevated postoperative NLR
+exerted a slight positive influence on the prediction, while all other
+features showed negligible effects. This pattern indicates a highly
+stable clinical state and confirms the model’s capacity to accurately
+identify patients at extremely low risk.
+
+18
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+Discussion
+
+contains numerous trainable weights, making it prone to
+assigning overconfident probabilities in some regions of the
+feature space while remaining uncertain in others when training
+data are relatively limited. Such probability distortion may have
+little influence on rank-based discrimination metrics such as the
+AUC but becomes evident during formal calibration assessment.
+Taken together, these findings underscore the importance of
+evaluating clinical prediction models from multiple
+complementary
+perspectives,
+including
+discrimination,
+calibration, and clinical utility, rather than relying solely on the
+AUC. The consistently favourable performance of the SVM
+model across all evaluation domains further supports its
+suitability for postoperative AL risk prediction and its potential
+for clinical implementation.
+An additional finding deserving attention was the substantial
+distributional differences in perioperative biomarkers between
+the internal and external cohorts (all P < 0.001). Rather than
+representing a methodological limitation, these differences were
+an anticipated consequence of the multicentre design and
+constituted a stringent test of transportability. The internal
+cohort comprised patients from three hospitals in the Yangtze
+River Delta, whereas the external cohort comprised patients
+treated at three hospitals in southern Shandong Province.
+Regional
+differences
+in
+socioeconomic
+characteristics,
+healthcare-seeking behaviours, perioperative management
+pathways, and laboratory testing practices, together with the
+higher prevalence of hypertension and diabetes mellitus in the
+external cohort (both P < 0.001), are likely to have contributed
+to systematic differences in inflammatory and nutritional
+biomarkers between cohorts. We agree that distributional
+heterogeneity alone does not establish transportability: if the two
+cohorts had been nearly identical at baseline, successful external
+validation would indicate only that the model performs well in
+similar populations. In the present study, however, the two
+cohorts differed in geographic region, comorbidity burden,
+laboratory profiles, and baseline AL incidence (11.36% vs.
+7.95%, P = 0.019), and the model nevertheless retained
+discrimination (external AUC 0.935) and calibration (calibration
+slope close to 1) in the independent external cohort (28, 29).
+These findings indicate that the model did not rely on regionspecific distributions or baseline risk levels, but captured
+associations with AL that remained stable across geographically
+distinct populations. Interestingly, although the external cohort
+exhibited a higher comorbidity burden and a greater proportion
+of patients with elevated inflammatory biomarkers, its AL
+incidence was significantly lower. This apparent paradox
+underscores the multifactorial nature of AL: if isolated elevations
+in PCT or NLR were sufficient to determine leakage, a higher
+incidence would have been expected in the external cohort.
+Instead, the findings suggest that AL arises from interactions
+among nutritional status (albumin), systemic inflammatory
+response (PCT and NLR), operative characteristics (surgical
+approach, operative duration, and intraoperative blood loss), and
+baseline factors such as BMI and comorbidity burden, with no
+single predictor dominating risk. This observation further
+supports the use of machine learning approaches capable of
+modelling higher-order nonlinear interactions among multiple
+variables, rather than relying on individual biomarkers or
+conventional linear models for risk stratification.
+
+In this multicentre study, we developed and validated a
+machine learning–based predictive model for postoperative AL
+following total mesorectal excision. To ensure a comprehensive
+and rigorous assessment of model performance, five widely
+adopted algorithms—XGBoost, RF, SVM, MLP, and KNN—
+were simultaneously constructed (24, 25). The use of multiple
+algorithms was motivated by the intrinsic heterogeneity and
+nonlinear structure of perioperative clinical data, as different
+learning paradigms capture complementary representations of
+complex feature interactions (26, 27). By benchmarking diverse
+models within a unified dataset, we sought to mitigate
+algorithm-specific bias and enhance the robustness of
+model selection.
+Among the evaluated algorithms, the SVM consistently
+demonstrated
+the
+best
+overall
+performance
+across
+discrimination, calibration, and clinical utility in both the
+internal and external validation cohorts. It achieved the highest
+or near-highest AUC values, exhibited excellent calibration, and
+maintained favourable net benefit across a wide range of
+threshold probabilities in decision curve analysis. These findings
+suggest that SVM is particularly well suited to this prediction
+task. By employing a radial basis function kernel, SVM can
+implicitly map clinical variables into a higher-dimensional
+feature space while maximising the classification margin, thereby
+effectively capturing complex nonlinear relationships and
+generating robust decision boundaries even in datasets with
+moderate sample sizes and mild class imbalance. In contrast, the
+KNN model demonstrated a marked decline in performance
+from the training to the validation cohort, indicating substantial
+overfitting. This behaviour is likely attributable to several
+intrinsic characteristics of the algorithm. As an instance-based,
+non-parametric learning method, KNN relies directly on
+neighbouring training samples for prediction and therefore
+tends to memorise local data patterns rather than learn
+generalisable decision rules. This limitation becomes more
+pronounced when the feature space is relatively sparse or
+contains noisy observations. Moreover, the available training
+sample (880 patients) and the relatively low incidence of AL
+(11.36%) may not have been sufficient to densely populate the
+high-dimensional feature space, resulting in unstable
+neighbourhood structures and reduced robustness during
+external prediction. In addition, KNN lacks intrinsic feature
+weighting and regularisation mechanisms, rendering it
+particularly susceptible to irrelevant variables and measurement
+noise. Although the MLP model maintained relatively stable
+discrimination between the training and validation cohorts, its
+calibration performance was substantially inferior, as reflected
+by a comparatively high Brier score. This discrepancy between
+discrimination and calibration may be explained by several
+factors. First, the nonlinear activation functions used in MLP
+generate raw prediction scores that do not necessarily
+correspond to well-calibrated probabilities. Although probability
+calibration procedures were applied, the moderate sample size
+may have limited reliable estimation of calibration parameters,
+particularly for patients at the extremes of predicted risk.
+Second, as a highly parameterised neural network, MLP
+
+Frontiers in Surgery
+
+19
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+Growing evidence has underscored the utility of machine
+learning in surgical risk prediction, including postoperative
+complications, mortality, and oncological outcomes (30, 31).
+Compared with conventional regression-based approaches,
+machine learning methods more effectively capture nonlinear
+relationships and higher-order interactions, thereby improving
+predictive fidelity and clinical applicability. Consistent with prior
+reports demonstrating the superiority of machine learning in
+colorectal surgery, our findings further support the translational
+value of such approaches, particularly for early identification of
+high-risk patients (32, 33).
+To enhance model interpretability and facilitate clinical
+translation, SHAP were applied to quantify the contribution of
+individual predictors to model output. This game theory–based
+framework provides both global and patient-level attribution of
+feature effects, thereby transforming the model from a “black box”
+into a transparent clinical decision-support tool. SHAP analysis
+consistently identified perioperative biomarkers as the dominant
+contributors to model predictions, with hypoalbuminaemia,
+elevated postoperative PCT, and increased NLR ranking among
+the most influential predictors. Rather than representing isolated
+biomarkers, these variables collectively depict a continuous
+pathophysiological cascade underlying anastomotic leakage.
+Specifically, hypoalbuminaemia reflects inadequate nutritional
+reserve before surgery and serves as an indicator of impaired
+protein synthesis, reduced tissue regenerative capacity, and
+compromised immune competence. Insufficient nutritional
+reserve weakens collagen synthesis, angiogenesis, and
+anastomotic tissue repair while increasing tissue oedema
+through reduced plasma oncotic pressure, thereby creating a
+vulnerable biological substrate for impaired healing (34–36).
+Following surgery, this vulnerable state may be amplified by an
+exaggerated inflammatory response. Elevated PCT reflects
+bacterial translocation and systemic inflammatory activation,
+whereas an increased NLR indicates a shift toward neutrophildominant innate immunity accompanied by suppression of
+adaptive lymphocyte-mediated immune responses. Persistent
+inflammatory activation and immune imbalance further impair
+microcirculatory perfusion, disrupt extracellular matrix
+remodelling, and delay anastomotic healing (37–39).
+Collectively, these findings suggest that AL develops through a
+progressive biological process extending from preoperative
+nutritional
+depletion
+to
+postoperative
+inflammatory
+amplification and ultimately immune dysregulation, rather than
+being triggered by any single abnormal biomarker.
+This integrated biological axis also provides a mechanistic
+explanation for why machine learning outperformed
+conventional risk assessment. Unlike traditional models that
+evaluate individual variables independently, machine learning
+algorithms are capable of capturing complex nonlinear
+interactions among nutritional status, inflammatory response,
+operative characteristics, and patient-related factors (28, 40).
+Consequently, integrating perioperative biomarkers into an
+interpretable machine learning framework enables more
+comprehensive characterisation of the biological processes
+preceding AL, facilitating earlier risk identification and more
+precise perioperative management.
+Beyond biomarker-driven effects, SHAP analysis further
+identified classical clinical determinants, including elevated BMI,
+
+Frontiers in Surgery
+
+prolonged operative duration, increased intraoperative blood
+loss, intraoperative hypoxaemia, open surgical approach, and
+perioperative transfusion, underscoring the multifactorial nature
+of AL.
+Surgical approach emerged as a key determinant in this
+cohort. Patients undergoing open total mesorectal excision
+demonstrated a significantly higher risk of AL compared with
+those treated using minimally invasive techniques. Although
+open surgery may facilitate oncological clearance in selected
+cases, it is inherently associated with greater tissue trauma,
+increased blood loss, and amplified physiological stress. In
+contrast, laparoscopic TME offers magnified visualisation,
+reduced tissue disruption, and more precise dissection, which
+may improve perfusion and reduce anastomotic tension.
+Nonetheless, the literature remains heterogeneous regarding
+its protective effect, and further high-quality evidence is
+required (41–44). In our multicentre cohort, minimally
+invasive surgery was associated with a lower risk of AL,
+supporting its potential benefit in reducing postoperative
+complications.
+BMI was also identified as an independent risk factor. Elevated
+BMI is often accompanied by increased intra-abdominal fat and
+reduced operative exposure, thereby increasing technical
+difficulty. Moreover, obesity is associated with microvascular
+dysfunction and compromised mesenteric perfusion, which may
+impair anastomotic blood supply. Consistent with previous
+findings, higher BMI has been linked to increased AL risk in
+rectal cancer surgery (45).
+Intraoperative transfusion and reduced oxygen saturation
+(SpO2 < 90%) were also significant predictors, likely reflecting
+impaired baseline physiological reserve and suboptimal tissue
+oxygenation—both critical determinants of anastomotic healing (46,
+47). Tissue hypoxia impairs collagen synthesis and angiogenesis,
+while perioperative transfusion may induce immunomodulation
+and increase susceptibility to infectious complications (48–50).
+At the POD3 decision node, a high-risk prediction is not
+intended to trigger surgery or faecal diversion directly, but to
+prompt structured clinical reassessment and further diagnostic
+evaluation. Specifically, it supports targeted history-taking and
+physical examination by the colorectal surgical team; early
+contrast-enhanced CT, with water-soluble contrast study or
+endoscopic assessment when clinically indicated; intensified
+monitoring, including more frequent assessment of vital signs
+and abdominal signs and shorter intervals between
+inflammatory marker measurements; early multidisciplinary
+review involving colorectal surgical, critical care, and radiology
+teams, with contingency planning for reoperation or imageguided drainage; and optimisation of perioperative supportive
+care, including correction of hypoalbuminaemia, optimisation of
+fluid and oxygen delivery, adjustment of analgesia, and early
+mobilisation. Conversely, a low-risk prediction supports
+continuation of routine postoperative care and avoidance of
+unnecessary CT imaging, and is not intended to justify early
+discharge or downgrading of care. The model output serves as a
+quantitative adjunct to, and never a substitute for, clinical
+judgement, and the final decision always rests with the treating
+team. The threshold range over which decision curve analysis
+should be interpreted was defined on clinical grounds. With an
+AL incidence of approximately 8%–11%, severe consequences of
+
+20
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+a missed leak (pelvic sepsis, reoperation, and potential mortality),
+and comparatively modest consequences of a false-positive result
+(an additional contrast-enhanced CT or prolonged observation),
+the clinically plausible decision threshold lies in the lower range
+—that is, a willingness to accept several unnecessary imaging
+examinations to avoid one missed leak. Interpretation of the
+decision curve was therefore restricted to the clinically
+actionable range of approximately 5%–30%, within which the
+SVM model yielded higher net benefit than both the treat-all
+and treat-none strategies. Thresholds above this range, and
+particularly above 50%, would require near-certainty before any
+action is taken, a scenario incompatible with the clinical reality
+of AL; although net benefit remained mathematically positive at
+such thresholds, these results were not interpreted as evidence
+of clinical utility.
+Despite the strengths of the multicentre design, external
+validation, and comprehensive machine learning framework,
+several limitations should be acknowledged. Because the
+prediction time point is POD3, the model cannot inform
+preoperative decisions such as diverting stoma creation or
+intraoperative modification of anastomotic technique; future
+studies incorporating preoperative serial measurements may
+provide additional guidance. The number of AL events
+available for development was limited relative to the
+complexity of feature selection and hyperparameter tuning
+(approximately 7.8 events per variable in the training set);
+although resampling-based stability analyses supported the
+selected predictors, overfitting cannot be fully excluded and
+validation in larger prospective cohorts is required. The
+missing-data strategy was a prespecified operational rule
+balancing bias control against variable availability: the <5%
+threshold for complete-case analysis follows common practice
+but may introduce bias when data are missing not at random,
+and the >15% exclusion threshold, although based on the
+difficulty of quantifying imputation uncertainty, may have
+excluded variables of predictive value. Because the source
+system permitted export of dichotomized variables only,
+continuous measurements of BMI, operative time, blood loss,
+PCT, NLR, albumin, and SpO2 were unavailable; continuouspredictor modelling with restricted cubic splines and formal
+threshold-stability analyses across centres and assay platforms
+could therefore not be performed. Probability calibration was
+fitted within the training set using cross-validated Platt scaling,
+but a fully nested framework separating hyperparameter
+selection, calibration fitting, and performance evaluation was
+not implemented, so calibration estimates may be modestly
+optimistic. Confounding by indication and operative
+complexity cannot be excluded: open surgery, longer operative
+duration, greater blood loss and transfusion, and intraoperative
+hypoxaemia are interrelated and collectively indicate greater
+surgical complexity and poorer physiological status, and their
+coefficients cannot be interpreted as indicating that modifying
+any one of them would reduce AL risk. Finally, several
+clinically relevant predictors—including exact anastomotic
+height, number of stapler firings, perfusion assessment,
+surgeon and institutional volume, bowel preparation, antibiotic
+protocols, reinforcement sutures, transanal drainage, and
+postoperative feeding—were not consistently recorded or could
+not be harmonized across centres, and differential outcome
+
+Frontiers in Surgery
+
+ascertainment related to pelvic drain use cannot be excluded.
+Future prospective studies with raw continuous measurements,
+nested resampling, standardized perioperative data collection,
+and independent outcome adjudication should address these
+limitations (51–53).
+
+Conclusion
+In this multicentre retrospective study, we developed and
+externally evaluated machine learning models for estimating the
+probability of subsequently documented anastomotic leakage
+after POD3 assessment, integrating clinical, intraoperative, and
+POD3 biomarker information. Among five candidate algorithms,
+the SVM demonstrated the most favourable performance across
+discrimination, calibration, and clinical utility, with robust
+external validation. This estimate is conditional on the validity
+of the landmark design—namely, that no evidence of AL was
+present before the POD3 blood sampling and that the outcome
+was leakage first documented after the landmark. The findings
+require confirmation in prospective cohorts with a prespecified
+prediction landmark and standardized outcome ascertainment;
+external validation supports transportability but does not
+substitute for prospective validation. Further impact studies are
+needed to determine whether model-guided actions improve
+decision-making and patient outcomes without causing excessive
+testing or other unintended harm. Until such evidence is
+available, the model should be regarded as a risk-stratification
+tool based on routinely available clinical and serological
+variables rather than as a proven means of improving
+postoperative outcomes.
+
+Data availability statement
+The original contributions presented in the study are included
+in the article/Supplementary Material, further inquiries can be
+directed to the corresponding author.
+
+Ethics statement
+The studies involving humans were approved by The Ethics
+Committees of Wuxi People’s Hospital, Wuxi Second People’s
+Hospital, Yixing People’s Hospital, Tengzhou People’s
+Hospital, Tengzhou Traditional Chinese Medicine Hospital,
+and Gaomi People’s Hospital. The studies were conducted in
+accordance with the local legislation and institutional
+requirements. The ethics committee/institutional review board
+waived the requirement of written informed consent for
+participation from the participants or the participants’ legal
+guardians/next of kin because this was a retrospective study,
+and written informed consent was not required in accordance
+with local legislation and institutional requirements. Written
+informed consent was obtained from the individual(s) for the
+publication of any potentially identifiable images or data
+included in this article.
+
+21
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+Author contributions
+
+Generative AI statement
+
+YZ: Conceptualization, Formal Analysis, Investigation,
+Methodology, Project administration, Resources, Supervision,
+Visualization, Writing – original draft, Writing – review &
+editing. JX: Conceptualization, Formal Analysis, Investigation,
+Methodology, Project administration, Resources, Supervision,
+Visualization, Writing – original draft. SD: Data curation,
+Formal
+Analysis,
+Investigation,
+Methodology,
+Project
+administration, Resources, Software, Validation, Visualization,
+Writing – original draft. ZJ: Investigation, Methodology, Project
+administration, Resources, Software, Validation, Visualization,
+Writing – original draft. YZ: Formal Analysis, Funding
+acquisition, Investigation, Methodology, Project administration,
+Resources, Software, Supervision, Validation, Visualization,
+Writing – original draft, Writing – review & editing.
+
+The author(s) declared that generative AI was not used in the
+creation of this manuscript.
+Any alternative text (alt text) provided alongside figures in this
+article has been generated by Frontiers with the support of
+artificial intelligence and reasonable efforts have been made to
+ensure accuracy, including review by the authors wherever
+possible. If you identify any issues, please contact us.
+
+Publisher’s note
+
+Funding
+
+All claims expressed in this article are solely those of the
+authors and do not necessarily represent those of their affiliated
+organizations, or those of the publisher, the editors and the
+reviewers. Any product that may be evaluated in this article, or
+claim that may be made by its manufacturer, is not guaranteed
+or endorsed by the publisher.
+
+The author(s) declared that financial support was not received
+for this work and/or its publication.
+
+Supplementary material
+The Supplementary Material for this article can be found
+online at: https://www.frontiersin.org/articles/10.3389/fsurg.2026.
+1934784/full#supplementary-material
+
+Conflict of interest
+The author(s) declared that this work was conducted in the
+absence of any commercial or financial relationships that could
+be construed as a potential conflict of interest.
+
+SUPPLEMENTARY TABLE S1
+
+Raw data.
+
+References
+1. Mattiuzzi C, Sanchis-Gomar F, Lippi G. Concise update on colorectal cancer
+epidemiology. Ann Transl Med. (2019) 7(21):609–609. doi: 10.21037/atm.2019.07.91
+
+11. Akiyoshi T, Ueno M, Fukunaga Y, Nagayama S, Fujimoto Y, Konishi T, et al.
+Incidence of and risk factors for anastomotic leakage after laparoscopic anterior
+resection with intracorporeal rectal transection and double-stapling technique
+anastomosis for rectal cancer. Am J Surg. (2011) 202(3):259–64. doi: 10.1016/j.
+amjsurg.2010.11.014
+
+2. Akiyoshi T, Shinozaki E, Maeda Y, Taguchi S, Chino A, Hanaoka Y, et al. Ctdna
+longitudinal analysis during total neoadjuvant therapy and nonoperative
+management for locally advanced rectal cancer: a biomarker study from the
+nominate trial. Clin Cancer Res. (2025) 31(24):5188–97. doi: 10.1158/1078-0432.
+Ccr-25-1242
+
+12. Phitayakorn R, Delaney CP, Reynolds HL, Champagne BJ, Heriot AG, Neary P,
+et al. Standardized algorithms for management of anastomotic leaks and related
+abdominal and pelvic abscesses after colorectal surgery. World J Surg. (2008)
+32(6):1147–56. doi: 10.1007/s00268-008-9468-1
+
+3. Mondaca S, Yaeger R. Genetics of rectal cancer and novel therapies: primer for
+radiologists. Abdom Radiol (NY). (2019) 44(11):3743–50. doi: 10.1007/s00261-01902051-x
+
+13. Hyman N, Manchester TL, Osler T, Burns B, Cataldo PA. Anastomotic leaks after
+intestinal anastomosis: it’s later than you think. Ann Surg. (2007) 245(2):254–8.
+doi: 10.1097/01.sla.0000225083.27182.85
+
+4. Taoum C, Devaux A, Rouanet P, Colombo PE, Boucher D, Bonnet M. Gut
+microbiota and chemoradiotherapy response in rectal cancer: biomarker
+opportunities. Crit Rev Oncol Hematol. (2025) 216:104974. doi: 10.1016/j.
+critrevonc.2025.104974
+
+14. Ito M, Sugito M, Kobayashi A, Nishizawa Y, Tsunoda Y, Saito N. Relationship
+between multiple numbers of stapler firings during rectal division and anastomotic
+leakage after laparoscopic rectal resection. Int J Colorectal Dis. (2008) 23(7):703–7.
+doi: 10.1007/s00384-008-0470-8
+
+5. Nicolas AM, Pesic M, Engel E, Ziegler PK, Diefenhardt M, Kennel KB, et al.
+Inflammatory fibroblasts mediate resistance to neoadjuvant therapy in rectal
+cancer. Cancer Cell. (2022) 40(2):168–84.e13. doi: 10.1016/j.ccell.2022.01.004
+
+15. Crafa F, Smolarek S, Missori G, Shalaby M, Quaresima S, Noviello A, et al.
+Transanal inspection and management of low colorectal anastomosis performed
+with a new technique: the ticrant study. Surg Innov. (2017) 24(5):483–91. doi: 10.
+1177/1553350617709182
+
+6. São Julião GP, Habr-Gama A, Vailati BB, Araujo SEA, Fernandez LM, Perez RO.
+New strategies in rectal cancer. Surg Clin North Am. (2017) 97(3):587–604. doi: 10.
+1016/j.suc.2017.01.008
+
+16. Ito T, Obama K, Sato T, Matsuo K, Inoue H, Kubota K, et al. Usefulness of
+transanal tube placement for prevention of anastomotic leakage following
+laparoscopic low anterior resection. Asian J Endosc Surg. (2017) 10(1):17–22.
+doi: 10.1111/ases.12310
+
+7. Heald RJ, Ryall RD. Recurrence and survival after total mesorectal excision
+for rectal cancer. Lancet. (1986) 1(8496):1479–82. doi: 10.1016/s0140-6736(86)
+91510-2
+8. Khalfallah M, Dougaz W, Jerraya H, Nouira R, Bouasker I, Dziri C. Prognostic
+Factors in Rectal Cancer: where is the evidence? Tunis Med. (2017) 95(2):79–86.
+
+17. Koperna T. Cost-effectiveness of defunctioning stomas in low anterior resections
+for rectal cancer: a call for benchmarking. Arch Surg. (2003) 138(12):1334–8.
+discussion 9. doi: 10.1001/archsurg.138.12.1334
+
+9. Allaix ME, Giraudo G, Ferrarese A, Arezzo A, Rebecchi F, Morino M. 10-Year
+Oncologic outcomes after laparoscopic or open total mesorectal excision for rectal
+cancer. World J Surg. (2016) 40(12):3052–62. doi: 10.1007/s00268-016-3631-x
+
+18. Chow A, Tilney HS, Paraskeva P, Jeyarajah S, Zacharakis E, Purkayastha S. The
+morbidity surrounding reversal of defunctioning ileostomies: a systematic review of
+48 studies including 6,107 cases. Int J Colorectal Dis. (2009) 24(6):711–23. doi: 10.
+1007/s00384-009-0660-z
+
+10. Bedrikovetski S, Dudi-Venkata NN, Kroon HM, Moore JW, Hunter RA,
+Sammour T. Outcomes of minimally invasive versus open proctectomy for rectal
+cancer: a propensity-matched analysis of bi-national colorectal cancer audit data.
+Dis Colon Rectum. (2020) 63(6):778–87. doi: 10.1097/dcr.0000000000001654
+
+Frontiers in Surgery
+
+19. Kuntz S, Krieghoff-Henning E, Kather JN, Jutzi T, Höhn J, Kiehl L, et al.
+Gastrointestinal cancer classification and prognostication from histology using deep
+
+22
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fsurg.2026.1934784
+
+learning. Systematic review. Eur J Cancer. (2021) 155:200–15. doi: 10.1016/j.ejca.2021.
+07.012
+
+36. Portanova M. Successful enteral nutrition in the treatment of esophagojejunal
+fistula after total gastrectomy in gastric cancer patients. World J Surg Oncol. (2010)
+8:71. doi: 10.1186/1477-7819-8-71
+
+20. Stanzione A, Verde F, Romeo V, Boccadifuoco F, Mainenti PP, Maurea S.
+Radiomics and machine learning applications in rectal cancer: current update and
+future perspectives. World J Gastroenterol. (2021) 27(32):5306–21. doi: 10.3748/wjg.
+v27.i32.5306
+
+37. Li Y, Min L, Zhang X. Usefulness of procalcitonin (Pct), C-reactive protein (Crp),
+and white blood cell (Wbc) levels in the differential diagnosis of acute bacterial, viral,
+and mycoplasmal respiratory tract infections in children. BMC Pulm Med. (2021)
+21(1):386. doi: 10.1186/s12890-021-01756-4
+
+21. Feng L, Liu Z, Li C, Li Z, Lou X, Shao L, et al. Development and validation of a
+radiopathomics model to predict pathological complete response to neoadjuvant
+chemoradiotherapy in locally advanced rectal cancer: a multicentre observational
+study. Lancet Digit Health. (2022) 4(1):e8–e17. doi: 10.1016/s2589-7500(21)00215-6
+
+38. Tang JH, Gao DP, Zou PF. Comparison of serum pct and crp levels in patients
+infected by different pathogenic microorganisms: a systematic review and metaanalysis. Braz J Med Biol Res. (2018) 51(7):e6783.
+39. Xu B, Han L. Predictive value of crp, pct and esr on piperacillin-tazobactam in
+treating chronic obstructive pulmonary disease with pneumonia. Clin Lab. (2023)
+69(4). doi: 10.7754/Clin.Lab.2022.220640
+
+22. Rahbari NN, Weitz J, Hohenberger W, Heald RJ, Moran B, Ulrich A, et al.
+Definition and grading of anastomotic leakage following anterior resection of the
+rectum: a proposal by the international study group of rectal cancer. Surgery.
+(2010) 147(3):339–51. doi: 10.1016/j.surg.2009.10.012
+
+40. Ding P’, Yang J, Chen S, Guo H, Wu J, Wu H, et al. Interpretable multimodal
+fusion model enhances postoperative recurrence prediction in gastric cancer. Adv
+Sci (Weinh). (2025) 12(43):e08190. doi: 10.1002/advs.202508190
+
+23. Peel AL, Taylor EW. Proposed definitions for the audit of postoperative infection:
+a discussion paper. Surgical infection study group. Ann R Coll Surg Engl. (1991)
+73(6):385–8.
+
+41. Bracale U, Sodo M, Merola G, Di Salvo E. Reply to early colon cancer: esmo
+clinical practice guidelines for diagnosis, treatment and follow-up. ESMO Open.
+(2016) 1(6):e000110. doi: 10.1136/esmoopen-2016-000110
+
+24. Wang L, Wang X, Chen A, Jin X, Che H. Prediction of type 2 diabetes risk and its
+effect evaluation based on the xgboost model. Healthcare (Basel). (2020) 8(3):247.
+doi: 10.3390/healthcare8030247
+
+42. Bracale U, Melillo P, Lazzara F, Andreuccetti J, Stabilini C, Corcione F, et al.
+Single-access laparoscopic rectal resection versus the multiport technique: a
+retrospective study with cost analysis. Surg Innov. (2015) 22(1):46–53. doi: 10.1177/
+1553350614529668
+
+25. Hao PY, Chiang JH, Chen YD. Possibilistic classification by support vector
+networks. Neural Netw. (2022) 149:40–56. doi: 10.1016/j.neunet.2022.02.007
+26. Tseng YJ, Wang HY, Lin TW, Lu JJ, Hsieh CH, Liao CT. Development of a
+machine learning model for survival risk stratification of patients with advanced
+oral cancer. JAMA Netw Open. (2020) 3(8):e2011768. doi: 10.1001/jamanetwork
+open.2020.11768
+
+43. Arezzo A, Passera R, Scozzari G, Verra M, Morino M. Laparoscopy for rectal
+cancer reduces short-term mortality and morbidity: results of a systematic review
+and meta-analysis. Surg Endosc. (2013) 27(5):1485–502. doi: 10.1007/s00464-0122649-x
+
+27. Karadaghy OA, Shew M, New J, Bur AM. Development and assessment of a
+machine learning model to help predict survival among patients with oral
+squamous cell carcinoma. JAMA Otolaryngol Head Neck Surg. (2019)
+145(12):1115–20. doi: 10.1001/jamaoto.2019.0981
+
+44. Abraham NS, Young JM, Solomon MJ. Meta-analysis of short-term outcomes
+after laparoscopic resection for colorectal cancer. Br J Surg. (2004) 91(9):1111–24.
+doi: 10.1002/bjs.4640
+45. Yamamoto S, Fujita S, Akasu T, Inada R, Moriya Y, Yamamoto S. Risk factors for
+anastomotic leakage after laparoscopic surgery for rectal cancer using a stapling
+technique. Surg Laparosc Endosc Percutan Tech. (2012) 22(3):239–43. doi: 10.1097/
+SLE.0b013e31824fbb56
+
+28. Ding PA, Yang S, Meng LJ, Chen S, Li SP, Guo HH, et al. A multimodal deep
+learning model for preoperative prediction of post-operative complications in
+gastric cancer. Ann Oncol. (2026) 37(10):1423–36. doi: 10.1016/j.annonc.2026.07.004
+29. Yuan W, Chen Y, Zhu B, Yang S, Zhang J, Mao N, et al. Pancancer outcome
+prediction via a unified weakly supervised deep learning model. Signal Transduct
+Target Ther. (2025) 10(1):285. doi: 10.1038/s41392-025-02374-w
+
+46. Sørensen LT, Jørgensen T, Kirkeby LT, Skovdal J, Vennits B, Wille-Jørgensen P.
+Smoking and alcohol abuse are major risk factors for anastomotic leakage in colorectal
+surgery. Br J Surg. (1999) 86(7):927–31. doi: 10.1046/j.1365-2168.1999.01165.x
+
+30. Park JS, Choi G-S, Kim SH, Kim HR, Kim NK, Lee KY, et al. Multicenter analysis
+of risk factors for anastomotic leakage after laparoscopic rectal cancer excision: the
+Korean laparoscopic colorectal surgery study group. Ann Surg. (2013)
+257(4):665–71. doi: 10.1097/SLA.0b013e31827b8ed9
+
+47. Stewart RM, Fabian TC, Croce MA, Pritchard FE, Minard G, Kudsk KA. Is
+resection with primary anastomosis following des colon wounds always safe? Am
+J Surg. (1994) 168(4):316–9. doi: 10.1016/s0002-9610(05)80156-4
+
+31. Huh JW, Kim HR, Kim YJ. Anastomotic leakage after laparoscopic resection of
+rectal cancer: the impact of fibrin glue. Am J Surg. (2010) 199(4):435–41. doi: 10.
+1016/j.amjsurg.2009.01.018
+
+48. Shogan BD, Belogortseva N, Luong PM, Zaborin A, Lax S, Bethel C, et al.
+Collagen degradation and Mmp9 activation by enterococcus faecalis contribute to
+intestinal anastomotic leak. Sci Transl Med. (2015) 7(286):286ra68. doi: 10.1126/
+scitranslmed.3010658
+
+32. Kim JS, Cho SY, Min BS, Kim NK. Risk factors for anastomotic leakage after
+laparoscopic intracorporeal colorectal anastomosis with a double stapling
+technique. J Am Coll Surg. (2009) 209(6):694–701. doi: 10.1016/j.jamcollsurg.2009.
+09.021
+
+49. Kachlik D, Baca V. Macroscopic and microscopic intermesenteric
+communications. Biomed Pap Med Fac Univ Palacky Olomouc Czech Repub. (2006)
+150(1):121–4. doi: 10.5507/bp.2006.018
+50. Irvin TT, Goligher JC. Aetiology of disruption of intestinal anastomoses. Br
+J Surg. (1973) 60(6):461–4. doi: 10.1002/bjs.1800600612
+
+33. Choi DH, Hwang JK, Ko YT, Jang HJ, Shin HK, Lee YC, et al. Risk factors for
+anastomotic leakage after laparoscopic rectal resection. J Korean Soc Coloproctol.
+(2010) 26(4):265–73. doi: 10.3393/jksc.2010.26.4.265
+
+51. Ding P’, Chen S, Guo H, Yang S, Wang X, Han X, et al. A deep learning–based
+digital biopsy for predicting early recurrence in gastric cancer. Nat Commun. (2026)
+17(1):5220. doi: 10.1038/s41467-026-71347-6
+
+34. Zhu QL, Feng B, Lu AG, Wang ML, Hu WG, Li JW. Laparoscopic low anterior
+resection for rectal carcinoma: complications and management in 132 consecutive
+patients. World J Gastroenterol. (2010) 16(36):4605–10. doi: 10.3748/wjg.v16.i36.
+4605
+
+52. Ding P’, Wu J, Wu H, Li T, Niu X, Yang P, et al. Transcriptomics-based liquid
+biopsy for early detection of recurrence in locally advanced gastric cancer. Adv Sci
+(Weinh). (2024) 11(47):e2406276. doi: 10.1002/advs.202406276
+
+35. Barlow R, Price P, Reid TD, Hunt S, Clark GWB, Havard TJ, et al. Prospective
+multicentre randomised controlled trial of early enteral nutrition for patients
+undergoing major upper gastrointestinal surgical resection. Clin Nutr. (2011)
+30(5):560–6. doi: 10.1016/j.clnu.2011.02.006
+
+Frontiers in Surgery
+
+53. Ding P’, Yang J, Guo H, Chen S, Liu Y, Han X, et al. Multimodal radiopathomics
+model predicts postoperative metachronous liver metastasis in gastric cancer. Nat
+Commun. (2026) 17(1):10518. doi: 10.1038/s41467-026-76382-x
+
+23
+
+frontiersin.org
+
+

@@ -1,0 +1,908 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43017142），MEDLINE 只收录期刊论文
+# TITLE: Emergency Non-Contrast CT-Based Risk Imaging Score for Predicting the Neuropathological Grade of Brain Tumours: A Pathology-Validated Study.
+# JOURNAL: Journal of multidisciplinary healthcare (2026)
+# DOI: 10.2147/jmdh.s639261
+# AFFILIATIONS: Department of Emergency, The Affiliated Wuxi People's Hospital of Nanjing Medical University, Wuxi People's Hospital, Wuxi Medical Center, Nanjing Medical University, Wuxi, People's Republic of China.
+# MATCHED: 张云(南京医科大学附属无锡人民医院（无锡市人民医院）/急诊医学科,high)
+
+Journal of Multidisciplinary Healthcare
+Open Access Full Text Article
+
+ORIGINAL RESEARCH
+
+Journal of Multidisciplinary Healthcare downloaded from https://www.dovepress.com/
+For personal use only.
+
+Emergency Non-Contrast CT-Based Risk Imaging
+Score for Predicting the Neuropathological Grade
+of Brain Tumours: A Pathology-Validated Study
+Xinli Huo 1, *, Kang Chen 2, *, Feihu Sun 2 , Xiaoli Qian 2 , Xiaochen Yan 3 , Shengli Qiu 3 , Qijian Zhang 4 ,
+Yun Zhang 1
+1
+Department of Emergency, The Affiliated Wuxi People’s Hospital of Nanjing Medical University, Wuxi People’s Hospital, Wuxi Medical Center,
+Nanjing Medical University, Wuxi, People’s Republic of China; 2Department of Interventional Radiology, The Affiliated Wuxi People’s Hospital of
+Nanjing Medical University, Wuxi People’s Hospital, Wuxi Medical Center, Nanjing Medical University, Wuxi, People’s Republic of China; 3Department
+of Medical Imaging, The Affiliated Wuxi People’s Hospital of Nanjing Medical University, Wuxi People’s Hospital, Wuxi Medical Center, Nanjing
+Medical University, Wuxi, People’s Republic of China; 4Department of Neurosurgery, The Affiliated Wuxi People’s Hospital of Nanjing Medical
+University, Wuxi People’s Hospital, Wuxi Medical Center, Nanjing Medical University, Wuxi, People’s Republic of China
+
+*These authors contributed equally to this work
+Correspondence: Yun Zhang; Qijian Zhang, Email [email-redacted]; [email-redacted]
+
+Background: Rapid risk stratification of brain tumours is challenging in the emergency setting because definitive histopathology is
+not immediately available. We aimed to develop an emergency risk imaging score (ERIS) derived from non-contrast computed
+tomography (NCCT) for predicting neuropathological grade.
+Methods: This retrospective study included 126 patients presenting with acute neurological events who underwent emergency NCCT
+followed by surgical resection and histopathological diagnosis. Two blinded senior radiologists assessed eight pre-specified NCCT
+signs and combined them into ERIS (range 0–14). Serum glial fibrillary acidic protein (GFAP), vascular endothelial growth factor
+(VEGF), and S100B were measured to assess whether their addition to ERIS improved discrimination of high-grade pathology.
+Tumours were classified as low grade (WHO 1–2) or high grade (WHO 3–4). Predictive performance was evaluated using receiver
+operating characteristic analysis and multivariable logistic regression.
+Results: ERIS was significantly higher in high-grade than low-grade tumours [median 10 (IQR 8–11) vs 4 (IQR 2–6), P<0.001]. ERIS
+discriminated high-grade pathology with an AUC of 0.92 (95% CI 0.87–0.97). Adding GFAP, VEGF, and S100B produced only
+a small, non-significant increase in AUC to 0.94 (DeLong P=0.15). At the optimal cut-off of ERIS ≥8, sensitivity and specificity were
+both 86%, with a positive predictive value of 88% and negative predictive value of 83%. Internal bootstrap validation showed
+sustained discriminatory performance.
+Conclusion: ERIS demonstrated promising discriminatory performance for neuropathological grade in this cohort and may provide
+a rapid, non-invasive approach to emergency risk stratification. Further external validation is warranted.
+Keywords: brain tumour, neuropathology, emergency neuroimaging, non-contrast CT, WHO grade, risk stratification
+
+Introduction
+Brain tumours rank among the gravest disorders of the central nervous system, and their biological behaviour spans an
+extraordinarily wide range — from indolent low-grade lesions with a relatively favourable outlook to the highly invasive
+glioblastoma, whose median survival falls short of two years.1–3 Accurate grading governs not only the extent of surgery and
+the need for adjuvant chemoradiotherapy, but also bears directly on prognostication and on the conversations clinicians must
+hold with families. At present the World Health Organization (WHO) classification serves as the reference standard for
+grading; the fifth edition, released in 2021, folded molecular features into the scheme and rendered it considerably more
+refined — yet that refinement also pushes up the time and resources a definitive diagnosis demands.4–6
+
+https://doi.org/10.2147/JMDH.S639261
+Received: 20 July 2026
+Accepted: 15 October 2026
+Published: 7 November 2026
+
+Journal of Multidisciplinary Healthcare 2026:19 639261
+
+1
+
+© 2026 Huo et al. This work is published and licensed by Dove Medical Press Limited. The full terms of this license are available at https://www.dovepress.com/terms.php
+and incorporate the Creative Commons Attribution – Non Commercial (unported, v4.0) License (http://creativecommons.org/licenses/by-nc/4.0/). By accessing the work
+you hereby accept the Terms. Non-commercial uses of the work are permitted without any further permission from Dove Medical Press Limited, provided the work is properly attributed. For
+permission for commercial use of this work, please see paragraphs 4.2 and 5 of our Terms (https://www.dovepress.com/terms.php).
+
+Huo et al
+
+One clinical reality has long been underappreciated: a considerable proportion of brain tumours are not uncovered through
+an unhurried outpatient work-up, but instead announce themselves abruptly — sometimes in a life-threatening manner — as
+an acute neurological event in the emergency department. Tumoural apoplexy (acute intratumoral haemorrhage), new-onset
+seizures, acute intracranial hypertension and even frank herniation are among the recognised first presentations.7–9 In such
+circumstances the attending physician is not wrestling with the single question of whether a lesion is a tumour, but must
+instead gauge its danger within a window measured in hours, occasionally in minutes, and decide on that basis whether
+emergency surgery is warranted, whether bedside measures to lower intracranial pressure are required, and to which specialty
+the patient should be referred. Put differently, what the emergency setting most urgently calls for is not the final molecular
+diagnosis but an objective, reliable basis for risk stratification that can be had on the spot.
+The pathological gold standard, however, suffers a structural “time mismatch” in the emergency context: it hinges on
+surgical sampling, fixation, embedding, staining and even molecular assays, and a complete report frequently takes several
+days — badly out of step with the tempo of emergency decision-making.10 Contrast-enhanced CT and multiparametric
+magnetic resonance imaging (MRI) certainly furnish a wealth of histological and haemodynamic detail, and remain irreplace­
+able in elective diagnosis; but on the emergency front line they are hemmed in by limited scanner availability, lengthy
+acquisition, contraindications to contrast media (renal impairment, an uncertain allergy history) and patient cooperation
+(agitation, impaired consciousness, unstable vital signs), and thus seldom serve as the first-line tool for rapid stratification.11–13
+NCCT, by contrast, sits at the very start of nearly every emergency neuroimaging pathway: it is fast, ubiquitous,
+essentially free of waiting time, requires no contrast agent, and is tolerated best of all by the agitated or unstable patient,
+usually completed within minutes of arrival.14,15 More importantly, NCCT renders visible a cluster of signs tied closely
+to tumour danger — intratumoral haemorrhage, peritumoral oedema, mass effect, midline shift and herniation. These are
+not isolated imaging findings; rather, they are the imaging projection of deeper pathobiological processes such as fragile
+neovascularisation, blood–brain barrier (BBB) breakdown, necrosis and invasive growth.16–19 In this light NCCT
+possesses a natural potential to become a tool for rapid emergency risk stratification, the crux being how to systematise,
+quantify and pathologically validate these qualitative signs.
+A parallel line of evidence comes from circulating biomarkers. GFAP, an astrocytic cytoskeletal protein, may enter
+the peripheral circulation in association with glial-cell injury, tumour burden, tissue disruption, and increased blood–brain
+barrier permeability rather than tumour disintegration alone; VEGF reflects tumour angiogenesis and vascular perme­
+ability; and S100B is associated with glial injury and BBB integrity.20–25 Although cerebrospinal fluid (CSF) is
+anatomically closer to intracranial tumours and may contain higher concentrations of CNS-derived biomarkers, lumbar
+puncture is invasive and may be unsuitable in emergency patients with intracranial mass effect, raised intracranial
+pressure, recent seizures, or impaired consciousness. Serum was therefore selected in the present study because it can be
+obtained rapidly and safely during routine emergency blood sampling, making it more compatible with the intended
+emergency risk-stratification setting. Nevertheless, circulating biomarker concentrations may be lower and more variable
+than those in CSF, and their incremental predictive value beyond readily available imaging remains uncertain.
+Although numerous studies have investigated imaging-based prediction of brain-tumour grade, most have relied on contrastenhanced CT, advanced MRI, or computational radiomics rather than conventional emergency NCCT.26–28 Recent CT radiomics
+studies have demonstrated that quantitative features extracted from contrast-enhanced CT can distinguish low- from high-grade
+gliomas, supporting the broader potential of CT-based grading; however, these approaches require contrast administration, image
+segmentation, and dedicated computational processing, which limit their immediate applicability in emergency settings.28 In
+contrast, relatively little evidence is available on whether routinely visible NCCT signs can be systematically quantified and
+combined into a simple, interpretable score validated directly against histopathology. The incremental value of rapidly measur­
+able serum biomarkers when added to such an NCCT-based approach also remains uncertain.
+Against this backdrop, our aims were threefold: (1) to systematically quantify high-risk NCCT signs and construct an
+emergency risk imaging score (ERIS) obtainable at the bedside within minutes; (2) to validate its performance in
+predicting neuropathological grade against the postoperative WHO classification (2021) as gold standard; and (3) to test
+whether adding serum markers (GFAP, VEGF, S100B) further improves prediction. Our working hypothesis held that an
+imaging score led by NCCT could predict the pathological danger of brain tumours rapidly and non-invasively in the
+emergency setting, with imaging alone shouldering most of the predictive burden.
+
+2
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/JMDH.S639261
+
+Journal of Multidisciplinary Healthcare 2026:19
+
+Huo et al
+
+Material and Methods
+Study Design and Participants
+This was a two-centre retrospective study of diagnostic accuracy, conducted between January 2020 and December 2024
+through collaboration among the departments of neurosurgery, emergency medicine and radiology at two tertiary
+hospitals (Wuxi People’s Hospital and Wuxi No. 2 People’s Hospital). The protocol received institutional ethics
+committee approval (Approval no. [20,240,374]) and adhered to the principles of the Declaration of Helsinki; given
+the retrospective design, the use of pre-existing clinical and imaging records, and the absence of any additional
+intervention, the committee waived the requirement for written informed consent. All patient data were kept confidential
+and de-identified before analysis to protect patient privacy. Reporting followed the relevant items of the STARD
+(Standards for Reporting of Diagnostic Accuracy Studies) 2015 statement.29
+Inclusion criteria were: (1) first presentation to the emergency department with an acute neurological event
+(intratumoral haemorrhage, new-onset seizure, acute intracranial hypertension or acute focal neurological deficit) and
+subsequent confirmation of a brain tumour; (2) emergency head NCCT performed during that same visit; and (3)
+subsequent surgical resection yielding a definitive histopathological diagnosis with WHO grade.
+Exclusion criteria were: (1) any prior tumour-directed treatment (surgery, radiotherapy, chemotherapy or targeted
+therapy), so as to avoid post-treatment changes confounding the imaging and marker readings; (2) NCCT image quality
+below diagnostic standard (conspicuous motion or metal artefact, or incomplete coverage); (3) absence of a definitive
+histopathological result, or biopsy alone without sufficient tissue for grading; and (4) coexisting active CNS disease
+capable of substantially altering serum markers (recent cerebral infarction, head trauma, CNS infection).
+After screening, 126 patients were ultimately enrolled.
+
+Collection of Clinical Data
+Two investigators independently extracted demographic and clinical variables from the electronic medical record,
+including age, sex, type of presenting symptom (haemorrhage, seizure, intracranial hypertension, focal deficit),
+Glasgow Coma Scale (GCS) at presentation, the interval from symptom onset to completion of NCCT, tumour location,
+histopathological tumour type, and original WHO grade. Tumour location was classified as frontal, temporal, parietal,
+occipital, or deep/other according to the dominant tumour site on preoperative imaging. Histopathological type and WHO
+grade were determined from the final postoperative pathology report. Data were cross-checked, and any discrepancy was
+resolved by returning to the source record.
+
+Head NCCT Acquisition and Quantification of Signs
+Every patient underwent head NCCT on the same 16-slice helical scanner (Siemens SOMATOM Definition AS,
+Germany) using uniform standard parameters: tube voltage 120 kVp, tube current 220 mAs, slice thickness 5 mm,
+matrix 512 × 512, scanning continuously from the skull base to the vertex. Images were transferred to a PACS
+workstation and reviewed across multiple windows — a standard brain window (width 80 HU, level 35 HU) plus
+supplementary bone and blood windows.
+Scoring was performed independently by two radiologists, each with more than 10 years’ experience in neuroimaging
+and fully blinded to the histopathological and serum results. Each sign was read against the operational definitions in
+Table 1. Inter-observer agreement was gauged with the intraclass correlation coefficient (ICC; two-way random effects,
+absolute agreement) for continuous/ordinal items and with Cohen’s κ for dichotomous items. Where the two readers
+disagreed, a third senior neuroradiologist (>15 years’ experience) adjudicated blindly, and the final concordant value
+entered the analysis.
+
+Construction of ERIS and Imaging-Based Predictive Model
+Eight NCCT signs were pre-specified on the basis of prior literature and emergency neuroradiology experience: intratumoral
+haemorrhage, peritumoral oedema, density heterogeneity, mass effect, midline shift, subfalcine herniation, maximum tumour
+diameter, and margin definition. Operational definitions and point assignments are provided in Table 1. Signs with graded
+
+Journal of Multidisciplinary Healthcare 2026:19
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/JMDH.S639261
+
+3
+
+Huo et al
+
+Table 1 Components of the Emergency Risk Imaging Score (ERIS), Scoring Criteria and Pathobiological Basis
+Number
+
+NCCT Sign
+
+Scoring Criteria
+
+Points
+
+Pathobiological Basis
+
+1
+
+Intratumoral haemorrhage
+
+None = 0; punctate/patchy = 1; large
+area / fluid level = 2
+
+0–2
+
+Fragile, rupture-prone neovessels of high-grade
+tumours
+
+2
+
+Peritumoral edema
+
+None/<1 cm = 0; 1–3 cm = 1; >3 cm = 2
+
+0–2
+
+Blood-brain barrier breakdown; VEGF-
+
+3
+
+Heterogeneous density
+
+Homogeneous = 0; heterogeneous
+
+0–1
+
+mediated vascular permeability
+Necrosis signals high proliferative activity /
+
+4
+
+Mass effect (sulcal/
+ventricular compression)
+
+None = 0; focal compression = 1; marked
+effacement = 2
+
+0–2
+
+Tumour volume burden and invasive growth
+
+(necrotic low density) = 1
+
+local ischaemia
+
+5
+
+Midline shift
+
+None = 0; <5 mm = 1; ≥5 mm = 2
+
+0–2
+
+Mass tension; risk of acute decompensation
+
+6
+7
+
+Subfaicine herniation
+Maximum tumour diameter
+
+None = 0; present = 2
+<3cm = 0; 3–5 cm = 1; >5 cm = 2
+
+0–2
+0–2
+
+Life-threatening, highest-risk emergency signal
+Volume correlates with malignancy
+
+8
+
+Indistinct margin
+
+Distinct = 0; indistinct/infiltrative = 1
+
+0–1
+
+Indistinct margin indicates infiltrative growth
+
+Note: ERIS total range: 0–14.
+
+severity were scored from 0 to 2, whereas binary morphological features were scored from 0 to 1; subfalcine herniation was
+assigned 2 points when present because it represents a high-risk emergency imaging finding. The individual item scores were
+summed using this pre-specified, severity-based scheme to generate ERIS, with a total range of 0–14 and higher scores
+indicating greater imaging risk. The ERIS weighting scheme was not derived from regression coefficients in the present
+cohort. ERIS should be distinguished from the subsequent multivariable logistic regression model. ERIS is the pre-specified
+eight-sign additive imaging score used for primary discrimination and risk stratification, whereas the multivariable model was
+a secondary analysis used to identify NCCT signs independently associated with high-grade pathology and to construct
+a separate four-predictor nomogram. The four-predictor model therefore did not redefine or replace the original ERIS score.
+
+Measurement of Serum Markers
+Serum was selected as the biofluid for biomarker assessment because it could be collected rapidly as part of routine
+emergency blood sampling without the additional procedural risk associated with lumbar puncture in patients with
+intracranial mass lesions or possible raised intracranial pressure. Within 24 hours of emergency presentation and before
+surgery, 5 mL of antecubital venous blood was drawn, allowed to stand at room temperature for 30 minutes, then
+centrifuged at 3,000 r/min for 10 minutes to separate serum, which was aliquoted and stored at −80 °C with repeated
+freeze–thaw avoided. Serum GFAP, VEGF and S100B concentrations were determined using quantitative enzyme-linked
+immunosorbent assays (ELISA; Boster Biological Technology, Wuhan; cat. nos. EK1118 [GFAP], EK1236 [VEGF], and
+EK1309 [S100B]) according to the manufacturer’s instructions. After colour development, optical density was measured
+at 450 nm using a microplate reader, and analyte concentrations were calculated from the corresponding standard curves.
+All samples were run in duplicate and averaged; a standard curve and quality-control samples accompanied each batch,
+with intra- and inter-assay coefficients of variation kept within acceptable limits (<10%). Laboratory staff were blinded to
+clinical, imaging and pathological data.
+
+Histopathological Evaluation
+Resected specimens were fixed in 10% neutral buffered formalin, routinely dehydrated, paraffin-embedded and cut into
+4-μm sections for haematoxylin–eosin (HE) staining. Two pathologists, each experienced in neuropathology and fully
+blinded to imaging and serum data, independently completed histological diagnosis and grading according to the 2021
+(fifth edition) WHO Classification of Tumours of the Central Nervous System.4 The final histopathological report was
+used to record both tumour type and the original WHO grade (1–4). The Ki-67 proliferation index was assessed
+immunohistochemically (MIB-1 antibody), with image-analysis software assisting in counting the proportion of positive
+nuclei within hot-spot areas. Where the two pathologists disagreed, consensus was reached at a multi-head microscope.
+For group comparisons and binary prediction analyses, tumours were dichotomised by WHO grade into low grade (WHO
+
+4
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/JMDH.S639261
+
+Journal of Multidisciplinary Healthcare 2026:19
+
+Huo et al
+
+1–2) and high grade (WHO 3–4). The original ordinal WHO grades (1–4) were retained for the Spearman correlation
+analysis with ERIS. Inter-observer agreement on grading was assessed with Cohen’s κ.
+
+Statistical Analysis
+The normality of continuous variables was checked with the Shapiro–Wilk test. Normally distributed variables are
+presented as mean ± standard deviation and compared by independent-samples t-test; non-normal variables as median
+(interquartile range, IQR) and compared by the Mann–Whitney U-test. Categorical variables are given as frequency
+(percentage) and compared by χ2 or Fisher’s exact test. The trend in the proportion of high-grade tumours across the
+ordered ERIS risk tiers (0–4, 5–9, and 10–14) was assessed using the Cochran–Armitage test for trend. Correlations of
+ERIS and each serum marker with the original ordinal WHO grade (1–4) and Ki-67 index were examined using
+Spearman’s rank correlation coefficient (ρ). Comparisons of individual NCCT signs and serum biomarkers were
+considered secondary exploratory analyses. No formal adjustment for multiple comparisons was applied to these
+analyses; therefore, the corresponding P values are reported as nominal two-sided P values and should be interpreted
+cautiously.
+For the secondary imaging-sign model, candidate predictors were restricted a priori to the eight NCCT signs
+included in ERIS, because the purpose of this analysis was to identify independent imaging predictors rather than to
+construct a general clinical prediction model. NCCT signs with P < 0.10 in univariate analysis were entered
+simultaneously into a multivariable binary logistic regression (high-grade pathology as the dependent variable, enter
+method), with odds ratios (ORs) and 95% confidence intervals (CIs) reported. Clinical and pathological variables,
+including age, seizure presentation, tumour type, and tumour location, were not entered into this secondary model
+because the analysis was designed specifically to identify independent imaging predictors among the eight ERIS
+components rather than to develop a combined clinical–pathological–imaging prediction model. The more inclusive
+threshold of P < 0.10 was used at the univariate screening stage to reduce the risk of prematurely excluding potentially
+relevant imaging predictors before multivariable adjustment. ROC analysis evaluated the performance of the ERISonly model and the “ERIS + serum markers” combined model, with AUC and 95% CI calculated and the two AUCs
+compared using the DeLong test. The optimal ERIS cut-off was determined using the Youden index, with the
+corresponding sensitivity, specificity, positive predictive value (PPV), and negative predictive value (NPV) reported.
+Internal validation of the eight-sign ERIS-based model was performed using 1,000 bootstrap resamples with optimism
+correction. For each bootstrap sample, model performance was re-estimated and compared with performance in the
+original cohort to estimate optimism. The mean optimism across the 1,000 resamples was then subtracted from the
+apparent AUC to obtain the optimism-corrected AUC. No independent external validation cohort was available in the
+present study. Internal validation of the eight-sign ERIS-based model was performed using 1,000 bootstrap resamples
+with optimism correction. For each bootstrap sample, model performance was re-estimated and compared with
+performance in the original cohort to estimate optimism. The mean optimism across the 1,000 resamples was then
+subtracted from the apparent AUC to obtain the optimism-corrected AUC. All tests were two-sided, with P < 0.05
+considered significant. Analyses were carried out in R (v4.2.1, R Foundation for Statistical Computing, Vienna,
+Austria), with ROC analyses using the pROC package.
+
+Results
+ERIS Components and Scoring Summary
+The eight pre-specified NCCT signs and their scoring criteria are summarised in Table 1, and their corresponding
+pathobiological basis is illustrated in Figure 1. ERIS was calculated as the sum of the eight item scores, yielding a total
+range of 0–14, with higher scores indicating greater imaging risk.
+
+Baseline Characteristics of Patients
+Of the 126 patients, 73 (57.9%) were male and 53 (42.1%) female, with a mean age of 52.2 ± 11.1 years. The commonest
+emergency presentation was new-onset seizure (46.0%), followed by intratumoral haemorrhage (31.7%) and acute
+
+Journal of Multidisciplinary Healthcare 2026:19
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/JMDH.S639261
+
+5
+
+Huo et al
+
+Figure 1 Schematic of the imaging signs of ERIS and their underlying pathobiology. (A) The eight non-contrast CT signs (axial view); definitions in Table 1. (B)
+Pathobiological mechanism underlying each sign: infiltrative growth → indistinct margin; high proliferation (Ki-67↑) → high grade; necrosis/cystic change → heterogeneous
+density; fragile neovasculature → intratumoral hemorrhage; VEGF-driven blood–brain barrier breakdown → peritumoral edema. Schematic illustrations, not real patient
+images or histology.
+
+intracranial hypertension (22.2%). The median GCS score at presentation was 14 (IQR 12–15), and the median time from
+symptom onset to completion of emergency NCCT was 4.9 (IQR 3.0–8.0) hours. On postoperative histopathology, 57
+tumours were low grade (WHO 1–2) and 69 high grade (WHO 3–4). The histopathological distribution comprised 78
+astrocytic tumours (61.9%), 28 oligodendroglial tumours (22.2%), and 20 other primary glial tumours (15.9%). The
+original WHO-grade distribution was grade 1 in 18 patients (14.3%), grade 2 in 39 (31.0%), grade 3 in 27 (21.4%), and
+grade 4 in 42 (33.3%). Tumours were located predominantly in the frontal lobe (36/126, 28.6%) and temporal lobe (31/
+126, 24.6%), followed by the parietal lobe (24/126, 19.0%), occipital lobe (12/126, 9.5%), and deep/other locations (23/
+126, 18.3%). Overall cohort characteristics are summarised in Table 2.
+
+6
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/JMDH.S639261
+
+Journal of Multidisciplinary Healthcare 2026:19
+
+Huo et al
+
+Table 2 Baseline Characteristics by Pathological Grade
+Variable
+
+Total (n = 126)
+
+Low Grade (n = 57)
+
+High Grade (n = 69)
+
+P
+
+Age (years)
+Male, n (%)
+
+52.2 ± 11.1
+73 (57.9)
+
+46.8 ± 10.1
+30 (52.6)
+
+56.7 ± 9.8
+43 (62.3)
+
+<0.001
+0.360
+
+Seizure onset, n (%)
+GCS score, median (IQR)
+Onset-to-CT time (h)
+
+58 (46.0)
+
+33 (57.9)
+
+25 (36.2)
+
+0.025
+
+14 (12–15)
+4.9 (3.0–8.0)
+
+14 (13–15)
+5.9 (3.7–8.5)
+
+14 (12–15)
+4.0 (3.0–7.0)
+
+0.286
+0.061
+
+Notes: normally distributed continuous variables are given as mean ± SD (independent-samples t-test); skewed variables as
+median (IQR) (Mann–Whitney U-test); categorical variables as n (%) (χ2-test).
+
+Baseline characteristics by group are shown in Table 2. Patients in the high-grade group were significantly older than
+those in the low-grade group (56.7 ± 9.8 vs 46.8 ± 10.1 years, P < 0.001); seizure as the presenting feature was more
+frequent in the low-grade group (57.9% vs 36.2%, P = 0.025). The two groups did not differ significantly in sex
+distribution, GCS score, or onset-to-CT time.
+Inter-observer agreement: Agreement on the ERIS components was overall good to excellent (ICC 0.81–0.94 for
+continuous/ordinal items; κ 0.79–0.91 for dichotomous items). Midline shift and herniation showed the highest agree­
+ment, whereas margin definition was somewhat lower yet still good. Agreement on histopathological grade was excellent
+(κ = 0.90).
+
+Relationship Between NCCT Signs and Pathological Grade
+In exploratory item-by-item comparisons, all eight pre-specified NCCT signs were more prevalent in high-grade than in
+low-grade tumours, with nominal P values below 0.05 (Table 3). The widest gap fell on indistinct margin (92.8% vs
+31.6%), followed by heterogeneous density (87.0% vs 26.3%), peritumoral oedema >3 cm (75.4% vs 22.8%) and
+intratumoral hemorrhage (71.0% vs 17.5%); mass effect (85.5% vs 52.6%), midline shift ≥5 mm (65.2% vs 15.8%) and
+herniation (50.7% vs 14.0%) likewise differed significantly in the same direction (all P < 0.001). Maximum tumour
+diameter >5 cm showed a smaller between-group difference (47.8% vs 22.8%, nominal P = 0.007).
+Combining the eight signs, ERIS was sharply separated between groups: the high-grade median was 10 (IQR 8–11),
+well above the low-grade median of 4 (IQR 2–6) (P < 0.001), with the two boxes barely overlapping (Figure 2A). ERIS
+correlated strongly with the original ordinal WHO grade (1–4) (Spearman ρ = 0.72, P < 0.001) and moderately-tostrongly with the proliferative marker Ki-67 (ρ = 0.67, P < 0.001; Figure 2B), indicating that higher ERIS values were
+associated with increasing pathological grade and proliferative activity.
+
+Table 3 NCCT Signs by Pathological Grade
+NCCT Sign
+
+Low Grade (n = 57)
+
+High Grade (n = 69)
+
+Nominal P
+
+Intratumoral haemorrhage,n (%)
+
+10 (17.5)
+
+49 (71.0)
+
+<0.001
+
+Peritumoral edema,n (%)
+
+13 (22.8)
+
+52 (75.4)
+
+<0.001
+
+Heterogeneous density, n (%)
+Mass effect (sulcal/ventricular compression), n (%)
+
+15 (26.3)
+30 (52.6)
+
+60 (87.0)
+59 (85.5)
+
+<0.001
+<0.001
+
+Midline shift, n (%)
+
+9 (15.8)
+
+45 (65.2)
+
+<0.001
+
+Subfaicine herniation, n (%)
+Maximum tumour diameter, n (%)
+
+8 (14.0)
+13 (22.8)
+
+35 (50.7)
+33 (47.8)
+
+<0.001
+0.007
+
+Indistinct margin, n (%)
+
+18 (31.6)
+
+64 (92.8)
+
+<0.001
+
+ERIS, median (IQR)
+
+4 (2—6)
+
+10 (8—11)
+
+<0.001
+
+2
+
+Notes: operational definitions of each positive sign appear in Table 1; between-group comparison by χ -test. ERIS is the total of the eight
+signs (0–14), expressed as median (IQR) and compared by Mann–Whitney U-test. P values for individual NCCT-sign comparisons are
+unadjusted for multiple comparisons and should be interpreted as exploratory.
+
+Journal of Multidisciplinary Healthcare 2026:19
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/JMDH.S639261
+
+7
+
+Huo et al
+
+Figure 2 ERIS by neuropathological grade and its association with proliferative activity. (A) Box plot of ERIS distribution across grades; (B) correlation between ERIS and
+the Ki-67 labelling index.
+
+Serum Markers and Pathological Grade
+All three serum markers were right-skewed and are described as median (IQR), compared by Mann–Whitney U-test. In
+exploratory unadjusted comparisons, all three serum markers showed higher median levels in the high-grade group:
+GFAP 0.80 (0.50–1.10) vs 0.53 (0.40–0.81) ng/mL (nominal P = 0.006, Figure 3A); VEGF 165.0 (127.9–199.6) vs 136.0
+(115.9–178.0) pg/mL (nominal P = 0.042, Figure 3B); and S100B 0.34 (0.25–0.47) vs 0.29 (0.21–0.38) µg/L (nominal
+P = 0.035, Figure 3C). The direction of these biomarker differences was broadly compatible with the proposed biological
+processes associated with the peritumoral-oedema and heterogeneous-density components of ERIS; however, all three
+markers overlapped substantially between groups, and their stand-alone discrimination fell short of ERIS.
+
+Figure 3 Serum biomarker levels by neuropathological grade.(A) GFAP; (B) VEGF; (C) S100B.
+
+8
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/JMDH.S639261
+
+Journal of Multidisciplinary Healthcare 2026:19
+
+Huo et al
+
+Table 4 Multivariable Logistic Regression for HighGrade Pathology
+Predictor
+
+OR
+
+95% CI
+
+P
+
+Intratumoral haemorrhage
+
+8.26
+
+2.58–30.62
+
+<0.001
+
+Peritumoral oedema >3 cm
+
+5.93
+
+1.97–19.76
+
+0.002
+
+Heterogeneous density
+Midline shift ≥5 mm
+
+9.05
+8.83
+
+2.92–31.75
+2.65–35.22
+
+<0.001
+<0.001
+
+Notes: multivariable binary logistic regression (enter method) with
+high-grade pathology (WHO 3–4) as the dependent variable.
+Abbreviations: OR, odds ratio; CI, confidence interval.
+
+Independent Predictors and Secondary Four-Predictor Model
+The imaging signs significant on univariate analysis entered a multivariable binary logistic regression (high-grade
+pathology as dependent variable, enter method). After mutual adjustment, four signs — intratumoral hemorrhage,
+peritumoral oedema, heterogeneous density and midline shift — remained independently associated with high-grade
+pathology (Table 4 and Figure 4A). Heterogeneous density carried the strongest independent effect (OR = 9.05, 95% CI
+2.92–31.75, P < 0.001), followed by midline shift (OR = 8.83, 95% CI 2.65–35.22, P < 0.001) and intratumoral
+hemorrhage (OR = 8.26, 95% CI 2.58–30.62, P < 0.001), while peritumoral oedema also reached significance
+(OR = 5.93, 95% CI 1.97–19.76, P = 0.002). The point estimates of all four lay far above 1, the lower 95% CI bounds
+all exceeded 1.9, and the direction of association was consistent and robust.
+
+Figure 4 Multivariable predictive model for high-grade pathology. (A) Forest plot of odds ratios from multivariable logistic regression; (B) nomogram based on four NCCT
+signs.
+
+Journal of Multidisciplinary Healthcare 2026:19
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/JMDH.S639261
+
+9
+
+Huo et al
+
+Figure 5 Model discrimination and calibration. (A) ROC curves comparing the ERIS-only model with the imaging-plus-serum model; (B) calibration curve of the eight-sign
+ERIS-based model after bootstrap internal validation.
+
+To ease individualized bedside use, a nomogram predicting the probability of high-grade pathology was built from
+these four independent predictors (Figure 4B): scores for each sign are summed, and the total is read off against the
+probability axis, turning the statistical result into a visual tool ready for immediate emergency use.
+ROC analysis showed excellent discrimination for the imaging-only ERIS model, with an AUC of 0.92 (95% CI 0.87–0.97,
+Figure 5A). Adding GFAP, VEGF and S100B nudged the AUC only from 0.92 to 0.94, and the DeLong test found no significant
+difference between the two models (P = 0.15), indicating that on top of the discriminatory information already supplied by ERIS
+the serum markers added little. The Youden index set the optimal ERIS cut-off at ≥8, where sensitivity was 86%, specificity 86%,
+PPV 88% and NPV 83% — a sound balance between sensitivity and specificity.
+To assess internal validity, the eight-sign ERIS-based model was evaluated using 1,000 bootstrap resamples. The
+apparent AUC was 0.96, and the estimated optimism was 0.02, yielding an optimism-corrected AUC of 0.94. The
+calibration curve showed close agreement between predicted and observed probabilities across most of the probability
+range (Figure 5B), suggesting limited overfitting.
+
+Performance of Risk Stratification
+Across the three pre-specified risk tiers, the proportion of high-grade tumours increased with ERIS: 5.9% in the low-risk
+group (ERIS 0–4, n = 34), 56.6% in the intermediate-risk group (ERIS 5–9, n = 53), and 94.9% in the high-risk group
+(ERIS 10–14, n = 39); the Cochran–Armitage test confirmed a significant increasing trend (P < 0.001, Figure 6). The
+proportions spanned nearly a 16-fold range across tiers, indicating a marked gradient in the prevalence of high-grade
+pathology with increasing ERIS. These strata should be interpreted as descriptive risk categories within the present
+cohort rather than as validated criteria for specific observation, assessment, or intervention pathways.
+
+Discussion
+In this validation study, with histopathology as the gold standard, we constructed a risk imaging score (ERIS) built
+entirely on emergency NCCT. Relying solely on signs obtainable within minutes of arrival, the score predicted the
+neuropathological grade of brain tumours rapidly and non-invasively, with an AUC of 0.92 that held at a robust 0.94 after
+bootstrap internal validation. Notably, adding three serum markers on top of imaging brought only a slight, non-
+
+10
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/JMDH.S639261
+
+Journal of Multidisciplinary Healthcare 2026:19
+
+Huo et al
+
+Figure 6 Proportion of high-grade tumours (with 95% CI) across ERIS risk strata.
+
+significant gain (AUC 0.92 → 0.94, P = 0.15) — a finding of real practical import: for the specific task of emergency risk
+stratification, the predictive burden can be borne largely by immediately available NCCT, with no need to await serum
+results. This speaks directly to a core dilemma of emergency medicine — how to achieve reliable rapid stratification at
+the bedside while the pathological gold standard is still days away.7,10,30
+The biological plausibility of ERIS is supported by known associations between several NCCT features and pathological
+processes of malignant brain tumours, although these imaging signs should be regarded as indirect surrogates rather than direct
+pathological measurements. Intratumoral haemorrhage reflects the fragile, immature neovasculature peculiar to high-grade
+tumours: aberrant angiogenesis spawns leaky vessels lacking an intact basement membrane and pericyte support, prone to
+rupture — the very mechanism by which “tumoural apoplexy” becomes the first presentation in some high-grade
+lesions.16,17,31 Peritumoral oedema may be associated with BBB disruption and increased vascular permeability, processes
+in which VEGF is known to participate. In our cohort, serum VEGF levels were higher in the high-grade group in an
+exploratory unadjusted analysis; however, we did not directly assess tumour VEGF expression, local BBB permeability, or
+a causal relationship between VEGF and oedema. Therefore, this finding should be interpreted as biologically compatible
+rather than mechanistically confirmatory.18,21,32 Heterogeneous density on NCCT may reflect a mixture of necrosis, cystic
+change, haemorrhage, and variable tumour cellularity rather than a single pathological process. Its greater frequency in highgrade tumours and the positive association between ERIS and Ki-67 are compatible with more aggressive and heterogeneous
+tumour biology, although the present study did not directly correlate individual NCCT regions with matched histopathological
+features.19,33,34 Indistinct margins map onto the tumour’s infiltrative growth pattern, a key feature pathologically distinguish­
+ing diffusely infiltrating high-grade lesions from the relatively well-circumscribed low-grade ones.26,35 Midline shift and
+herniation, finally, signal that mass tension has reached the brink of decompensation, the most time-critical danger signs in the
+emergency setting.9,36 Taken together, these associations provide biological plausibility for the ERIS components, but they
+should not be interpreted as direct mechanistic validation. ERIS is therefore best regarded as an interpretable imaging-based
+score whose biological relevance is supported by prior evidence and the observed associations in this cohort.
+
+Journal of Multidisciplinary Healthcare 2026:19
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/JMDH.S639261
+
+11
+
+Huo et al
+
+From the standpoint of emergency practice, the value of ERIS converges on three points. The first is immediacy:
+every component derives from NCCT — the fastest study, essentially free of waiting time and requiring no contrast — so
+stratification can be completed within minutes, in keeping with the “hours, even minutes” tempo of emergency
+decisions.14,15,37 The second is objectivity and reproducibility: all eight items have operational definitions, and interobserver agreement here was good to excellent (ICC 0.81–0.94, κ 0.79–0.91), showing the score to be stable across
+readers and laying a reproducible foundation for dissemination.38 The third is its potential relevance to emergency risk
+stratification: an NPV of about 83% suggests that a low ERIS may help identify patients with a lower likelihood of highgrade disease, whereas higher scores may indicate the need for closer clinical assessment. However, these findings should
+not be interpreted as establishing specific triage or treatment pathways, because the present retrospective study did not
+evaluate prospective clinical utility or patient outcomes. The NCCT-based nature of ERIS may nevertheless be
+advantageous in settings where advanced imaging is unavailable, patient cooperation is limited by unstable vital signs
+or impaired consciousness, or contrast administration is contraindicated.11–13
+Methodologically, this work extends prior imaging–pathology studies that leaned on contrast or advanced MRI and sat at
+a remove from the real emergency workflow.26–28,39 By anchoring an “immediately available in the ED” pure-NCCT score to
+the WHO (2021) pathological gold standard, identifying independent predictors by multivariable regression, and confirming
+performance by bootstrap internal validation, we provide an objective stratification tool genuinely matched to the emergency
+workflow. As the WHO 2021 scheme places ever greater emphasis on molecular pathology, such a fast imaging-based “frontend screening” tool gains rather than loses value: it does not seek to replace refined molecular diagnosis, but to bridge the
+critical window before molecular results arrive, informing triage and emergency decisions.4–6,40
+Several limitations warrant consideration when interpreting our conclusions. First, this was a two-centre retrospective study
+with still-limited centre numbers, so selection bias and centre specificity may be present, and differences in scanners and reading
+habits could affect generalisability; larger, multicentre, prospective studies are needed for validation. In addition, age and seizure
+presentation differed between pathological-grade groups but were not included in the secondary imaging-only multivariable
+model; therefore, residual confounding by these and other clinical factors cannot be excluded. Future studies should evaluate
+whether the imaging associations remain stable after adjustment for clinically relevant covariates. Second, the cohort included
+only tumours ultimately resected, potentially omitting both the mildest cases (managed without surgery) and the most critical
+(dying before surgery), introducing spectrum bias. Third, although intratumoral haemorrhage is an important high-risk sign,
+extensive haemorrhage can occasionally mask the underlying tumour architecture and impair the reading of other signs; future
+work could correct for this with short-term follow-up or delayed imaging.31,41 Fourth, the limited incremental value of serum
+markers may relate to sampling timing, peripheral dilution, individual clearance, and assay variability. CSF may provide higher
+concentrations of CNS-derived biomarkers because of its closer anatomical relationship to intracranial tumours, but CSF was not
+collected in this emergency cohort and direct serum–CSF comparison was therefore not possible. Future studies using paired
+serum and CSF samples, where clinically safe and feasible, may help clarify the optimal biofluid for these biomarkers.24,25,42
+Fifth, the ERIS components are currently weighted equally or by simple grading, and weights could be optimised in larger
+cohorts. Finally, although the 1,000-resample bootstrap analysis provided internal validation and suggested limited optimism
+within the present cohort, bootstrap resampling cannot establish generalisability to an independent population. Therefore, ERIS
+requires validation in independent external cohorts before any routine clinical implementation. Future work should also explore
+artificial-intelligence/deep-learning approaches to automated quantification of ERIS components and end-to-end grade predic­
+tion, so as to further shorten emergency decision time and reduce reader dependence.37,40
+
+Conclusions
+In the present cohort, the emergency NCCT-based risk imaging score (ERIS) demonstrated promising discriminatory
+performance for neuropathological grade. The principal new insight of this study is that routinely visible NCCT features,
+when systematically quantified and combined into a simple score, may provide substantial discriminatory information before
+histopathological results are available, while the addition of serum GFAP, VEGF and S100B contributed only limited
+incremental value. These findings support the potential role of NCCT-based structured risk assessment as an early frontend approach in the emergency evaluation of brain tumours. However, given the retrospective design and absence of
+
+12
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/JMDH.S639261
+
+Journal of Multidisciplinary Healthcare 2026:19
+
+Huo et al
+
+independent external validation, the clinical utility of ERIS requires confirmation in larger prospective, multicentre and
+external validation cohorts.
+
+Funding
+This study is supported by the special disease cohort and clinical research project of Wuxi Medical Center, Nanjing
+Medical University (WMCC202331); Wuxi Science and Technology Development Fund “Taihu Light” Key Science and
+Technology Research Project (Medical and Health Technology Research) (Grant No. Y20242118).
+
+Disclosure
+The authors declare no conflict of interest.
+
+References
+1. Ostrom QT, Price M, Neff C, et al. CBTRUS statistical report: primary brain and other central nervous system tumors diagnosed in the United
+States in 2016–2020. Neuro Oncol. 2023;25(Suppl 2):iv1–iv99. doi:10.1093/neuonc/noad149
+2. Miller KD, Ostrom QT, Kruchko C, et al. Brain and other central nervous system tumor statistics, 2021. CA Cancer J Clin. 2021;71:381–406.
+doi:10.3322/caac.21693
+3. Lapointe S, Perry A, Butowski NA. Primary brain tumours in adults. Lancet. 2018;392:432–446. doi:10.1016/S0140-6736(18)30990-5
+4. Louis DN, Perry A, Wesseling P, et al. The 2021 WHO classification of tumors of the central nervous system: a summary. Neuro Oncol.
+2021;23:1231–1251. doi:10.1093/neuonc/noab106
+5. Whitfield BT, Huse JT. Classification of adult-type diffuse gliomas: impact of the World Health Organization 2021 update. Brain Pathol. 2022;32:
+e13062.
+6. Horbinski C, Berger T, Packer RJ, Wen PY. Clinical implications of the 2021 edition of the WHO classification of central nervous system tumours.
+Nat Rev Neurol. 2022;18:515–529. doi:10.1038/s41582-022-00679-w
+7. Lin Z, Yang R, Li K, et al. Establishment of age group classification for risk stratification in glioma patients. BMC Neurol. 2020;20:310.
+doi:10.1186/s12883-020-01888-w
+8. Schwartzbaum JA, Fisher JL, Aldape KD, Wrensch M. Epidemiology and molecular pathology of glioma. Nat Clin Pract Neurol. 2006;2:494–503.
+doi:10.1038/ncpneuro0289
+9. Marcus HJ, Carpenter KLH, Price SJ, Hutchinson PJ. In vivo assessment of high-grade glioma biochemistry using microdialysis: a study of
+energy-related molecules, growth factors and cytokines. J Neurooncol. 2010;97:11–23. doi:10.1007/s11060-009-9990-5
+10. Berger TR, Wen PY, Lang-Orsini M, Chukwueke, Chukwueke UN; UN. World Health Organization. 2021 Classification of Central Nervous
+System Tumors and implications for therapy for adult-type gliomas: a review. JAMA Oncol. 2022;8:1493–1501. doi:10.1001/jamaoncol.2022.2844
+11. Villanueva-Meyer JE, Mabray MC, Cha S. Current clinical brain tumor imaging. Neurosurgery. 2017;81:397–415. doi:10.1093/neuros/nyx103
+12. Pope WB, Brandal G. Conventional and advanced magnetic resonance imaging in patients with high-grade glioma. Q J Nucl Med Mol Imaging.
+2018;62:239–253. doi:10.23736/S1824-4785.18.03086-8
+13. Henssen D, Meijer F, Verburg FA, et al. Challenges and opportunities for advanced neuroimaging of glioblastoma. Br J Radiol. 2023;96:20211232.
+doi:10.1259/bjr.20211232
+14. Wintermark M, Sanelli PC, Anzai Y, et al. Imaging evidence and recommendations for traumatic brain injury: conventional neuroimaging
+techniques. J Am Coll Radiol. 2015;12:e1–e14. doi:10.1016/j.jacr.2014.10.014
+15. Smith AB, Smirniotopoulos JG, Horkanyne-Szakaly I. From the radiologic pathology archives: intraventricular neoplasms: radiologic-pathologic
+correlation. Radiographics. 2013;33:21–43. doi:10.1148/rg.331125192
+16. Hardee ME, Zagzag D. Mechanisms of glioma-associated neovascularization. Am J Pathol. 2012;181:1126–1141. doi:10.1016/j.ajpath.2012.06.030
+17. Jain RK, Di Tomaso E, Duda DG, et al. Angiogenesis in brain tumours. Nat Rev Neurosci. 2007;8:610–622. doi:10.1038/nrn2175
+18. Schoenegger K, Oberndorfer S, Wuschitz B, et al. Peritumoral edema on MRI at initial diagnosis: an independent prognostic factor for
+glioblastoma? Eur J Neurol. 2009;16:874–878. doi:10.1111/j.1468-1331.2009.02613.x
+19. Raza SM, Lang FF, Aggarwal BB, et al. Necrosis and glioblastoma: a friend or a foe? A review and a hypothesis. Neurosurgery. 2002;51:2–12.
+doi:10.1097/00006123-200207000-00002
+20. Jung CS, Foerch C, Schänzer A, et al. Serum GFAP is a diagnostic marker for glioblastoma multiforme. Brain. 2007;130:3336–3341. doi:10.1093/
+brain/awm263
+21. Reynés G, Vila V, Martín M, et al. Circulating markers of angiogenesis, inflammation, and coagulation in patients with glioblastoma. J Neurooncol.
+2011;102:35–41. doi:10.1007/s11060-010-0290-x
+22. Vos MJ, Postma TJ, Martens F, et al. Serum levels of S-100B protein and neuron-specific enolase in glioma patients: a pilot study. Anticancer Res.
+2004;24:2511–2514.
+23. Tichy J, Spechtmeyer S, Mittelbronn M, et al. Prospective evaluation of serum glial fibrillary acidic protein (GFAP) as a diagnostic marker for
+glioblastoma. J Neurooncol. 2016;126:361–369. doi:10.1007/s11060-015-1978-8
+24. van Asperen JV, Fedorushkova DM, Robe PAJT, Pajt R. Investigation of glial fibrillary acidic protein (GFAP) in body fluids as a potential
+biomarker for glioma: a systematic review and meta-analysis. Biomarkers. 2022;27(1):1–12. doi:10.1080/1354750X.2021.2006313
+25. Tamai S, Ichinose T, Nakada M. Liquid biomarkers in glioma. Brain Tumor Pathol. 2023;40(2):66–77. doi:10.1007/s10014-023-00452-x
+26. Upadhyay N, Waldman AD. Conventional MRI evaluation of gliomas. Br J Radiol. 2011;84:S107–S111.
+27. Cha S. Update on brain tumor imaging: from anatomy to physiology. AJNR Am J Neuroradiol. 2006;27:475–487.
+28. Maskani M, Abbasi S, Etemad-Rezaee H, et al. Grading of gliomas by contrast-enhanced CT radiomics features. J Biomed Phys Eng. 2024;14
+(2):151–158. doi:10.31661/jbpe.v0i0.2306-1628
+
+Journal of Multidisciplinary Healthcare 2026:19
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/JMDH.S639261
+
+13
+
+Huo et al
+29. Bossuyt PM, Reitsma JB, Bruns DE, et al. STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies. BMJ.
+2015;351:h5527. doi:10.1136/bmj.h5527
+30. Weller M, van den Bent M, Preusser M, et al. EANO guidelines on the diagnosis and treatment of diffuse gliomas of adulthood. Nat Rev Clin
+Oncol. 2021;18:170–186. doi:10.1038/s41571-020-00447-z
+31. Zhu H, Zhang Y, Zhong Y, et al. Targeting macrophage migration inhibitory factor ameliorates brain injury after intracerebral hemorrhage in male
+mice. J Neuroinflammation. 2024;21:130. doi:10.1186/s12974-024-03117-4
+32. Wu CX, Lin GS, Lin ZX, et al. Peritumoral edema on magnetic resonance imaging predicts a poor clinical outcome in malignant glioma. Oncol
+Lett. 2015;10:2769–2776. doi:10.3892/ol.2015.3639
+33. Henker C, Kriesen T, Glass Ä, et al. Volumetric quantification of glioblastoma: experiences with different measurement techniques and impact on
+survival. J Neurooncol. 2017;135:391–402. doi:10.1007/s11060-017-2587-5
+34. Gupta A, Young RJ, Karimi S, et al. Isolated diffusion restriction precedes the development of enhancing tumor in a subset of patients with
+glioblastoma. AJNR Am J Neuroradiol. 2011;32:1301–1306. doi:10.3174/ajnr.A2479
+35. Drabycz S, Roldán G, de Robles P, et al. An analysis of image texture, tumor location, and MGMT promoter methylation in glioblastoma using
+magnetic resonance imaging. Neuroimage. 2010;49:1398–1405. doi:10.1016/j.neuroimage.2009.09.049
+36. Steiger HJ, Hänggi D. Ischaemic preconditioning of the brain, mechanisms and applications. Acta Neurochir. 2007;149:1–10. doi:10.1007/s00701006-1057-1
+37. Tak D, Garomsa BA, Chaunzwa TL, et al. Multimodal deep learning improves recurrence risk prediction in pediatric low-grade gliomas. Neuro
+Oncol. 2025;27:825–836.
+38. Koo TK, Li MY. A guideline of selecting and reporting intraclass correlation coefficients for reliability research. J Chiropr Med. 2016;15:155–163.
+doi:10.1016/j.jcm.2016.02.012
+39. Suh CH, Kim HS, Jung SC, et al. Imaging prediction of isocitrate dehydrogenase (IDH) mutation in patients with glioma: a systematic review and
+meta-analysis. Eur Radiol. 2019;29:745–758. doi:10.1007/s00330-018-5608-7
+40. van Kempen EJ, Post M, Mannil M, et al. Accuracy of machine learning algorithms for the classification of molecular features of gliomas on MRI:
+a systematic literature review and meta-analysis. Cancers. 2021;13:2606. doi:10.3390/cancers13112606
+41. Zaki HA, Iftikhar H, Shaban EE, et al. Accuracy of intra-axial brain tumor characterization in the emergency MRI reports: a retrospective human
+performance benchmarking pilot study. BMC Emerg Med. 2024;24:30. doi:10.1186/s12873-024-00949-4
+42. Ali H, Harting R, de Vries R, et al. Blood-based biomarkers for glioma in the context of gliomagenesis: a systematic review. Front Oncol.
+2021;11:665235.
+
+Journal of Multidisciplinary Healthcare
+
+Publish your work in this journal
+The Journal of Multidisciplinary Healthcare is an international, peer-reviewed open-access journal that aims to represent and publish research in
+healthcare areas delivered by practitioners of different disciplines. This includes studies and reviews conducted by multidisciplinary teams as well
+as research which evaluates the results or conduct of such teams or healthcare processes in general. The journal covers a very wide range of areas
+and welcomes submissions from practitioners at all levels, from all over the world. The manuscript management system is completely online and
+includes a very quick and fair peer-review system. Visit http://www.dovepress.com/testimonials.php to read real quotes from published authors.
+Submit your manuscript here: https://www.dovepress.com/journal-of-multidisciplinary-healthcare-journal
+
+14
+
+Powered by TCPDF (www.tcpdf.org)
+
+Journal of Multidisciplinary Healthcare 2026:19
+
+

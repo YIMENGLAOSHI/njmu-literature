@@ -1,0 +1,1415 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42638122），MEDLINE 只收录期刊论文
+# TITLE: JP1 peptide modulates oxidative stress and autophagy via Keap1-Nrf2-ARE in ALS model mice.
+# JOURNAL: BMC medicine (2026)
+# DOI: 10.1186/s12916-026-05119-w
+# AFFILIATIONS: State Key Laboratory of Reproductive Medicine, Nanjing Medical University, Nanjing, China. | State Key Laboratory of Reproductive Medicine, Nanjing Medical University, Nanjing, China. [email-redacted]. | Jiangsu Provincial Key Laboratory of Biological Therapy for Organ Failure, Nanjing Medical University, Nanjing, China. [email-redacted].
+# MATCHED: 张军(生殖医学与子代健康全国重点实验室/研究骨干,high); 沈彬(公共卫生学院/生殖医学,high); 沈彬(生殖医学与子代健康全国重点实验室/研究骨干,high)
+
+Zhang et al. BMC Medicine
+(2026) 24:460
+https://doi.org/10.1186/s12916-026-05119-w
+
+BMC Medicine
+
+RESEARCH
+
+Open Access
+
+JP1 peptide modulates oxidative stress
+and autophagy via Keap1-Nrf2-ARE in ALS
+model mice
+Yu Zhang1,2†, Yaxi Liu1,2†, Shiyu Shi1,2, Qingyang Li1,2, Yani Huo1,2, Pan You1,2, Mingzhu Shu2, Xi Cheng1, Jun Zhang3,
+Dong Liang4, Aihua Zhang5, Chao Lu6, Bin Shen3,7*, Jianwei Zhou8* and Qi Niu2,7*
+Abstract
+Background The simultaneous modulation of oxidative stress and autophagy represents a potential therapeutic
+strategy for amyotrophic lateral sclerosis (ALS), yet agents capable of coordinately regulating both processes remain
+scarce. The Keap1‑Nrf2‑ARE pathway serves as a critical hub linking redox homeostasis and autophagic regulation,
+making it an attractive target for ALS intervention. JWA is a stress‑responsive protein involved in cellular protection
+against oxidative injury, and its neuroprotective effects have been shown to depend on activation of the MEK/
+ERK‑Nrf2 axis. JP1 is a functional oligopeptide derived from the JWA protein that has been engineered to cross the
+blood–brain barrier and specifically target integrin αVβ3. Based on the link between JWA and Nrf2 signaling, we
+hypothesized that JP1 activates the Keap1‑Nrf2‑ARE pathway to coordinate antioxidant defense and autophagic
+clearance. Here, we evaluated this hypothesis in the SOD1‑G93A mouse model, a well‑established transgenic model of
+familial ALS, and elucidated the underlying mechanisms.
+Methods We evaluated the efficacy of JP1 in the SOD1-G93A mice model using behavioral phenotyping and survival
+analysis. The coordinated mechanism was investigated in spinal cord tissues by profiling the Keap1-Nrf2-ARE pathway
+and oxidative stress, quantifying autophagic flux (by Western blotting and transmission electron microscopy) and
+neuronal apoptosis, and evaluating histology (by Nissl staining and immunofluorescence). Integrated transcriptomic
+and proteomic analyses further elucidated the global molecular landscape underlying the therapeutic effects of JP1.
+Results JP1 treatment ameliorated motor deficits and extended survival in SOD1-G93A mice without adversely
+affecting liver or kidney function. JP1 crossed the blood–brain barrier, targeted motor neurons expressing integrin
+αVβ3, and activated the ERK pathway. This promoted Keap1/Cul3 degradation and Nrf2 nuclear translocation,
+thereby activating the Keap1-Nrf2-ARE pathway to alleviate oxidative stress. Concurrently, JP1 restored autophagic
+
+​†​
+
+​​ ​​​​Y​u Zhang and Yaxi Liu contributed equally to this work.
+*Correspondence:
+Bin Shen
+[email-redacted]
+Jianwei Zhou
+[email-redacted]
+Qi Niu
+[email-redacted]
+Full list of author information is available at the end of the article
+© The Author(s) 2026. Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you
+give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the
+licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or
+other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the
+material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or
+exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit ​h​t​t​​p​:​/​/​​c​r​e​​a​t​​i​
+v​e​c​o​m​m​o​n​s​.​o​r​g​/​l​i​c​e​n​s​e​s​/​b​y​-​n​c​-​n​d​/​4​.​0​/​​​.​ ​​​​
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+Page 2 of 21
+
+flux, increased autophagic activity, attenuated motor neuron injury, suppressed neuronal apoptosis, and preserved
+neuronal structural integrity. The Nrf2 inhibitor ML385 reversed the protective effects of JP1 on survival, motor
+function, autophagy, oxidative stress, and neuronal apoptosis, which confirms that JP1 acts via the Nrf2 pathway.
+Conclusions JP1 acts as a promising coordinator of antioxidant and autophagic processes by targeting the Keap1Nrf2-ARE pathway, thus highlighting its therapeutic potential for ALS.
+Keywords Amyotrophic lateral sclerosis, JWA gene, JP1 peptide, Keap1-Nrf2-ARE pathway, Autophagy, Oxidative
+stress
+
+​​Background
+Amyotrophic lateral sclerosis (ALS) is a progressive and
+fatal neurodegenerative disease that affects both upper
+and lower motor neurons [1]. ALS manifests in both
+familial (fALS) and sporadic (sALS) forms. The disease is
+characterized by significant clinical heterogeneity, and its
+pathogenic mechanisms have not been fully elucidated.
+Most studies indicate that the onset and progression of
+ALS are associated with gene mutations, misfolded protein aggregation, oxidative stress damage, mitochondrial
+dysfunction, and neuroinflammation [2]. The limited efficacy of currently approved therapies for ALS underscores
+the urgent need for novel therapeutic strategies [3].
+Selective motor neuron degeneration in ALS involves
+a complex interplay between autophagy and oxidative
+stress. Altered oxidative stress levels are observed in both
+ALS models and human clinical samples [4]. Patients
+with ALS exhibit dysfunction in the oxidative stress
+defense system, including disrupted glutathione homeostasis [5] and impaired function of the nuclear factor erythroid 2-related factor 2 (Nrf2) and antioxidant response
+element (ARE) cytoprotective system [6]. The accumulation of oxidative damage due to intracellular GSH
+homeostasis dysfunction contributes to ALS progression
+[7]. Elevated reactive oxygen species (ROS) levels lead
+to mitochondrial dysfunction [8] and affect autophagyrelated signalling pathways. Autophagy also helps maintain redox balance by clearing molecules and organelles
+damaged by oxidative stress [9].
+Aberrant protein aggregation leading to enhanced proteotoxicity is another mechanism contributing to ALS
+pathogenesis [10], and autophagy serves as a crucial
+clearance pathway for aberrantly aggregated proteins.
+Specifically, the accumulation of mutant SOD1 aggregates in the spinal cord is a hallmark of the disease; the
+activation of autophagy mitigates this accumulation,
+enhances autophagic flux in the motor neurons of ALS
+mice, and prolongs survival [11]. Disruption of autophagy and protein homeostasis is evident not only in fALS
+models, in which specific gene mutations impair autophagy effectors or induce proteotoxic stress, but also in
+sALS, which is likewise contributes to disease pathogenesis. In sALS, pathological inclusions within motor neurons are encircled by LC3 and SQSTM1 [12], indicating
+
+impaired autophagic clearance. Further examinations
+of the frontotemporal cortex and spinal cord in patients
+with sALS have revealed ubiquitin-positive inclusions
+containing TARDBP [13], which itself is involved in the
+regulation of autophagy [14]. Concurrently, markers of
+oxidative stress, endoplasmic reticulum stress, and the
+unfolded protein response are upregulated in the spinal
+cord and anterior horn cells of sALS patients [15]. Collectively, these findings suggest that autophagic dysfunction and oxidative stress likely act in concert to drive the
+degeneration of vulnerable neuronal populations in individuals with ALS.
+Within the pathological network of ALS, the Keap1Nrf2-ARE signalling pathway serves as a critical “regulatory hub”. Nrf2, the master transcriptional regulator of
+the antioxidant response [16], counteracts excessive ROS
+[17] by binding to AREs in the promoters of target genes,
+including HMOX1, NQO1, and GSH-Px. Nrf2 also modulates autophagy-related molecules, including Beclin1,
+LC3, and p62, thereby contributing to autophagic balance
+[18]. Keap1 recognizes and binds Nrf2, whereas Cul3 is
+ubiquitinated, collectively promoting Nrf2 degradation
+[17]. This dual regulatory capacity underscores the therapeutic potential of this pathway in ALS. However, current
+research is limited, and most studies on Nrf2 modulators emphasize enhancing antioxidant capacity [19],
+with little focus on restoring autophagic balance, which
+is a hallmark defect in ALS. Moreover, the roles of Nrf2
+in oxidative stress and autophagy are often investigated
+in isolation; thus the vicious cycle and strategies through
+which Nrf2 may disrupt motor neuron degeneration are
+unclear. Therefore, activation of the Keap1-Nrf2-ARE
+pathway represents a highly promising therapeutic strategy worthy of further investigation [20].
+The JWA (ARL6IP5, ADP ribosylation factor like
+GTPase 6 interacting protein 5) gene [21] is an environmentally responsive gene originally cloned by Professor
+Zhou Jianwei’s team from retinoic acid-induced differentiated tracheal epithelial cells. It functions in oxidative stress, inflammation, DNA damage repair, antiaging
+[22], cell migration, and angiogenesis [23]. Previous studies have established the neuroprotective role of JWA
+in neurodegenerative diseases; for instance, an astrocytic JWA deficiency exacerbated motor deficits and
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+dopaminergic neuron loss in a Parkinson’s disease mice
+model [24]. Although bioinformatics analyses have suggested a potential role for JWA in ALS [25], its function
+in ALS pathogenesis remains unexplored. The endoplasmic reticulum (ER) is involved in protein folding,
+and ER-associated degradation (ERAD) prevents toxic
+accumulation by recognizing and clearing misfolded
+proteins [26]. The E3 ubiquitin ligase RNF185 forms an
+ERAD complex with membrane proteins such as MBRL
+to mediate the ubiquitination and proteasomal degradation of membrane proteins. The ER-localized protein JWA regulates ER and mitochondrial contacts and
+autophagy, whereas RNF185 inhibits JWA function by
+ubiquitinating and degrading the protein (at K158) [27],
+thus exacerbating the aggregation of misfolded proteins.
+The upregulation of ER stress markers in ALS suggests
+compensatory ERAD failure, and MBRL deficiency leads
+to motor deficits and glutamate toxicity in ALS mice [28].
+JP1 is a targeted peptide designed from a functional fragment of JWA that possesses kinase-like activity and specifically binds to integrin αVβ3 [29]. The sequence of JP1
+is Ac-FPGSDRFGGGG-RGD-NH2, in which the RGD
+motif mediates selective recognition of integrin αVβ3.
+JP1 crosses biological barriers and acts directly on target
+cells to suppress oxidative stress, repair DNA damage,
+and inhibit apoptosis. Previous studies have demonstrated that JP1 suppresses melanoma growth and metastasis by inhibiting integrin αVβ3 expression through the
+MEK1/2-NEDD4L-SP1 axis [30]. Additionally, integrin
+αVβ3 has been implicated in ALS pathogenesis, as osteopontin (OPN) signals through αVβ3 integrin to upregulate matrix metalloproteinase-9 (MMP-9), contributing
+to the motor neuron degeneration in SOD1-G93A mice
+[31, 32]. While JP1 has shown promise in cancer therapy
+[30, 33], it also improves motor function and neuronal
+survival in a PD model. Zhao X et al. confirmed that
+JWA exerts neuroprotective effects via the MEK/ERKNrf2 axis [34]. We hypothesize that JP1 activates MEK/
+ERK, impairs Keap1-Cul3 complex function, and initiates
+autophagy via Nrf2-ARE activation. This activity facilitates Nrf2 nuclear translocation, enhances the clearance
+of misfolded proteins, and represents a potentially significant mechanism for ALS treatment.
+The SOD1-G93A transgenic mouse model is one of the
+most widely used experimental models of ALS, reproducing several key pathological characteristics of the
+disease, including progressive motor impairment, motor
+neuron loss, oxidative stress accumulation, and shortened survival. Therefore, this model provides an important platform for evaluating potential disease-modifying
+interventions. This study investigated the neuroprotective effects of the integrin-targeted JWA protein functional oligopeptide JP1 in a SOD1-G93A mice model and
+focused on its role in regulating autophagy, mitigating
+
+Page 3 of 21
+
+oxidative stress, and protecting motor neurons. By overcoming the limitations of the current research, which
+has primarily focused on the use of Nrf2 modulators
+to target antioxidative mechanisms but has seldom
+addressed ALS-specific autophagy abnormalities, this
+work is the first to link JP1 with the coordinated regulation of both autophagy and oxidative stress in ALS. We
+aimed to clarify the function of JP1 as a Keap1-Nrf2-ARE
+pathway-targeted antioxidant and autophagy coordinator. Mechanistically, we elucidated that JP1 promotes
+Nrf2 nuclear translocation, and modulates the expression of downstream autophagy-related genes. This study
+provides preclinical evidence supporting JP1 as a candidate disease-modifying intervention and identifies the
+JP1-Keap1-Nrf2-ARE-autophagy axis as a potential therapeutic framework for ALS treatment.
+
+Methods
+Subjects
+
+Male B6. Cg-Tg(SOD1-G93A)1Gur/J mice served as the
+ALS model, while C57BL/6 wild-type (WT) mice were
+used as controls. All the mice were housed under specific pathogen-free (SPF) conditions (22 °C, 12 h light/
+dark cycle) with ad libitum access to food and water. The
+animal procedures were approved by the Institutional
+Animal Care and Use Committee of Nanjing Medical
+University (IACUC No. 2404043).
+JP1 peptide treatment
+
+The JP1 peptide was provided by Professor Jianwei Zhou
+(Nanjing Medical University). JP1 was synthesized by
+Chengdu Shengnuo Biotechnology Co., Ltd., Sichuan
+Province, China; the serine of JP1 was phosphorylated,
+and the N and C termini were modified by acetylation
+and amidation, respectively. The lyophilized JP1 peptide
+(HPLC-confirmed purity > 98%), was stored at -20 °C and
+was reconstituted in PBS (pH 7.8) immediately before
+each administration. The mice were randomized into five
+groups (n = 10, determined by power analysis to achieve
+80% power at α = 0.05 based on preliminary data): WT,
+ALS model, and ALS model groups treated with 50, 150,
+or 300 mg/kg of JP1. Daily injections, behavioral measurements, and cage placement were randomized across
+groups. From postnatal day 70 until the endpoint (90
+days, 120 days, or death), the treatment groups received
+once-daily intraperitoneal injections of the peptide at a
+dose of 0.1 mL/10 g body weight, with dose-specific concentrations prepared in PBS. The control groups (WT
+and ALS model) received equal volumes of PBS on the
+same schedule, with no adverse effects observed.
+Nrf2 inhibitor ML385 intervention experiment
+
+The ALS mice were randomly divided into four groups
+(n = 10): the ALS model group (vehicle control), the
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+ALS + JP1 group (150 mg/kg of JP1, administered intraperitoneally, once daily), the ALS + ML385 group (30 mg/
+kg of ML385, administered intraperitoneally, once daily),
+and the ALS + JP1 + ML385 combination group (150 mg/
+kg of JP1 + 30 mg/kg of ML385, administered intraperitoneally, once daily). ML385 (MCE, HY-100523) was
+dissolved in DMSO (final DMSO concentration < 1%)
+and administered intraperitoneally 2 h before JP1 injection. All treatments were initiated on day 70. Survival
+and motor function were monitored, and spinal cord tissues were collected on day 120 to assess whether ML385
+reversed the therapeutic effects of JP1.
+Survival analysis
+
+General health and body weight were monitored weekly
+beginning on day 70. Neurological function was scored
+weekly from week 9 and twice weekly after week 12 using
+a 5-point scale: 5, no dysfunction; 4, hindlimb adduction
+or trembling when suspended; 3, obvious hindlimb weakness or paralysis; 2, complete bilateral hindlimb paralysis,
+crawling using forelimbs only; and 1, complete hindlimb
+paralysis, inability to right itself within 30 s when placed
+on its back. Disease onset was defined as failure to
+remain on a rotarod for 3 min in three consecutive trials
+and/or a neurological score of 4 for two consecutive days.
+Death was defined as a score of 1 or > 15% body weight
+loss.
+Behavioral tests
+
+Rotarod test: Motor coordination was assessed on an
+accelerating rotarod (4–40 rpm over 3 min). The mice
+were trained for 5 days before testing. The longest latency
+to fall (max 180 s) from three trials was recorded. Gait
+Analysis: Stride length and gait were evaluated using
+the CatWalk XT® system. Grip Strength Test: Forelimb
+strength was measured with a grip strength meter, and
+the maximum of three trials was recorded. Pole Test: The
+time to descend a vertical pole (50 cm) was recorded, and
+the average of three trials was calculated. All behavioral
+tests were performed by an investigator blinded to group
+allocation.
+Real-time quantitative PCR (RT‒qPCR)
+
+Total RNA from spinal cord tissue was reverse transcribed, after which real‑time PCR was performed using
+SYBR Green. Gene expression was quantified according
+to the 2–ΔΔCT method. The primers used are listed in
+Additional File 1: Table S1.
+Western blotting
+
+Total protein was extracted from the spinal cord tissue
+using RIPA buffer. Nuclear protein was extracted using
+a Nuclear/Cytoplasmic Extraction Kit (Thermo Fisher,
+US). The protein concentration was determined using
+
+Page 4 of 21
+
+a BCA kit. Proteins (20 µg per lane) were separated by
+SDS‒PAGE (8% or 12% gels) and transferred to PVDF
+membranes. After blocking, the membranes were incubated with primary antibodies at 4 °C overnight, followed
+by incubation with HRP-conjugated secondary antibodies. The signals were detected using a chemiluminescence
+system and were analysed with ImageJ. The primary
+antibodies used included anti-JWA (1:100, Prof. Jianwei Zhou’s laboratory), αV (1:5000, ABclonal, A19071),
+β3 (1:2000, ABclonal, A19073), Nrf2 (1:1000, ABclonal,
+A0674), LC3B (1:2000, Abcam, ab48394), p62 (1:1000,
+Abcam, ab109012), HO-1 (1:5000, ABclonal, A1346),
+NQO1 (1:2000, ABclonal, A23486), Keap1 (1:500,
+ABclonal, A1820), ERK1/2 (1:5000, ABclonal, A4782),
+p-ERK1/2 (1:2000, ABclonal, AP0947), Cullin3 (1:1000,
+ABclonal, A16455), GAPDH (1:1000, Abcam, ab9485),
+β-actin (1:10,000, ABclonal, AC0126), and α-tubulin
+(1:5000, ABclonal, A6830) antibodies. GAPDH/β-actin/
+α-tubulin served as loading controls.
+Immunofluorescence
+
+Frozen sections of the lumbar spinal cord (L3–L5) were
+used. The mice were perfused with PBS and 4% PFA,
+after which the spinal cords were postfixed, dehydrated
+in sucrose, and sectioned (thickness of 8 μm). The sections were permeabilized, blocked, and incubated with
+the following primary antibodies at 4 °C overnight:
+anti-JWA (1:50, Prof. Zhou’s laboratory), NeuN (1:100,
+Sigma, MAB377), GFAP (1:200, Abcam, ab4648), IBA1
+(1:200, Abcam, ab178846/ABclonal, A27316), αV (1:500,
+Abcam, ab179475), LC3B (1:200, Abcam, ab48394), and
+Nrf2 (1:200, thermofisher, PA5-27882) antibodies. After
+being washed, the sections were incubated with fluorescent secondary antibodies and DAPI for nuclear staining.
+Images were captured using an LSM800 confocal microscope and were analyzed with ImageJ.
+Neuron apoptosis assessment
+
+Frozen sections of the lumbar spinal cord (L3–L5) were
+subjected to Nissl staining. Motor neurons (> 20 μm
+diameter) in the anterior horn were counted after which
+imaging analysis was performed using CaseViewer software. Apoptosis of the spinal MNs was detected using a
+One-Step TUNEL Apoptosis Assay Kit. Apoptotic cells
+exhibiting green fluorescence and nuclear fragmentation
+were counted, and then analysed using ImageJ.
+Transmission electron microscopy (TEM)
+
+Lumbar spinal cord segments were fixed, dehydrated,
+and embedded, after which ultrathin Sect. (70 nm) were
+stained with uranyl acetate and lead citrate. Images were
+acquired using TEM at 80 kV. Mitochondrial morphology (vacuolization, cristae breakage/loss), the number of
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+autophagosomes, and the synaptic structure were semiquantitatively assessed by two blinded investigators.
+Biochemical assays and enzyme-linked immunosorbent
+assay (ELISA)
+
+To evaluate the in vivo safety of JP1, serum biochemistry was performed to assess liver function, renal function,
+cardiovascular markers, and SOD activity. Malondialdehyde (MDA) levels and superoxide dismutase (SOD)
+activity in spinal cord tissues were quantified using commercial kits (S0101M; Beyotime for SOD; A003-1-2;
+Nanjing Jiancheng Bioengineering Institute for MDA)
+according to the manufacturers’ instructions. The levels of 15 cytokines (GM-CSF, IL-4, CCL4, IL-1β, TNF-α,
+CXCL1, CCL2, CCL5, IFN-γ, IL-2, IL-12P40, IL-12P70,
+IL-6, CCL3, and IL-10) were measured in the spinal cord
+homogenates using multiplex ELISA kits according to the
+manufacturer’s protocol. The absorbance was read using
+a microplate reader, and concentrations were calculated
+based on standard curves.
+JWA database validation
+
+The JWA structure was obtained from AlphaFold (ID:
+O75915). Transcriptome mRNA expression and survival analyses of the ALS patients were performed using
+GEO datasets (GSE112676, GSE112680, GSE4595, and
+GSE26927) with R packages (limma, survival, survminer,
+and maxstat). The GSE112676 dataset includes data from
+233 patients with ALS and 508 healthy controls, and the
+GSE112680 dataset includes data from 164 patients with
+ALS and 137 healthy controls; both are derived from
+blood samples. To validate the expression patterns of differentially expressed genes in tissues, GSE4595 (human
+brain tissue: 11 patients with ALS, 9 healthy controls)
+and GSE26927 (human spinal cord tissue: 10 patients
+with ALS, 10 healthy controls) datasets were used as validation cohorts. Detailed analysis methods are provided
+in the Additional File 1: Methods section.
+Transcriptomic and proteomic analyses
+
+Spinal cord tissues were collected from WT mice, ALS
+model mice, and JP1-treated ALS mice at 120 days of
+age (n = 3). For the transcriptomic analysis, total RNA
+was extracted using TRIzol reagent, and RNA-seq libraries were constructed using an Illumina Stranded mRNA
+Prep Ligation kit and sequenced on a NovaSeq X plus/
+DNBSEQ T7 platform (2 × 150 bp). For the proteomic
+analysis, total proteins were extracted using phenol
+extraction, digested with trypsin, and subjected to dataindependent acquisition (DIA) mass spectrometry on
+a timsTOF HT instrument (Bruker). The raw data were
+processed and analysed using the Majorbio Cloud platform (www.majorbio.com) [35]. Differentially expressed
+genes (DEGs) were identified using DESeq2 with
+
+Page 5 of 21
+
+thresholds of |log2-fold change| ≥ 1 and FDR ≤ 0.05. Differentially expressed proteins (DEPs) were identified
+using Spectronaut software with protein and peptide
+FDRs ≤ 0.01. Gene Ontology (GO) and KEGG pathway
+enrichment analyses were performed using Goatools
+and KOBAS, respectively, with significance defined as a
+Bonferroni-corrected p ≤ 0.05. Gene set enrichment analysis (GSEA) was conducted using GSEA software (version 4.1.0) with the Nrf2-ARE pathway gene set retrieved
+from the Molecular Signatures Database (MSigDB), and
+significance was defined as an FDR < 0.05. Detailed sample collection protocols, RNA-seq methods, and specific
+proteomics experimental approaches are provided in the
+Additional File 1: Methods Sects. [36–40].
+Molecular docking of JP1 with integrin αVβ3
+
+Molecular docking was performed using AutoDock Vina
+to assess the binding activity between target ligands and
+receptor proteins. Receptor proteins (in PDB format)
+were preprocessed by removing water, adding hydrogen,
+and assigning charges. Small molecule ligands were then
+docked into the receptor active pocket to simulate conformational matching. Binding affinities were calculated,
+with ≤ -5 kcal/mol set as the threshold for effective binding. The results were ranked by affinity scores and visualized using PyMOL.
+Statistical analysis
+
+The data were analysed using GraphPad Prism 8.0.0.
+Group comparisons were performed by Student’s t‑test,
+one‑way ANOVA, or two‑way ANOVA. The data are
+presented as the mean ± SD. p < 0.05 indicated statistical
+significance. All data were analyzed by an investigator
+blinded to group allocation.
+
+Results
+JWA exhibits a synchronized expression pattern in ALS
+patients and SOD1-G93A mice
+
+To investigate the potential role of JWA in ALS, we analysed the GEO datasets GSE112676 and GSE112680
+and reported that JWA mRNA levels were significantly
+decreased in ALS patients (Fig. 1B). The expression also
+varied by onset site, as limb-onset patients had higher
+JWA levels than did bulbar-onset patients (p < 0.01). To
+better assess the effect of JWA on survival, the R package
+“maxstat” was further employed in this study to calculate the optimal cutoff value of JWA, with the minimum
+sample size of each group set to more than 25% and the
+maximum sample proportion of each group set to less
+than 75%. Finally, the optimal cutoff value of JWA was
+determined to be 9.87. K‒M survival analysis was performed using the R packages “survival” and “survminer”,
+and patients were stratified according to an optimal JWA
+expression cutoff level of 9.87. This analysis revealed a
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+Page 6 of 21
+
+Fig. 1 JWA expression is synchronized between patients with ALS patients and SOD1-G93A mice. (A) Structure of JWA obtained from the AlphaFold Protein Structure Database. (B) JWA mRNA levels were assessed in healthy individuals and in ALS patients using the GEO datasets GSE112676 and GSE112680.
+(C) Correlations between JWA mRNA levels and prognosis in ALS patients from the GEO datasets. The difference in prognosis between groups was evaluated using the log-rank test, which revealed a significant difference in survival (p = 0.0023). (D) RT‒qPCR analysis of dynamic JWA mRNA levels in the spinal
+cord tissues of WT and SOD1-G93A mice. (E) Violin plots showing the distribution of JWA transcript abundance in in the spinal cord tissues of ALS mice and
+age-matched wild-type controls at 90 days, 120 days, and end-stage, as analyzed by RNA sequencing. Data are presented as log2-transformed expression
+values (n = 3). (F) Violin plots showing the distribution of JWA protein abundance in ALS mice and age-matched wild-type controls at 90 days, 120 days,
+and end stage, as analysed by high-throughput proteomic mass spectrometry. Data are presented as log2-transformed mass spectrometry intensity values (n = 3). (G-H) Immunofluorescence staining (G) and quantitative analysis (H) of JWA in the lumbar spinal cords of ALS mice at different disease stages.
+Scale bar: 25 μm. *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.001. NS = not significant (p > 0.05)
+
+significant difference in prognosis between the high- and
+low-expression groups (p = 0.0023) and indicated that
+JWA is associated with ALS prognosis (Fig. 1C, Additional File 1: Fig. S1). To corroborate these findings, we
+assessed JWA expression in spinal cord tissues of SOD1G93A transgenic mice by qPCR. JWA mRNA expression was significantly downregulated in the spinal cords
+of ALS model mice. While no significant difference was
+observed at the 90-day time point, its levels were correlated with disease progression at later stages, reaching
+the lowest point at the end stage (Fig. 1D). Concordant
+results from RNA sequencing and proteomic analysis
+revealed that JWA expression at both the transcript and
+protein levels was dysregulated in ALS and exhibited
+a dynamic pattern associated with disease progression
+
+(Fig. 1E and F, Additional File 1: Fig. S2). In addition,
+integrated omics analysis revealed that the number of differentially expressed genes and proteins increased progressively with disease progression (Additional File 1: Fig.
+S2). Similarly, JWA immunostaining revealed decreased
+protein expression that was significantly correlated with
+disease stage (Fig. 1G and H). Together, these results
+demonstrate the synchronized downregulation of JWA in
+ALS and suggest its potential neuroprotective role during
+disease progression.
+JP1 ameliorates motor phenotypes and extends survival in
+SOD1-G93A mice
+
+To investigate the correlation between JWA dynamics
+and ALS progression, SOD1-G93A mice were treated
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+with JP1 via intraperitoneal injection, and its effects on
+survival, body weight, and motor function were assessed
+(Fig. 2A). Compared with WT controls, ALS mice exhibited reduced survival (Fig. 2B, C) and decreased body
+
+Page 7 of 21
+
+weight beginning at week 14 (Fig. 2D). The mean disease onset and survival times of the ALS model mice
+were 99.70 ± 2.63 and 148.30 ± 7.39 days, respectively.
+After treatment with 50, 150, and 300 mg/kg of JP1, the
+
+Fig. 2 JP1 ameliorates motor phenotypes and extends survival in SOD1-G93A mice. (A) Schematic diagram of the injections and the behavioral testing
+timeline. (B, C) Kaplan‒Meier survival curves and disease onset/survival timetable for the model group and SOD1-G93A mice treated with different doses
+of JP1 (n = 10). (D) Body weight curves for the model group and SOD1-G93A mice treated with different doses of JP1 (n = 10). abcd were used to indicate
+the differences in comparisons among the each groups. Statistical significance (p < 0.05) is indicated as follows: a, ALS vs. WT; b, ALS vs. ALS + 50 mg/
+kg of JP1; c, ALS vs. ALS + 150 mg/kg of JP1; d, ALS vs. ALS + 300 mg/kg of JP1. (E, F) Behavioral changes at different time points for the model group
+and SOD1-G93A mice treated with different doses of JP1: rotarod latency (E) and grip strength analysis (F) (n = 10). (G-I) Behavioral changes at 120 days
+(symptomatic stage) for the model group and SOD1-G93A mice treated with different doses of JP1: gait analysis (G, H) and grip strength (I). The results
+were analysed using an unpaired t test. Data are presented as the mean ± SD, and significance is indicated. *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.001.
+NS = not significant (p > 0.05)
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+Fig. 3 (See legend on next page.)
+
+Page 8 of 21
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+Page 9 of 21
+
+(See figure on previous page.)
+Fig. 3 Targeted binding of JP1 to integrin αVβ3 in the spinal cords of SOD1-G93A mice. (A) JP1 molecular docking binding conformation with integrin
+αVβ3. (B, C) RT‒qPCR analysis of dynamic mRNA levels of the αV-encoding gene Itgav (B) and the β3-encoding gene Itgb3 (C) in WT and SOD1-G93A mice.
+(D, E) Western blot analysis and quantification of αV and β3 protein expression levels in SOD1-G93A mice at different disease stages. (F-K) Western blot
+analysis of αV and β3 protein levels in the spinal cord tissues of the ALS model mice and JP1-treated mice was performed at 90 days (F-G), 120 days (H-I),
+and end-stage (J-K), with the corresponding quantitative analysis. (L) Immunofluorescence staining and neuronal colocalization of αV in the lumbar spinal
+cords of ALS mice and JP1-treated mice at different stages. The white arrow indicates the colocalization of αV and NeuN. Scale bar: 25 μm. (M) Quantification of the mean αV intensity inside NeuN positive cells. *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.001. NS = not significant (p > 0.05)
+
+survival time of the ALS mice increased to 148.30 ± 5.91,
+160.20 ± 3.01, and 152.40 ± 4.88 days, respectively. Dose‒
+response studies revealed that 150 mg/kg of JP1 significantly delayed disease onset and extended survival
+(p < 0.001; Fig. 2B), whereas 50 and 300 mg/kg of JP1
+elicited no significant effects. The mice in the JP1-treated
+group lost weight beginning at week 13; however, no dose
+of JP1 was able to prevent this reduction in weight compared with that in the ALS model group (Fig. 2D). ALS
+mice exhibited impaired motor function across all tests
+(grip strength, rotarod, pole test, gait analysis; Fig. 2E-I).
+At a dose of 150 mg/kg, JP1 significantly improved motor
+performance, whereas 50 mg/kg of JP1 had no effect.
+Thus, 150 mg/kg was established as the optimal dose for
+subsequent experiments.
+JP1 targets integrins to enter SOD1-G93A mice spinal
+motor neurons and exerts regulatory effects on JWA kinase
+activity
+
+Previous studies have shown that JP1 specifically targets integrin αVβ3 via its RGD motif and suppresses its
+expression [30]. To investigate the targeting ability of
+JP1 in ALS, we first examined the binding conformation of JP1 with integrin αVβ3 through molecular docking. JP1 binds precisely to the hydrophobic binding
+pocket of integrin αVβ3, resulting in the formation of a
+stable spatial conformation. The interaction between JP1
+and integrin αVβ3 is primarily maintained by hydrogen
+bonds and hydrophobic forces, with a binding energy of
+-7.46 kcal/mol, indicating a strong spontaneous binding affinity (Fig. 3A). RT-qPCR analysis revealed that
+the mRNA levels of Itgav and Itgb3 were significantly
+elevated at 120 days (symptomatic stage) compared
+with those in age-matched WT mice (p < 0.0001), but
+decreased at the end-stage (p < 0.05) (Fig. 3B, C). Consistently, Western blot analysis revealed that αV and β3
+protein levels were significantly higher at 120 days than
+at 90 days and remained high at the end stage (Fig. 3D,
+E). Compared with no treatment, JP1 treatment significantly downregulated αV and β3 protein expression at 90
+days, 120 days, and the end stage (p < 0.01) (Fig. 3F-K). To
+further confirm the cellular localization of integrin αVβ3
+and its targeting by JP1, we performed immunofluorescence staining for αV and its colocalization with the
+neuronal marker NeuN in the spinal cord (Fig. 3L). αV
+signals were markedly increased in the spinal neurons of
+the ALS mice at 120 days and markedly reduced at the
+
+end-stage. Notably, JP1 treatment significantly reduced
+αV fluorescence intensity in spinal neurons at all time
+points examined. Quantitative analysis of αV intensity
+within NeuN-positive cells further confirmed that JP1
+treatment significantly decreased integrin αV expression
+in neurons (Fig. 3M). These findings demonstrate that
+JP1 crosses the blood–brain barrier, binds to αVβ3 integrin in the spinal cord, and exerts neuroprotective effects.
+JP1 increases cellular autophagy levels in SOD1-G93A
+transgenic mice
+
+To investigate JP1’s mechanism in ALS, we evaluated
+its effect on mitophagy in SOD1-G93A mice. Western
+blot and RT-qPCR analyses of the autophagy markers
+Map1lc3b/LC3B and Sqstm1/p62 in spinal cord tissues
+revealed a biphasic autophagic response during disease
+progression: autophagy was enhanced at 90 days (as evidenced by increased Map1lc3b/LC3B expression and
+decreased Sqstm1/p62 expression; p < 0.01) but weakened
+at 120 days and the end stage (as evidenced by decreased
+Map1lc3b/LC3B expression and increased Sqstm1/p62
+expression; p < 0.01) (Fig. 4A-D). Although JP1 treatment
+did not significantly improve these effects at the 90-day
+time point, it counteracted these changes at the 120-day
+and end-stage time points, attenuating Map1lc3b/LC3B
+downregulation and Sqstm1/p62 upregulation (p < 0.05)
+(Fig. 4E-J, O-P). These findings indicate that autophagic
+flux is restored by JP1 at the later stages of disease. At
+the symptomatic stage (120 days), immunofluorescence
+staining revealed fewer LC3B puncta (autophagosomes)
+and less LC3B–NeuN colocalization in SOD1-G93A
+mice, both of which were increased by JP1 treatment
+(Fig. 4M, N). Transmission electron microscopy further
+demonstrated that JP1 alleviated mitochondrial vacuolization and cristae disruption, increased the number of
+autophagosomes, and reduced the number of abnormal
+mitochondria (Fig. 4K, L). These findings indicate that
+autophagic flux is restored by JP1 at the later stages of
+disease. To systematically reveal the mechanism by which
+JP1 ameliorates ALS progression, multiomics analysis was performed on spinal cords of ALS mice with or
+without JP1 treatment across disease stages. The number
+of DEGs and DEPs increased in a time-dependent manner. PCA revealed that the JP1-treated samples shifted
+toward the wild-type profile beginning at 120 days (Additional File 1: Fig. S3). GSEA and KEGG analyses revealed
+significant enrichment of autophagy-related genes in the
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+Fig. 4 (See legend on next page.)
+
+Page 10 of 21
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+Page 11 of 21
+
+(See figure on previous page.)
+Fig. 4 JP1 increases cellular autophagy levels in SOD1-G93A transgenic mice. (A, B) RT‒qPCR analysis of the dynamic levels of Sqstm1 and Map1lc3b in
+SOD1-G93A mice at different time points (90 days, 120 days, and after death) (n = 4). (C, D) Western blot analysis of p62 and LC3B protein levels in the spinal
+cord tissues from SOD1-G93A mice at different time points (C) and the corresponding quantitative analysis (D) (n = 3). (E-J) Western blot analysis of p62
+and LC3B protein levels in spinal cord tissues from WT mice, SOD1-G93A mice, and JP1-treated mice at 90 days (E), 120 days (G), and at the end stage (I),
+along with the results of the quantitative analysis (F, H, J) (n = 3). (K, L) TEM examination of mitochondrial ultrastructure and autophagosomes in the spinal
+cord tissues of model and JP1-treated SOD1-G93A mice at different stages (K) and the corresponding quantitative analysis of abnormal mitochondria (L).
+Red arrows: damaged mitochondria (swelling, cristae disruption, and vacuolization); green arrows: mitophagosomes; blue arrows: lysosomes (scale bar
+= 2 μm, n = 3). (M, N) Immunofluorescence detection of LC3B autophagosomes (red), neurons (green), and DAPI-stained nuclei (blue) in spinal cord tissues
+from 120-day-old WT, model, and JP1-treated SOD1-G93A mice, the white arrow indicates the colocalization of LC3B and NeuN (M) (scale bar = 25 μm),
+and the quantification of the mean LC3B intensity inside NeuN positive cells (N). (O, P) RT‒qPCR analysis of Sqstm1 and Map1lc3b mRNA levels in WT,
+SOD1-G93A, and JP1-treated mice at 120 days (n = 4). *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.001. NS = not significant (p > 0.05)
+
+JP1-treated group (Additional File 1: Fig. S4), providing
+bioinformatics evidence that JP1 exerts neuroprotective
+effects by restoring autophagic flux. Together, these findings indicate that JP1 reactivates impaired autophagy/
+mitophagy, attenuates mitochondrial damage, and may
+thereby slow disease progression in SOD1-G93A mice.
+JP1 activates the Keap1-Nrf2-ARE pathway to regulate
+autophagic flux and temporally ameliorate oxidative stress
+in the spinal cords of SOD1-G93A transgenic mice
+
+To investigate whether JP1 ameliorates oxidative stress
+and cellular autophagy in SOD1-G93A transgenic mice
+via Nrf2-ARE signalling pathway activation, we systematically evaluated the temporal changes in key molecules in this pathway and downstream oxidative stress
+markers. The expression profiles of Nrf2 signalling
+pathway-related genes in the spinal cords of 120-dayold mice differed among the WT, ALS model, and JP1treated groups (Fig. 5A). The expression profiles of Nrf2
+pathway-related genes in the JP1-treated group more
+closely resembled those in the WT group. KEGG and
+GSE enrichment analyses further confirmed the regulatory effect of JP1 on the Nrf2-ARE signalling pathway (Additional File 1: Fig. S5). Western blot analysis of
+nuclear‑enriched and cytoplasmic‑enriched fractions was
+performed to evaluate Nrf2 and Keap1 protein levels in
+the spinal cord tissues of SOD1‑G93A mice. To validate
+the efficiency of subcellular fractionation, nuclear and
+cytoplasmic fractions were co‑loaded on the same gel
+and blotted for Lamin B1 (nuclear) and β‑actin (cytoplasmic). Nuclear‑enriched fractions showed marked
+enrichment of Lamin B1 and relative depletion of β‑actin,
+whereas cytoplasmic‑enriched fractions exhibited the
+opposite pattern, confirming successful fractionation
+despite minor cross‑contamination (Additional File 1:
+Fig. S6). In SOD1‑G93A mice, nuclear Nrf2 protein levels progressively decreased with disease progression
+(p < 0.05), whereas cytoplasmic Keap1 protein levels
+gradually increased (p < 0.05) (Fig. 5B–C). At the 120‑day
+symptomatic stage, JP1 treatment significantly increased
+nuclear Nrf2 protein levels and reduced cytoplasmic
+Keap1 protein levels compared with untreated ALS mice
+(Fig. 5D–E). Quantitative analysis of the Nrf2/Lamin B1
+
+ratio in nuclear‑enriched fractions further demonstrated
+that JP1 promoted Nrf2 nuclear translocation (p < 0.01)
+(Fig. 5E). We next measured the protein levels of ERK1/2,
+p-ERK1/2, Cul3, HO-1, and NQO1 (Fig. 5F-I). In
+SOD1-G93A mice, p-ERK1/2 levels gradually decreased
+(p < 0.01) whereas ERK levels remained stable (p > 0.05),
+and Cul3 expression gradually increased (p < 0.05); moreover, HO-1 and NQO1 levels progressively decreased
+(p < 0.05) (Fig. 5F-G). At 120 days, compared with the
+ALS model group, the JP1-treated group had increased
+the p-ERK1/2/ERK1/2 levels, suppressed Cul3 expression, and upregulated HO-1 and NQO1 levels (Fig. 5HI). Further RT-qPCR analysis at the 120-day symptomatic
+stage revealed that, compared with the wild-type control
+group, the ALS model group exhibited increased mRNA
+levels of Cul3 and Keap1, but decreased mRNA levels of
+Nfe2l2, Nqo1, and Hmox1 (Fig. 5J-N). JP1 treatment significantly upregulated the expression of Nfe2l2, Nqo1,
+and Hmox1 (p < 0.05 or p < 0.01), but did not alter the
+mRNA levels of Cul3 or Keap1 (Fig. 5J-N). Nrf2 nuclear
+localization progressively decreased in the ALS model
+mice as the disease stage progressed, whereas JP1 treatment increased Nrf2 nuclear accumulation at all stages
+(Fig. 5O). Quantitative analysis of the Nrf2 nuclear/
+cytoplasmic fluorescence intensity ratio confirmed that
+JP1 significantly increased Nrf2 nuclear translocation
+(p < 0.05) (Fig. 5P). To confirm the functional output of
+Nrf2 pathway activation, we detected oxidative stress
+markers. The results revealed that total SOD activity in the spinal cord of SOD1-G93A mice progressively
+decreased with disease progression (Additional File 1:
+Fig. S7A-B), whereas the content of the lipid peroxidation
+product MDA significantly increased (Additional File 1:
+Fig. S7C-D). JP1 treatment effectively improved these
+indicators, as shown by an increase in SOD activity and
+a reduction in MDA levels (p < 0.05). Furthermore, at the
+120-day symptomatic stage, JP1 significantly upregulated
+the mRNA level of the antioxidant gene Gpx1 and simultaneously suppressed the mRNA level of the pro-oxidant
+gene Nos2 (p < 0.01) (Additional File 1: Fig. S7E-F).
+To validate that this pathway is required for JP1’s neuroprotection, we co‑administered the specific Nrf2
+inhibitor ML385 to ALS mice. Survival analysis (Fig. 6A)
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+Fig. 5 (See legend on next page.)
+
+Page 12 of 21
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+Page 13 of 21
+
+(See figure on previous page.)
+Fig. 5 JP1 activates the Keap1-Nrf2-ARE pathway to regulate autophagic flux and temporally ameliorate oxidative stress in the spinal cords of SOD1-G93A
+transgenic mice. (A) Heatmap showing the expression profiles of Nrf2 signalling pathway-related genes in the spinal cord tissues of 120-day-old mice.
+The intensity indicates the gene expression level (red: high expression; blue: low expression). (B–E) Western blot analysis confirmed the protein levels of
+nuclear Nrf2 and cytoplasmic Keap1 in the spinal cord tissues of SOD1-G93A mice at different time points (B) and in those of WT mice, ALS model mice,
+and JP1-treated mice at 120 days (D). The results of the quantitative analysis (C, E) (n = 3). (F–I) Protein levels of ERK1/2, p-ERK1/2, Cul3, HO-1, and NQO1
+protein levels in the spinal cord tissues of the SOD1-G93A mice at different time points (F) and in those of the WT, SOD1-G93A, and JP1-treated mice at 120
+days (H). The results of the quantitative analysis (G, I) (n = 3). (J-N) RT‒qPCR analysis of Cul3, Keap1, Nfe2l2, Nqo1, and Hmox1 mRNA levels in WT, SOD1-G93A,
+and JP1-treated mice at 120 days (n = 4). (O-P) Immunofluorescence detection of Nrf2 (green) and DAPI-stained nuclei (blue) in the spinal cord tissues of
+the model group/JP1-treated mice at different stages (O), and quantification of the Nrf2 nuclear/cytoplasmic fluorescence intensity ratio (P). Scale bar
+= 25 μm. *p < 0.05, **p < 0.01, ***p < 0.001. NS = not significant (p > 0.05)
+
+showed ML385 accelerated disease progression (onset:
+94.7 ± 1.83 days, p < 0.01; survival: 141.0 ± 2.55 days,
+p < 0.01). The JP1 + ML385 combination group did not
+differ from the model group (p > 0.05) but had reduced
+survival compared with JP1 alone (p < 0.001). ML385
+reversed the survival‑prolonging effect of JP1 in ALS
+mice. The motor‑function improvement conferred by
+JP1 was abolished by ML385 co‑administration, as
+the JP1 + ML385 group did not differ from the model
+group, whereas ML385 alone worsened motor performance (Fig. 6B–C; Additional File 1: Fig. S8A-C). At
+the molecular level, JP1 reduced p62 levels, increased
+LC3B expression, and enhanced LC3B puncta colocalization with neurons. Conversely, ML385 alone exerted
+opposite effects. Notably, co‑administration of ML385
+abolished the JP1‑mediated autophagic improvement,
+as the JP1 + ML385 group showed comparable results
+to the model group (Fig. 6D–G). TEM confirmed that
+JP1 increased autophagosome formation and improved
+mitochondrial ultrastructure, effects blocked by ML385
+(Fig. 6H–I). Regarding Nrf2 signaling, JP1 increased
+p-ERK1/2, decreased Cul3, and upregulated HO-1 and
+NQO1; ML385 reversed these changes (Fig. 6J–K).
+Immunofluorescence further demonstrated that JP1enhanced Nrf2 nuclear translocation was abolished
+by ML385 (Fig. 6L–M). Furthermore, ML385 reversed
+JP1‑induced amelioration of oxidative stress markers
+(Additional File 1: Fig. S8D-G). Collectively, these findings demonstrate that JP1 activates the Keap1‑Nrf2‑ARE
+pathway to regulate autophagic flux and alleviate oxidative stress, and that pharmacological inhibition of Nrf2
+by ML385 reverses JP1‑mediated neuroprotection, confirming that the therapeutic effects of JP1 depend on
+Nrf2 pathway activation.
+JP1 treatment attenuates neuronal apoptosis and protects
+neuronal integrity in SOD1-G93A mice
+
+To evaluate the neuroprotective effects of JP1 on motor
+neurons in SOD1-G93A mice, we assessed neuronal
+apoptosis and structural integrity at the morphological and molecular levels. TUNEL staining revealed significantly more apoptotic neurons in the spinal anterior
+horns of SOD1-G93A mice than in those of wild-type
+controls at 120 days (p < 0.001); notably, JP1 treatment
+
+significantly reduced this number (p < 0.05), indicating its capacity to inhibit neuronal apoptosis (Fig. 7A,
+C). Nissl staining further confirmed significant motor
+neuron loss in the ALS model mice, characterized by a
+decrease in the number of Nissl bodies, whereas JP1
+treatment significantly preserved the number of neurons
+and restored typical Nissl body structures, reflecting a
+protective effect on neuronal metabolic activity (Fig. 7B,
+D). Molecular analysis revealed that the expression of the
+proapoptotic gene Bax was upregulated and that of the
+antiapoptotic gene Bcl-2 was downregulated in the spinal cords of SOD1-G93A mice (p < 0.05; p < 0.001); moreover, JP1 treatment significantly reversed this imbalance
+(p < 0.05), supporting its role in inhibiting apoptosis
+at the transcriptional level (Fig. 7E, F). Ultrastructural
+examination by TEM demonstrated characteristic apoptotic features in SOD1-G93A neurons, including nuclear
+chromatin condensation and marginalization, along with
+blurred synaptic structures and reduced numbers of synaptic vesicles. JP1 treatment markedly ameliorated these
+pathologies, as evidenced by improved nuclear morphology, well-preserved synaptic architecture, and an
+increased number of synaptic vesicles, demonstrating the
+ability of JP1 to maintain neuronal ultrastructural integrity (Fig. 7G, H). Consistently, ML385 co‑administration
+completely reversed the anti‑apoptotic and neuroprotective effects of JP1, as the JP1 + ML385 group showed
+no significant differences from the untreated ALS model
+group in terms of surviving motor neuron counts, neuronal ultrastructure, or TUNEL‑positive apoptotic cells
+(Additional File 1: Fig. S9). Together, these findings demonstrate that JP1 exerts neuroprotective effects by inhibiting motor neuron apoptosis and preserving neuronal
+structural integrity in SOD1-G93A mice, and that this
+protection is abolished by Nrf2 inhibition, thereby establishing a comprehensive biological basis for its therapeutic potential.
+JP1 regulates metabolic and inflammatory pathways in
+ALS mice without affecting liver or kidney function
+
+To evaluate the systemic effects and safety of JP1 in
+120-day-old SOD1-G93A mice, serum biochemical parameters were measured to assess its impact on
+organ function. JP1 significantly reduced serum creatine
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+Fig. 6 (See legend on next page.)
+
+Page 14 of 21
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+Page 15 of 21
+
+(See figure on previous page.)
+Fig. 6 ML385 intervention validated the core role of the Nrf2 pathway in the therapeutic effects of ALS and JP1. (A) Kaplan‒Meier survival curves of the
+ALS model mice, ML385-treated mice, JP1-treated mice, and JP1 + ML385-cotreated mice (n = 5). (B-C) Behavioural assessments of SOD1-G93A mice at
+day 120: rotarod test (B) and pole test (C) (n = 10). (D-E) Representative Western blots (D) and quantitative analysis (E) of autophagy-related proteins p62
+and LC3B in the spinal cord tissues of the indicated groups on day 120. (F-G) Representative immunofluorescence double-staining images (F) showing
+the localization of autophagosomes (LC3B, red) within neurons (NeuN, green) in the lumbar spinal cord and quantification of the mean LC3B fluorescence
+intensity within NeuN-positive cells (G). Scale bar = 25 μm. (H-I) Transmission electron microscopy images (H) showing mitochondrial ultrastructure and
+autophagosomes in spinal cord tissues at day 120, and quantification of abnormal mitochondria (I). Red arrows indicate damaged mitochondria; green
+arrows indicate autophagosomes, and blue arrows indicate lysosomes. Scale bars = 2 μm (overview) and 500 nm (enlarged view). (J-K) Representative
+Western blots (J) and quantitative analysis (K) of ERK1/2, p-ERK1/2, Cul3, HO-1, and NQO1 protein expression levels in the spinal cord tissues of the indicated groups at day 120. (L-M) Representative immunofluorescence images (L) showing subcellular localization of Nrf2 (green) in the spinal cord tissues,
+and quantification of the Nrf2 nuclear/cytoplasmic fluorescence intensity ratio (M). Scale bar = 25 μm. Data are presented as mean ± SEM, n = 3. *p < 0.05,
+**p < 0.01, ***p < 0.001, ****p < 0.0001. NS, not significant (p > 0.05)
+
+kinase (CK) and CK-MB levels (p < 0.05; Fig. 8D, E)
+and increased SOD levels (p < 0.05; Fig. 8B) but did not
+increase total protein or albumin levels (Fig. 8C). Crucially, no significant differences were observed in liver
+(ALT, AST) or kidney (CREA, BUN) function parameters (Fig. 8A), which indicates that there was no detectable organ toxicity. At the systemic inflammation level,
+ELISA-based detection of cytokines in mice spinal cord
+tissue revealed a significant proinflammatory state in
+SOD1-G93A mice, reflected by elevated levels of IL-1β,
+IL-6, TNF-α and the chemokines CCL2 and CCL3
+(p < 0.001). JP1 treatment resulted in significant selective
+immunomodulatory effects. Preliminary bioinformatics analysis results (Additional File 1: Fig. S1G) revealed
+that JWA was positively correlated with M0 macrophages, M1 macrophages, naive B cells, and regulatory
+T cells but negatively correlated with neutrophils and
+resting memory CD4 + T cells. ELISA revealed that JP1
+inhibited the overactivation of activated microglia (the
+proinflammatory M1 phenotype). JP1 also significantly
+reduced the levels of the proinflammatory cytokine IL-1β
+(p < 0.05), which is produced primarily by macrophages
+and monocytes, and the levels of chemokines CCL2 and
+CCL3 (p < 0.05), which are involved in the recruitment of
+monocytes, T cells, and other immune cells. Moreover,
+JP1 further promoted the expression of the anti-inflammatory cytokine IL-10 (p < 0.001), which is produced by
+anti-inflammatory immune cells such as regulatory T
+cells (Tregs) and M2 macrophages. However, JP1 did not
+significantly affect the levels of IL-6 or TNF-α (p > 0.05),
+which are produced mainly by macrophages and T cells
+(Fig. 8F–K). The expression of cytokines such as GM-CSF,
+IL-4, and CCL4 did not significantly change in the ALS
+mice, and JP1 did not affect their expression (Additional
+File 1: Fig. S10). This anti-inflammatory shift suggests
+JP1 exerts synergistic neuroprotection by systemically
+alleviating neuroinflammation. Additionally, JP1 reduces
+muscle damage, selectively modulates inflammation, and
+lacks hepatorenal toxicity, supporting its safety and neuroprotective potential.
+
+Discussion
+Pharmacological treatment for ALS is extremely limited;
+thus, early diagnosis and treatment are particularly essential [41]. Oxidative stress and dysregulated autophagy are
+implicated in the pathogenesis of ALS, in which impaired
+autophagic function combined with abnormal protein
+aggregation and intracellular instability accelerate neurodegeneration [42]. Studies by Zhao X have confirmed
+that JWA, which functions in the inhibition of NCOA4mediated ferritinophagy and the alleviation of DA neuron ferroptosis, is a key regulatory factor in PD pathology
+[43]. Although neurodegenerative diseases have distinct
+pathological features, they share a common pathological
+chain from cellular homeostasis imbalance to neuronal
+death. We demonstrate synchronized JWA expression
+patterns in ALS and establish the therapeutic potential
+of JP1 peptide intervention. Notably, our work is the first
+to connect JP1 with the coordinated regulation of both
+autophagy and oxidative stress in an ALS model and to
+clarify the dual regulatory capacity of the Keap1-Nrf2ARE pathway. Our study suggests that JWA is an important regulator of autophagy and antioxidant stress in ALS
+neurons and may provide a new intervention strategy for
+ALS treatment that integrates pathway targeting, oxidative stress and autophagy regulation.
+JWA, an environmentally responsive gene, plays multiple roles in maintaining cellular homeostasis. JWA
+regulates antioxidant stress and cellular autophagy by
+reducing ROS generation and increasing glutathione
+and glutathione peroxidase levels [21, 34]. Recent studies
+have also indicated that JWA is crucial for neuronal survival [23, 44]. This study is the first to validate a synchronized decrease in JWA expression in patients with ALS
+and SOD1-G93A mice that is closely associated with disease progression, prognosis, and clinical phenotype. GEO
+data revealed significantly lower JWA mRNA levels in
+ALS patients, with higher levels observed in limb-onset
+cases than in bulbar-onset cases; the latter are linked
+to poorer prognosis due to respiratory and swallowing
+impairment [45], which suggests that the neuroprotective effects of JWA may slow disease progression. Survival analysis confirmed the prognostic relevance of JWA.
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+Page 16 of 21
+
+Fig. 7 JP1 treatment attenuated neuronal apoptosis and protected neuronal integrity in SOD1-G93A mice. (A, C) Representative TUNEL-stained sections
+of the anterior horn (A) and quantitative analysis of apoptotic neurons (C) in the spinal cords of WT mice, SOD1-G93A model mice, and JP1-treated mice
+at 120 days (symptomatic stage) (scale bar = 25 μm). (B, D) Representative Nissl-stained sections of the anterior horn (B) and quantitative analysis of surviving neurons (D) in the spinal cords of WT, SOD1-G93A, and JP1-treated mice at 120 days. (E, F) RT‒qPCR analysis of the mRNA levels of the apoptosis
+genes Bax and Bcl-2 in WT, SOD1-G93A, and JP1-treated mice at 120 days (symptomatic stage) (n = 4). (G, H) TEM examination of neuronal structure (G) and
+synaptic structures (H) in the spinal cords of 120-day-old WT, model group, and JP1-treated SOD1-G93A mice (scale bar = 2 μm / 1 μm) (n = 3). *p < 0.05,
+**p < 0.01, ***p < 0.001. NS = not significant (p > 0.05)
+
+In SOD1-G93A mice, JWA mRNA and protein levels
+progressively decreased with disease progression, which
+mirrors patient observations and indicates that “insufficient protective downregulation” is a conserved feature
+of ALS. Dose‒response experiments revealed 150 mg/
+kg as the optimal JP1 dose, which significantly delayed
+onset, prolonged survival, and improved motor function. Lower doses were ineffective, and higher doses conferred no additional benefit, which underscores the need
+for precise dosing in targeted ALS therapy. Although
+JP1 improved motor performance and survival, it did
+not reverse weight loss or fully halt disease progression,
+
+which is consistent with clinical ALS features in which
+weight loss, driven by dysphagia and muscle wasting, is
+correlated with poor prognosis [46]. This implies that JP1
+primarily targets motor neuron protection with limited
+systemic metabolic influence, which highlights the future
+need for combined strategies that address both central
+neuroprotection and peripheral metabolic support [47].
+A major challenge in ALS treatment is poor blood–
+brain barrier (BBB) penetration by therapeutic agents
+[48]. This study demonstrated that JP1 effectively crosses
+the BBB and accumulates in neurons by targeting integrin
+αVβ3, through which it exerts kinase-regulatory effects.
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+Page 17 of 21
+
+Fig. 8 JP1 targets the regulation of metabolic and inflammatory pathways in ALS mice. (A) Blood biochemical parameters of liver and kidney function in
+WT mice, SOD1-G93A model mice, and JP1-treated mice at 120 days (n = 6). (B–E) Blood biochemical analysis of SOD (B), nutritional parameters (C), CK (D),
+and CK-MB (E) levels in WT mice, ALS model mice, and JP1-treated mice at 120 days (n = 6). (F-K) ELISA analysis of cytokine levels in the spinal cord tissues
+of WT mice, ALS model mice, and JP1-treated mice at 120 days: IL-1β (F), CCL2 (G), CCL3 (H), IL-6 (I), IL-10 (J), and TNF-α (K) (n = 6). *p < 0.05, **p < 0.01,
+***p < 0.001. NS = not significant (p > 0.05)
+
+Xie Z et al. established JP1 as an αVβ3-specific peptide
+with efficacy in ocular diseases and melanoma [29, 30].
+Recent studies have indicated that αVβ3 is upregulated in
+ALS motor neurons under endoplasmic reticulum stress
+[31] and that its inhibitory peptide C16 ameliorates neuroinflammation in ALS models [49]. We further discovered that in the spinal cords of SOD1-G93A mice, αVβ3
+expression, which was upregulated prior to the appearance of symptoms, peaked when symptoms were present
+and remained elevated until the end stage, which is consistent with JWA downregulation and provides a spatiotemporal window for targeting JP1. Immunofluorescence
+confirmed that αVβ3 was primarily localized to neurons,
+which enabled direct motor neuron (MN) targeting while
+minimizing peripheral effects. This targeting mechanism offers a significant translational advantage. Unlike
+conventional drugs such as riluzole, which require high
+doses because of poor BBB penetration, JP1 achieves central enrichment at low doses via active αVβ3 targeting,
+potentially reducing peripheral toxicity and facilitating
+preclinical safety evaluation.
+Oxidative stress and autophagic dysfunction are central
+to the pathogenesis of ALS. Elevated levels of oxidative
+markers and mutant SOD1 impair redox homeostasis,
+
+promote mitochondrial dysfunction, and drive toxic protein aggregation [50, 51]. Autophagy is crucial for maintaining protein homeostasis, and its dysfunction is
+closely related to neurodegeneration in individuals with
+ALS [52]. In ALS, mutations in pathogenic genes such
+as SOD1 lead to abnormal aggregation of misfolded
+proteins, which results in the formation of neurotoxic
+inclusions. The obstruction of the autophagy–lysosome
+clearance mechanism further exacerbates the proteostasis imbalance [9, 27, 53]. SQSTM1 is a major component of cytoplasmic inclusions in neurons and glial cells
+and is a characteristic of many neurological diseases,
+such as Alzheimer’s disease and Parkinson’s disease [54].
+SQSTM1-positive inclusions are found in most ALS and
+FTD patients and overlap with inclusions that are also
+positive for ubiquitin and TARDBP/TDP-43. Compared
+with individuals with sporadic ALS, individuals with
+disease-associated C9orf72 autophagy mutations present
+a significantly greater burden of SQSTM1-positive glial
+inclusions [55]. In patients with sALS, LC3 and SQSTM1
+surround neuronal inclusions, indicating autophagic
+failure [11], whereas TARDBP-containing ubiquitinpositive inclusions further link defects in proteostasis to
+autophagy dysregulation [13]. Cellular stress responses
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+such as oxidative stress and endoplasmic reticulum
+stress are also intertwined with autophagic dysfunction; consequently, these responses collectively promote
+neuronal damage [56]. In SOD1-G93A mice, the degree
+of autophagic activity in the spinal cord shifted dynamically and increased at 90 days but decreased thereafter.
+JP1 treatment restored autophagic flux at the symptomatic and end-stages, increased autophagosome formation
+and mitophagy, and reduced mitochondrial damage and
+the number of toxic protein aggregates. Concurrently,
+JP1 temporally increased SOD activity, decreased MDA
+levels, and alleviated oxidative injury, which confirms its
+dual neuroprotective role via the coordinated regulation
+of autophagy and oxidative stress.
+As the core regulatory mechanism of cellular antioxidant stress, the Keap1-Nrf2-ARE pathway has recently
+been shown to interact with the autophagy pathway and
+has become an important target for neuroprotective
+therapy [57, 58]. This also explains why JP1 can simultaneously improve both pathological abnormalities rather
+than regulate a single pathway in isolation. We confirmed
+that JP1-mediated activation of the Keap1-Nrf2-ARE
+pathway significantly increased cellular autophagy and
+oxidative stress damage in the MNs of the spinal cord in
+SOD1-G93A mice, constituting a key mechanism for its
+neuroprotective effects. In SOD1-G93A mice, dysfunction of the Keap1-Nrf2-ARE pathway persists throughout the disease course. At the symptomatic stage (120
+days) and end-stage, the expression of Nfe2l2 and its
+downstream target genes Hmox1 and Nqo1 at both the
+transcriptional and protein levels is continuously suppressed. During the progression of ALS, the endogenous antioxidant defense system in MNs is weakened
+early in the disease process and eventually collapses and
+is unable to compensate for the increase in oxidative
+stress [59]. Postmortem analysis of patients with ALS
+has revealed reduced Nrf2 protein levels in the motor
+cortex and spinal cord but increased Keap1 mRNA levels in the motor cortex [60]. Nrf2 protein levels are also
+reduced in primary MN cultures from SOD1-G93A
+transgenic mice [61], whereas Nfe2l2 overexpression in
+NSC-34 SOD1-G93A cells was shown to significantly
+reduce OS and increase cell survival [62]. Our study confirms that JP1 treatment effectively counteracts this effect
+and promotes Nrf2 nuclear translocation. Importantly,
+nuclear–cytoplasmic fractionation validated by Lamin
+B1 and β-actin demonstrated effective enrichment of
+nuclear and cytoplasmic fractions, supporting the reliability of the observed Nrf2 nuclear translocation. The
+activation effect of JP1 is not solely achieved through
+transcriptional regulation, as the mRNA levels of Keap1
+and Cul3 did not significantly change. Instead, JP1 significantly reduced cytoplasmic Keap1 protein levels but
+increased ERK phosphorylation. JP1 treatment increased
+
+Page 18 of 21
+
+SOD activity, reduced MDA levels in the spinal cord tissues, and coordinately regulated Gpx1 and Nos2 expression, which reshaped redox homeostasis. Notably, a
+synergistic effect was observed between the antioxidant
+effects mediated by JP1 and the improvement in autophagy function: Nrf2 activation alleviated oxidative stress,
+providing a favorable environment for autophagy, while
+the restoration of autophagic flux helped clear oxidative
+damage products, resulting in the formation of a beneficial cycle. The regulatory effect of Nrf2 on the expression
+of several autophagy-related genes further suggests that
+complex crosstalk between these two pathways warrants
+in-depth study. Moreover, the Nrf2 inhibitor ML385
+reversed JP1-mediated protection against ALS progression, motor dysfunction, autophagy impairment, oxidative stress, and motor neuron loss, verifying that the
+therapeutic effects of JP1 are dependent on Nrf2 pathway
+activation. This study mechanistically elucidates the neuroprotective pathway by which JP1 coordinately regulates
+autophagy and oxidative stress through the Keap1-Nrf2ARE axis and provides experimental evidence for the
+development of Nrf2-targeted ALS treatment strategies.
+The levels of creatine kinase (CK) and its isoenzyme
+CK-MB, which are established markers of muscle injury
+that are elevated in more than half of ALS patients [63],
+were significantly reduced by JP1 treatment in SOD1G93A mice. These findings indicate that JP1 alleviates
+muscle damage, likely through its antioxidant and antiinflammatory properties. However, JP1 did not reverse
+the decreases in total protein or albumin levels, which
+suggests its limited efficacy against late-stage systemic
+malnutrition. At the systemic immune inflammation
+level, JP1 exhibited selective immunomodulatory effects.
+ALS is not an isolated CNS disease but rather a systemic
+disorder with significant peripheral immune abnormalities [64]. We detected significantly elevated levels of proinflammatory cytokines (IL-1β, IL-6, and TNF-α) and
+chemokines (CCL2 and CCL3) in the spinal cord tissues
+of the ALS model mice, confirming the presence of a systemic proinflammatory state. JP1 suppressed the expression of IL-1β, CCL2, and CCL3 and strongly promoted
+the expression of the anti-inflammatory cytokine IL-10
+but had limited effects on the expressions of IL-6 and
+TNF-α. JP1 may preferentially regulate specific immune
+cell subsets (e.g., promoting a shift in macrophages
+from the M1 to the M2 phenotype or enhancing regulatory T-cell function) rather than causing broad immunosuppression. CCL2 and CCL3 are key chemokines
+that function in the recruitment of monocytes/macrophages to inflammatory sites, and CCL2 can increase
+immune cell infiltration at the neuromuscular junctions
+in individuals with ALS [65]. This systemic anti-inflammatory environment undoubtedly synergizes with its
+central neuroprotective effects, jointly delaying disease
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+Page 19 of 21
+
+progression. Critically, JP1 did not significantly affect
+liver or kidney function, which confirms its safety profile
+and highlights its potential for long-term clinical application in ALS treatment.
+This study has several limitations. First, the mechanism
+of JWA downregulation in ALS remains unclear; therefore, future studies should investigate the transcriptional
+and epigenetic regulation of JWA using ChIP-seq and
+methylation analyses. Second, the structural basis of the
+JP1-V3 integrin interaction requires resolution through
+crystallographic studies to guide peptide optimization.
+Third, the efficacy of JP1 should be validated in additional
+ALS models (e.g., C9orf72 and FUS) to confirm its broad
+applicability. The translational potential of JP1 is substantial. Future directions should include the development
+of combination therapies to induce synergistic effects,
+the development of JWA-based prognostic tool kits for
+patient stratification, and the rigorous evaluation of the
+safety and efficacy of JP1 in clinical settings. Our findings
+may reveal a novel axis centred on Nrf2 pathway-mediated regulation of oxidative stress and autophagy; these
+findings open new avenues for understanding and treating ALS.
+
+Supplementary Information
+
+Conclusions
+In summary, this study demonstrates the neuroprotective role of JWA in ALS. The JWA-derived peptide JP1
+targets integrin αVβ3, enters spinal motor neurons in
+SOD1 G93A mice, and improves motor function and survival. Mechanistically, JP1 activates the Keap1-Nrf2-ARE
+pathway, which ameliorates autophagic dysfunction and
+oxidative stress. These findings identify JP1 as a promising therapeutic candidate and provide new mechanistic
+insights for targeted ALS therapy.
+
+Data availability
+The transcriptomics and proteomics datasets generated and analysed during
+the current study are available from the Sciencedata bank (ScienceDB)
+repository under accession number sciencedb-32306 ​(​h​t​​t​p​s​​:​/​/​d​​o​i​​.​o​r​g​/​1​0​.​5​7​7​6​
+0​/​s​c​i​e​n​c​e​d​b​.​3​2​3​0​6​​​)​ [66]. Human transcriptomic data were obtained from the
+Gene Expression Omnibus (GEO) under accession numbers GSE112676 and
+GSE112680 (https:/​/identi​fiers.o​rg/n​cbi/geo:GSE112676; https:​​​//identifie​rs.​org​
+/​ncbi/geo: GSE112680) [67, 68]. The data supporting the findings of this study
+are included in the article and its Additional file 1. Additional data generated
+in this study are available from the corresponding author upon reasonable
+request.
+
+Abbreviations
+ALS	Amyotrophic lateral sclerosis
+fALS	familial ALS
+sALS	sporadic ALS
+Nrf2	Nuclear factor erythroid 2-related factor 2
+ARE	Antioxidant response element
+ROS	Reactive oxygen species
+GSH	Glutathione
+JWA (ARL6IP5)	ADP ribosylation factor like GTPase 6 interacting protein 5
+ER	Endoplasmic reticulum
+ERAD	ER-associated degradation
+RT‒qPCR	Real-time Quantitative PCR
+TEM	Transmission Electron Microscopy
+ELISA	Biochemical Assays and Enzyme-Linked Immunosorbent
+Assay
+MDA	Malondialdehyde
+SOD	Superoxide dismutase
+GEO	Gene Expression Omnibus
+DEGs	Differentially expressed genes
+GO	Gene Ontology
+KEGG	Kyoto Encyclopedia of Genes and Genomes
+ANOVA	Analysis of varianc
+BBB	Blood–brain barrier
+MN	Motor Neuron
+CK	Creatine kinase
+
+The online version contains supplementary material available at ​h​t​t​​p​s​:​/​​/​d​o​​i​.​​o​r​
+g​/​1​0​.​1​1​8​6​/​s​1​2​9​1​6​-​0​2​6​-​0​5​1​1​9​-​w​​​.​ ​​
+Supplementary Material 1: Additional File 1. Figure S1-S10; Table S1
+Supplementary Material 2: Additional File 2: Unedited Gels
+Acknowledgements
+The authors thank all participants who contributed to this study.
+Author contributions
+YZ and YXL: Performed the animal studies, Data analysis, Writing - original
+draft, Writing-review & editing. YZ and QN conceived of the project, and this
+was used to determine the order of coauthorship. SYS, QYL, YNH and PY: Data
+analysis. MZS and XC: Experimental design. JZ, DL, AHZ and CL: Data analysis.
+JWZ and BS: Visualization, Writing-review & editing. QN: Conceptualization,
+Supervision, Project administration. All the authors have directly accessed and
+verified the underlying data reported in the manuscript, contributed to the
+article, and approved the submitted version. All authors read and approved
+the final manuscript.
+Funding
+This study was supported by the National Natural Science Foundation of
+China (82071434); the clinical Research Disease Project of Jiangsu Provincial
+People’s Hospital (DL202410), Jiangsu Provincial People’s Hospital-Zero
+magnetic Medicine Special Project (LC202404) and Jiangsu Province Hospital
+Clinical Capacity Enhancement Project (JSPH-MA-2023-5). The funders had no
+role in the design of the study, data collection, data analysis, or writing of the
+report.
+
+Declarations
+Ethics approval and consent to participate
+The animal procedures were approved by the Institutional Animal Care and
+Use Committee of Nanjing Medical University (IACUC No. 2404043).
+Consent for publication
+All authors have read and approved the final manuscript and agree to its
+publication.
+Competing interests
+The authors declare no competing interests.
+Author details
+1
+Department of Geriatrics, The First Affiliated Hospital of Nanjing Medical
+University, Nanjing Medical University, Nanjing, Jiangsu, China
+2
+Department of Rare Diseases, The First Affiliated Hospital of Nanjing
+Medical University, Nanjing Medical University, Nanjing 210029, Jiangsu,
+China
+3
+State Key Laboratory of Reproductive Medicine, Nanjing Medical
+University, Nanjing, China
+4
+Department of Prenatal Diagnosis, Women’s Hospital of Nanjing Medical
+University, Nanjing Women and Children’s Healthcare Hospital, Nanjing,
+China
+5
+Animal Core Facility of Nanjing Medical University, Nanjing Medical
+University, Nanjing, China
+
+Zhang et al. BMC Medicine
+
+(2026) 24:460
+
+6
+
+Department of Pediatric, The First Affiliated Hospital of Nanjing Medical
+University, Nanjing Medical University, Nanjing, China
+7
+Jiangsu Provincial Key Laboratory of Biological Therapy for Organ Failure,
+Nanjing Medical University, Nanjing, China
+8
+Department of Molecular Cell Biology & Toxicology, Center for Global
+Health, School of Public Health, Nanjing Medical University,
+Nanjing 211166, China
+Received: 10 November 2025 / Accepted: 29 July 2026
+
+References
+1. Ilieva H, Vullaganti M, Kwan J. Advances in molecular pathology, diagnosis, and treatment of amyotrophic lateral sclerosis. BMJ (Clinical Res ed).
+2023;383:e075037.
+2. Jiang S, Xu R. The Current Potential Pathogenesis of Amyotrophic Lateral
+Sclerosis. Mol Neurobiol. 2025;62(1):221–32.
+3. Faller KME, Chaytow H, Gillingwater TH. Targeting common disease
+pathomechanisms to treat amyotrophic lateral sclerosis. Nat reviews Neurol.
+2025;21(2):86–102.
+4. Kim K. Glutathione in the Nervous System as a Potential Therapeutic Target to
+Control the Development and Progression of Amyotrophic Lateral Sclerosis.
+Antioxid (Basel Switzerland). 2021;10(7):1–15.
+5. Cuadrado A, Rojo AI, Wells G, Hayes JD, Cousin SP, Rumsey WL, Attucks
+OC, Franklin S, Levonen AL, Kensler TW, et al. Therapeutic targeting of the
+NRF2 and KEAP1 partnership in chronic diseases. Nat Rev Drug Discovery.
+2019;18(4):295–317.
+6. Jiménez-Villegas J, Ferraiuolo L, Mead RJ, Shaw PJ, Cuadrado A, Rojo AI. NRF2
+as a therapeutic opportunity to impact in the molecular roadmap of ALS.
+Free Radic Biol Med. 2021;173:125–41.
+7. Hemerková P, Vališ M. Role of Oxidative Stress in the Pathogenesis of
+Amyotrophic Lateral Sclerosis: Antioxidant Metalloenzymes and Therapeutic
+Strategies. Biomolecules. 2021;11(3):1–23.
+8. Zhou Y, Tang J, Lan J, Zhang Y, Wang H, Chen Q, Kang Y, Sun Y, Feng X, Wu L, et
+al. Honokiol alleviated neurodegeneration by reducing oxidative stress and
+improving mitochondrial function in mutant SOD1 cellular and mouse models of amyotrophic lateral sclerosis. Acta Pharm Sinica B. 2023;13(2):577–97.
+9. Soto C, Pritzkow S. Protein misfolding, aggregation, and conformational
+strains in neurodegenerative diseases. Nat Neurosci. 2018;21(10):1332–40.
+10. Ionescu A, Altman T, Perlson E. Looking for answers far away from the somathe (un)known axonal functions of TDP-43, and their contribution to early
+NMJ disruption in ALS. Mol neurodegeneration. 2023;18(1):35.
+11. Sasaki S. Autophagy in spinal cord motor neurons in sporadic amyotrophic
+lateral sclerosis. J Neuropathol Exp Neurol. 2011;70(5):349–59.
+12. Arai T, Hasegawa M, Akiyama H, Ikeda K, Nonaka T, Mori H, Mann D, Tsuchiya
+K, Yoshida M, Hashizume Y, et al. TDP-43 is a component of ubiquitin-positive
+tau-negative inclusions in frontotemporal lobar degeneration and amyotrophic lateral sclerosis. Biochem Biophys Res Commun. 2006;351(3):602–11.
+13. Ying Z, Xia Q, Hao Z, Xu D, Wang M, Wang H, Wang G. TARDBP/TDP-43 regulates autophagy in both MTORC1-dependent and MTORC1-independent
+manners. Autophagy. 2016;12(4):707–8.
+14. Ito Y, Yamada M, Tanaka H, Aida K, Tsuruma K, Shimazawa M, Hozumi I,
+Inuzuka T, Takahashi H, Hara H. Involvement of CHOP, an ER-stress apoptotic
+mediator, in both human sporadic ALS and ALS model mice. Neurobiol Dis.
+2009;36(3):470–6.
+15. Atkin JD, Farg MA, Walker AK, McLean C, Tomas D, Horne MK. Endoplasmic
+reticulum stress and induction of the unfolded protein response in human
+sporadic amyotrophic lateral sclerosis. Neurobiol Dis. 2008;30(3):400–7.
+16. Wu W, Qin Q, Ding Y, Zang H, Li DS, Nagarkatti M, Nagarkatti P, Wang W,
+Wang X, Cui T. Autophagy Controls Nrf2-Mediated Dichotomy in Pressure
+Overloaded Hearts. Front Physiol. 2021;12:673145.
+17. Ning B, Hang S, Zhang W, Mao C, Li D. An update on the bridging factors
+connecting autophagy and Nrf2 antioxidant pathway. Front cell Dev biology.
+2023;11:1232241.
+18. Uddin MS, Mamun AA, Jakaria M, Thangapandiyan S, Ahmad J, Rahman MA,
+Mathew B, Abdel-Daim MM, Aleya L. Emerging promise of sulforaphanemediated Nrf2 signaling cascade against neurological disorders. Sci Total
+Environ. 2020;707:135624.
+
+Page 20 of 21
+
+19. Liu C, Rokavec M, Huang Z, Hermeking H. Curcumin activates a ROS/KEAP1/
+NRF2/miR-34a/b/c cascade to suppress colorectal cancer metastasis. Cell
+Death Differ. 2023;30(7):1771–85.
+20. Arslanbaeva L, Bisaglia M. Activation of the Nrf2 Pathway as a Therapeutic
+Strategy for ALS Treatment. Molecules. 2022;27(5):1–16.
+21. Huang S, Shen Q, Mao WG, Li AP, Ye J, Liu QZ, Zou CP, Zhou JW. JWA, a novel
+signaling molecule, involved in the induction of differentiation of human
+myeloid leukemia cells. Biochem Biophys Res Commun. 2006;341(2):440–50.
+22. Wang S, Gong Z, Chen R, Liu Y, Li A, Li G, Zhou J. JWA regulates XRCC1 and
+functions as a novel base excision repair protein in oxidative-stress-induced
+DNA single-strand breaks. Nucleic Acids Res. 2009;37(6):1936–50.
+23. Wang R, Zhao X, Xu J, Wen Y, Li A, Lu M, Zhou J. Astrocytic JWA deletion
+exacerbates dopaminergic neurodegeneration by decreasing glutamate
+transporters in mice. Cell Death Dis. 2018;9(3):352.
+24. Zou L, Che Z, Ding K, Zhang C, Liu X, Wang L, Li A, Zhou J. JAC4 Alleviates
+Rotenone-Induced Parkinson’s Disease through the Inactivation of the NLRP3
+Signal Pathway. Antioxid (Basel Switzerland). 2023;12(5):1134.
+25. Daneshafrooz N, Bagherzadeh Cham M, Majidi M, Panahi B. Identification of
+potentially functional modules and diagnostic genes related to amyotrophic
+lateral sclerosis based on the WGCNA and LASSO algorithms. Sci Rep.
+2022;12(1):20144.
+26. Krshnan L, van de Weijer ML, Carvalho P. Endoplasmic Reticulum-Associated
+Protein Degradation. Cold Spring Harb Perspect Biol. 2022;14(12):a041247.
+27. Qiu D, Wang Q, Wang Z, Chen J, Yan D, Zhou Y, Li A, Zhang R, Wang S, Zhou J.
+RNF185 modulates JWA ubiquitination and promotes gastric cancer metastasis. Biochim et Biophys acta Mol basis disease. 2018;1864(5 Pt A):1552–61.
+28. Jiang LL, Zhu B, Zhao Y, Li X, Liu T, Pina-Crespo J, Zhou L, Xu W, Rodriguez MJ,
+Yu H, et al. Membralin deficiency dysregulates astrocytic glutamate homeostasis leading to ALS-like impairment. J Clin Investig. 2019;129(8):3103–20.
+29. Xie Z, Wu XJ, Cheng RW, Cui JH, Yuan ST, Zhou JW, Liu QH. JP1, a polypeptide
+specifically targeting integrin αVβ3, ameliorates choroidal neovascularization
+and diabetic retinopathy in mice. Acta Pharmacol Sin. 2023;44(4):897–912.
+30. Cui J, Shu C, Xu J, Chen D, Li J, Ding K, Chen M, Li A, He J, Shu Y, et al. JP1 suppresses proliferation and metastasis of melanoma through MEK1/2 mediated
+NEDD4L-SP1-Integrin αvβ3 signaling. Theranostics. 2020;10(18):8036–50.
+31. Misawa H, Morisaki Y. [Motor neuron heterogeneity and selective
+vulnerability in ALS]. Nihon yakurigaku zasshi Folia Pharmacol Japonica.
+2018;152(2):64–9.
+32. Morisaki Y, Niikura M, Watanabe M, Onishi K, Tanabe S, Moriwaki Y, Okuda T,
+Ohara S, Murayama S, Takao M, et al. Selective Expression of Osteopontin in
+ALS-resistant Motor Neurons is a Critical Determinant of Late Phase Neurodegeneration Mediated by Matrix Metalloproteinase-9. Sci Rep. 2016;6:27354.
+33. Cui J, Che Z, Zou L, Chen D, Xie Z, Ding K, Jiang H, Li A, Zhou J, Shu Y. JP1 normalizes tumor vasculature to suppress metastasis and facilitate drug delivery
+by inhibiting IL-8. JCI insight. 2023;8(12):e161675.
+34. Zhao X, Wang R, Xiong J, Yan D, Li A, Wang S, Xu J, Zhou J. JWA antagonizes paraquat-induced neurotoxicity via activation of Nrf2. Toxicol Lett.
+2017;277:32–40.
+35. Han C, Shi C, Liu L, Han J, Yang Q, Wang Y, Li X, Fu W, Gao H, Huang H, et al.
+Majorbio Cloud 2024: Update single-cell and multiomics workflows. iMeta.
+2024;3(4):e217.
+36. Li B, Dewey CN. RSEM: accurate transcript quantification from RNA-Seq data
+with or without a reference genome. BMC Bioinformatics. 2011;12:323.
+37. Xie C, Mao X, Huang J, Ding Y, Wu J, Dong S, Kong L, Gao G, Li CY, Wei L.
+KOBAS 2.0: a web server for annotation and identification of enriched pathways and diseases. Nucleic Acids Res. 2011;39(Web Server issue):W316–322.
+38. Shen S, Park JW, Lu ZX, Lin L, Henry MD, Wu YN, Zhou Q, Xing Y. rMATS: robust
+and flexible detection of differential alternative splicing from replicate RNASeq data. Proc Natl Acad Sci USA. 2014;111(51):E5593–5601.
+39. Pertea M, Pertea GM, Antonescu CM, Chang TC, Mendell JT, Salzberg SL.
+StringTie enables improved reconstruction of a transcriptome from RNA-seq
+reads. Nat Biotechnol. 2015;33(3):290–5.
+40. Chen S, Zhou Y, Chen Y, Gu J. fastp: an ultra-fast all-in-one FASTQ preprocessor. Bioinf (Oxford England). 2018;34(17):i884–90.
+41. Feldman EL, Goutman SA, Petri S, Mazzini L, Savelieff MG, Shaw PJ,
+Sobue G. Amyotrophic lateral sclerosis. Lancet (London England).
+2022;400(10360):1363–80.
+42. Evans CS, Holzbaur ELF. Autophagy and mitophagy in ALS. Neurobiol Dis.
+2019;122:35–40.
+43. Zhao X, Kang Z, Han R, Wang M, Wang Y, Sun X, Wang C, Zhou J, Cao L, Lu M.
+JWA binding to NCOA4 alleviates degeneration in dopaminergic neurons
+
+Zhang et al. BMC Medicine
+
+44.
+45.
+46.
+47.
+48.
+49.
+
+50.
+51.
+
+52.
+53.
+54.
+55.
+
+56.
+
+57.
+
+(2026) 24:460
+
+through suppression of ferritinophagy in Parkinson’s disease. Redox Biol.
+2024;73:103190.
+Miao SH, Sun HB, Ye Y, Yang JJ, Shi YW, Lu M, Hu G, Zhou JW. Astrocytic JWA
+expression is essential to dopaminergic neuron survival in the pathogenesis
+of Parkinson’s disease. CNS Neurosci Ther. 2014;20(8):754–62.
+Shellikeri S, Karthikeyan V, Martino R, Black SE, Zinman L, Keith J, Yunusova Y.
+The neuropathological signature of bulbar-onset ALS: A systematic review.
+Neurosci Biobehav Rev. 2017;75:378–92.
+Ludolph A, Dupuis L, Kasarskis E, Steyn F, Ngo S, McDermott C. Nutritional
+and metabolic factors in amyotrophic lateral sclerosis. Nat reviews Neurol.
+2023;19(9):511–24.
+Cuffaro F, Lamminpää I, Niccolai E, Amedei A. Nutritional and MicrobiotaBased Approaches in Amyotrophic Lateral Sclerosis: From Prevention to
+Treatment. Nutrients. 2024;17(1):102.
+Pan Y, Nicolazzo JA. Altered blood-brain barrier and blood-spinal cord barrier
+dynamics in amyotrophic lateral sclerosis: Impact on medication efficacy and
+safety. Br J Pharmacol. 2022;179(11):2577–88.
+Cai HY, Tian KW, Zhang YY, Jiang H, Han S. Angiopoietin-1 and ανβ3
+integrin peptide promote the therapeutic effects of L-serine in an amyotrophic lateral sclerosis/Parkinsonism dementia complex model. Aging.
+2018;10(11):3507–27.
+Yang X, Ji Y, Wang W, Zhang L, Chen Z, Yu M, Shen Y, Ding F, Gu X, Sun H.
+Amyotrophic Lateral Sclerosis: Molecular Mechanisms, Biomarkers, and
+Therapeutic Strategies. Antioxid (Basel Switzerland). 2021;10(7):1012.
+Walczak J, Dębska-Vielhaber G, Vielhaber S, Szymański J, Charzyńska A,
+Duszyński J, Szczepanowska J. Distinction of sporadic and familial forms of
+ALS based on mitochondrial characteristics. FASEB journal: official publication
+Federation Am Soc Experimental Biology. 2019;33(3):4388–403.
+Galati S, Boni C, Gerra MC, Lazzaretti M, Buschini A, Autophagy. A Player in
+response to Oxidative Stress and DNA Damage. Oxidative medicine and cellular longevity 2019, 2019:5692958.
+Sirangelo I, Iannuzzi C. The Role of Metal Binding in the Amyotrophic Lateral
+Sclerosis-Related Aggregation of Copper-Zinc Superoxide Dismutase. Molecules. 2017;22(9):1429.
+Kuusisto E, Suuronen T, Salminen A. Ubiquitin-binding protein p62 expression
+is induced during apoptosis and proteasomal inhibition in neuronal cells.
+Biochem Biophys Res Commun. 2001;280(1):223–8.
+Lorente Pons A, Higginbottom A, Cooper-Knock J, Alrafiah A, Alofi E, Kirby J,
+Shaw PJ, Wood JD, Highley JR. Oligodendrocyte pathology exceeds axonal
+pathology in white matter in human amyotrophic lateral sclerosis. J Pathol.
+2020;251(3):262–71.
+Ilieva EV, Ayala V, Jové M, Dalfó E, Cacabelos D, Povedano M, Bellmunt MJ,
+Ferrer I, Pamplona R, Portero-Otín M. Oxidative and endoplasmic reticulum
+stress interplay in sporadic amyotrophic lateral sclerosis. Brain. 2007;130(Pt
+12):3111–23.
+Ma Q. Role of nrf2 in oxidative stress and toxicity. Annu Rev Pharmacol
+Toxicol. 2013;53:401–26.
+
+Page 21 of 21
+
+58. Liu M, Liu S, Lin Z, Chen X, Jiao Q, Du X, Jiang H. Targeting the Interplay
+Between Autophagy and the Nrf2 Pathway in Parkinson’s Disease with Potential Therapeutic Implications. Biomolecules. 2025;15(1):149.
+59. Motataianu A, Serban G, Barcutean L, Balasa R. Oxidative Stress in Amyotrophic Lateral Sclerosis: Synergy of Genetic and Environmental Factors. Int J
+Mol Sci. 2022;23(16):9339.
+60. Sarlette A, Krampfl K, Grothe C, Neuhoff N, Dengler R, Petri S. Nuclear erythroid 2-related factor 2-antioxidative response element signaling pathway in
+motor cortex and spinal cord in amyotrophic lateral sclerosis. J Neuropathol
+Exp Neurol. 2008;67(11):1055–62.
+61. Pehar M, Vargas MR, Robinson KM, Cassina P, Díaz-Amarilla PJ, Hagen TM, Radi
+R, Barbeito L, Beckman JS. Mitochondrial superoxide production and nuclear
+factor erythroid 2-related factor 2 activation in p75 neurotrophin receptorinduced motor neuron apoptosis. J neuroscience: official J Soc Neurosci.
+2007;27(29):7777–85.
+62. Nanou A, Higginbottom A, Valori CF, Wyles M, Ning K, Shaw P, Azzouz M.
+Viral delivery of antioxidant genes as a therapeutic strategy in experimental
+models of amyotrophic lateral sclerosis. Mol therapy: J Am Soc Gene Therapy.
+2013;21(8):1486–96.
+63. Kittipeerapat N, Fabian R, Bernsen S, Weydt P, Castro-Gomez S. Creatine
+Kinase MB Isoenzyme Is a Complementary Biomarker in Amyotrophic Lateral
+Sclerosis. Int J Mol Sci. 2023;24(14):11682.
+64. Jiang Q, Wei Q, Zhang L, Yang T, Lin J, Xiao Y, Li C, Hou Y, Ou R, Liu K, et al.
+Peripheral immunity relate to disease progression and prognosis in amyotrophic lateral sclerosis. Amyotroph lateral Scler frontotemporal degeneration. 2024;25(5–6):465–74.
+65. Nógrádi B, Molnár K, Kristóf R, Horváth O, Huang YT, Ridgway Z, Elicegui A,
+Fuertes-Alvarez S, Alonso-Martin S, Szebeni GJ, et al. The CCL2-CCR2 axis
+drives neuromuscular denervation in amyotrophic lateral sclerosis. Nat Commun. 2025;16(1):7053.
+66. Yu Z, Qi N. Transcriptomic and proteomic profiling of spinal cord tissues from
+SOD1-G93A mice treated with peptide JP1. In.: Science Data Bank; 2026.
+67. van Rheenen W, Diekstra FP, Harschnitz O, Westeneng HJ, van Eijk KR, Saris
+CGJ, Groen EJN, van Es MA, Blauw HM, van Vught PWJ, et al. Whole blood
+transcriptome analysis in amyotrophic lateral sclerosis: A biomarker study.
+PLoS ONE. 2018;13(6):e0198874.
+68. Swindell WR, Kruse CPS, List EO, Berryman DE, Kopchick JJ. ALS blood expression profiling identifies new biomarkers, patient subgroups, and evidence for
+neutrophilia and hypoxia. J translational Med. 2019;17(1):170.
+
+Publisher’s note
+
+Springer Nature remains neutral with regard to jurisdictional claims in
+published maps and institutional affiliations.
+
+

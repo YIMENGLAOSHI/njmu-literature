@@ -1,0 +1,1205 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43141734），MEDLINE 只收录期刊论文
+# TITLE: Comparison of invasive mechanical ventilation and noninvasive mechanical ventilation in patients with acute heart failure: a retrospective study.
+# JOURNAL: Journal of thoracic disease (2026)
+# DOI: 10.21037/jtd-2026-3168
+# AFFILIATIONS: Department of Cardiology, Nanjing First Hospital Affiliated to Nanjing Medical University, Nanjing, China.
+# MATCHED: 田乃亮(南京医科大学附属南京医院（南京市第一医院）/心血管内科,high)
+
+Page 1 of 12
+
+Original Article
+
+Comparison of invasive mechanical ventilation and noninvasive
+mechanical ventilation in patients with acute heart failure: a
+retrospective study
+Qing Xu1#, Meng-Yuan Luo2#, Xin-Ying Zhang3#, Zhong-Guo Fan4#, Nai-Liang Tian1
+1
+
+Department of Cardiology, Nanjing First Hospital Affiliated to Nanjing Medical University, Nanjing, China; 2Department of Cardiopulmonary
+
+Rehabilitation, Shandong Provincial Third Hospital, Shandong University, Jinan, China; 3Department of Emergency Medicine, Nanjing First Hospital
+Affiliated to Nanjing Medical University, Nanjing, China; 4Department of Cardiology, Zhongda Hospital, School of Medicine, Southeast University,
+Nanjing, China
+Contributions: (I) Conception and design: Q Xu, MY Luo, NL Tian; (II) Administrative support: XY Zhang, ZG Fan, NL Tian; (III) Provision of study
+materials or patients: Q Xu, MY Luo, NL Tian; (IV) Collection and assembly of data: Q Xu, MY Luo; (V) Data analysis and interpretation: All authors;
+(VI) Manuscript writing: All authors; (VII) Final approval of manuscript: All authors.
+#
+
+These authors contributed equally to this work.
+
+Correspondence to: Nai-Liang Tian, MD. Department of Cardiology, Nanjing First Hospital Affiliated to Nanjing Medical University, No. 68 Changle
+Road, Qinhuai District, Nanjing 210006, China. Email: [email-redacted].
+
+Background: In patients with acute heart failure (AHF) exhibiting hypoxia or respiratory distress, mechanical
+ventilation is often required, yet the relative efficacy of noninvasive compared to invasive ventilation remains unclear.
+This study was designed to compare the clinical outcomes of noninvasive mechanical ventilation (NIV) with those of
+invasive mechanical ventilation (IMV) in patients with AHF and symptoms of hypoxia or respiratory distress.
+Methods: A retrospective analysis was performed on patients admitted to Nanjing First Hospital between 2020 and
+2022. The primary outcome was in-hospital mortality, while secondary outcomes included the length of hospital stay,
+the duration of mechanical ventilation, N-terminal pro-B-type natriuretic peptide (NT-proBNP) level, and blood
+gas parameters.
+Results: After propensity score matching, each cohort included 81 patients. The IMV group exhibited a significantly
+higher in-hospital mortality rate as compared with the NIV group (43.21% vs. 27.16%, P=0.03). Conditional logistic
+regression analysis further revealed that the risk of mortality for the IMV group was 1.93-fold greater than that
+of the NIV group [odds ratio (OR) =1.93; 95% confidence interval (CI): 1.01–3.68; P=0.046]; moreover, the IMV
+group had a longer hospital stay (13 vs. 10 days, P=0.03). Generalized estimating equations (GEE) analysis indicated
+significant differences in partial pressure of oxygen in arterial blood (PaO2) levels between the groups (P<0.001) and
+over time (P<0.001).
+Conclusion: Although IMV is associated with enhanced oxygenation, it may be linked to prolonged hospitalization
+and increased mortality rates relative to NIV. The results of this study highlight the importance of careful monitoring
+and the timely adjustment of ventilator settings as a means of improving the clinical outcomes of patients treated
+with IMV.
+Keywords: Acute heart failure (AHF); invasive mechanical ventilation (IMV); noninvasive mechanical ventilation (NIV);
+respiratory support
+
+Submitted Oct 08, 2026. Accepted for publication Nov 02, 2026. Published online Nov 17, 2026.
+doi: 10.21037/jtd-2026-3168
+View this article at: https://dx.doi.org/10.21037/jtd-2026-3168
+
+© AME Publishing Company.
+
+J Thorac Dis 2026;18(11):1227 | https://dx.doi.org/10.21037/jtd-2026-3168
+
+Page 2 of 12
+
+Xu et al. Comparison of mechanical ventilation in AHF patients
+
+Introduction
+Acute heart failure (AHF) is a complex clinical syndrome defined by the rapid onset or worsening of
+the signs and symptoms of heart failure (HF), with its incidence most often precipitated by acute events
+such as myocardial ischemia, arrhythmias, or acute valvular dysfunction that destabilize cardiac function
+in individuals with pre-existing structural or functional cardiac abnormalities (1,2). AHF is the leading
+cause of hospitalization among older adults (≥65 years) throughout the world and is accompanied by high
+mortality rates and readmission risk. In patients with AHF, the in-hospital mortality rate can reach 10%,
+the 1-year mortality rate may be as high as 25–30%, and the composite mortality or readmission rate
+can exceed 45% (3-5). The relevant guidelines strongly recommend supplemental oxygen treatment for
+those patients exhibiting symptoms of hypoxia [peripheral oxygen saturation (SpO2) <90%] or undergoing
+mechanical ventilation during respiratory distress (2). Mechanical ventilation is generally classified as
+noninvasive mechanical ventilation (NIV) or invasive mechanical ventilation (IMV). Numerous studies
+have demonstrated that NIV, as compared to traditional oxygen therapy, can significantly reduce the
+need for intubation and is linked to lower in-hospital mortality (6-9). However, this research has typically
+excluded patients presenting with shock or who require emergent revascularization due to the potential
+for confounding effects (7,10), possibly masking the true efficacy of certain ventilation strategies. In
+addition, one small-sample trial reported that IMV is associated with mortality rates three times higher
+than those of NIV in patients with AHF secondary to acute myocardial infarction (11). In contrast, one
+study found that different ventilation strategies may not significantly influence patient prognosis (12).
+Given these conflicting data, we conducted a study to compare the clinical outcomes between NIV
+and IMV administered in patients with AHF, with a particular focus on severe cases in which patients
+experience shock or have undergone emergent revascularization. We present this article in accordance
+with the STROBE reporting checklist (available at https://jtd.amegroups.com/article/view/10.21037/jtd2026-3168/rc).
+
+Methods
+Study population
+This retrospective observational study examined data from patients admitted to the Coronary Care Unit
+of Nanjing First Hospital from January 2020 to December 2022. To be eligible for inclusion, patients had
+to be adults over the age of 18 years who had been diagnosed with AHF necessitating ventilator support.
+The choice of ventilation strategy was jointly decided by both the medical team and the patient. Patients
+included in this cohort were those experiencing sudden-onset dyspnea, bilateral rales on auscultation,
+a respiratory rate greater than 25 breaths per minute, and a pulse oxygen saturation below 90% when
+breathing ambient air (13). An N-terminal pro-B-type natriuretic peptide (NT-proBNP) level exceeding
+900 pg/mL or signs of congestion on chest X-ray confirmed the patient diagnoses. The exclusion criteria
+were as follows: (I) ventilator use for less than 24 hours; (II) lack of consistent blood gas measurements;
+(III) requirement for surgery performed under general anesthesia; and (IV) continuous mechanical
+ventilation upon admission lasting more than 48 hours. The included patients were then sorted into two
+groups according to the type of ventilator therapy employed: an IMV group and an NIV group. The NIV
+group consisted of patients treated with continuous positive airway pressure or bilevel positive airway
+pressure. For the purposes of this study, patients who initially used NIV before intubation or during the
+process of respiratory weaning were assigned to the IMV group, given that the present study compared
+the ventilation strategy ultimately delivered rather than an initial-treatment (intention-to-treat) strategy.
+The study was conducted in accordance with the Declaration of Helsinki and its subsequent amendments.
+The study was approved by the Ethics Committee of Nanjing First Hospital Affiliated to Nanjing Medical
+University (No. KY20190404-05). Informed consent was taken from all the patients.
+
+© AME Publishing Company.
+
+J Thorac Dis 2026;18(11):1227 | https://dx.doi.org/10.21037/jtd-2026-3168
+
+Journal of Thoracic Disease, Vol 18, No 11 November 2026
+
+Page 3 of 12
+
+Data extraction
+The demographics, medical background, diagnostic outcomes, experimental results, and treatment
+progress of patients treated at Nanjing First Hospital were obtained through the electronic medical
+records system. Initial patient data were sourced from the first recorded measurements postadmission.
+Blood gas analyses and NT-proBNP concentrations were assessed at three distinct timepoints: before
+initiation of ventilator support, 24 hours after the start of ventilation, and following the cessation of
+ventilator use.
+In this study, AHF was classified into three distinct categories: acute exacerbation of chronic HF,
+newly diagnosed HF, and isolated right ventricular failure. The acute exacerbation of chronic HF was
+generally attributed to ischemic heart disease, valvular heart disease, and cardiomyopathy (14). Isolated
+right ventricular failure was primarily due to right ventricular dysfunction and/or precapillary pulmonary
+hypertension. As mechanical ventilation is employed in cases of right HF to mitigate hypoxemia and
+decrease afterload (15), right HF was treated as a separate category.
+In addition, patients with AHF were divided into four categories based on two criteria: the presence of
+congestion (“wet” vs. “dry”) and peripheral tissue perfusion status (“warm” vs. “cold”), yielding dry-warm,
+dry-cold, wet-warm, and wet-cold categories (16). Among the patients with AHF included in this study,
+all treatments except for mechanical ventilation were administered in accordance with the 2021 European
+Society of Cardiology (ESC) guidelines (2). The primary study endpoint was in-hospital mortality, and
+the secondary endpoints included the length of hospital stay and duration of ventilator use.
+
+Statistical analysis
+Continuous variables are reported as the mean ± standard deviation or as the median and interquartile
+range, as appropriate. For datasets that adhered to a normal distribution, comparative analyses were
+conducted via the Student t-test, whereas skewed data were compared with Mann-Whitney U tests.
+Categorical variables are reported as frequencies and percentages, with intergroup differences evaluated
+through the Fisher exact test or Chi-squared test. All reported P values were two-tailed, with P<0.05
+being considered significant.
+A series of potential confounders was predetermined based on clinical knowledge and a review of the
+relevant literature (17,18). These confounders, including body mass index (BMI), left ventricular ejection
+fraction (LVEF), systolic blood pressure (SBP), diastolic blood pressure (DBP), heart rate, respiratory
+rate, white blood cell count, blood hemoglobin level, platelet count, albumin level, urea level, serum
+creatinine level, potassium level, triglyceride level, pH, partial pressure of carbon dioxide in arterial blood
+(PaCO2), partial pressure of oxygen in arterial blood (PaO2), SpO2, lactic acid level, classification, and type,
+were designated as independent variables within the propensity scoring model (Tables S1-S4). Propensity
+scores were estimated via a logistic regression model that included demographic and clinical attributes.
+A 1:1 greedy nearest-neighbor matching algorithm with a caliper width of 0.1 was implemented with the
+MatchIt package in R (The R Foundation for Statistical Computing, Austria, Vienna). After matching,
+treatment effects were compared between the matched cohorts. Covariate balance after matching was
+assessed according to the standardized mean difference (SMD) to ensure comparability between the
+matched groups. Subsequently, conditional logistic regression was employed to examine potential risk
+factors correlated with treatment outcomes, thereby facilitating the identification of significant predictors
+and adjustment for any residual confounding variables.
+To address the issue of missing data and to account for correlations present across repeated measures,
+we employed generalized estimating equations (GEE) to analyze the NT-proBNP levels and partial blood
+gas parameters (pH, PaCO2, PaO2, and lactic acid) of the patient groups. The analysis incorporated data
+
+© AME Publishing Company.
+
+J Thorac Dis 2026;18(11):1227 | https://dx.doi.org/10.21037/jtd-2026-3168
+
+Page 4 of 12
+
+Xu et al. Comparison of mechanical ventilation in AHF patients
+
+collected at baseline, 24 hours following ventilator use, and after the cessation of ventilator support.
+Baseline values were incorporated as covariates within the GEE structure. In the review of the GEE
+findings, the main focus was determining whether there was any interaction between time and treatment.
+In the absence of an interaction between time and treatment, the main effect test was conducted to evaluate
+treatment effects.
+All data were analyzed with R v.4.3.3 and SPSS 26.0 (IBM Corp., Armonk, NY, USA).
+
+Results
+Baseline characteristics
+A total of 380 patients with AHF requiring mechanical ventilation were included in the final study
+cohort. Of these patients, 245 and 135 patients were initially treated with IMV and NIV management,
+respectively. Following propensity score matching, 81 patients from each treatment group were included
+in the final analysis. Figure 1 presents the selection flowchart for the study participants, while the baseline
+characteristics for these patients before and after matching are summarized in Table 1. SMD values for
+matched covariates are visualized in a Love plot (Figure S1).
+Prior to matching, significant statistical differences were observed between the NIV and IMV groups
+with respect to BMI, AHF classification, LVEF, SBP, DBP, respiratory rate, pH, PaCO2, lactic acid level,
+white blood cell count, hemoglobin level, platelet count, albumin level, urea level, serum creatinine level,
+potassium level, and triglyceride level. After propensity score matching, 81 patients were successfully
+matched in each group. SMD comparisons before and after matching revealed a substantial reduction in
+the SMD postmatching, confirming that this propensity score matching process markedly improved the
+covariate balance between the two treatment groups.
+
+Figure 1 Flowchart of patient selection. IMV, invasive mechanical ventilation; NIV, noninvasive mechanical ventilation.
+
+© AME Publishing Company.
+
+J Thorac Dis 2026;18(11):1227 | https://dx.doi.org/10.21037/jtd-2026-3168
+
+Journal of Thoracic Disease, Vol 18, No 11 November 2026
+
+Page 5 of 12
+
+Table 1 Comparison of baseline data before and after matching
+Unmatched
+
+Matched
+
+Parameters
+2
+
+BMI (kg/m )
+
+IMV (n=245)
+
+NIV (n=135)
+
+P value
+
+SMD
+
+IMV (n=81)
+
+NIV (n=81)
+
+P value
+
+SMD
+
+26.51 (22.72, 30.12)
+
+23.94 (20.76, 26.27)
+
+<0.001
+
+−0.742
+
+23.59 (22.04, 25.48)
+
+23.83 (20.98, 26.64)
+
+0.65
+
+0.092
+
+Classification
+
+<0.001
+
+>0.99
+
+I
+
+64 (26.12)
+
+70 (51.85)
+
+0.515
+
+36 (44.44)
+
+36 (44.44)
+
+0
+
+II
+
+178 (72.65)
+
+58 (42.96)
+
+−0.600
+
+43 (53.09)
+
+43 (53.09)
+
+0
+
+III
+
+3 (1.22)
+
+7 (5.19)
+
+0.179
+
+2 (2.47)
+
+2 (2.47)
+
+0
+
+Type
+
+0.13
+
+0.59
+
+Cold and dry
+
+9 (3.67)
+
+2 (1.48)
+
+−0.181
+
+3 (3.70)
+
+1 (1.23)
+
+−0.204
+
+Warm and wet
+
+125 (51.02)
+
+82 (60.74)
+
+−0.155
+
+47 (58.02)
+
+47 (58.02)
+
+0.051
+
+Cold and wet
+
+111 (45.31)
+
+51 (37.78)
+
+0.199
+
+31 (38.27)
+
+33 (40.74)
+
+0
+
+LVEF (%)
+
+35.00 (26.50, 50.00)
+
+44.00 (34.75, 50.00)
+
+0.001
+
+0.550
+
+33.25 (31.25, 46.00)
+
+35.00 (30.43, 50.00)
+
+0.90
+
+0.086
+
+SBP (mmHg)
+
+112.50 (96.00, 130.25)
+
+125.00 (110.50, 142.00)
+
+<0.001
+
+0.506
+
+120.00 (99.00, 140.00)
+
+122.00 (108.00, 137.00)
+
+0.62
+
+0.035
+
+DBP (mmHg)
+
+66.00 (55.75, 79.00)
+
+78.00 (66.00, 91.50)
+
+<0.001
+
+0.605
+
+72.00 (60.00, 84.00)
+
+70.00 (60.00, 82.00)
+
+0.98
+
+0.001
+
+HR (bpm)
+
+96.41±24.85
+
+95.24±23.81
+
+0.66
+
+−0.049
+
+96.54±26.77
+
+94.19±25.34
+
+0.57
+
+−0.099
+
+RR (bpm)
+
+30.00 (28.00, 32.00)
+
+28.00 (26.00, 30.00)
+
+0.001
+
+−0.289
+
+28.88 (27.00, 31.00)
+
+28.05 (26.00, 30.00)
+
+0.51
+
+−0.025
+
+pH
+
+7.30±0.11
+
+7.38±0.10
+
+<0.001
+
+0.759
+
+7.37±0.10
+
+7.36±0.11
+
+0.73
+
+−0.056
+
+PaCO2 (mmHg)
+
+48.46±17.13
+
+38.20±18.62
+
+<0.001
+
+−0.551
+
+40.58±13.54
+
+40.36±19.85
+
+0.93
+
+−0.012
+
+PaO2 (mmHg)
+
+84.73±39.96
+
+95.59±72.70
+
+0.06
+
+0.147
+
+99.58±47.35
+
+98.51±76.09
+
+0.92
+
+−0.015
+
+Lactic acid (mmol/L)
+
+3.96±3.30
+
+3.23±2.82
+
+0.03
+
+−0.256
+
+3.40±2.58
+
+3.49±3.20
+
+0.83
+
+0.034
+
+WBC (×10 /L)
+
+11.90 (9.14, 18.00)
+
+10.39 (7.54, 13.73)
+
+0.001
+
+−0.357
+
+10.90 (8.50, 14.60)
+
+11.30 (7.10, 14.16)
+
+0.72
+
+0.007
+
+Hb (g/L)
+
+108.00 (92.00, 129.00)
+
+116.00 (102.00, 136.00)
+
+0.01
+
+0.186
+
+110.00 (91.00, 135.00)
+
+116.00 (97.00, 134.00)
+
+0.56
+
+0.057
+
+Plt (×109/L)
+
+214.00 (157.00, 280.00)
+
+182.00 (136.00, 250.00)
+
+0.005
+
+−0.434
+
+210.00 (143.00, 254.00)
+
+198.00 (138.00, 262.00)
+
+0.67
+
+−0.001
+
+Albumin (g/L)
+
+30.56±5.70
+
+33.48±4.62
+
+<0.001
+
+0.584
+
+33.00±5.20
+
+33.40±4.50
+
+0.65
+
+0.079
+
+Urea (mmol/L)
+
+7.47 (4.50, 11.70)
+
+10.18 (7.01, 15.55)
+
+<0.001
+
+0.408
+
+8.60 (5.20, 14.06)
+
+10.17 (7.00, 15.80)
+
+0.35
+
+0.046
+
+Scr (μmol/L)
+
+132.60 (97.24, 212.16)
+
+117.00 (79.88, 168.00)
+
+0.02
+
+−0.164
+
+126.80 (93.00, 195.00)
+
+120.00 (88.40, 176.80)
+
+0.76
+
+−0.064
+
+K (mmol/L)
+
+4.25 (3.80, 4.70)
+
+4.01 (3.74, 4.40)
+
+0.004
+
+−0.339
+
+4.20 (3.80, 4.50)
+
+4.09 (3.79, 4.46)
+
+0.56
+
+−0.045
+
+Triglycerides (mmol/L)
+
+1.60 (1.19, 2.22)
+
+1.14 (0.83, 1.56)
+
+<0.001
+
+−0.425
+
+1.45 (1.30, 1.57)
+
+1.40 (0.98, 1.56)
+
+0.11
+
+−0.006
+
+SpO2
+
+86.00 (83.00, 88.00)
+
+84.00 (80.25, 88.00)
+
+0.051
+
+87.00 (85.00, 88.50)
+
+86.00 (83.00, 88.00)
+
+0.42
+
+9
+
+Data are presented as n (%), mean ± SD, or median (IQR). Classification I, acute onset of chronic HF; classification II, new onset of AHF; classification III, isolated right ventricular failure. AHF, acute heart failure; BMI, body mass index; bpm, beats per minute; DBP, diastolic blood pressure; Hb, blood
+hemoglobin; HF, heart failure; HR, heart rate; IMV, invasive mechanical ventilation; IQR, interquartile range; K, potassium; LVEF, left ventricular ejection fraction; NIV noninvasive mechanical ventilation; PaCO2, partial pressure of carbon dioxide in arterial blood; PaO2, partial pressure of oxygen in arterial blood;
+Plt, platelet count; RR, respiratory rate; SBP, systolic blood pressure; Scr, serum creatinine; SD, standard deviation; SMD, standardized mean difference; SpO2, peripheral oxygen saturation; WBC, white blood cell count.
+
+© AME Publishing Company.
+
+J Thorac Dis 2026;18(11):1227 | https://dx.doi.org/10.21037/jtd-2026-3168
+
+Page 6 of 12
+
+Xu et al. Comparison of mechanical ventilation in AHF patients
+
+Clinical outcomes
+In the matched cohort, patients who underwent IMV treatment exhibited a significantly higher inhospital mortality rate compared to those who received NIV (43.21% vs. 27.16%, P=0.03; Table
+2). Furthermore, conditional logistic regression analyses for in-hospital mortality after matching
+revealed that the mortality risk for patients undergoing IMV was 1.93-fold higher than that for those
+undergoing NIV [odds ratio (OR) =1.93; 95% confidence interval (CI): 1.01–3.68; P=0.046; Table
+2]. Additionally, the median length of hospital stay was significantly longer for patients in the IMV
+group than for those in the NIV group (13 vs. 10 days, P=0.03; Table 2). The median duration of
+ventilator usage also differed significantly, with the IMV group requiring 5 days and the NIV group
+3 days (P=0.001; Table 2).
+
+NT-proBNP levels and blood gas parameters
+As indicated by the GEE analysis (Table 3), NT-proBNP and lactic acid levels showed no significant
+differences in terms of group effects, time effects, or interactions between group and time (P>0.050),
+suggesting that these parameters did not differ significantly between the NIV and IMV groups over
+time. Although no significant group or time effects were identified for pH (P>0.050), a significant
+interaction between group and time was observed (P=0.04). However, post hoc comparisons revealed
+no significant between-group differences in posttreatment pH levels. For PaCO2, a significant time
+effect was noted (P=0.006), indicating changes over time, whereas neither the group effect nor the
+group-by-time interaction was significant. In contrast, PaO2 showed significant group effects and
+time effects (P<0.001), indicating greater improvement in oxygenation in the IMV group than in the
+NIV group.
+
+Table 2 Comparison of outcomes after matching
+Outcomes
+
+NIV (n=81)
+
+IMV (n=81)
+
+P value
+
+N (%)
+
+22 (27.16)
+
+35 (43.21)
+
+0.03
+
+OR (95% CI)
+
+1.93 (1.01–3.68) (IMV vs. NIV)
+
+Primary outcomes
+In-hospital mortality
+
+0.046
+
+Secondary outcome, median [IQR]
+Ventilator use time (days)
+
+3.00 [2.00, 5.00]
+
+5.00 [3.00, 9.00]
+
+0.001
+
+Hospital LOS (days)
+
+10.00 [8.00, 14.00]
+
+13.00 [9.00, 19.00]
+
+0.03
+
+CI, confidence interval; IMV, invasive mechanical ventilation; IQR, interquartile range; LOS, length of stay; NIV, noninvasive mechanical
+ventilation; OR, odds ratio.
+
+Discussion
+This retrospective study was designed to compare the efficacy of different ventilator strategies for patients
+with AHF. Although IMV treatment was found to be associated with significantly enhanced PaO2 levels,
+patients receiving IMV treatment exhibited prolonged hospitalization and higher rates of in-hospital
+mortality compared to those who underwent NIV treatment.
+
+© AME Publishing Company.
+
+J Thorac Dis 2026;18(11):1227 | https://dx.doi.org/10.21037/jtd-2026-3168
+
+Journal of Thoracic Disease, Vol 18, No 11 November 2026
+
+Page 7 of 12
+
+Table 3 NT-proBNP levels and blood gas parameters
+Laboratory parameters
+
+NIV (n=81)
+
+IMV (n=81)
+
+Intergroup difference (95% CI)
+
+P value
+0.96†
+
+NT-proBNP (pg/mL)
+Baseline
+
+10,904.18±8,787.97
+
+11,153.79±10,280.96
+
+249.61 (−3,337.90, 3,837.13)
+
+0.89
+
+After 24 hours
+
+9,727.56±8,809.88
+
+10,652.40±9,689.22
+
+924.84 (−2,913.59, 4,763.27)
+
+0.63
+
+End of use
+
+9,128.82±9,655.85
+
+9,985.53±10,029.12
+
+856.72 (−3,236.93, 4,950.36)
+
+0.68
+0.04†
+
+pH
+Baseline
+
+7.36±0.11
+
+7.37±0.10
+
+0.01 (−0.03, 0.04)
+
+0.73
+
+After 24 hours
+
+7.42±0.07
+
+7.43±0.06
+
+0.01 (−0.01, 0.03)
+
+0.30
+
+End of use
+
+7.43±0.07
+
+7.42±0.08
+
+−0.02 (−0.04, 0.01)
+
+0.19
+0.20†
+
+PaCO2 (mmHg)
+Baseline
+
+40.36±19.85
+
+40.58±13.54
+
+0.22 (−5.06, 5.50)
+
+0.93
+
+After 24 hours
+
+35.82±14.51
+
+35.22±9.72
+
+−0.60 (−4.45, 3.25)
+
+0.76
+
+End of use
+
+35.00±11.38
+
+33.00±7.95
+
+−2.00 (−5.07, 1.06)
+
+0.20
+0.21†
+
+PaO2 (mmHg)
+Baseline
+
+98.51±76.09
+
+99.58±47.35
+
+1.07 (−18.60, 20.73)
+
+0.92
+
+After 24 hours
+
+124.22±43.82
+
+178.15±70.87
+
+53.93 (35.59, 72.27)
+
+<0.001
+
+End of use
+
+108.71±41.88
+
+147.60±72.12
+
+38.89 (20.41, 57.37)
+
+<0.001
+0.44†
+
+Lactic acid (mmol/L)
+Baseline
+
+3.49±3.20
+
+3.40±2.58
+
+−0.10 (−1.00, 0.80)
+
+0.83
+
+After 24 hours
+
+2.66±3.45
+
+1.83±1.11
+
+−0.82 (−1.65, 0.003)
+
+0.051
+
+End of use
+
+2.65±3.45
+
+2.14±2.97
+
+−0.51 (−1.55, 0.54)
+
+0.34
+
+Data are presented as mean ± SD, unless otherwise specified. †, group-by-time interaction effect. CI, confidence interval; IMV, invasive
+mechanical ventilation; NIV, noninvasive mechanical ventilation; NT-proBNP, N-terminal pro-B-type natriuretic peptide; PaCO2, partial
+pressure of carbon dioxide in arterial blood; PaO2, partial pressure of oxygen in arterial blood; SD, standard deviation.
+
+In the setting of acute decompensated HF, while IMV is more efficacious in enhancing oxygenation
+compared to NIV, some patients may experience better short-term outcomes following aggressive NIV
+management. Some research suggests a potential association of IMV use with higher rates of in-hospital
+mortality and prolonged hospitalization, with these outcomes correlating with poorer overall survival
+outcomes, especially in patients with non-out-of-hospital cardiac arrest (19). Other studies indicate that,
+while NIV may not be associated with a reduction in the risk of in-hospital death when compared with
+IMV, it is related to an increased likelihood of survival to discharge (20). In patients with acute hypoxemic
+respiratory failure, NIV has been found to effectively maintain respiratory parameters, consistent with its
+viability as a less invasive alternative (21). These studies, when considered in combination with the findings
+of our study, indicate that NIV is associated with shorter hospital stays and lower rates of in-hospital
+mortality as compared to IMV. Although we cannot ignore the impact of baseline conditions on patient
+outcomes, these benefits may be related to the inherent advantages of NIV itself. From a physiological
+perspective, NIV can maintain spontaneous breathing, which offers additional benefits to lung, heart, and
+diaphragm physiology. Specifically, spontaneous breathing improves alveolar ventilation in the diaphragm
+region, corrects ventilation–perfusion mismatch, and thereby enhances oxygenation (22). Furthermore,
+NIV can help maintain cardiac preload and cardiac output (23) and preserve diaphragmatic activity,
+preventing diaphragmatic dysfunction and atrophy (24). Additionally, it can preserve the physiological
+
+© AME Publishing Company.
+
+J Thorac Dis 2026;18(11):1227 | https://dx.doi.org/10.21037/jtd-2026-3168
+
+Page 8 of 12
+
+Xu et al. Comparison of mechanical ventilation in AHF patients
+
+pathways necessary for airway protection, such as coughing and the clearance of secretions (25). In terms
+of complications, NIV circumvents the intubation-related risks such as ventilator-associated pneumonia
+and airway injuries, thereby improving patient outcomes and survival rates (26). However, whether
+these physiological advantages directly translate into mortality benefit in AHF populations remains to
+be clarified through adequately powered randomized controlled trials. Therefore, for patients with AHF
+complicated by respiratory failure, the judicious selection of ventilation modes based on the severity of the
+patient’s condition, presence of comorbidities, and recovery status may contribute to improved outcomes.
+Although improving oxygenation is a cornerstone of HF treatment, whether differences in ventilation
+modes can improve the short-term prognosis of patients with severe HF by enhancing oxygenation is
+unclear. One observational study revealed that at least half of patients with AHF in emergency care require
+supplemental oxygen, regardless of their SpO2 levels (27). Carrillo-Aleman et al. examined ventilation
+in the context of AHF and found higher in-hospital and 1-year mortality rates among patients who
+underwent IMV compared to those who underwent NIV, suggesting a potential link between IMV
+and increased in-hospital mortality (28). Our findings are consistent with this report, suggesting that
+the observed differences may be related to significant variations in the internal environment, cardiac
+contractility, and the severity of respiratory failure. Although we employed propensity score matching to
+balance known confounders, unmeasured clinical deterioration trends and inherent disease severity likely
+exerted a significant influence. Even after propensity score matching to further control for the influence
+of these factors on patient outcomes, the analyses nonetheless demonstrated that IMV significantly
+improved the oxygenation status of treated patients; however, it did not enhance the prognosis of these
+same patients. We speculate that, beyond the residual confounding of disease severity, the significant
+physiological structural damage caused by IMV treatment itself, as well as potential hyperoxia from
+excessively high oxygen concentrations, might have contributed to the lack of prognostic improvement.
+Indeed, there is some evidence indicated that humans have not evolved mechanisms to handle high oxygen
+levels effectively, potentially resulting in tissue damage due to the production of reactive oxygen species
+(29,30). Although high oxygen levels can increase blood oxygen content, they can also induce systemic
+vasoconstriction, which raises peripheral vascular resistance (31). Subsequent coronary vasoconstriction
+can further reduce coronary blood flow, thereby impairing left ventricular diastolic function (32) and
+decreasing cardiac output (33). Consequently, excessive oxygen levels during IMV may negatively impact
+cardiovascular health, potentially contributing to higher rates of in-hospital mortality. Of note, this
+hyperoxia-related mechanism could not be directly verified and should be regarded as a speculative
+hypothesis. Hence, it is prudent for medical professionals to meticulously titrate fractional inspired oxygen
+concentrations and select the ventilation modality based on each patient’s arterial oxygen saturation
+indices during the mechanical ventilation process to preemptively mitigate any adverse sequelae stemming
+from these hyperoxemic conditions.
+Mechanical ventilation remains a critical measure in the management of critical HF, with the shortterm clinical use of ventilatory support contributing to the enhancement of oxygenation and the
+amelioration of HF symptoms (2). Nevertheless, its influence on long-term outcomes continues to
+be a subject of debate. As the global population continues to age, the co-occurrence of severe HF
+with respiratory failure represents a prevalent and increasingly common condition. Managing affected
+patients requires a comprehensive approach, encompassing the use of guideline-directed HF medications,
+fluid volume management, the addressing of precipitating factors, hemodynamic monitoring, and the
+application of mechanical ventilation devices when necessary. The judicious selection of ventilation
+modalities based on the severity of each patient’s condition, presence of comorbidities, and the patient’s
+recovery status may contribute to improved outcomes. For those undergoing IMV treatment, rigorous
+monitoring of oxygenation levels and meticulous adjustment of ventilator settings, including careful
+titration of fractional inspired oxygen concentration, are advisable to potentially mitigate damaging
+
+© AME Publishing Company.
+
+J Thorac Dis 2026;18(11):1227 | https://dx.doi.org/10.21037/jtd-2026-3168
+
+Journal of Thoracic Disease, Vol 18, No 11 November 2026
+
+Page 9 of 12
+
+sequelae associated with hyperoxemic conditions. However, identifying the best approach for selecting
+NIV modes and optimizing ventilator parameters to reduce the risks of hyperoxemia and oxygen toxicity
+will require further investigation.
+
+Limitations
+Several limitations related to this study should be acknowledged. First, although propensity score
+matching was employed in the retrospective analysis, unmeasured confounders might have still influenced
+these results. Second, the absence of data pertaining to mechanical ventilation complications restricted
+our ability to definitively correlate elevated oxygen levels with differences in in-hospital mortality across
+ventilation strategies, allowing only for the formulation of a suggestive association.
+
+Conclusions
+The results of this study suggest that although IMV treatment can significantly enhance oxygenation
+in the AHF patient population examined, those receiving IMV treatment experience prolonged
+hospitalization and higher rates of in-hospital mortality compared to those who undergo NIV treatment,
+although a causal relationship could not be established because residual confounding by unmeasured
+disease severity cannot be excluded. NIV may therefore be a preferable initial strategy for this patient
+group when clinically feasible. For patients requiring mechanical ventilation, careful selection of the
+ventilation mode according to individual clinical status, along with rigorous monitoring of oxygenation
+levels and meticulous adjustment of ventilator settings, is crucial. Larger, well-designed randomized
+controlled trials are needed to further confirm these observations and clarify the comparative efficacy of
+IMV and NIV in patients with AHF.
+
+Acknowledgments
+We wish to sincerely thank those colleagues whose names do not appear in the paper but who contributed
+diligently to the study. We also appreciate the comments and suggestions of all peer reviewers.
+
+Footnote
+Reporting Checklist: The authors have completed the STROBE reporting checklist. Available at https://
+jtd.amegroups.com/article/view/10.21037/jtd-2026-3168/rc
+Data Sharing Statement: Available at https://jtd.amegroups.com/article/view/10.21037/jtd-2026-3168/dss
+Peer Review File: Available at https://jtd.amegroups.com/article/view/10.21037/jtd-2026-3168/prf
+Funding: None.
+Conflicts of Interest: All authors have completed the ICMJE uniform disclosure form (available at https://
+jtd.amegroups.com/article/view/10.21037/jtd-2026-3168/coif). The authors have no conflicts of interest
+to declare.
+
+© AME Publishing Company.
+
+J Thorac Dis 2026;18(11):1227 | https://dx.doi.org/10.21037/jtd-2026-3168
+
+Page 10 of 12
+
+Xu et al. Comparison of mechanical ventilation in AHF patients
+
+Ethical Statement: The authors are accountable for all aspects of the work in ensuring that questions related
+to the accuracy or integrity of any part of the work are appropriately investigated and resolved. The
+study was conducted in accordance with the Declaration of Helsinki and its subsequent amendments. The
+study was approved by the Ethics Committee of Nanjing First Hospital Affiliated to Nanjing Medical
+University (No. KY20190404-05). Informed consent was taken from all the patients.
+Open Access Statement: This is an Open Access article distributed in accordance with the Creative
+Commons Attribution-NonCommercial-NoDerivs 4.0 International License (CC BY-NC-ND 4.0),
+which permits the non-commercial replication and distribution of the article with the strict proviso that
+no changes or edits are made and the original work is properly cited (including links to both the formal
+publication through the relevant DOI and the license). See: https://creativecommons.org/licenses/by-ncnd/4.0/.
+
+References
+1.
+
+Asakage A, Mebazaa A, Deniau B. New insights in acute heart failure. Presse Med 2024;53:104184.
+
+2.
+
+McDonagh TA, Metra M, Adamo M, et al. 2023 Focused Update of the 2021 ESC Guidelines for the
+diagnosis and treatment of acute and chronic heart failure. Eur Heart J 2023;44:3627-39. Erratum in:
+Eur Heart J 2024;45:53.
+
+3.
+
+Roubille C, Eduin B, Breuker C, et al. Predictive risk factors for death in elderly patients after
+hospitalization for acute heart failure in an internal medicine unit. Intern Emerg Med 2022;17:1661-8.
+
+4.
+
+Czapla M, Kwasny A, Surma S, et al. Prognostic value of BMI, NRS2002, and age in predicting inhospital mortality for acute myocardial infarction: insights from a retrospective analysis. Eur J Prev
+Cardiol 2025;32:zwaf236.
+
+5.
+
+Marques I, Mendonça D, Teixeira L. One-year rehospitalisation and mortality after acute heart failure
+hospitalisation: a competing risk analysis. Open Heart 2023;10:e002167.
+
+6.
+
+Metkus TS, Stephens RS, Schulman S, et al. Utilization and outcomes of early respiratory support in 6.5
+million acute heart failure hospitalizations. Eur Heart J Qual Care Clin Outcomes 2020;6:72-80.
+
+7.
+
+Attachaipanich T, Kaewboot K, Attachaipanich S. Efficacy of Non-invasive Ventilation Compared with
+Invasive Mechanical Ventilation in Cardiogenic Shock: A Systematic Review and Meta-analysis. Indian J
+Crit Care Med 2026;30:148-54.
+
+8.
+
+Tavecchia GA, Frea S, De Ferrari G, et al. Respiratory support modalities in cardiogenic shock: insights
+from a prospective multicenter registry. Eur Heart J Acute Cardiovasc Care 2024;13:zuae036.
+
+9.
+
+Goel NN, Ferreyro BL, Pitre T, et al. Noninvasive respiratory support for adult patients with acute
+respiratory failure: an official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit
+Care Med 2026;212:2135-58.
+
+10. Tetaj N, Capecchi G, Rubino D, et al. Respiratory Support in Cardiogenic Pulmonary Edema: Clinical
+Insights from Cardiology and Intensive Care. J Cardiovasc Dev Dis 2026;13:54.
+11. Pesaro AE, Katz M, Katz JN, et al. Mechanical Ventilation and Clinical Outcomes in Patients with
+Acute Myocardial Infarction: A Retrospective Observational Study. PLoS One 2016;11:e0151302.
+12. Hongisto M, Lassus J, Tarvasmaki T, et al. Use of noninvasive and invasive mechanical ventilation in
+cardiogenic shock: A prospective multicenter study. Int J Cardiol 2017;230:191-7.
+13. Masip J, Peacock WF, Price S, et al. Indications and practical approach to non-invasive ventilation in
+acute heart failure. Eur Heart J 2018;39:17-25.
+
+© AME Publishing Company.
+
+J Thorac Dis 2026;18(11):1227 | https://dx.doi.org/10.21037/jtd-2026-3168
+
+Journal of Thoracic Disease, Vol 18, No 11 November 2026
+
+Page 11 of 12
+
+14. Aletras G, Bachlitzanaki M, Stratinaki M, et al. Clinical phenotypes and mid-term outcomes according
+to precipitating factors of acute heart failure. Eur J Heart Fail 2026;28:xuag193.
+15. Giannakoulas G, Farmakis IT, Hobohm L, et al. Acute right ventricular failure: pathophysiology,
+aetiology, assessment, and management. Eur Heart J 2025;46:2520-35.
+16. Zhang SY. Chinese Guidelines for the Diagnosis and Treatment of Heart Failure 2024. J Geriatr Cardiol
+2025;22:277-331.
+17. Scicchitano P, Cinelli A, Citarelli G, et al. The Prognostic Value of Non-Invasive Ventilation in Patients
+with Acute Heart Failure. Biomedicines 2025;13:1844.
+18. Marjanovic N, Piton M, Lamarre J, et al. High-flow nasal cannula oxygen versus noninvasive ventilation
+for the management of acute cardiogenic pulmonary edema: a randomized controlled pilot study. Eur J
+Emerg Med 2024;31:267-75.
+19. Povlsen AL, Helgestad OKL, Josiassen J, et al. Invasive mechanical ventilation in cardiogenic shock
+complicating acute myocardial infarction: A contemporary Danish cohort analysis. Int J Cardiol
+2024;405:131910.
+20. Mosier JM, Subbian V, Pungitore S, et al. Noninvasive vs invasive respiratory support for patients with
+acute hypoxemic respiratory failure. PLoS One 2024;19:e0307849.
+21. Grieco DL, Maggiore SM, Roca O, et al. Non-invasive ventilatory support and high-flow nasal oxygen
+as first-line treatment of acute hypoxemic respiratory failure and ARDS. Intensive Care Med
+2021;47:851-66.
+22. Yang R, Zhou L, Chen Z, et al. Effect and mechanical mechanism of spontaneous breathing on
+oxygenation and lung injury in mild or moderate animal ARDS. BMC Pulm Med 2023;23:428.
+23. Wang W, Zhang P, Xu T, et al. Efficacy of HFNC + NIV as initial oxygen therapy in acute respiratory
+failure: Meta-analysis. Am J Emerg Med 2026;100:124-32.
+24. van den Berg MJW, Heunks L, Doorduin J. Advances in achieving lung and diaphragm-protective
+ventilation. Curr Opin Crit Care 2025;31:38-46.
+25. Saadi R, Rangwala R, Shaikh H, et al. The effects of noninvasive respiratory support on swallowing
+physiology, airway protection, and respiratory-swallow pattern in adults: A systematic review. Respir
+Med 2024;234:107844.
+26. Lu Y, Zhang J, Zhang W, et al. Impact of initial ventilation strategies on in-hospital mortality in sepsis
+patients: insights from the MIMIC-IV database. BMC Pulm Med 2025;25:147.
+27. Yu Y, Yao RQ, Zhang YF, et al. Is oxygen therapy beneficial for normoxemic patients with acute heart
+failure? A propensity score matched study. Mil Med Res 2021;8:38.
+28. Carrillo-Aleman L, Agamez-Luengas AA, Guia M, et al. Effectiveness and safety of non-invasive
+ventilation in the management of cardiogenic shock. Rev Port Cardiol 2024;43:259-73.
+29. Liu D, Li T, Chu Q, et al. Oxygen physiology and mechanisms of oxygen toxicity: a narrative review.
+Med Gas Res 2026;16:473-82.
+30. Mach WJ, Thimmesch AR, Pierce JT, et al. Consequences of hyperoxia and the toxicity of oxygen in the
+lung. Nurs Res Pract 2011;2011:260482.
+31. Chidanand D, Cheruku R, Perla NS, et al. Impact of Supplemental Oxygen on Cardiovascular
+Physiology. Cells 2026;15:871.
+32. Hamaoka M, Leuenberger UA, Gao Z, et al. Effects of acute hyperoxia on autonomic function and
+coronary tone in patients with peripheral artery disease. Am J Physiol Heart Circ Physiol
+2024;326:H1544-9.
+
+© AME Publishing Company.
+
+J Thorac Dis 2026;18(11):1227 | https://dx.doi.org/10.21037/jtd-2026-3168
+
+Page 12 of 12
+
+Xu et al. Comparison of mechanical ventilation in AHF patients
+
+33. Fischer K, Ranjan R, Friess JO, et al. Study design for a randomized crossover study investigating
+myocardial strain analysis in patients with coronary artery disease at hyperoxia and normoxemia prior to
+coronary artery bypass graft surgery (StrECHO-O2). Contemp Clin Trials 2021;110:106567.
+(English Language Editor: J. Gray)
+
+Cite this article as: Xu Q, Luo MY, Zhang XY, Fan ZG, Tian NL. Comparison of invasive mechanical
+ventilation and noninvasive mechanical ventilation in patients with acute heart failure: a retrospective study. J
+Thorac Dis 2026;18(11):1227. doi: 10.21037/jtd-2026-3168
+
+© AME Publishing Company.
+
+J Thorac Dis 2026;18(11):1227 | https://dx.doi.org/10.21037/jtd-2026-3168
+
+

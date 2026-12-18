@@ -1,0 +1,3875 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42567929），MEDLINE 只收录期刊论文
+# TITLE: Large-scale whole-genome sequencing reveals the landscape and health implications of de novo mutations.
+# JOURNAL: Nature medicine (2026)
+# DOI: 10.1038/s41591-026-04585-2
+# AFFILIATIONS: State Key Laboratory of Reproductive Medicine and Offspring Health, Nanjing Medical University, Nanjing, China. | Department of Epidemiology, Center for Global Health, School of Public Health, Nanjing Medical University, Nanjing, China. | State Key Laboratory of Reproductive Medicine and Offspring Health, Nanjing Medical University, Nanjing, China. | Department of Epidemiology, Center for Global Health, School of Public Health, Nanjing Medical University, Nanjing, China. | State Key Laboratory of Reproductive Medicine and Offspring Health (Suzhou Centre), The Affiliated Suzhou Hospital of Nanjing Medical University, Suzhou Municipa | State Key Laboratory of Reproductive Medicine and Offspring Health, Nanjing Medical University, Nanjing, China. | State Key Laboratory of Reproductive Medicine and Offspring Health (Suzhou Centre), The Affiliated Suzhou Hospital of Nanjing Medical University, Suzhou Municipal Hospital, Gusu School, Nanjing Medical University, Suzhou, China. | State Key Laboratory of Reproductive Medicine and Offspring Health, Nanjing Medical University, Nanjing, China. | Department of Maternal, Child and Adolescent Health, Center for Global Health, School of Public Health, Nanjing Medical University, Nanjing, China. | State Key Laboratory of Reproductive Medicine and Offspring Health (Suzhou Centre), The Affiliated Suzhou Hospital of Nanjing Medical Un
+# MATCHED: 戴俊程(公共卫生学院/流行病学系,high); 杜江波(公共卫生学院/,high); 顾亚云(生殖医学与子代健康全国重点实验室/实验室领导班子 / 研究骨干,high); 林苑(公共卫生学院/儿少学系,high); 凌秀凤(南京医科大学附属妇产医院（南京市妇幼保健院）/生殖医学中心,high); 马红霞(公共卫生学院/流行病学系,high); 马红霞(生殖医学与子代健康全国重点实验室/实验室领导班子 / 研究骨干,high); 靳光付(公共卫生学院/流行病学,high); 王铖(公共卫生学院/,high); 沈洪兵(公共卫生学院/流行病学,high); 胡志斌(公共卫生学院/流行病学,high); 胡志斌(生殖医学与子代健康全国重点实验室/实验室领导班子 / 研究骨干,high)
+
+nature medicine
+Article
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+Large-scale whole-genome sequencing
+reveals the landscape and health
+implications of de novo mutations
+Received: 19 April 2026
+
+A list of authors and their affiliations appears at the end of the paper
+
+Accepted: 13 July 2026
+Published online: 7 August 2026
+Check for updates
+
+De novo mutations (DNMs) are an important source of congenital diseases.
+With delayed parenthood and assisted reproductive technology (ART)
+use increasing, it is essential to elucidate how these reproductive factors
+influence DNMs and whether resulting mutations influence offspring
+health. Here we performed whole-genome sequencing of 24,030 individuals
+from 7,851 parent−offspring families, identifying 390,924 de novo
+single-nucleotide variants (dnSNVs). Paternal and maternal aging exhibited
+distinct mutational patterns, with maternal DNM accumulation accelerating
+at advanced ages. Increased paternal dnSNVs partially accounted for
+the association between advanced parental age and shorter gestational
+duration. Moreover, ART showed age-independent, procedure-specific
+effects: intracytoplasmic sperm injection (ICSI) and ovarian stimulation
+were associated with increased paternal and maternal dnSNVs, respectively,
+and ICSI-associated paternal dnSNVs also partially accounted for the
+association between ICSI and shorter gestational duration. In vitro embryo
+manipulation was associated with increased early post-zygotic mosaic
+mutations, particularly C > A substitutions linked to delayed neurocognitive
+development at 1 year. Collectively, these findings advance understanding
+of the determinants and consequences of de novo mutagenesis.
+
+DNMs are spontaneous genetic alterations that arise within the current generation and are absent from parental genomes. Although
+neutral or beneficial DNMs contribute to evolution and genetic
+diversity, those disrupting functional genomic elements may result
+in severe phenotypic consequences, such as rare sporadic malformation syndromes1,2. Over the past decades, considerable efforts have
+been made to assess the rate and etiology of parent-of-origin DNMs in
+humans, which account for nearly 90% of all DNMs3,4. Parental age at
+conception is a well-established determinant of germline DNMs, with
+nearly three-quarters of age-related DNM accumulation arising from
+the paternal germline4–9. Epidemiological studies have also consistently
+associated advanced parental age with adverse birth and developmental outcomes10,11, leading to the hypothesis that age-related DNM
+accumulation contributes to these effects12. However, this hypothesis
+
+has not been directly evaluated within a single prospective cohort
+integrating genomic and longitudinal follow-up data.
+Concurrently, the rise in delayed parenthood has been accompanied by the increasing use of ART. Our previous study suggested
+that ART may be associated with altered DNM burden in offspring13.
+However, ART encompasses multiple clinical procedures, making it
+unclear whether the observed DNM changes arise from parental characteristics, sperm retrieval and ovarian stimulation procedures, embryo
+culture conditions or the bypassing of natural selection. Moreover,
+whether ART-associated mutational changes translate into measurable
+effects on offspring health remains unclear. Beyond parent-of-origin
+DNMs, post-zygotic mutations that occur during early embryonic
+development14–16 can also influence offspring phenotypes17, yet their
+relationship with ART has not been systematically investigated.
+
+e-mail: [email-redacted]; [email-redacted]; [email-redacted]
+
+Nature Medicine | Volume 32 | October 2026 | 3842–3852
+
+3842
+
+Article
+In the present study, we performed whole-genome sequencing
+(WGS) of 24,030 individuals from 7,851 parent−offspring families
+in the Jiangsu Birth Cohort ( JBC). We systematically investigated
+how parental age and ART influence the rate and spectrum of
+parent-of-origin DNMs and early post-zygotic mosaic mutations
+(EPZMs), whether specific ART procedures exert distinct mutational
+effects and whether these mutations statistically account for associations among parental age, ART use and offspring birth or developmental outcomes (Fig. 1a).
+
+Results
+
+General description of the study population and DNMs
+We performed WGS of 8,328 live-born infants from 7,851 completed
+parent−offspring families after quality control (Fig. 2), including 7,374
+singleton and 477 twin pregnancies, yielding 24,030 analyzed samples.
+Among these families, 5,619 conceived naturally (NC) and 2,232 conceived through ART (Extended Data Table 1).
+We identified 390,924 high-quality autosomal dnSNVs and 28,032
+de novo indels (dnIndels), corresponding to an average mutation rate
+of 1.14 × 10−8 per nucleotide per generation, within the estimated ranges
+between 1.00 × 10−8 and 1.29 × 10−8 from previous WGS studies4,7,15,18.
+Of these, 42,811 (10.22%; 39,330 dnSNVs and 3,481 dnIndels) with variant allele frequencies (VAFs) below 0.35 were classified as EPZMs. For
+the remaining 376,145 DNMs, parent of origin was determined for
+39.18% DNMs (147,372), yielding 112,037 (29.79%; 104,954 dnSNVs and
+7,083 dnIndels) paternal and 35,335 (9.39%; 33,040 dnSNVs and 2,295
+dnIndels) maternal DNMs. In subsequent analyses, DNM counts were
+standardized by callable region size, resulting in an average standardized DNM count of 61.61 per offspring.
+Consistent with previous studies4,19,20, maternal dnSNVs showed
+enrichment of C > T transitions at non-CpG sites, whereas paternal
+dnSNVs were enriched for T > G, C > A, C > G and C > T substitutions
+at CpG sites (P < 3.57 × 10−3 (0.05 / (7 × 2))) (Fig. 1b). Trinucleotide
+context analysis further revealed diverse mutational spectra between
+paternal and maternal dnSNVs: maternal dnSNVs were significantly
+enriched for GTC > GAC and GTT > GAT, whereas paternal dnSNVs
+displayed preferential acquisition of ATG > AAG (P < 2.60 × 10−4
+(0.05 / (96 × 2))) (Fig. 1c). By contrast, EPZMs showed enrichment
+of T > A and C > A substitutions and depletion of T > C substitutions (Fig. 1b). Context-specific analysis further revealed that C > G
+transversions, especially GCG > GGG, CCG > CGG, TCG > TGG and
+ACG > AGG, were enriched in EPZMs (P < 2.60 × 10−4 (0.05 / (96 × 2)))
+(Fig. 1c).
+We then categorized dnSNVs into three classes. The vast majority
+of dnSNVs were noncoding, with 63.97% (250,075 / 390,924) as geneproximal and 35.69% (139,532 / 390,924) as intergenic, whereas
+only 0.34% (1,317 / 390,924) were functional coding variants. These
+proportions were highly similar between paternal and maternal
+dnSNVs and between EPZMs and germline dnSNVs (Fisherʼs exact
+test, P > 8.33 × 10−3 (0.05 / (3 × 2)); Fig. 1d), indicating no enrichment of functional variants by mutational origin. Similarly, no
+enrichment was observed across regulatory annotations, including histone-marked regions and DNase I hypersensitive sites
+(Supplementary Fig. 1).
+Finally, we assessed the clinical relevance and pathogenicity of
+dnSNVs according to the American College of Medical Genetics and
+Genomics (ACMG) V3 (ref. 21) draft V4 and current Association for
+Clinical Genome Sequencing (ACGS) guidelines22. Across the entire
+dataset (Supplementary Table 1), only three dnSNVs were classified as
+pathogenic or likely pathogenic (P/LP) by ClinGen, including confirmed
+RASopathy-associated mutations in SOS1 (p.Arg552Ser)23 and PTPN11
+(p.Met504Val)24 and a PAH (p.Pro407Leu) variant25. An additional three
+dnSNVs were classified as high-confidence P/LP (at least a two-star rating) within ClinVar. Although rare, their identification highlights the
+pathogenic potential of de novo mutational process.
+Nature Medicine | Volume 32 | October 2026 | 3842–3852
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+Distinct age-related accumulation trajectories of
+parent-of-origin DNMs
+Consistent with the ‘male bias’ observed in previous studies4–8, we
+observed a stronger paternal than maternal age effect after accounting
+for both parental ages at conception in 7,374 singletons (Fig. 3a). Each
+additional year of paternal age was associated with an increase of 1.06
+paternal DNMs (95% confidence interval (CI): 0.99−1.14, P = 2.15 × 10−164),
+including 1.00 dnSNVs (95% CI: 0.93−1.07, P = 1.68 × 10−159) and 0.058
+dnIndels (95% CI: 0.038−0.078, P = 7.80 × 10−9). By contrast, each additional year of maternal age was associated with 0.38 maternal DNMs (95%
+CI: 0.32−0.44, P = 2.11 × 10−33), including 0.36 dnSNVs (95% CI: 0.30−0.42,
+P = 1.27 × 10−32) and 0.017 dnIndels (95% CI: 0.003−0.031, P = 0.021).
+Analysis by mutation classes revealed substantial heterogeneity in
+the maternal age effect of dnSNVs (Fig. 3b and Supplementary Table 2).
+The paternal age effect could be observed for all mutational classes
+(P < 7.14 × 10−3 (0.05 / 7)), whereas maternal age showed no statistical
+association with C > T transitions at CpG sites (P = 0.30), consistent with
+previous evidence that deamination-derived CpG C > T mutations accumulate less extensively in the female germline26. Despite differences in
+mutational spectra, the two most common types affected by parental
+age were T > C and C > T substitutions at non-CpG sites. In addition,
+although the ‘male bias’ was stable with parental age for most mutation
+types, maternal age effects on C > G and T > A were similar to those of
+paternal dnSNVs. Results were consistent when twin pregnancies were
+included (Supplementary Table 3).
+Then, we considered polynomial age effects and observed that
+a quadratic model provided a better fit than the linear model for
+maternal, but not paternal, dnSNVs (maternal age: difference in the
+Akaike information criterion (ΔAIC) = 8.44, P = 1.23 × 10−3; paternal
+age: ΔAIC = 1.83, P = 0.68) (Supplementary Table 4). Then, we performed restricted cubic spline models with three knots at the 50th
+(approximately 28.92 years), 60th (approximately 29.94 years) and
+75th (approximately 31.81 years) percentiles of maternal age, and the
+estimated slope in mothers over 31.81 years of age (the old group)
+was approximately 1.52-fold of that of mothers under 28.92 years of
+age (the young group) after accounting for paternal age (0.42 versus
+0.28, P for nonlinear test = 1.05 × 10−3) (Fig. 3c). This pattern remained
+after excluding offspring with zero maternally assignable dnSNVs and
+after rank-based inverse normal transformation of maternal dnSNVs
+(Supplementary Fig. 2). In addition, no evidence of nonlinearity was
+observed in the young (P for nonlinear test = 0.61) and old (P for nonlinear test = 0.70) groups, suggesting an accelerated maternal age effect
+around the age between 28.92 and 31.81.
+To explore the mechanisms underlying the quadratic maternal age
+effect, we compared linear and quadratic models across seven mutational classes. A quadratic maternal age effect provided a significantly
+better fit only for C > G transversions (P for nonlinear test = 7.45 × 10−3),
+whereas linear models adequately described the remaining six mutation types (P for nonlinear test > 0.05) (Extended Data Fig. 1). Further
+analyses of 16 trinucleotide contexts flanking C > G substitutions identified that the two most significantly enriched mutation contexts in the
+old maternal age group (>31.81 years) were T(C > G)T (Fisherʼs exact
+test P = 2.50×10−4) and T(C > G)A (Fisherʼs exact test P = 6.30×10−3)
+(Fig. 3d and Supplementary Table 5). The enrichment of TCA/TCT
+trinucleotide contexts remained significant, even after adjustment
+for mutational class composition4 (P = 0.040; Supplementary Table 6).
+Although maternal C > G mutations have previously been attributed to
+non-crossover gene conversions in aging oocytes4,27, the enrichment of
+canonical APOBEC-associated TCA/TCT signatures suggests alternative
+mechanisms in the germline of older mothers, such as REV1-dependent
+translesion synthesis (TLS)28,29.
+
+ART was associated with an increased burden of DNMs
+In addition to parental age at conception, we investigated associations
+between ART and the standardized number of DNMs. After adjusting
+3843
+
+Article
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+Cohort baseline assessment
+
+WGS
+
+Longitudinal offspring follow-up
+
+Determinants of DNMs
+
+The mutational pattern of DNMs
+
+The health effect of DNMs
+Birth outcome
+• Gestational duration
+• Birth weight
+
+ART
+NC
+(nFamilies = 2,232) (nFamilies = 5,619)
+
+EPZM
+10.22%
+
+2
+
+Ovarian
+stimulation
+
+–2
+20
+
+25
+
+30
+
+35
+
+40
+
+45
+
+Fertilization
+
+Embryo transfer
+
+Maternal age at conception
+
+b
+
+C>T
+
+T>A
+
+***
+
+0.1
+
+***
+
+***
+
+***
+
+***
+
+C>A
+
+c
+
+C>G
+
+C>T
+(CpG)
+
+T>A
+
+C>T
+(other)
+
+C>A
+
+T>C
+
+C>G
+
+Clinical outcome at 1 year of age
+
+1.1
+1.0
+0.9
+
+Functional
+
+Gene-proximal
+
+Intergenic
+
+NS
+
+70
+
+NS
+
+40
+
+NS
+
+NS
+
+60
+
+0.8
+
+30
+
+50
+0.6
+
+40
+20
+
+0.4
+
+30
+
+NS
+NS
+
+20
+0.2
+
+10
+
+10
+
+0
+
+0
+
+0
+
+0
+
+T>G
+
+C>T
+
+T>A
+
+T>C
+
+T>G
+Paternal
+EPZM
+
+***
+
+***
+
+***
+
+***
+***
+
+************
+
+***
+*********
+
+***
+*********
+
+***
+***
+
+***
+
+***
+
+***
+
+******
+
+***
+
+***
+
+***
+
+***
+
+******
+***
+
+***
+
+***
+
+***
+***
+
+***
+***
+
+***
+
+******
+
+EPZM vs
+Parent-of-origin
+Paternal vs
+Maternal
+
+A−A
+A−C
+A−G
+A−T
+C−A
+C−C
+C−G
+C−T
+G−A
+G−C
+G−G
+G−T
+T−A
+T−C
+T−G
+T−T
+
+******
+***
+
+A−A
+A−C
+A−G
+A−T
+C−A
+C−C
+C−G
+C−T
+G−A
+G−C
+G−G
+G−T
+T−A
+T−C
+T−G
+T−T
+
+***
+
+A−A
+A−C
+A−G
+A−T
+C−A
+C−C
+C−G
+C−T
+G−A
+G−C
+G−G
+G−T
+T−A
+T−C
+T−G
+T−T
+
+***
+
+***
+
+A−A
+A−C
+A−G
+A−T
+C−A
+C−C
+C−G
+C−T
+G−A
+G−C
+G−G
+G−T
+T−A
+T−C
+T−G
+T−T
+
+***
+***
+
+A−A
+A−C
+A−G
+A−T
+C−A
+C−C
+C−G
+C−T
+G−A
+G−C
+G−G
+G−T
+T−A
+T−C
+T−G
+T−T
+
+Enrichment
+ratio
+
+0.04
+0.03
+0.02
+0.01
+0
+0.04
+0.03
+0.02
+0.01
+0
+0.04
+0.03
+0.02
+0.01
+0
+
+Maternal
+
+Mutation proportion
+
+Birth outcome
+
+T>G
+
+1
+
+0.2
+
+***
+***
+
+T>C
+
+d
+
+***
+***
+
+Maternal dnSNV
+Paternal dnSNV
+EPZM
+
+C>G
+
+A−A
+A−C
+A−G
+A−T
+C−A
+C−C
+C−G
+C−T
+G−A
+G−C
+G−G
+G−T
+T−A
+T−C
+T−G
+T−T
+
+Mutation proportion
+
+0.3
+
+Paternal DNM
+68.26%
+
+Embryo culture
+
+C>A
+
+EPZM
+
+–4
+
+Sperm
+preparation
+
+Oocyte
+retrieval
+
+0.04
+0.03
+0.02
+0.01
+0
+0.04
+0.03
+0.02
+0.01
+0
+0.04
+0.03
+0.02
+0.01
+0
+
+Mutation proportion (%)
+
+4
+
+0
+
+Maternal DNM
+21.52%
+
+Maternal Paternal
+
+Beta (95% CI)
+
+8
+6
+
+OR
+
+Parental data
+
+Clinical outcome at 1 year
+• Birth defect
+• Neurodevelopment
+
+WGS (~30×)
+
+P
+Lo rete
+w
+r
+bi m b
+rt
+h irth
+w
+ei
+gh
+C O
+t
+irc ve
+ul ra
+M ato ll b
+us ry i rt
+h
+c
+Ey ulo sys de
+e, sk tem fe
+c
+ea el
+r, eta (CH ts
+fa l
+D
+Di ce sys )
+ge an te
+st d m
+Ur ive ne
+in s c
+N ar yst k
+er y e
+vo sy m
+u s
+Re Ge s s tem
+sp nit ys
+Re
+ira al tem
+ce
+to org
+ry a
+pt
+iv
+sy ns
+e
+Ex
+co Co ste
+pr
+m gn m
+es
+m
+it
+si
+ve G un ion
+r
+co os ica
+m s mtio
+n
+m
+un oto
+Fi ica r
+ne tio
+m n
+ot
+or
+
+Questionnaire survey
+• Demographic data
+• Infertility diagnosis
+• ART procedures
+• Drug supplements
+
+Mutation proportion
+
+a
+
+Enrichment ratio
+1.6
+
+1.0
+
+0.6
+
+Fig. 1 | Study workflow and the mutational spectrum of DNMs. a, Graphical
+abstract of the study: WGS of 8,328 infants from 7,851 parent−offspring families
+identified approximately 0.42 million high-quality DNMs, of which 10.22%
+were EPZMs and 89.78% were parent-of-origin DNMs. Socio-demographic
+information and reproductive histories of the recruited couples from the JBC
+study, along with detailed ART-related characteristics, were collected using
+standardized questionnaires and medical records (left). We characterized
+the mutational spectra of both parental DNMs and EPZMs (middle) and
+evaluated their associations with birth outcomes, congenital anomalies and
+neurodevelopmental performance at 1 year of age (right). Proportions of
+paternal and maternal DNMs were calculated by first excluding EPZMs and
+then presenting the ratio of paternal and maternal origin among the remaining
+mutations based on the inferable parent-of-origin assignments. Selected icons
+
+illustrating ART procedures in this figure were adapted from Servier Medical Art
+(https://smart.servier.com), licensed under CC BY 4.0 (https://creativecommons.
+org/licenses/by/4.0/). b, Relative frequencies of mutational classes of parentof-origin and EPZM dnSNVs. c, Relative frequencies of trinucleotide mutational
+contexts in parent-of-origin and EPZM dnSNVs (top). Heatmap of mutation
+profile differences split by nucleotide substitutions and context (bottom).
+Blue indicates overrepresentation in parent-of-origin or maternal dnSNVs,
+respectively, and red indicates overrepresentation in EPZM or paternal dnSNVs,
+respectively. d, Relative frequencies of parent-of-origin and EPZM dnSNVs across
+different genomic regions. For b−d, proportions were compared using two-sided
+Fisherʼs exact tests. Bonferroni correction was applied. *P < 0.05; **P < 0.01;
+***P < 0.001. Exact P values are provided in the Source Data file. ~, approximately;
+NS, not significant; OR, odds ratio.
+
+for parental age at conception and infant sex, ART-conceived singleton infants carried 2.48 more DNMs than NC infants (95% CI: 1.94−3.02,
+P = 2.53 × 10−19), and this association was primarily driven by dnSNVs
+rather than dnIndels (Extended Data Table 2). Specifically, ART-conceived
+
+singleton infants carried 2.38 more dnSNVs than NC infants (95% CI:
+1.87−2.89, P = 8.73 × 10−20), including 0.74 paternal dnSNVs (95% CI:
+0.25−1.22, P = 2.96 × 10−3), 0.62 maternal dnSNVs (95% CI: 0.28−0.96,
+P = 3.30 × 10−4) and 1.02 EPZMs (95% CI: 0.86−1.18, P = 7.03 × 10−34),
+
+Nature Medicine | Volume 32 | October 2026 | 3842–3852
+
+3844
+
+Article
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+Live-born families recruited
+2014 to 2022
+(n = 7,947 families)
+84 families excluded during sample QC:
+48 High contamination
+29 Average coverage <10×
+7 Discordant chromosomal and reported
+sex
+
+Families passing sample-level QC
+(n = 7,863 families)
+
+12 families excluded during DNM identification:
+6 Kataegis
+6 Missing paternal age at conception
+
+Families included in DNM analysis
+(n = 7,851 families)
+
+Fig. 2 | Flow diagram of our family-based WGS study. Flow diagram illustrating
+participant recruitment, quality-control procedures, exclusions and the final
+cohort included in the DNM analysis. QC, quality control.
+
+indicating that nearly half (1.02/2.38 = 42.86%) of ART-associated dnSNVs
+occur during early embryonic development (Fig. 4a).
+Mutation-class analyses showed ART-associated effects across all
+EPZM mutation classes, whereas parent-of-origin dnSNVs exhibited
+more specific patterns (Supplementary Figs. 3 and 4). Additional analyses of pathogenic variants in core DNA damage repair genes showed
+no enrichment among ART parents, and adjustment for parental carrier status did not materially change the observed ART-associated
+effects (Supplementary Tables 7–9). These results do not support the
+hypothesis that elevated baseline germline mutational susceptibility
+due to impaired DNA repair capacity explains the observed differences
+in offspring dnSNV burden.
+
+ART procedures at the gamete stage were associated with
+increased parent-of-origin dnSNVs
+We then explored whether specific parental infertility diagnoses or
+ART procedures were associated with dnSNVs among ART-conceived
+births after adjustment for parental age at conception and infant sex
+(Supplementary Tables 10 and 11). ART procedures showing evidence
+of association with dnSNV burden, including gonadotropin-releasing
+hormone antagonist (GnRH-ant) use, trigger strategy, frozen embryo
+transfer, blastocyst-stage transfer and ICSI, were carried forward into
+a prespecified multivariable model. By contrast, no consistent evidence of association was observed for infertility diagnoses, including oligoasthenoteratozoospermia (OAT), endometriosis, ovarian
+dysfunction, polycystic ovary syndrome or infertility due to pelvic or
+tubal factor (P > 0.05). Similar findings were observed when infertility diagnoses were aggregated into broader composite categories
+(Supplementary Table 12).
+We next fitted a multivariable regression model in which the ART
+procedural parameters identified in the preliminary screening analyses
+were further included together with parental age at conception and
+infant sex. In this model, ART procedures at the gamete stage were
+specifically associated with increased parent-of-origin dnSNVs. Specifically, ICSI was associated with elevated paternal dnSNVs (β = 1.01, 95%
+CI: 0.02−2.00, P = 0.046), whereas GnRH-ant use was associated with
+increased maternal dnSNVs (β = 1.69, 95% CI: 0.49−2.89, P = 5.95 × 10−3)
+(Fig. 4b and Supplementary Table 13). These associations remain consistent when twin pregnancies were included (Supplementary Fig. 5a
+and Supplementary Table 14).
+Nature Medicine | Volume 32 | October 2026 | 3842–3852
+
+As ICSI is routinely employed for couples with paternal OAT, OAT
+was substantially more common among ICSI than in vitro fertilization
+(IVF) conceptions (70.2% (318/453) versus 39.1% (479/1,224); Fisherʼs
+exact test P = 5.05 × 10−30), and all 44 men diagnosed with azoospermia
+underwent ICSI. We conducted additional stratified analyses based on
+paternal OAT status in ART-conceived infants. ICSI was consistently
+associated with increased paternal dnSNVs than IVF, regardless of OAT
+diagnosis (P for heterogeneity = 0.83) (Supplementary Fig. 6). When
+the NC infants were further included (Fig. 4c), paternal dnSNVs in IVF
+conceptions were similar to the NC group (β = 0.41, 95% CI: −0.15 to
+0.97, P = 0.15), whereas ICSI conceptions exhibited significantly higher
+dnSNVs than the NC group (β = 1.58, 95% CI: 0.74–2.43, P = 2.54 × 10−4),
+suggesting that ICSI largely accounted for the excess paternal DNMs
+observed among ART-conceived infants.
+We then evaluated the impact of GnRH-ant dosage on maternal
+dnSNVs and stratified families with the usage of GnRH-ant into three
+dosing groups based on the current standard regimen of 0.25 mg
+per day: the half-dose group (≤0.125 mg per day), the full-dose
+group (0.125−0.25 mg per day) and the high-dose group (>0.25 mg
+per day). A significant dose−response correlation was observed
+(P for trend = 9.41 × 10−3): for women in the high-dose group, their children carried more dnSNVs than those who did not use the GnRH-ant
+protocol (Supplementary Fig. 7). When the NC group was further
+included (Fig. 4d), maternal dnSNVs among ART conceptions without GnRH-ant treatment were similar to the NC group (β = 0.21, 95%
+CI: −0.25 to 0.66, P = 0.37), whereas the maternal dnSNVs among the
+GnRH-ant-treated group were significantly higher, particularly in the
+high-dose group (β = 1.65, 95% CI: 0.08−3.23, P = 0.040), indicating
+that GnRH-ant treatment may contribute to the increase of maternal
+dnSNVs in ART-conceived infants. Results were consistent when twin
+pregnancies were included (Supplementary Fig. 5b,c).
+
+Impact of parental dnSNVs on offspring health and their
+contribution to parental age-related and ART-related effects
+We next evaluated the contribution of parental dnSNVs to parental
+age-related and ART-related offspring health outcomes among 7,374
+singleton births (Fig. 5a and Extended Data Table 3). After adjusting
+for parental ages and other potential confounders (Methods), each
+additional paternal dnSNV was associated with shorter gestational
+duration (week) (β = −0.006, 95% CI: −0.010 to −0.002, P = 1.78 × 10−3)
+and lower birth weight (per 100 g; β = −0.018, 95% CI: −0.029 to
+−0.006, P = 2.68 × 10−3) as well as increased risks of preterm birth (odds
+ratio = 1.02, 95% CI: 1.01−1.04, P = 2.39 × 10−4) and low birth weight (odds
+ratio = 1.02, 95% CI: 1.01−1.04, P = 3.27 × 10−3) (P < 4.55 × 10−3 (0.05 / 11)).
+By contrast, no significant associations were observed with birth defects
+or neurodevelopmental outcomes at 1 year (P > 0.05). Notably, a significant association was detected only for functional dnSNVs in established
+congenital heart disease (CHD) genes (Supplementary Tables 15 and
+16 and Supplementary Fig. 8), which were associated with a 39-fold
+increased risk of CHD (odds ratio = 39, 95% CI: 6−246, P = 9.30 × 10−5)
+(Fig. 5b).
+We then evaluated the contribution of parental dnSNVs to parental age effects specifically on birth outcomes. Because maternal and
+paternal ages were highly correlated (r = 0.78, P < 0.001), we adopted
+two complementary modeling strategies. In one model, we used the
+mean parental age to represent the shared age-related component
+of both parents. In a separate model, we simultaneously included
+maternal and paternal ages. Average parental age was significantly
+associated with shorter gestational duration and increased risk of low
+birth weight (Extended Data Fig. 2). Mediation analyses, therefore,
+focused on these two outcomes and indicated that paternal dnSNVs
+statistically accounted for 13.57% (95% CI: 3.4−25%, P = 0.01) of the
+parental age effect on gestational duration shortening (Fig. 5c) and
+for 44.70% (95% CI: 14.6−147%, P = 0.004) of the effect on low birth
+weight (Extended Data Fig. 3) (P < 0.025 (0.05 / 2)). No significant
+3845
+
+Article
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+a
+
+b
+β = 1.06, P = 2.15 × 10–164
+β = 0.38, P = 2.11 × 10–33
+
+0.3
+
+75
+
+Paternal age effect
+
+Standardized number of DNMs
+
+100
+
+50
+
+25
+
+C>A
+C>G
+C>T (CpG sites)
+
+0.2
+
+C>T (other)
+T>A
+T>C
+T>G
+
+0.1
+
+0
+20
+
+30
+
+40
+
+50
+
+–0.05
+
+Parental age at conception
+Maternal age
+20
+
+Pnonlinear = 1.05 × 10
+
+0.05
+
+0.10
+
+d
+
+–3
+
+NH2
+
+O
+H2O
+
+N
+
+750
+15
+
+500
+
+10
+
+250
+
+0
+
+0
+
+O
+
+N
+H
+
+T
+
+C
+
+NH3
+
+N
+H
+
+O
+
+A/T
+
+T
+
+U A/T
+
+***
+1.5
+1.0
+0.5
+
+30
+
+40
+
+Maternal age at conception
+
+O
+N
+
+HN
+
+0
+
+T(C>G)T
+
+Proportion (%)
+
+5
+
+20
+
+0.15
+
+Paternal age
+
+Number of samples
+
+Number of maternal dnSNVs
+
+c
+
+0
+
+Maternal age effect
+
+NH
+
+N
+H
+
+N
+
+T
+
+G
+
+NH2
+
+A/T
+
+1.5
+
+Younger
+Older
+
+1.0
+
+**
+
+0.5
+0
+
+T(C>G)A
+
+Fig. 3 | The effect of parental age at conception on DNMs. a, Associations
+between parental age at conception and the standardized number of parental
+DNMs among 7,374 singleton births. Lines represent fitted estimates from
+GLMs including parental age at conception, shaded areas indicate the 95% CIs
+and regression coefficients (β) represent the estimated change in the number
+of DNMs per 1-year increase in parental age. b, Absolute parental age effects for
+each mutational class among 7,374 singleton births. Points indicate regression
+coefficients (β), and error bars indicate the 95% CIs. The line represents a linear
+regression through the origin using the numbers of paternal DNMs for the
+
+mutational classes as weights. c, Restricted cubic spline plots of the association
+between maternal age at conception and the standardized number of maternal
+dnSNVs among 7,374 singleton births, adjusted for paternal age at conception.
+The solid line indicates the fitted estimate; the shaded area indicates the 95%
+CI; and the histogram shows the distribution of maternal age at conception.
+d, Relative frequency of C > G substitutions at the APOBEC-related TCA or
+TCT trinucleotide contexts by maternal age at conception. Proportions were
+compared using two-sided Fisherʼs exact tests. **P < 0.01; ***P < 0.001. Exact P
+values are provided in the Source Data file.
+
+mediation effects were expected for the independent paternal age
+or maternal age effects (Fig. 5a and Extended Data Fig. 4). Although
+average parental age was also associated with several neurodevelopmental delays (Extended Data Fig. 2), none of these was associated with parent-of-origin dnSNVs (Fig. 5a), precluding further
+mediation analyses.
+We then examined ART-related offspring outcomes (Extended
+Data Fig. 5). Compared to NC infants, ART-conceived infants had significantly shorter gestational duration (β = −0.33, 95% CI: −0.41 to
+−0.25, P = 8.42 × 10−16) and lower birth weight (β = −0.44, 95% CI: −0.69
+to −0.19, P = 6.49 × 10−4) as well as higher risks of preterm birth (odds
+ratio = 1.81, 95% CI: 1.41−2.33, P = 3.51 × 10−6) and low birth weight (odds
+ratio = 1.62, 95% CI: 1.18−2.23, P = 2.74 × 10−3) after accounting for potential confounders (Methods). Because ART was also associated with
+increased paternal dnSNVs, mediation analyses were performed to
+quantify the contribution of ART-associated dnSNVs to birth outcomes.
+Paternal dnSNVs explained 1.29% (95% CI: 0.23−3%, P = 0.008) of the
+ART-associated reduction in gestational duration and 2.95% (95% CI:
+0.59−7%, P = 0.008) of the excess risk of preterm birth (P < 0.0125
+(0.05 / 4)) (Extended Data Fig. 6a−c). Because the observed increase
+
+in paternal dnSNVs in ART conceptions was primarily attributable
+to ICSI, we further compared NC and ICSI births, in which paternal
+dnSNVs mediated 3.99% (95% CI: 0.77−14%, P = 0.014) of the difference
+in gestational duration (Fig. 5d) and 8.32% (95% CI: 1.44−42%, P = 0.034)
+of the excess preterm birth risk (Extended Data Fig. 6d). Although
+ART-conceived infants also exhibited higher risks of CHD and delays
+in gross motor and cognitive development (Extended Data Fig. 5),
+these outcomes were not associated with parent-of-origin dnSNVs,
+precluding further mediation analyses.
+
+Nature Medicine | Volume 32 | October 2026 | 3842–3852
+
+In vitro embryo manipulation was associated with increased
+EPZMs
+Unlike parental dnSNVs, EPZMs were specifically associated with
+embryo transfer cycle and transfer stage (Supplementary Tables 10
+and 11). In the multivariate model including other ART procedures,
+parental age at conception and infant sex, frozen embryo transfer was
+associated with an increased number of EPZMs in ART-conceived singletons (β = 0.61, 95% CI: 0.13−1.09, P = 0.012) (Supplementary Table 13).
+Analyses including twin pregnancies revealed that both embryo transfer cycle and transfer stage had associations with EPZMs (blastocyst
+3846
+
+Article
+a
+Standardized number
+of dnSNVs
+
+125
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+β = 2.38, P = 8.73 × 10−20
+
+100
+
+β = 0.74, P = 2.96 × 10−3
+
+β = 0.62, P = 3.30 × 10−4
+
+β = 1.02, P = 7.03 × 10−34
+
+40
+100
+
+75
+
+75
+
+50
+
+50
+
+20
+
+30
+20
+10
+
+25
+
+0
+
+25
+
+ART
+NC
+
+10
+
+0
+
+0
+
+Overall dnSNV
+
+Paternal dnSNV
+
+b
+
+Maternal dnSNV
+
+EPZM
+
+Paternal dnSNV
+
+Maternal dnSNV
+
+Factors
+
+Levels
+
+β (95% CI)
+
+P
+
+β (95% CI)
+
+P
+
+Fertilization method
+
+IVF
+
+Ref
+
+−
+
+Ref
+
+−
+
+Embryo transfer stage
+Embryo transfer cycle
+Ovulation induction regimen
+
+Trigger strategy
+
+ICSI
+
+1.01 (0.02, 2.00)
+
+0.046
+
+0.14 (−0.58, 0.87)
+
+0.70
+
+Cleavage
+
+Ref
+
+−
+
+Ref
+
+−
+
+Blastocyst
+
+0.47 (−0.53, 1.46)
+
+0.36
+
+0.15 (−0.57, 0.88)
+
+0.68
+
+Fresh
+
+Ref
+
+−
+
+Ref
+
+−
+
+Frozen
+
+0.24 (−1.03, 1.51)
+
+0.71
+
+−0.08 (−1.01, 0.85)
+
+0.87
+
+GnRHa
+
+Ref
+
+−
+
+Ref
+
+−
+
+GnRH-ant
+
+−0.49 (−2.13, 1.16)
+
+0.56
+
+1.69 (0.49, 2.89)
+
+5.95 × 10–3
+
+Micro stimulation
+
+−0.24 (−2.28, 1.80)
+
+0.82
+
+1.60 (0.11, 3.09)
+
+0.035
+
+Mild stimulation
+
+1.05 (−1.74, 3.84)
+
+0.46
+
+1.50 (−0.53, 3.54)
+
+0.15
+
+Single hCG (high)
+
+Ref
+
+−
+
+Ref
+
+−
+0.57
+
+Single hCG (low)
+
+−0.46 (−2.38, 1.46)
+
+0.64
+
+0.41 (−1.00, 1.81)
+
+Single GnRHa
+
+−1.65 (−3.92, 0.62)
+
+0.16
+
+−1.04 (−2.70, 0.62)
+
+0.22
+
+Double
+
+−0.25 (−1.89, 1.40)
+
+0.77
+
+−0.90 (−2.10, 0.30)
+
+0.14
+
+−4
+
+c
+
+−2
+
+0
+
+2
+
+4
+
+−2
+
+d
+
+Paternal dnSNV
+
+0
+
+2
+
+4
+
+Maternal dnSNV
+
+Levels
+
+Mean ± s.d.
+
+β (95% CI)
+
+P
+
+Levels
+
+Mean±s.d.
+
+β (95% CI)
+
+P
+
+NC
+
+38.52 ± 9.72
+
+Ref
+
+−
+
+NC
+
+11.94 ± 6.21
+
+Ref
+
+−
+
+IVF
+
+41.30 ± 10.06
+
+0.41 (−0.15, 0.97)
+
+0.15
+
+None
+
+13.16 ± 6.78
+
+0.21 (−0.25, 0.66)
+
+0.37
+
+13.88 ± 8.08
+
+0.97 (−0.21, 2.15)
+
+0.11
+
+ICSI
+
+42.51 ± 10.60
+
+1.58 (0.74, 2.43)
+
+2.54 × 10–4
+
+Half-dose
+Full-dose
+
+13.88 ± 6.76
+
+0.98 (0.49, 1.47)
+
+1.04 × 10−4
+
+High-dose
+
+14.45 ± 5.82
+
+1.65 (0.08, 3.23)
+
+0.040
+
+0
+
+1
+
+2
+
+0
+
+1
+
+2
+
+3
+
+Fig. 4 | Association between detailed ART procedures and germline dnSNVs.
+a, ART-conceived infants (n = 1,782) showed significantly more dnSNVs than NC
+infants (n = 5,592), with adjustment for parental age at conception and infant
+sex. Box plots display the median, IQR and whiskers within the range of 1.5× IQR.
+Regression coefficients (β) were estimated using a GLM including parental age at
+conception and infant sex. b, Associations between ART procedural parameters
+and dnSNV burden estimated using a GLM including parental age at conception,
+infant sex, fertilization method, embryo transfer stage, embryo transfer cycle,
+
+ovulation induction regimen and trigger strategy. c, Association between
+fertilization method and paternal dnSNV burden estimated using a GLM adjusted
+for parental age at conception and infant sex. d, Association between the dosage
+of the regimen of GnRH-ant and maternal dnSNV burden estimated using a GLM
+adjusted for parental age at conception and infant sex. For b−d, squares indicate
+regression coefficients (β), and error bars indicate the 95% CIs. Exact sample sizes
+for each ART procedure category are provided in the Source Data file. GnRHa,
+gonadotropin-releasing hormone agonist.
+
+versus cleavage stage: β = 0.31, 95% CI: 0.01−0.62, P = 0.045; frozen versus fresh embryo: β = 0.37, 95% CI: −0.01 to 0.76, P = 0.054)
+(Supplementary Table 14).
+We subsequently categorized the study population into four
+groups based on transfer cycle type and transfer stage. Compared to
+fresh cleavage-stage embryo transfer, frozen blastocyst-stage embryo
+transfer was associated with 0.81 more EPZMs (95% CI: 0.31−1.30,
+P = 1.37 × 10−3), where fresh blastocyst-stage embryo transfer and frozen cleavage-stage embryo transfer showed intermediate increases
+(Supplementary Fig. 9a,b). When the NC group was included (Fig. 6a),
+both transfer cycle and transfer stage were associated with higher
+EPZM burdens than the NC group. In particular, frozen blastocyst-stage
+
+embryo transfer was associated with 1.23 more EPZMs compared to
+NC infants (95% CI: 1.02−1.44, P = 1.38 × 10−30). Results were consistent
+when twin pregnancies were included (Supplementary Fig. 9c). These
+findings suggest that early embryonic manipulations during ART may
+influence the generation of EPZMs.
+Mutation class-specific analyses indicated that only C > A EPZMs
+exhibited a significant association with blastocyst-stage embryo transfer (β = 0.13, 95% CI: 0.04−0.22, P = 3.86 × 10−3) after adjusting for parental age and infant sex (P < 0.05 / 7) (Fig. 6b). Further compositional
+analysis revealed that the proportion of C > A EPZMs was significantly
+higher in blastocyst-stage compared to cleavage-stage transfers (13.45%
+versus 12.28%, P = 0.047) and natural conceptions (13.45% versus 11.95%,
+
+Nature Medicine | Volume 32 | October 2026 | 3842–3852
+
+3847
+
+Article
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+a
+
+Maternal dnSNV
+
+Paternal dnSNV
+Mean ± s.d.
+
+β (95% CI)
+
+Birth weight (per 100g)
+Gestational duration (per week)
+
+33.67 ± 4.50
+39.02 ± 1.45
+
+−0.018 (−0.029, −0.006) 2.68 × 10−3
+−0.006 (−0.010, −0.002) 1.78 × 10−3
+
+Categorical phenotype
+Preterm birth
+
+Prevalence
+312 (4.23%)
+
+OR (95% CI)
+1.02 (1.01, 1.04)
+
+P
+2.39 × 10−4
+
+OR (95% CI)
+1.01 (0.99, 1.03)
+
+P
+0.16
+
+Low birth weight
+
+195 (2.64%)
+
+1.02 (1.01, 1.04)
+
+3.27 × 10−3
+
+1.01 (0.98, 1.03)
+
+0.60
+
+Clinical outcomes at 1 year of age
+Birth defect
+
+Prevalence
+
+OR (95% CI)
+
+P
+
+OR (95% CI)
+
+P
+
+Overall birth defects
+
+371 (5.03%)
+
+0.99 (0.98, 1.00)
+
+0.15
+
+1.01 (0.99, 1.03)
+
+0.21
+
+Circulatory system (CHD)
+
+195 (2.64%)
+
+1.01 (0.99, 1.02)
+
+0.48
+
+1.01 (0.98, 1.03)
+
+0.57
+
+Neurodevelopment
+Cognition
+
+296 (10.62%)
+
+1.00 (0.99, 1.02)
+
+0.73
+
+1.00 (0.99, 1.02)
+
+0.62
+
+Receptive communication
+
+406 (14.56%)
+
+1.00 (0.98, 1.01)
+
+0.43
+
+1.01 (0.99, 1.02)
+
+0.55
+
+Gross motor
+
+225 (8.07%)
+
+1.00 (0.98, 1.01)
+
+0.80
+
+1.00 (0.98, 1.02)
+
+0.82
+
+Expressive communication
+
+129 (4.63%)
+
+0.99 (0.98, 1.02)
+
+0.62
+
+1.01 (0.98, 1.04)
+
+0.62
+
+Fine motor
+
+81 (2.91%)
+
+0.98 (0.95, 1.00)
+
+0.072
+
+1.00 (0.97, 1.04)
+
+0.99
+
+Birth outcomes
+
+P
+
+β (95% CI)
+
+P
+
+Continous phenotype
+
+−0.02 −0.01
+
+0.97
+
+0.97
+
+c
+
+CHD
+
+1
+
+−0.02
+
+0
+
+0.98
+
+1.03
+
+1.03
+
+0.98
+
+Gestational
+duration
+
+β = –0.039***
+
+Parental age
+
+(95%CI:-0.048, –0.030)
+
+100
+
+d
+
+0
+
+1
+
+1
+
+Use of ICSI
+
+Paternal dnSNV
+β
+CI = 1.
+: 0 62
+.7 ***
+6–
+2.
+48
+)
+
+5%
+
+*
+
+6)
+
+**
+
+1.1
+
+.11
+
+5–
+
+.0
+
+=1
+β
+
+:1
+CI
+
+(9
+
+(9
+
+01
+
+β = –0.21**
+(95% CI: –0.35, –0.079)
+
+Gestational
+duration
+
+ne
+
+s
+
+VP
+
+Use of ICSI
+
+ge
+
+M
+
+VP
+fd
+
+nS
+
+N
+
+VP
+in
+
+C
+
+H
+
+D
+
+nS
+
+SN
+
+fd
+
+dn
+
+)
+
+Gestational
+duration
+
+*
+.0
+05 –0
+.0 9,
+–0 00
+.
+–0
+
+I:
+
+C
+Prop. mediated: 3.99%*
+
+1)
+
+00
+
+β = –0.034***
+(95% CI: –0.044, –0.024)
+
+=
+
+0.
+
+,–
+
+08
+
+*
+
+.0
+
+Prop. mediated: 13.57%*
+
+05
+
+–0
+
+.0
+
+Parental age
+
+Gestational
+duration
+
+β = –0.22**
+(95% CI: –0.36, –0.087)
+
+β
+
+I:
+
+–0
+
+C
+
+5%
+
+1.02
+
+5%
+
+=
+
+1
+
+1.02
+
+(9
+
+β
+
+5%
+
+10
+
+0.02
+
+Paternal dnSNV
+(9
+
+OR (95% CI)
+
+b
+
+1
+
+0.58
+0.005 (−0.012, 0.021)
+−0.005 (−0.010, 0.000) 0.063
+
+Fig. 5 | Association between parent-of-origin dnSNVs and offspring health
+outcomes. a, Association between paternal and maternal dnSNVs and offspring
+health outcomes among 7,374 singleton births. Regression coefficients (β) for
+continuous outcomes were estimated using GLMs, and odds ratios (ORs) for
+binary outcomes were estimated using logistic regression models, adjusted
+for parental ages and other potential confounders described in the Methods
+section. For continuous outcomes, summary values are shown as mean ± s.d.; for
+binary outcomes, prevalence is shown as n (%). Squares indicate β coefficients or
+ORs, and error bars indicate the 95% CIs. b, Association of the overall burden of
+parental dnSNVs (dnSNVsP) and functional parental dnSNVs (fdnSNVsP) with risk
+of CHD among 7,374 singleton births, estimated using logistic regression models
+adjusted for parental age at conception, maternal pre-pregnancy BMI, maternal
+
+education status, household income, area of residence, infant sex and mode of
+conception. Points indicate ORs, and error bars indicate the 95% CIs. fdnSNVsP
+were defined as LoF variants and P/LP variants defined in the ClinVar dataset.
+Exact P values are provided in the Source Data file. c, Mediation analysis assessing
+the mediating role of paternal dnSNVs in the association between parental age
+and gestational duration. d, Mediation analysis assessing the mediating role of
+paternal dnSNVs in the association between ICSI and gestational duration. For
+c and d, mediated proportions were estimated using the ‘mediation’ R package
+with 1,000 nonparametric bootstrap iterations to derive 95% CIs. Solid lines
+indicate statistically significant paths. *P < 0.05; **P < 0.01; ***P < 0.001. Exact P
+values are provided in the Source Data file. Prop., proportion.
+
+P = 5.24 × 10−4), whereas cleavage-stage transfers showed similar rates
+to natural conceptions (P = 0.48) (Fig. 6c). Similarly, frozen embryo
+transfers exhibited a higher proportion of C > A EPZMs than natural conceptions (13.20% versus 11.95%, P = 8.98 × 10−4), whereas fresh
+embryo transfers did not (12.04% versus 11.95%, P = 0.90) (Fig. 6c).
+Because C > A transversions are mechanistically associated with
+8-oxoguanine (8-oxoG) and 8-oxodeoxyguanosine30, common DNA
+lesions caused by reactive oxygen species (ROS), we propose that the
+increased C > A transversions in blastocysts may stem from oxidative
+DNA damage during prolonged culture. Supporting this hypothesis,
+mutational signatures distinguishing blastocyst transfers from natural
+conceptions showed the strongest similarity to COSMIC single base
+substitution (SBS) signature 18 (SBS18) (P = 8.75 × 10−3) (Fig. 6d), a
+signature linked to ROS-induced DNA damage31. Given the well-known
+association between post-zygotic mutations and neurodevelopment, we evaluated the association between C > A EPZMs and delayed
+
+neurodevelopment. Each additional C > A EPZM was associated with
+a 14% higher risk of delayed neurocognitive development (95% CI:
+1.01−1.28, P = 0.035) (Fig. 6e), whereas no significant association was
+observed for the overall burden of EPZM (Supplementary Fig. 10).
+
+Nature Medicine | Volume 32 | October 2026 | 3842–3852
+
+Discussion
+Through WGS of this large prospective birth cohort, we systematically
+evaluated whether parental age and ART shape mutational burden and
+whether DNM burden relates to offspring outcomes. We found that
+ART contributes to DNM accumulation independent of parental age
+at conception and identified stage-specific associations, where ICSI,
+ovarian stimulation and embryo culture were associated with paternal,
+maternal and early post-zygotic mosaic DNMs, respectively. Furthermore, by integrating longitudinal follow-up data, we demonstrated
+that paternal DNMs statistically accounted for the effects of both ICSI
+and advanced parental age on shortened gestational duration, whereas
+3848
+
+Article
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+Levels
+
+n
+
+NC
+
+5,592 5.42 ± 2.84
+253
+
+β (95% CI)
+
+P
+
+Ref
+
+–
+
+Proportion of C>A (%)
+11.95
+
+6.26 ± 3.10
+
+0.55 (0.18, 0.93) 3.95 × 10
+0.016
+
+–3
+
+11.92
+
+***
+
+Fresh-cleavage
+
+Mean ± s.d.
+
+Fresh-blastocyst
+
+69
+
+6.57 ± 3.49
+
+0.86 (0.16, 1.57)
+
+Frozen-cleavage
+
+409
+
+6.62 ± 3.19
+
+0.92 (0.62, 1.22)
+
+1.82 × 10–9
+
+12.55
+
+Frozen-blastocyst 932
+
+6.87 ± 3.62
+
+1.23 (1.02, 1.44)
+
+1.38 × 10−30
+
+13.49
+
+0
+
+b
+
+0.5
+
+1
+
+12.68
+
+0
+
+1.5
+
+5
+
+10
+
+15
+
+Blastocyst vs cleavage
+
+Frozen vs fresh
+Mutation type
+
+β (95% CI)
+
+P
+
+β (95% CI)
+
+P
+
+C>A
+
+0.13 (0.02, 0.23)
+
+0.022
+
+0.13 (0.04, 0.22)
+
+3.86 × 10−3
+
+C>G
+
+0.06 (−0.03, 0.15)
+
+0.17
+
+0.03 (−0.04, 0.11)
+
+0.37
+
+C>T (CpG sites)
+
+0.03 (−0.06, 0.11)
+
+0.51
+
+0.04 (−0.03, 0.12)
+
+0.22
+0.87
+
+C>T (other)
+
+−0.04 (−0.19, 0.11)
+
+0.62
+
+0.01 (−0.11, 0.13)
+
+T>A
+
+0.03 (−0.06, 0.11)
+
+0.53
+
+0.03 (−0.04, 0.10)
+
+0.37
+
+T>C
+
+0.18 (0.04, 0.32)
+
+0.013
+
+0.12 (0.01, 0.24)
+
+0.038
+
+T>G
+
+0.04 (−0.03, 0.12)
+
+0.28
+
+0.05 (−0.01, 0.12)
+
+0.095
+
+–0.15
+
+Mutation proportion
+
+c
+
+0
+
+***
+*
+
+Blastocyst
+0.3
+
+−0.15
+
+0.15
+
+Cleavage
+NC
+
+0.2
+
+0
+
+0.15
+
+***
+*
+
+Frozen
+
+Mutation proportion
+
+a
+
+***
+*
+
+*
+
+*
+
+T>A
+
+T>C
+
+0.1
+
+0.3
+
+Fresh
+NC
+
+0.2
+
+***
+0.1
+
+*
+
+*
+
+T>A
+
+T>C
+
+0
+
+0
+C>A
+
+C>G
+
+C>T
+(CpG)
+
+C>T
+(other)
+
+d
+
+e
+SBS18
+SBS8
+SBS29
+
+T>G
+
+P
+
+**
+
+Cognition
+
+1.14 (1.01, 1.28)
+
+0.035
+
+Receptive communication
+
+1.00 (0.89, 1.11)
+
+0.97
+
+Expressive communication
+
+1.07 (0.90, 1.28)
+
+0.44
+
+Fine motor
+
+0.93 (0.74, 1.19)
+
+0.58
+
+Gross motor
+
+0.98 (0.85, 1.13)
+
+0.81
+
+SBS24
+SBS36
+SBS22a
+0.1
+
+C>T
+(other)
+
+OR (95% CI)
+
+*
+
+0
+
+C>T
+(CpG)
+
+Neurodevelopment
+
+*
+
+SBS28
+
+C>G
+
+**
+*
+
+SBS4
+
+C>A
+
+T>G
+
+0.2
+
+0.8
+
+1
+
+1.2
+
+Correlation
+
+Fig. 6 | Association between ART and EPZMs. a, Association of embryo transfer
+stage and transfer cycle with EPZM burden estimated using GLMs, adjusted
+for parental age at conception and infant sex. Squares indicate regression
+coefficients (β), and error bars indicate the 95% CIs. The right panel shows the
+proportion of C > A substitutions among EPZMs for each group, with percentages
+labeled beside each bar. Exact P values are provided in the Source Data file.
+b, Association of specific mutation classes with embryo transfer stage and embryo
+transfer cycle. Estimates were derived from GLMs with adjustment for parental
+age at conception and infant sex. Squares indicate regression coefficients (β),
+and error bars indicate the 95% CIs. Exact sample sizes for each ART procedure
+category are provided in the Source Data file. c, Comparative analyses of
+proportions of the mutational classes of EPZMs among the NC group and the ART
+group stratified by embryo transfer stage or embryo transfer cycle. Proportions
+
+Nature Medicine | Volume 32 | October 2026 | 3842–3852
+
+were compared using two-sided Fisherʼs exact tests. Exact P values are provided
+in the Source Data file. d, Correlation of the differential mutational profile
+between blastocyst-transfer and NC offspring with COSMIC SBS signatures.
+SBS18, a signature associated with ROS-induced oxidative DNA damage, showed
+the strongest similarity to the observed mutational profile. Exact correlation
+coefficients and P values are provided in the Source Data file.
+e, Association between C > A EPZMs and the risk of delays in neurodevelopment
+at 1 year of age among 7,374 singleton births. Estimates were derived from logistic
+regression models with adjustment for parental age at conception, maternal prepregnancy BMI, maternal education status, household income, area of residence,
+infant sex, mode of conception, feeding pattern and gestational duration.
+Squares indicate odds ratios (ORs), and error bars indicate the 95% CIs. For a, c
+and d, *P < 0.05; **P < 0.01; ***P < 0.001. n, number of infants.
+
+3849
+
+Article
+embryo culture-associated EPZMs were associated with delayed neurocognitive development. These findings provide additional insights
+into the origins and consequences of DNMs.
+Consistent with previous studies7,20, paternal age was the dominant determinant of DNM burden. Although DNMs have long been
+proposed as a molecular basis for the paternal age effect on offspring
+health32, genetic modeling studies suggest that age-related DNMs
+alone are unlikely to fully explain this effect33. Our findings provide
+additional population-based epidemiological evidence that paternal
+age does not influence offspring health directly via DNMs but, rather,
+through DNM-associated early-life traits, such as gestational duration
+and birth weight34, thereby offering an alternative explanation for the
+broader paternal age-related effects observed across diverse phenotypes. However, we did not observe mediation for congenital defects
+or neurodevelopmental traits, likely reflecting the general population
+nature of our cohort; this merits further evaluation in disease-specific
+populations35. Beyond point mutations, other genomic mechanisms36,
+including de novo structural variants and copy number alterations,
+also warrant consideration, yet their rarity and severe effects likely
+favor contributions to spontaneous disorders over complex diseases.
+Maternal DNMs also exhibit an age-dependent increase but display distinct mutational patterns. The relative depletion of CpG > TpG
+substitutions, together with their weak age dependence observed in
+our study, suggests that time-dependent deamination of methylated
+cytosines37 contributes less to maternal mutagenesis than to paternal
+mutagenesis. By contrast, the enrichment and age-accelerated increase
+of TCA / TCT substitutions among older women, which are known
+APOBEC-associated signatures linked to REV1-dependent TLS29, point
+to an age-related remodeling of DNA damage tolerance or repair fidelity during oogenesis. Together, these findings indicate that maternal
+mutagenesis is governed by mechanisms distinct from those operating in paternal gametogenesis and cannot be explained solely by cell
+division-related processes.
+ART now accounts for more than 5% of births worldwide38, yet its
+mutagenic effects and health consequences in humans remain largely
+uncertain. Leveraging a prospective cohort with detailed ART procedural information, our study indicates that ART should not be treated
+as a single exposure but, rather, as a collection of interventions with
+potentially different mutational consequences. ICSI is now the most
+commonly used fertilization method in ART39. The elevated paternal
+dnSNVs observed among ICSI-treated conceptions may result from
+bypassing natural selection at fertilization32,40,41, thereby permitting the
+transmission of sperm carrying ‘selfish mutations’, although mechanical or biochemical stress during the ICSI procedure may also contribute. Because paternal dnSNVs did not differ by male-factor infertility,
+infertility alone is unlikely to account for the observed association.
+Interestingly, similar to paternal age, ICSI-associated paternal dnSNVs
+partially mediated the reduction in gestational duration, implying
+broader consequences for offspring health.
+For maternal dnSNVs, we observed a specific dose-dependent
+association with GnRH-ant use. Although GnRH-ant regimens offer
+several clinical advantages42–44, some studies have reported lower pregnancy and live birth rates than GnRH-agonist protocols43,45,46. Our findings provide a potential genomic perspective on such adverse effects.
+GnRH-induced meiotic maturation or related cellular stress during
+oogenesis47,48 may affect genomic instability and increase maternal
+dnSNVs, and the dose-dependent effect further supports a biological
+rather than a stochastic effect. These findings suggest that individualized low-dose GnRH-ant strategies warrant further evaluation for both
+reproductive and potential mutational consequences.
+Benchmarking ART-related germline DNM shifts against natural
+parental aging provides a metric to gauge the biological cost of reproductive interventions. Using the estimated age-related increase in
+dnSNVs as a reference, the mutational effects of ICSI and GnRH-ant
+use were equivalent to 1.01 and 4.69 additional years of paternal and
+Nature Medicine | Volume 32 | October 2026 | 3842–3852
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+maternal aging, respectively. Because these germline DNMs are constitutional and heritable, their potential to alter the genetic landscape
+over generations highlights the importance of considering the cumulative and incalculable long-term impact on public health.
+Beyond parent-of-origin DNMs, we found that embryo freezing
+and preimplantation culture may influence mutational processes
+during early embryogenesis. As extended embryo culture becomes
+increasingly common in ART49, concerns have emerged because the
+embryo culture window is highly susceptible to mutagenesis, especially for post-zygotic mutations17. Our analysis suggests that oxidative
+stress induced by prolonged in vitro embryo culture50 may explain the
+elevated C > A transversions observed in blastocyst transfers. Although
+the precise biological mechanisms require further investigation, our
+findings highlight opportunities to optimize culture conditions and
+refine in vitro culture strategies.
+Although our prospective cohort design strengthens the investigation into the generation and health effects of DNMs, several limitations deserve consideration. First, our focus on EPZMs with VAF
+less than 0.35 might underestimate the full burden of post-zygotic
+mutations and cannot capture tissue-specific mosaicism. Second, the
+restriction to live-born infants precludes a comprehensive assessment
+of fetal-lethal DNMs in cases of stillbirth or pregnancy termination,
+potentially leading to underestimation of DNM-associated adverse
+effects. Third, as with all observational studies, residual confounding
+cannot be fully excluded despite extensive adjustment for parental, clinical and procedural factors. Therefore, our results should be
+interpreted as population-level associations that generate biological insight rather than causal estimates or guidance for individual
+clinical decision-making.
+In summary, our study delineates how biological aging and ART
+shape de novo mutagenesis and influence offspring health in a large
+prospective birth cohort. By resolving parent-of-origin DNMs and
+EPZMs, we demonstrate that distinct stages of ART are associated with
+different mutational processes and that these mutations contribute to
+variation in offspring outcomes. Collectively, these findings elucidate
+the contribution of parent-of-origin DNMs and EPZMs to offspring
+health and highlight the importance of optimizing ART procedures to
+mitigate their mutational and developmental consequences.
+
+Online content
+Any methods, additional references, Nature Portfolio reporting summaries, source data, extended data, supplementary information,
+acknowledgements, peer review information; details of author contributions and competing interests; and statements of data and code availability are available at https://doi.org/10.1038/s41591-026-04585-2.
+
+References
+1.
+
+2.
+3.
+
+4.
+5.
+6.
+
+7.
+8.
+
+Ng, S. B. et al. Exome sequencing identifies MLL2mutations as a
+cause of Kabuki syndrome. Nat. Genet. 42, 790–793 (2010).
+Veltman, J. A. & Brunner, H. G. De novo mutations in human
+genetic disease. Nat. Rev. Genet. 13, 565–575 (2012).
+Goldmann, J. M., Veltman, J. A. & Gilissen, C. De novo mutations
+reflect development and aging of the human germline. Trends
+Genet. 35, 828–839 (2019).
+Jonsson, H. et al. Parental influence on human germline de novo
+mutations in 1,548 trios from Iceland. Nature 549, 519–522 (2017).
+Crow, J. F. The origins, patterns and implications of human
+spontaneous mutation. Nat. Rev. Genet. 1, 40–47 (2000).
+Genome of the Netherlands Consortium.Whole-genome
+sequence variation, population structure and demographic
+history of the Dutch population. Nat. Genet. 46, 818–825 (2014).
+Kong, A. et al. Rate of de novo mutations and the importance of
+father’s age to disease risk. Nature 488, 471–475 (2012).
+Wong, W. S. et al. New observations on maternal age effect on
+germline de novo mutations. Nat. Commun. 7, 10486 (2016).
+3850
+
+Article
+9.
+
+Garcia-Salinas, O. I. et al. The impact of ancestral, genetic, and
+environmental influences on germline de novo mutation rates
+and spectra. Nat. Commun. 16, 4527 (2025).
+10. Xiong, W., Tang, X., Han, L. & Ling, L. Paternal age and neonatal
+outcomes: a population-based cohort study. Hum. Reprod. Open
+2025, hoaf006 (2025).
+11. Saha, S. et al. Advanced paternal age is associated with impaired
+neurocognitive outcomes during infancy and childhood.
+PLoS Med. 6, e40 (2009).
+12. Aitken, R. J., De Iuliis, G. N. & Nixon, B. The sins of our forefathers:
+paternal impacts on de novo mutation rate and development.
+Annu. Rev. Genet. 54, 1–24 (2020).
+13. Wang, C. et al. Association of assisted reproductive
+technology, germline de novo mutations and congenital heart
+defects in a prospective birth cohort study. Cell Res. 31,
+919–928 (2021).
+14. Rockweiler, N. B. et al. The origins and functional effects of
+postzygotic mutations throughout the human life span. Science
+380, eabn7113 (2023).
+15. Sasani, T. A. et al. Large, three-generation human families reveal
+post-zygotic mosaicism and variability in germline mutation
+accumulation. Elife 8, e46922 (2019).
+16. Acuna-Hidalgo, R. et al. Post-zygotic point mutations are an
+underrecognized source of de novo genomic variation. Am. J.
+Hum. Genet. 97, 67–74 (2015).
+17. Bae, T. et al. Different mutational rates and mechanisms in
+human cells at pregastrulation and neurogenesis. Science 359,
+550–555 (2018).
+18. Michaelson, J. J. et al. Whole-genome sequencing in autism
+identifies hot spots for de novo germline mutation. Cell 151,
+1431–1442 (2012).
+19. Hong, Y. et al. Common postzygotic mutational signatures in
+healthy adult tissues related to embryonic hypoxia. Genomics
+Proteomics Bioinformatics 20, 177–191 (2022).
+20. Goldmann, J. M. et al. Parent-of-origin-specific signatures of
+de novo mutations. Nat. Genet. 48, 935–939 (2016).
+21. Richards, S. et al. Standards and guidelines for the interpretation
+of sequence variants: a joint consensus recommendation of the
+American College of Medical Genetics and Genomics and the
+Association for Molecular Pathology. Genet. Med. 17, 405–424
+(2015).
+22. Durkie, M. et al. ACGS best practice guidelines for
+variant classification in rare disease 2024. https://www.
+genomicseducation.hee.nhs.uk/wp-content/uploads/2024/08/
+ACGS-2024_UK-practice-guidelines-for-variant-classification.pdf
+(Association for Clinical Genomic Science, 2024).
+23. Tartaglia, M. et al. Gain-of-function SOS1mutations cause a
+distinctive form of Noonan syndrome. Nat. Genet. 39, 75–79 (2007).
+24. Niihori, T. et al. Functional analysis of PTPN11/SHP-2 mutants
+identified in Noonan syndrome and childhood leukemia. J. Hum.
+Genet. 50, 192–202 (2005).
+25. Corsello, G. et al. Maternal phenylketonuria in two Sicilian families
+identified by maternal blood phenylalanine level screening and
+identification of a new phenylalanine hydroxylase gene mutation
+(P407L). Eur. J. Pediatr. 158, 83–84 (1999).
+26. Segurel, L., Wyman, M. J. & Przeworski, M. Determinants of
+mutation rate variation in the human germline. Annu. Rev.
+Genomics Hum. Genet. 15, 47–70 (2014).
+27. Palsson, G. et al. Complete human recombination maps. Nature
+639, 700–707 (2025).
+28. Roberts, S. A. et al. An APOBEC cytidine deaminase mutagenesis
+pattern is widespread in human cancers. Nat. Genet. 45,
+970–976 (2013).
+29. Petljak, M. et al. Mechanisms of APOBEC3 mutagenesis in human
+cancer cells. Nature 607, 799–807 (2022).
+Nature Medicine | Volume 32 | October 2026 | 3842–3852
+
+https://doi.org/10.1038/s41591-026-04585-2
+30. Grollman, A. P. & Moriya, M. Mutagenesis by 8-oxoguanine: an
+enemy within. Trends Genet. 9, 246–249 (1993).
+31. Alexandrov, L. B. et al. The repertoire of mutational signatures in
+human cancer. Nature 578, 94–101 (2020).
+32. Goriely, A. & Wilkie, A. O. Paternal age effect mutations and selfish
+spermatogonial selection: causes and consequences for human
+disease. Am. J. Hum. Genet. 90, 175–200 (2012).
+33. Gratten, J. et al. Risk of psychiatric illness from advanced paternal
+age is not predominantly from de novo mutations. Nat. Genet. 48,
+718–724 (2016).
+34. Platt, M. J. Outcomes in preterm infants. Public Health 128,
+399–403 (2014).
+35. Seplyarskiy, V. et al. Hotspots of human mutation point to clonal
+expansions in spermatogonia. Nature 647, 429–435
+(2025).
+36. Aitken, R. J. Paternal age, de novo mutations, and offspring
+health? New directions for an ageing problem. Hum. Reprod. 39,
+2645–2654 (2024).
+37. Duncan, B. K. & Miller, J. H. Mutagenic deamination of cytosine
+residues in DNA. Nature 287, 560–561 (1980).
+38. Adamson, G. D. et al. How many infants have been born with
+the help of assisted reproductive technology? Fertil. Steril. 124,
+40–50 (2025).
+39. Li, Z. et al. ICSI does not increase the cumulative live birth rate in
+non-male factor infertility. Hum. Reprod. 33, 1322–1330
+(2018).
+40. Neville, M. D. C. et al. Sperm sequencing reveals extensive
+positive selection in the male germline. Nature 647, 421–428
+(2025).
+41. Maher, G. J. et al. Visualizing the origins of selfish de novo
+mutations in individual seminiferous tubules of human testes.
+Proc. Natl Acad. Sci. USA 113, 2454–2459 (2016).
+42. Al-Inany, H. G. et al. GnRH antagonists are safer than agonists:
+an update of a Cochrane review. Hum. Reprod. Update 17,
+435 (2011).
+43. Lambalk, C. B. et al. GnRH antagonist versus long agonist
+protocols in IVF: a systematic review and meta-analysis
+accounting for patient type. Hum. Reprod. Update 23,
+560–579 (2017).
+44. Huirne, J. A. & Lambalk, C. B.
+Gonadotropin-releasing-hormone-receptor antagonists. Lancet
+358, 1793–1803 (2001).
+45. Al-Inany, H. G., Abou-Setta, A. M. & Aboulghar, M.
+Gonadotrophin-releasing hormone antagonists for assisted
+conception: a Cochrane review. Reprod. Biomed. Online 14,
+640–649 (2007).
+46. Al-Inany, H. & Aboulghar, M. GnRH antagonist in assisted
+reproduction: a Cochrane review. Hum. Reprod. 17, 874–885
+(2002).
+47. Raga, F. et al. Quantitative gonadotropin-releasing hormone gene
+expression and immunohistochemical localization in human
+endometrium throughout the menstrual cycle. Biol. Reprod. 59,
+661–669 (1998).
+48. Dong, K. W. et al. Expression of gonadotropin-releasing hormone
+(GnRH) gene in human uterine endometrial tissue. Mol. Hum.
+Reprod. 4, 893–898 (1998).
+49. Shen, S. et al. Day 2 transfer improves pregnancy outcome in
+in vitro fertilization cycles with few available embryos. Fertil.
+Steril. 86, 44–50 (2006).
+50. Agarwal, A., Said, T. M., Bedaiwy, M. A., Banerjee, J. & Alvarez, J. G.
+Oxidative stress in an assisted reproductive techniques setting.
+Fertil. Steril. 86, 503–512 (2006).
+Publisher’s note Springer Nature remains neutral with regard to
+jurisdictional claims in published maps and institutional affiliations.
+3851
+
+Article
+Open Access This article is licensed under a Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License,
+which permits any non-commercial use, sharing, distribution
+and reproduction in any medium or format, as long as you give
+appropriate credit to the original author(s) and the source, provide a
+link to the Creative Commons licence, and indicate if you modified
+the licensed material. You do not have permission under this licence
+to share adapted material derived from this article or parts of it. The
+images or other third party material in this article are included in the
+
+https://doi.org/10.1038/s41591-026-04585-2
+article’s Creative Commons licence, unless indicated otherwise in a
+credit line to the material. If material is not included in the article’s
+Creative Commons licence and your intended use is not permitted
+by statutory regulation or exceeds the permitted use, you will need
+to obtain permission directly from the copyright holder. To view a
+copy of this licence, visit http://creativecommons.org/licenses/
+by-nc-nd/4.0/.
+© The Author(s) 2026
+
+Na Qin (秦娜)1,2,10, Juncheng Dai (戴俊程) 1,2,10, Yue Jiang (江玥)1,2,10, Yuan Xie (谢圆)3,10, Hong Lv (吕红) 1,4,5,10,
+Jun Zhou (周俊)2, Xiao Wang (王潇)2, Yangqian Jiang (蒋杨倩)1,4,5, Jiangbo Du (杜江波) 1,2,5, Yingjia Chen (陈盈佳)3,
+Xianfeng Xu (许仙峰)2, Lingmin Hu (胡铃敏)6, Congcong Chen (陈聪聪) 1,2, Ziye Xu (许子烨)3, Jiawen Zhu (朱佳雯)2,
+Yuhan Liu (刘雨寒)2, Yu Wang (汪宇)2, Ci Song (宋词)2, Yayun Gu (顾亚云)1,5, Tao Jiang (蒋涛)7, Bo Xu (徐菠)1,2,
+Xiumei Han (韩秀梅)1,2, Yuan Lin (林苑) 1,4,5, Qingxia Meng (孟庆霞)1,5,8, Xiufeng Ling (凌秀凤)1,9, Hongxia Ma (马红霞)
+Guangfu Jin (靳光付) 1,2,5, Cheng Wang (王铖) 1,2 , Hongbing Shen (沈洪兵) 1,2,5 & Zhibin Hu (胡志斌) 1,2,5
+
+,
+
+1,2,5
+
+1
+State Key Laboratory of Reproductive Medicine and Offspring Health, Nanjing Medical University, Nanjing, China. 2Department of Epidemiology, Center
+for Global Health, School of Public Health, Nanjing Medical University, Nanjing, China. 3Department of Bioinformatics, School of Biomedical Engineering
+and Informatics, Nanjing Medical University, Nanjing, China. 4Department of Maternal, Child and Adolescent Health, Center for Global Health, School
+of Public Health, Nanjing Medical University, Nanjing, China. 5State Key Laboratory of Reproductive Medicine and Offspring Health (Suzhou Centre),
+The Affiliated Suzhou Hospital of Nanjing Medical University, Suzhou Municipal Hospital, Gusu School, Nanjing Medical University, Suzhou, China.
+6
+Department of Reproduction, Changzhou Maternity and Child Health Care Hospital, Changzhou Medical Center, Nanjing Medical University, Changzhou,
+China. 7Department of Biostatistics, Center for Global Health, School of Public Health, Nanjing Medical University, Nanjing, China. 8Reproductive Genetic
+Center, The Affiliated Suzhou Hospital of Nanjing Medical University, Suzhou Municipal Hospital, Gusu School, Nanjing Medical University, Suzhou,
+China. 9Department of Reproduction, Women’s Hospital of Nanjing Medical University, Nanjing Maternity and Child Health Care Hospital, Nanjing, China.
+10
+These authors contributed equally: Na Qin, Juncheng Dai, Yue Jiang, Yuan Xie, Hong Lv.
+e-mail: [email-redacted]; [email-redacted];
+[email-redacted]
+
+Nature Medicine | Volume 32 | October 2026 | 3842–3852
+
+3852
+
+Article
+
+Methods
+
+Study design and participants
+The present study was conducted within the JBC, a family-based prospective cohort with longitudinal follow-up and ongoing enrollment of families receiving ART treatment and families with spontaneous pregnancies
+at clinics in Jiangsu, China. Couples undergoing ART were enrolled at
+obstetrics clinics before treatment, whereas couples with spontaneous
+conceptions were recruited in the first trimester (8−14 weeks of gestation) when establishing health records at clinics. All ART and natural
+conceptions were followed with the same protocol throughout pregnancy and postnatally. The overall design and overarching goal of JBC
+are summarized here and are described in detail elsewhere51.
+In the present study, participants were recruited from the Women’s
+Hospital Affiliated to Nanjing Medical University, Suzhou Hospital
+Affiliated to Nanjing Medical University, Changzhou Maternity and
+Child Health Care Hospital Affiliated to Nanjing Medical University and
+Wuxi Maternity and Child Health Care Hospital. Blood samples were
+collected from both biological parents at recruitment, and fingertip
+blood samples were obtained from the offspring at the 1-year follow-up
+visit. Socio-demographic information (for example, age, sex, residence
+area, education and annual household income), pre-pregnancy weight
+and height and reproductive history of the recruited couples were collected with standardized and structured questionnaires by face-to-face
+interviews. Clinical information, including detailed ART-related characteristics, pregnancy complications (for example, gestational diabetes
+and hypertensive disorders during pregnancy) and neonatal outcomes,
+was extracted from medical records of the participating hospitals.
+The JBC biospecimen banking and genomic study was conducted in
+accordance with relevant ethical regulations and approved by the
+ethics committees of Nanjing Medical University and the participating hospitals. All participants provided written informed consent and
+received no financial compensation.
+Inclusion criteria were as follows: (1) couples delivered live births;
+(2) both spouses completed the standardized and structured questionnaires; (3) infants completed the 1-year follow-up and health assessment; and (4) both parents donated blood samples at recruitment, and
+their infants donated a fingertip blood sample at the 1-year follow-up.
+A total of 24,318 participants from 7,947 parent−offspring trios met
+the above criteria and were subjected to WGS (Fig. 2).
+
+Variables
+ART was defined as conception through IVF with or without ICSI. Parental infertility diagnoses, specific ART procedures and medication usage
+were also exposures of interest. Infertility diagnoses of ART-conceived
+couples included polycystic ovary syndrome, ovarian dysfunction,
+endometriosis, pelvic or tubal factors and OAT. Couples with more
+than one infertility diagnosis were included in each subgroup analysis.
+ART procedures included embryo transfer cycle type (fresh/frozen),
+stage of embryo transfer (cleavage/blastocyst), fertilization method
+(IVF/ICSI) and controlled ovarian stimulation protocols. Medication
+usage during ART procedures included trigger strategies, subtypes
+of follicle-stimulating hormone (FSH) supplements and drug supplements of GnRH-ant, luteinizing hormone and clomiphene.
+
+Assessment of birth and developmental outcomes
+We were authorized to extract health outcome data for cohort participants, including infant sex, gestational duration, birth weight and birth
+defects, from the electronic medical records (EMRs) of the participating hospitals where women underwent antenatal examinations and
+gave birth. Preterm birth was defined as any live birth occurring before
+37 weeks of gestation. Low birth weight was defined as birth weight
+less than 2,500 g. Birth defects were diagnosed by licensed clinicians,
+and the diagnoses were coded using the International Classification of
+Diseases, 10th edition (ICD-10). Detailed diagnoses and corresponding
+ICD-10 codes during prenatal follow-ups, at birth and in early infancy
+Nature Medicine
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+were obtained from the EMR. Any new diagnoses of birth defects were
+identified through telephone follow-ups with parents at 42 days and
+6 months postpartum. All cohort children received health examinations at the child healthcare department at 1 year of age. Children with
+parent-reported birth defects or those suspected of having defects
+after a systematic physical examination were referred to licensed specialists for definitive diagnoses. Birth defects were categorized into
+11 subtypes according to ICD-10 codes, including nervous system
+defects; eye, ear, face and neck defects; circulatory system defects;
+respiratory system defects; cleft lip and cleft palate defects; digestive
+system defects; genital organ defects; urinary system defects; musculoskeletal system defects; chromosomal abnormalities; and other
+birth defects52. The Bayley Scales of Infant and Toddler Development,
+3rd edition, screening test (Bayley-III Screening Test) was used to evaluate the neurodevelopment of infants aged 11−12.5 months in this study,
+which consists of five domains: cognition, receptive communication,
+expressive communication, fine motor and gross motor.
+
+WGS, alignment and variant calling
+Using the Illumina HiSeq or NovaSeq platforms, 150-bp paired-end WGS
+was performed according to the manufacturerʼs instructions (Illumina),
+with a target depth of approximately 30× (Supplementary Fig. 11). Of
+the 7,851 sequenced parent−offspring families, 331 families (4.22%)
+were sequenced on the Illumina HiSeq platform, and the remaining
+7,520 families (95.78%) were sequenced on the NovaSeq platform.
+Raw paired-end WGS reads were subjected to adapter and low-quality
+sequence trimming using Trimmomatic (version 0.36) with the
+default parameters53. The FastQC package (http://www.bioinformatics.babraham.ac.uk/projects/fastqc) was used to assess the quality
+score distribution of the sequencing reads. Read sequences were
+mapped to the human reference genome (GRCh37) using the Burrows−Wheeler Aligner (BWA-MEM version 0.7.15)54 with default parameters, and duplicates were marked and discarded using SAMBLASTER
+(version 0.1.24)55. The quality metrics (including coverage, median
+insert size and percentage of chimeric reads) and contamination estimation of ‘BAM’ files were obtained by Picard (version 1.70) (http://
+broadinstitute.github.io/picard) and VerifyBamID2 (version 1.04)
+(https://github.com/Griffan/VerifyBamID)56, respectively. The local
+realignment and recalibration of the reads aligned by BWA were conducted using the Genome Analysis Toolkit (GATK version 3.8)57.
+Haplotype calling was performed using HaplotypeCaller in GATK
+version 3.8 in GVCF mode according to GATK Best Practices. Individual
+gVCF files were jointly genotyped for high-confidence alleles using
+GenotypeGVCFs for all autosomes and the X chromosome.
+
+Sample quality control
+To estimate the genetic relatedness and sex of the study populations,
+we generated a temporary list of high-confidence biallelic variants
+with (1) a call rate greater than 99% and (2) an allele frequency greater
+than 1% in the study cohort. Pairwise relatedness was estimated by
+KING58, and the chromosomal sex of samples was inferred based on
+the inbreeding coefficient (F) for common variants on chromosome
+X with pseudo-autosomal regions excluded. Population structure
+was estimated by using principal component analysis in EIGENSOFT
+(version 2.7.1) with linkage disequilibrium−pruned autosomal biallelic
+variant sets (r2 = 0.1).
+Individuals were excluded if they met any of the following criteria:
+(1) average coverage <10×; (2) median insert size <250 bp; (3) excessive
+chimeric reads (pct_chimera >0.05); (4) high contamination: freemix
+>0.05; (5) unmatched relatedness; or (6) inconsistent chromosomal
+sex and questionnaire information.
+
+Variant quality control
+A rigorous quality control process involving the combination of hard
+filters and a random forest model was implemented for variant filtering.
+
+Article
+First, variants meeting any of the following criteria were excluded:
+(1) with an excess of heterozygotes, indicated by an inbreeding coefficient of less than −0.3; (2) spanning deletion; (3) with variant lengths
+exceeding 50 bp; or (4) with call rates below 95%. Then, a random forest
+model was applied to distinguish true variants from potential artifacts.
+The random forest model was optimized and trained with the Python
+auto-sklearn package59 to distinguish true variants from potential
+sequencing artifacts. The model operated at the allele level and jointly
+considers SNVs and indels. A total of 61 features were incorporated
+(Supplementary Table 17), including (1) site-level annotations generated by GATK HaplotypeCaller (for example, genotype quality, inbreeding coefficient and ReadPosRankSum); (2) allele-level annotations
+derived from in-house scripts (for example, variant allele fraction and
+allele-level quality by depth); and (3) regional annotations reflecting
+local genomic context (for example, GC content and presence within
+simple repeat sequences).
+Positive and negative training datasets were constructed from
+WGS data. The positive training set included alleles previously
+genotyped or confidently identified in three widely used reference
+resources: Omni 2.5, Mills and the 1000 Genomes Project. Because variants in these databases are predominantly common, we additionally
+included singleton variants observed in unrelated samples that were
+transmitted in at least one trio, thereby improving the modelʼs ability
+to distinguish rare true variants from technical artifacts. The negative
+training set consisted of alleles that failed standard GATK hard filters
+(QD < 2, FS > 60 or MQ < 30). To further evaluate model performance,
+chromosome 20 was held out entirely during training, and performance
+was assessed on this withheld chromosome, yielding an area under
+the receiver operating characteristic curve (AUC) greater than 0.99.
+
+Callable region
+Because callable regions varied across families, we defined the consensus callable regions to minimize bias when comparing the DNM rate. We
+first excluded difficult-to-map regions defined by the Genome in a Bottle (GIAB) benchmark set for polymerse chain reaction (PCR)-amplified
+short-read sequencing data60, including tandem repeats, perfect or
+imperfect homopolymers >10 bp, segmental duplications and regions
+homologous to the hs37d5 decoy or ALT loci. We further excluded
+segmental duplication and simple tandem repeats annotated from the
+UCSC genome browser (http://genome.ucsc.edu/). After these filters,
+we obtained a set of high-confidence mappable regions (approximately
+2.55 Gb).
+Within these regions, callable bases were defined as genomic
+sequences with genotype quality ≥20 and a minimum sequencing
+depth ≥10 in each individual. The callable region for each trio was
+calculated as the intersection of callable bases across all three individuals. On average, the callable region accounted for approximately
+87.23% (interquartile range (IQR): 86.32−87.95%) of the high-confidence
+mappable genome.
+
+Identification and filtering of DNMs
+Autosomal SNVs that passed the quality control process were subjected
+to DNM analysis with DeNovoGear (version 1.1.1) for each parent−child
+trio. The identified DNMs were further filtered with the following
+criteria: (1) minor allele frequency = 0 in all parents included in this
+study cohort; (2) the offspring must be an alternative allele carrier; (3)
+with a minimum coverage ≥10 for parents and offspring; (4) no more
+than one read supporting the alternative allele in the child’s parents;
+(5) maximum parental allelic fraction of 0.05; (6) minimum offspring
+allelic fraction of 0.20; and (7) were located in the callable regions. To
+further eliminate potential mapping artifacts and paralogous alignments, we extracted the flanking sequences of candidate variants and
+performed local realignment using BLAT. Variants were removed if they
+exhibited evidence of multi-mapping to paralogous regions or poor
+alignment quality, defined as BLAT GScore <50, alignment score <50,
+Nature Medicine
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+mismatch rate >10% or Tgap >50. Variants showing significant strand
+bias were also excluded.
+To account for the different read depths across infants, the standardized number of DNMs was estimated by dividing the variant number
+by the callable base number and then scaling to the whole genome size
+of 2.7 × 109 bp.
+To compare the relative frequencies of specific mutation types
+of DNMs across different groups, the DNMs set was grouped into six
+classes according to nucleotide substitution (that is, C > A, C > G, C > T,
+T > A, T > C and T > G). C > T substitutions were further divided into
+two classes based on the CpG context (that is, C > T on CpG sites and
+non-CpG sites).
+Of these DNMs, variants with VAF less than 0.35 were defined
+as EPZMs61,62. We evaluated the allelic fraction threshold of 0.35 for
+defining EPZMs in a publicly available database (CEPH/Utah pedigrees
+study), which included DNMs validated by three-generation pedigrees15.
+The threshold of an allelic fraction of 0.35 captured 75% (303/404) of
+post-zygotic mutations while limiting the false-positive rate for germline
+variants to 7.54% (287/3,807) (Supplementary Fig. 12), consistent with
+the previous findings16. We also assessed the concordance of EPZMs
+(including dnSNVs and dnIndels) in 47 monozygotic twin pairs to validate the detection of EPZMs. Among 38 monozygotic pairs with available chorionicity and amnionicity data, 18.42% (7/38) were dichorionic
+diamniotic (DCDA), whereas 81.58% (31/38) were monochorionic diamniotic (MCDA). Across all 47 monozygotic pairs, we identified 65 shared
+EPZMs, along with 313 twin I-specific and 289 twin II-specific variants
+(Supplementary Table 18). This distribution indicates that 472 of the 602
+EPZMs (78.41%) detected in individual twins likely arose after twinning.
+Comparative analysis revealed significantly higher EPZM concordance
+in MCDA twins than in DCDA twins (P = 0.019), supporting the hypothesis that later embryonic division (as in MCDA twins) leads to greater
+sharing of post-zygotic mutations. By contrast, analysis of 430 dizygotic pairs showed that only two shared EPZMs compared to 2,441 twin
+I-specific and 2,274 twin II-specific EPZMs (Supplementary Table 18).
+
+Phasing and parental-origin inference of DNMs
+We employed a haplotype assembly approach to infer the parental
+origin of the DNM allele that occurred during gametogenesis4,7,15,20,63.
+In brief, considering that human autosomes are diploid and a DNM
+affects only one allele inherited from either the father or the mother,
+the other informative variants (uniquely attributable to a single parent)
+on the same haplotype could help distinguish the origin of the allele
+of the DNM. In addition, we applied a pedigree-based haplotype inference method64 to increase the inference rate of informative variants.
+The inference rate is similar to those of phased mutations reported in
+recently published studies4,7,15,20,63.
+
+Fucntional evaluation of DNMs
+All dnSNVs were classified into three categories: (1) functional coding
+variants, including loss-of-function (LoF) mutations and missense variants predicted to be pathogenic by AlphaMissense; (2) gene-proximal
+variants, including non-pathogenic missense, synonymous, intronic
+and other variants of nearby genes; and (3) intergenic variants.
+To assess whether dnSNVs were enriched in regulatory elements,
+regulatory annotations were obtained from the Roadmap Epigenomics and ENCODE projects. Annotated regions included DNase I hypersensitive sites and histone modification marks associated with active
+regulatory elements. Analyses were performed across a diverse set of
+tissues and cell types, including ovary and testis tissues, six embryonic
+stem cell or trophoblast-derived cell lines (H1, H7, H9, HUES6, HUES48
+and HUES64) and four differentiated embryonic germ-layer cell types.
+
+Statistical analysis
+For baseline characteristics comparison across different groups, the
+Studentʼs t-test was used for continuous variables, and the χ2 test
+
+Article
+was used for categorical variables. When accessing associations of
+DNMs with parental age, infant sex, ART, parental infertility diagnosis
+and ART-related procedures, DNMs were analyzed as standardized
+rates, obtained by normalizing raw DNM counts by callable genome
+size and scaling to the full genome length. These standardized DNM
+measures were modeled using generalized linear models (GLMs)
+with an identity link under a Gaussian assumption among singleton
+births. Given the non-independence of observations from the twin
+pairs, linear mixed-effects models (LMMs) with a family-level random
+intercept were additionally fitted to account for non-independence
+within twin pairs. Restricted cubic spline models were performed to
+assess the nonlinear associations of maternal DNMs with maternal
+age at conception. For analyses of offspring outcomes, GLMs were
+fitted for continuous outcomes (that is, gestational duration and
+birth weight), and logistic regression models were used for binary
+outcomes (that is, preterm birth, low birth weight and birth defects).
+All models adjusted for parental age at conception (continuous variable), maternal pre-pregnancy body mass index (BMI) (continuous
+variable), maternal education status, household income, area of
+residence, infant sex and mode of conception (ART or NC), with
+additional adjustment for feeding pattern and gestational duration
+(continuous variable) in analyses of neurodevelopmental outcomes.
+Model assumptions were evaluated using residual diagnostics and
+inspection of fitted versus observed values. Because only circulatory system birth defects (that is, CHD) had a prevalence greater
+than 1%, analyses of birth defects were restricted to this subtype
+(Extended Data Table 3).
+Mediation effects were estimated using a counterfactual-based
+framework implemented in the ‘mediation’ R package (version 4.5.0),
+with nonparametric bootstrap resampling with 1,000 iterations to
+derive 95% CIs for the mediated proportion. Continuous outcomes
+(that is, gestational duration and birth weight) were modeled using
+linear regression models, and binary outcomes (that is, preterm birth
+and low birth weight) were analyzed using logistic regression models.
+All mediation models were adjusted for the same set of covariates as
+the corresponding total-effect models.
+In all regression analyses, the outcome variable was the standardized absolute number of DNMs per infant, and, thus, all reported
+β coefficients represent differences in the absolute number of DNMs
+rather than standardized effect sizes. For continuous covariates
+(for example, parental age at conception), β corresponds to the
+expected change in the number of DNMs per 1-year increase in age.
+For binary covariates, β represents the mean difference in the number
+of DNMs between groups. No covariates were standardized to z-scores
+unless explicitly stated.
+Analyses were performed using R software (version 3.6.1), and a
+two-sided P < 0.05 was considered to be statistically significant. Multiple testing correction was performed using Bonferroni correction
+where necessary.
+
+Sensitivity analyses addressing the sequencing platform and
+depth
+To minimize potential confounding arising from differences in
+sequencing platform, we repeated the primary ART−DNM association
+analyses restricted to samples sequenced exclusively on the NovaSeq
+platform (Supplementary Table 19). To further account for potential confounding by sequencing depth, we performed 1:2 matching
+between ART-conceived and NC infants based on parental and offspring sequencing depth using the R package MatchIt, and primary
+association models were then conducted in the depth-matched subset
+(Supplementary Table 20). The consistency of results across these
+platform-restricted and depth-matched sensitivity analyses indicates
+that the observed association between ART and increased DNM burden is unlikely to be driven by sequencing platform differences or
+coverage-related artifacts.
+Nature Medicine
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+Reporting summary
+Further information on research design is available in the Nature
+Portfolio Reporting Summary linked to this article.
+
+Data availability
+Controlled-access individual-level DNM variant call data (VCF files)
+have been deposited in the Genome Variation Map (GVM) database
+hosted by the National Genomics Data Center under accession number GVM001081. Access may be requested by submitting a detailed
+research proposal together with institutional review board approval
+to the Data Access Committee of the JBC study ([email-redacted].
+cn). Requests are evaluated based on scientific merit, ethical compliance, consistency with participant consent and applicable regulations.
+Decisions are typically communicated within 2−4 weeks after receipt
+of a complete application. Deidentified individual-level DNM counts,
+along with baseline, clinical and follow-up data, have been deposited in
+a publicly accessible database (https://omicsmirror.nmubioepi.org/#/
+index). Access to these data is subject to regulations of the Ministry of
+Science and Technology of the People’s Republic of China. Source data
+are provided with this paper.
+
+Code availability
+Custom scripts used for association analyses of standardized DNM
+counts with parental age, ART procedures and clinical outcomes, as well
+as the code used to generate the main figures, are available at https://
+github.com/NMUEPI/JBC_DNM.
+
+References
+
+51. Du, J. et al. Cohort profile: the Jiangsu Birth Cohort. Int. J.
+Epidemiol. 52, e354–e363 (2023).
+52. Lv, H. et al. Prenatal parental exposure to metals and birth
+defects: a prospective birth cohort study. Environ. Sci. Technol.
+58, 14110–14120 (2024).
+53. Bolger, A. M., Lohse, M. & Usadel, B. Trimmomatic: a flexible trimmer
+for Illumina sequence data. Bioinformatics 30, 2114–2120 (2014).
+54. Li, H. & Durbin, R. Fast and accurate short read alignment with
+Burrows−Wheeler transform. Bioinformatics 25, 1754–1760 (2009).
+55. Faust, G. G. & Hall, I. M. SAMBLASTER: fast duplicate marking and
+structural variant read extraction. Bioinformatics 30, 2503–2505
+(2014).
+56. Zhang, F. et al. Ancestry-agnostic estimation of DNA sample
+contamination from sequence reads. Genome Res. 30, 185–194
+(2020).
+57. McKenna, A. et al. The Genome Analysis Toolkit: a MapReduce
+framework for analyzing next-generation DNA sequencing data.
+Genome Res. 20, 1297–1303 (2010).
+58. Manichaikul, A. et al. Robust relationship inference in genomewide association studies. Bioinformatics 26, 2867–2873 (2010).
+59. Feurer, M. et al. Efficient and robust automated machine learning.
+In Proc. 28th International Conference on Neural Information
+Processing Systems - Volume 2 (eds Cortes, C., Lee, D. D.,
+Sugiyama, M. & Garnett, R.) 2755–2763 (MIT Press, 2015);
+https://dl.acm.org/doi/10.5555/2969442.2969547
+60. Zook, J. M. et al. An open resource for accurately benchmarking
+small variant and reference calls. Nat. Biotechnol. 37, 561–566
+(2019).
+61. Muyas, F., Zapata, L., Guigo, R. & Ossowski, S. The rate and
+spectrum of mosaic mutations during embryogenesis revealed
+by RNA sequencing of 49 tissues. Genome Med. 12, 49 (2020).
+62. Acuna-Hidalgo, R. et al. Ultra-sensitive sequencing identifies
+high prevalence of clonal hematopoiesis-associated mutations
+throughout adult life. Am. J. Hum. Genet. 101, 50–64 (2017).
+63. Goldmann, J. M. et al. Germline de novo mutation clusters
+arise during oocyte aging in genomic regions with high
+double-strand-break incidence. Nat. Genet. 50, 487–492 (2018).
+
+Article
+64. Patterson, M. et al. WhatsHap: weighted haplotype assembly
+for future-generation sequencing reads. J. Comput. Biol. 22,
+498–509 (2015).
+
+Acknowledgements
+
+The authors thank all participating families and the collaborative
+members of the JBC. The JBC Study Group included members from
+the coordinating center: the State Key Laboratory of Reproductive
+Medicine and Offspring Health, the Women’s Hospital of Nanjing
+Medical University, Affiliated Suzhou Hospital of Nanjing Medical
+University and Changzhou Maternity and Child Health Care Hospital
+Affiliated to Nanjing Medical University. Each group member
+contributed to organizing the JBC, collecting biosamples and
+regularly discussing research results. We sincerely thank Y. Zhao for
+the careful statistical review of this study.
+
+Author contributions
+
+Z.H., H.S. and C.W. initiated, conceived and supervised the study.
+N.Q. performed the bioinformatic analysis of WGS data, with support
+from J. Dai, Y.X. and J. Zhou. N.Q. performed the statistical analyses
+and drafted the manuscript. Z.H., Y. Lin, J. Du, H.M., G.J., Yangqian
+Jiang and H.L. participated in the design and organization of the JBC.
+Yue Jiang, X.L., Q.M., X.H., B.X., T.J., J. Zhu, Y. Liu, L.H., C.S. and Y.G.
+contributed to participant recruitment and data collection. Y.X., X.W.,
+Y.C., X.X., C.C., Z.X. and Y.W. assisted in data interpretation. Z.H. is the
+primary contact for this paper. All authors provided critical revision of
+the manuscript for important intellectual content.
+
+Funding
+
+This study was funded by the China National Key Research &
+Development (R&D) Plan (2024YFC2706800), the Foundation
+
+Nature Medicine
+
+https://doi.org/10.1038/s41591-026-04585-2
+for Innovative Research Groups of the National Natural Science
+Foundation of China (82221005), the National Science Fund for
+Excellent Young Scholars (82322032), the National Natural Science
+Foundation of China (82574184), the Major Project of Changzhou
+Clinical Medical College, Nanjing Medical University (CZKY1040101)
+and the Major Project of Taizhou Clinical Medical College, Nanjing
+Medical University (TZKY20240003). The funders had no role in study
+design, data collection and analysis, decision to publish or preparation
+of the manuscript.
+
+Competing interests
+
+The authors declare no competing interests.
+
+Additional information
+
+Extended data is available for this paper at
+https://doi.org/10.1038/s41591-026-04585-2.
+Supplementary information The online version contains supplementary
+material available at https://doi.org/10.1038/s41591-026-04585-2.
+Correspondence and requests for materials should be addressed to
+Cheng Wang, Hongbing Shen or Zhibin Hu.
+Peer review information Nature Medicine thanks Beth Dumont,
+Boris Novakovic and the other, anonymous, reviewer(s) for their
+contribution to the peer review of this work. Primary Handling Editor:
+Ashley Castellanos-Jankiewicz, in collaboration with the
+Nature Medicine team. Peer reviewer reports are available.
+Reprints and permissions information is available at
+www.nature.com/reprints.
+
+Article
+
+https://doi.org/10.1038/s41591-026-04585-2
+C>A
+
+C>G
+
+0.0
+
+0
+20
+
+30
+
+1
+
+250
+
+0
+
+40
+
+0
+20
+
+Maternal age at conception
+
+30
+
+0.5
+
+250
+
+0.0
+30
+
+250
+
+0.0
+
+0
+40
+
+Maternal age at conception
+
+Number of maternal dnSNVs
+
+Number of maternal dnSNVs
+
+0.5
+
+750
+
+4
+
+500
+
+2
+
+250
+
+0
+
+0
+20
+
+250
+
+30
+
+0
+20
+
+30
+
+40
+
+Maternal age at conception
+
+40
+
+Maternal age at conception
+
+P for non-linear test = 0.06
+
+750
+
+Number of samples
+
+500
+
+2
+
+T>G
+1.5
+
+Number of samples
+
+Number of samples
+
+1.0
+
+500
+
+40
+
+T>C
+
+750
+
+4
+
+Maternal age at conception
+
+P for non-linear test = 0.12
+
+1.5
+
+750
+
+0
+
+0
+20
+
+Maternal age at conception
+
+T>A
+
+30
+
+500
+
+40
+
+P for non-linear test = 0.50
+
+20
+
+1.0
+
+Number of maternal dnSNVs
+
+250
+
+0.5
+
+500
+
+750
+
+P for non-linear test = 0.30
+
+Number of samples
+
+1.0
+
+2
+
+Number of samples
+
+500
+
+6
+
+1.5
+750
+
+Number of samples
+
+1.5
+
+P for non-linear test = 0.78
+
+Number of maternal dnSNVs
+
+750
+
+C > T (Other)
+
+C > T (CpG sites)
+
+P for non-linear test = 7.45×10-3
+
+Number of maternal dnSNVs
+
+2.0
+
+Number of maternal dnSNVs
+
+3
+
+Number of samples
+
+Number of maternal dnSNVs
+
+P for non-linear test = 0.50
+
+1.0
+
+500
+
+0.5
+
+250
+
+0.0
+
+0
+20
+
+30
+
+40
+
+Maternal age at conception
+
+Extended Data Fig. 1 | Restricted cubic spline plots of associations between maternal age at conception and mutational classes of maternal dnSNVs among 7,374
+singleton births with adjustment for paternal age at conception. Solid lines indicate the fitted estimates, the shaded areas indicate the 95% CIs, and the histograms
+show the distribution of maternal age at conception.
+
+Nature Medicine
+
+Article
+
+a
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+Birth outcomes
+
+Mean±sd
+
+Beta (95% CI)
+
+Continous phenotype
+Birth weight (per 100g)
+Gestational duration (per week)
+
+33.67±4.50
+39.02±1.45
+
+−0.025 (−0.052, 0.003) 0.080
+−0.039 (−0.048, −0.030) 4.63×10−18
+
+P
+
+−0.04 −0.02 0
+Categorical phenotype
+
+Prevalence
+
+OR (95% CI)
+
+P
+
+Preterm birth
+Low birth weight
+
+312 (4.23%)
+195 (2.64%)
+
+1.02 (0.99, 1.05)
+1.06 (1.02, 1.10)
+
+0.15
+3.13×10−3
+
+Prevalence
+
+OR (95% CI)
+
+P
+
+371 (5.03%)
+195 (2.64%)
+
+1.00 (0.97, 1.02)
+0.99 (0.95, 1.03)
+
+0.75
+0.52
+
+296 (10.62%)
+406 (14.56%)
+225 (8.07%)
+129 (4.63%)
+81 (2.91%)
+
+1.04 (1.01, 1.08)
+1.04 (1.02, 1.07)
+1.02 (0.98, 1.06)
+1.00 (0.96, 1.05)
+1.07 (1.01, 1.13)
+
+7.40×10−3
+2.42×10−3
+0.35
+0.87
+0.019
+
+0.95 1 1.05 1.1
+b Clinical outcomes at 1 year of age
+Birth defect
+Overall birth defects
+Circulatory system (CHD)
+Neurodevelopment
+Cognition
+Receptive communication
+Gross motor
+Expressive communication
+Fine motor
+
+0.95 1 1.05 1.1
+Extended Data Fig. 2 | Association of average parental age at conception with
+birth outcomes, birth defects diagnoses, and neurodevelopment outcomes
+at 1 year of age. a, Association of average parental age at conception with birth
+outcomes. b, Association of average parental age at conception with birth defects
+and neurodevelopmental outcomes at 1 year of age. Estimates were derived from
+generalized linear models among 7,374 singleton births, adjusted for maternal
+
+Nature Medicine
+
+pre-pregnancy BMI, maternal education status, household income, area of
+residence, infant sex, and mode of conception, with additional adjustment for
+feeding pattern and gestational duration in analyses of neurodevelopmental
+outcomes. For continuous outcomes, summary values are shown as mean ± s.d.;
+for binary outcomes, prevalence is shown as n (%). Squares indicate regression
+coefficients (β or OR), and error bars indicate the 95% CIs.
+
+Article
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+Parental age
+
+Low birth
+weight
+
+OR=1.06**
+(95% CI: 1.02-1.10)
+
+Paternal dnSNV
+O
+R=
+
+Parental age
+
+OR=1.03
+(95% CI: 0.99-1.07)
+
+Extended Data Fig. 3 | Mediation analysis indicated that paternal dnSNVs acted
+as independent mediators between parental age and low birth weight. The
+mediated proportion was estimated using the mediation R package with 1,000
+
+Nature Medicine
+
+**
+02
+1.
+
+Prop. Mediated: 44.70%**
+
+Low birth
+weight
+
+nonparametric bootstrap iterations to derive 95% CIs. Dashed lines indicate
+non-significant paths (P > 0.05) and solid lines indicate significant paths. *P < 0.05;
+**P < 0.01; ***P < 0.001. Exact P values are provided in the Source Data file.
+
+Article
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+a
+
+Paternal age
+
+Maternal age
+
+Birth outcomes
+
+Mean±sd
+
+Beta (95% CI)
+
+Continous phenotype
+Birth weight (per 100g)
+Gestational duration (per week)
+
+33.67±4.50
+39.02±1.45
+
+−0.015 (−0.051, 0.021) 0.41
+−0.001 (−0.013, 0.010) 0.83
+−0.06 −0.03 0
+
+Categorical phenotype
+Preterm birth
+Low birth weight
+
+Birth defect
+Overall birth defects
+Circulatory system (CHD)
+Neurodevelopment
+Cognition
+Receptive communication
+Gross motor
+Expressive communication
+Fine motor
+
+1
+
+0.9
+
+1
+
+OR (95% CI)
+1.02 (0.98, 1.07)
+1.06 (1.00, 1.12)
+
+P
+0.34
+0.072
+
+1.1
+
+Prevalence
+
+OR (95% CI)
+
+P
+
+OR (95% CI)
+
+P
+
+312 (4.23%)
+195 (2.64%)
+
+0.99 (0.95, 1.03)
+0.98 (0.93, 1.03)
+
+0.51
+0.39
+
+1.01 (0.97, 1.06)
+1.01 (0.95, 1.08)
+
+0.64
+0.67
+
+296 (10.62%)
+406 (14.56%)
+225 (8.07%)
+129 (4.63%)
+81 (2.91%)
+
+1.00 (0.96, 1.05)
+1.03 (0.99, 1.06)
+0.99 (0.94, 1.04)
+1.03 (0.97, 1.09)
+1.01 (0.94, 1.08)
+
+0.86
+0.16
+0.62
+0.33
+0.79
+
+1.05 (0.99, 1.10)
+1.02 (0.97, 1.06)
+1.04 (0.98, 1.10)
+0.97 (0.90, 1.04)
+1.06 (0.98, 1.16)
+
+0.083
+0.44
+0.24
+0.38
+0.16
+
+0.95
+
+1
+
+1.05
+
+Extended Data Fig. 4 | Association of paternal and maternal age at conception
+with birth outcomes, birth defects diagnoses, and neurodevelopment
+outcomes at 1 year of age. a, Association of paternal and maternal age at
+conception with birth outcomes. b, Association of paternal and maternal
+age at conception with birth defects and neurodevelopmental outcomes at
+1 year of age. Estimates were derived from generalized linear models among
+7,374 singleton births, adjusted for parental age at conception, maternal
+
+Nature Medicine
+
+0.03
+
+P
+0.96
+0.83
+
+1.05
+
+P
+
+−0.009 (−0.052, 0.035) 0.69
+−0.042 (−0.056 −0.028) 2.96×10−9
+−0.06 −0.03 0
+
+OR (95% CI)
+1.00 (0.96, 1.04)
+1.01 (0.96, 1.06)
+0.95
+
+b Clinical outcomes at 1 year of age
+
+0.03
+
+Prevalence
+312 (4.23%)
+195 (2.64%)
+
+Beta (95% CI)
+
+P
+
+0.9
+
+1
+
+1.1
+
+pre-pregnancy BMI, maternal education status, household income, area of
+residence, infant sex, and mode of conception, with additional adjustment for
+feeding pattern and gestational duration in analyses of neurodevelopmental
+outcomes. For continuous outcomes, summary values are shown as mean ± s.d.;
+for binary outcomes, prevalence is shown as n (%). Squares indicate regression
+coefficients (β or OR), and error bars indicate the 95% CIs.
+
+Article
+
+a Birth outcomes
+Continous phenotype
+Birth weight (per 100g)
+Gestational duration (per week)
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+ART
+(Mean±sd)
+
+NC
+(Mean±sd)
+
+Beta (95% CI)
+
+33.53±4.50
+38.67±1.62
+
+33.72±4.34
+39.13±1.37
+
+−0.44 (−0.69, −0.19)
+−0.33 (−0.41, −0.25)
+
+ART
+(Prevalence)
+
+NC
+(Prevalence)
+
+OR (95% CI)
+
+P
+
+121 (6.79%)
+71 (3.98%)
+
+191 (3.42%)
+124 (2.22%)
+
+1.81 (1.41, 2.33)
+1.62 (1.18, 2.23)
+
+3.51×10−6
+2.74×10−3
+
+ART
+(Prevalence)
+
+NC
+(Prevalence)
+
+OR (95% CI)
+
+P
+
+144 (8.08%)
+82 (4.60%)
+
+227 (4.06%)
+113 (2.02%)
+
+2.02 (1.60, 2.55)
+2.20 (1.61, 3.01)
+
+3.69×10−9
+8.23×10−7
+
+103 (9.67%)
+158 (14.84%)
+113 (10.61%)
+43 (4.04%)
+29 (2.72%)
+
+193 (11.20%)
+248 (14.39%)
+112 (6.50%)
+86 (4.99%)
+52 (3.02%)
+
+0.73 (0.55, 0.96)
+0.90 (0.71, 1.15)
+1.58 (1.17, 2.15)
+0.76 (0.50, 1.16)
+0.70 (0.42, 1.17)
+
+0.025
+0.40
+3.24×10−3
+0.20
+0.17
+
+−0.6 −0.3
+Categorical phenotype
+Preterm birth
+Low birth weight
+
+1
+
+b Clinical outcomes at 1 year of age
+Birth defect
+Overall birth defects
+Circulatory system (CHD)
+Neurodevelopment
+Cognition
+Receptive communication
+Gross motor
+Expressive communication
+Fine motor
+
+1
+Extended Data Fig. 5 | Association of the usage of ART with birth outcomes,
+birth defects diagnoses, and neurodevelopment outcomes at 1 year of age.
+a, Association of ART with birth outcomes. b, Association of ART with birth
+defects and neurodevelopmental outcomes at 1 year of age. Estimates
+were derived from generalized linear models among 7,374 singleton births,
+adjusted for paternal age at conception, maternal age at conception, maternal
+
+Nature Medicine
+
+2
+
+2
+
+P
+6.49×10−4
+8.42×10−16
+
+0
+
+3
+
+3
+
+pre-pregnancy BMI, maternal education status, household income, area of
+residence, infant sex, and mode of conception, with additional adjustment for
+feeding pattern and gestational duration in analyses of neurodevelopmental
+outcomes. For continuous outcomes, summary values are shown as mean ± s.d.;
+for binary outcomes, prevalence is shown as n (%). Squares indicate regression
+coefficients (β or OR), and error bars indicate the 95% CIs.
+
+Article
+
+A
+
+C
+
+Use of ART
+
+https://doi.org/10.1038/s41591-026-04585-2
+Beta=-0.332***
+(95% CI: -0.413- -0.252)
+
+Gestational
+duration
+
+OR=1.81***
+(95% CI: 1.41-2.33)
+Paternal dnSNV
+
+Prop. Mediated: 1.29%**
+
+Prop. Mediated: 2.95%**
+
+Beta=-0.328***
+(95% CI: -0.409- -0.247)
+
+Gestational
+duration
+
+Use of ART
+
+OR=1.62**
+(95% CI: 1.18-2.23)
+
+Low birth weight
+
+D
+
+OR=1.78***
+(95% CI: 1.39-2.30)
+
+Preterm birth
+
+Use of ICSI
+
+OR=1.68*
+(95% CI: 1.09-2.58)
+
+Preterm birth
+
+Paternal dnSNV
+
+Prop. Mediated: 3.68%*
+
+Prop. Mediated: 8.32%*
+
+OR=1.60**
+(95% CI: 1.16-2.20)
+
+Low birth weight
+
+Preterm birth
+
+Use of ART
+
+Paternal dnSNV
+
+Extended Data Fig. 6 | Mediation analyses assessing the mediating role of
+paternal dnSNVs in the association between ART and birth outcomes.
+a-c, Mediation analyses assessing the mediating role of paternal dnSNVs in
+the associations between ART and gestational duration (a), preterm birth (b),
+and low birth weight (c). d, Mediation analysis assessing the mediating role
+
+Nature Medicine
+
+Use of ART
+
+Paternal dnSNV
+
+Use of ART
+
+Use of ART
+
+B
+
+Use of ICSI
+
+OR=1.61*
+(95% CI: 1.05-2.48)
+
+Preterm birth
+
+of paternal dnSNVs in the association between ICSI use and preterm birth.
+Mediated proportions were estimated using the mediation R package with
+1,000 nonparametric bootstrap iterations to derive 95% CIs. Solid lines indicate
+significant paths. *P < 0.05; **P < 0.01; ***P < 0.001. Exact P values are provided in
+the Source Data file.
+
+Article
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+Extended Data Table 1 | The general information of all infants and their biological parents
+
+Abbreviations: NC, natural conception; ART, assisted reproductive technology; BMI, body mass index; ICSI, intracytoplasmic sperm injection; IVF, in vitro fertilization; FSH, follicle-stimulating
+hormone; rFSH, recombinant FSH; uFSH, urinary FSH; hCG, human chorionic gonadotropin; GnRHa, gonadotropin-releasing hormone agonist; GnRH-ant, gonadotropin-releasing hormone
+antagonist. a The number and proportion of families among specific group. b The number and proportion of infants among different sex group.
+
+Nature Medicine
+
+Article
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+Extended Data Table 2 | Association between assisted reproductive technology (ART) and de novo mutation (DNM) burden
+including de novo single-nucleotide variants (dnSNVs) and de novo indels (dnIndels)
+
+Abbreviations: NC, natural conception; EPZM, early post-zygotic mosaic mutation. The model was estimated with general linear models with adjustment for parental age at conception and
+infant sex. Exact sample sizes and summary values are provided in the Source Data file.
+
+Nature Medicine
+
+Article
+
+https://doi.org/10.1038/s41591-026-04585-2
+
+Extended Data Table 3 | Prevalence of birth, congenital, and developmental outcomes among singleton infants
+
+Abbreviations: ART, assisted reproductive technology; NC, natural conception.
+
+Nature Medicine
+
+

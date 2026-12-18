@@ -1,0 +1,1388 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43094493），MEDLINE 只收录期刊论文
+# TITLE: Association between plasma homocysteine levels and post-stroke cognitive impairment: a pooled analysis of 564 patients from two independent cohorts.
+# JOURNAL: Frontiers in nutrition (2026)
+# DOI: 10.3389/fnut.2026.1977295
+# AFFILIATIONS: Department of Neurology, Huai'an First People's Hospital, the Affiliated Huai'an No.1 People's Hospital of Nanjing Medical University, Huai'an, China.
+# MATCHED: 倪小宇(南京医科大学附属淮安第一医院（淮安市第一人民医院）/神经内科,high); 杨秀(南京医科大学附属淮安第一医院（淮安市第一人民医院）/神经内科,high)
+
+TYPE Original Research
+PUBLISHED 11 November 2026
+DOI 10.3389/fnut.2026.1977295
+
+OPEN ACCESS
+EDITED BY
+
+Patrick Noël Pallier,
+Queen Mary University of London,
+United Kingdom
+REVIEWED BY
+
+Taoyuan Lu,
+Henan Provincial People’s Hospital,
+China
+Guillemette Clement,
+Centre Hospitalier Regional Universitaire
+Nancy, France
+*CORRESPONDENCE
+
+Qiu Han
+[email-redacted]
+Xiu Yang
+[email-redacted]
+These authors have contributed equally
+to this work
+†
+
+RECEIVED 24 August 2026
+REVISED 24 September 2026
+ACCEPTED 26 October 2026
+PUBLISHED 11 November 2026
+CITATION
+
+Hu L, Ni X, Wei M, Han Q and
+Yang X (2026) Association between
+plasma homocysteine levels and
+post-stroke cognitive impairment: a
+pooled analysis of 564 patients from two
+independent cohorts.
+Front. Nutr. 13:1977295.
+doi: 10.3389/fnut.2026.1977295
+COPYRIGHT
+
+© 2026 Hu, Ni, Wei, Han and Yang. This
+is an open-access article distributed
+under the terms of the Creative
+Commons Attribution License (CC BY).
+The use, distribution or reproduction in
+other forums is permitted, provided the
+original author(s) and the copyright
+owner(s) are credited and that the
+original publication in this journal is
+cited, in accordance with accepted
+academic practice. No use, distribution
+or reproduction is permitted which does
+not comply with these terms.
+
+Association between plasma
+homocysteine levels and
+post-stroke cognitive impairment:
+a pooled analysis of 564 patients
+from two independent cohorts
+Ling Hu 1†, Xiaoyu Ni 2†, Ming Wei 2, Qiu Han 2* and Xiu Yang 2*
+Clinical Laboratory, Huai’an First People’s Hospital, The Affiliated Huai’an No.1 People’s Hospital of
+Nanjing Medical University, Huai’an, China, 2Department of Neurology, Huai’an First People’s Hospital,
+the Affiliated Huai’an No.1 People’s Hospital of Nanjing Medical University, Huai’an, China
+1
+
+Introduction: Post-stroke cognitive impairment (PSCI) affects one-third of stroke
+survivors, but early biomarkers are lacking. We tested whether plasma homocysteine (Hcy) independently predicts PSCI.
+Methods: Two acute ischemic stroke cohorts were merged (564 patients). PSCI
+was defined as a Montreal Cognitive Assessment score ≤ 23 at 3–6 months.
+Associations were tested with multivariable logistic regression, restricted cubic
+spline, sensitivity, subgroup, and mediation analyses.
+Results: PSCI occurred in 36.9%. Hcy was higher in PSCI (21.99 vs. 15.87 μmol/L,
+p < 0.001) and associated after adjustment (OR = 1.019 per μmol/L, 95% CI
+1.002–1.037, p = 0.030); in Cohort B, where age, sex, education and infarct laterality were recorded, the association remained significant after full adjustment
+(OR = 1.034, 95% CI 1.011–1.057, p = 0.004). The association was graded, with
+the steepest relative increase at lower Hcy levels and a plateau at higher levels
+(restricted cubic spline; non-linearity p = 0.054, borderline), and was not statistically significant at Hcy ≥ 20 or ≥ 25 μmol/L. Combining Hcy with Lp-PLA2, NIHSS,
+and β2-MG improved discrimination (AUC = 0.748, an apparent estimate that was
+not externally validated). In an exploratory counterfactual mediation analysis the
+proportion mediated was small (≈ 4% via NIHSS and ≈ 2% via Lp-PLA2).
+Discussion: Elevated Hcy is associated with PSCI in this pooled analysis, and the
+association persisted in Cohort B after adjustment for age, sex, education and
+infarct laterality. The relationship was graded rather than sharply thresholded. As
+an observational finding, and given the absence of folate, vitamin B12 and renalfunction data and the neutral results of B-vitamin trials such as VITATOPS, Hcy is
+best regarded as a risk marker rather than a proven causal target; dedicated trials
+are needed before any clinical recommendation.
+KEYWORDS
+
+biomarker, homocysteine, Lp-PLA2, mediation analysis, pooled analysis, post-stroke
+cognitive impairment, PSCI, threshold effect
+
+Frontiers in Nutrition
+
+01
+
+frontiersin.org
+
+Hu et al.
+
+10.3389/fnut.2026.1977295
+
+1 Introduction
+
+(n = 378) was recruited from the Stroke Center of the Huai’an First
+People’s Hospital using similar inclusion criteria. Both cohorts collected demographic data, vascular risk factors, stroke characteristics,
+and laboratory biomarkers at admission, with cognitive function
+assessed at 3–6 months post-stroke. The merged dataset comprised
+564 patients with 30 variables. Ethical approval was obtained from
+the institutional review boards of both participating centers, and
+written informed consent was provided by all participants or their
+legal representatives.
+Eligibility criteria: Both cohorts applied identical eligibility criteria. Inclusion: (i) acute ischemic stroke meeting diagnostic criteria; (ii)
+age > 18 years; (iii) admission within 72 h of symptom onset; (iv) complete clinical and follow-up data; and (v) baseline MoCA < 23 with
+MoCA still < 23 at 6 months. Exclusion: (i) epileptic seizures, transient
+ischemic attack or stroke mimics; (ii) pre-existing cognitive impairment, including pre-stroke dementia; (iii) mental or psychological
+disorders; (iv) reversal or normalization of cognitive impairment
+within 6 months; and (v) acute ischemic stroke with severe complications (e.g., heart failure, respiratory failure, hepatic or renal failure,
+severe gastrointestinal bleeding, severe infection). Cohort B was
+restricted to first-ever acute ischemic stroke, with any prior stroke or
+TIA excluded, matching Cohort A.
+
+Post-stroke cognitive impairment (PSCI) encompasses the spectrum of cognitive deficits occurring after stroke, ranging from mild
+cognitive impairment to post-stroke dementia (1). With an estimated
+prevalence of 30%–50% among stroke survivors, PSCI represents a
+major cause of long-term disability, reduced quality of life, and
+increased mortality (2–5). Despite its clinical significance, early identification of patients at risk for PSCI remains challenging, as neuropsychological assessments are often impractical in the acute stroke
+setting and may be confounded by aphasia, delirium, or sensorimotor
+deficits. Consequently, there is growing interest in identifying accessible circulating biomarkers that can facilitate early risk stratification (6).
+Homocysteine (Hcy), a sulfhydryl-containing amino acid produced during methionine metabolism, has emerged as a biomarker of
+considerable interest in cerebrovascular disease. Elevated Hcy (hyperhomocysteinemia, HHcy) is recognized as an independent risk factor
+for ischemic stroke (7, 8) and has been associated with endothelial
+dysfunction, oxidative stress, vascular remodeling, and neurotoxicity
+(9, 10). Mechanistically, Hcy promotes vascular cognitive impairment
+(11) through multiple pathways: (i) endothelial dysfunction via
+reduced nitric oxide bioavailability; (ii) oxidative stress and reactive
+oxygen species generation; (iii) N-methyl-D-aspartate (NMDA)
+receptor-mediated excitotoxicity; (iv) acceleration of cerebral small
+vessel disease (CSVD), including white matter hyperintensities and
+lacunar infarcts (12); and (v) direct neurotoxic effects involving tau
+hyperphosphorylation and amyloid-beta accumulation (13, 14).
+Several epidemiological studies have linked elevated Hcy to cognitive decline and dementia in general populations (9, 15, 16). However,
+evidence specifically addressing the Hcy-PSCI relationship in stroke
+cohorts remains limited and inconsistent. Some studies have reported
+significant associations between Hcy and PSCI (13, 17), while others
+found the effect attenuated after adjusting for stroke severity and other
+confounders (18). Furthermore, the dose–response relationship
+between Hcy and PSCI risk, the potential threshold effects, and the
+mediating role of stroke severity and vascular inflammation markers
+such as Lp-PLA2 have not been comprehensively evaluated.
+To address these gaps, we conducted a pooled analysis of two
+independent cohorts comprising 564 acute ischemic stroke patients.
+The objectives were to: (1) evaluate the independent association
+between plasma Hcy and PSCI after comprehensive multivariable
+adjustment; (2) characterize the dose–response and threshold relationships; (3) assess the predictive performance of Hcy alone and in
+combination with other biomarkers; (4) investigate potential mediation by NIHSS and Lp-PLA2; and (5) examine the consistency of the
+Hcy-PSCI association across subgroups and between the two cohorts.
+
+2.2 Data merging and harmonization
+The two datasets were merged by standardizing variable names
+and coding schemes. Common variables included NIHSS, PSCI status,
+Hcy, Lp-PLA2, β2-microglobulin (β2-MG), BMI, lipid profiles (LDLC, TG, TC, lipoprotein-A), and vascular risk factors (hypertension,
+diabetes mellitus (DM), smoking, alcohol use, progressive stroke).
+Variables unique to Cohort A included discharge NIHSS, systolic/
+diastolic blood pressure, HDL-C, fasting blood glucose, and ferritin.
+Variables unique to Cohort B included age, gender, atrial fibrillation,
+education level, coronary heart disease, peripheral vascular disease,
+stroke location, and reperfusion therapy. For the merged dataset, variables not collected in one cohort were coded as missing. Categorical
+variables (PSCI, hypertension, DM, smoking, alcohol) were harmonized to binary numeric coding (1 = present, 0 = absent).
+
+2.3 Cognitive assessment and PSCI
+definition
+Cognitive function was evaluated using the Montreal
+Cognitive Assessment (MoCA) at 3–6 months post-stroke. PSCI
+was defined as a MoCA score ≤ 23; this cutoff, rather than the
+value of 26 proposed by Nasreddine et al. (19), was chosen to balance sensitivity and specificity in this stroke and Chinese population, and education was accounted for as a covariate in Cohort
+B. Patients with severe aphasia or disturbed consciousness were
+excluded, because the MoCA requires intact language comprehension and expression and cannot be validly administered in these
+individuals (19–21). Patients with mild-to-moderate aphasia or
+neglect who could cooperate were tested in full, with no subtests
+omitted and no prorated scoring, because no validated aphasia- or
+neglect-adapted MoCA algorithm or norm-referenced conversion
+exists (22). Their scores were interpreted with caution, as aphasia
+and unilateral spatial neglect can depress MoCA performance
+
+2 Methods
+2.1 Study design and population
+This was a pooled analysis combining two independent prospective cohorts of acute ischemic stroke patients. Cohort A (n = 186) was
+recruited from the Stroke Center of the Affiliated Huai’an Hospital of
+Xuzhou Medical University and included patients with first-ever
+acute ischemic stroke confirmed by brain imaging. Cohort B
+Frontiers in Nutrition
+
+02
+
+frontiersin.org
+
+Hu et al.
+
+10.3389/fnut.2026.1977295
+
+independently of true cognitive status (21, 22). The 22-point
+adapted MoCA-BLIND, which targets visual impairment, was not
+used (23).
+
+determined by the Youden index. The DeLong test with bootstrap
+resampling (1,000 iterations) was used to compare AUCs (24).
+Subgroup analyses were performed by stratifying on age (< 65 vs.
+≥ 65 years), hypertension, DM, smoking status, NIHSS (< 8 vs. ≥ 8),
+and cohort source (A vs. B). Interaction terms were tested to assess
+effect modification. Mediation analysis was conducted using the
+Baron and Kenny framework (25) with the Sobel test to evaluate
+whether NIHSS and Lp-PLA2 mediated the Hcy-PSCI association.
+Because Hcy and NIHSS were both measured at admission, and
+because linear path models are suboptimal for a binary outcome,
+mediation was additionally re-examined within a counterfactual
+framework and is presented as exploratory.
+All statistical analyses were performed using Python 3.13 (Python
+Software Foundation) with the scipy, statsmodels, scikit-learn, and
+pandas libraries. Two-sided p values < 0.05 were considered statistically significant.
+
+2.4 Laboratory measurements
+Fasting venous blood samples were collected within 24 h of
+admission. Plasma Hcy was measured by chemiluminescence immunoassay. Lp-PLA2 activity was determined by enzymatic colorimetric
+assay. β2-MG was measured by immunoturbidimetry. Lipid profiles
+(LDL-C, HDL-C, TG, TC, lipoprotein-A) were measured by standard
+enzymatic methods. All assays were performed in the central laboratory of each institution following standardized quality control protocols. Across the two centres, Hcy, Lp-PLA2 and β2-MG were measured
+on a unified platform with common calibrators certified against reference materials, participation in external quality assessment and crosscentre normalization coefficients. Between-centre coefficients of
+variation were 8.2% (Hcy), 9.6% (Lp-PLA2) and 7.4% (β2-MG);
+within-centre coefficients of variation were 3.8%, 4.5% and 3.1%,
+respectively. Calibration ranges were 2.0–50.0 μmol/L for Hcy,
+20–800 ng/mL for Lp-PLA2 and 0.30–10.0 mg/L for β2-MG.
+
+3 Results
+3.1 Study population
+The merged cohort comprised 564 acute ischemic stroke patients
+(Cohort A: n = 186, 33.0%; Cohort B: n = 378, 67.0%). The overall
+PSCI rate was 36.9% (208/564). PSCI rates differed significantly
+between cohorts (A: 20.4%, B: 45.0%; chi-square p < 0.0001), reflecting differences in patient selection criteria and stroke severity distributions. In Cohort B (the only cohort with age recorded), the median age
+was 61 years (IQR: 51–70), and 52.9% of patients were male. No data
+were missing for the common variables. The baseline characteristics
+of the merged cohort stratified by PSCI status are summarized in
+Table 1. For Cohort A, 320 patients were screened and 115 excluded
+(47 ineligible, 28 refused, 18 severe comorbidity or expected survival
+< 6 months, 13 incomplete baseline data or sample failure, 9 other);
+205 were enrolled and 19 were lost by 3–6 months (6 withdrew consent, 9 lost to follow-up, 4 non-endpoint deaths), leaving 186 for
+analysis. For Cohort B, 660 patients were screened and 251 excluded
+(104 ineligible, 47 recurrent stroke excluded by the first-ever criterion,
+52 refused, 21 severe comorbidity, 15 incomplete baseline data or
+sample failure, 12 other); 409 were enrolled and 31 were lost (9, 14 and
+8, respectively), leaving 378 (Figure 1).
+
+2.5 Statistical analysis
+Continuous variables were expressed as median (interquartile
+range, IQR) or mean (standard deviation, SD) depending on distribution normality, assessed by the Shapiro–Wilk test. Categorical variables were presented as counts and percentages. Between-group
+comparisons used the Mann–Whitney U test for continuous variables
+and the chi-square test for categorical variables. Spearman rank correlation was used to assess relationships between continuous variables.
+Multivariable logistic regression was performed with PSCI as the
+dependent variable and Hcy as the primary predictor, using three progressive models: Model 0 (unadjusted); Model 1 (adjusted for NIHSS,
+hypertension, DM, smoking, and alcohol); and Model 2 (further
+adjusted for Lp-PLA2, β2-MG, BMI, LDL-C, and lipoprotein-A). A
+restricted model using only variables available in both cohorts was
+also fitted to ensure complete-case analysis. Results were expressed as
+odds ratios (OR) with 95% confidence intervals (CI). Because age, sex,
+education and infarct laterality were recorded only in Cohort B, the
+association was additionally modelled in Cohort B with progressive
+adjustment for these factors, stroke severity and vascular risk factors.
+Dose–response relationships were assessed by dividing Hcy into
+quartiles and testing for linear trend using the Cochran–Armitage
+trend test. A restricted cubic spline model was additionally fitted to
+flexibly characterize the non-linear dose–response relationship
+between Hcy and PSCI. Non-linear threshold effects were evaluated
+by categorizing Hcy into clinically relevant ranges (< 10, 10–15, 15–20,
+20–25, 25–30, ≥ 30 μmol/L). Sensitivity analysis was performed using
+binary Hcy thresholds (≥ 10, ≥ 12, ≥ 15, ≥ 20, ≥ 25 μmol/L) with
+adjusted logistic regression. Non-linearity of the Hcy–PSCI association was assessed with a likelihood-ratio test comparing the restricted
+cubic spline model with a model containing Hcy as a linear term;
+knots were placed at the 5th, 35th, 65th and 95th percentiles of Hcy.
+Receiver operating characteristic (ROC) curve analysis was used
+to evaluate the discriminative performance of Hcy and other biomarkers, individually and in combination. The optimal cutoff was
+Frontiers in Nutrition
+
+3.2 Hcy levels and PSCI
+Patients with PSCI had significantly higher median Hcy levels
+than those without PSCI (21.99 μmol/L, IQR: 14.89–29.89 vs.
+15.87 μmol/L, IQR: 9.61–26.56; Mann–Whitney U p = 1.15 × 10−7;
+Cohen’s d = 0.356). Both groups showed significant deviation from
+normality (Shapiro–Wilk p < 0.001), consistent with the right-skewed
+distribution typical of Hcy in clinical populations. (Figure 2).
+
+3.3 Dose–response and threshold analysis
+When Hcy was divided into quartiles, a significant dose–response
+relationship with PSCI rate was observed: Q1 (1.02–11.22 μmol/L):
+13.5%, Q2 (11.29–18.25 μmol/L): 41.8%, Q3 (18.32–27.80 μmol/L):
+49.6%, and Q4 (27.95–125.00 μmol/L): 42.6% (Cochran–Armitage
+trend z = 5.23, p < 0.0001). Notably, the PSCI rate increased sharply
+03
+
+frontiersin.org
+
+Hu et al.
+
+10.3389/fnut.2026.1977295
+
+TABLE 1 Baseline characteristics of the merged cohort stratified by PSCI status.
+
+Variable
+
+Non-PSCI
+(n = 356)
+
+PSCI
+(n = 208)
+
+p-value
+
+HCY (umol/L),
+
+15.87 (9.61–
+
+21.99 (14.89–
+
+<0.001
+
+median (IQR)
+
+26.56)
+
+29.89)
+
+NIHSS, median
+
+6.0 (2.0–12.0)
+
+11.0 (6.0–14.0)
+
+<0.001
+
+148.4 (122.3–
+
+185.3 (153.2–
+
+<0.001
+
+181.0)
+
+229.7)
+
+2.30 (1.92–2.74)
+
+2.40 (2.10–2.95)
+
+0.083
+
+BMI (kg/m2),
+
+25.07 (22.94–
+
+25.31 (22.86–
+
+0.879
+
+median (IQR)
+
+27.44)
+
+27.37)
+
+2.71 (2.18–3.33)
+
+2.59 (2.18–3.12)
+
+0.272
+
+2.27 (1.29–4.51)
+
+3.58 (1.60–5.76)
+
+<0.001
+
+4.06 (3.52–4.72)
+
+3.94 (3.41–4.68)
+
+0.071
+
+Lp(a) (mg/L),
+
+264.2 (252.0–
+
+275.7 (249.5–
+
+0.068
+
+median (IQR)
+
+301.5)
+
+302.3)
+
+Progressive stroke,
+
+44 (12.4)
+
+41 (19.7)
+
+0.026
+
+176 (49.4)
+
+123 (59.1)
+
+0.033
+
+DM, n (%)
+
+153 (43.0)
+
+117 (56.3)
+
+0.003
+
+Smoking, n (%)
+
+104 (29.2)
+
+102 (49.0)
+
+<0.001
+
+Alcohol, n (%)
+
+90 (25.3)
+
+91 (43.8)
+
+<0.001
+
+AF, n (%) [Cohort
+
+13 (6.3)
+
+23 (13.5)
+
+0.026
+
+54 (26.0)
+
+92 (54.1)
+
+<0.001
+
+60 (28.8)
+
+116 (68.2)
+
+<0.001
+
+55 (26.4)
+
+27 (15.9)
+
+0.019
+
+associations at Hcy ≥ 20 μmol/L (OR 1.54, p = 0.10) and ≥ 25 μmol/L
+(OR 1.64, p = 0.066) were not statistically significant.
+
+3.4 Multivariable logistic regression
+The association between Hcy and PSCI remained robust across all
+multivariable models (Table 2). In the unadjusted model (Model 0),
+each 1 μmol/L increase in Hcy was associated with a 3.3% increase in
+PSCI odds (OR = 1.033, 95% CI: 1.016–1.050, p < 0.001). After adjusting for NIHSS and vascular risk factors (Model 1), Hcy remained significant (OR = 1.026, 95% CI: 1.010–1.043, p = 0.002). In the fully
+adjusted model including Lp-PLA2, β2-MG, and lipid profiles (Model
+2), Hcy retained independent predictive value (OR = 1.021, 95% CI:
+1.003–1.038, p = 0.019). The restricted model using only variables
+common to both cohorts yielded similar results (OR = 1.019, 95% CI:
+1.002–1.037, p = 0.030).
+In the fully adjusted restricted model, the strongest independent
+predictors of PSCI were smoking (OR = 2.70, p < 0.001), alcohol use
+(OR = 2.57, p < 0.001), Lp-PLA2 (OR = 1.011 per ng/mL, p < 0.001),
+progressive stroke (OR = 1.79, p = 0.036), hypertension (OR = 1.79,
+p = 0.006), β2-MG (OR = 1.63, p < 0.001), and NIHSS (OR = 1.049
+per point, p = 0.016). (Figure 6).
+In Cohort B (n = 378), the only cohort with demographic and
+laterality data, the Hcy–PSCI association per μmol/L was OR 1.026
+(95% CI 1.006–1.046) unadjusted and OR 1.034 (95% CI 1.011–1.057,
+p = 0.004) after adjustment for age, sex, education and infarct laterality; after further adjustment for NIHSS and vascular risk factors the
+OR was 1.037 (95% CI 1.011–1.063, p = 0.005). Within Cohort B, low
+(versus high) education (OR 3.36, 95% CI 2.18–5.18) and left-hemisphere (versus right) infarction (OR 5.30, 95% CI 3.41–8.23) were
+associated with PSCI. These progressive models are presented in
+Table 3.
+
+(IQR)
+Lp-PLA2 (ng/mL),
+median (IQR)
+beta2-MG (mg/L),
+median (IQR)
+
+LDL-C (mmol/L),
+median (IQR)
+TG (mmol/L),
+median (IQR)
+TC (mmol/L),
+median (IQR)
+
+n (%)
+Hypertension, n
+(%)
+
+3.5 ROC curve analysis
+
+B]
+Low education, n
+
+The discriminative performance of individual biomarkers and a
+combined model is shown in Table 4 and Figure 7. Hcy alone achieved
+an AUC of 0.634 (cutoff: 11.34 μmol/L; sensitivity: 90.4%; specificity:
+34.8%). Lp-PLA2 had the highest individual AUC (0.696), followed by
+NIHSS (0.648) and β2-MG (0.598). The 95% CI for the Hcy AUC was
+0.588–0.677; this pooled estimate is partly driven by between-cohort
+differences, because within Cohort B Hcy alone discriminated only
+weakly (AUC 0.568, 95% CI 0.510–0.622). The combined model
+incorporating Hcy, Lp-PLA2, NIHSS, and β2-MG significantly
+improved discrimination (AUC = 0.748, sensitivity: 88.9%, specificity:
+54.2%; DeLong p < 0.001 vs. Hcy alone). In Cohort B the combined
+model had an apparent AUC of 0.784 (95% CI 0.746–0.836) with a
+bootstrap optimism of 0.018 and an optimism-corrected AUC of
+0.766. These estimates describe discrimination within the present
+sample, were not externally validated, and were accompanied by only
+modest specificity (~54%).
+
+(%) [Cohort B]
+Left hemisphere, n
+(%) [Cohort B]
+Reperfusion
+therapy, n (%)
+[Cohort B]
+
+from Q1 to Q2 but plateaued in Q3–Q4, suggesting a non-linear
+threshold effect rather than a strictly linear relationship. (Figure 3).
+Further non-linear threshold analysis using clinically relevant Hcy
+ranges confirmed this pattern: PSCI rates were 11.3% (< 10 μmol/L),
+35.7% (10–15 μmol/L), 47.0% (15–20 μmol/L), 39.7% (20–25 μmol/L),
+52.2% (25–30 μmol/L), and 43.5% (≥ 30 μmol/L). The most dramatic
+increase occurred between the < 10 and 10–15 μmol/L ranges, indicating a critical threshold at approximately 10 μmol/L (Figure 4).
+In Cohort B, fully adjusted for age, sex, education and infarct laterality, a restricted cubic spline showed that the odds of PSCI increased
+with Hcy and plateaued at higher concentrations (Figure 5). Odds
+ratios are expressed relative to a reference Hcy of 10 μmol/L. The nonlinearity likelihood-ratio test was borderline (p = 0.054), whereas the
+linear trend was significant (p = 0.0035). In this fully adjusted Cohort
+B model the adjusted OR for Hcy ≥ 10 μmol/L was 6.16, whereas the
+Frontiers in Nutrition
+
+3.6 Sensitivity analysis (Hcy thresholds)
+Sensitivity analysis using clinically relevant Hcy thresholds
+revealed a striking pattern. The adjusted OR was highest at lower
+thresholds and decreased progressively at higher cutoffs:
+Hcy ≥ 10 μmol/L (adjusted OR = 5.32, 95% CI: 2.65–10.68, p < 0.001),
+Hcy ≥ 12 μmol/L (OR = 3.32, p < 0.001), Hcy ≥ 15 μmol/L
+04
+
+frontiersin.org
+
+Hu et al.
+
+10.3389/fnut.2026.1977295
+
+FIGURE 1
+
+Unified STROBE flow diagram of the two cohorts. Cohort A screened 320 patients (115 excluded; 205 enrolled; 19 lost to follow-up; final n = 186) and
+Cohort B screened 660 patients (251 excluded, including 47 recurrent strokes removed by the first-ever criterion; 409 enrolled; 31 lost to follow-up;
+final n = 378).
+
+(OR = 2.03, p = 0.001), Hcy ≥ 20 μmol/L (OR = 1.39, p = 0.105), and
+Hcy ≥ 25 μmol/L (OR = 1.49, p = 0.062). This pattern was consistent
+with a threshold effect: the risk of PSCI increased sharply once Hcy
+exceeded 10 μmol/L, with diminishing incremental risk at higher
+levels. (Figure 8).
+
+established, and NIHSS may reflect stroke severity or a shared
+correlate rather than a demonstrated mediator. For the NIHSS
+pathway, Hcy was significantly associated with NIHSS (path a:
+β = 0.098, p < 0.001), and NIHSS was significantly associated with
+PSCI after controlling for Hcy (path b: β = 0.083, p < 0.001). The
+direct effect of Hcy on PSCI remained significant after adjusting
+for NIHSS (path c’: β = 0.024, p = 0.003), indicating partial mediation. The Sobel test confirmed significant mediation (z = 3.46,
+p = 0.0005), with NIHSS mediating approximately 24.8% of the
+total Hcy effect.
+For the Lp-PLA2 pathway, Hcy was significantly associated with
+Lp-PLA2 (path a: β = 0.601, p = 0.014), and Lp-PLA2 was strongly
+associated with PSCI after controlling for Hcy (path b: β = 0.010,
+p < 0.001). The Sobel test was significant (z = 2.29, p = 0.022), indicating that Lp-PLA2 also partially mediated the Hcy-PSCI association.
+These analyses indicate statistical mediation but do not establish a
+causal pathway. To reduce reliance on the Baron–Kenny approach,
+mediation was re-examined within a counterfactual framework in
+Cohort B, adjusted for age, sex, education and infarct laterality: the
+natural indirect effect was 0.011 via NIHSS (proportion mediated ≈
+4%) and 0.006 via Lp-PLA2 (proportion mediated ≈ 2%), with most
+of the total effect being direct. Under the Baron–Kenny product
+approach the previously unreported proportion mediated by Lp-PLA2
+was ≈ 15% (log scale). Table 5 summarises these estimates. (Figure 11).
+
+3.7 Correlation analysis
+Spearman correlation analysis revealed that Hcy was significantly
+correlated with NIHSS (rho = 0.265, p < 0.001; Figure 9), Lp-PLA2
+(rho = 0.167, p < 0.001), β2-MG (rho = 0.198, p < 0.001), and triglycerides (rho = 0.172, p < 0.001). Hcy also showed a significant correlation with PSCI status (rho = 0.223, p < 0.001). The correlation between
+Hcy and Lp-PLA2 was of particular interest, as it suggested shared
+vascular inflammatory pathways. The complete correlation matrix is
+presented in Figure 10.
+
+3.8 Mediation analysis
+As an exploratory analysis, we examined whether the HcyPSCI association was statistically mediated through stroke severity (National Institutes of Health Stroke Scale [NIHSS]) and
+vascular inflammation (Lp-PLA2); because Hcy and NIHSS were
+both measured at admission, a temporal sequence is not
+Frontiers in Nutrition
+
+05
+
+frontiersin.org
+
+Hu et al.
+
+10.3389/fnut.2026.1977295
+
+FIGURE 2
+
+Distribution of plasma Hcy levels by PSCI status. Violin and box plots showing the median, IQR, and distribution density. PSCI patients had significantly
+higher Hcy levels (Mann–Whitney U p = 1.15 × 10−7; Cohen’s d = 0.356).
+
+FIGURE 3
+
+PSCI rate by Hcy quartile. A significant positive trend was observed (Cochran–Armitage trend z = 5.23, p < 0.0001). The sharp increase between Q1 and
+Q2 suggests a threshold effect at approximately 11 μmol/L.
+
+Frontiers in Nutrition
+
+06
+
+frontiersin.org
+
+Hu et al.
+
+10.3389/fnut.2026.1977295
+
+FIGURE 4
+
+Nonlinear threshold analysis showing PSCI rate by Hcy range. The PSCI rate increased sharply from 11.3% to 35.7% at the 10 μmol/L threshold, with a
+plateau effect at higher ranges.
+
+FIGURE 5
+
+Restricted cubic spline of the Hcy–PSCI association in Cohort B (n = 378). (a) Adjusted for age, sex, education, and infarct laterality; (b) Crude. Odds
+ratios are relative to a reference Hcy of 10 μmol/L. Knots at the 5th, 35th, 65th, and 95th percentiles (approximately 3.6, 16.7, 26.9, and 38.8 μmol/L).
+Non-linearity p = 0.054; Linear trend p = 0.0035.
+
+3.9 Subgroup analysis
+
+3.10 Cohort heterogeneity assessment
+
+Subgroup analyses were performed to assess the consistency of the
+Hcy-PSCI association across different patient subgroups (Figure 12).
+The association was significant in most subgroups, including patients
+aged < 65 (OR = 1.027, p = 0.034), those with hypertension
+(OR = 1.043, p < 0.001), those without hypertension (OR = 1.025,
+p = 0.028), those with DM (OR = 1.023, p = 0.042), those without DM
+(OR = 1.041, p = 0.001), smokers (OR = 1.039, p = 0.006), non-smokers (OR = 1.027, p = 0.009), and patients with NIHSS < 8 (OR = 1.029,
+p = 0.024). The association was not significant in patients aged ≥ 65
+(OR = 1.023, p = 0.168) and those with NIHSS ≥ 8 (OR = 1.021,
+p = 0.059), though no significant interaction was detected for any subgroup (all interaction p values > 0.05).
+
+To assess whether the Hcy-PSCI association was consistent across
+the two source cohorts, we performed dataset-specific analyses. In
+Cohort A (n = 186), Hcy was significantly higher in PSCI patients
+(median: 17.05 vs. 12.40 μmol/L, Mann–Whitney p = 0.0001), though
+the unadjusted logistic regression did not reach significance
+(OR = 1.018, p = 0.172), likely due to the smaller sample size and
+lower PSCI rate (20.4%). In Cohort B (n = 378), the association was
+significant (median: 23.68 vs. 21.28 μmol/L, p = 0.023; OR = 1.026,
+p = 0.011). Crucially, the heterogeneity test (HCY x Dataset interaction p = 0.674) indicated no significant difference in the Hcy-PSCI
+association between the two cohorts, supporting the validity of pooling. (Figure 13) We therefore present the cohort-specific estimates as
+
+Frontiers in Nutrition
+
+07
+
+frontiersin.org
+
+Hu et al.
+
+10.3389/fnut.2026.1977295
+
+TABLE 2 Multivariable logistic regression models for the association between Hcy and PSCI.
+
+Model
+
+HCY OR (95% CI)
+
+p-value
+
+Covariates adjusted
+
+Model 0 (unadjusted)
+
+1.033 (1.016–1.050)
+
+<0.001
+
+None
+
+Model 1 (risk factors)
+
+1.026 (1.010–1.043)
+
+0.002
+
+NIHSS, HTN, DM, Smoke, Alcohol
+
+Model 2 (full)
+
+1.021 (1.003–1.038)
+
+0.019
+
+Model 1 + Lp-PLA2, beta2-MG, BMI, LDL-C,
+Lp(a)
+
+Restricted model
+
+1.019 (1.002–1.037)
+
+0.030
+
+All common variables (n = 564)
+
+FIGURE 6
+
+Forest plot showing adjusted odds ratios from the restricted multivariable logistic regression model (n = 564). Hcy retained independent predictive
+value after comprehensive adjustment.
+
+primary results and interpret the pooled estimate cautiously; a nonsignificant interaction does not, by itself, establish that pooling is
+appropriate. Cohort-specific estimates are given in Table 6.
+
+TABLE 3 Progressive logistic regression models for the association between Hcy and PSCI in
+Cohort B (n = 378).
+
+4 Discussion
+4.1 Principal findings
+
+OR per
+μmol/L Hcy
+
+95% CI
+
+p
+
+Unadjusted
+
+1.026
+
+1.006–1.046
+
+0.011
+
++ Age, sex
+
+1.026
+
+1.006–1.046
+
+0.011
+
++ Age, sex, education
+
+1.034
+
+1.013–1.056
+
+0.002
+
++ Age, sex, education,
+
+1.034
+
+1.011–1.057
+
+0.004
+
+1.037
+
+1.011–1.063
+
+0.005
+
+infarct laterality
+
+This pooled analysis of 564 acute ischemic stroke patients from two
+independent cohorts shows that elevated plasma Hcy is associated with
+PSCI. In Cohort B — the only cohort with demographic and laterality
+data — the association persisted after adjustment for age, sex, education
+and infarct laterality (OR 1.034, 95% CI 1.011–1.057, p = 0.004); because
+Cohort A did not record these variables, the pooled estimate is regarded
+as hypothesis generating rather than definitively independent. The key
+findings are: (1) PSCI patients had significantly higher Hcy levels
+(median: 21.99 vs. 15.87 μmol/L, p < 0.001); (2) the Hcy-PSCI association
+remained significant across all regression models (adjusted
+Frontiers in Nutrition
+
+Model
+
++ above + NIHSS +
+hypertension +
+DM + smoking +
+alcohol
+
+OR = 1.019–1.026 per μmol/L) and in Cohort B after full adjustment (OR
+1.034 per μmol/L); (3) the association was graded, with the steepest relative increase at lower Hcy levels and a plateau at higher levels, rather than
+a sharply defined threshold (non-linearity p = 0.054, borderline); (4) the
+08
+
+frontiersin.org
+
+Hu et al.
+
+10.3389/fnut.2026.1977295
+
+TABLE 4 ROC curve analysis for PSCI prediction using individual biomarkers and a combined model.
+
+Biomarker
+
+AUC (95% CI)
+
+Optimal Cutoff
+
+Sensitivity
+
+Specificity
+
+Hcy
+
+0.634
+
+11.34 umol/L
+
+90.4%
+
+34.8%
+
+Lp-PLA2
+
+0.696
+
+162.45 ng/mL
+
+69.7%
+
+62.4%
+
+NIHSS
+
+0.648
+
+5.0
+
+85.6%
+
+42.4%
+
+beta2-MG
+
+0.598
+
+2.11 mg/L
+
+73.1%
+
+46.3%
+
+Lp(a)
+
+0.567
+
+262.84 mg/L
+
+68.8%
+
+49.4%
+
+Combined model
+
+0.748
+
+–
+
+88.9%
+
+54.2%
+
+FIGURE 7
+
+ROC curves for PSCI prediction. The combined model (Hcy + Lp-PLA2 + NIHSS + β2-MG) achieved the highest AUC (0.748), significantly outperforming
+Hcy alone (DeLong p < 0.001).
+
+associations at Hcy ≥ 20 and ≥ 25 μmol/L were not statistically significant; (5) the combined biomarker model (Hcy + Lp-PLA2 + NIHSS +
+β2-MG) achieved an apparent AUC of 0.748 that was not externally validated; (6) in an exploratory counterfactual mediation analysis the proportion mediated was small (≈ 4% via NIHSS and ≈ 2% via Lp-PLA2),
+so most of the association was direct; and (7) the Hcy × cohort interaction was not significant, although the pooled estimate remains limited by
+Cohort A.
+
+cohort of 592 stroke patients, with a stronger effect in younger patients
+(< 65 years), which parallels our subgroup finding. Sachdev et al. (17)
+found that elevated Hcy primarily impaired executive function and
+attention in stroke survivors. The Taiwan cohort study by Tzeng et al.
+(26) demonstrated that herpes simplex virus infection was associated
+with increased dementia risk, and that anti-herpetic treatment could
+reduce this risk.
+However, the effect size in our study (OR = 1.019–1.026 per
+μmol/L) is more modest than some previous reports, which may
+reflect differences in study populations, PSCI definitions, and adjustment strategies. The inclusion of Lp-PLA2 in our multivariable models
+is noteworthy, as it attenuated but did not eliminate the Hcy effect,
+suggesting that Hcy operates through both shared and independent
+pathways relative to vascular inflammation.
+
+4.2 Comparison with previous studies
+Our findings are consistent with several previous studies linking
+Hcy to cognitive impairment after stroke. Zhou et al. (13) reported
+that Hcy was an independent predictor of PSCI (OR = 2.057) in a
+Frontiers in Nutrition
+
+09
+
+frontiersin.org
+
+Hu et al.
+
+10.3389/fnut.2026.1977295
+
+FIGURE 8
+
+Sensitivity analysis of Hcy thresholds. (A) PSCI rates above and below each threshold. (B) Adjusted odds ratios showing the strongest effect at
+Hcy ≥ 10 μmol/L (adjusted OR = 5.32).
+
+FIGURE 9
+
+Scatter plot of Hcy versus NIHSS score. A significant positive correlation was observed (Spearman rho = 0.265, p < 0.001), with PSCI patients (red)
+clustering in the higher Hcy and higher NIHSS region.
+
+Frontiers in Nutrition
+
+10
+
+frontiersin.org
+
+Hu et al.
+
+10.3389/fnut.2026.1977295
+
+FIGURE 10
+
+Spearman correlation matrix of key biomarkers and PSCI status. Hcy showed significant correlations with NIHSS, Lp-PLA2, β2-MG, and PSCI.
+
+history and creatinine/eGFR were not measured in either cohort,
+so we cannot determine whether hyperhomocysteinaemia reflects
+vitamin deficiency or reduced renal clearance, nor adjust for these
+factors. B-vitamin trials in patients with stroke, notably
+VITATOPS (27), lowered homocysteine without reducing recurrent vascular events and without convincing cognitive benefit,
+which argues against treating homocysteine as a proven
+causal target.
+
+TABLE 5 Counterfactual mediation analysis of the Hcy–PSCI association in Cohort B (n = 378).
+
+Pathway
+
+Natural
+direct
+effect
+
+Natural
+indirect
+effect
+
+Total
+effect
+
+Proportion
+mediated
+
+Via NIHSS
+
+0.269
+
+0.011
+
+0.279
+
+≈4%
+
+Via Lp-PLA2
+
+0.270
+
+0.006
+
+0.276
+
+≈2%
+
+4.3 Threshold effect and clinical
+implications
+
+4.4 Mediation mechanisms
+The exploratory mediation analysis suggests possible intermediate
+pathways but does not establish a causal mechanism. The NIHSS pathway is consistent with the possibility that greater stroke severity is
+associated with both higher Hcy and greater PSCI risk; this is biologically plausible, as Hcy has been linked to atherosclerosis, thrombosis
+and endothelial dysfunction, which may relate to larger infarct volumes and more severe neurological deficits. The significant correlation
+between Hcy and NIHSS (rho = 0.265, p < 0.001) is consistent with
+this interpretation.
+The Lp-PLA2 pathway (Sobel p = 0.022) may reflect a shared vascular inflammatory process. Hcy promotes oxidative stress and vascular inflammation, which may upregulate Lp-PLA2 expression.
+Lp-PLA2, in turn, hydrolyzes oxidized phospholipids to generate proinflammatory mediators (lysoPC and oxidized free fatty acids) that
+damage the neurovascular unit and blood–brain barrier. The significant correlation between Hcy and Lp-PLA2 (rho = 0.167, p < 0.001)
+is consistent with this shared inflammatory pathway. Importantly, Hcy
+
+Our data suggest a graded association, with the steepest relative
+increase in PSCI risk at lower Hcy levels and a plateau at higher levels,
+rather than a sharply defined threshold. Below approximately
+10 μmol/L, PSCI rates were lower (11.3%) than at higher levels (35.7–
+52.2%), but the non-linearity test was only borderline and this observation is hypothesis generating. It does not establish a clinical
+treatment target.
+This finding is consistent with the broader literature on Hcy
+and vascular disease. The Framingham study identified
+Hcy > 14 μmol/L as a threshold for increased dementia risk (9),
+while other studies have suggested thresholds ranging from 10 to
+15 μmol/L for various vascular outcomes. Our sensitivity analysis
+showed that the strongest adjusted OR was observed at
+Hcy ≥ 10 μmol/L (OR = 5.32), with progressively weaker associations at higher thresholds, further supporting the threshold
+hypothesis. Folate, vitamin B12, B-vitamin supplementation
+
+Frontiers in Nutrition
+
+11
+
+frontiersin.org
+
+Hu et al.
+
+10.3389/fnut.2026.1977295
+
+FIGURE 11
+
+Dual mediation model showing the pathways from Hcy to PSCI through NIHSS and Lp-PLA2. NIHSS mediated 24.8% of the total effect (Sobel
+p = 0.0005), while Lp-PLA2 also showed significant mediation (Sobel p = 0.022).
+
+FIGURE 12
+
+Subgroup analysis forest plot. The Hcy-PSCI association was consistent across most subgroups, with no significant effect modification (all interaction p
+values > 0.05).
+
+Frontiers in Nutrition
+
+12
+
+frontiersin.org
+
+Hu et al.
+
+10.3389/fnut.2026.1977295
+
+FIGURE 13
+
+Comparison of the two source cohorts. (A) PSCI rates by dataset. (B) Hcy distribution by dataset. No significant heterogeneity was detected (HCY x
+dataset interaction p = 0.674).
+
+TABLE 6 Cohort-specific association between Hcy and PSCI.
+
+Unadjusted OR (per μmol/L Hcy)
+
+p
+
+Note
+
+Cohort A (n = 186)
+
+1.018
+
+0.172
+
+Not significant
+
+Cohort B (n = 378)
+
+1.026
+
+0.011
+
+Significant
+
+Pooled Hcy × cohort interaction
+
+—
+
+0.674
+
+Consistent with the submitted
+
+Cohort
+
+heterogeneity test
+
+retained a significant direct effect on PSCI after accounting for both
+mediators, indicating that additional mechanisms (e.g., direct neurotoxicity, NMDA receptor-mediated excitotoxicity, cerebral small vessel
+disease) also contribute.
+
+confirmed that the Hcy-PSCI association was consistent across
+cohorts (interaction p = 0.674), enhancing the generalizability of our
+findings. The different PSCI rates may reflect differences in stroke
+severity distributions, patient selection criteria, or follow-up protocols between the two centers. A unified STROBE flow diagram
+(screening, exclusions and 3–6-month attrition) and per-site assay
+calibration are provided in the revised Methods (Figure 1).
+
+4.5 Lp-PLA2 as a complementary biomarker
+Our findings highlight Lp-PLA2 as the strongest individual predictor of PSCI (AUC = 0.696, adjusted OR = 1.011 per ng/mL,
+p < 0.001), a finding consistent with previous reports (18, 28, 29). The
+significant correlation between Hcy and Lp-PLA2 suggests that these
+two biomarkers may capture overlapping but distinct aspects of vascular pathology. The combined model (AUC = 0.748) significantly
+outperformed either biomarker alone, supporting a multi-biomarker
+approach to PSCI risk stratification.
+
+4.7 Limitations
+Several limitations should be acknowledged. First, the pooled
+analysis combined two cohorts with partially different variable sets,
+resulting in missing data for cohort-specific variables. However, the
+restricted model using only common variables yielded consistent
+results, and multiple imputation was not necessary due to complete
+data on all key variables. Second, the cross-sectional design precluded
+causal inference; while the mediation analysis provides mechanistic
+insights, longitudinal studies are needed to confirm the temporal
+relationship. Third, cognitive assessment was performed at a single
+time point (3–6 months), and the trajectory of cognitive decline was
+not evaluated (30). Fourth, Hcy was measured at a single time point,
+and longitudinal changes in Hcy levels were not assessed. Fifth, information on B-vitamin supplementation, MTHFR genotype, and
+dietary folate intake was not available, which could modulate the
+
+4.6 Cohort heterogeneity and
+generalizability
+A key strength of this study is the inclusion of two independent
+cohorts with different patient characteristics. Cohort A had a lower
+PSCI rate (20.4%) and lower median Hcy (13.57 μmol/L), while
+Cohort B had a higher PSCI rate (45.0%) and higher median Hcy
+(22.86 μmol/L). Despite these differences, the heterogeneity test
+Frontiers in Nutrition
+
+13
+
+frontiersin.org
+
+Hu et al.
+
+10.3389/fnut.2026.1977295
+
+Hcy-PSCI relationship. Finally, the lack of neuroimaging data for
+cerebral small vessel disease markers (white matter hyperintensities,
+lacunar infarcts, microbleeds) limits our ability to assess the specific
+neuroanatomical correlates of Hcy-related cognitive impairment. In
+addition, Cohort A did not record age, sex, education or infarct laterality (structural missingness); because both Hcy and PSCI increase
+with age, this absence is a source of bias for the pooled analysis,
+which we therefore interpret as hypothesis generating. Pre-existing
+cognitive impairment was an exclusion criterion in both cohorts, but
+this relied on clinical history rather than a structured instrument
+such as the IQCODE, so milder undiagnosed pre-stroke cognitive
+impairment (reported in 10–15% of patients with stroke (31)) may
+have been misclassified as incident PSCI. Finally, the mediation analysis is exploratory given the admission-time measurement of Hcy
+and NIHSS, and the combined discrimination model was optimism
+corrected but not externally validated.
+
+consent to participate in this study. Written informed consent was
+obtained from the individual(s) for the publication of any potentially
+identifiable images or data included in this article.
+
+5 Conclusion
+
+Funding
+
+In this pooled analysis of 564 acute ischemic stroke patients
+from two independent cohorts, elevated plasma Hcy is associated
+with PSCI; in Cohort B this association persisted after adjustment
+for age, sex, education and infarct laterality, but the pooled estimate is limited by the absence of these variables in Cohort A. The
+relationship was graded rather than sharply thresholded, with the
+steepest relative increase at lower Hcy levels and a plateau at
+higher levels. Exploratory mediation analysis suggested that most
+of the association was direct, with only a small proportion mediated through NIHSS or Lp-PLA2. A combined biomarker model
+incorporating Hcy, Lp-PLA2, NIHSS, and β2-MG achieves moderate discriminative performance (AUC = 0.748) for PSCI
+prediction.
+These observational findings should not be interpreted as
+establishing Hcy as a clinical early biomarker or 10 μmol/L as a
+therapeutic target. Given the absence of folate, vitamin B12 and
+renal-function data and the neutral results of B-vitamin trials such
+as VITATOPS, future prospective studies with serial Hcy measurements and neuroimaging correlates, and randomised trials of
+Hcy-lowering in carefully defined populations, are needed to test
+whether the association is causal and modifiable.
+
+The author(s) declared that financial support was received for this
+work and/or its publication. This investigator-initiated study was
+funded by the Huai’an First People’s Hospital innovation team project
+(YCT202304), Nanjing Medical University Science and Technology
+Development Fund surface project (NMUB2020146), and Xuzhou
+Medical University Science and Technology Development Fund surface project (XYFM202311).
+
+Author contributions
+LH: Data curation, Methodology, Investigation, Formal analysis,
+Project administration, Writing – original draft. XN: Project administration, Investigation, Writing – original draft, Formal analysis,
+Visualization. MW: Writing – review & editing, Investigation, Data
+curation, Project administration, Methodology. QH: Writing – review
+& editing, Conceptualization, Investigation, Funding acquisition,
+Supervision. XY: Conceptualization, Resources, Writing – review &
+editing, Supervision, Project administration.
+
+Conflict of interest
+The author(s) declared that this work was conducted in the
+absence of any commercial or financial relationships that could be
+construed as a potential conflict of interest.
+
+Generative AI statement
+The author(s) declared that Generative AI was not used in the
+creation of this manuscript.
+Any alternative text (alt text) provided alongside figures in this
+article has been generated by Frontiers with the support of artificial
+intelligence and reasonable efforts have been made to ensure accuracy,
+including review by the authors wherever possible. If you identify any
+issues, please contact us.
+
+Data availability statement
+The raw data supporting the conclusions of this article will be
+made available by the authors, without undue reservation.
+
+Publisher’s note
+
+Ethics statement
+
+All claims expressed in this article are solely those of the authors
+and do not necessarily represent those of their affiliated organizations,
+or those of the publisher, the editors and the reviewers. Any product
+that may be evaluated in this article, or claim that may be made by its
+manufacturer, is not guaranteed or endorsed by the publisher.
+
+The studies involving humans were approved by the Ethics
+Committee of Huai’an First People’s Hospital. The studies were conducted in accordance with the local legislation and institutional
+requirements. The participants provided their written informed
+
+Frontiers in Nutrition
+
+14
+
+frontiersin.org
+
+Hu et al.
+
+10.3389/fnut.2026.1977295
+
+References
+1. Gorelick PB, Scuteri A, Black SE, Decarli C, Greenberg SM, Iadecola C, et al. Vascular
+contributions to cognitive impairment and dementia: a statement for healthcare professionals from the American Heart Association/American Stroke Association. Stroke.
+(2011) 42:2672–713. doi: 10.1161/STR.0b013e3182299496
+
+17. Sachdev PS, Valenzuela MJ, Brodaty H, Wang XL, Looi J, Lorentz L, et al.
+Homocysteine as a risk factor for cognitive impairment in stroke patients. Dement Geriatr
+Cogn Disord. (2003) 15:155–62. doi: 10.1159/000068481
+18. Cao Y, Zhu X, Shang J, Zheng J, Tian X, Han Q, et al. Correlation between lipoproteinassociated phospholipase A2 and poststroke mild cognitive impairment. Expert Rev Mol
+Diagn. (2024) 24:541–7. doi: 10.1080/14737159.2024.2370410
+
+2. Filler J, Georgakis MK, Dichgans M. Risk factors for cognitive impairment and dementia after stroke: a systematic review and meta-analysis. Lancet Healthy Longev. (2024)
+5:e31–44. doi: 10.1016/S2666-7568(23)00217-9
+
+19. Nasreddine ZS, Phillips NA, Bédirian V, Charbonneau S, Whitehead V, Collin I,
+et al. The Montreal cognitive assessment, MoCA: a brief screening tool for mild
+cognitive impairment. J Am Geriatr Soc. (2005) 53:695–9. doi:
+10.1111/j.1532-5415.2005.53221.x
+
+3. Rost NS, Brodtmann A, Pase MP, van Veluw SJ, Biffi A, Duering M, et al. Post-stroke
+cognitive impairment and dementia. Circ Res. (2022) 130:1252–71. doi: 10.1161/
+CIRCRESAHA.122.319951
+
+20. Chiti G, Pantoni L. Use of Montreal cognitive assessment in patients with stroke.
+Stroke. (2014) 45:3135–40. doi: 10.1161/STROKEAHA.114.004590
+
+4. Oxford Vascular Study. Pendlebury ST, Rothwell PM. Incidence and prevalence of
+dementia associated with transient ischaemic attack and stroke: analysis of the population-based Oxford vascular study. Lancet Neurol. (2019) 18:248–58. doi: 10.1016/
+S1474-4422(18)30442-3
+5. Wolters FJ, Ikram MA. Epidemiology of vascular dementia. Arterioscler Thromb Vasc
+Biol. (2019) 39:1542–9. doi: 10.1161/ATVBAHA.119.311908
+
+21. Quinn TJ, Richard E, Teuschl Y, Gattringer T, Hafdi M, O'Brien JT, et al.
+European stroke organisation and European academy of neurology joint guidelines
+on post-stroke cognitive impairment. Eur Stroke J. (2021) 6:I–XXXVIII. doi:
+10.1177/23969873211042192
+
+6. Kim KY, Shin KY, Chang KA. Potential biomarkers for post-stroke cognitive impairment: a systematic review and meta-analysis. Int J Mol Sci. (2022) 23:602. doi: 10.3390/
+ijms23020602
+
+22. Demeyere N, Riddoch MJ, Slavkova ED, Jones K, Reckless I, Mathieson P, et al.
+Domain-specific versus generalized cognitive screening in acute stroke. J Neurol. (2016)
+263:306–15. doi: 10.1007/s00415-015-7964-4
+
+7. Kleindorfer DO, Towfighi A, Chaturvedi S, Cockroft KM, Gutierrez J, Lombardi-Hill
+D, et al. 2021 guideline for the prevention of stroke in patients with stroke and transient
+ischemic attack: a guideline from the American Heart Association/American Stroke
+Association. Stroke. (2021) 52:e364–467. doi: 10.1161/STR.0000000000000375
+
+23. Wittich W, Phillips N, Nasreddine ZS, Chertkow H. Sensitivity and specificity of the
+Montreal cognitive assessment modified for individuals who are visually impaired. J Vis
+Impair Blind. (2010) 104:360–8. doi: 10.1177/0145482X1010400606
+24. DeLong ER, DeLong DM, Clarke-Pearson DL. Comparing the areas under two or
+more correlated receiver operating characteristic curves: a nonparametric approach.
+Biometrics. (1988) 44:837–45. doi: 10.2307/2531595
+
+8. Wu X, Zhou Q, Chen Q, Li Q, Guo C, Tian G, et al. Association of homocysteine level
+with risk of stroke: a dose-response meta-analysis of prospective cohort studies. Nutr
+Metab Cardiovasc Dis. (2020) 30:1861–9. doi: 10.1016/j.numecd.2020.07.026
+
+25. Baron RM, Kenny DA. The moderator-mediator variable distinction in social psychological research: conceptual, strategic, and statistical considerations. J Pers Soc Psychol.
+(1986) 51:1173–82. doi: 10.1037/0022-3514.51.6.1173
+
+9. Seshadri S, Beiser A, Selhub J, Jacques PF, Rosenberg IH, D'Agostino RB, et al. Plasma
+homocysteine as a risk factor for dementia and Alzheimer's disease. N Engl J Med. (2002)
+346:476–83. doi: 10.1056/NEJMoa011613
+
+26. Tzeng NS, Chung CH, Lin FH, Chiang CP, Yeh CB, Huang SY, et al. Antiherpetic
+medications and reduced risk of dementia in patients with herpes simplex virus infections: a nationwide, population-based cohort study in Taiwan. Neurotherapeutics. (2018)
+15:417–29. doi: 10.1007/s13311-018-0611-x
+
+10. Han L, Wu Q, Wang C, Hao Y, Zhao J, Zhang L, et al. Homocysteine, ischemic stroke,
+and coronary heart disease in hypertensive patients: a population-based, prospective
+cohort study. Stroke. (2015) 46:1777–86. doi: 10.1161/STROKEAHA.115.009111
+
+27. VITATOPS Trial Study Group. B vitamins in patients with recent transient ischaemic
+attack or stroke in the VITAmins TO prevent stroke (VITATOPS) trial: a randomised,
+double-blind, parallel, placebo-controlled trial. Lancet Neurol. (2010) 9:855–65. doi:
+10.1016/S1474-4422(10)70187-3
+
+11. Graff-Radford J. Vascular cognitive impairment. Continuum (Minneap Minn). (2019)
+25:147–64. doi: 10.1212/CON.0000000000000684
+12. Wardlaw JM, Smith C, Dichgans M. Small vessel disease: mechanisms and clinical
+implications. Lancet Neurol. (2019) 18:684–96. doi: 10.1016/S1474-4422(19)30079-1
+13. Zhou S, Chen J, Cheng L, Fan K, Xu M, Ren W, et al. Age-dependent association
+between elevated homocysteine and cognitive impairment in a post-stroke population: a
+prospective study. Front Nutr. (2021) 8:691837. doi: 10.3389/fnut.2021.691837
+
+28. Zhu S, Wei X, Yang X, Huang Z, Chang Z, Xie F, et al. Plasma lipoprotein-associated
+phospholipase A2 and superoxide dismutase are independent predictors of cognitive
+impairment in cerebral small vessel disease patients: diagnosis and assessment. Aging Dis.
+(2019) 10:834–46. doi: 10.14336/AD.2019.0304
+
+14. Li S, Li G, Luo X, Huang Y, Wen L, Li J. Endothelial dysfunction and hyperhomocysteinemia-linked cerebral small vessel disease: underlying mechanisms and treatment
+timing. Front Neurol. (2021) 12:736309. doi: 10.3389/fneur.2021.736309
+
+29. Doody RS, Demirovic J, Ballantyne CM, Chan W, Barber R, Powell S, et al.
+Lipoprotein-associated phospholipase A2, homocysteine, and Alzheimer's disease.
+Alzheimers Dement (Amst). (2015) 1:464–71. doi: 10.1016/j.dadm.2015.08.001
+
+15. Refsum H, Nurk E, Smith AD, Ueland PM, Gjesdal CG, Bjelland I, et al. The
+Hordaland homocysteine study: a community-based study of homocysteine, its
+determinants, and associations with disease. J Nutr. (2006) 136:1731S–40S. doi:
+10.1093/jn/136.6.1731S
+
+30. Levine DA, Galecki AT, Langa KM, Unverzagt FW, Kabeto MU, Giordani B, et al.
+Trajectory of cognitive decline after incident stroke. JAMA. (2015) 314:41–51. doi:
+10.1001/jama.2015.6968
+31. Béjot Y, Duloquin G, Crespy V, Durier J, Garnier L, Graber M, et al. Influence of
+preexisting cognitive impairment on clinical severity of ischemic stroke: the Dijon stroke
+registry. Stroke. (2020) 51:1667–73. doi: 10.1161/STROKEAHA.119.028845
+
+16. Smith AD, Refsum H. Homocysteine, B vitamins, and cognitive impairment. Annu
+Rev Nutr. (2016) 36:211–39. doi: 10.1146/annurev-nutr-071715-050947
+
+Frontiers in Nutrition
+
+15
+
+frontiersin.org
+
+

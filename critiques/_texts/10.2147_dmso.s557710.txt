@@ -1,0 +1,1536 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42861298），MEDLINE 只收录期刊论文
+# TITLE: Diagnostic Performance of Six Insulin Resistance Indices for MAFLD Across BMI Categories in Type 2 Diabetes.
+# JOURNAL: Diabetes, metabolic syndrome and obesity : targets and therapy (2026)
+# DOI: 10.2147/dmso.s557710
+# AFFILIATIONS: Department of Geriatrics, The Affiliated Huaian No. 1 People's Hospital of Nanjing Medical University, Huai'an, Jiangsu, People's Republic of China. | Department of General Practice, The Affiliated Huaian No. 1 People's Hospital of Nanjing Medical University, Huai'an, Jiangsu, People's Republic of China. | Department of Health Management Center, The Affiliated Huaian No. 1 People's Hospital of Nanjing Medical University, Huai'an, Jiangsu, People's Republic of China.
+# MATCHED: 仲韵(南京医科大学附属淮安第一医院（淮安市第一人民医院）/老年医学科,medium); 谭娟(南京医科大学附属淮安第一医院（淮安市第一人民医院）/全科医学科,high)
+
+Diabetes, Metabolic Syndrome and Obesity
+Open Access Full Text Article
+
+ORIGINAL RESEARCH
+
+Diabetes, Metabolic Syndrome and Obesity downloaded from https://www.dovepress.com/
+For personal use only.
+
+Diagnostic Performance of Six Insulin Resistance
+Indices for MAFLD Across BMI Categories in Type 2
+Diabetes
+Jie Tao 1, *, Yun Zhong 2, *, Hong Li 3 , Weimin Wang 2 , Juan Tan 1,3
+1
+Department of General Practice, The Affiliated Huaian No. 1 People’s Hospital of Nanjing Medical University, Huai’an, Jiangsu, People’s Republic of
+China; 2Department of Geriatrics, The Affiliated Huaian No. 1 People’s Hospital of Nanjing Medical University, Huai’an, Jiangsu, People’s Republic of
+China; 3Department of Health Management Center, The Affiliated Huaian No. 1 People’s Hospital of Nanjing Medical University, Huai’an, Jiangsu,
+People’s Republic of China
+
+*These authors contributed equally to this work
+Correspondence: Juan Tan, Email [email-redacted]
+
+Objective: To evaluate the diagnostic utility of six insulin resistance surrogate indices for metabolic dysfunction-associated fatty liver
+disease (MAFLD) across different body mass index (BMI) categories in patients with type 2 diabetes (T2DM).
+Methods: This single-center, cross-sectional study utilized a consecutive sampling method and was conducted at the Department of
+Endocrinology and Geriatrics, Huaian First People’s Hospital (January 2018 to December 2022). Inclusion criteria were age ≥18 years
+and confirmed T2DM. A total of 2079 hospitalized adult patients meeting these criteria were initially screened. After applying
+exclusion criteria (including other diabetes types, secondary liver diseases, excessive alcohol consumption, low BMI, and incomplete
+data), 1205 patients with T2DM were enrolled and stratified by body mass index (BMI) into normal weight (n=429) and overweight/
+obese groups (n=776). MAFLD was diagnosed based on abdominal ultrasound, yielding 636 cases of MAFLD and 569 non-MAFLD
+controls. Six insulin resistance surrogate indices—homeostasis model assessment of insulin resistance (HOMA-IR), triglycerideglucose index (TyG), triglyceride-glucose-body mass index (TyG-BMI), metabolic score for insulin resistance (METS-IR), triglyceride
+to high density lipoprotein cholesterol ratio (TG/HDL-C), and Chinese visceral adiposity index (CVAI)—were assessed for their
+diagnostic performance using receiver operating characteristic (ROC) analysis, DeLong’s test, and decision curve analysis (DCA).
+Results: The overall prevalence of MAFLD was 52.78%, with rates of 34.03% in the normal weight group and 63.14% in the overweight/
+obese group. In the overweight/obese cohort, TyG-BMI demonstrated superior diagnostic accuracy (AUROC 0.769; optimal cut-off
+240.503; sensitivity 76.37%, specificity 66.91%), significantly outperforming all other indices except for METS-IR, which showed
+comparable efficacy and could serve as an alternative. Among normal-weight individuals, TG/HDL-C exhibited the highest diagnostic
+performance (AUROC 0.763; optimal cut-off 2.908; sensitivity 70.00%, specificity 73.58%), which was significantly better than HOMA-IR
+and CVAI, but showed no significant difference compared with TyG, TyG-BMI, or METS-IR. DCA indicated that TyG-BMI consistently
+provided the greatest net clinical benefit, particularly within the high-risk threshold range (0.4–0.6), regardless of BMI category.
+Conclusion: TyG-BMI should be prioritized as the primary screening indicator for MAFLD in overweight and obese T2DM patients,
+with METS-IR as a valid alternative. In normal weight patients, TG/HDL-C demonstrates excellent clinical utility, with TyG-BMI
+serving as effective alternatives.
+Keywords: insulin resistance surrogates, metabolic dysfunction-associated fatty liver disease, type 2 diabetes, triglyceride glucosebody mass index
+
+Introduction
+Metabolic dysfunction-associated fatty liver disease (MAFLD), previously termed non-alcoholic fatty liver disease
+(NAFLD), represents the most prevalent chronic liver condition globally, affecting approximately one-third of the global
+population.1 Central to the diagnosis of MAFLD is the presence of hepatic steatosis in combination with specific
+
+https://doi.org/10.2147/DMSO.S557710
+Received: 7 August 2025
+Accepted: 21 August 2026
+Published: 7 October 2026
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19 557710
+
+1
+
+© 2026 Tao et al. This work is published and licensed by Dove Medical Press Limited. The full terms of this license are available at https://www.dovepress.com/terms.php
+and incorporate the Creative Commons Attribution – Non Commercial (unported, v4.0) License (http://creativecommons.org/licenses/by-nc/4.0/). By accessing the work
+you hereby accept the Terms. Non-commercial uses of the work are permitted without any further permission from Dove Medical Press Limited, provided the work is properly attributed. For
+permission for commercial use of this work, please see paragraphs 4.2 and 5 of our Terms (https://www.dovepress.com/terms.php).
+
+Tao et al
+
+metabolic dysfunctions. As per international consensus, a definitive diagnosis requires the co-existence of fatty liver and
+at least one of the following criteria: overweight/obesity, type 2 diabetes mellitus (T2DM), or evidence of at least two
+metabolic risk abnormalities in lean individuals.2 Its pathological spectrum encompasses non-alcoholic fatty liver
+(NAFL), non-alcoholic steatohepatitis (NASH), cirrhosis, and hepatocellular carcinoma,3 with lipid metabolism dysre­
+gulation and insulin resistance (IR) constituting core pathogenic mechanisms.3,4 The 2020 international consensus
+renamed this entity to MAFLD to reflect the centrality of metabolic dysfunction in its etiology, establishing new
+diagnostic criteria.5 MAFLD manifests as a multisystem disorder, demonstrating strong associations with malignancies,
+cardiovascular disease, and chronic kidney disease.6,7 Escalating global rates of obesity and T2DM have proportionally
+increased MAFLD prevalence, rendering it a critical public health challenge.8 Consequently, early identification of
+MAFLD holds significant clinical value.
+Although liver biopsy remains the diagnostic reference standard,9 its invasiveness, cost, and limited acceptability
+restrict utility in population screening. Ultrasound—the most widely employed imaging modality—suffers from operatordependency and reduced sensitivity in obesity or low-grade steatosis (<20%).9 Magnetic resonance imaging-derived
+proton density fat fraction (MRI-PDFF) offers quantitative fat assessment in trials but faces barriers due to cost and
+accessibility.10,11 Transient elastography-based controlled attenuation parameter (CAP) exhibits high sensitivity but lacks
+standardized diagnostic thresholds.12,13 These limitations underscore the need for noninvasive serum biomarkers. These
+limitations underscore the need for noninvasive serum biomarkers. Several non-invasive scores, such as the Fatty Liver
+Index (FLI) and Hepatic Steatosis Index (HSI), have been developed for steatosis detection. However, our study
+specifically focused on six IR surrogates—homeostasis model assessment of insulin resistance (HOMA-IR), triglycerideglucose index (TyG), triglyceride-glucose-body mass index (TyG-BMI), metabolic score for insulin resistance (METSIR), triglyceride to high-density lipoprotein cholesterol ratio (TG/HDL-C), and Chinese visceral adiposity index (CVAI)
+—because they are all derived directly from core components of IR pathophysiology (glycemia, lipids, and adiposity),
+allowing a direct comparison of their distinct approaches to quantifying IR for early MAFLD.
+The liver is pivotal in orchestrating glucose and lipid metabolism, with intrahepatic triglyceride accumulation serving
+as a defining feature of NAFLD. IR plays a critical pathogenic role in NAFLD, primarily by enhancing hepatic de novo
+lipogenesis and gluconeogenesis, which promote excessive triglyceride deposition in hepatocytes. In addition, the
+steatotic liver releases abnormal hepatokines, which can intensify inflammation and metabolic disturbances in peripheral
+tissues, further diminishing systemic insulin sensitivity.4,14,15 IR forms not only the physiological cornerstone of NAFLD
+but also acts as a central mediator linking various components of metabolic syndrome.16 Early detection of IR is
+therefore essential for effective risk stratification and prevention of MAFLD.
+HOMA-IR, a widely adopted IR metric, has demonstrated constraints in insulin-treated and β-cell-deficient
+populations.17 Evidence supports TyG index, METS-IR, TyG-BMI, and TG/HDL-C ratio as simpler, reliable
+alternatives.18 The TyG index, calculated from fasting glucose and triglyceride levels, serves as a reliable surrogate
+for IR and has demonstrated superior performance to HOMA-IR in both diabetic and non-diabetic populations.19
+Building upon this, the TyG-BMI index was developed by integrating the TyG index with body mass index (BMI),
+thereby enhancing its predictive capability for MAFLD by accounting for adiposity.20 METS-IR further combines HDLC and BMI for robust prediction of cardiometabolic outcomes.21,22 In Chinese populations, CVAI—which incorporates
+age, BMI, waist circumference, and triglyceride levels, has been developed to predict dysglycemia.23 Although such
+indices show promise, their diagnostic accuracy specifically for MAFLD remains to be fully elucidated, highlighting
+a critical knowledge gap.
+Notably, MAFLD is not exclusive to obesity; a recent systematic review and meta-analysis revealed that non-obese
+individuals comprise approximately 40% of the global fatty liver population, with lean fatty liver accounting for nearly
+one-fifth of these cases.24 Despite normal BMI, “lean MAFLD” associates with central obesity,25 visceral fat-driven
+inflammation (via TNF-α/IL-6),26 atherogenic dyslipidemia, hypertension, and severe insulin resistance—all correlating
+with advanced liver disease.25,27,28 Studies have demonstrated that subjects with lean subjects with fatty liver exhibit
+significantly higher HOMA-IR values compared to their overweight counterparts without NAFLD.29 Lean MAFLD
+exhibits significant clinical impact and marked insulin resistance, yet it has received insufficient research attention,
+
+2
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/DMSO.S557710
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19
+
+Tao et al
+
+creating a critical gap in validated screening methods. Therefore, there is an urgent need for simple, reliable diagnostic
+tools that can accurately identify MAFLD across all BMI categories to recognize this metabolically high-risk subgroup.
+To address this gap, our study performs a head-to-head comparison of six promising IR surrogates—HOMA-IR, TyG,
+TyG-BMI, METS-IR, TG/HDL-C, and CAVI—to determine their comparative diagnostic efficacy in BMI-stratified
+MAFLD cohorts, with the ultimate aim of facilitating early risk stratification and intervention.
+
+Methods
+Study Population and Methodology
+Study Cohort
+We conducted a retrospective, cross-sectional study utilizing a consecutive sampling method. The initial cohort
+comprised 2079 hospitalized T2DM patients recruited from the Department of Endocrinology and Geriatrics at Huaian
+First People’s Hospital, Nanjing Medical University, between January 2018 and December 2022. Inclusion criteria
+required: (1) WHO 1999 diagnostic criteria for diabetes,30 (2) liver ultrasound examination, and (3) age ≥18 years. This
+study specifically focused on patients with confirmed T2DM; therefore, individuals with prediabetes were excluded.
+Exclusion criteria encompassed: (1) Type 1, gestational, or other specific diabetes types (n=106), (2) Secondary liver
+disease (autoimmune/viral hepatitis, drug-induced injury, malignancy; n=181), as ascertained through clinical records, (3)
+Excessive alcohol consumption (>210g/week men, >140g/week women; n=287), which was verified via electronic
+medical records, (4) BMI <18.5 kg/m2 (n=199), and (5) Incomplete clinical data (n=101) (Figure 1). After applying
+exclusion criteria, 1205 participants were included.
+
+Validation Cohort
+To assess the temporal stability and robustness of our findings, we established an independent external validation cohort.
+This cohort was drawn from individuals who underwent health examinations at our institution’s Health Management
+Center between January 2021 and December 2024. An initial pool of 5902 patients with a diagnosis of type 2 diabetes
+was identified. After applying the same inclusion and exclusion criteria used in our primary analysis, a final cohort of
+3782 subjects was included for the validation study.
+The study received institutional ethics approval (No. KY-2024-186-01).
+
+Figure 1 Flow-chart of the selection of study participants.
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/DMSO.S557710
+
+3
+
+Tao et al
+
+Clinical Data Collection
+Standardized electronic medical records provided: (1) Demographics: Age, sex, diabetes duration; (2) Anthropometrics:
+Height, weight, waist circumference (WC); BMI calculated as weight (kg)/height2 (m); (3) Laboratory parameters:
+Glycosylated hemoglobin (HbA1c), lipid profile: Total cholesterol (TC), triglyceride (TG), low-density lipoprotein
+cholesterol (LDL-C), high-density lipoprotein cholesterol (HDL-C), hepatic enzymes: Alanine aminotransferase (ALT),
+aspartate transaminase (AST), gamma-glutamyl transferase (GGT), serum uric acid, fasting blood glucose (FBG), fasting
+insulin (FINS); (4) Liver ultrasound findings, which were assessed by experienced sonographers blinded to the clinical
+and laboratory data of the patients. Calculated metrics included HOMA-IR = [FBG (mmol/L) × FINS (μU/mL)]/22.5 and
+estimated glomerular filtration rate (eGFR) via CKD-EPI equation.
+
+Insulin Resistance Indices
+Six surrogate indices were computed using standardized formulae: TyG = Ln [TG (mg/dL) × FBG (mg/dL)/2]; TyG-BMI
+= TyG × BMI (kg/m2); METS-IR = Ln [2 × FBG (mg/dL) + TG (mg/dL)] × BMI / Ln [HDL-C (mg/dL)]; TG/HDL-C =
+TG (mg/dL) / HDL-C (mg/dL); CVAI: Men: −267.93 + 0.68×Age(y) + 0.03 × BMI (kg/m2) + 4.00 × WC (cm) + 22.00 ×
+log10 TG (mmol/L) − 16.32 × HDL-C (mmol/L); Women: −187.32 + 1.71 × Age(y) + 4.23 × BMI (kg/m2) + 1.12 × WC
+(cm) + 39.76 × log10 TG (mmol/L) − 11.66 × HDL-C (mmol/L).
+
+Statistical Analyses
+Patients were stratified by BMI: normal weight (18.5–23.9 kg/m2) vs overweight/obese (≥24 kg/m2). Analyses in R 4.2.2
+included: continuous variables reported as mean±SD (parametric Student’s t-tests) or median[IQR] (non-parametric
+Mann–Whitney U-tests); categorical variables analyzed with Chi-square tests (counts/percentages); ROC curve analysis
+with AUC comparisons between indices via DeLong’s test; optimal thresholds determined by Youden-index maximiza­
+tion; diagnostic performance evaluated through sensitivity, specificity, likelihood ratios, and predictive values; clinical
+utility assessed via decision curve analysis; statistical significance defined at P=0.05 (two-tailed).
+The diagnostic performance of the six surrogate insulin resistance indices was evaluated in the validation cohort using
+a two-step approach. First, to assess overall discriminative ability, we calculated the Area Under the Receiver Operating
+Characteristic Curve (AUROC) and its 95% confidence interval (CI) for each index. This was performed separately for
+the overweight/obese and normal-weight subgroups within the validation cohort. Second, to test the clinical applicability
+of our primary findings, we applied the optimal cutoff values established in the training cohort directly to the validation
+cohort. Using these predefined thresholds, we then calculated the sensitivity, specificity, positive predictive value (PPV),
+and negative predictive value (NPV) to evaluate their diagnostic performance in this independent population.
+
+Results
+Clinical Characteristics of MAFLD Subgroups
+The study enrolled 1205 T2DM patients (MAFLD prevalence: 52.78%, n=636), comprising 659 males (54.69%) with
+mean age 59.74±11.23 years and mean BMI 25.50±3.37 kg/m2. MAFLD patients were younger with shorter diabetes
+duration compared to non-MAFLD counterparts (P<0.05), though sex distribution was comparable. Metabolic profiles
+revealed significant dysregulation in MAFLD: higher BMI, waist circumference, HbA1c, ALT, AST, GGT, total
+cholesterol, triglycerides, uric acid, and hypertension prevalence, alongside lower HDL-C (all P<0.05). All insulin
+resistance surrogates (HOMA-IR, TyG, TyG-BMI, METS-IR, TG/HDL-C, CVAI) were elevated in MAFLD patients (all
+P<0.05; Table 1).
+Stratification by BMI showed MAFLD prevalence of 34.03% in normal-weight (n=429) and 63.14% in overweight/
+obese subgroups (n=776). Within normal-weight patients, MAFLD subjects exhibited similar metabolic derangements as
+the overall cohort, with significantly higher insulin resistance indices (P<0.05). However, TC and AST did not differ
+statistically between MAFLD and non-MAFLD in normal-weight individuals (P>0.05; Table 2), highlighting the
+consistent diagnostic relevance of insulin resistance surrogates regardless of BMI status.
+
+4
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/DMSO.S557710
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19
+
+Tao et al
+
+Table 1 Baseline Characteristics of the Total Study Population Stratified by MAFLD Status
+Non-MAFLD
+569
+
+N
+
+MAFLD
+636
+
+P-value
+
+Age (years)
+
+61.234±10.928
+
+58.404±11.342
+
+<0.001
+
+Male (%)
+
+312 (54.833%)
+
+347 (54.560%)
+
+0.924
+
+BMI (kg/m2)
+WC (cm)
+
+24.131±2.772
+84.751±8.879
+
+26.716±3.394
+88.770±9.735
+
+<0.001
+<0.001
+
+HbA1c (%)
+
+8.679±2.217
+
+9.039±2.018
+
+0.004
+
+Duration of diabetes (years)
+ALT (U/L)
+
+10.000 (3.000–15.000)
+15.100 (11.075–21.125)
+
+6.000 (2.000–10.000)
+18.650 (14.300–28.000)
+
+<0.001
+<0.001
+
+AST (U/L)
+
+17.100 (14.200–20.650)
+
+18.500 (15.100–23.600)
+
+<0.001
+
+GGT (U/L)
+TC (mmol/L)
+
+18.000 (13.000–26.000)
+4.098±1.101
+
+26.000 (19.000–41.000)
+4.336±1.135
+
+<0.001
+<0.001
+
+HDL-C (mmol/L)
+
+1.209±0.341
+
+1.059±0.270
+
+<0.001
+
+LDL-C (mmol/L)
+TG (mmol/L)
+
+2.520±0.982
+1.150 (0.820–1.580)
+
+2.611±0.939
+1.800 (1.310–2.670)
+
+0.115
+<0.001
+
+UA (umol/L)
+
+274.270±82.434
+
+303.502±87.404
+
+<0.001
+
+HOMA-IR
+CVAI
+
+2.047 (1.034–3.687)
+104.176±32.772
+
+3.703 (2.301–6.214)
+122.882±36.877
+
+<0.001
+<0.001
+
+TG/HDL-C
+
+2.252 (1.443–3.446)
+
+4.049 (2.657–6.619)
+
+<0.001
+
+TyG
+TyG-BMI
+
+8.827±0.697
+213.354±31.945
+
+9.464±0.744
+253.049±39.342
+
+<0.001
+<0.001
+
+METS-IR
+
+37.881±6.382
+
+45.427±7.720
+
+<0.001
+
+eGFR (ml/min/1.73m2)
+
+92.816±21.176
+287 (50.528%)
+
+96.561±23.960
+385 (60.535%)
+
+0.005
+<0.001
+
+Hypertension
+
+Notes: Data are presented as means ± standard deviation, medians (interquartile range), or n (%) as appro­
+priate. P < 0.05 was considered statistically significant.
+Abbreviations: BMI, Body mass index; WC, Waist circumference; HbA1c, Glycosylated hemoglobin; ALT,
+Alanine aminotransferase; AST, Aspartate transaminase; GGT, gamma-glutamyl transferase; TC, Total choles­
+terol; HDL-C, High-density lipoprotein Cholesterol; LDL-C, Low-density lipoprotein Cholesterol; TG,
+Triglyceride; UA, Uric acid; HOMA-IR, Homeostasis model assessment of insulin resistance; CVAI, Chinese
+visceral adiposity index; TG/HDL-C, Triglyceride to high density lipoprotein cholesterol ratio; TyG, Triglycerideglucose index; TyG-BMI, Triglyceride-glucose-body mass index; METS-IR, Metabolic score for insulin resistance;
+eGFR, estimated glomerular filtration rate.
+
+Table 2 Baseline Characteristics and Comparative Analysis According to MAFLD Status in BMI Stratified Subgroups
+Overweight/Obesity (n=776)
+
+N
+
+Non-MAFLD
+
+MAFLD
+
+286
+
+490
+
+Normal Weight (n=429)
+P-value
+
+Non-MAFLD
+
+MAFLD
+
+283
+
+146
+
+P-value
+
+Age (years)
+
+62.269±11.216
+
+58.498±11.476
+
+<0.001
+
+60.187±10.546
+
+58.089±10.914
+
+0.054
+
+Male (%)
+
+168 (58.741%)
+
+285 (58.163%)
+
+0.875
+
+144 (50.883%)
+
+62 (42.466%)
+
+0.098
+
+BMI (kg/m2)
+
+26.301±1.964
+
+27.965±2.784
+
+<0.001
+
+21.939±1.410
+
+22.526±1.163
+
+<0.001
+
+WC (cm)
+
+88.731±8.188
+
+90.698±9.342
+
+0.004
+
+80.726±7.663
+
+82.175±8.038
+
+0.078
+
+HbA1c (%)
+
+8.525±1.989
+
+8.980±2.014
+
+0.003
+
+8.832±2.416
+
+9.236±2.028
+
+0.09
+
+Duration of diabetes (years)
+
+10.000 (4.000–15.000)
+
+6.000 (2.000–10.000)
+
+<0.001
+
+10.000 (3.000–14.000)
+
+6.000 (2.000–10.000)
+
+0.002
+
+ALT (U/L)
+
+16.100 (11.900–22.600)
+
+19.400 (14.600–29.500)
+
+<0.001
+
+14.300 (10.850–19.250)
+
+16.900 (12.200–23.150)
+
+0.002
+
+AST (U/L)
+
+17.350 (14.425–22.000)
+
+18.900 (15.300–24.000)
+
+<0.001
+
+17.000 (14.000–20.000)
+
+17.000 (14.000–21.600)
+
+0.234
+
+GGT (U/L)
+
+19.000 (14.000–30.000)
+
+27.500 (19.250–42.000)
+
+<0.001
+
+16.000 (12.000–22.000)
+
+22.000 (17.000–36.000)
+
+<0.001
+
+TC (mmol/L)
+
+3.962±1.086
+
+4.302±1.123
+
+<0.001
+
+4.235±1.101
+
+4.450±1.173
+
+0.064
+
+HDL-C (mmol/L)
+
+1.133±0.298
+
+1.049±0.263
+
+<0.001
+
+1.284±0.364
+
+1.093±0.290
+
+<0.001
+
+LDL-C (mmol/L)
+
+2.417±0.938
+
+2.564±0.907
+
+0.038
+
+2.624±1.015
+
+2.775±1.028
+
+0.167
+
+TG (mmol/L)
+
+1.230 (0.910–1.750)
+
+1.820 (1.310–2.755)
+
+<0.001
+
+1.060 (0.790–1.422)
+
+1.750 (1.265–2.290)
+
+<0.001
+
+UA (umol/L)
+
+279.370±81.039
+
+311.777±85.793
+
+<0.001
+
+269.077±83.656
+
+275.295±87.253
+
+0.478
+
+HOMA-IR
+
+2.432 (1.388–4.600)
+
+4.060 (2.429–6.725)
+
+<0.001
+
+1.616 (0.837–2.909)
+
+2.822 (1.611–4.197)
+
+<0.001
+
+(Continued)
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/DMSO.S557710
+
+5
+
+Tao et al
+
+Table 2 (Continued).
+Overweight/Obesity (n=776)
+
+N
+
+Non-MAFLD
+
+MAFLD
+
+286
+
+490
+
+Normal Weight (n=429)
+P-value
+
+Non-MAFLD
+
+MAFLD
+
+283
+
+146
+
+P-value
+
+CVAI
+
+121.293±29.953
+
+130.875±34.939
+
+<0.001
+
+87.059±25.823
+
+94.521±28.780
+
+0.011
+
+TG/HDL-C
+
+2.445 (1.722–3.887)
+
+4.142 (2.691–6.969)
+
+<0.001
+
+2.021 (1.274–3.054)
+
+3.839 (2.486–5.612)
+
+<0.001
+
+TyG
+
+8.904±0.687
+
+9.488±0.759
+
+<0.001
+
+8.749±0.700
+
+9.380±0.687
+
+<0.001
+
+TyG-BMI
+
+234.340±26.889
+
+265.134±35.117
+
+<0.001
+
+192.213±20.737
+
+211.538±20.101
+
+<0.001
+<0.001
+
+METS-IR
+
+41.907±5.381
+
+47.593±7.022
+
+<0.001
+
+33.854±4.485
+
+37.679±4.434
+
+eGFR (ml/min/1.73m2)
+
+90.677±20.912
+
+95.305±21.854
+
+0.004
+
+94.993±21.259
+
+100.841±29.747
+
+0.021
+
+Hypertension
+
+174 (61.053%)
+
+312 (63.673%)
+
+0.467
+
+113 (39.929%)
+
+73 (50.000%)
+
+0.046
+
+Notes: Data are presented as means ± standard deviation, medians (interquartile range), or n (%) as appropriate. P < 0.05 was considered statistically significant.
+Abbreviations: BMI, Body mass index; WC, Waist circumference; HbA1c, Glycosylated hemoglobin; ALT, Alanine aminotransferase; AST, Aspartate transaminase; GGT,
+gamma-glutamyl transferase; TC, Total cholesterol; HDL-C, High-density lipoprotein Cholesterol; LDL-C, Low-density lipoprotein Cholesterol; TG, Triglyceride; UA, Uric acid;
+HOMA-IR, Homeostasis model assessment of insulin resistance; CVAI, Chinese visceral adiposity index; TG/HDL-C, Triglyceride to high density lipoprotein cholesterol ratio;
+TyG, Triglyceride-glucose index; TyG-BMI, Triglyceride-glucose-body mass index; METS-IR, Metabolic score for insulin resistance; eGFR, estimated glomerular filtration rate.
+
+Diagnostic Performance of Insulin Resistance Surrogates
+In the overweight/obese cohort (Table 3 and Figure 2), TyG-BMI demonstrated superior diagnostic performance with the
+highest AUROC of 0.769 (95% CI: 0.734–0.804) at an optimal cut-off value of 240.5033. This index exhibited favorable
+sensitivity (76.37%) and specificity (66.91%), with positive and negative predictive values of 79.91% and 62.16%,
+respectively. METS-IR ranked second (AUROC=0.748; 95% CI:0.711–0.785), while TyG (AUROC=0.715) and TG/
+HDL-C (AUROC=0.706) showed moderate performance. HOMA-IR (AUROC=0.651) and CVAI (AUROC=0.587)
+exhibited limited utility.
+In normal-weight individuals, TG/HDL-C showed the highest diagnostic accuracy with an AUROC of 0.763 (95%
+CI: 0.715–0.811) at a cut-off value of 2.9079, demonstrating substantial specificity (73.58%) and sensitivity (70.00%),
+with corresponding positive and negative predictive values of 56.52% and 83.33%, respectively. TyG-BMI followed
+closely (AUROC=0.749; 95% CI:0.701–0.798; sensitivity 74.64% and specificity 65.20%). TyG (AUROC=0.740) and
+METS-IR (AUROC=0.734) displayed moderate specificity, whereas HOMA-IR (AUROC=0.665) and CVAI
+(AUROC=0.581) demonstrated minimal diagnostic value.
+Table 3 Diagnostic Performance of Surrogate Insulin Resistance Indices for MAFLD
+AUROC (95% CI)
+
+Cut-off
+
+SP
+
+SE
+
+PLR
+
+NLR
+
+PPV
+
+NPV
+
+0.6512 (0.6023, 0.7001)
+0.5866 (0.5428, 0.6303)
+
+2.6193
+115.7813
+
+0.5400
+0.4718
+
+0.7312
+0.6818
+
+1.5895
+1.2908
+
+0.4978
+0.6744
+
+0.7473
+0.6961
+
+0.5192
+0.4553
+
+Overweight/Obesity
+HOMA-IR
+CVAI
+TG/HDL-C
+
+0.7062 (0.6679, 0.7446)
+
+3.568
+
+0.7159
+
+0.6031
+
+2.1228
+
+0.5544
+
+0.7857
+
+0.5108
+
+TyG
+TyG-BMI
+
+0.7154 (0.6780, 0.7527)
+0.7685 (0.7336, 0.8035)
+
+9.2796
+240.5033
+
+0.7345
+0.6691
+
+0.597
+0.7637
+
+2.2491
+2.3079
+
+0.5486
+0.3531
+
+0.7949
+0.7991
+
+0.514
+0.6216
+
+METS-IR
+
+0.7482 (0.7110, 0.7853)
+
+42.5652
+
+0.624
+
+0.7629
+
+2.0291
+
+0.3800
+
+0.7785
+
+0.6030
+
+Normal Weight
+HOMA-IR
+
+0.6646 (0.6037, 0.7255)
+
+1.8579
+
+0.5616
+
+0.7281
+
+1.6607
+
+0.4842
+
+0.4826
+
+0.7862
+
+CVAI
+
+0.5811 (0.5198, 0.6425)
+
+72.9805
+
+0.3548
+
+0.7984
+
+1.2375
+
+0.5682
+
+0.3822
+
+0.7788
+
+TG/HDL-C
+TyG
+
+0.7627 (0.7146, 0.8109)
+0.7397 (0.6909, 0.7884)
+
+2.9079
+8.9149
+
+0.7358
+0.6044
+
+0.7000
+0.7754
+
+2.6500
+1.9599
+
+0.4077
+0.3717
+
+0.5652
+0.4977
+
+0.8333
+0.8418
+
+TyG-BMI
+
+0.7494 (0.7007, 0.7981)
+
+201.5227
+
+0.652
+
+0.7464
+
+2.1449
+
+0.389
+
+0.5202
+
+0.8357
+
+METS-IR
+
+0.7340 (0.6826, 0.7853)
+
+35.4433
+
+0.6512
+
+0.728
+
+2.0869
+
+0.4177
+
+0.5028
+
+0.8317
+
+Abbreviations: AUROC, Area under the receiver operating characteristic curve; CI, Confidence interval; SP, Specificity; SE, Sensitivity; PLR,
+Positive likelihood ratio; NLR, Negative likelihood ratio; PPV, Positive predictive value; NPV, Negative predictive value; HOMA-IR, Homeostasis
+model assessment of insulin resistance; TyG, Triglyceride-glucose index; TyG-BMI, Triglyceride-glucose-body mass index; TG/HDL-C, Triglyceride
+to high density lipoprotein cholesterol ratio; METS-IR, Metabolic score for insulin resistance; CVAI, Chinese visceral adiposity index.
+
+6
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/DMSO.S557710
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19
+
+Tao et al
+
+Figure 2 Receiver operating characteristic curves of six insulin resistance surrogates for predicting MAFLD in normal overweight/obesity vs weight subgroups. (A) Overweight/
+Obesity subgroup; (B) Normal Weight subgroup. The optimal diagnostic threshold for the highest-performing index in each panel is explicitly marked with a solid circle: TyG-BMI ≥
+240.5033 (AUC = 0.7685, Sensitivity = 76.37%, Specificity = 66.91%) in the overweight/obesity subgroup (A), and TG/HDL-C ratio ≥ 2.9079 (AUC = 0.7627, Sensitivity = 70.0%,
+Specificity = 73.58%) in the normal-weight subgroup (B). The diagonal black dashed line represents the reference line of no discriminatory ability (AUC = 0.5).
+
+Importantly, all evaluated indices maintained higher negative predictive values in the normal-weight population
+(ranging from 77.88% to 84.18%) compared to the overweight/obese cohort (45.53% to 62.16%) are consistent with the
+lower prevalence of MAFLD in this subgroup (34.03% vs 63.14%, respectively). This epidemiological characteristic
+inherently increases the NPV, enhancing the clinical confidence for ruling out MAFLD in normal-weight individuals
+using these indices.
+To further assess whether the diagnostic performance of these indices was confounded by other clinical variables, we
+performed a multivariate logistic regression analysis with progressive adjustments (Supplementary Table 1). The analysis
+confirmed that in the overweight/obese subgroup, all evaluated indices except HOMA-IR remained independently
+associated with MAFLD (all P < 0.001). Similarly, in the normal-weight subgroup, TyG, METS-IR, TG/HDL-C,
+CVAI, and TyG-BMI were all confirmed as significant independent predictors (all P < 0.001).
+
+Comparative Efficacy of Surrogate Indices
+The pairwise comparison of diagnostic performance between different indices (Table 4) revealed statistically significant
+differences in their discriminative ability.
+Table 4 Comparative Analysis of Diagnostic Performance Among
+Surrogate Insulin Resistance Indices
+Difference in AUROC (95% CI)
+
+P-value†
+
+TyG-BMI vs METS-IR
+
+0.020 (−0.015-0.056)
+
+0.255
+
+TyG-BMI vs TyG
+TyG-BMI vs TG/HDL-C
+
+0.053 (0.016–0.090)
+0.062 (0.024–0.101)
+
+0.005
+0.002
+
+TyG-BMI vs HOMA-IR
+
+0.117 (0.068–0.166)
+
+<0.001
+
+TyG-BMI vs CVAI
+
+0.182 (0.138–0.226)
+
+<0.001
+
+Overweight/Obesity
+
+(Continued)
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/DMSO.S557710
+
+7
+
+Tao et al
+
+Table 4 (Continued).
+Difference in AUROC (95% CI)
+
+P-value†
+
+TG/HDL-C vs TyG
+TG/HDL-C vs METS-IR
+
+0.023 (−0.024-0.070)
+0.029 (−0.019-0.076)
+
+0.334
+0.235
+
+TG/HDL-C vs TyG-BMI
+
+0.013 (−0.033-0.059)
+
+0.571
+
+TG/HDL-C vs HOMA-IR
+TG/HDL-C vs CVAI
+
+0.098 (0.039–0.157)
+0.182 (0.122–0.241)
+
+0.001
+<0.001
+
+Normal Weight
+
+Note: †Differential AUROC between TyG-BMI and other indices was assessed using the
+DeLong test.
+Abbreviations: AUROC, Area under the receiver operating characteristic curve; CI,
+Confidence interval; TyG-BMI, Triglyceride-glucose-body mass index; METS-IR, Metabolic
+score for insulin resistance; TyG, Triglyceride-glucose index; TG/HDL-C, Triglyceride to
+high density lipoprotein cholesterol ratio; HOMA-IR, Homeostasis model assessment of
+insulin resistance; CVAI, Chinese visceral adiposity index.
+
+In the overweight/obese group, TyG-BMI demonstrated significantly superior diagnostic performance compared to
+TyG (ΔAUROC: 0.053; 95% CI: 0.016–0.090; P=0.005), TG/HDL-C (ΔAUROC: 0.062; 95% CI: 0.024–0.101;
+P=0.002), HOMA-IR (ΔAUROC: 0.117; 95% CI: 0.068–0.166; P<0.001), and CVAI (ΔAUROC: 0.182; 95% CI:
+0.138–0.226; P<0.001). However, no significant difference was observed between TyG-BMI and METS-IR
+(ΔAUROC: 0.020; 95% CI: −0.015-0.056; P=0.255), indicating comparable diagnostic efficacy. These statistical findings
+are visually confirmed in the combined ROC curve analysis (Figure 2A), where the curve for TyG-BMI is positioned
+furthest towards the top-left corner, indicating superior diagnostic performance.
+In the normal-weight cohort, TG/HDL-C demonstrated the highest AUROC, though its diagnostic performance did
+not significantly differ from TyG (ΔAUROC: 0.023; 95% CI: −0.024-0.070; P=0.334), METS-IR (ΔAUROC: 0.029;
+95% CI: −0.019-0.076; P=0.235), or TyG-BMI (ΔAUROC: 0.013; 95% CI: −0.033-0.059; P=0.571). However, TG/
+HDL-C significantly outperformed both HOMA-IR (ΔAUROC: 0.098; 95% CI: 0.039–0.157; P=0.001) and CVAI
+(ΔAUROC: 0.182; 95% CI: 0.122–0.241; P<0.001)(Table 4). The ROC curves in Figure 2B visually support these
+statistical findings.
+
+Clinical Decision-Making Utility
+Decision curve analysis (DCA) was performed to quantitatively assess the clinical utility of each diagnostic index across
+a range of threshold probabilities (Figure 3). The evaluated threshold range of 0.2–0.6 (corresponding to a 20–60%
+probability of having MAFLD) was selected to reflect a broad spectrum of realistic clinical decision-making scenarios,
+where clinicians or patients would consider further diagnostic confirmation or intervention. In the overweight/obese
+subgroup, TyG-BMI consistently exhibited maximal net benefit throughout the clinically relevant decision threshold
+range (0.2–0.6). METS-IR demonstrated comparable but slightly inferior performance, maintaining substantial clinical
+utility particularly at moderate thresholds. TyG and TG/HDL-C displayed intermediate net benefit profiles with largely
+overlapping curves, while both HOMA-IR and CVAI converged toward the “treat-none” reference line at threshold
+probabilities exceeding 0.35, indicating negligible incremental clinical value in this population.
+In the normal-weight cohort, decision curves showed TG/HDL-C provided optimal net benefit at lower threshold
+probabilities (0.2–0.3), favoring screening applications, while TyG-BMI demonstrated superior performance at higher
+thresholds (0.3–0.6), better suited for confirmatory diagnosis. TyG and METS-IR offered moderate utility with dimin­
+ishing benefits as thresholds increased. HOMA-IR and CVAI showed negligible clinical value beyond the “treat-none”
+strategy at thresholds above 0.3, confirming their limited applicability in this population.
+
+External Validation Results
+The diagnostic performance of the six insulin resistance indices was assessed in an independent, temporal validation
+cohort of 3782 subjects. The baseline characteristics of this cohort are detailed in Supplementary Tables 2 and 3. Overall,
+
+8
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/DMSO.S557710
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19
+
+Tao et al
+
+Figure 3 Decision curve analysis evaluating clinical net benefit of surrogate insulin resistance indices for diagnosing MAFLD. (A) Overweight/Obesity subgroup; (B) Normal
+Weight subgroup. X-axis: High Risk Threshold Y-axis: Standardized Net Benefit. (A) Colored curves: Red (TyG-BMI); Green (METS-IR); Purple (TyG); Blue (TG/HDL-C);
+Pink (HOMA-IR); Yellow (CVAI). (B) Colored curves: Red (TG/HDL-C); Green (TyG-BMI); Purple (TyG); Blue (METS-IR); Pink (HOMA-IR); Yellow (CVAI). Reference
+strategies: The black dashed line represents the“treat-none”strategy (net benefit = 0). The gray dotted line represents the“treat-all”strategy. A superior test is indicated by
+a curve that deviates further from these reference lines across a wider range of high-risk thresholds. In this cohort, the red curve (TyG-BMI) demonstrates the highest net
+benefit across most threshold probabilities in the overweight/obesity subgroup (A), whereas the red curve (TG/HDL-C) is superior in the normal-weight subgroup (B).
+
+the discriminative ability of the indices in the validation cohort demonstrated high consistency with the results from the
+primary training cohort, confirming the stability of our findings. A comprehensive summary of the diagnostic perfor­
+mance for each index, including sensitivity, specificity, and predictive values based on the pre-specified cutoff points, is
+presented in Supplementary Table 4. It is important to note that as the validation cohort was sourced from a general
+health check-up population where insulin is not a routine measurement, HOMA-IR could not be calculated. However, the
+remaining five indices were fully evaluated, providing a robust external validation of the study’s primary conclusions.
+In the overweight/obese subgroup (n=2967), TyG-BMI once again emerged as the most effective diagnostic marker,
+with an AUROC of 0.771 (95% CI: 0.751–0.792). This result was nearly identical to its performance in the training
+cohort (AUROC = 0.769). Applying the optimal cutoff value of 240.50 (derived from the training set), the index
+achieved a high sensitivity of 80.22% and a specificity of 55.56%, reinforcing its potential as a primary screening tool for
+MAFLD in this population. METS-IR also demonstrated strong and stable diagnostic performance (AUROC = 0.759;
+95% CI: 0.738–0.780), consistent with its results in the training set (AUROC = 0.748).
+In the normal-weight subgroup (n=815), TyG-BMI achieved the numerically highest AUROC of 0.750 (95% CI:
+0.716–0.783). At its pre-specified cutoff of 201.52, it yielded a sensitivity of 78.93% but a lower specificity of 53.77%. In
+contrast, while TG/HDL-c had a slightly lower AUROC of 0.738 (95% CI: 0.708–0.768), it offered a more balanced
+diagnostic profile. Applying its pre-specified cutoff of 2.9079, TG/HDL-c provided a sensitivity of 59.10% and a notably
+higher specificity of 74.58%.
+To validate our findings, we replicated the comparison of diagnostic performance in the separate validation cohort
+using the DeLong test (Supplementary Table 5). In the overweight/obese subgroup, the results were consistent with the
+training set. TyG-BMI again demonstrated significantly higher AUROCs than TyG (ΔAUROC = 0.111, P<0.001), TG/
+HDL-C (ΔAUROC = 0.093, P < 0.001), and CVAI (ΔAUROC = 0.178, P<0.001). Also consistent with the primary
+findings, its performance was not statistically different from METS-IR (AUROC=0.013, P=0.249). In the normal-weight
+subgroup, the findings also confirmed the initial analysis. There were no significant differences in the diagnostic
+performance of TyG-BMI compared to METS-IR, TyG, TG/HDL-C, or CVAI (all P> 0.05). This reinforces that these
+indices have comparable diagnostic utility in a normal-weight population. The corresponding ROC curves for the
+validation cohort are presented in Supplementary Figure 1, visually confirming these replicated findings.
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/DMSO.S557710
+
+9
+
+Tao et al
+
+DCA was performed to evaluate the clinical utility and net benefit of each index in the external validation cohort
+(Supplementary Figure 2). In the overweight/obese subgroup (Supplementary Figure 2A), consistent with the findings in
+the training set, TyG-BMI consistently exhibited the highest net benefit across a broad range of clinically relevant
+threshold probabilities (approximately 0.15 to 0.80). METS-IR also demonstrated substantial net benefit, performing
+comparably at lower thresholds but becoming slightly inferior as the threshold increased. In the normal-weight subgroup
+(Supplementary Figure 2B), the validation data further clarified the nuanced performance of the indices in this cohort. At
+lower threshold probabilities (approximately 0.10 to 0.35), which are critical for screening, METS-IR provided the
+highest net benefit, a finding consistent with the strong performance of indices like TG/HDL-C and METS-IR in the
+training set for this range. At moderate to higher thresholds (above 0.35), TyG-BMI demonstrated a superior net benefit,
+which also aligns with the training set results where TyG-BMI’s utility increased at higher probabilities.
+
+Discussion
+Our study offers a comparative evaluation of six non-invasive indices for identifying MAFLD in hospitalized T2DM
+patients, highlighting the importance of a BMI-stratified diagnostic approach. In the overweight or obese cohort, TyGBMI was identified as the most effective marker, demonstrating superior performance in both statistical accuracy and
+clinical utility as measured by decision curve analysis across all relevant thresholds. The findings in the normal-weight
+cohort were more nuanced. While several indices showed similar overall accuracy, decision curve analysis revealed that
+TG/HDL-C provided the greatest net benefit at lower threshold probabilities, making them highly suitable for screening.
+Conversely, at higher thresholds, TyG-BMI showed superior performance, suggesting its utility for confirmatory
+purposes. These primary, stratified findings were subsequently replicated in a large, independent validation cohort,
+supporting the reliability of our recommendations.
+It is noteworthy that decision curve analysis highlighted nuances in diagnostic utility that were not apparent from
+AUROC alone. In our primary cohort, TG/HDL-C demonstrated clear value as a screening tool for normal-weight
+individuals, providing the greatest net benefit at lower, clinically relevant threshold probabilities. However, this specific
+advantage appeared less pronounced in the validation cohort. In contrast, indices like TyG-BMI and METS-IR, which
+incorporate a broader set of metabolic variables, showed more consistent and robust patterns of net benefit across a wide
+spectrum of decision thresholds in both the primary and validation cohorts. This observation reinforces the strategic value
+of TG/HDL-C for screening initiation in specific populations like our primary cohort, while underscoring the more
+generalizable and stable applicability of TyG-BMI and METS-IR across different diagnostic scenarios and patient groups.
+To translate these findings into actionable clinical practice, we propose a structured implementation framework for
+primary care and diabetes clinics. Based on our ROC-derived cut-offs, we recommend a stratified screening approach: for
+overweight/obese individuals with T2DM, calculating the TyG-BMI during routine annual reviews and using a threshold
+of ≥ 240.5033 to identify those at high risk for MAFLD, who should then be referred for confirmatory testing (eg, liver
+ultrasonography). For their normal-weight counterparts, a TG/HDL-C ratio ≥ 2.9079 should serve as an equivalent
+trigger for further investigation. This algorithm is designed for seamless integration into existing clinical workflows, as it
+utilizes routine laboratory and anthropometric data obtained during standard diabetic care, requiring no additional costs
+or patient visits. We suggest that this screening be performed at the time of diabetes diagnosis and repeated annually,
+aligning with the schedule for other complication screenings. This pragmatic, evidence-based strategy challenges the
+conventional paradigm focused predominantly on obesity and provides a cost-effective tool for the early identification of
+MAFLD across the entire T2DM population.
+The variations in diagnostic performance among the six insulin resistance surrogate indices likely stem from their
+distinct computational approaches. HOMA-IR, primarily based on fasting insulin and glucose levels, may fail to capture
+broader metabolic abnormalities. In contrast, comprehensive indices like TyG-BMI integrate lipid profiles, glycemic
+parameters, and anthropometric measurements, thereby more effectively reflecting the complexity of insulin resistance
+and metabolic dysregulation, resulting in superior accuracy for MAFLD diagnosis. These findings align with recent
+studies,31–33 further validating TyG-BMI’s potential as a robust diagnostic marker for MAFLD. Our results are consistent
+with Sheng et al, who identified TyG-BMI as an optimal predictor for NAFLD through their analysis of the Japanese
+NAGALA cohort.31 However, their study did not perform BMI stratification, a gap our work directly addresses.
+
+10
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/DMSO.S557710
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19
+
+Tao et al
+
+Similarly, Wang et al, in a large cross-sectional analysis also drawing on the Japanese NAGALA cohort (n=14,251), not
+only established a positive nonlinear relationship between TyG-BMI and NAFLD but also demonstrated its superior
+predictive performance compared to other metabolic markers, particularly among young adults and non-obese
+individuals.32 Nevertheless, their study omitted comparison with traditional IR indices such as HOMA-IR and the
+Chinese-specific CVAI. Our analysis confirms that TyG-BMI surpasses these established markers in both diagnostic
+accuracy and clinical utility, thereby reinforcing its advantage in Chinese populations with type 2 diabetes. Furthermore,
+while Khamseh et al reported TyG-BMI’s strong performance in overweight/obese non-diabetic Iranian adults,33 our
+study specifically focuses on a diabetic Chinese cohort, highlighting how diabetes-specific metabolic dysregulation
+influences IR surrogate performance. Our study uniquely contributes to existing literature by conducting an in-depth
+comparison of insulin resistance surrogates across different BMI categories. Traditional HOMA-IR demonstrated
+relatively poor diagnostic performance in both subgroups, whereas TyG-BMI, METS-IR, TyG, and TG/HDL-C exhibited
+superior diagnostic utility. In the overweight/obese cohort, TyG-BMI and METS-IR showed superior predictive capacity,
+while in normal-weight individuals, TG/HDL-C performed comparably to TyG-BMI. Moreover, all evaluated indices
+maintained higher negative predictive values in the normal-weight population compared to the overweight/obese cohort,
+suggesting their particular utility in ruling out MAFLD among normal-weight individuals.
+The pathophysiological characteristics of MAFLD patients demonstrate significant heterogeneity across different
+weight categories. Normal-weight patients predominantly exhibit excessive visceral adiposity and ectopic fat deposition,
+manifesting as the “metabolically obese normal-weight” phenotype. Despite having a BMI within the normal range, these
+patients share pathological features with their obese counterparts, including visceral adipose tissue dysfunction, accu­
+mulation of lipotoxic intermediates, and alterations in the hepatic microenvironment.28,34 In contrast, MAFLD in
+overweight/obese patients is primarily driven by excessive subcutaneous and visceral adipose tissue expansion, chronic
+low-grade inflammation, and impaired insulin signaling pathways.35–37 This pathophysiological heterogeneity under
+weight stratification suggests that a uniform assessment model may inadequately capture disease risk across different
+body habitus phenotypes, necessitating diagnostic strategies optimized for specific weight categories.
+Our findings substantiate this theoretical framework, as evidenced by the superior performance of TG/HDL-C in
+normal-weight individuals and the enhanced diagnostic efficacy of TyG-BMI in the overweight/obese population.
+Current evidence indicates that TG/HDL-C is independently associated with MAFLD risk, demonstrating a positive
+dose-response relationship between elevated TG/HDL-C and MAFLD incidence.38 Furthermore, studies have demon­
+strated that TG/HDL-C serves as a robust predictor of NAFLD in non-obese populations.39 This differential performance
+pattern likely stems from TG/HDL-C’s greater sensitivity in reflecting dyslipidemia. For normal-weight individuals, TG/
+HDL-C’s advantage lies in its precise reflection of insulin resistance-mediated dyslipidemia, particularly increased
+hepatic production of large, triglyceride-laden very low-density lipoprotein (VLDL) particles and decreased HDL-C
+biosynthesis,40,41 while TyG-BMI more comprehensively integrates the dual pathophysiological features of lipid meta­
+bolism dysregulation and weight gain. These results further validate the necessity and scientific rationality of implement­
+ing differentiated assessment strategies for weight-stratified populations, providing a theoretical foundation for
+personalized MAFLD management in the context of precision medicine.
+Current research supports TyG-BMI’s robust predictive capability for MAFLD across weight categories. For instance,
+Chang et al‘s cross-sectional study of 2099 participants from eastern China found that TyG-BMI significantly predicted
+MAFLD in both lean and overweight/obese groups.42 However, their focus on healthy populations differs from our
+diabetes-specific cohort. Given that diabetic metabolic dysregulation uniquely affects insulin resistance, investigating
+insulin resistance indices in diabetic populations is particularly valuable. Our decision curve analysis demonstrated that
+TyG-BMI provided optimal net benefit across all weight categories, further confirming its clinical utility and establishing
+new evidence for personalized assessment approaches.
+Insulin resistance serves as a primary driver of nonalcoholic fatty liver disease (NAFLD), promoting lipolysis in
+adipose tissue and excessive free fatty acid production, thereby leading to ectopic lipid deposition.43 Beyond these
+systemic effects, the superior diagnostic performance of TyG-BMI identified in our study can be understood through
+spatially distinct molecular pathways within the liver. Recent evidence reveals that periportal insulin resistance, mediated
+through the inhibition of the IRS-1/2-PI3K-Akt axis and subsequent derepression of transcription factor FoxO1,
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/DMSO.S557710
+
+11
+
+Tao et al
+
+predominantly enhances gluconeogenesis, which aligns with the fasting glucose component of TyG-BMI. In parallel,
+insulin resistance in both periportal and pericentral hepatocytes suppresses key lipogenic enzymes (eg, FASN, Acaca)
+and promotes fatty acid β-oxidation, processes reflected in the triglyceride metabolism captured by the index.44
+Furthermore, the BMI component of TyG-BMI corresponds to obesity-induced activation of inflammatory pathways
+such as JNK and NF-κB, which further exacerbate systemic and hepatic insulin resistance.45 Importantly, insulin
+resistance plays a significant role even in normal-weight individuals with NAFLD.27,46 Recent clinical evidence has
+identified a distinct subpopulation of NAFLD occurring in individuals with normal body weight, termed lean NAFLD.
+Despite exhibiting fewer metabolic syndrome components than matched controls, these patients nonetheless demonstrate
+significant insulin resistance characteristics.47,48 Most lean NAFLD patients manifest the metabolically obese normalweight phenotype, characterized by significantly elevated hepatic and visceral fat deposition, diminished subcutaneous
+adipose tissue, reduced insulin sensitivity, and compromised insulin secretion capacity compared to metabolically healthy
+normal-weight individuals.23 The presence of insulin resistance across the weight spectrum in MAFLD—from normal
+BMI to obesity—and its complex manifestation through these spatially regulated pathways provides a compelling
+pathophysiological rationale for employing insulin resistance indices as early diagnostic biomarkers across diverse
+weight categories. This approach acknowledges the metabolic heterogeneity of MAFLD while offering a unified
+mechanistic framework for assessment.
+Our analysis reveals weight-specific optimal diagnostic indices for MAFLD in T2DM patients. In overweight/obese
+individuals, TyG-BMI should be prioritized with METS-IR as a viable alternative. For normal-weight patients, TG/HDLC demonstrates superior performance, with TyG-BMI serving as effective secondary options. This finding provides novel
+insights for early MAFLD identification and risk stratification. Notably, all evaluated indices utilize routine clinical
+parameters including fasting glucose and lipid profiles, offering significant advantages in accessibility and costeffectiveness. This pragmatic approach substantially reduces the economic burden associated with large-scale screening
+programs, making implementation particularly feasible in primary care settings. Our findings suggest that integrating
+advanced molecular insights into insulin resistance and lipid metabolism with innovative risk prediction tools, including
+those utilizing continuous glucose monitoring and machine learning,49 could enhance early identification of individuals at
+risk for MAFLD and support strategies aimed at preventing or delaying disease progression.
+Despite its scientific contributions, our study has several limitations. First, as a single-center, cross-sectional
+investigation, our study design precludes the determination of causal relationships between the indices and MAFLD.
+Second, our study population was recruited exclusively from a single region in eastern China and is therefore ethnically
+homogeneous (predominantly Han Chinese). Whether our findings can be generalized to other racial or ethnic groups
+remains unknown. The generalizability of our findings requires validation in broader populations. Third, while we
+comprehensively analyzed diagnostic performance across weight categories, molecular mechanisms underlying MAFLD
+development were not explored. Future prospective cohort studies are needed to establish causality, and should
+incorporate multi-omics approaches—including genomics and proteomics—through multicenter studies to validate
+these indices’ applicability across diverse populations and enhance our understanding of the pathophysiological mechan­
+isms driving MAFLD.
+
+Conclusion
+In summary, this study provides novel insights into early MAFLD diagnosis in T2DM patients, with a particular
+emphasis on the often-overlooked normal-weight (lean) MAFLD population. In overweight/obese individuals, TyGBMI should be prioritized with METS-IR as a viable alternative. For normal-weight patients, TG/HDL-C demonstrates
+superior performance, offering a practical solution to identify lean MAFLD, with TyG-BMI serving as effective
+secondary options. Critically, these indices utilize routine clinical parameters, making their integration into standard
+diabetes care workflows highly feasible for immediate risk stratification. These findings not only enrich the theoretical
+framework for MAFLD diagnosis but also provide clinicians with a more precise risk assessment tool. Most importantly,
+they equip the clinical community with actionable strategies to address the under-diagnosis of MAFLD in normal-weight
+individuals. Further validation studies are warranted to confirm these findings and explore their applicability across
+different populations.
+
+12
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/DMSO.S557710
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19
+
+Tao et al
+
+Data Sharing Statement
+Data are available from the corresponding author upon reasonable request.
+
+Ethics Approval and Informed Consent
+This study was conducted in accordance with the Declaration of Helsinki. This study was approved by the Ethics
+Committee of the Affiliated Huaian No. 1 People’s Hospital of Nanjing Medical University (approval number: KY-2024186-01). Since it was an observational study utilizing retrospectively collected data, the requirement for written informed
+consent was waived by the Ethics Committee.
+
+Acknowledgments
+The authors would like to express sincere gratitude to all colleagues involved in this study. We are particularly indebted
+to the Medical Records Department for their invaluable support in providing electronic health record data, and to the
+Health Management Center staff for their essential assistance in data collection and management.
+
+Author Contributions
+Jie Tao and Yun Zhong: Conceptualization, Investigation, Formal analysis, Writing - original draft. Hong Li: Investigation,
+Data curation, Formal analysis, Writing – review & editing. Weimin Wang and Juan Tan: Conceptualization, Funding
+acquisition, Supervision, Writing – review & editing. All authors read and approved the final version of thearticle. All
+authors gave final approval of the version to be published; have agreed on the journal to which the article has been
+submitted; and agree to be accountable for all aspects of the work.
+
+Funding
+This study was supported by the Jiangsu Province Cadre Health Research Project (Contract No. BJ24045) and the
+Noncommunicable Chronic Diseases-National Science and Technology Major Project (Grant No. 2024ZD0524000).
+
+Disclosure
+The authors report no conflicts of interest in this work.
+
+References
+1. Riazi K, Azhari H, Charette JH, et al. The prevalence and incidence of NAFLD worldwide: a systematic review and meta-analysis. Lancet
+Gastroenterol Hepatol. 2022;7(9):851–861. doi:10.1016/s2468-1253(22)00165-0
+2. Eslam M, Newsome PN, Sarin SK, et al. A new definition for metabolic dysfunction-associated fatty liver disease: an international expert
+consensus statement. J Hepatol. 2020;73(1):202–209. doi:10.1016/j.jhep.2020.03.039
+3. Loomba R, Friedman SL, Shulman GI. Mechanisms and disease consequences of nonalcoholic fatty liver disease. Cell. 2021;184(10):2537–2564.
+doi:10.1016/j.cell.2021.04.015
+4. Smith GI, Shankaran M, Yoshino M, et al. Insulin resistance drives hepatic de novo lipogenesis in nonalcoholic fatty liver disease. J Clin Invest.
+2020;130(3):1453–1460. doi:10.1172/jci134165
+5. Eslam M, Sanyal AJ, George J, et al. MAFLD: a consensus-driven proposed nomenclature for metabolic associated fatty liver disease.
+Gastroenterology. 2020;158(7):1999–2014.e1. doi:10.1053/j.gastro.2019.11.312
+6. Targher G, Tilg H, Byrne CD. Non-alcoholic fatty liver disease: a multisystem disease requiring a multidisciplinary and holistic approach. Lancet
+Gastroenterol Hepatol. 2021;6(7):578–588. doi:10.1016/s2468-1253(21)00020-0
+7. Liu Z, Zhang Y, Graham S, et al. Causal relationships between NAFLD, T2D and obesity have implications for disease subphenotyping. J Hepatol.
+2020;73(2):263–276. doi:10.1016/j.jhep.2020.03.006
+8. Younossi ZM. Non-alcoholic fatty liver disease - a global public health perspective. J Hepatol. 2019;70(3):531–544. doi:10.1016/j.
+jhep.2018.10.033
+9. Chalasani N, Younossi Z, Lavine JE, et al. The diagnosis and management of nonalcoholic fatty liver disease: practice guidance from the American
+Association for the Study of Liver Diseases. Hepatology. 2018;67(1):328–357. doi:10.1002/hep.29367
+10. Jung J, Han A, Madamba E, et al. Direct comparison of quantitative US versus controlled attenuation parameter for liver fat assessment using MRI
+proton density fat fraction as the reference standard in patients suspected of having NAFLD. Radiology. 2022;304(1):75–82. doi:10.1148/
+radiol.211131
+11. Gu J, Liu S, Du S, et al. Diagnostic value of MRI-PDFF for hepatic steatosis in patients with non-alcoholic fatty liver disease: a meta-analysis. Eur
+Radiol. 2019;29(7):3564–3573. doi:10.1007/s00330-019-06072-4
+12. Ferraioli G, Soares Monteiro LBS. Ultrasound-based techniques for the diagnosis of liver steatosis. WJG. 2019;25(40):6053–6062. doi:10.3748/
+wjg.v25.i40.6053
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/DMSO.S557710
+
+13
+
+Tao et al
+13. Ferraioli G. CAP for the detection of hepatic steatosis in clinical practice. Lancet Gastroenterol Hepatol. 2021;6(3):151–152. doi:10.1016/s24681253(20)30367-8
+14. Sakurai Y, Kubota N, Yamauchi T, Kadowaki T. Role of insulin resistance in MAFLD. Int J Mol Sci. 2021;22(8):4156. doi:10.3390/ijms22084156
+15. Watt MJ, Miotto PM, De Nardo W, Montgomery MK. The liver as an endocrine organ-linking NAFLD and insulin resistance. Endocr Rev. 2019;40
+(5):1367–1393. doi:10.1210/er.2019-00034
+16. Ziolkowska S, Binienda A, Jabłkowski M, Szemraj J, Czarny P. The interplay between insulin resistance, inflammation, oxidative stress, base
+excision repair and metabolic syndrome in nonalcoholic fatty liver disease. Int J Mol Sci. 2021;22(20):11128. doi:10.3390/ijms222011128
+17. Minh HV, Tien HA, Sinh CT, et al. Assessment of preferred methods to measure insulin resistance in Asian patients with hypertension. J Clin
+Hypertens. 2021;23(3):529–537. doi:10.1111/jch.14155
+18. Zhang Z, Zhao L, Lu Y, Meng X, Zhou X. Association between non-insulin-based insulin resistance indices and cardiovascular events in patients
+undergoing percutaneous coronary intervention: a retrospective study. Cardiovasc Diabetol. 2023;22(1):161. doi:10.1186/s12933-023-01898-1
+19. Tao LC, Xu JN, Wang TT, Hua F, Li JJ. Triglyceride-glucose index as a marker in cardiovascular diseases: landscape and limitations. Cardiovasc
+Diabetol. 2022;21(1):68. doi:10.1186/s12933-022-01511-x
+20. Li W, Shen C, Kong W, et al. Association between the triglyceride glucose-body mass index and future cardiovascular disease risk in a population
+with cardiovascular-kidney-metabolic syndrome stage 0-3. A nationwide prospective cohort study. Cardiovasc Diabetol. 2024;23(1):292.
+doi:10.1186/s12933-024-02352-6
+21. Duan M, Zhao X, Li S, et al. Metabolic score for insulin resistance (METS-IR) predicts all-cause and cardiovascular mortality in the general
+population: evidence from NHANES 2001-2018. Cardiovasc Diabetol. 2024;23(1):243. doi:10.1186/s12933-024-02334-8
+22. Bello-Chavolla OY, Almeda-Valdes P, Gomez-Velasco D, et al. METS-IR, a novel score to evaluate insulin sensitivity, is predictive of visceral
+adiposity and incident type 2 diabetes. Eur J Endocrinol. 2018;178(5):533–544. doi:10.1530/eje-17-0883
+23. Wan H, Wang Y, Xiang Q, et al. Associations between abdominal obesity indices and diabetic complications: Chinese visceral adiposity index and
+neck circumference. Cardiovasc Diabetol. 2020;19(1):118. doi:10.1186/s12933-020-01095-4
+24. Ye Q, Zou B, Yeo YH, et al. Global prevalence, incidence, and outcomes of non-obese or lean non-alcoholic fatty liver disease: a systematic review
+and meta-analysis. Lancet Gastroenterol Hepatol. 2020;5(8):739–752. doi:10.1016/s2468-1253(20)30077-7
+25. Niriella MA, Kasturiratne A, Pathmeswaran A, et al. Lean non-alcoholic fatty liver disease (lean NAFLD): characteristics, metabolic outcomes and
+risk factors from a 7-year prospective, community cohort study from Sri Lanka. Hepatol Int. 2019;13(3):314–322. doi:10.1007/s12072-018-9916-4
+26. Ahadi M, Molooghi K, Masoudifar N, Namdar AB, Vossoughinia H, Farzanehfar M. A review of non-alcoholic fatty liver disease in non-obese and
+lean individuals. J Gastroenterol Hepatol. 2021;36(6):1497–1507. doi:10.1111/jgh.15353
+27. Eslam M, El-Serag HB, Francque S, et al. Metabolic (dysfunction)-associated fatty liver disease in individuals of normal weight. Nat Rev
+Gastroenterol Hepatol. 2022;19(10):638–651. doi:10.1038/s41575-022-00635-5
+28. Younes R, Bugianesi E. NASH in lean individuals. Semin Liver Dis. 2019;39(1):86–95. doi:10.1055/s-0038-1677517
+29. Gonzalez-Cantero J, Martin-Rodriguez JL, Gonzalez-Cantero A, Arrebola JP, Gonzalez-Calvin JL. Insulin resistance in lean and overweight
+non-diabetic Caucasian adults: study of its relationship with liver triglyceride content, waist circumference and BMI. PLoS One. 2018;13(2):
+e0192663. doi:10.1371/journal.pone.0192663
+30. Alberti KG, Zimmet PZ. Definition, diagnosis and classification of diabetes mellitus and its complications. Part, 1: diagnosis and classification of
+diabetes mellitus provisional report of a WHO consultation. Diabet Med. 1998;15(7):539–553. doi:10.1002/(sici)1096-9136(199807)15:7<539:Aiddia668>3.0.Co;2-s
+31. Sheng G, Lu S, Xie Q, Peng N, Kuang M, Zou Y. The usefulness of obesity and lipid-related indices to predict the presence of non-alcoholic fatty
+liver disease. Lipids Health Dis. 2021;20(1):134. doi:10.1186/s12944-021-01561-2
+32. Wang R, Dai L, Zhong Y, Xie G. Usefulness of the triglyceride glucose-body mass index in evaluating nonalcoholic fatty liver disease: insights
+from a general population. Lipids Health Dis. 2021;20(1):77. doi:10.1186/s12944-021-01506-9
+33. Khamseh ME, Malek M, Abbasi R, Taheri H, Lahouti M, Alaei-Shahmiri F. Triglyceride glucose index and related parameters (Triglyceride
+glucose-body mass index and triglyceride glucose-waist circumference) identify nonalcoholic fatty liver and liver fibrosis in individuals with
+overweight/obesity. Metab Syndr Relat Disord. 2021;19(3):167–173. doi:10.1089/met.2020.0109
+34. Méndez-Sánchez N, Brouwer WP, Lammert F, Yilmaz Y. Metabolic dysfunction associated fatty liver disease in healthy weight individuals.
+Hepatol Int. 2024;18(Suppl 2):884–896. doi:10.1007/s12072-024-10662-w
+35. Pal SC, Méndez-Sánchez N. Insulin resistance and adipose tissue interactions as the cornerstone of metabolic (dysfunction)-associated fatty liver
+disease pathogenesis. World J Gastroenterol. 2023;29(25):3999–4008. doi:10.3748/wjg.v29.i25.3999
+36. Badmus OO, Hillhouse SA, Anderson CD, Hinds TD, Stec DE. Molecular mechanisms of metabolic associated fatty liver disease (MAFLD):
+functional analysis of lipid metabolism pathways. Clin Sci. 2022;136(18):1347–1366. doi:10.1042/cs20220572
+37. Ahmed B, Sultana R, Greene MW. Adipose tissue and insulin resistance in obese. Biomed Pharmacother. 2021;137:111315. doi:10.1016/j.
+biopha.2021.111315
+38. Ma X, Jia J, Cui H, et al. Association between the triglyceride to high density lipoprotein cholesterol ratio and the incidence of metabolic
+dysfunction-associated fatty liver disease: a retrospective cohort study. BMC Gastroenterol. 2024;24(1):389. doi:10.1186/s12876-024-03471-w
+39. Chen Z, Qin H, Qiu S, Chen G, Chen Y. Correlation of triglyceride to high-density lipoprotein cholesterol ratio with nonalcoholic fatty liver disease
+among the non-obese Chinese population with normal blood lipid levels: a retrospective cohort research. Lipids Health Dis. 2019;18(1):162.
+doi:10.1186/s12944-019-1104-6
+40. Lucero D, Miksztowicz V, Macri V, et al. Overproduction of altered VLDL in an insulin-resistance rat model: influence of SREBP-1c and PPAR-α.
+Clin Investig Arterioscler. 2015;27(4):167–174. doi:10.1016/j.arteri.2014.11.002
+41. Sparks JD, Sparks CE, Adeli K. Selective hepatic insulin resistance, VLDL overproduction, and hypertriglyceridemia. Arterioscler Thromb Vasc
+Biol. 2012;32(9):2104–2112. doi:10.1161/atvbaha.111.241463
+42. Chang M, Shao Z, Shen G. Association between triglyceride glucose-related markers and the risk of metabolic-associated fatty liver disease: a
+cross-sectional study in healthy Chinese participants. BMJ Open. 2023;13(5):e070189. doi:10.1136/bmjopen-2022-070189
+43. Fujii H, Kawada N. Japan study group of nafld J-N. The role of insulin resistance and diabetes in nonalcoholic fatty liver disease. Int J Mol Sci.
+2020;21(11):3863. doi:10.3390/ijms21113863
+
+14
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/DMSO.S557710
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19
+
+Tao et al
+44. He B, Copps KD, Stöhr O, et al. Spatial regulation of glucose and lipid metabolism by hepatic insulin signaling. Cell Metab. 2025;37(7):1568–
+1583.e7. doi:10.1016/j.cmet.2025.03.015
+45. Suren Garg S, Kushwaha K, Dubey R, Gupta J. Association between obesity, inflammation and insulin resistance: insights into signaling pathways
+and therapeutic interventions. Diabetes Res Clin Pract. 2023;200:110691. doi:10.1016/j.diabres.2023.110691
+46. Wang AY, Dhaliwal J, Mouzaki M. Lean non-alcoholic fatty liver disease. Clin Nutr. 2019;38(3):975–981. doi:10.1016/j.clnu.2018.08.008
+47. Fatima H, Sohail Rangwala H, Mustafa MS, Shafique MA, Abbas SR, Sohail Rangwala B. Analyzing and evaluating the prevalence and metabolic
+profile of lean NAFLD compared to obese NAFLD: a systemic review and meta-analysis. Ther Adv Endocrinol Metab.
+2024;15:20420188241274310. doi:10.1177/20420188241274310
+48. Zeng P, Cai X, Yu X, Huang L, Chen X. HOMA-IR is an effective biomarker of non-alcoholic fatty liver disease in non-diabetic population.
+J Int Med Res. 2023;51(10):3000605231204462. doi:10.1177/03000605231204462
+49. Montaser E, Shah VN. Prediction of incident diabetic retinopathy in adults with type 1 diabetes using machine learning approach: an exploratory
+study. J Diabetes Sci Technol. 2024;20(3):19322968241292369. doi:10.1177/19322968241292369
+
+Diabetes, Metabolic Syndrome and Obesity
+
+Publish your work in this journal
+Diabetes, Metabolic Syndrome and Obesity is an international, peer-reviewed open-access journal committed to the rapid publication of the
+latest laboratory and clinical findings in the fields of diabetes, metabolic syndrome and obesity research. Original research, review, case reports,
+hypothesis formation, expert opinion and commentaries are all considered for publication. The manuscript management system is completely
+online and includes a very quick and fair peer-review system, which is all easy to use. Visit http://www.dovepress.com/testimonials.php to
+read real quotes from published authors.
+Submit your manuscript here: https://www.dovepress.com/diabetes-metabolic-syndrome-and-obesity-journal
+
+Diabetes, Metabolic Syndrome and Obesity 2026:19
+
+Powered by TCPDF (www.tcpdf.org)
+
+15
+
+

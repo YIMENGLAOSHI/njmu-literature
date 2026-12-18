@@ -1,0 +1,1321 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42051945），MEDLINE 只收录期刊论文
+# TITLE: Clinical characteristics and molecular genetic analysis of 73 cases of tuberous sclerosis complex caused by &lt;i&gt;TSC1/2&lt;/i&gt; gene mutations in children.
+# JOURNAL: Frontiers in pediatrics (2026)
+# DOI: 10.3389/fped.2026.1795318
+# AFFILIATIONS: Department of Neurology, Children's Hospital of Nanjing Medical University, Nanjing, Jiangsu, China. | Department of Rehabilitation Medicine, Children's Hospital of Nanjing Medical University, Nanjing, Jiangsu, China.
+# MATCHED: 何燕(南京医科大学附属儿童医院（南京市儿童医院）/神经内科,high); 朱敏(南京医科大学附属儿童医院（南京市儿童医院）/康复医学科,high); 张刚(南京医科大学附属儿童医院（南京市儿童医院）/神经内科,high)
+
+TYPE Original Research
+PUBLISHED 13 April 2026
+DOI 10.3389/fped.2026.1795318
+
+EDITED BY
+
+Jing Gan,
+Sichuan University, China
+REVIEWED BY
+
+Raymond H. Kim,
+University of Toronto, Canada
+Hui Jin Shin,
+Harvard Medical School, United States
+*CORRESPONDENCE
+Min Zhu
+[email-redacted]
+Gang Zhang
+[email-redacted]
+†
+
+These authors have contributed equally
+to this work
+
+RECEIVED 24 January 2026
+REVISED 29 March 2026
+ACCEPTED 30 March 2026
+PUBLISHED 13 April 2026
+
+Clinical characteristics and
+molecular genetic analysis of 73
+cases of tuberous sclerosis
+complex caused by TSC1/2 gene
+mutations in children
+Xiao Wu1†, Ming-Ying He1†, Hai-Feng Xu2†, Yan He1, Xiao-Hui Min1,
+Qi-Kai Zhao1, Shu-Qi Liang1, Nooraynee Bibi Needah Ginowree3,
+Shu-Han Hu1, Jia Yin1, Zi-Han Fan1, M. Jalal Ud Din3, Min Zhu4*
+and Gang Zhang1*
+1
+
+Department of Neurology, Children’s Hospital of Nanjing Medical University, Nanjing, Jiangsu, China,
+Department of Pediatrics, Peking University Shenzhen Hospital, Shenzhen, Guangdong, China,
+3
+Nanjing Medical University, Nanjing, Jiangsu, China, 4Department of Rehabilitation Medicine,
+Children’s Hospital of Nanjing Medical University, Nanjing, Jiangsu, China
+2
+
+CITATION
+
+Wu X, He M-Y, Xu H-F, He Y, Min X-H,
+Zhao Q-K, Liang S-Q, Ginowree NBN,
+Hu S-H, Yin J, Fan Z-H, Din M.JU, Zhu M
+and Zhang G (2026) Clinical
+characteristics and molecular genetic
+analysis of 73 cases of tuberous sclerosis
+complex caused by TSC1/2 gene
+mutations in children.
+Front. Pediatr. 14:1795318.
+doi: 10.3389/fped.2026.1795318
+COPYRIGHT
+
+© 2026 Wu, He, Xu, He, Min, Zhao, Liang,
+Ginowree, Hu, Yin, Fan, Din, Zhu and
+Zhang. This is an open-access article
+distributed under the terms of the
+Creative Commons Attribution License
+(CC BY). The use, distribution or
+reproduction in other forums is
+permitted, provided the original author(s)
+and the copyright owner(s) are credited
+and that the original publication in this
+journal is cited, in accordance with
+accepted academic practice. No use,
+distribution or reproduction is permitted
+which does not comply with these
+terms.
+
+Objective: This study analyzed the clinical and genetic characteristics of 73
+pediatric patients with tuberous sclerosis complex (TSC). Through an
+examination of genotype-phenotype correlations, the research aimed to
+identify patterns in mutation characteristics to facilitate the optimization of
+diagnostic, therapeutic, and prognostic strategies.
+Methods: This retrospective study analyzed pediatric patients with TSC at Nanjing
+Medical University Children’s Hospital between February 2018 and June 2025.
+Clinical data, including demographics and initial manifestations, were reviewed
+and peripheral blood samples were collected for whole-exome sequencing.
+Statistical analysis of categorical variables was performed using the chi-square test.
+Results: Among the 73 pediatric TSC patients, 62 (85%) were diagnosed with
+epilepsy, with seizures being the initial manifestation in 56 (90%) of these
+cases. The observed seizure types included epileptic spasms (n = 25),
+generalized tonic-clonic seizure (n = 13), focal impaired consciousness seizure
+(n = 10), focal preserved consciousness seizure (n = 6), focal to bilateral tonicclonic seizure (n = 5), tonic (n = 1), and absence (n = 1). Other common clinical
+features were hypopigmented macules (n = 44), cortical tubers (n = 34),
+intellectual disability (n = 24), and subependymal nodules (n = 22). Genetic
+testing identified TSC1 or TSC2 mutations in 68 patients (93%), corresponding
+to 71 distinct mutation sites. Fourteen variants (2 in TSC1, 12 in TSC2) were
+novel. The spectrum of mutations included nonsense, frameshift, missense,
+and splice-site types, with both de novo and inherited origins identified.
+Conclusion: The clinical phenotype of TSC is highly heterogeneous, with complex
+genotype-phenotype associations. The identification of 14 novel variants expands
+the known mutational spectrum of TSC, and the detailed genotype–phenotype
+analysis provides valuable insights for early diagnosis, genetic counseling, and
+personalized therapeutic strategies in pediatric populations. Early TSC1/TSC2
+genetic testing is therefore crucial for diagnostic confirmation and enables
+personalized management strategies in cases of suspected TSC.
+KEYWORDS
+
+clinical features, epilepsy, molecular genetics, TSC1/TSC2, tuberous sclerosis complex
+
+Frontiers in Pediatrics
+
+01
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fped.2026.1795318
+
+1 Introduction
+
+result in irreversible neurocognitive deficits, such as intellectual
+disability (12). Consequently, the elucidation and demonstration
+of robust genotype-phenotype correlations is of critical
+importance. In this study, we present one of the largest singlecenter pediatric TSC cohorts in China, comprising 73 patients
+systematically evaluated by whole-exome sequencing. Our results
+expand the known mutational and phenotypic spectrum of
+disorders related to TSC1 and TSC2 offering insights that can aid
+in prenatal diagnosis, guide clinical screening, and optimize
+therapeutic approaches. Ultimately, this work advances the overall
+comprehension of TSC pathogenesis and clinical management.
+
+Tuberous Sclerosis Complex (TSC), also known as Bourneville
+disease, is an autosomal dominant neurocutaneous syndrome
+affecting multiple organs including the skin, brain, heart,
+kidneys, and lungs (1). TSC has an estimated incidence of 1 in
+6,000–1 in 10,000 live births (2), with no significant racial
+predilection. Approximately one-third of the cases are familial,
+whereas two-thirds are sporadic. While the proportions of TSC1
+and TSC2 mutations are comparable in familial cases, TSC2
+mutations predominate in sporadic patients. The disorder stems
+from pathogenic mutations that disrupt the normal development
+of ectodermal, mesodermal, and endodermal lineages. Virtually
+any organ system can be involved, resulting in a highly complex
+and variable phenotype, with neurological and cutaneous
+manifestations being the most common (3). Approximately
+30%–40% of patients with TSC exhibit Vogt’s triad,
+characterized by epileptic seizures, facial angiofibromas, and
+intellectual disability (4–6). Other common clinical features
+include hypopigmented macules, cardiac rhabdomyomas, renal
+cysts, and retinal hamartomas. The clinical presentation varies
+with age in pediatric patients. Cardiac rhabdomyomas are most
+prevalent in fetal and neonatal population. From infancy
+through adolescence, commonly observed features include
+epilepsy, hypopigmented macules, and multiple intracranial
+calcifications. TSC is caused by loss-of-function mutations in the
+tumor suppressor genes TSC1 or TSC2. The TSC1 gene is
+responsible for encoding the protein hamartin, while the TSC2
+gene gives rise to the protein tuberin (7, 8). These proteins form
+a heterodimeric complex in the cytoplasm that functions as a
+GTPase-activating protein (GAP) toward Rheb, thereby
+negatively regulating the mammalian target of rapamycin
+(mTOR) signaling pathway (9). Mutations disrupting hamartin
+or tuberin synthesis lead to constitutive activation of the mTOR
+pathway. This dysregulation promotes aberrant cellular growth
+and proliferation, resulting in the formation of hamartomas in
+multiple organs and associated functional impairments. Given
+the critical role of mTOR signaling in neuronal development, its
+hyperactivation underlies the neurological manifestations of
+TSC, such as epilepsy and intellectual disability (10, 11).
+Pathogenic mutations in TSC1 and TSC2 are heterogeneous,
+with no predominant hotspot identified. Currently, TSC1
+mutations are predominantly nonsense or frameshift variants,
+whereas TSC2 mutations more frequently involve missense
+changes or large deletions.
+Although several cohort studies on tuberous sclerosis complex
+have been reported in China, most have focused on mixed-age
+populations or were confined to specific clinical phenotypes. To
+date, there have been few comprehensive clinical and genetic
+characterizations of exclusively pediatric TSC cohorts using
+whole-exome sequencing. This diagnostic complexity is
+compounded by age-dependent manifestations, such as cardiac
+rhabdomyomas, which typically appear in infancy and often
+regress spontaneously, whereas renal angiomyolipomas tend to
+emerge later in childhood or adolescence. Meanwhile, the
+marked phenotypic heterogeneity of TSC poses a challenge to
+clinical diagnosis. This challenge is especially urgent in pediatric
+populations, where epilepsy—often refractory—affects up to 90%
+of patients. Recurrent seizures in these individuals frequently
+Frontiers in Pediatrics
+
+2 Methods
+2.1 Study subjects
+We conducted a retrospective review of pediatric TSC patients
+at Nanjing Medical University Children’s Hospital between
+February 2018 and June 2025, encompassing both inpatient and
+outpatient visits. Eligible subjects were identified using
+predefined inclusion and exclusion criteria. The study protocol
+was approved by the hospital’s Institutional Review Board.
+Since patient enrollment for this study began in February
+2018, prior to the publication of the updated 2021 guidelines,
+the diagnostic criteria from the 2012 International Tuberous
+Sclerosis Complex Consensus Conference were applied. This
+approach was taken to ensure diagnostic consistency throughout
+the entirety of the retrospective analysis. It is important to note
+that a subsequent review confirmed that every patient included
+in the study also satisfies the 2021 criteria, as the fundamental
+clinical features used for diagnosis have remained largely
+unchanged between the two versions (13).
+Inclusion Criteria: (1) Fulfill the 2012 International Tuberous
+Sclerosis Complex Consensus Conference diagnostic criteria,
+confirmed by the presence of either two major features or one
+major feature plus two minor features. (2) Provide voluntary
+assent (with parental/guardian consent) and written informed
+consent, with demonstrated good compliance and ability to
+cooperate with follow-up procedures. (3) Age < 18 years
+at enrollment.
+Exclusion Criteria: Poor family cooperation, lack of
+collaboration, or missing clinical data;.
+
+2.2 Materials and methods
+2.2.1 Clinical data collection
+We retrospectively analyzed 73 consecutive pediatric patients
+with TSC treated at Nanjing Medical University Children’s
+Hospital from February 2018 to June 2025. Data collection
+encompassed detailed medical history, physical examination
+findings, and results of diagnostic investigations. Required
+imaging for all patients included head CT and/or MRI.
+Additional assessments included cardiac echocardiography, renal
+and abdominal ultrasonography, fundus examination, and, in
+select cases, whole-exome sequencing. We systematically
+documented the following variables: demographic characteristics
+02
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fped.2026.1795318
+
+3.2 Clinical characteristics
+
+(sex, age at disease onset, and age at presentation), clinical features
+(reason for initial presentation, chief complaint, and phenotype),
+past medical and family history, results from all ancillary tests
+and imaging studies, final diagnosis, and treatment regimen.
+
+This study included 73 pediatric patients with TSC, all of
+Han Chinese ethnicity. The cohort included 46 males and 27
+females (male-to-female ratio, 1.70:1). The age at onset ranged
+from 1 month (initial manifestation: cardiac rhabdomyoma) to
+13 years (initial manifestation: epilepsy). At first presentation,
+35 patients were aged <1 year, 26 were 1–3 years, and 12 were
+>3 years. Epilepsy was the most common presentation (62/73,
+85%), followed by hypopigmented macules (44/73, 60%),
+cortical tubers (34/73, 47%), intellectual disability (24/73, 33%),
+subependymal nodules (22/73, 30%), cardiac rhabdomyomas
+(11/73, 15%), café-au-lait spots (9/73, 12%), facial
+angiofibromas (4/73, 5%), shagreen patches (4/73, 5%), retinal
+pigment loss (2/73, 3%), retinal hamartomas (1/73, 1%), frontal
+fibromas (1/73, 1%), and multiple renal cysts (1/73, 1%)
+(Table 2). Consistent with the 11 major and 6 minor
+diagnostic criteria for TSC, hypopigmented macules were the
+most prevalent cutaneous feature, while other skin lesions were
+less frequent; seven children had two types of skin lesions.
+Only one patient presented with the classic Vogt triad
+(epilepsy, intellectual disability, and facial angiofibromas).
+Although epilepsy is not a formal diagnostic criterion for TSC,
+it was the most common clinical manifestation in this cohort
+(85%), a prevalence consistent with prior reports (1). The
+presence of intracranial nodules (cortical tubers or
+subependymal nodules) was most frequently associated with
+epileptic seizures.
+In this cohort of 73 pediatric patients with TSC, the most
+common initial presenting feature was epilepsy (62/73, 85%).
+Other presenting signs included hypopigmented macules (7/73,
+10%), cardiac rhabdomyomas (2/73, 3%), café-au-lait spots (2/
+73, 3%), intellectual disability (2/73, 3%), retinal hamartomas (1/
+73, 1%), limb hypertrophy (1/73, 1%), and headaches (1/73,
+1%). Among the 62 patients with epilepsy, seizure types were
+categorized as follows: epileptic spasms (n = 25), generalized
+tonic-clonic seizure (n = 13), focal impaired consciousness
+seizure (n = 10), focal preserved consciousness seizure (n = 6),
+focal to bilateral tonic-clonic seizure (n = 5), tonic seizures
+(n = 1), and absence seizures (n = 1) (14).
+
+2.2.2 Genetic testing and analysis
+Genetic testing was performed on peripheral blood samples
+from all 73 patients using whole-exome sequencing (WES). All
+identified TSC1/TSC2 variants were validated by Sanger
+sequencing through pedigree analysis. The sequences were
+aligned to the human genome reference sequence (GRCh37/
+hg19) from the UCSC database and compared with the known
+TSC1/TSC2 sequences (NCBI transcript numbers: NM_000368
+for TSC1, NM_000548 for TSC2). Variants were classified as
+pathogenic, likely pathogenic, or variants of uncertain
+significance according to the American College of Medical
+Genetics and Genomics (ACMG) guidelines.
+
+2.2.3 Statistical methods
+Statistical analysis was performed using SPSS software (version
+25.0). Categorical data are reported as number (percentage). The
+chi-square test was employed to assess differences in phenotypic
+and genotypic traits across patient groups, with a P-value < 0.05
+deemed statistically significant.
+
+3 Results
+3.1 Genetic characteristics
+Genetic testing was performed on all 73 pediatric patients with
+TSC. Pathogenic mutations in either the TSC1 or TSC2 gene were
+identified in 68 patients (93%); no mutation was detected in the
+remaining five cases. A total of 71 distinct TSC1/2 mutation
+sites were found. These comprised 19 mutations in TSC1 and 52
+in TSC2. One patient harbored two concurrent TSC2 mutations,
+and another had three concurrent TSC2 mutations. All other
+patients carried a single heterozygous mutation. All mutations
+were heterozygous.
+The TSC1 gene exhibited 11 de novo mutations and 8 inherited
+mutations, including 4 paternal and 4 maternal variants. Among
+the 19 TSC1 gene mutations, 9 were nonsense mutations, 5 were
+frameshift mutations, 3 were missense mutations, and 2 were
+splice site mutations. Among the 52 TSC2 gene mutations, 29
+were de novo variants, 21 were inherited variants (8 paternal, 13
+maternal), and 2 had unknown origins. The 52 TSC2 gene
+mutations comprised 22 missense mutations, 13 frameshift
+mutations, 6 nonsense mutations, 8 splice site mutations, 1
+synonymous mutation, and 2 exon deletions (Figure 1).
+In this study, we identified 14 previously unreported mutation
+sites. Two were in the TSC1 gene: c.1599delT and c.831_832delGT.
+The remaining 12 were in TSC2: c.3225_3226insGGGAACC,
+c.826_827delAT, c.4255_4258del, c.3880_3883 + 55del, c.5281_
+5282insCCAAC, c.4351_4352insC, c.4823_4828delACTGCT, c.717_
+723delCATCGTT, c.848 + 4A > G, c.4001delG, a heterozygous
+deletion of exons 38–42, and a heterozygous deletion of exons
+1–21 (Table 1).
+Frontiers in Pediatrics
+
+3.3 Genotype-phenotype correlation
+Genotype-phenotype correlation analysis was performed in 73
+patients with TSC. Based on the identified mutations, patients
+were categorized into three groups: TSC1 (n = 19), TSC2
+(n = 49), and no mutation identified (NMI, n = 5). Seizures were
+observed in all groups (TSC1: 95%; TSC2: 84%; NMI: 60%),
+with no statistically significant differences among them.
+However, intellectual disability was significantly more prevalent
+in the NMI group (60%) than in the mutation-positive groups
+(TSC1: 32%; TSC2: 31%; p = 0.048 for TSC1 vs. TSC2).
+Conversely, hypopigmented macules were significantly less
+frequent in the NMI group (20%) than in patients with
+identified TSC1 or TSC2 mutations (63%; p = 0.015). No
+significant intergroup differences were observed in other
+cutaneous, neurological, cardiovascular, renal, or ocular
+manifestations.
+03
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fped.2026.1795318
+
+FIGURE 1
+
+This study analyzed the TSC1 and TSC2 genes in 73 pediatric patients with tuberous sclerosis complex (TSC). Among the 68 mutation-positive cases, a
+total of 71 distinct mutation sites were identified. The mutational spectrum differed between genes: nonsense (9/19, 47%) and frameshift (5/19, 26%)
+mutations predominated in TSC1, whereas the TSC2 spectrum was more diverse, with missense (22/52, 42%) and frameshift (13/52, 25%) mutations
+being most common. The figure illustrates all detected variant sites within the schematic structures of the TSC1 (upper panel) and TSC2 (lower panel)
+genes. Numbered boxes represent individual exons. Mutation types are distinguished by symbols: ● missense, ○ nonsense, ▴ frameshift, ▪ splice-site,
+▾ synonymous, and ★ exon deletion. Novel variants identified in this study are highlighted in red.
+
+3.4 Treatment and prognosis
+
+10,000. The current understanding of its pathogenesis involves
+mutations in the TSC1/2 genes, which activate the mTOR
+signaling pathway. This leads to the formation of hamartomas
+in multiple organs throughout the body, most commonly in the
+skin, brain, kidneys, lungs, and heart. As normal cellular tissue
+is replaced by various types of cellular structures, this results in
+functional abnormalities in the corresponding organs (15).
+TSC occurs in both sporadic and familial forms, with
+approximately two-thirds of cases historically reported as
+sporadic and one-third as familial. The disorder demonstrates
+no significant gender or racial predilection (16, 17). This cohort
+offers a distinct contribution to the existing literature. While
+several cohorts of patients with TSC have been previously
+reported in China, most have encompassed a broad age range or
+concentrated on specific clinical features. In contrast, our study
+presents a comprehensive, single-center analysis of a relatively
+large pediatric cohort, all of whom underwent standardized
+clinical evaluation and whole-exome sequencing. This study
+involved 73 pediatric patients of Han Chinese ethnicity,
+comprising 46 males and 27 females (male-to-female ratio
+1.70:1). Within this cohort, 30 patients (41%) had a family
+history of TSC in a first-degree relative. The age at clinical onset
+ranged from 1 month to 13 years. A plurality of patients (35/73,
+48%) presented before one year of age. Advances in prenatal
+and neonatal screening in China have facilitated the detection of
+initial manifestations, such as cardiac or retinal lesions, in some
+patients during the perinatal period. The clinical manifestations
+of TSC are diverse and follow an age-dependent pattern.
+
+All 62 pediatric TSC patients with seizures received
+antiepileptic therapy and were followed for treatment regimens
+and efficacy. The treatments included: monotherapy (18
+patients), dual-drug therapy (21 patients), triple-drug therapy
+(11 patients), sirolimus (with antiepileptic drugs; 9 patients),
+ACTH pulse therapy (3 patients), the ketogenic diet (2 patients),
+and surgery combined with antiepileptic drugs (1 patient).
+Among conventional antiepileptic drugs (AEDs), vigabatrin was
+the most frequently used (22/62,35%), followed by valproate (20/
+62,32%), topiramate (17/62,27%), and oxcarbazepine (11/
+62,18%). Follow-up of the nine patients receiving sirolimus
+showed that all experienced a reduction in seizure frequency or
+duration, with no adverse reactions observed and generally high
+parental satisfaction. In contrast, the two patients on the
+ketogenic diet showed no significant improvement in seizure
+control. One patient with epilepsy and intracranial calcifications
+underwent right anterior temporal lobectomy plus right frontal
+lesion resection. Postoperatively, the patient was maintained on
+oxcarbazepine and has remained seizure-free for over two years,
+with improved follow-up EEG findings.
+
+4 Discussion
+TSC is a rare autosomal dominant neurocutaneous syndrome.
+The disease has an incidence rate of approximately 1 in 6,000–1 in
+Frontiers in Pediatrics
+
+04
+
+frontiersin.org
+
+Frontiers in Pediatrics
+
+Exon9
+
+Exon15
+
+Point
+
+Mutation of
+
+c.3225_c.3226insGGGAACC
+
+c.3880_c.3883 + 55delGCAGGTATCGCCTCTCAGAGGGAAGCGGTTGGCTGCAGAGCGCCACTCTGCCTCATAGG
+
+Exon9
+
+Exon28
+
+Exon30
+
+TSC2
+
+05
+
+c.4351_c.4352insC
+
+c.4823_c.4828delACTGCT
+
+Exon34
+
+Exon37
+
+/
+
+All variants were classified according to the American College of Medical Genetics and Genomics (ACMG) guidelines.
+RefSeq: TSC1: NM_000368; TSC2: NM_000548.
+TSC, tuberous sclerosis complex; P, pathogenic; LP, likely pathogenic; VUS, variants of uncertain significance; RefSeq, reference sequence.
+
+/
+
+/
+
+Exon1–21
+
+Exon38–42
+
+/
+
+p.Ser1761Serfs*67
+
+/
+
+p.Tyr1608_Cys1609del
+
+p.Arg1451fsTer73
+
+p.Ser1420GlyfsTer55
+
+p.Ser1334Thrfs*49
+
+p.Ala1294PhefsTer30
+
+p.Thr1077fsTer93
+
+p.Met276Valfs*61
+
+p.Phe239Leufs*19
+
+p.Glu534fsTer22
+
+p.His279Profs*20
+
+Protein change
+
+c.5281_c.5282insCCAAC
+
+Exon42
+
+c.848 + 4A > G
+
+c.4255_c.4258del
+
+Exon34
+
+IVS9
+
+c.4001delG
+
+Exon33
+
+c.826_c.827delAT
+
+Exon8
+
+Mutation of
+
+c.717_723delCATCGTT
+
+c.1599delT
+
+c.831 _832 delGT
+
+Nucleotide change
+
+Point
+
+TSC1
+
+Location
+
+Gene
+
+TABLE 1 Distribution of novel mutations identified in the TSC1/TSC2 gene.
+
+Deletion
+
+Deletion
+
+Frameshift
+
+Splicing
+
+Frameshift
+
+Frameshift
+
+Frameshift
+
+Frameshift
+
+Frameshift
+
+Frameshift
+
+Frameshift
+
+Frameshift
+
+Frameshift
+
+Frameshift
+
+Classification
+
+P
+
+P
+
+LP
+
+VUS
+
+LP
+
+P
+
+LP
+
+P
+
+LP
+
+P
+
+P
+
+LP
+
+P
+
+P
+
+Evidence of
+pathogenicity
+
+Unknown
+
+De novo
+
+Maternal
+
+Maternal
+
+De novo
+
+De novo
+
+Maternal
+
+De novo
+
+Maternal
+
+De novo
+
+De novo
+
+Maternal
+
+De novo
+
+De novo
+
+Family
+History
+
+Wu et al.
+10.3389/fped.2026.1795318
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fped.2026.1795318
+
+TABLE 2 Clinical features in different groups of mutation types.
+
+Clinical feature
+
+Total (n = 73)
+
+TSC1 (n = 19)
+
+TSC2 (n = 49)
+
+NMI (n = 5)
+
+TSC1 vs. TSC2
+
+NMI vs. Mut.
+
+No.
+
+No.
+
+No.
+
+No.
+
+P value
+
+P value
+
+Male
+
+46 (63%)
+
+14 (74%)
+
+28 (57%)
+
+4 (80%)
+
+/
+
+/
+
+Female
+
+27 (37%)
+
+5 (26%)
+
+21 (43%)
+
+1 (20%)
+
+/
+
+/
+
+Hypomelanotic macules
+
+44 (60%)
+
+12 (63%)
+
+31 (63%)
+
+1 (20%)
+
+ns
+
+0.015
+
+Café-au-lait macules
+
+9 (12%)
+
+1 (5%)
+
+7 (14%)
+
+1 (20%)
+
+ns
+
+ns
+
+Facial angiofibromas
+
+4 (5%)
+
+1 (5%)
+
+3 (6%)
+
+0 (0%)
+
+ns
+
+ns
+
+Shagreen patch
+
+4 (5%)
+
+1 (5%)
+
+3 (6%)
+
+0 (0%)
+
+ns
+
+ns
+
+Fibrous forehead plaque
+
+1 (1%)
+
+1 (5%)
+
+0 (0%)
+
+0 (0%)
+
+ns
+
+ns
+
+Epileptic Seizure
+
+62 (85%)
+
+18 (95%)
+
+41 (84%)
+
+3 (60%)
+
+ns
+
+ns
+
+Cortical tubers
+
+34 (47%)
+
+12 (63%)
+
+20 (41%)
+
+2 (40%)
+
+ns
+
+ns
+
+Subependymal nodules
+
+22 (30%)
+
+6 (32%)
+
+14 (29%)
+
+2 (40%)
+
+ns
+
+ns
+
+Intellectual disability
+
+24 (33%)
+
+6 (32%)
+
+15 (31%)
+
+3 (60%)
+
+0.048
+
+ns
+
+11 (15%)
+
+2 (11%)
+
+9 (18%)
+
+0 (0%)
+
+ns
+
+ns
+
+1 (1%)
+
+0 (0%)
+
+1 (2%)
+
+0 (0%)
+
+ns
+
+ns
+
+Retinal hypopigmented patches
+
+2 (3%)
+
+0 (0%)
+
+2 (4%)
+
+0 (0%)
+
+ns
+
+ns
+
+Retinal hamartoma
+
+1(1%)
+
+0(0%)
+
+1(2%)
+
+0(0%)
+
+ns
+
+ns
+
+Skin
+
+CNS
+
+Cardiovascular
+Cardiac rhabdomyoma
+
+Kidney
+Multiple renal cysts
+
+Ophthalmic
+
+“Mut.” refers to the mutation-positive group (TSC1 or TSC2).
+Only statistically significant P values are shown; ns indicates P ≥ 0.05.
+CNS, central nervous system; NMI, no mutation identified; ns, no statistically significant difference (P ≥ 0.05); TSC, tuberous sclerosis complex.
+
+Cardiac rhabdomyomas, for example, typically appear prenatally
+(detectable after 22 weeks of gestation) and often regress
+spontaneously within the first year of life. Renal angiomyolipomas
+usually emerge around age 1, while periungual fibromas and
+pulmonary lymphangioleiomyomatosis are more common in
+adolescence and adulthood, respectively (18, 19). In this cohort,
+11 patients under 1 year of age had cardiac rhabdomyomas.
+Follow-up of these patients revealed complete resolution of the
+tumors in all 10 who were over 2 years old at last assessment,
+consistent with the natural history. Notably, two of these 10
+patients had a concomitant atrial septal defect (ASD). One of
+them underwent successful ASD repair at our institution for
+symptomatic relief, with resolution of dizziness postoperatively.
+A causal link between TSC and ASD has not been established.
+Epilepsy is the most common clinical manifestation of
+pediatric TSC, with approximately 90% of affected children
+experiencing seizures within the first three years of life. Seizure
+types vary widely, most frequently presenting as infantile spasms
+(20–23). The incidence of epilepsy in this cohort was 85%, with
+seizures being the initial presenting complaint in the vast
+majority, consistent with previous reports. Among the 62
+pediatric TSC patients with epilepsy, 25 (40%) presented with
+convulsive seizures. All patients underwent antiepileptic therapy:
+18 received monotherapy and 41 received polytherapy (≥2
+Frontiers in Pediatrics
+
+AEDs). The most frequently used antiseizure medications were
+vigabatrin, valproate, topiramate, and oxcarbazepine. Nine patients
+received adjunctive rapamycin/sirolimus; follow-up showed
+improved seizure frequency or duration with good tolerability. In
+contrast, the two patients attempting ketogenic diet showed no
+significant benefit. One patient with intracranial calcifications
+remained seizure-free for over 2 years following right anterior
+temporal and frontal lesion resection while maintained on
+oxcarbazepine, with corresponding EEG improvement. These
+findings suggest that mTOR inhibitors or surgery may benefit
+some pediatric patients refractory to conventional drug therapy,
+highlighting the value of individualized management.
+Multiple intracranial nodules or calcifications are a hallmark
+central nervous system manifestation in children with TSC and a
+recognized cause of epilepsy (24). Studies indicate that
+approximately 75% of epileptic seizures in TSC are associated
+with these intracranial lesions, which may remain asymptomatic
+initially. Consequently, many children first present with epilepsy,
+and the nodules are discovered on neuroimaging. Pathologically,
+these lesions are classified as cortical/subcortical tubers and
+subependymal nodules (25). In our cohort of 73 pediatric
+patients, intracranial nodules were the most common neurological
+manifestation, identified in 49 cases, and indeed represented the
+highest prevalence among all TSC-related pathologies. Among
+06
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fped.2026.1795318
+
+these 49 patients, the lesions included cortical nodules (n = 34) and
+subependymal nodules (n = 22). Epilepsy co-occurred with
+intracranial nodules in 49 patients, accounting for 79% of all
+epilepsy cases in the study, which aligns with prior reports. In
+one illustrative case, surgical resection of an intracranial lesion led
+to significant seizure improvement, providing direct evidence of
+the strong association between the two conditions.
+Vogt’s triad (epilepsy, facial angiofibromas, and intellectual
+disability) is a classic TSC phenotype, historically reported in
+30%–40% of pediatric patients (26). In the present study, only
+one child fulfilled all three criteria, a prevalence markedly lower
+than literature reports. Several factors may account for this
+difference. Notably, facial angiofibromas were observed in only 4
+of our 73 patients, against a reported background frequency of
+83%–90% (27, 28). The low frequency of this key component
+largely explains the rarity of the complete triad, despite epilepsy
+and intellectual disability being common. Furthermore, facial
+angiofibromas exhibit age-related onset, usually appearing in
+early childhood, and some participants were still infants. The
+mutation spectrum in our cohort also showed limited
+correlation with this cutaneous phenotype. Finally, the modest
+sample size may contribute to this observed deviation.
+Hypopigmented macules are a classic cutaneous manifestation
+of TSC. Historically, these lesions were often mistaken for benign
+“birthmarks,” leading to medical consultation only after the onset
+of more overt symptoms such as seizures or facial angiofibromas.
+Among the 73 children, 7 were initially diagnosed based on
+hypopigmented macules, all before 1 year of age. Overall, 44
+patients exhibited this phenotype, a prevalence significantly
+higher than that of other cutaneous features (e.g., café-au-lait
+spots or facial angiofibromas) and even exceeding some
+traditional neurological manifestations such as intellectual
+disability. This highlights the critical importance of a meticulous
+physical examination. In particular, TSC should be considered
+in the differential diagnosis for infants under 1 year of age who
+present with hypopigmented macules.
+While renal angiomyolipoma (AML) incidence in TSC
+increases with age (≈65% in childhood, up to 80% in adults)
+(29), none of the 73 pediatric patients in our study presented
+with AML at diagnosis or on follow-up. This may be attributed
+to the low prevalence of AML in young children (<12 years)
+and its typical emergence in adolescence. Additionally, TSCassociated AML exhibits a marked female predominance (maleto-female ratio approximately 1:4) (30), which contrasts with the
+male-skewed sex distribution in our cohort.
+The TSC1 gene was first localized to 9q34 in 1987 (31),
+followed by the identification of TSC2 on 16p13.3 a decade
+later. Collectively, more than a thousand mutations have been
+identified in these genes. Among confirmed cases, roughly 70%
+harbor TSC2 mutations and 20% harbor TSC1 mutations. In a
+minority of patients, no mutation is detected by conventional
+methods, possibly due to mosaicism, variants in non-exonic
+regions, or other genetic causes (32–34). Somatic mosaicism
+results in the restriction of mutations to specific tissues or cell
+subsets. Routine genetic testing using peripheral blood
+leukocytes often fails to detect such localized variants, thereby
+leading to false-negative results. Furthermore, routine codingregion sequencing and hotspot screening fail to detect
+pathogenic variants in deep intronic regions, promoters,
+Frontiers in Pediatrics
+
+untranslated regions and other regulatory elements, reducing
+diagnostic yield. In addition, cryptic genetic mechanisms
+including copy number variations, structural rearrangements,
+epigenetic modifications and mitochondrial mutations may also
+cause negative genetic results. However, we acknowledge that in
+our five patients with NMI, we were unable to perform tissuebased testing (e.g., from skin lesions or cortical tubers) to
+investigate the possibility of low-level mosaicism. This was due
+to the retrospective nature of our study and the ethical
+constraints associated with obtaining such samples from
+pediatric patients. Therefore, although mosaicism is a plausible
+explanation for some of these negative results, it could not be
+definitively confirmed. The TSC1 gene comprises 23 exons, with
+hotspots in exons 15, 18, and 21, predominantly harboring
+nonsense or frameshift mutations. In our cohort, we identified
+19 TSC1 mutations [11 de novo, 8 inherited (4 paternal, 4
+maternal)], consisting of 9 nonsense, 5 frameshift, 3 missense,
+and 2 splice-site variants. The TSC2 gene has 42 exons, with
+mutational clusters in exons 33, 37, and 40. The spectrum is
+dominated by missense and nonsense mutations, along with large
+deletions. Among the 52 TSC2 mutations we identified, the
+distribution was as follows: 22 missense, 13 frameshift, 8 splicesite, 6 nonsense, 1 synonymous, and 2 exon deletions. These
+findings are largely consistent with established mutation patterns.
+Intellectual disability differed significantly between the TSC1 and
+TSC2 mutation groups (p = 0.048). Notably, hypopigmented
+macules were significantly more frequent in patients with
+identified mutations (combined TSC1/TSC2 incidence: 63%)
+compared to the NMI group (20%) (p = 0.015). In contrast, the
+incidence of hypopigmented macules did not differ between the
+TSC1 and TSC2 subgroups themselves (63% in each). All other
+examined clinical features—including additional cutaneous,
+neurological (non-epileptic), cardiovascular, renal, and ocular
+findings—showed no statistically significant differences among the
+TSC1, TSC2, and NMI groups.
+It is important to acknowledge that this study employed a
+retrospective cross-sectional design, and the clinical features
+reported are based on data obtained at initial diagnosis and
+routine outpatient follow-up visits. Given the age-dependent
+nature of TSC manifestations, the absence of standardized
+longitudinal follow-up may limit the capture of phenotypic
+evolution over time. Future prospective longitudinal studies are
+warranted to systematically delineate the natural history and
+age-related progression of TSC in children.
+In summary, this study confirms the broad genotypic and
+phenotypic heterogeneity of TSC in a pediatric cohort. TSC2
+mutations were more prevalent than TSC1 mutations and were
+associated with a greater number of pathogenic variants and more
+severe clinical manifestations. Although the type and location of
+mutations appeared to correlate with epilepsy risk and disease
+severity, the limited sample size precluded definitive genotypephenotype conclusions. These findings underscore the clinical
+utility of early molecular genetic testing in suspected TSC cases,
+facilitating accurate diagnosis, genetic counseling, and informed
+prenatal planning for affected families. Given the rarity of TSC,
+larger multicenter collaborations are warranted to validate these
+observations
+and
+further
+delineate
+genotype-phenotype
+relationships. Future studies should also consider integrating
+tissue-based genetic testing, when clinically and ethically feasible,
+07
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fped.2026.1795318
+
+Funding
+
+to elucidate the role of somatic mosaicism—particularly in patients
+who remain mutation-negative on standard blood-based assays.
+
+The author(s) declared that financial support was received for
+this work and/or its publication. This research was supported by
+the Natural science Foundation of Jiangsu Province (Grant
+number: BK20241732).
+
+Data availability statement
+The original contributions presented in the study are included
+in the article/Supplementary Material, further inquiries can be
+directed to the corresponding authors.
+
+Acknowledgments
+
+Ethics statement
+
+The authors are sincerely thankful to all the individuals and
+their parents who participated in the study.
+
+The studies involving humans were approved by the Ethics
+Committee of Nanjing Children’s Hospital. The studies were
+conducted in accordance with the local legislation and
+institutional requirements. Written informed consent for
+participation was not required from the participants or the
+participants’ legal guardians/next of kin in accordance with the
+national legislation and institutional requirements.
+
+Conflict of interest
+The author(s) declared that this work was conducted in the
+absence of any commercial or financial relationships that could
+be construed as a potential conflict of interest.
+
+Author contributions
+
+Generative AI statement
+
+XW: Formal analysis, Validation, Investigation, Writing –
+original draft, Data curation, Writing – review & editing. MH: Data
+curation, Supervision, Validation, Conceptualization, Investigation,
+Writing – review & editing. HX: Data curation, Resources, Formal
+analysis, Conceptualization, Methodology, Investigation, Writing –
+original draft. YH: Writing – review & editing, Validation. XM:
+Writing – review & editing, Formal analysis. QZ: Data curation,
+Writing – review & editing. SL: Data curation, Writing – review &
+editing. NG: Visualization, Writing – review & editing. SH: Data
+curation, Writing – review & editing. JY: Data curation, Writing –
+review & editing. ZF: Writing – review & editing, Data curation.
+MD: Visualization, Writing – review & editing. MZ: Project
+administration, Writing – review & editing, Software, Investigation,
+Supervision,
+Resources.
+GZ:
+Conceptualization,
+Project
+administration, Data curation, Supervision, Writing – original draft,
+Investigation, Funding acquisition, Writing – review & editing,
+Resources.
+
+The author(s) declared that generative AI was not used in the
+creation of this manuscript.
+Any alternative text (alt text) provided alongside figures in this
+article has been generated by Frontiers with the support of
+artificial intelligence and reasonable efforts have been made to
+ensure accuracy, including review by the authors wherever
+possible. If you identify any issues, please contact us.
+
+Publisher’s note
+All claims expressed in this article are solely those of the
+authors and do not necessarily represent those of their affiliated
+organizations, or those of the publisher, the editors and the
+reviewers. Any product that may be evaluated in this article, or
+claim that may be made by its manufacturer, is not guaranteed
+or endorsed by the publisher.
+
+References
+1. DiMario FJ Jr, Sahin M, Ebrahimi-Fakhari D. Tuberous sclerosis complex.
+Pediatrclin North Am. (2015) 62:633–48. doi: 10.1016/j.pcl.2015.03.005
+
+andmanagement recommendations from the international tuberous sclerosis
+consensus group. J Am Heart Assoc. (2014) 3:e001493. doi: 10.1161/JAHA.114.001493
+
+2. Sadowski K, Kotulska K, Schwartz RA, Józwiak S. Systemic effects of treatment
+with mTOR inhibitors in tuberous sclerosis complex: a comprehensive review. Jeur
+Acad Dermatol Venereol. (2016) 30:586–94. doi: 10.1111/jdv.13356
+
+7. Potter CJ, Huang H, Xu T. Drosophila Tsc1 functions with to antagonizeinsulin
+signaling in regulating cell growth, cell proliferation, and organ size. Cell. (2001)
+105(3):357–68. doi: 10.1016/S0092-8674(01)00333-6
+
+3. Northrup H, Krueger DA. International tuberous sclerosis complex ConsensusGroup.
+Tuberous sclerosis complex diagnostic criteria update: recommendationsof the 2012
+international tuberous sclerosis Complex consensus conference. Pediatr Neurol. (2013)
+49(4):243–54. doi: 10.1016/j.pediatrneurol.2013.08.001
+
+8. MacKeigan JP, Krueger DA. Differentiating the mTOR inhibitors everolimusand
+sirolimus in the treatment of tuberous sclerosis complex. Neuro Oncol. (2015)
+17:1550–9. doi: 10.1093/neuonc/nov152
+9. Yang HM, Choi HJ, Hong DP. The analysis of mutations and exon deletions at
+TSC2gene in angiomyolipomas associated with tuberous sclerosis complex. Exp
+Mol Pathol. (2014) 97(3):440–4. doi: 10.1016/j.yexmp.2014.09.013
+
+4. Rodrigues DA, Gomes CM, lMC C. Tuberous sclerosis complex. An BrasDermatol.
+(2012) 87:184–96.
+
+10. Sahin M, Henske EP, Manning BD. Advances and future directions for tuberous
+sclerosis complex research: recommendations from the 2015 strategic planning
+conference. Pediatr Neurol. (2016) 60:1–12. doi: 10.1016/j.pediatrneurol.2016.03.
+015
+
+5. Jacks SK, Witman PM. Tuberous sclerosis complex: an update for dermatologists.
+Pediatr Dermatol. (2015) 32:563–70. doi: 10.1111/pde.12567
+6. Hinton RB, Prakash A, Romp RL, Kreger DA, Knilans TK, International Tuberous
+Sclerosis Consensus Group. Cardiovascular manifestations of tuberous sclerosis
+complex and summary of the revised diagnostic criteria and surveillance
+
+Frontiers in Pediatrics
+
+11. Dibble CC, Elis W, MMenon S. TBCld7 is a third subunit of the TSC1-TSC2
+complex upstream of mTORCl. Mol Cell. (2012) 47(4):535–46.
+
+08
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fped.2026.1795318
+
+complex consensus statements. JAMA Dermatol. (2014) 150(10):1095–101. doi: 10.
+1001/jamadermatol.2014.938
+
+12. Sancak Y, Thoreen CC, Peterson TR. PRAS40 Is an insulin-regulated inhibitor of
+the mTORC1 protein kinase. Mol Cel. (2007) 25(6):903–15. doi: 10.1016/j.molcel.
+2007.03.003
+
+25. Balestri R, Neri I, Patrizi A, Angileri L, Ricci L, Magnano M. Analysis of current
+data on the use of topical rapamycin in the treatment of facial angiofibromas
+intuberous sclerosis complex. J Eur Acad Dermatol Venereol. (2015) 29:14–20.
+doi: 10.1111/jdv.12665
+
+13. Northrup H, Aronow ME, Bebin EM, Bissler J, Darling TN, de Vries PJ, et al.
+Updated international tuberous sclerosis complex diagnostic criteria and
+surveillance and management recommendations. Pediatr Neurol. (2021) 123:50–66.
+doi: 10.1016/j.pediatrneurol.2021.07.011
+
+26. Koenig MK, Hebert AA, Roberson J, Samuels J, Slopis J, Woerner A, et al.
+Topicalrapamycin therapy to alleviate the cutaneous manifestations of tuberous
+sclerosis complex: a double-blind, randomized, controlled trial to evaluate the
+safety and efficacy of topically applied rapamycin. Drugs R D. (2012) 12:121–6.
+doi: 10.2165/11634580-000000000-00000
+
+14. Beniczky S, Trinka E, Wirrell E, Abdulla F, Al Baradie R, Alonso Vanegas M, et al.
+Updated classification of epileptic seizures: position paper of the international league
+against epilepsy. Epilepsia. (2025) 66(6):1804–23. doi: 10.1111/epi.18338
+15. Ma XM, Blenis J. Molecular mechanisms of mTOR-mediated translational
+control. Nat Rev Mol Cell Biol. (2009) 10(5):307–18. doi: 10.1038/nrm2672
+
+27. Valerón-Almazán P, Vitiello M, Abuchar A, Kerdel FA. Topical rapamycin
+solutionto treat multiple facial angiofibromas in a patient with tuberous sclerosis.
+Actas Dermo Sifiliogr. (2012) 103:165–6.
+
+16. Manning BD, Cantley LC. Rheb fills a GAP between TSC and TOR. Trends
+Biochem Sci. (2003) 28(11):573–6. doi: 10.1016/j.tibs.2003.09.003
+
+28. Kingswood JC, Bruzzi P, Curatolo P, de Vries PJ, Fladrowski C, Hertzberg C, et al.
+TOSCA—first international registry to address knowledge gaps in the natural history
+and management of tuberous sclerosis complex. Orphanet J Rare Dis.2014:9:182.
+doi: 10.1186/s13023-014-0182-9
+
+17. Kwiatkowski DJ, Manning BD. Tuberous sclerosis: a GAP at the crossroads of
+multiple signaling pathways. Hum Mol Genet. (2005) 14:R251–8. doi: 10.1093/hmg/
+ddi260
+18. Au KS, Williams AT, Roach ES, Batchelor L, Sparagana SR, Delgado MR, et al.
+Genotype/phenotype correlation in 325 individuals referred for a diagnosis of
+tuberous sclerosis complex in the United States. Genet Med. (2007) 9:88–100.
+doi: 10.1097/GIM.0b013e31803068c7
+
+29. Bhatt JR, Richard PO, Kim NS, Finelli A, Manickavachagam K, Legere L, et al.
+Natural history of renal angiomyolipoma (AML): most patients with large
+AMLs>4 cm can be offered active surveillance as an initial management strategy.
+EurUrol. (2016) 70:85–90.
+
+19. Ng KH, Ng SM, Parker A. Annual review of children with tuberous sclerosis.
+Archdis Child Educ Pract Ed. (2015) 100:114–21. doi: 10.1136/archdischild-2013304948
+
+30. Lam HC, Nijmeh J, Henske EP. New developments in the genetics and
+pathogenesis of tumours in tuberous sclerosis complex. J Pathol. (2017)
+241:219–25. doi: 10.1002/path.4827
+
+20. Leung AK, Robson WL. Tuberous sclerosis complex: a review. Pediatrc Health
+Care. (2007) 21(2):108–14. doi: 10.1016/j.pedhc.2006.05.004
+
+31. Kakkar A, Vallonthaiel AG, Sharma MC, Bora G, Panda A, Seth A.
+Compositerenal cell carcinoma and angiomyolipoma in a patient with tuberous
+sclerosis: adiagnostic dilema. Can Urol Assoc J. (2015) 9:E507–10. doi: 10.5489/
+cuaj.2532
+
+21. Schwartz RA, Fernández G, Kotulska K, Jóźwiak S. Tuberous sclerosis complex:
+advances in diagnosis, genetics, and management. Am Acad Dermatol. (2007)
+57(2):189–202. doi: 10.1016/j.jaad.2007.05.004
+
+32. O’Mahony AM, Lynn E, Murphy DJ, Fabre A, McCarthy C.
+Lymphangioleiomyomatosis: a clinical review. Breathe (Sheff). (2020) 16(2):200007.
+doi: 10.1183/20734735.0007-2020
+
+22. Wheless JW, Almoazen H. A novel topical rapamycin cream for the treatment
+offacial angiofibromas in tuberous sclerosis complex. Child Neurol. (2013)
+28:933–6. doi: 10.1177/0883073813488664
+
+33. Curatolo P, Moavero R, de Vries PJ. Neurological and neuropsychiatric aspects of
+tuberous sclerosis complex. Lancet Neurol. (2015) 14:733–45. doi: 10.1016/S14744422(15)00069-1
+
+23. Wataya-Kaneda M, Tanaka M, Hamasaki T, Katayama I. Trends in the prevalence
+of tuberous epidemiological study of 166 Japanese sclerosis complex manifestations:
+anpatients. PLoS One. (2013) 8(5):e63910. doi: 10.1371/journal.pone.0063910
+
+34. Moavero R, Napolitano A, Cusmai R, Vigevano F, Figà-Talamanca L, Calbi G, et al.
+White matter disruption is associated with persistent seizures in tuberous sclerosis
+complex. Epilepsy Behav. (2016) 60(7):63–7. doi: 10.1016/j.yebeh.2016.04.026
+
+24. Teng JM, Cowen EW, Wataya-Kaneda M, Gosnell ES, Witman PM, Hebert AA,
+et al. Dermatologic and dental aspects of the 2012 intermational tuberous sclerosis
+
+Frontiers in Pediatrics
+
+09
+
+frontiersin.org
+
+

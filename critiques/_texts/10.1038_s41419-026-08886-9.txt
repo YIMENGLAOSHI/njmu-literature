@@ -1,0 +1,4340 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42265076），MEDLINE 只收录期刊论文
+# TITLE: Metabolomic profiling delineates the role of adenosine in oocyte quality and embryonic development.
+# JOURNAL: Cell death & disease (2026)
+# DOI: 10.1038/s41419-026-08886-9
+# AFFILIATIONS: State Key Laboratory of Reproductive Medicine and Offspring Health, Nanjing Medical University, Nanjing, Jiangsu, China. | Key Laboratory of Modern Toxicology of Ministry of Education, Nanjing Medical University, Nanjing, Jiangsu, China. [email-redacted]. | State Key Laboratory of Reproductive Medicine and Offspring Health, Center for Global Health, School of Public Health, Nanjing Medical University, Nanjing, Jiangsu, China. [email-redacted].
+# MATCHED: 冯睿芝(生殖医学与子代健康全国重点实验室/研究骨干,high); 陈敏健(公共卫生学院/,high)
+
+www.nature.com/cddis
+
+ARTICLE
+
+OPEN
+
+Metabolomic proﬁling delineates the role of adenosine in
+oocyte quality and embryonic development
+✉
+Jihong Yang1, Hui Wang 2 , Yangbai Li1, Xinyue Zhang1, Ting Feng1, Suying Li1, Yao Chen1, Yuntian Xu3, Ruizhi Feng4,
+✉
+3,5 ✉
+Minjian Chen
+and Yun Qian 1
+
+1234567890();,:
+
+© The Author(s) 2026
+
+Metabolic determinants of oocyte quality and embryonic development remain incompletely understood. Here, we proﬁled
+metabolites in human cumulus cells (CCs) and follicular ﬂuid (FF), validated in two mouse models, and integrated transcriptomics
+with receptor blockade to deﬁne mechanisms. In human CCs, adenosine was higher in cycles yielding fewer high-quality embryos
+and discriminated embryo quality (ROC AUC = 0.75). Conversely, FF adenosine was reduced in the same context. In mice, lowquality oocytes and their associated CCs accumulated adenosine, revealing an intra- vs extracellular disequilibrium. The imbalance
+aligned with reduced expression of the adenosine transporters ENT1/ENT2 and the gap-junction component CX37. Functionally,
+supplementation with exogenous adenosine restored early embryonic development from low-quality oocytes, lowering oxidative
+stress and spindle/chromosome errors via adenosine receptors. Smart-seq2 transcriptomic analysis and functional experiments
+showed partial normalization of programs governing meiosis and cellular stress responses, including correction of CycB1/Cdc27
+(MPF/APC/C) and JNK-linked pathways. Together, we identify adenosine disequilibrium as a metabolic ﬁngerprint of poor oocyte
+competence and show that receptor-mediated adenosine signaling tunes MPF-related and oxidative stress pathways to rescue
+developmental potential. These ﬁndings provide a mechanistic and translational basis for early prediction and culture optimization
+in ART.
+Cell Death and Disease
+
+(2026) 17:724 ; https://doi.org/10.1038/s41419-026-08886-9
+
+INTRODUCTION
+Infertility affects a signiﬁcant proportion of individuals in their
+reproductive years, with approximately 10-15% of couples
+experiencing difﬁculty conceiving [1, 2]. This prevalence remains
+stable and imposes substantial burdens across mental, physical,
+sexual, and social domains, leading to notable social and
+economic challenges [3, 4]. Assisted reproductive technologies
+(ART) have provided hope to many such couples, but success
+depends critically on oocyte and embryo quality [5, 6]. Meanwhile,
+the developmental potential of in vitro maturation (IVM) oocytes
+has been reduced compared with those matured in vivo, underscoring the need for new additives to improve IVM competence
+[7]. However, reliable approaches to predict and enhance oocyte
+quality and embryonic developmental capacity remain limited.
+Understanding the molecular events related to oocyte quality and
+embryonic development is critical for understanding reproduction. Nowadays, metabolism has been indicated as a key
+molecular layer in relation to oocyte developmental competence;
+however, despite advancing methodologies, our understanding of
+how oocyte metabolic function relates to developmental potential
+remains incomplete [7]. Metabolomics, a non-invasive omics
+
+technology, captures the global metabolic footprint of cells and
+their microenvironments [8]. Metabolism is located at the end of
+biological regulation, making metabolomics closer to the phenotype than genomics and proteomics [9, 10]. Delineating key
+metabolic events offers a promising route to early assessment of
+oocyte and embryo quality and to uncover mechanisms underpinning developmental competence [11, 12].
+An increasing number of metabolomic studies have focused on
+oocyte-associated metabolism, investigating metabolites present
+in follicular ﬂuid (FF) and oocyte maturation culture medium
+[13–17]. Additionally, several analyses have been conducted on
+the metabolomics of granulosa cells [18–20]. Granulosa cells
+comprise mural granulosa cells (MGCs) and cumulus cells (CCs)
+[21]; the latter envelop the oocyte and supply metabolites
+essential for both nuclear and cytoplasmic maturation [22, 23].
+Through gap junctions with CCs, the oocyte acquires the
+competence necessary for fertilization and early embryonic
+development [24], and disruptions in this molecular cooperation
+indicate declining oocyte quality [25, 26]. Additionally, the
+characteristics of mitochondria in CCs are also associated with
+embryo quality [27]. Given the close association between CCs and
+
+1
+Reproductive Obstetrics and Gynecology Center, The Second Afﬁliated Hospital of Nanjing Medical University, Nanjing, Jiangsu, China. 2State Key Laboratory of Reproductive
+Medicine and Offspring Health, Department of Histology and Embryology, Nanjing Medical University, Nanjing, Jiangsu, China. 3Key Laboratory of Modern Toxicology of Ministry
+of Education, Nanjing Medical University, Nanjing, Jiangsu, China. 4State Key Laboratory of Reproductive Medicine and Offspring Health, Nanjing Medical University, Nanjing,
+Jiangsu, China. 5State Key Laboratory of Reproductive Medicine and Offspring Health, Center for Global Health, School of Public Health, Nanjing Medical University, Nanjing,
+Jiangsu, China. ✉email: [email-redacted]; [email-redacted]; [email-redacted]
+Edited by Professor Mauro Piacentini
+
+Received: 3 November 2025 Revised: 15 April 2026 Accepted: 14 May 2026
+
+Official journal of CDDpress
+
+J. Yang et al.
+
+2
+the oocyte, metabolites derived from CCs may be used as
+biomarkers to assess oocyte quality and predict developmental
+competence. Despite multiple studies attempting to correlate
+oocyte metabolism with ART outcomes and enhance IVM [7], there
+remains a need for a comprehensive, integrative metabolomic
+approach that simultaneously encompasses CCs, oocytes, and FF.
+Such an approach would provide a novel understanding of the
+metabolic landscape and address the knowledge gap related to
+critical events inﬂuencing oocyte quality and embryonic
+development.
+In this study, we aimed to comprehensively investigate the
+metabolic signature associated with oocyte quality and embryonic
+development. To achieve this goal, we started from CCs, oocytes,
+and FF, systematically integrating metabolomic and transcriptomic analyses of both human and mouse models, exploring the
+mechanism of adenosine transmission between cells, and clarifying the key role of adenosine in regulating oocyte quality and
+embryonic development.
+RESULTS
+Clinical epidemiological characteristics
+In this study, we identiﬁed key metabolites associated with embryo
+quality in human subjects (Fig. 1A). The female participants (mean
+age, 33.333 ± 1.112 years; body mass index (BMI), 22.639 ± 0.483 kg/
+m2) had basal serum follicle-stimulating hormone (FSH) levels of
+7.649 ± 0.432 IU/ml, and anti-Müllerian hormone (AMH) levels of
+4.363 ± 0.528 ng/ml; male partners (mean age, 35.583 ± 1.180 years;
+BMI 24.493 ± 0.577 kg/m2) had semen volume of 2.897 ± 0.216 ml,
+sperm density (* 106/ml) of 59.542 ± 9.599, sperm motility of
+54.726 ± 4.243%, sperm deformity of 92.938 ± 0.918%, and sperm
+fragmentation rate of 13.369 ± 1.279%. The number of retrieved
+oocytes was 9.611 ± 1.320, with a fertilization rate of
+71.236 ± 4.060%. Participants were stratiﬁed by a 40% high-quality
+embryo threshold (grades I–II) [28, 29] (Fig. 1B). No signiﬁcant
+differences were observed between the groups in baseline clinical
+characteristics, except for the high-quality embryo rate. This ﬁnding
+underscored the need for further investigation into metabolomic
+differences to elucidate the underlying mechanisms responsible for
+this disparity (Table 1).
+Metabolomic analysis of human CCs and FF reveals adenosine
+as a key metabolite associated with the quality of the embryo
+related to oocyte developmental potential
+Metabolomic analysis was conducted on human CCs to investigate
+the correlation between metabolites and the rate of high-quality
+embryos. A total of 148 metabolites were measured (Fig. 1C),
+revealing that 26 of these metabolites exhibited a signiﬁcant
+association with the groups based on a high-quality embryo rate of
+40% using logistic regression; subsequent linear regression
+conﬁrmed 15 metabolites (13 with HMDB IDs) remained signiﬁcantly associated (Table 2). Notably, all metabolites, except for
+dodecanoic acid, exhibited higher levels in the group with an
+embryo quality rate of less than 40%. Correlation analysis of the
+metabolome, along with pathway enrichment analysis, pinpointed
+purine metabolism and adenosine as key factors linked to embryo
+quality (Fig. 1D–F). Moreover, changes in adenosine levels in CCs
+and the corresponding receiver operating characteristic (ROC) curve
+indicated its biomarker potential (AUC = 0.7465; Fig. 1G, H). Based
+on these ﬁndings, adenosine was selected as the primary focus for
+further experimental investigations.
+The observation regarding adenosine distribution between CCs
+and oocytes prompted us to investigate further. Due to ethical
+constraints, metabolomic analysis was not conducted on human
+oocytes. To further investigate the distribution of adenosine, we
+performed targeted metabolomic analysis on FF from 30 couples
+in two different rates of high-quality embryo groups with matched
+other factors (Supplementary Table 1). Intriguingly, the relative
+
+adenosine level decreased in FF in the high-quality embryo rate <
+40% group (Fig. 1I), suggesting that the imbalance of intra- and
+extracellular adenosine in CCs is a key signature related to oocyte
+developmental potential in humans.
+Adenosine ameliorates the embryonic development defects of
+low-quality oocytes
+To investigate the potential effects of adenosine on oocyte
+development, we supplemented the medium with adenosine
+during the in vitro aging of low-quality oocytes (Fig. 2A). After 12 h
+of in vitro culture, oocytes exhibited signiﬁcantly lower rates of 2cell, 4-cell, and blastocyst formation compared to fresh controls.
+However, adenosine supplementation signiﬁcantly increased the
+2-cell and blastocyst rates (Fig. 2B–D) and improved blastocyst
+quality by increasing total cell number and reducing apoptotic
+nuclei (Fig. 2E–H). Taken together, our data show that elevating
+extracellular adenosine levels can enhance early embryonic
+development of low-quality oocytes and reduce abnormal
+embryonic apoptosis, highlighting the importance of normal
+extracellular adenosine levels for the oocyte to maintain its
+embryonic developmental potential.
+Adenosine attenuates meiotic defects and oxidative stress in
+low-quality oocytes
+To further explore the underlying mechanism, we conducted
+further experiments to examine the potential of adenosine in
+improving oocyte quality (Fig. 3A). After 12 h in vitro, abnormal
+oocytes morphology increased, whereas adenosine effectively
+reduced the number of abnormal oocytes (Fig. 3B). Previous
+studies have indicated that the decline of oocyte quality is
+characterized by a high frequency of spindle defects and
+chromosomal abnormalities during metaphase [30, 31], adenosine
+reduced both spindle defects and misalignment (Fig. 3C, D).
+Additionally, CM-H2DCFDA and DHE staining demonstrated lower
+reactive oxygen species (ROS) in adenosine-treated aged oocytes
+(Fig. 3E–H), indicating the alleviation of oxidative stress. Collectively, our results suggested that extracellular adenosine supports
+oocytes developmental potential by preserving morphology,
+attenuating meiotic defects, and mitigating oxidative stress.
+Adenosine increases in both CCs and oocytes in two
+independent in vivo models
+To investigate changes in adenosine levels as oocyte quality and
+developmental potential decrease in vivo (Fig. 4A), we established
+mouse models through whole-body X-ray irradiation or intraperitoneal injection of cyclophosphamide (CTX), and determined the
+optimal dosage for subsequent studies. After one week, we
+observed a signiﬁcant decrease in ovarian size and index in both
+the X-ray and CTX models (Fig. 4B–E; Supplementary Fig. 1A, B and
+Fig. 2). Furthermore, the number of primordial, primary, secondary,
+and antral follicles decreased dose-dependently with X-ray
+exposure (Fig. 4F; Supplementary Fig. 1E) and with CTX administration (signiﬁcant at 150 mg/kg for primordial, primary, and
+antral follicles; Fig. 4G; Supplementary Fig. 1F). Additionally,
+superovulated oocyte yields were reduced (Fig. 4H, I; Supplementary Fig. 1C, D). We also assessed the impact of X-ray and CTX on
+meiotic structure assembly in oocytes. Similar to the presence of
+low-quality oocytes with diminished developmental potential
+in vitro, oocytes from both models exhibited chromosome
+misalignment and spindle disorganization (Fig. 4J), with increased
+abnormality rates (Fig. 4K, L). To successfully establish the mouse
+models in vivo, we selected doses of 1 Gy X-ray and 150 mg/kg
+CTX based on the observed dose-dependent relationship between
+treatment and the presence of low-quality oocytes, which
+exhibited similar characteristics to oocytes with diminished
+developmental potential in vitro. Subsequent targeted analysis
+then showed increased adenosine in CCs (Fig. 4M), and elevated
+adenosine in low-quality oocytes in both models (Fig. 4N).
+Cell Death and Disease
+
+(2026) 17:724
+
+J. Yang et al.
+
+3
+A
+
+High quality embryo rate
+
+Two groups CCs
+
+Adenosine
+
+UHPLC-HRMS
+
+Adenosine
+
+FF
+
+NH2
+
+NH2
+N
+
+N
+
+N
+
+N
+
+N
+
+N
+
+O
+
+≥ 40%
+
+HO
+
+N
+
+N
+
+OH
+HO
+
+O
+
+< 40%
+
+HO
+
+OH
+HO
+
+Subjects
+recruitment
+
+B
+
+D
+Grade I
+
+L-Carnitine
+
+Grade II
+
+L-Histidine
+Glycerone phosphate
+3-Ureidopropionate
+Prostaglandin E2
+
+cis-Aconitate
+
+Fumarate
+
+L-Leucine
+
+Urea
+Inosine
+
+(S)-Malate
+Succinate
+
+"3',5'-Cyclic AMP"
+
+L-Tryptophan
+
+Grade IV
+
+L-Phenylalanine
+
+N-(L-Arginino)succinate
+
+Isocitrate
+
+Grade III
+
+2-Phenylacetamide
+
+beta-Alanine
+
+0~1
+1~10 Citrate
+0
+Bridging Centrality
+
+Tryptamine
+
+Key metabolites
+validation
+
+Key metabolites
+identification
+
+Metabolomic
+analysis
+
+Sample
+colletcion
+
+Deoxyinosine
+
+Adenosine
+
+Nicotinamide
+
+D-Glutamate
+
+D-Glucosamine
+6-phosphate
+
+D-Sorbitol
+
+5-Aminolevulinate
+"3alpha,12alpha-Dihydroxy-5beta-cholanate"
+
+Glycine
+
+Folate
+
+3alpha-Hydroxy-5beta-cholanate
+Glycocholate
+Taurine
+
+5'-Methylthioadenosine Adenine D-Glucose 6-phosphate
+
+L-Lysine
+L-Serine
+
+Sphingosine
+
+Cortisone
+
+Spermine
+Taurodeoxycholate
+Arachidonate
+Taurocholate
+Progesterone
+"3alpha,7alpha,12alpha-Trihydroxy-5beta-cholanate"
+Cortisol
+17alpha-Hydroxyprogesterone
+Oxidized glutathione
+Pregnenolone
+Cholesterol
+N-Acetyl-L-glutamate
+5-Oxoproline
+sn-glycero-3-Phosphocholine
+L-Cystine L-Palmitoylcarnitine
+
+C
+
+2.5
+
+Cyanoamino acid metabolism
+
+2.0
+
+Thiamine metabolism
+
+-log(p)
+
+Methane metabqlism
+
+1.5
+
+Butanoate metabolism
+Phenylalanine metabolism
+Fructose and mannose metabolism
+Glycine, serine and threonine metabolism
+
+0.00
+
+F
+
+0.05
+0.10
+Pathway Impact
+
+0.15
+
+Alanine Metabolism
+Beta-Alanine Metabolism
+
+Glycine and Serine Metabolism
+Betaine Metabolism
+
+Glutamate Metabolism
+
+Arginine and Proline Metabolism
+
+Methionine Metabolism
+Purine Metabolism
+Glutathione Metabolism
+Ammonia Recycling
+
+G
+
+I
+6
+
+P = 0.0267
+
+4
+
+2
+
+0
+
+1.00
+
+≥ 40% < 40%
+Rate
+
+2.0
+P = 0.0448
+1.5
+1.0
+0.5
+0.0
+
+≥ 40% < 40%
+Rate
+ROC curve
+
+Perfect classifier
+
+Nucleotide metabolism
+
+0
+−2
+−4
+Z-score
+value
+
+0.75
+
+Better
+
+0.50
+
+2
+
+Sensitivity
+
+4
+
+0.00 0.25
+
+Cofactors
+and vitamins
+
+H
+
+Relative adenosine level in FF
+
+Histidine Metabolism
+Selenoamino Acid Metabolism
+
+Relative adenosine level in CCs
+
+Lipid metabolism
+
+(2026) 17:724
+
+Purine metabolism
+
+1.0
+Carbohydrate metabolism
+
+Cell Death and Disease
+
+Aminoacyl-tRNA biosynthesis
+Arqinine and proline metabolism
+
+Amino acid metabolism
+
+Consistent with animal models, metabolomic data from human
+populations showed a relatively high adenosine level in CCs and a
+low adenosine level in FF in relation to low embryo quality (Fig. 1).
+This indicates an imbalance of intra- and extracellular adenosine
+not only in CCs but also in oocytes.
+
+3.0
+
+E
+Glucosamine 6−phosphate
+Cytidine monophosphate
+L−Proline
+Spermine
+Azelaic acid
+N−Acetylglutamic acid
+Urea
+5'−Methylthioadenosine
+L−Cystine
+D−Glutamic acid
+Oxidized glutathione
+Pyroglutamic acid
+L−Serine
+L−Tryptophan
+3−Methylhistidine
+L−Histidine
+L−Lysine
+5−Hydroxylysine
+Pipecolic acid
+2−Phenylacetamide
+Hippuric acid
+L−Phenylalanine
+Phenylglyoxylic acid
+Salicylic acid
+Quinic acid
+Hypotaurine
+1H−Indole−3−acetamide
+Melatonin
+Tryptamine
+Tryptophanol
+Xanthurenic acid
+Homovanillic acid
+Thyroxine
+L−Leucine
+Ascorbic acid
+D−Glucaric acid
+D−Glucurono−6,3−lactone
+Itaconic acid
+Citric acid
+Cortisone
+Fumaric acid
+Isocitric acid
+L−Malic acid
+Maleic acid
+Succinic acid
+Rhamnose
+Sorbitol
+Dihydroxyacetone phosphate
+Gluconolactone
+Glucose 6−phosphate
+Taurocholic Acid
+Argininosuccinic acid
+Prostaglandin E2
+Docosahexaenoic acid
+N−Oleoylethanolamine
+Hexadecanedioic acid
+Capric acid
+Dodecanoic acid
+Myristic acid
+Glutaric acid
+Glycolic acid
+L−Acetylcarnitine
+L−Carnitine
+L−Palmitoylcarnitine
+1-palmitoyl-phosphatidylcholine
+Glycerophosphocholine
+Cholic acid
+Glycine
+Glycocholic acid
+Taurine
+Deoxycholic acid
+Hyodeoxycholic acid
+Lithocholic acid
+Sphingosine
+Cholesterol
+17−Hydroxyprogesterone
+2−Methoxyestradiol
+2−Methoxyestrone
+5−Aminolevulinic acid
+Androstenedione
+Cortisol
+Creatinine
+Estradiol
+Estrone
+Pregnenolone
+Progesterone
+Testosterone
+Neopterin
+Niacinamide
+Folic acid
+Pantothenol
+Bilirubin
+Retinal
+Riboflavin
+Thiamine
+3'−AMP
+Adenine
+Adenosine
+Cyclic AMP
+Deoxyinosine
+Guanine
+Inosine
+Beta−Alanine
+Cytosine
+Dehydroepiandrosterone
+Deoxycytidine
+L−Dihydroorotic acid
+Orotic acid
+Thymine
+Ureidopropionic acid
+Uridine
+Xanthosine
+
+0.00
+
+Ra
+
+n
+
+m
+do
+
+cla
+
+ss
+
+r
+ifie Worse
+
+Area under ROC curve = 0.7465
+0.25
+
+0.50
+
+0.75
+
+1.00
+
+1 - Specificity
+
+Adenosine transportation gene expression decreases in
+oocytes and CCs causing the imbalance of intra- and
+extracellular adenosine
+We next probed the mechanisms underlying the intra- vs
+extracellular adenosine imbalance (Fig. 5A). Previous studies have
+
+J. Yang et al.
+
+4
+
+Fig. 1 Metabolomic analysis reveals adenosine as a key metabolite in CCs and FF related to embryo quality. A The workﬂow for sample
+collection and metabolome proﬁling is depicted schematically. B Representative images of various grades of embryos. C The heatmap
+presents the distribution of 112 metabolites across distinct groups, categorized by high-quality embryo rate of < and ≥ 40%, within the ﬁve
+primary metabolic pathways: amino acid metabolism, carbohydrate metabolism, lipid metabolism, metabolism of cofactors and vitamins, and
+nucleotide metabolism (n = 12 and 24 for high-quality embryo < and ≥ 40%, respectively). Notably, adenosine exhibited an elevation in CCs
+within the group of high-quality embryos < 40%. D The interconnection of metabolites was assessed using bridging centrality, which
+identiﬁed adenosine as the most crucial node, signifying its signiﬁcance. Metabolites demonstrating a signiﬁcant association with high-quality
+embryos are highlighted in red, with their size indicating the extent of their bridging centrality. Other metabolites with available data are
+colored pink. E Pathway analysis revealed that purine metabolism, encompassing adenosine and glycine, was a critical pathway that exhibited
+alterations. F Enrichment analysis revealed that purine metabolism, speciﬁcally involving adenosine and glycine, was associated with
+signiﬁcant changes in multiple metabolic pathways. G The comparative alterations in adenosine levels within CCs were examined between
+the groups of high-quality embryo rate < and ≥ 40% (n = 12 and 24 for high-quality embryo rate < and ≥ 40%, respectively). H The ROC curve
+analysis demonstrated that adenosine exhibited predictive ability for distinguishing between the two groups. I The relative adenosine level
+was measured in FF obtained from two distinct groups of high-quality embryo rate < and ≥ 40% (n = 15 for each group). Statistical analyses in
+G and I were performed by a two-tailed Student’s t-test, and the data in G and I are visually presented using interquartile range boxplots. The
+upper and lower boundaries of each box correspond to the 75th and 25th percentiles, respectively. Additionally, the median separating the
+inner quartiles is displayed, along with “whiskers” extending from the maximum to the minimum values.
+
+Table 1.
+
+Clinical epidemiological information of participants who provided CCs.
+All (n = 36)
+
+Rate of high-quality embryo < 40%
+(n = 12)
+
+Rate of high-quality embryo ≥ 40%
+(n = 24)
+
+P value
+
+Female factors
+Age (years)
+
+33.333 ± 1.112
+
+32.080 ± 2.013
+
+33.960 ± 1.343
+
+0.435
+
+BMI (kg/m2)
+
+22.639 ± 0.483
+
+21.640 ± 0.907
+
+23.160 ± 0.546
+
+0.137
+
+Basal serum FSH (mIU/ml)
+
+7.649 ± 0.432
+
+7.689 ± 0.534
+
+7.629 ± 0.599
+
+0.949
+
+AMH (ng/ml)
+
+4.363 ± 0.528
+
+3.791 ± 0.969
+
+4.707 ± 0.620
+
+0.410
+
+Male factors
+Age (years)
+
+35.583 ± 1.180
+
+33.670 ± 2.040
+
+36.540 ± 1.418
+
+0.257
+
+BMI (kg/m2)
+
+24.493 ± 0.577
+
+25.540 ± 1.108
+
+23.950 ± 0.650
+
+0.195
+
+Semen volume (ml)
+
+2.897 ± 0.216
+
+2.336 ± 0.285
+
+3.165 ± 0.275
+
+0.072
+
+Sperm density (* 106/ml)
+
+59.542 ± 9.599
+
+64.090 ± 20.820
+
+57.370 ± 10.460
+
+0.749
+
+Sperm motility (%)
+
+54.726 ± 4.243
+
+51.770 ± 9.170
+
+56.140 ± 4.622
+
+0.637
+
+Sperm deformity (%)
+
+92.938 ± 0.918
+
+92.840 ± 1.910
+
+93.080 ± 1.159
+
+0.916
+
+Sperm fragmentation rate
+(%)
+
+13.369 ± 1.279
+
+11.080 ± 2.523
+
+14.850 ± 1.273
+
+0.154
+
+No. of oocyte retrieved
+
+9.611 ± 1.320
+
+6.167 ± 0.860
+
+11.330 ± 1.847
+
+0.064
+
+Rate of fertilization (%)
+
+71.236 ± 4.060
+
+70.760 ± 8.464
+
+71.480 ± 4.525
+
+0.935
+
+Rate of high-quality embryo
+(%)
+
+55.256 ± 5.711
+
+15.228 ± 4.697
+
+75.270 ± 4.113
+
+< 0.001***
+
+Laboratory factors
+
+shown that adenosine carrier proteins, including equilibrative
+nucleoside transporters 1 and 2 (ENT1 and ENT2), are widely
+distributed on the cell membrane and play a role in adenosine
+transport. We found that the mRNA levels of ENT1 and ENT2 were
+signiﬁcantly reduced in CCs and oocytes following X-ray and CTX
+treatment (Fig. 5B–F). Furthermore, the relative mRNA abundance
+of connexin 37 (CX37), a gap junction protein that connects
+oocytes and CCs, was also markedly decreased after X-ray and CTX
+treatment (Fig. 5D, G). Therefore, the imbalanced distribution of
+intra- and extracellular adenosine in low-quality oocytes and their
+CCs could be attributed to the inhibition of adenosine transport
+mediated by adenosine carrier proteins in CCs and oocytes, as well
+as the reduced expression of the CX37 gap junction protein.
+Consequently, adenosine accumulated in CCs and oocytes, while
+its levels decreased in FF.
+Adenosine ameliorates embryonic development defects by
+binding to ARs on the cell membrane
+To investigate the downstream targets of adenosine, we
+conducted a comprehensive analysis to determine whether
+
+adenosine exerts its effects by entering low-quality oocytes or
+by interacting with adenosine receptors (ARs) on the cell
+membrane (Fig. 6A). Targeted analysis of adenosine in oocytes
+revealed no signiﬁcant change in adenosine levels (Fig. 6B), and
+transporter mRNA levels in oocytes were unchanged, indicating
+that adenosine may not exert its effects by direct uptake (Fig. 6C).
+Notably, ARs located on the oocyte membrane serve as receptors
+for adenosine and mediate various biological processes. To further
+examine whether adenosine supplementation functions through
+its receptors, we supplemented the culture medium with
+adenosine in combination with caffeine, an AR antagonist
+[32, 33]. Fertilized oocytes subjected to 12 h with both caffeine
+and adenosine exhibited signiﬁcantly lower numbers of 2-cell and
+blastocyst stage embryos compared to the group treated with
+adenosine alone (Fig. 6D). To conﬁrm the speciﬁcity of these
+results, we also utilized theophylline, another AR antagonist, and
+obtained similar ﬁndings (Fig. 6E). These results collectively
+indicate that adenosine enhances developmental capacity primarily via ARs at the oocyte membrane rather than by increasing
+intracellular adenosine content.
+
+Cell Death and Disease
+
+(2026) 17:724
+
+J. Yang et al.
+
+−0.046
+−0.243
+0.005
+−0.145
+5.369
+1.027
+0.043
+2.348
+HMDB00247
+
+Results from logistic regression.
+b
+Results from linear regression.
+
+Sorbitol
+
+a
+
+−0.001
+
+−0.053
+−0.334
+
+−0.150
+
+0.008
+
+0.047
+
+−0.194
+
+−0.075
+
+8.663
+
+42.048
+1.281
+
+1.026
+0.045
+
+0.025
+
+HMDB00162
+
+HMDB00176
+
+L-Proline
+
+Maleic acid
+
+2.981
+
+(2026) 17:724
+
+7.338
+
+−0.023
+
+−0.044
+−0.314
+
+−0.181
+
+0.011
+
+0.013
+
+−0.179
+
+−0.102
+121.708
+
+13.429
+1.325
+
+1.845
+0.011
+
+4.218
+
+14.985
+
+HMDB00062
+
+HMDB00720
+
+L-Carnitine
+
+Levulinic acid
+
+0.015
+
+0.347
+
+−0.041
+−0.242
+0.007
+−0.141
+9.979
+1.199
+3.460
+HMDB00123
+Glycine
+
+0.022
+
+−0.006
+−0.191
+
+0.034
+0.019
+
+0.038
+
+0.191
+
+−0.098
+4.091
+
+0.765
+0.064
+
+1.059
+0.033
+
+0.017
+0.221
+
+2.082
+HMDB00562
+
+HMDB00638
+
+Creatinine
+
+Dodecanoic acid
+
+−0.003
+
+−0.073
+−0.293
+
+−0.140
+
+0.002
+
+0.042
+
+−0.183
+
+−0.071
+94.517
+
+7.357
+1.319
+
+1.637
+0.015
+
+0.010
+HMDB04461
+
+HMDB04992
+
+Benzamide
+
+Benzocaine
+
+3.115
+
+Cell Death and Disease
+
+12.438
+
+−0.034
+
+−0.003
+−0.141
+
+−0.236
+
+0.042
+
+0.010
+
+−0.072
+
+−0.135
+
+310.070
+
+4.890
+1.008
+
+2.871
+
+HMDB00050
+
+0.048
+
+0.004
+
+2.221
+
+HMDB00479
+3-Methylhistidine
+
+Adenosine
+
+29.838
+
+−0.051
+−0.255
+0.004
+−0.153
+2.254
+HMDB10715
+2-Phenylacetamide
+
+0.038
+
+1.048
+
+4.848
+
+Pb
+Coefﬁcientb
+Upper 95% conﬁdence
+limita
+Lower 95% conﬁdence
+limita
+Pa
+OR
+HMDB ID
+Metabolite
+
+Table 2.
+
+Metabolites related to the rate of high-quality embryos in CCs with consistent results in different regression models.
+
+Lower 95% conﬁdence
+limitb
+
+Upper 95% conﬁdence
+limitb
+
+5
+Adenosine alleviates changes in gene expression involved in
+oxidative stress and meiotic defects pathways of low-quality
+oocytes
+Maternal transcriptome remodeling is crucial for meiotic progression and embryonic development, which involves the repression of
+mRNAs that are active in quiescent oocytes and the activation of
+mRNAs that are repressed [34]. To investigate the molecular
+mechanisms by which adenosine inﬂuences oocyte function, we
+conducted a transcriptome analysis employing Smart-seq2 in
+conjunction with targeted upstream and downstream pathway
+assessments to identify key genes involved (Fig. 7A). The results, as
+shown in Supplementary Fig. 3A, B, reveal signiﬁcant differences in
+gene expression between the Fresh group and the Con group,
+indicating that speciﬁc genes exhibit altered expression in lowquality oocytes subjected to in vitro aging processes (Supplementary Table 2). Gene Ontology (GO) analysis underscored the
+relevance of changes related to cell redox homeostasis and
+microtubule cytoskeleton organization, while Kyoto Encyclopedia
+of Genes and Genomes (KEGG) analysis highlighted pathways
+related to signal transduction —a pattern consistent with ARmediated modulation of oxidative stress and spindle assembly
+(Supplementary Fig. 3C, D). Subsequently, we focused on the
+molecular changes related to adenosine intervention.
+Three groups, namely Fresh, Con, and Ade groups, had 10,936
+genes in common (Fig. 7B). Speciﬁcally, adenosine mitigated the
+dysregulation of 146 up-regulated genes and 136 down-regulated
+genes in low-quality oocytes (Supplementary Table 3). A detailed
+heatmap displayed the expression patterns of these 282 genes
+along with their associated pathways (Fig. 7C). STRING analysis (Fig.
+7D) indicated interconnected modules, with enrichment in meiotic
+process, mitochondrial function, and oxidation processes (Fig. 7E).
+These pathways are highly relevant to the observed low-quality
+oocyte feature with increasing ROS levels and meiotic defects.
+Additionally, the genes were enriched in the regulation of protein
+phosphorylation, which is related to ARs signal regulation through
+cyclic adenosine monophosphate (cAMP) -dependent protein kinase
+A (PKA) pathway. Overall, the transcriptional data provided an
+overview that supported previous ﬁndings, prompting us to further
+investigate the key speciﬁc genes and mechanisms involved.
+To establish the linkage between ARs and meiotic defects/oxidative
+stress, we employed a comprehensive approach that incorporated
+biological pathways, such as the KEGG “Oocyte meiosis” pathway.
+Among the 282 genes analyzed, two downregulated genes, Cyclin B1
+(CycB1, gene name: Ccnb1) and Cell Division Cycle 27 (gene name:
+Cdc27), were found to act as downstream of the cAMP/PKA pathway
+under adenosine and its receptors regulation, which could eventually
+trigger meiotic defects. Additionally, these genes were interconnected
+in the STRING database (Fig. 7D). We also observed an increase in
+c-Jun N-terminal kinase 1 (JNK, gene name: Mapk8), which is a
+downstream molecule of the cAMP/PKA pathway under adenosine
+and its receptors regulation and associated with oxidative stress. The
+key genes JNK, CycB1, and Cdc27 are highlighted in Fig. 7F.
+Quantitative RT PCR conﬁrmed these expression changes (Fig. 7G).
+Furthermore, under the adenosine-rescue condition, we individually
+perturbed the JNK, CycB1 and Cdc27 to test causality. Activation of
+JNK (anisomycin), inhibition of CycB1 activity (Ro-3306), or Cdc27
+inhibition (proTAME) signiﬁcantly increased abnormal spindle and
+chromosome rates compared with adenosine alone (Fig. 7H).
+Consistently, siRNA-mediated knockdown of CycB1 or Cdc27 similarly
+blunted the adenosine-mediated rescue and exacerbated meiotic
+defects (Fig. 7I), with knockdown efﬁciency conﬁrmed by qRT–PCR
+(Fig. 7J). In addition, JNK activation in the presence of adenosine
+markedly elevated ROS levels (Fig. 7J). Collectively, our ﬁndings
+support a model in which adenosine exerts its regulatory effects on
+the meiotic process through cAMP and its downstream signaling PKA,
+thereby inﬂuencing the expression of CycB1 and Cdc27. In addition,
+the upregulation of JNK caused by adenosine signaling induces ROS
+production (Fig. 8).
+
+J. Yang et al.
+
+6
+
+A
+Aging
+process
++Ade
+or not
+
+C
+
+150
+
+154
+161
+
+100
+50
+
+Blastocyst
+Aged
+
+Con
+
+209 76
+
+233 126 105 170
+
+95
+
+73
+
+171
+
+Ade
+
+270 256 247
+10 10 24
+
+G
+150
+
+***
+
+***
+
+100
+
+50
+
+0
+
+E
+
+Fresh
+Aged
+Con
+Ade
+
+***
+
+30
+
+***
+
+20
+
+10
+
+on
+
+ed
+
+C
+
+Ag
+
+sh
+
+0
+
+Fr
+e
+
+F
+
+Rate of apoptosis cells / blastocyst (%)
+
+H
+
+e
+
+0
+
+Ad
+
+Fresh
+
+176
+204 193
+
+Fr
+
+Blastocyst
+
+2-cell
+
+D
+
+85
+
+on
+Ad
+e
+
+4-cell
+
+*
+
+47
+101
+
+ed
+
+2-cell
+
+***
+
+23
+
+200
+
+Fr
+
+0
+
+***
+
+***
+
+C
+
+20
+
+Blastocyst
+Not Blastocyst
+
+es
+Ag h
+ed
+C
+on
+Ad
+e
+
+40
+
+250
+
+4-cell
+Not 4-cell
+
+Ag
+
+60
+
+***
+
+300
+
+2-cell
+Not 2-cell
+
+Fr
+
+80
+
+350
+
+h
+
+***
+
+Fresh
+Aged
+Con
+Ade
+
+es
+
+***
+
+No. of cells per blastocyst
+
+**
+
+es
+h
+Ag
+ed
+C
+on
+Ad
+e
+
+***
+
+Fr
+
+Developmental ratio (%)
+
+100
+
+Embryo quality assessment
+
+IVF
+
+es
+h
+Ag
+ed
+C
+on
+Ad
+e
+
+B
+
+Oocyte collection
+
+No. of embryos at different stages
+
+ICR Mice
+
+Fig. 2 Adenosine restores the developmental potential of embryos derived from low-quality oocytes. A A schematic overview of the
+workﬂow. B The embryonic developmental ratios at different stages were compared among the following groups: Fresh (Fresh control), Aged
+(aging oocytes), Con (aging oocytes with DMSO), and Ade (aging oocytes with adenosine). The data presented are representative of ﬁve
+independent experiments. C The quantiﬁcation of embryos during the developmental process. D Representative images illustrating the
+developmental process of embryos in various experimental groups. E Representative images depicting the total cell count in the blastocyst
+stage. F Representative images depicting apoptotic cells in each blastocyst, highlighted by red arrowheads. G The total cell counts in the
+blastocyst stage. H The rate of apoptotic cells within each blastocyst. Statistical analyses were conducted using one-way ANOVA followed by
+LSD’s multiple comparisons test in (B, G, H) or Fisher’s exact test in (C). Scale bar: 20 μm.
+
+Cell Death and Disease
+
+(2026) 17:724
+
+J. Yang et al.
+
+7
+
+A
+Aging
+process
++Ade
+or not
+
+ICR
+Mice
+
+Oocyte
+collection
+
+Fluorescence
+
+Normal
+
+***
+
+3
+
+300
+
+***
+18
+
+46
+
+38
+
+Con
+
+Ade
+
+DAPI
+
+200
+100
+
+e
+
+50
+
+Merge
+
+20
+
+**
+
+DAPI
+
+95
+
+e
+
+98
+
+on
+
+ed
+
+Ag
+
+es
+
+83
+
+C
+
+65
+
+0
+
+Ad
+
+10
+
+2.0
+
+*
+Merge
+
+1.5
+1.0
+0.5
+
+H
+47
+
+65
+
+on
+Ad
+e
+
+Ag
+
+ed
+
+h
+es
+Fr
+
+65
+
+C
+
+60
+
+0.0
+
+DHE
+
+DCFDA
+
+F
+
+30
+
+Fr
+
+E
+
+*
+
+**
+
+40
+
+h
+
+Spindle/chondriosome defects (%)
+
+Morphology
+
+CM-H2DCFDA
+
+on
+
+Ad
+
+Fr
+
+Ag
+
+ed
+
+346 277 302 319
+
+es
+h
+
+0
+
+C
+
+No. of oocytes
+
+Abnormal
+
+Aged
+
+Oxidative stress
+analysis
+
+α-Tublin
+
+400
+
+C
+
+Fresh
+
+D
+
+B
+
+Meiotic defects
+analysis
+
+G
+**
+
+*
+
+DAPI
+
+2.0
+
+DHE
+
+1.5
+1.0
+
+49
+
+on
+Ad
+e
+
+61
+
+C
+
+Ag
+
+h
+es
+Fr
+
+51
+
+ed
+
+68
+
+0.0
+
+Merge
+
+0.5
+
+Fig. 3 Supplementation with adenosine attenuates meiotic defects and ROS levels in low-quality oocytes. A A schematic overview of the
+workﬂow. B The quantiﬁcation of oocytes displaying normal and abnormal morphology. C The proportions of oocytes exhibiting spindle/
+chromosome defects. D Oocytes were immune-stained with an α-tubulin antibody to visualize the spindles (green) and counterstained with
+propidium iodide (PI) (blue) to observe chromosomes. Scale bar: 5 μm. E Quantiﬁcation of the relative levels of ROS by CM-H2DCFDA
+ﬂuorescence in oocytes. F Representative images depicting CM-H2DCFDA ﬂuorescence (green). Scale bar: 100 μm. G Quantiﬁcation of the
+relative levels of ROS by DHE staining in oocytes. H Representative images depicting DHE ﬂuorescence (red). Scale bar: 100 μm. Statistical
+analyses were conducted using Fisher’s exact test in B or one-way ANOVA followed by LSD’s multiple comparisons test in (C), (E) and (G).
+
+Cell Death and Disease
+
+(2026) 17:724
+
+J. Yang et al.
+
+8
+
+C
+Ovarian Index (%)
+
+Con
+
+0.5Gy
+
+1Gy
+
+0.06
+
+75mg/kg
+
+0.02
+150mg/kg
+
+**
+
+0.06
+0.04
+0.02
+
+0
+
+y
+y y
+n
+Co 0.5G 1G 2G
+
+2500
+
+**
+
+1500
+1000
+500
+0
+
+Co
+
+J
+
+n
+
+kg
+
+kg
+
+g/
+
+m
+75
+
+1
+
+0
+
+y
+n
+y
+y
+Co .5G 1G 2G
+0
+
+g/
+
+m
+50
+
+20
+0
+
+y
+y
+y
+n
+Co .5G 1G 2G
+0
+
+***
+
+900
+600
+300
+0
+
+Co
+
+n
+
+kg
+
+kg
+
+g/
+
+m
+75
+
+g/
+
+m
+50
+
+30
+20
+10
+0
+
+y
+y
+y
+n
+Co .5G 1G 2G
+0
+
+15
+
+80
+60
+40
+20
+0
+
+n
+kg
+kg
+g/
+C o mg/
+m
+75 1 5 0
+
+1Gy
+
+40
+
+40
+
+20
+
+0
+
+y
+y
+y
+n
+Co .5G 1G 2G
+0
+
+*
+
+30
+20
+10
+0
+
+Co
+
+n
+
+kg
+
+g/
+
+m
+75
+
+2Gy
+
+1
+
+m
+50
+
+g/
+
+g/
+
+0m
+
+***
+***
+***
+
+60
+
+I
+
+1
+
+0.5Gy
+
+50
+
+*
+
+40
+
+kg
+
+kg
+
+g/
+
+m
+
+***
+
+60
+
+***
+
+40
+
+20
+
+0
+
+kg
+
+Co
+
+75mg/kg
+
+n
+75
+
+m
+
+g/
+
+kg
+15
+
+0m
+
+kg
+g/
+
+150mg/kg
+
+30
+20
+10
+0
+
+122
+
+72
+
+56
+
+70
+
+y
+y
+y
+n
+Co .5G 1G 2G
+0
+
+M
+80
+
+***
+
+60
+
+**
+
+40
+20
+0
+
+89
+
+118
+
+Co
+
+n
+7
+
+5m
+
+96
+
+kg
+kg
+g/
+g/
+0m
+5
+1
+
+DISCUSSION
+In this study, we conducted a comprehensive metabolome-wide
+study encompassing CCs, oocytes, and FF across human and
+mouse models to identify metabolites associated with high-quality
+embryos. This approach highlighted adenosine as a crucial
+
+N
+8
+
+P = 0.0334
+
+6
+4
+2
+0
+
+Con
+
+X
+
+CTX
+
+Relative adenosine level in oocytes
+
+40
+
+L
+
+***
+***
+***
+
+Relative adenosine level in CCs
+
+50
+
+Spindle/chondriosome defects (%)
+
+K
+
+Spindle/chondriosome defects (%)
+
+DAPI
+
+α-Tubulin
+
+Merge
+
+Con
+
+40
+
+100
+
+1200
+
+***
+
+2000
+
+300
+
+60
+
+50
+
+**
+
+No. of oocytes retrieved
+
+500
+
+*
+
+80
+
+***
+***
+
+No. of oocytes retrieved
+
+1000
+
+H
+
+100
+
+600
+
+n
+75
+
+No. of healthy antral follicles
+
+1500
+
+900
+
+Co
+
+No. of healthy antral follicles
+
+1200
+
+No. of healthy secondary follicles
+
+2000
+
+***
+***
+***
+
+No. of healthy secondary follicles
+
+2500
+
+No. of healthy primary follicles
+
+y
+y
+y
+n
+Co 0.5G 1G 2G
+
+***
+***
+***
+
+**
+
+0.00
+
+0.00
+
+No. of healthy primary follicles
+
+No. of healthy primordial follicles
+No. of healthy primordial follicles
+
+G
+
+E
+Con
+
+0.04
+
+2Gy
+
+F
+
+*
+
+D
+
+***
+**
+
+Ovarian Index (%)
+
+B
+
+P = 0.0278
+3
+
+P = 0.0087
+
+2
+1
+0
+
+Con
+
+X
+
+CTX
+
+metabolite linked to embryo quality. Furthermore, we elucidated
+the underlying mechanism in which low-quality oocytes exhibit
+impaired adenosine exchange due to decreased expression of
+adenosine transporters (ENT1, ENT2) and the gap-junction subunit
+CX37 in both oocytes and CCs. Consequently, this leads to
+
+Cell Death and Disease
+
+(2026) 17:724
+
+J. Yang et al.
+
+Fig. 4 Adenosine levels increase in both CCs and oocytes in X-ray and CTX mouse models of low-quality oocytes. A A schematic overview
+of the workﬂow to establish a relevant mouse model through whole-body X-ray irradiation or intraperitoneal injection of CTX for adenosine
+determination. B Representative images of mouse ovaries in the X-ray model groups. C The ovarian index in the X-ray model groups using the
+formula: Ovarian index = (wet ovary weight/mouse weight) × 100%. D Representative images of mouse ovaries in the CTX model groups.
+E The ovarian index in the CTX model groups. F The four stages of healthy follicles in female mice after exposure to 0, 0.5, 1, and 2 Gy X-ray
+radiation. G The four stages of healthy follicles in female mice after intraperitoneally injected with 0, 75, or 150 mg/kg CTX. H The number of
+oocytes retrieved from the X-ray groups. I The number of oocytes retrieved from the CTX groups. J Oocytes from the control and treatment
+groups were stained with an α-tubulin antibody to visualize the spindles (green) and counterstained with PI (blue) to observe chromosomes.
+Scale bar: 5 μm. K The proportions of oocytes with spindle/chromosome defects in the X-ray groups. L The proportions of oocytes with
+spindle/chromosome defects in the CTX groups. M The relative adenosine levels in CCs of mouse models. N The relative adenosine levels in
+oocytes of mouse models. Statistical analyses were conducted using one-way ANOVA followed by LSD’s multiple comparisons test. The data
+are presented in interquartile range boxplots in M, N.
+
+adenosine accumulation within oocytes and CCs, while depleting
+the intercellular ﬂuid surrounding these cells. Functionally,
+exogenous adenosine restored developmental competence by
+attenuating meiotic defects and oxidative stress through ARs.
+Additionally, transcriptome proﬁling implicated JNK, CycB1, and
+Cdc27 in oocytes as nodes within oxidative stress and meiosisrelated pathways inﬂuenced by adenosine signaling, thereby
+providing molecular insights into the mechanisms by which
+adenosine affects oocyte quality.
+Bidirectional interactions among oocytes, CCs, and FF are crucial
+for oocyte growth, maturation, ovulation, fertilization, and
+embryonic development [35]. Prior work has highlighted the role
+of cAMP and the metabolic interdependence between oocytes
+and CCs, particularly in relation to glucose and lipid metabolism,
+which are critical for oocyte developmental competence [7, 36].
+Our study showed new information regarding changes of intraand extracellular adenosine concentrations in oocytes, CCs, and FF
+related to oocyte quality and embryonic development. Adenosine,
+a ubiquitous signaling molecule and ribonucleotide [37], is
+phosphorylated by adenosine kinase, metabolized for energy
+metabolism, and deaminated by adenosine deaminase to
+generate hypoxanthine, which plays a crucial role in numerous
+metabolic processes [38]. Notably, adenosine has been shown to
+delay the resumption of meiosis, allowing for proper chromosome
+alignment and segregation during oocyte maturation in Bos taurus
+[39]. During this process, adenosine affects mitochondrial function, which is essential for normal oocyte development [39].
+Therefore, it is necessary to further study the effects of adenosine
+on oocyte quality and developmental potential, along with
+underlying mechanisms.
+In our study, we conducted a comprehensive metabolite
+analysis of FF, CCs, and oocytes, revealing an intriguing ﬁnding
+regarding decreased oocyte quality and the associated intra- and
+extracellular distribution defect of adenosine. Adenosine accumulation can disrupt important cellular functions and lead to
+dysregulation; thus, maintaining a balanced adenosine concentration is crucial. Normally, the intra- and extracellular adenosine
+concentrations can be balanced under normal conditions [40].
+However, we found a disruption of this balance in low-quality
+oocytes and their surrounding CCs and FF. Mechanistically,
+adenosine crosses cellular membranes via ENTs, which mediate
+passive, bidirectional ﬂux [41]. ENT1 and ENT2 are pivotal in
+determining the distribution of adenosine between cells and the
+extracellular space [42, 43], and reduced expression of these
+transporters can cause the accumulation of intracellular adenosine
+[44]. A study has demonstrated that in the murine cardiomyocyte
+HL-1 cell line, hypoxic conditions result in increased intracellular
+adenosine levels through ENT1, involving AR-dependent mechanisms [45]. Our study found decreased ENT1 and ENT2 mRNA in
+low-quality oocytes with limited developmental potential and CCs
+in two mouse models, indicating the mechanism underlying the
+imbalance of intra- and extracellular adenosine. Moreover, we
+observed a dramatic reduction in the relative mRNA abundance of
+the gap junction-related gene CX37 between oocytes and CCs in
+Cell Death and Disease
+
+(2026) 17:724
+
+low-quality oocytes. Consequently, CCs were unable to effectively
+transfer small molecular substances like adenosine [46], exacerbating the intra- and extracellular distribution defect of adenosine.
+These ﬁndings provide novel insights into the adenosine
+imbalance among FF, CCs, and oocytes, highlighting its relevance
+to embryonic developmental competence.
+Beyond its nucleotide role, adenosine acts as an extracellular
+signal through G-protein-coupled ARs [47]. On the oocyte
+membrane of Xenopus, endogenous ARs modulate GIRK channels
+via Gi/o [48], and nanomolar adenosine can engage Gi/o and Gs
+signaling during oocyte maturation. Previous reports have
+suggested that exogenous adenosine can delay meiotic resumption by binding to its receptors on CCs through a calciummediated signaling pathway [49]. Furthermore, adenosine can
+directly affect mouse oocytes by binding to receptors like the A2
+receptor, thereby stimulating adenylate cyclase and generating
+elevated levels of cAMP, which subsequently arrests meiosis [50].
+However, the effects of ARs on oocytes are complex, as their
+afﬁnity for adenosine varies among different receptor subtypes,
+and the resultant effects depend on the speciﬁc type of AR
+activated [51]. In our study, we revealed that decreased
+extracellular adenosine levels may act as regulatory molecules
+through ARs, leading to a decline in the oocyte quality and
+embryonic developmental potential. This ﬁnding enhances our
+understanding of the relationship between the adenosine
+signaling pathway and oocyte-related embryonic developmental
+competence.
+Mammalian antral follicle oocytes, which lack glycolysis and
+require ATP for meiotic maturation and embryonic development
+until the blastocyst stage, possess a greater number of
+mitochondria compared to somatic cells and sperm. This
+heightened mitochondrial presence makes oocytes particularly
+susceptible to perturbations that can induce oxidative stress,
+ultimately compromising meiosis [7]. Oxidative stress refers to an
+imbalance between pro-oxidant and antioxidant factors in the
+cellular environment, and it is involved in various physiological
+and pathological processes [52, 53]. Physiological levels of ROS
+support gamete function and development [54], excess ROS leads
+to inﬂammation, oxidative stress, and detrimental effects on
+oocyte function, antioxidant mechanisms, ROS homeostasis, and
+metabolism, as well as lipid peroxidation and mitochondrial
+dysfunction [55, 56]. Studies have demonstrated that ROS-induced
+follicular damage results in oocyte apoptosis, spindle abnormalities, DNA fragmentation, and meiotic defects [57, 58]. Combelles
+et al. have found that the levels of ROS in FF can predict oocyte
+quality and potential embryonic development [59]. The addition
+of antioxidants into the in vitro culture system of oocytes has
+proven to be an effective approach in preventing ROS accumulation [58]. Adenosine possesses antioxidant properties through
+Nrf2 and Bcl-2-mediated induction of oxidative stress-related
+proteins [60], although our adenosine recovery experiments did
+not detect increased intracellular adenosine. Therefore, the
+recovery effect is attributed to adenosine acting through its
+receptors. Interestingly, several subtypes of ARs have the potential
+
+9
+
+J. Yang et al.
+
+130000
+110000
+900000
+700000
+500000
+300000
+100000
+65.0
+
+70.0
+
+75.0
+
+80.0
+
+85.0
+
+90.0
+
+Temperature(。
+C)
+
+95.0
+
+Melt Curve Plot
+150000
+130000
+110000
+900000
+700000
+500000
+300000
+100000
+65.0
+
+70.0
+
+75.0
+
+80.0
+
+85.0
+
+90.0
+
+Temperature(。
+C)
+
+ENT1
+
+95.0
+
+Derivative Reporter (-Rn’)
+
+Melt Curve Plot
+150000
+
+Derivative Reporter (-Rn’)
+
+B
+
+Derivative Reporter (-Rn’)
+
+10
+
+Melt Curve Plot
+110000
+
+900000
+
+700000
+
+500000
+
+300000
+
+100000
+65.0
+
+70.0
+
+ENT2
+
+C
+
+75.0
+
+80.0
+
+85.0
+
+90.0
+
+95.0
+
+Temperature(。
+C)
+
+CX37
+
+D
+
+CX37:275bp
+ENT1:219bp
+ENT2:207bp
+
+Con
+
+X
+
+CTX Con
+
+X
+
+DNA marker
+
+DNA marker
+
+ENT1:219bp
+ENT2:207bp
+
+CTX
+
+Con
+
+X
+
+CTX
+
+Con
+
+X
+
+CTX
+
+Con
+
+X
+
+CTX
+
+Con
+X
+CTX
+2.0
+1.5
+
+**
+**
+
+***
+***
+
+1.0
+0.5
+0.0
+ENT1
+
+ENT2
+
+Adenosine transport-related genes
+
+F
+
+Rn18S:101bp
+
+Con
+X
+CTX
+2.0
+1.5
+
+***
+***
+
+**
+**
+
+1.0
+0.5
+0.0
+
+ENT1
+ENT2
+Adenosine transport-related genes
+
+G
+
+Relative mRNA abundance in oocytes
+
+Relative mRNA abundance in CCs
+
+E
+
+Relative mRNA abundance in oocytes
+
+Rn18S:101bp
+
+***
+***
+
+1.6
+1.2
+0.8
+0.03
+0.02
+0.01
+
+Con
+
+X
+
+CTX
+
+Gap Junction-related gene CX37
+
+Fig. 5 The expression of adenosine transport genes decreases in both X-ray and CTX mouse models of low-quality oocytes. A A schematic
+overview of the workﬂow for the detection of adenosine transporter genes expression in modeling mouse oocytes and CCs. B The melting
+curves of ENT1, ENT2, and CX37. C PCR analysis to assess the mRNA levels of ENT1 and ENT2 in CCs of mouse models. D PCR analysis to assess
+the mRNA levels of ENT1, ENT2, and CX37 in oocytes of mouse models. E The relative mRNA abundance of ENTs in CCs. F The relative mRNA
+abundance of ENTs in oocytes. G The relative mRNA abundance of CX37 in oocytes. Statistical analyses were conducted using one-way
+ANOVA followed by LSD’s multiple comparisons test.
+
+against oxidative stress, indicating that adenosine possesses
+antioxidant properties, may be also through its receptors
+[61, 62]. Therefore, our study combined results from in vitro and
+two in vivo models to characterize oocytes lacking embryonic
+development potential. These oocytes exhibited increased
+
+embryonic apoptosis and oocyte meiotic arrest due to spindle
+defects and chromosome misalignment caused by oxidative
+stress. Remarkably, adenosine was able to alleviate oxidative
+stress and reverse these adverse changes through its receptormediated pathways.
+
+Cell Death and Disease
+
+(2026) 17:724
+
+J. Yang et al.
+
+11
+
+D
+250
+
+** *
+
+150
+100
+
+*
+
+h
+on
+A
+Ad de
+e+
+C
+C
+
+es
+
+C
+
+h
+on
+A
+Ad de
+e+
+C
+
+*
+
+***
+* *
+
+27
+48
+
+200
+63
+82
+
+78
+117
+
+100
+
+111
+106
+152
+171
+
+155
+
+h
+C
+on
+Ad
+Ad e
+e+
+T
+
+209 46 69 44
+
+es
+
+230 100 110 93
+
+Fr
+
+251 135 158 121
+
+h
+C
+on
+Ad
+Ad e
+e+
+T
+
+0
+
+ENT1
+ENT2
+Adenosine transport-related genes
+
+es
+
+0.0
+
+109 114 131
+142 9 24 12
+
+***
+
+Fr
+
+0.5
+
+***
+6
+
+Ad
+
+1.0
+
+es
+
+h
+on
+
+Fr
+1.5
+
+300
+
+h
+
+2.0
+
+*
+
+99
+
+170 38 56 44
+Fr
+
+176 50 84 67
+
+es
+
+Ade
+
+E
+
+82
+80
+
+Fr
+
+76
+
+0
+
+*
+
+47
+
+68
+
+50
+
+Fr
+
+Relative mRNA abundance in oocytes
+
+Con
+
+19
+
+54
+
+Ade
+
+No. of embryos at different stages
+
+C
+
+***
+
+13
+
+es
+
+Con
+
+***
+
+***
+
+200
+
+on
+
+0.0
+
+Not Blastocyst
+
+T
+
+0.5
+
+Not 4-cell
+
+e+
+
+1.0
+
+Not 2-cell
+
+A
+Ad de
+e+
+C
+
+1.5
+
+Blastocyst
+
+e
+
+2.0
+
+4-cell
+
+Ad
+
+No. of embryos at different stages
+
+Relative adenosine level in oocytes
+
+Ade
+
+2-cell
+
+C
+
+Con
+
+C
+
+B
+
+Fig. 6 Adenosine binds to its receptors to improve embryonic development. A A schematic overview of the workﬂow for studying the
+impact of ARs on oocyte IVF. B The adenosine content in oocytes following the addition of DMSO or adenosine through an in vitro aging
+process. C The relative mRNA abundance of adenosine transporter genes ENT1 and ENT2 in oocytes following the addition of DMSO or
+adenosine through an in vitro aging process. D Caffeine mitigated the impact of adenosine on embryonic development (Data represented
+ﬁndings from three independent experiments. Ade+C: aging oocytes with adenosine and caffeine). E Theophylline mitigated the impact of
+adenosine on embryonic development (Data represent ﬁndings from four independent experiments. Ade+T: aging oocytes with adenosine
+and theophylline). Statistical analyses were conducted using a two-tailed Student’s t-test in B, C or Fisher’s exact test in D, E. The data are
+expressed in (B) as interquartile range boxplots.
+
+The process of oocyte meiosis and oxidative stress is regulated
+by gene expression. In female mammals, meiosis occurs over an
+extended period, with germinal vesicle (GV) oocytes initiating
+meiotic resumption, expelling the ﬁrst polar body, and reaching
+metaphase II only after the preovulatory luteinizing hormone
+(LH) surge, thereby becoming ready for fertilization. Due to the
+relatively short lifespan of the mature and fertilizable oocyte
+within the female reproductive tract, precise regulation of the
+timing of oocyte meiotic arrest and maturation is essential [63].
+As meiotic progression requires temporal regulation of gene
+expression and analyzing these genes at mRNA levels may allow
+for elucidating the molecular background [63, 64], we conducted
+transcriptome analysis to identify the molecules linking
+
+Cell Death and Disease
+
+(2026) 17:724
+
+adenosine signal and oocyte meiotic defects in low-quality
+oocytes. When adenosine binds to its receptor, it can modulate
+the activity of adenylate cyclase, leading to alterations in
+intracellular cAMP levels [48]. The changes in cAMP levels
+subsequently inﬂuence downstream signaling pathways, including the activation of PKA [65]. PKA balances the activities of
+Wee1B kinase and Cdc25 phosphatase, and thus regulates the
+activity of cyclin-dependent kinase 1 (Cdk1) [66]. The CycB1 Cdk1
+complex forms the maturation-promoting factor (MPF) complex,
+which plays a pivotal role in oocytes during their maturation [67].
+In the present study, we observed a decreased expression of ARs
+downstream gene CycB1 in low-quality oocytes, which may lead
+to impaired completion of meiosis, fertilization, and subsequent
+
+J. Yang et al.
+
+12
+A
+
+ICR
+Mice
+
+Aging
+process
+
+Oocyte mRNA-Sequencing
+
++Ade
+or not
+
+Transcriptome
+
+Oocyte
+collection
+
+DESeq2
+
+Key genes
+
+Pathway analysis
+
+DEGs
+
+B
+
+Oocyte quality
+&
+Embryonic development
+
+C
+
+from curated databases
+
+Adenosine receptors
+
+Response to ROS
+JNK
+
+530
+235
+
+387
+
+Response to oxidative stress
+
+gene neighborhood
+
+Oxidation-reduction process
+
+1
+0
+
+gene co-occurrence
+
+239
+
+Regulation of transcription
+from RNA polymerase II
+promoter
+
+textmining
+Ade
+Con
+Fresh
+
+499
+
+3
+2
+
+gene fusions
+
+10936
+135
+
+experimentally determined
+
+-1
+CREB
+
+co-expression
+
+-2
+
+protein homology
+
+D
+
+Regulation of
+protein phosphorylation
+
+CycB1
+Cdc27
+
+Meiotic cell cycle
+
+Apoptotic process
+
+Metabolic process
+
+Catabolic process
+
+Mitochondrial translation
+
+Regulation of transcription
+DNA-templated
+Lipid process
+Immune response
+
+E
+Regulation of transcription from RNA polymerase II promoter
+Meiotic cell cycle
+Regulation of protein phosphorylation
+Binding
+Apoptotic process
+Catabolic process
+Regulation of transcription, DNA-templated
+Metabolic process
+Mitochondrial translation
+Oxidation-reduction process
+Lipid process
+Response to reactive oxygen species
+Response to oxidative stress
+Immune response
+Oxidative stress
+
+Others
+
+0
+
+Meiotic defects
+
+F
+
+30
+
+Number of genes
+
+G
+
+***
+
+2
+
+1
+
+n
+
+tiv
+
+at
+
+io
+
+Ad
+
+e
+
+0
+
+n
+tio
+bi
+
+K
+JN
+e+
+
+Ad
++ e
+tiv
+at
+io
+n
+
+Ad
+
+ac
+K
+JN
+
+Ad
+e
+
+dc +
+27
+KD
+
+B1
+
+Ad
++ e
+yc
+C
+
+e
+Ad
+α-Tubulin
+
+60
+
+DAPI
+
+***
+***
+
+80
+
+40
+20
+
+embryonic development. The degradation of CycB1 is regulated
+by the anaphase-promoting complex/cyclosome (APC/C) [68], a
+ubiquitin ligase that marks CycB1 for proteasomal degradation.
+This process results in the deactivation of MPF, allowing the
+oocyte to progress through anaphase II and complete meiosis II
+
+Merge
+
++C
+
+e+
+C
+
+A
+yc de
+B1
+KD
+dc
+27
+KD
+
+0
+
+Ad
+e
+
+Ad
+e
+yc
+B1
+KD
++C
+dc
+27
+KD
+
+0
+
+100
+
+Ad
+
+20
+
+Rate of abnormal chromosome (%)
+
+40
+
++C
+
+0.0
+
+hi
+
+Merge
+
+e+
+JN
+A
+e+ K
+ac de
+C
+Ad ycB tiva
+ti
+e+
+1
+in o n
+C
+h
+dc
+27 ibiti
+in on
+hi
+bi
+tio
+n
+
+***
+
+0.5
+
+Rate of abnormal spindle (%)
+
+1.0
+
+60
+
+Ad
+e
+
+Ad
+
+1.5
+
+**
+**
+
+80
+
+Ad
+e
+
+Ad
+e
+yc
+B1
+KD
+
+0.0
+
+100
+
+Ad
+Ad
+e+
+C
+e
+dc
+27
+KD
+
+0.5
+
+Relative expression level of mRNA Cdc27
+
+1.0
+
+e+
+C
+
+Relative expression level of mRNA CycB1
+
+*
+
+3
+
+ac
+
+0
+
+I
+
+1.5
+
+Relative fluorescence intensity
+
+20
+
+Ade
+
+in
+
+on
+iti
+
+Ad
++ e
+27
+
+ib
+
+C
+
+dc
+
+e
+
+n
+
+K
+
+Ad
+
+io
+
+ac
+
+Ad
++ e
+e
+Ad
+DAPI
+
+40
+
+Ad
+
+Ad
+
+Ad
+
+60
+
+C
+
+0
+
+**
+
+Con
+
+J
+
+Ad
+e
+
+20
+
+*
+
+KD
+
+40
+
+**
+
+Fresh
+
+Ad
+
+60
+
+80
+
+Fresh Con Ade
+
+Fresh Con Ade
+
+α-Tubulin
+
+Rate of abnormal chromosome (%)
+
+**
+***
+***
+
+80
+
+e+
+JN
+A
+e+ K
+ac de
+C
+Ad ycB tiva
+tio
+e+
+1
+i
+n
+C
+dc nhib
+27
+iti
+in o n
+hi
+bi
+tio
+n
+
+Rate of abnormal spindle (%)
+
+100
+
+100
+
+Binding
+
+B1 +
+in
+h
+
+Fresh Con Ade
+
+H
+
+*
+0.5
+
+0.0
+
+0.0
+
+0
+Fresh Con Ade
+
+Relative expression
+
+0.5
+
+**
+
+1.0
+
+yc
+
+Fresh Con Ade
+
+Fresh Con Ade
+
+1
+
+*
+
+at
+
+0.0
+
+**
+
+1.0
+
+tiv
+
+0.5
+
+2
+
+Cdc27
+
+1.5
+
+C
+
+1.0
+
+CycB1
+
+1.5
+
+Relative expression
+
+0.5
+
+0.0
+
+0.0
+
+JNK
+
+JN
+
+0.5
+
+**
+
+1.0
+
+* ***
+
+1.5
+
+Relative expression
+
+1.0
+
+Relative expression
+
+1.5
+
+**
+
+** ***
+
+3
+
+2.0
+
+1.5
+Relative expression
+
+** *
+
+Cdc27
+
+CycB1
+
+JNK
+2.0
+Relative expression
+
+20
+
+10
+
+GO term
+
+[69, 70]. APC/C complex consists of three subcomplexes: a
+scaffolding sub-complex, a catalytic and substrate recognition
+sub-complex, and a tetratricopeptide repeat (TPR) arm. The
+scaffolding subcomplex is composed of APC1, APC4, and APC5;
+the catalytic sub-complex contains APC2, APC11 (the RING ﬁnger
+
+Cell Death and Disease
+
+(2026) 17:724
+
+J. Yang et al.
+
+Fig. 7 Adenosine mitigates alterations in gene expression related to oxidative stress and meiotic defect pathways in low-quality oocytes.
+A A schematic overview of the transcriptomic study workﬂow. B The study consisted of three groups: Fresh, Con, and Ade groups, and the pie
+chart displays that these three groups shared a total of 10,936 genes. C The heatmap displays 282 genes along with their corresponding
+pathways. D A network diagram depicting the relationships among 282 differentially expressed genes. The thickness and number of lines
+connecting two genes reﬂect the closeness and complexity of their relationship. E Pathway enrichment analysis revealed that the set of 282
+genes was predominantly enriched in pathways related to meiotic defects and oxidative stress. F The relative mRNA abundance of key genes,
+including JNK, CycB1, and Cdc27. G The relative mRNA abundance of JNK, CycB1, and Cdc27 in oocytes by RT-PCR. H Representative images
+and quantiﬁcation showing abnormal spindle formation and chromosome misalignment in oocytes treated with adenosine combined with
+anisomycin (JNK activator), Ro-3306 (CycB1 inhibitor), or proTAME (Cdc27 inhibitor). Scale bar, 10 μm. I Representative images and
+quantiﬁcation showing abnormal spindle formation and chromosome misalignment in oocytes treated with adenosine after electroporation
+with siRNAs targeting CycB1 or Cdc27. Scale bar, 10 μm. J Representative images and quantiﬁcation showing increased ROS levels in oocytes
+treated with adenosine followed by anisomycin. Scale bar, 10 μm.
+
+Normal
+
+2
+N
+
+O
+
+N
+
+OH
+
+Ade
+
+Ade
+
+N
+
+A
+
+de
+
+re
+
+ce
+
+r
+
+e
+
+Ade
+
+e
+
+Cytoplasm
+
+Ad
+
+o
+pt
+
+Mitochondria
+
+Ade
+Ade
+Ade
+
+Ad
+e
+
+Ad
+
+e
+
+HO
+
+Ad
+
+Ade
+
+Ade
+
+HO
+
+ATP
+
+Ade
+
+Ade
+
+ENT1
+
+AC
+
+2
+ENT
+
+cAMP
+
+CX37
+
+ROS
+Ade
+
+JNK
+
+Ade
+
+NH
+
+N
+
+Ade
+Ade
+
+Ade
+
+PKA
+
+Ade
+
+p
+
+1
+ENT
+T2
+EN
+
++p
+
+WEE1B
+
+Abnormal
+Ade
+
+Ade
+
+4
+
+e
+Ad
+
+e
+
+Ade
+
+Ad
+
+3
+
+Ade
+
+Ade
+
+Ade
+
+Abnormal Spindle
+
+Cdk1
+CycB1
+
+Ubiquitination
+
+Meiosis II completion
+
+1
+
+Ade
+
+Ade
+
+Ade
+
+ENT1
+
+5 ROS
+
+2
+ENT
+
+MD
+
+1
+
+Embryonic fragmentation
+
+CX37
+
+Blastocyst cells apoptosis
+Ade
+
+p
+MPF
+
+2
+
+MD
+
+Ade
+
+APC/C
+Cdc27
+
+Ade
+Ade
+
+Ade
+
+1
+
+1
+ENT
+T2
+EN
+
+Ade
+
+2
+
+: Pathway unibstructed / blocked
+
+/
+/
+
+: Normal / Abnormal spindle
+
+: Adenosine receptor
+
+ROS:Reactive Oxygen Species
+MD:Meiotic defects
+
+: Adenosine
+
+Fig. 8 The mechanism underlying the effect of adenosine on oocyte quality and embryonic development. The action of adenosine on
+oocyte quality and subsequent embryonic development is mediated by several steps. The downregulation of adenosine transporter genes,
+ENT1 and ENT2, in both oocytes and CCs, as well as the reduced expression of CX37 between oocytes and CCs, leads to the accumulation of
+adenosine within oocytes and CCs while decreasing its levels in FF. Consequently, this decrease in extracellular adenosine impairs its
+interaction with ARs, thereby contributing to the generation of ROS through increased JNK expression and meiotic defects through disrupted
+CycB1 and Cdc27 expression, ultimately compromising oocyte quality and subsequent embryonic development.
+
+protein), and APC10/Doc1; the TPR arm consists of APC3/Cdc27,
+APC6/Cdc16 and APC8/Cdc23, which provides binding sites for
+the scaffolding subunit and one of the co-activators (Cdc20 or
+Cdh1). Activation of PKA leads to the phosphorylation of Cdc20,
+which restricts APC/C activity, potentially by preventing the
+interaction of Cdc20 with some of its substrates [71]. Our
+ﬁndings revealed that decreased expression of ARs downstream
+gene Cdc27 was also observed in low-quality oocytes, potentially
+disrupting APC/C formation and MPF degradation by targeting
+CycB1 and subsequently affecting the completion of meiosis,
+fertilization, and embryonic development. PKA activation can
+induce the phosphorylation and activation of upstream components in the JNK pathway, thereby contributing to JNK activation
+[72]. Activation of JNK can stimulate the expression and activity
+of various ROS-producing enzymes, including NADPH oxidases
+and mitochondria-associated sources, leading to elevated ROS
+levels [73]. In our current study, we observed an increase in JNK
+levels in low-quality oocytes, which can be reversed by
+adenosine intervention, indicating the role of JNK in adenosine
+signaling-induced ROS in low-quality oocytes. Consistently,
+under the adenosine-rescue condition, our functional interventions support JNK, CycB1, and Cdc27 as causal downstream
+effectors of adenosine signaling (Fig. 7H–J).
+In this study, we investigated the potential of adenosine levels
+in CCs as a predictor for embryo quality. Our ﬁndings suggest that
+Cell Death and Disease
+
+(2026) 17:724
+
+CC-derived adenosine may serve as a valuable biomarker for
+assessing embryo quality in ART. Additionally, optimizing the
+culture system could further enhance the quality of oocytes and
+embryos, given the signiﬁcant inﬂuence of the culture environment on their growth and development [74]. During oocyte IVM,
+melatonin can alleviate high levels of oxidative stress and meiotic
+defects caused by high fat [75]. Plant-derived quercetin and Nacetyl-L-cysteine can maintain the quality of oocytes, reduce the
+accumulation of morphological changes and oxidative stress in
+oocytes caused by aging [76, 77]. In our study, we found that
+adenosine levels in FF decrease in relation to low-quality embryos
+and act mainly through ARs on the cell surface. Therefore,
+optimizing the culture system with adenosine may offer promising
+avenues for increasing the developmental potential of low-quality
+oocytes in ART. Future research will focus on elucidating the
+precise molecular mechanisms underlying the biological functions
+of adenosine, with the aim of providing novel theoretical insights
+and practical strategies to advance and innovate ART.
+METHODS
+Human experimentation
+
+Subjects. The study participants were recruited from the Clinical Center of
+Reproductive Medicine at the Second Hospital afﬁliated with Nanjing
+Medical University. A comprehensive questionnaire was administered to
+
+13
+
+J. Yang et al.
+
+14
+collect relevant patient details. The sample size was estimated based on
+the high-quality embryo rate using power analysis (two-tailed α = 0.05,
+power = 80%), with the effect size derived from preliminary experiments.
+Following a thorough explanation of the study and addressing any
+inquiries, a total of 43 subjects (approximately 86.0% of the invited
+individuals) agreed to participate. Written informed consent was signed by
+each participant. Seven patients were excluded from the study due to a
+history of polycystic ovary syndrome, endometriosis, ovarian surgery,
+premature ovarian failure, or chromosomal abnormalities (Supplementary
+Fig. 4A). These exclusion criteria were pre-established prior to analysis. CCs
+were obtained from 36 patients undergoing IVF treatment from November
+2015 to June 2016, with subsequent follow-up on their IVF outcomes.
+During the isolation of oocytes from FF for fertilization, a glass pipette was
+used to excise CCs around approximately 5 ~ 6 oocytes. The collected CCs
+were washed with phosphate-buffered saline (PBS) and stored at −80°C
+prior to analysis. FF samples were obtained from 30 patients undergoing
+IVF treatment from September 2016 to February 2017, following a
+collection process consistent with that of CCs (Supplementary Fig. 4B).
+After oocytes removal, FF was collected and subjected to centrifugation at
+1000 × g for 10 min. The resulting supernatant was carefully collected and
+stored at −80°C for subsequent analysis. Previous metabolomic studies
+have demonstrated that a similar sample size within the population can
+yield valuable insights into metabolic alterations [78, 79].
+
+The classiﬁcation of human high-quality embryos
+Embryo quality was assessed on day 3 based on the number of
+blastomeres and fragmentation rate. Grade I embryos have uniform
+blastomeres and fewer than 5% fragments, Grade II embryos have uniform
+blastomeres and 5–20% fragments, Grade III embryos have non-uniform
+blastomeres and 20–50% fragments, and Grade IV embryos have nonuniform blastomeres and more than 50% fragments (Fig. 1B) [80]. Highquality embryos were identiﬁed by their grading as Grade I and Grade II. To
+determine the rate of high-quality embryos, we calculated the number of
+embryos with Grade I or II ratings, divided by the total number of embryos
+with normal cleavage, and multiplied the result by 100%.
+
+Metabolomic analysis
+The metabolomic analysis was conducted following previously reported
+methods [81]. Brieﬂy, a methanol/water mixture was added to the CCs,
+followed by homogenization in an ice-water bath. Subsequently, ultrasonication was used to disrupt all the cells for 1 min (power: 60%, pulses: 3/
+3). The samples were then centrifuged at 15,000 × g for 15 min at 4˚C, and
+the supernatant was evaporated to dryness. For LC-HRMS analysis, a 10 μl
+aliquot of the reconstituted sample was injected. The LC-HRMS analysis was
+performed using a UPLC Ultimate 3000 system (Dionex) coupled with a
+Q-Exactive mass spectrometer (Thermo Fisher Scientiﬁc, Bremen, Germany).
+The UPLC analysis utilized a multistep gradient with mobile phase A
+containing 0.1% formic acid in ultrapure water and mobile phase B
+consisting of acetonitrile acidiﬁed with 0.1% formic acid, ﬂowing at a rate of
+0.4 ml/min over a 15 min run time. The mass spectrometer operated at a
+resolution of 70,000 using full-scan acquisition ranging from 70 to 1050 m/z.
+To minimize potential bias from the injection order, all samples were
+analyzed randomly. Metabolite identiﬁcation was based on accurate mass
+and retention time compared with commercial metabolite standards.
+
+Targeted adenosine analysis
+The adenosine concentrations in FF and oocytes were quantiﬁed using LCHRMS following the same experimental conditions as described above for
+metabolomic analysis. The mass spectrometer and chromatograph
+parameters remained consistent.
+
+Animal experimentation
+
+Animals. The experimental mice for this study were obtained from the
+Animal Core Facility of Nanjing Medical University (Nanjing, China). Prior to
+the commencement of the experiments, the animals underwent a 1-week
+acclimation period within the facility. Throughout the study, the mice were
+housed in a controlled environment with constant temperature (23 ± 1°C)
+and humidity (53 ± 2%), and maintained on a 12 h light/dark cycle with ad
+libitum access to food and water. Sample size was estimated based on
+preliminary experiments and published data, using oocyte quality and
+embryo development as primary indicators. A sample size of ﬁve mice per
+group was determined to provide adequate statistical power. Mice were
+randomly assigned to experimental groups.
+
+In vitro oocyte collection and culture
+To obtain MII oocytes, 8-week-old female ICR mice were superovulated
+through intraperitoneal injection of 5 IU of pregnant mare serum
+gonadotropin (PMSG) (Ningbo Sansheng, 110044564). After a 48-h interval,
+5 IU human chorionic gonadotropin (hCG) (Ningbo Sansheng, 110041282)
+was injected intraperitoneally. The super-ovulated mice were euthanized
+14 h after hCG injection. Oviductal ampullae were carefully torn in M2
+medium (Sigma-Aldrich, M7167) to release cumulus-oocyte complexes
+[82], and CCs were removed by a 5-min incubation in hyaluronidase
+(Sigma-Aldrich, H1115000). Subsequently, the oocytes were washed three
+times in M2 medium to ensure complete removal of the CCs. Following the
+washing steps, cumulus-free oocytes were cultured in M2 medium under a
+5% CO2 atmosphere at 37 °C.
+
+Adenosine treatment, AR antagonist, and key gene
+intervention
+
+In the adenosine treatment protocol, a concentration of 10 μM adenosine
+(Sigma-Aldrich, A9251, purity ≥ 99%), dissolved in dimethyl sulfoxide
+(DMSO, Sigma-Aldrich, D8418), was supplemented to the culture medium
+[83]. The oocytes in the solvent control group were exposed to an
+equivalent volume of DMSO. To induce aging, fresh MII denuded oocytes
+were cultured at a density of approximately 40 oocytes per 100 μl drop in
+M2 medium. The control group received M2 medium with DMSO (solvent
+control), while the experimental group was treated with M2 medium
+supplemented with 10 μM adenosine, all under mineral oil (Sigma-Aldrich,
+M8410) for a duration of 12 h. Adenosine was initially dissolved in DMSO,
+and subsequently diluted to a ﬁnal concentration of 10 μM with M2
+medium. Additionally, the AR antagonist group was supplemented with
+either 10 μM caffeine (Sigma-Aldrich, 205548, purity ≥ 99%) or theophylline
+(Sigma-Aldrich, T1633, purity ≥ 99%), in accordance with the treatment
+provided to the experimental group. The key gene reversal group was
+supplemented with individual treatment with 100 nM anisomycin (MedChemExpress, HY-18982, purity 99.82%) [84], 500 nM Ro-3306 (MedChemExpress, HY-12529, purity 99.57%) [85] or 5 nM proTAME
+(MedChemExpress, HY-124955, purity 97.33%) [86] to activate JNK and
+inhibit CycB1 and Cdc27, in accordance with the treatment provided to the
+experimental group. The key gene knockdown group was also supplemented, in accordance with the treatment provided to the experimental
+group. Denuded oocytes were randomized to siCycB1, siCdc27, or nontargeting control siRNA groups (~30–50 oocytes/group/replicate; two
+biological replicates). Oocytes were mixed with siRNA (150 nM, IBSBio,
+Shanghai, China) in electroporation buffer and electroporated in a Lonza
+4D-Nucleofector 16-well Nucleocuvette (10 μL/well) using a mild shortpulse program [87, 88].
+
+In vitro fertilization
+Sperm samples were retrieved from the cauda epididymides of male ICR
+mice and capacitated in fertilization medium (Human Tubal Fluid
+containing 1% BSA) for 1.5 h at 37°C and 5% CO2 under mineral oil. Prior
+to completing the capacitation process, oocytes that had been aged for
+12 h were washed and transferred to the fertilization medium. Additionally,
+freshly released oocytes were also fertilized and used as a control.
+Approximately 4-5 μl of capacitated sperm were added to the fertilization
+dishes of both the control and experimental groups. Following a
+fertilization period of 4–5 h, the oocytes were washed three times using
+human tubal ﬂuid (HTF, Irvine Scientiﬁc, 90125) and incubated overnight
+until they reached the 2-cell stage. On the morning of day 3, the 2-cell
+embryos progressed to the 4-cell stage and were then transferred to preequilibrated KSOM medium (Millipore, MR-020P-D). On days 4 and 5, the
+4-cell embryos had reached the morula and blastocyst stages, respectively.
+
+Evaluation of blastocyst quality
+
+To evaluate the quality of blastocysts, they were ﬁxed in a solution
+consisting of 4% paraformaldehyde in PBS for 30 minutes at room
+temperature. Subsequently, the blastocysts were washed three times for
+5 min each, using PBS containing 0.1% Tween-20 and 0.01% Triton X-100.
+The nuclear status of cells present within the blastocysts was then
+visualized by staining with Hoechst 33342 stain (Beyotime, C1022), or cell
+apoptosis-Hoechst (Beyotime, C0003) at room temperature, for a period of
+5 min. After a brief washing step, the blastocysts were mounted on glass
+slides in a drop of polyvinylpyrrolidone anti-fade medium (Beyotime,
+P0123). Finally, the blastocysts were examined using a Zeiss LSM 700 laser
+scanning confocal microscope.
+
+Cell Death and Disease
+
+(2026) 17:724
+
+J. Yang et al.
+
+15
+Spindle and chromosome alignment detection
+
+For spindle staining, MII oocytes were ﬁrst ﬁxed with 4% paraformaldehyde
+in PBS at room temperature for 30 min. Subsequently, the oocytes were
+transferred to membrane permeabilization using a solution of 0.5% Triton
+X-100 in PBS at 37 °C for 30 min. Following this, the oocytes were blocked
+in a solution composed of PBS with 1% BSA, 0.1% Tween-20, and 0.01%
+Triton X-100 at room temperature for 1 h. The oocytes were then
+incubated overnight at 4 °C with anti-α-Tubulin-FITC antibody (SigmaAldrich, F2168) at a dilution of 1:500 in blocking buffer. After incubation,
+the oocytes were washed three times for 5 min each, using PBS containing
+0.1% Tween-20 and 0.01% Tritonx-100. The nuclear status of the oocytes
+was visualized by staining with Hoechst 33342 (Beyotime, C1022) at room
+temperature for 5 min. Following a brief washing step, the oocytes were
+mounted on glass slides in a drop of polyvinylpyrrolidone anti-fade
+medium (Beyotime, P0123). Finally, the oocytes were examined using a
+Zeiss LSM 700 laser scanning confocal microscope.
+
+Measurement of the intracellular ROS level
+To assess the level of intracellular ROS, we utilized 5-(and-6)-chloromethyl2′,7′-dichlorodihydroﬂuorescein diacetate (CM-H2DCFDA, Invitrogen) and
+dihydroethidium (DHE, Vigorous Biotechnology). MII oocytes from distinct
+treatment groups were subjected to a 30–40 min incubation at 37 °C in M2
+medium containing 5 μM CM-H2DCFDA or 25 μM DHE. Following this, the
+oocytes underwent these washes, and their nuclei were stained with
+Hoechst 33342 at room temperature for 5 min. Subsequently, after a brief
+washing step, the oocytes from both the control and experimental groups
+were positioned within the same dishes, and imaging was conducted
+using a Zeiss LSM 700 confocal microscope with consistent scanning
+parameters. ImageJ software (NIH) was employed to evaluate the
+ﬂuorescence intensity of the oocytes. The ﬂuorescence intensity of every
+oocyte was quantiﬁed, and the average level across all measurements was
+compared between the control and experimental groups.
+
+In vivo treatment and ovarian histomorphometric analysis
+A model of diminished oocyte quality in female mice was developed through
+exposure to X-ray radiation or treatment with CTX, following a documented
+protocol [89, 90]. Seven-week-old female ICR mice were subjected to X-ray
+doses of 0, 0.5, 1, or 2 Gy, or received intraperitoneal injections of CTX at
+doses of 0, 75, or 150 mg/kg. Subsequently, the mice were maintained on a
+standard diet for 1 week before being humanely euthanized.
+After euthanasia of the mice, ovarian tissue was extracted and ﬁxed in 4%
+paraformaldehyde in PBS for 24 h, followed by preservation in 70% ethanol
+until embedding in parafﬁn. The embedded ovarian tissue samples were
+serially sectioned at a thickness of 5 μm through the entire tissue.
+Subsequently, the sections were stained with hematoxylin and eosin. An
+observer, blinded to the treatment groups, quantiﬁed the ovarian follicles
+using light microscopy. The follicles were categorized as primordial,
+primary, secondary, or antral. Primordial, primary, and secondary follicles
+were counted in every ﬁfth serial section. To prevent duplication, primordial
+and small primary follicles were only tallied when the oocyte nucleus was
+clearly visible, while larger primary and secondary follicles were only tallied
+when the oocyte nucleolus was clearly visible. Antral follicles were tracked
+through every section, ensuring each antral follicle was counted only once.
+
+Extraction of total RNA, reverse transcription into cDNA, and
+quantitative RT-PCR
+To extract total RNA from oocytes and CCs, a RNeasy Plus Micro kit (QIAGEN
+GmbH, 74034) was utilized. The extracted RNA was reverse-transcribed into
+complementary DNA (cDNA) using the Superscript III reverse transcriptase
+enzyme (Takara Bio Inc., Otsu, Shiga, Japan). A housekeeping gene,
+glyceraldehyde-3-phosphate dehydrogenase (GAPDH), was employed as an
+internal control. The primer sequences used in this study are listed in
+Supplementary Table 4, and the corresponding melting curves are presented in
+Fig. 5B. Gene expression was detected through the use of qPCR SYBR Green
+Master Mix (Vazyme Biotech Co., Q111-02). Data were analyzed using the 2-ΔΔCT
+method, and mRNA abundance was evaluated relative to an internal control.
+
+Agarose gel electrophoresis
+Agarose (Biosharp, Hefei, China, #BS081-100g) weighing 1.6 g was
+dissolved in 80 ml of 1× TAE buffer (Biosharp, Hefei, China, #BL533A)
+and heated until fully dissolved. The solution was allowed to cool to
+approximately 50 °C before 10 μl of Goldview nucleic acid dye (Biosharp,
+Hefei, China, #BS357A) was added and mixed thoroughly. The prepared
+Cell Death and Disease
+
+(2026) 17:724
+
+agarose solution was then poured gently into the electrophoresis tank
+along the walls, with the comb inserted immediately to create wells. After
+gel solidiﬁcation, the comb was carefully removed, and the gel plate was
+placed in the electrophoresis tank. Electrophoresis solution was added,
+followed by the appropriate volume of PCR product and loading buffer
+into the sample wells, while marker wells were designated as control wells.
+Adding electrophoresis solution, adding appropriate volume of PCR
+products, corresponding primers (Supplementary Table 4), and sample
+loading buffer in the sample hole, control hole is appropriate volume of
+PCR products, Rn18S, and sample loading buffer. Gel electrophoresis was
+performed using a gel imaging system (BIO-RAD, USA) under the following
+conditions: 110 V for 40 min, with subsequent visualization of outcomes.
+
+Transcriptomic analysis
+Oocytes from fresh, aged, and adenosine-treated groups were collected for
+Smart-seq2 transcriptome assay. Each sample contained 80-100 oocytes,
+which were lysed in a buffer comprising lysis buffer and RNase inhibitor.
+Total RNA was extracted using TRIzol® Reagent (Invitrogen) and treated with
+DNase I (TaKaRa) to remove genomic DNA. Following RNA quality
+assessment and quantiﬁcation, transcriptome libraries were generated using
+the Clontech-SMART-Seq™ v4 Ultra™ Low Input RNA Kit with 10 ng of total
+RNA, subsequently sequenced using the Illumina NovaSeq 6000 sequencer
+(2×150 bp read length) to produce paired-end RNA-seq libraries. The
+expression level of each gene was quantiﬁed using the transcripts per million
+reads (TPM) method, and differential expression analysis was performed
+using DESeq2, with DEGs having a P-adjust < 0.05 with a Benjamini &
+Hochberg (BH) method considered as signiﬁcantly differentially expressed
+genes. Furthermore, functional enrichment analyses, including GO (Gene
+Ontology, http://www.geneontology.org) and KEGG (Kyoto Encyclopedia of
+Genes and Genomes, http://www.genome.jp/kegg/), were performed to
+identify signiﬁcantly enriched GO terms and metabolic pathways compared
+with the whole-transcriptome background. The genes associated with
+oocyte aging and adenosine action were intersected to identify targets
+inﬂuenced by adenosine in mitigating oocyte aging. A Venn diagram was
+constructed using the bioinformatics platform jvenn (http://
+jvenn.toulouse.inra.fr/app/index.html), while the protein-protein interaction
+(PPI) network of common target genes was obtained from the STRING
+database (https://string-db.org/), limited to Mus musculus and requiring a
+combined score > 0.7. The Cytoscape 3.8.2 software was used to visualize
+and construct the PPI network. To identify key genes involved in the
+processes studied, we used a comprehensive approach that incorporated
+biological pathways, speciﬁcally analyzing the KEGG “Oocyte meiosis”
+pathway to determine genes downstream of the AR/cAMP/PKA pathway
+and upstream of meiotic defects and oxidative stress.
+
+Statistical analysis
+Statistical analysts were blinded to group allocation during data analysis for
+both the clinical cohort and animal experiments. Linear and logistic regression
+models were used to explore the relationship between metabolomic data in
+human CCs and the rate of high-quality embryos. In the linear regression
+model, the rate of high-quality embryos was treated as a continuous variable,
+while in the logistic regression model, it was treated as a binary variable. In the
+logistic regression analysis, two groups were formed based on a cutoff rate of
+40% for high-quality embryos, resulting in matched groups with a 2:1 ratio for
+comparison. The classiﬁcation was informed by data from normal control
+groups from other reproductive centers [28, 29]. Statistical differences between
+the two groups were evaluated using a two-tailed Student’s t-test, while
+comparisons among three or more groups were assessed using ANOVA
+followed by Dunnett’s test. The constituent ratios between groups were
+compared using Fisher’s exact test. Levene’s test was used to assess the
+homogeneity of variances prior to parametric tests. Normality was assessed
+using the Shapiro-Wilk test prior to parametric analyses. The dose-effect
+relationship between X-ray and CTX treatment dosages and oocyte quality
+indices was examined through Spearman correlation analysis. Statistical
+analyses were performed using Stata statistical software (Version 9.2, Stata
+Corp, LP, Lakeway Drive, College Station, TX, USA) and GraphPad Prism
+(GraphPad Software). The results are presented as mean ± s.e.m. (standard
+error of the mean), and statistical signiﬁcance was deﬁned as P < 0.05 (*
+P < 0.05, ** P < 0.01, *** P < 0.001).
+
+DATA AVAILABILITY
+Source data, including all metabolomic data, are provided as a Source Data ﬁle. The
+Smart-seq2 datasets generated during the current study are available in the
+
+J. Yang et al.
+
+16
+Sequence Read Archive, accession code PRJNA1127060. All other unprocessed data
+supporting the ﬁndings of this study are available from the corresponding authors
+upon reasonable request.
+
+REFERENCES
+1. Mackay A, Taylor S, Glass B. Inequity of access: scoping the barriers to assisted
+reproductive technologies. Pharmacy. 2023;11:17.
+2. Rodak K, Kratz EM. PUFAs and their derivatives as emerging players in diagnostics
+and treatment of male fertility disorders. Pharmaceuticals. 2023;16:723.
+3. Hisano M, Nakagawa K, Ono M, Yoshino O, Saito T, Hirota Y, et al. Multicenter,
+2-dose single-group controlled trial of tacrolimus for the severe infertility
+patients. Medicine. 2023;102:e34317.
+4. Tome M, Zwahlen E. Lived experience of infertility and in vitro fertilisation
+treatment. Aust J Gen Pr. 2023;52:295–7.
+5. Si K, Huang B, Jin L. Application of artiﬁcial intelligence in gametes and embryos
+selection. Hum Fertil. 2023;26:757-77.
+6. Tan TCY, Dunning KR. Non-invasive assessment of oocyte developmental competence. Reprod Fertil Dev. 2022;35:39–50.
+7. Richani D, Dunning KR, Thompson JG, Gilchrist RB. Metabolic co-dependence of
+the oocyte and cumulus cells: essential role in determining oocyte developmental competence. Hum Reprod Update. 2021;27:27–47.
+8. Kennedy AD, Wittmann BM, Evans AM, Miller LAD, Toal DR, Lonergan S, et al.
+Metabolomics in the clinic: A review of the shared and unique features of
+untargeted metabolomics for clinical research and clinical testing. J Mass Spectrom. 2018;53:1143–54.
+9. Oh JW, Kim SK, Cho KC, Kim MS, Suh CS, Lee JR, et al. Proteomic analysis of
+human follicular ﬂuid in poor ovarian responders during in vitro fertilization.
+Proteomics. 2017;17:1600333.
+10. Guijas C, Montenegro-Burke JR, Warth B, Spilker ME, Siuzdak G. Metabolomics
+activity screening for identifying metabolites that modulate phenotype. Nat
+Biotechnol. 2018;36:316–20.
+11. Liu L, Yin TL, Chen Y, Li Y, Yin L, Ding J, et al. Follicular dynamics of glycerophospholipid and sphingolipid metabolisms in polycystic ovary syndrome
+patients. J Steroid Biochem Mol Biol. 2019;185:142–9.
+12. Nel-Themaat L, Nagy ZP. A review of the promises and pitfalls of oocyte and
+embryo metabolomics. Placenta. 2011;32:S257–63.
+13. Liu R, Bai S, Zheng S, Zhu X, Zhang Y, Xu B, et al. Identiﬁcation of the Metabolomics Signature of Human Follicular Fluid from PCOS Women with Insulin
+Resistance. Dis Markers. 2022;2022:6877541.
+14. Yang J, Feng T, Li S, Zhang X, Qian Y. Human follicular ﬂuid shows diverse
+metabolic proﬁles at different follicle developmental stages. Reprod Biol Endocrinol. 2020;18:74.
+15. Eldarov C, Gamisonia A, Chagovets V, Ibragimova L, Yarigina S, Smolnikova V,
+et al. LC-MS Analysis Revealed the Signiﬁcantly Different Metabolic Proﬁles in
+Spent Culture Media of Human Embryos with Distinct Morphology, Karyotype
+and Implantation Outcomes. Int J Mol Sci. 2022;23:2706.
+16. He Y, Wang X, Liu Q, Liu H, Yang S. Exploring the mechanism of clomiphene
+citrate to improve ovulation disorder in PCOS rats based on follicular ﬂuid
+metabolomics. Naunyn Schmiedebergs Arch Pharmacol. 2024;397:2281-96.
+17. Hood RB, Liang D, Tan Y, Ford JB, Souter I, Chavarro JE, et al. Serum and follicular
+ﬂuid metabolome and markers of ovarian stimulation. Hum Reprod.
+2023;38:2196-207.
+18. Sammad A, Hu L, Luo H, Abbas Z, Umer S, Zhao S, et al. Investigation of metabolome underlying the biological mechanisms of acute heat stressed granulosa
+cells. Int J Mol Sci. 2022;23:2146.
+19. He R, Zhao Z, Yang Y, Liang X. Using bioinformatics and metabolomics to identify
+altered granulosa cells in patients with diminished ovarian reserve. PeerJ.
+2020;8:e9812.
+20. Gao EM, Turathum B, Wang L, Zhang D, Liu YB, Tang RX, et al. The Differential
+Metabolomes in Cumulus and Mural Granulosa Cells from Human Preovulatory
+Follicles. Reprod Sci. 2022;29:1343–56.
+21. Grondahl ML, Andersen CY, Bogstad J, Borgbo T, Boujida VH, Borup R. Speciﬁc
+genes are selectively expressed between cumulus and granulosa cells from
+individual human pre-ovulatory follicles. Mol Hum Reprod. 2012;18:572–84.
+22. Martínez-Moro Á, González-Brusi L, Querejeta-Fernández A, Padilla-Ruiz E, GarcíaBlanco J, Bermejo-Álvarez P. Metabolomics analysis of human cumulus cells
+obtained from cumulus-oocyte complexes with different developmental potential. Hum Reprod. 2023;38:2187-95.
+23. Catandi GD, Bresnahan DR, Peters SO, Fresa KJ, Maclellan LJ, Broeckling CD, et al.
+Equine maternal aging affects the metabolomic proﬁle of oocytes and follicular
+cells during different maturation time points. Front Cell Dev Biol. 2023;11:1239154.
+24. Zhao Y, Namei E, Yang B, Bao X, Sun W, Subudeng G, et al. Cyclic AMP mediates
+ovine cumulus-oocyte gap junctional function via balancing connexin 43
+expression and phosphorylation. Endocr Connect. 2023;12:e230337.
+
+25. Lopez-Arellano P, Lopez-Arellano K, Luna J, Flores D, Jimenez-Salazar J, Gavia G,
+et al. Perﬂuorooctanoic acid disrupts gap junction intercellular communication
+and induces reactive oxygen species formation and apoptosis in mouse ovaries.
+Environ Toxicol. 2019;34:92–8.
+26. Herta AC, Akin N, Segers I, Billooye K, Smitz J, Anckaert E. Mouse oocytes restore
+antral stage partial mechanical denudation in vitro. Reproduction. 2023;166:36981.
+27. Lu X, Liu Y, Xu J, Cao X, Zhang D, Liu M, et al. Mitochondrial dysfunction in
+cumulus cells is related to decreased reproductive capacity in advanced-age
+women. Fertil Steril. 2022;118:393–404.
+28. Zhao HC, Ding T, Ren Y, Li TJ, Li R, Fan Y, et al. Role of Sirt3 in mitochondrial
+biogenesis and developmental competence of human in vitro matured oocytes.
+Hum Reproduction. 2016;31:607–22.
+29. Yao Q, Liang Y, Shao Y, Bian W, Fu H, Xu J, et al. Advanced glycation end product
+concentrations in follicular ﬂuid of women undergoing IVF/ICSI with a GnRH
+agonist protocol. Reprod biomed online. 2018;36:20–5.
+30. Zhang T, Zhou Y, Li L, Wang HH, Ma XS, Qian WP, et al. SIRT1, 2, 3 protect mouse
+oocytes from postovulatory aging. Aging. 2016;8:685–96.
+31. Yang Q, Dai S, Luo X, Zhu J, Li F, Liu J, et al. Melatonin attenuates postovulatory
+oocyte dysfunction by regulating SIRT1 expression. Reproduction.
+2018;156:81–92.
+32. Yoon JJ, Danesh-Meyer HV. Caffeine and the eye. Surv Ophthalmol. 2019;64:33444.
+33. Zhang Y, Dai Y, Wen J, Zhang W, Grenz A, Sun H, et al. Detrimental effects of
+adenosine signaling in sickle cell disease. Nat Med. 2011;17:79–86.
+34. Gonzalez XV, Almutlaq A, Gupta SS. Systematic review of mRNA expression in
+human oocytes: understanding the molecular mechanisms underlying oocyte
+competence. J Assist Reprod Genet. 2023;40:2283–95.
+35. Turathum B, Gao EM, Chian RC. The Function of Cumulus Cells in Oocyte Growth
+and Maturation and in Subsequent Ovulation and Fertilization. Cells.
+2021;10:2292.
+36. Ozturk S. Molecular determinants of the meiotic arrests in mammalian oocytes at
+different stages of maturation. Cell Cycle. 2022;21:547–71.
+37. Flinn AM, Gennery AR. Adenosine deaminase deﬁciency: a review. Orphanet J
+Rare Dis. 2018;13:65.
+38. Garcia-Gil M, Camici M, Allegrini S, Pesi R, Petrotto E, Tozzi MG. Emerging Role of
+Purine Metabolizing Enzymes in Brain Function and Tumors. Int J Mol Sci.
+2018;19:3598.
+39. Caballero J, Blondin P, Vigneault C, Sirard MA, Richard FJ. The use of adenosine to
+inhibit oocyte meiotic resumption in Bos taurus during pre-IVM and its potential
+to improve oocyte competence. Theriogenology. 2020;142:207–15.
+40. Camici M, Garcia-Gil M, Tozzi MG. The Inside Story of Adenosine. Int J Mol Sci.
+2018;19:784.
+41. Le TT, Berg NK, Harting MT, Li X, Eltzschig HK, Yuan X. Purinergic signaling in
+pulmonary inﬂammation. Front Immunol. 2019;10:1633.
+42. Aherne CM, Collins CB, Rapp CR, Olli KE, Perrenoud L, Jedlicka P, et al. Coordination of ENT2-dependent adenosine transport and signaling dampens mucosal
+inﬂammation. JCI Insight. 2018;3:e121521.
+43. Säll C, Koncsos G, Klukovits A. In vitro interaction of tetrahydrouridine with key
+human nucleoside transporters. J Pharm Sci. 2023;112:2676–84.
+44. Wall MJ, Dale N. Neuronal transporter and astrocytic ATP exocytosis underlie
+activity-dependent adenosine release in the hippocampus. J Physiol.
+2013;591:3853–71.
+45. Naydenova Z, Rose JB, Coe IR. Inosine and equilibrative nucleoside transporter 2
+contribute to hypoxic preconditioning in the murine cardiomyocyte HL-1 cell
+line. Am J Physiol Heart Circ Physiol. 2008;294:H2687–92.
+46. Winterhager E, Kidder GM. Gap junction connexins in female reproductive
+organs: implications for women’s reproductive health. Hum Reprod update.
+2015;21:340–52.
+47. Zhong L, Peng Q, Zeng X. The role of adenosine A(1) receptor on immune cells.
+Inﬂamm Res. 2022;71:1203–12.
+48. Kobayashi T, Ikeda K, Kumanishi T. Functional characterization of an endogenous
+Xenopus oocyte adenosine receptor. Br J Pharm. 2002;135:313–22.
+49. Hwang H, Cheon YP. Adenosine receptors mediated intracellular calcium in
+cumulus cells involved in the maintenance of ﬁrst meiotic arrest. Dev Reprod.
+2013;17:141–7.
+50. Downs SM. Regulation of the G2/M transition in rodent oocytes. Mol Reprod Dev.
+2010;77:566–85.
+51. Effendi WI, Nagano T, Kobayashi K, Nishimura Y. Focusing on Adenosine
+Receptors as a Potential Targeted Therapy in Human Diseases. Cells. 2020;9:785.
+52. Tusa I, Menconi A, Tubita A, Rovida E. Pathophysiological Impact of the MEK5/
+ERK5 Pathway in Oxidative Stress. Cells. 2023;12:1154.
+53. Geng Y, Wang Z, Zhou J, Zhu M, Liu J, James TD. Recent progress in the development of ﬂuorescent probes for imaging pathological oxidative stress. Chem
+Soc Rev. 2023;52:3873–926.
+
+Cell Death and Disease
+
+(2026) 17:724
+
+J. Yang et al.
+
+17
+54. von Mengden L, Klamt F, Smitz J. Redox Biology of Human Cumulus Cells: Basic
+Concepts, Impact on Oocyte Quality, and Potential Clinical Use. Antioxid Redox
+Signal. 2020;32:522–35.
+55. Gonnella F, Konstantinidou F, Di Berardino C, Capacchietti G, Peserico A, Russo V,
+et al. A Systematic Review of the Effects of High-Fat Diet Exposure on Oocyte and
+Follicular Quality: A Molecular Point of View. Int J Mol Sci. 2022;23:8890.
+56. Blengini CS, Schindler K. Acentriolar spindle assembly in mammalian female
+meiosis and the consequences of its perturbations on human reproduction.
+dagger Biol Reprod. 2022;106:253–63.
+57. Roberts JA, Carpenter RM, Blythe SN, Toporikova N. FSH/AMH Ratio and Adipocyte Size are Linked to Ovarian Dysfunction. Endocr Res. 2020;45:174–89.
+58. Rakha SI, Elmetwally MA, El-Sheikh Ali H, Balboula A, Mahmoud AM, Zaabel SM.
+Importance of Antioxidant Supplementation during In Vitro Maturation of
+Mammalian Oocytes. Vet Sci. 2022;9:439.
+59. Combelles CM, Gupta S, Agarwal A. Could oxidative stress inﬂuence the in-vitro
+maturation of oocytes? Reprod Biomed online. 2009;18:864–80.
+60. Gholinejad M, Jafari Anarkooli I, Taromchi A, Abdanipour A. Adenosine decreases
+oxidative stress and protects H(2)O(2)-treated neural stem cells against apoptosis
+through decreasing Mst1 expression. Biomed Rep. 2018;8:439–46.
+61. Mangmool S, Kyaw ETH, Nuamnaichati N, Pandey S, Parichatikanond W. Stimulation of adenosine A(1) receptor prevents oxidative injury in H9c2 cardiomyoblasts: Role of Gβγ-mediated Akt and ERK1/2 signaling. Toxicol Appl Pharmacol.
+2022;451:116175.
+62. Ling C, Shang L, Xie X, Ye S, Wang N, Chen C. AdoR-1 (Adenosine Receptor)
+contributes to protection against paraquat-induced oxidative stress in Caenorhabditis elegans. Oxid Med Cell Longev. 2022;2022:1759009.
+63. Mehlmann LM. Stops and starts in mammalian oocytes: recent advances in
+understanding the regulation of meiotic arrest and oocyte maturation. Reproduction. 2005;130:791–9.
+64. Zhao H, Li T, Zhao Y, Tan T, Liu C, Liu Y, et al. Single-cell transcriptomics of human
+oocytes: environment-driven metabolic competition and compensatory
+mechanisms during oocyte maturation. Antioxid Redox Signal. 2019;30:542–59.
+65. Webb RJ, Marshall F, Swann K, Carroll J. Follicle-stimulating hormone induces a
+gap junction-dependent dynamic change in [cAMP] and protein kinase a in
+mammalian oocytes. Dev Biol. 2002;246:441–54.
+66. He M, Zhang T, Yang Y, Wang C. Mechanisms of Oocyte Maturation and Related
+Epigenetic Regulation. Front Cell Dev Biol. 2021;9:654028.
+67. Jones KT. Turning it on and off: M-phase promoting factor during meiotic
+maturation and fertilization. Mol Hum Reprod. 2004;10:1–5.
+68. Li M, Zhang P. The function of APC/CCdh1 in cell cycle and beyond. Cell Div. 2009;4:2.
+69. Tian XC, Lonergan P, Jeong BS, Evans AC, Yang X. Association of MPF, MAPK, and
+nuclear progression dynamics during activation of young and aged bovine
+oocytes. Mol Reprod Dev. 2002;62:132–8.
+70. Valencia C, Perez FA, Matus C, Felmer R, Arias ME. Activation of bovine oocytes by
+protein synthesis inhibitors: new ﬁndings on the role of MPF/MAPKs. dagger Biol
+Reprod. 2021;104:1126–38.
+71. Cooper KF, Strich R. Meiotic control of the APC/C: similarities & differences from
+mitosis. Cell Div. 2011;6:16.
+72. Huang JC, Duan CC, Jin S, Sheng CB, Wang YS, Yue ZP, et al. HB-EGF induces
+mitochondrial dysfunction via estrogen hypersecretion in granulosa cells
+dependent on cAMP-PKA-JNK/ERK-Ca(2+)-FOXO1 pathway. Int J Biol Sci.
+2022;18:2047–59.
+73. Zeng KW, Song FJ, Wang YH, Li N, Yu Q, Liao LX, et al. Induction of hepatoma
+carcinoma cell apoptosis through activation of the JNK-nicotinamide adenine
+dinucleotide phosphate (NADPH) oxidase-ROS self-driven death signal circuit.
+Cancer Lett. 2014;353:220–31.
+74. Charpigny G, Marquant-Le Guienne B, Richard C, Adenot P, Dubois O, Gelin V,
+et al. PGE2 Supplementation of Oocyte culture media improves the developmental and Cryotolerance Performance of Bovine Blastocysts Derived From a
+Serum-Free in vitro Production System, Mirroring the Inner Cell Mass Transcriptome. Front Cell Dev Biol. 2021;9:672948.
+75. Han L, Wang H, Li L, Li X, Ge J, Reiter RJ, et al. Melatonin protects against maternal
+obesity-associated oxidative stress and meiotic defects in oocytes via the SIRT3SOD2-dependent pathway. J Pineal Res. 2017;63:e12431.
+76. Liang QX, Lin YH, Zhang CH, Sun HM, Zhou L, Schatten H, et al. Resveratrol
+increases resistance of mouse oocytes to postovulatory aging in vivo. Aging.
+2018;10:1586–96.
+77. Wang Y, Li L, Fan LH, Jing Y, Li J, Ouyang YC, et al. N-acetyl-L-cysteine (NAC)
+delays post-ovulatory oocyte aging in mouse. Aging. 2019;11:2020–30.
+78. Weiss N, Barbier Saint Hilaire P, Colsch B, Isnard F, Attala S, Schaefer A, et al.
+Cerebrospinal ﬂuid metabolomics highlights dysregulation of energy metabolism
+in overt hepatic encephalopathy. J Hepatol. 2016;65:1120–30.
+79. Wen H, Yoo SS, Kang J, Kim HG, Park JS, Jeong S, et al. A new NMR-based
+metabolomics approach for the diagnosis of biliary tract cancer. J Hepatol.
+2010;52:228–33.
+
+Cell Death and Disease
+
+(2026) 17:724
+
+80. Song WY, Xin ZM, Jin HX, Peng ZF, Chen XM, Shi SL, et al. Effects of frozen timing
+on the spindle density, the angle between the polar body and spindle, and
+embryo development of intracytoplasmic sperm injection in mouse mature
+oocytes. Cell Biol Int. 2013;37:561–7.
+81. Huang Z, Xu B, Huang X, Zhang Y, Yu M, Han X, et al. Metabolomics reveals the
+role of acetyl-l-carnitine metabolism in gamma-Fe2O3 NP-induced embryonic
+development toxicity via mitochondria damage. Nanotoxicology. 2019;13:204-20.
+82. Yue X, Liu SL, Guo JN, Meng TG, Zhang XR, Li HX, et al. Epitalon protects against
+post-ovulatory aging-related damage of mouse oocytes in vitro. Aging.
+2022;14:3191–202.
+83. Fujii W, Funahashi H. Exogenous adenosine reduces the mitochondrial membrane potential of murine oocytes during the latter half of in vitro maturation
+and pronuclear formation following chemical activation. J Reprod Dev.
+2009;55:187–93.
+84. Fan B, Yin L, Wang A, Li F, Han S. PIM1 enhances insulin secretion and inhibits
+ferroptosis of high glucose-induced pancreatic β-cells through strengthening
+PINK1/Parkin-mediated mitophagy via inactivating JNK/p38 signaling pathway.
+Tissue Cell. 2025;93:102722.
+85. Davydenko O, Schultz RM, Lampson MA. Increased CDK1 activity determines the
+timing of kinetochore-microtubule attachments in meiosis I. J Cell Biol.
+2013;202:221–9.
+86. Yonekura S, Hasegawa C, Ochi S, Kinoshita Y, Shibata J, Kobayashi M, et al. Effects
+of reversine and proTAME treatment on chromosome segregation during mouse
+oocyte maturation. Zygote. 2025;33:195–202.
+87. Yamamoto T, Honda S, Ideguchi I, Suematsu M, Ikeda S, Minami N. A more
+accurate analysis of maternal effect genes by siRNA electroporation into mouse
+oocytes. J Reprod Dev. 2023;69:118–24.
+88. Hakim BA, Tyagi V, Agnihotri SK, Nath A, Agrawal AK, Jain A, et al. Electroporation
+of Mouse Follicles, Oocytes and Embryos without Manipulating Zona Pellucida. J
+Dev Biol. 2021;9:13.
+89. Tan R, He Y, Zhang S, Pu D, Wu J. Effect of transcutaneous electrical acupoint
+stimulation on protecting against radiotherapy- induced ovarian damage in mice.
+J Ovarian Res. 2019;12:65.
+90. Wang W, Zhang D, Sun L, Zhang Z, Zhang Y, Zhang Y, et al. Alpha-lipoic acid
+supplementation reverses the declining quality of oocytes exposed to cyclophosphamide. Food Chem Toxicol. 2023;181:114090.
+
+ACKNOWLEDGEMENTS
+Transcriptomic sequencing of the oocyte samples was supplied by Shanghai
+Genechem Chemical Technology Co. Ltd. (Shanghai, China).
+
+AUTHOR CONTRIBUTIONS
+J.H.Y., H.W., M.J.C. and Y.Q. conceived and designed the experiments. J.H.Y. wrote,
+and H.W. and M.J.C. revised and polished the manuscript. J.H.Y. performed all
+experiments with assistance as follows: Y.B.L and T.F. contributed to the clinical
+sample collection; M.J.C. and Y.T.X. provided metabolomic and bioinformatic
+analyses; X.Y.Z. and Y.C. supported clinical epidemiological information collection
+and analysis; S.Y.L. and R.Z.F. participated in animal and in vitro fertilization
+experiments. All work was carried out under the supervision of M.J.C. and Y.Q.
+
+FUNDING
+This study was supported by several funding sources, including the National Natural
+Science Foundation of China (82574133, 82273668, 81872650, 81774075), Excellent
+Young Backbone Teachers of “Qinglan Project” of Colleges and Universities in Jiangsu
+Province, and the Wuxi City Health Committee top-notch talent (Grant No.
+BJ2020077); the Priority Academic Program Development of Jiangsu Higher
+Education Institutions (PAPD).
+
+COMPETING INTERESTS
+The authors declare no competing interests.
+
+ETHICS APPROVAL AND CONSENT TO PARTICIPATE
+All experimental procedures were performed in accordance with the relevant
+guidelines and regulations. This study was registered in the Chinese Clinical Trial
+Registry under the registration number ChiCTR1800018547. The Ethics Committee of
+the Second Afﬁliated Hospital of Nanjing Medical University reviewed and approved
+this study. All activities involved in this study were fully ethical.
+
+J. Yang et al.
+
+18
+ADDITIONAL INFORMATION
+Supplementary information The online version contains supplementary material
+available at https://doi.org/10.1038/s41419-026-08886-9.
+Correspondence and requests for materials should be addressed to Hui Wang,
+Minjian Chen or Yun Qian.
+Reprints and permission information is available at http://www.nature.com/
+reprints
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims
+in published maps and institutional afﬁliations.
+
+Open Access This article is licensed under a Creative Commons
+Attribution 4.0 International License, which permits use, sharing,
+adaptation, distribution and reproduction in any medium or format, as long as you give
+appropriate credit to the original author(s) and the source, provide a link to the Creative
+Commons licence, and indicate if changes were made. The images or other third party
+material in this article are included in the article’s Creative Commons licence, unless
+indicated otherwise in a credit line to the material. If material is not included in the
+article’s Creative Commons licence and your intended use is not permitted by statutory
+regulation or exceeds the permitted use, you will need to obtain permission directly
+from the copyright holder. To view a copy of this licence, visit http://
+creativecommons.org/licenses/by/4.0/.
+
+© The Author(s) 2026
+
+Cell Death and Disease
+
+(2026) 17:724
+
+

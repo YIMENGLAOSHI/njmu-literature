@@ -18,3 +18,10 @@
 
 - 逐文件：`PROVENANCE.csv`（`license`、`access`、`redaction` 列）
 - 逐篇论文：`metadata/*.json` 中同名四个字段
+
+## 本项目补充
+
+- OA 全文来源限于 PMC OA、DOAJ、OpenAlex `best_oa_location`、Unpaywall；每篇许可写入 `metadata/papers.jsonl` 的 `license`，并在 `PROVENANCE.csv` 登记。
+- `license` 为空或无法确认的条目按 `redistributable=no` 处理，仅作研究留档。
+- 不下载、不使用 Sci-Hub 等非授权渠道；付费墙论文只留元数据。
+- 批判文本为本项目独立撰写，针对论文文本而非作者个人。

@@ -47,3 +47,15 @@
 - `PROVENANCE.csv` 覆盖 `roster/`、`metadata/`、`papers/` 下所有文件（`.gitkeep` 除外）
 
 CI 在 push 时运行该脚本；本地可手动执行。
+
+## 5. 本项目已记录的例外（用户批准）
+
+| 字段 | 内容 |
+|---|---|
+| 原因 | 免费 LFS 额度仅 1 GB，全量 OA 全文约 13 GB，无法用 LFS 承载 |
+| 范围 | `papers/oa/**/*.pdf`（全部 PDF 以普通二进制文件入库） |
+| 负责人 | 用户（一梦老师团队）明示 |
+| 日期 | 2026-12-19 |
+| 复核 | 每 90 天复核一次存储占用；如需回退到 LFS，须先清理历史或改用 Release |
+
+实现：`.gitattributes` 写 `*.pdf -filter -text -diff -merge`，`git check-attr filter` 对 PDF 返回 `unset`，仓库不安装 git-lfs。

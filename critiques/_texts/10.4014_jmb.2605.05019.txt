@@ -1,0 +1,1052 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42750463），MEDLINE 只收录期刊论文
+# TITLE: Targeting Outer Membrane Vesicles of &lt;i&gt;Pseudomonas aeruginosa&lt;/i&gt;: From Pathogenesis to Therapeutics.
+# JOURNAL: Journal of microbiology and biotechnology (2026)
+# DOI: 10.4014/jmb.2605.05019
+# AFFILIATIONS: Department of Respiratory and Critical Care Medicine, The Affiliated Jiangning Hospital with Nanjing Medical University, Nanjing 211100, P. R. China.
+# MATCHED: 张秀伟(南京医科大学附属江宁医院（南京市江宁医院）/呼吸与危重症医学科,high); 杜兴冉(南京医科大学附属江宁医院（南京市江宁医院）/呼吸与危重症医学科,high)
+
+J. Microbiol. Biotechnol. 2026. 36: e2605019
+https://doi.org/10.4014/jmb.2605.05019
+
+Review
+
+Targeting Outer Membrane Vesicles
+of Pseudomonas aeruginosa: From
+Pathogenesis to Therapeutics
+Shuaiyuan Liang1†, Nan Gao2†, Fan Fei1, Xiaoqin Jin1, Jiaxin Liu1, Xiuwei Zhang1*,
+and Xingran Du1*
+1
+Department of Respiratory and Critical Care Medicine, The Affiliated Jiangning Hospital with Nanjing
+Medical University, Nanjing 211100, P. R. China
+2
+Department of Respiratory and Critical Care Medicine, The Second Affiliated Hospital of Nanjing
+Medical University, Nanjing 210011, P. R. China
+
+Multidrug-resistant Pseudomonas aeruginosa (P. aeruginosa) causes a variety of illnesses
+and has become a major challenge in clinical settings. Outer membrane vesicles (OMVs)
+have attracted extensive research interest in recent years and are considered a promising
+platform for managing P. aeruginosa infections. Therefore, it is essential to comprehend
+the complex mechanisms and possible targets that underlie the interactions between
+pathogens and OMVs. In this review, we summarize the key components of P. aeruginosa
+OMVs (PA-OMVs), elucidate their pathogenicity mechanisms, and discuss their potential
+therapeutic targets. Finally, we provide an overview of recent advances in PA-OMV
+research.
+Keywords: Outer membrane vesicles, Pseudomonas aeruginosa, Pathogens, Potential targets,
+Engineered PA-OMVs
+
+Received: May 12, 2026
+Accepted: August 16, 2026
+Published: September 16, 2026
+*Corresponding author
+X. Zhang
+E-mail: [email-redacted]
+X. Du
+E-mail: [email-redacted]
+†
+These authors contributed equally to this
+work.
+
+Funding: This work was supported by the
+Noncommunicable Chronic Diseases–National
+Science and Technology Major Project (grant
+nos. 2025ZD0549100 and 2025ZD0549101)
+and the Science Foundation of Kangda College
+of Nanjing Medical University (grant no.
+KD2023KYJJ243). The APC received no external
+funding.
+Conflict of Interest: The authors have no
+financial conflicts of interest to declare.
+eISSN 1738-8872
+Copyright © 2026 by the authors. Licensee KMB.
+This article is an open access article distributed
+under the terms and conditions of the Creative
+Commons Attribution (CC BY-NC) license.
+
+J. Microbiol. Biotechnol.
+
+2026 ⎪ Vol. 36
+
+Introduction
+The multidrug-resistant (MDR) Gram-negative opportunistic pathogen Pseudomonas aeruginosa
+(P. aeruginosa) inhabits diverse environments, including soil, water, plants, human skin, and oral
+mucosa. It frequently colonizes patients with cystic fibrosis, sepsis, bronchiectasis, and ventilatorassociated pneumonia [1]. In immunocompromised hosts, P. aeruginosa can establish acute or
+chronic infections, leading to life-threatening conditions with mortality rates as high as 40% (Fig. 1)
+[2]. Moreover, P. aeruginosa is among the leading causes of hospital-acquired infections and is
+classified as one of the ESKAPE pathogens (Enterococcus faecalis, Staphylococcus aureus, Klebsiella
+pneumoniae, Acinetobacter baumannii, P. aeruginosa, and Enterobacteriaceae spp.) [3]. The World
+Health Organization has identified P. aeruginosa as a significant global threat [4].
+Over the past decade, the prevalence of antimicrobial resistance in P. aeruginosa clinical isolates has
+increased markedly worldwide. The 2024 GRAM-Lancet analysis reported that 4.71 million human
+deaths were associated with bacterial antimicrobial resistance in 2021, with 1.14 million directly
+attributable to resistant infections [5]. Consequently, the number of effective antimicrobials against P.
+aeruginosa is decreasing. It is predicted that by 2050, no effective antibiotics may remain unless new
+therapeutics are developed [6]. Therefore, identifying novel therapeutic targets and developing new
+drugs against P. aeruginosa offers a promising strategy to improve treatment efficacy.
+In recent years, alternatives to conventional antibiotics—including metal ions, antimicrobial
+peptides, and bacteriophages—have been explored and shown promise. However, these alternatives
+face limitations such as cytotoxicity, potential for resistance, limited clinical efficacy, and poor storage
+stability, which significantly hinder their clinical translation [7-9]. In this context, outer membrane
+vesicles (OMVs) have emerged as a highly attractive platform for future applications. Notably, an
+OMV-based vaccine against Neisseria meningitidis is already commercially available, underscoring
+the substantial potential of OMVs in biomedicine [10].
+Previous research has demonstrated that all cells can produce extracellular vesicles as part of their
+normal growth [11]. In bacteria, extracellular vesicles were first described in 1965 [12]. OMVs are
+precisely defined as vesicles that originate from Gram-negative bacteria, such as Acinetobacter
+baumannii and P. aeruginosa [3]. OMVs are spherical, bilayered nanostructures (20–400 nm) [14].
+
+1
+
+Fig. 1. P. aeruginosa: Routes of entry and systemic infections. P. aeruginosa is widespread and enters the body through broken skin, medical devices, or
+inhalation, causing severe infections in various organs, including lungs, bones, ears, and brain.
+
+OMVs are currently understood to arise primarily through membrane blebbing and explosive cell lysis [15]. Studies indicate that OMVs generated
+via various biogenesis pathways differ in functional enrichment and proteomic profiles, which can either promote bacterial survival or contribute
+to host infection [16].
+To effectively harness OMVs, expanding our knowledge of the composition and complex biogenesis of P. aeruginosa OMVs (PA-OMVs) is
+crucial. In this review, we summarize the components of PA-OMVs, discuss recent advances in potential pathogenic targets associated with PAOMVs, and explore the development and application prospects of engineered PA-OMVs.
+
+Components of OMVs and Major Porin Family Constituents
+OMVs have been extensively studied, and their composition is complex. Notably, while the components of OMVs are generally similar to those
+of the bacterial outer membrane, their relative proportions (e.g., phospholipids and fatty acids) may differ [17]. Under specific conditions—such as
+membrane stress or exposure to environmental stressors—the outer membrane of P. aeruginosa can undergo localized expansion, leading to OMV
+formation. The components of OMVs primarily include elements of the outer membrane and periplasmic space, such as LPS, outer membrane
+proteins, peptidoglycan, enzymes, and DNA [18]. The specific composition of PA-OMVs is shown in Fig. 2.
+P. aeruginosa contains numerous proteins, including lipoproteins, transport proteins, secretion system-associated proteins, and porins. Porins,
+the most extensively studied and abundant proteins in the outer membrane, are named for their pore-like morphology and serve as channels [19].
+These include non-specific porins (OprF), specific porins (OprB, OprD, OprE, OprO, and OprP), gating porins (OprC and OprH), and effluxrelated porins (OprM, OprN, and OprJ) [20]. P. aeruginosa has been shown to have twelve efflux pumps. MexAB-OprM, MexCD-OprJ, MexEFOprN, and MexXY-OprM are four of these efflux pumps that make a substantial contribution to P. aeruginosa's resistance to many antibiotics. The
+main adopted substances and physiological functions of P. aeruginosa porins are summarized in Table 1.
+
+J. Microbiol. Biotechnol.
+
+2026 ⎪ Vol. 36
+
+2
+
+Fig. 2. The formation and composition of PA-OMVs. The components of OMVs primarily include elements of the outer membrane and periplasmic space,
+such as LPS, outer membrane proteins, peptidoglycan, enzymes, and DNA molecules.
+
+Table 1. The main components of the porins of P. aeruginosa and their physiological role.
+Porins
+
+Physiological functions
+
+Adopted substances
+
+Reference
+
+OprF
+
+• Promotion of biofilm formation.
+Ions and low molecular weight molecules.
+• Lessening cell adhesion and binding.
+• Inhibiting the generation of OMVs.
+• Participating in the QS system and promoting the
+
+[21-26]
+
+OprB
+
+-
+
+• Glucose (carbohydrate).
+• Carbapenem antibiotics (meropenem weaker dependence on
+
+OprD
+
+-
+
+• Basic amino acids (arginine, lysine, histidine, ornithine) and [28-30]
+
+OprE
+
+-
+
+OprO
+
+-
+
+OprP
+
+-
+
+OprC
+
+• A key virulence factor modulating the QS system via • Copper ion.
+
+[34-35]
+
+OprH
+
+• Outer membrane stability maintenance.
+• LPS binding and reduction of positively charged antibiotic • Divalent cations, such as Mg²+ and Ca²+.
+
+[36-37]
+
+• Maintaining cell shape and peptidoglycan-outer membrane
+linkage.
+
+Non-Specific
+Porins
+
+production of virulence factors.
+
+Specific
+Porins
+
+[27]
+
+this porin channel).
+peptides.
+
+Gated Porins
+
+• Beta-lactam antibiotics, especially negatively charged cephalosporins,
+
+and neutral and positively charged amino acids.
+• OprO (synergistic with OprP) specific for diphosphates and
+polyphosphates.
+• OprP (synergistic with OprO) specific for Pi monophosphate.
+
+STAT3/NF-κB signaling.
+
+penetration.
+
+[31]
+[32]
+[33]
+
+• Low Mg²+-induced upregulation.
+OprM
+
+-
+
+OprJ
+
+-
+
+OprN
+
+-
+
+Efflux Porins
+
+MexAB-OprM: beta-lactams, fluoroquinolones, macrolides,
+chloramphenicol.
+MexXY-OprM: mainly aminoglycoside antibiotics, such as
+tetracycline, erythromycin, and cefepime.
+MexCD-OprJ: Tetracyclines, quinolones, chloramphenicol.
+MexEF-OprN: Chloramphenicol, fluoroquinolones, tetracyclines,
+methotrexate, and imipenem.
+
+[38]
+[38]
+[39]
+
+Pathogenic Role and Potential Targets of OMVs in P. aeruginosa
+Despite substantial research on the significance of PA-OMVs, a comprehensive evaluation of their pathogenic function and therapeutic targets
+is lacking. This section examines the diverse pathogenic roles and potential targets of OMVs, offering new research avenues for tackling antibiotic
+resistance. The main pathogenic mechanisms of PA-OMVs are illustrated in Fig. 3.
+
+J. Microbiol. Biotechnol.
+
+2026 ⎪ Vol. 36
+
+3
+
+Fig. 3 Diagram of the main pathogenic mechanisms of PA-OMVs. (A) PA-OMVs can selectively encapsulate virulence factors and directly transport
+virulence factors to host cells by means of membrane fusion. (B) Various components of PA-OMVs promote biofilm formation. (C) Some of the mechanisms
+associated with the PA-OMVs promote the production of self-inducing agents, leading to the activation of the QS system and facilitating the expression of efflux
+pump expression, biofilm formation, production of virulence factors, etc. (D) PA-OMVs can promote antibiotic resistance in a variety of ways, including
+degradation of antibiotics, binding of antibiotics, formation of complexes between ribosomal proteins and drug targets, and carriage of antibiotic resistance genes,
+etc. (E) In the regulation of host immunity, there are two main aspects: a) suppression of the immune system, through the degradation of CFTR molecules,
+adsorption of O-antigen to phage, inhibition of the NF-KB/HIF-1 signaling pathway, promoting the elevation of vitronectin and decreasing the level of MHC
+molecules, and so on. b) deregulated activation of the inflammatory signalling pathway. (F) TseF is secreted by H3-T6SS and then taken up by PA-OMVs containing
+PQS-Fe3+. TseF is recognised by the cell surface receptors FptA or OprF, which translocate iron into the cell by an as yet undefined mechanism.
+
+Transmission of Virulence Factors and Horizontal Gene Transfer of Toxin Genes
+Virulence factors are synthesized and secreted by bacterial secretion systems [40]. PA-OMVs function as highly effective delivery vehicles by
+merging with lipid rafts in the host plasma membrane [41]. This process facilitates the translocation of multiple virulence factors—including
+lipopolysaccharide (LPS), alkaline phosphatase, and Cif, an inhibitor of the host cystic fibrosis transmembrane conductance regulator (CFTR) [14, 42]—
+into the cytoplasm of airway epithelial cells through N-WASP-mediated actin pathways [43]. These mechanisms not only undermine the host's
+antimicrobial barrier function but also accelerate chronic infection by disturbing epithelial cell homeostasis.
+Cif acts as an epoxide hydrolase, reducing Cl- secretion by facilitating the lysosomal degradation of CFTR, thereby hindering pathogen clearance
+by mucosal cilia [44]. Moreover, Cif inhibits Ubiquitin-specific protease-10 (USP10), leading to aberrant polyubiquitination of Transporter
+associated with Antigen Processing 1 (TAP1). This alteration ultimately diminishes major histocompatibility complex (MHC) class I antigen
+presentation at the plasma membrane and obstructs CD8+ T cell-mediated pathogen clearance [45]. The antigen-presenting cells used in this
+mechanism study were EL-4 and MLE-K cells. This pathway enables immune evasion during co-infections involving P. aeruginosa and lung
+
+J. Microbiol. Biotechnol.
+
+2026 ⎪ Vol. 36
+
+4
+
+commensal flora such as Haemophilus influenzae. The discovery of activators targeting USP10 may offer a viable strategy for restoring host antigen
+presentation and reversing bacterial immunosuppression.
+As a major virulence factor of P. aeruginosa, LPS is a typical pathogen-associated molecular pattern (PAMP) recognized by pattern recognition
+receptors (PRRs), which activates the NLRP3 inflammasome and causes tissue damage in both acute and chronic infections [46]. Mutations in LPS
+may lead to decreased virulence while allowing bacteria to acquire resistance to phage infections. Caffeine mitigated P. aeruginosa-induced lung
+injury by negatively modulating the cAMP/PKA/NF-κB axis, which in turn downregulated miR-301b expression (upregulated by the LPSactivated TLR4/MyD88/NF-κB pathway). This reduced hyperinflammation and maintained alveolar epithelial barrier integrity [47].
+Virulence factor expression is precisely controlled by the quorum-sensing (QS) system. This system senses the population density by releasing
+self-inducers such as N-butanoyl-L-homoserine lactone (C4-HSL) and N-(3-oxododecanoyl)-L-homoserine lactone (3-oxo-C12-HSL), thereby
+adjusting the timing of virulence gene expression to counteract host immune responses [20].
+Contemporary strategies for reducing the toxicity of virulence factors include the use of deoxycholate detergent and genetic modification of LPS
+[48]. These approaches aim to reduce endotoxicity and overall toxicity. In the future, a novel therapeutic strategy against P. aeruginosa infections
+may involve attenuating virulence by targeting the QS system.
+PA-OMV-Mediated Regulation of Biofilm Formation
+Numerous bacteria inhabit their natural environments as aggregated or surface-attached colonies, also known as biofilms [49]. Biofilms consist
+of water, bacterial organisms, and various indigenous extracellular polymeric substances (EPS) [50]. EPS generated by P. aeruginosa comprises
+nucleic acids, extracellular polysaccharides, lipids, and proteins. Among these, three distinct extracellular polysaccharides—alginate, Pel, and
+Psl—have been recognized as pivotal factors in biofilm formation [51]. PA-OMVs regulate biofilm formation through three aspects: serving as
+structural components of EPS, acting as carriers of Pseudomonas quinolone signal (PQS) molecules, and exerting strain-specific effects.
+First, PA-OMVs serve as integral structural constituents of the EPS. OMVs have been demonstrated to be a critical component of EPS [52]. Their
+absence leads to structural defects in biofilms, thereby restricting biofilm development [53]. OprF has been identified as the primary porin in
+OMVs [54], exhibiting nutrient-dependent characteristics that help retain extracellular DNA (eDNA) within the biofilm matrix, where OprF
+functions as a binding agent. Additionally, OprF promotes biofilm formation and adhesion in P. aeruginosa, thereby contributing to enhanced
+antibiotic resistance within biofilms [55]. Therefore, knocking down or inhibiting OprF may represent a therapeutic strategy.
+Second, PA-OMVs function as carriers of PQS signaling molecules that modulate community interactions. Extensive research indicates that PAOMVs can load and transport PQS molecules, significantly enhancing biofilm formation efficiency [25]. Furthermore, PA-OMVs efficiently
+transfer PQS to other bacteria, inhibiting their growth and thereby reducing microbial community diversity and abundance within biofilms.
+However, varying PQS-OMV doses can shift dominant bacterial species, likely due to differential sensitivities to OMVs [56].
+Third, regarding strain specificity, a multivariate analysis using three distinct 96-well plates simultaneously evaluated the effects of multiple
+physicochemical parameters under various conditions. The analysis revealed a significant negative correlation between biofilm formation in LPS
+mutant strains and OMV biosynthesis [57]. P. aeruginosa strains expressing the P. aeruginosa peptidase (PaAP) help regulate protease activity
+within OMVs. This ultimately increases the Psl/biomass ratio in the early biofilm matrix, leading to biofilm structural remodeling that protects
+developing colonies from antimicrobial treatment [58].
+Interplay between QS Signaling and PA-OMV Biogenesis
+The QS system is an intercellular communication mechanism that enables bacteria to coordinate collective behaviors in response to population
+density by secreting self-inducers [59]. Among its four subsystems—Las (long-chain acyl-homoserine lactone synthase), Rhl (rhamnolipid
+biosynthesis), PQS, and IQS (integrated quorum sensing)—PQS plays a pivotal role in OMV biogenesis, in addition to its canonical function as a
+signaling molecule [60]. Numerous physiological processes and collective behaviors, such as biofilm formation [61], iron acquisition [62], and
+efflux pump expression [63], are regulated by the QS system.
+On the one hand, the QS system (particularly PQS) drives OMV production. PQS promotes OMV production through a bilayer coupling model.
+Due to its hydrophobic characteristic, PQS preferentially incorporates into the outer leaflet of the outer membrane, resulting in an imbalance in
+membrane tension that alters membrane curvature and triggers vesicle release [64]. For PQS to be incorporated into the lipid bilayer, it must
+navigate a designated translocation pathway and ultimately integrate into OMVs [65]. Without PQS, OMV output is markedly diminished [25]. It
+is essential to recognize that OMV production is directly correlated with PQS output rather than total synthesis [66]. Therefore, targeting the PQS
+output pathway with inhibitors offers a novel anti-infection strategy. OprF significantly affects OMV synthesis by modulating PQS formation,
+regardless of PQS levels [25]. Also, OprF emerges as a viable target for intervention.
+On the other hand, OMVs can reciprocally modulate the QS system. First, both OMVs and sublethal doses of polymyxins were observed to
+downregulate QS-related gene transcription. When combined, OMVs and polymyxin B exhibited a synergistic impact, considerably decreasing
+the release of virulence factors, bacterial motility, and biofilm formation within the QS system of P. aeruginosa [67], highlighting the potential of
+OMV-antibiotic combination therapy. Second, OMVs can associate with 3-hydroxy-4(1H)-quinolone 2,4-dioxygenase from Streptomyces
+bingchenggensis (HQDS.b.), which degrades PQS and thereby attenuates quorum sensing, reducing pathogenicity by inhibiting biofilm formation
+and virulence factor production [68]. The HQDS.b.-OMV complex may serve as a prospective tool for anti-infection therapy. Third, PQS
+contained within PA-OMVs suppresses the QS system of Burkholderia cenocepacia by specifically targeting the ShvR protein [69], leading to
+diminished biofilm formation, reduced virulence factor production, and suppression of the overall QS system.
+Promoting the Emergence of Antibiotic Resistance
+The complexity and dynamic evolution of P. aeruginosa resistance mechanisms have significantly diminished the effectiveness of current
+antibiotics, resulting in fewer treatment options for clinicians.
+OMVs, functioning as natural biological nanoparticles, can encapsulate a variety of cargoes, including antibiotic resistance genes [70]. They
+enable horizontal gene transfer (HGT) to recipient bacteria and promote both intra- and interspecies dissemination of resistance determinants.
+Notably, this form of horizontal gene transfer may operate independently of conventional mechanisms, including natural transformation, phage
+transduction, and type IV secretion systems [71]. Studies have shown that E. coli can directly transfer the NDM-1 protein to P. aeruginosa strains
+via OMVs, significantly enhancing the survival of P. aeruginosa under antibiotic pressure [72]. Some researchers have constructed a library of long-
+
+J. Microbiol. Biotechnol.
+
+2026 ⎪ Vol. 36
+
+5
+
+acting nitroxoline derivatives and identified ASN-1733 as a promising antibiotic candidate. It combats resistant bacterial infections by
+competitively inhibiting the NDM-1 enzyme [73]. A study using a Drosophila larvae model revealed that Klebsiella pneumoniae carbapenemase
+(KPC)-loaded OMVs not only hydrolyze imipenem in vitro and in vivo, but also induce carbapenem-resistant mutations in P. aeruginosa at low
+doses, thereby promoting the emergence of drug resistance [74]. Subsequent investigations have confirmed through both in vivo and in vitro
+experiments that chlorogenic acid exerts its anti-infective efficacy by targeting KPC-OMVs [75].
+In parallel, PA-OMVs may promote the development of antibiotic resistance through mechanisms other than the transfer of resistance
+substances. For instance, OMVs can provide immediate protection to bacteria before they develop target modifications or mutations by serving as
+decoys that bind and sequester antibiotics and toxins [76]. PA-OMVs organize functional complexes by integrating various resistance-associated
+proteins. Cytoplasmic proteins enriched in OMVs, such as ribosomal proteins, form a synergistic network with outer membrane targets, including
+LptD/OstA and porins such as OprD/OprE [77]. This coordinated interaction effectively diminishes antibiotic entry into cells. Additionally,
+reduced OprD expression is directly correlated with increased carbapenem resistance [78]. Furthermore, OMVs carrying metallo-β-lactamases
+(MBLs) not only decrease local antibiotic concentrations through drug sequestration but also function as carriers for the global dissemination of
+resistance determinants such as NDM-1 [79]. Clinical observations demonstrate that the acidic microenvironment in the airways of individuals
+with chronic respiratory illnesses, such as bronchiectasis, can significantly enhance PA-OMV production. Mechanistic studies indicate that acidic
+stress increases the synthesis of 2-heptyl-4-quinolone (HHQ) in P. aeruginosa by modulating the PQS, thereby promoting infection [80].
+Nonetheless, additional investigations utilizing in situ detection methods, including those involving physiological concentrations of OMVs and in
+vivo trials, are required to corroborate the underlying mechanisms.
+PA-OMV-Induced Inflammatory and Immunopathological Responses
+PA-OMVs employ distinct immune evasion strategies at different growth stages. These include increasing alginate biosynthesis [81],
+downregulating virulence factor expression [82], and enhancing resistance to phagocytic clearance. For example, the PA-OMVs-associated
+virulence factor Cif weakens airway innate immunity by promoting the degradation of CFTR [44]. Also, PA-OMVs can bind to phage via LPS,
+especially O-antigen, thereby reducing phage efficacy against infected cells [83]. Another study discovered that LPS makes type II alveolar
+epithelial cells release vitronectin, conferring protection against complement-mediated killing [84]. It is also speculated that vitronectin can be
+used to detect P. aeruginosa infections. Lung macrophages (LM) are the first line of defense. However, PA-OMVs suppress the expression of MHCassociated molecules in lung macrophages [85]. PA-OMVs act as viral mimics, sequestering host antimicrobial factors and enabling bacterial
+evasion of the immune system during colonization [86]. In another study, the PQS and HHQ have been proven to compromise host defenses by
+suppressing the NF-κB and HIF-1 pathways [87].
+In the absence of viable bacterial cells, PA-OMVs induce significant inflammatory responses [88]. The upregulation of inflammatory markers
+initiates the sequential release of chemokines (such as C-X-C motif chemokine ligand 1 and C-C motif chemokine ligand 2) and pro-inflammatory
+cytokines (such as IL-1β, TNF-α, IL-6, and IFN-γ), ultimately resulting in peribronchial infiltration and lung parenchyma inflammation.
+Concurrently, PA-OMVs induce mitochondrial dysfunction, activate intrinsic apoptotic pathways (including caspase-9), and promote
+mitochondrial DNA release—all of which synergistically exacerbate the inflammatory cascade [89]. PA-OMVs regulate macrophage metabolism
+via the TLR2/4-PI3K/Akt axis, promoting aerobic glycolysis to drive inflammation. By enhancing the proinflammatory state, glycolysis has been
+identified as a potential therapeutic target for bacterial-associated inflammatory diseases [90].
+While activation of the inflammatory signaling pathway enhances host defense mechanisms against pathogens, dysregulated activation
+(particularly sustained NLRP3 inflammasome activity) leads to pathological overproduction of pro-inflammatory mediators, including IL-1β and
+IL-18 [46]. CprA-containing PA-OMVs prolong NLRP3 inflammasome activation and exacerbate cytokine storm syndrome through autophagy
+inhibition [95]. In contrast, OprC-deficient strains demonstrate significantly reduced macrophage pyroptosis and attenuated lung injury via
+suppression of both TLR2/4 signaling and inflammasome activation, improving survival rates in murine models [35]. The development of
+pharmacological inhibitors targeting NOD1/RIP2 or caspase-5/11 signaling pathways represents a promising therapeutic strategy for preventing
+aberrant inflammasome activation. Notably, the 5' formyl-methionine tRNA halves (5' tRNA-fMet halves) have been identified as a critical
+regulator that effectively suppresses OMV-induced IL-8 production and neutrophil infiltration [92].
+Disruption of Metal Ion Homeostasis
+Iron is an essential cofactor for almost every biological function, playing a vital component in enzymatic reactions, regulatory proteins, and
+protein complexes involved in metabolism and signaling pathways [93]. PA-OMVs have been found to employ an additional, independent
+mechanism of iron competition.
+The signaling molecule PQS functions as an autoinducer with a high affinity for iron [94], chelating Fe3+ and enhancing the expression of
+biosynthetic genes related to Fe3+ carriers. This study has elucidated a sophisticated iron uptake system involving the type VI secretion system
+(T6SS), PQS, and PA-OMVs. Type VI secretion system effector F (TseF) (encoded by gene PA2374) is released by the H3-T6SS and forms a
+complex with OMVs that are enriched with PQS and Fe3+. TseF facilitates the delivery of OMV-associated iron to bacterial cells by interacting with
+the Fe(III)-pyochelin receptor FptA and the porin OprF. Further analyses indicate that OprF may act as a receptor or channel protein for TseF,
+enabling the transmembrane transport of the Fe³+-PQS complex [95]. From a therapeutic strategy perspective, targeted disruption of TseF
+function or interference with the TseF-PQS-FptA complex could effectively suppress iron-dependent virulence expression in P. aeruginosa.
+Furthermore, the suppression of PA-OMV production or PQS packaging may restrict iron distribution throughout bacterial populations,
+presenting intriguing targets for the creation of novel antibacterial drugs.
+In addition to their role in iron acquisition, PA-OMVs can directly act on sodium ion (Na+) channels in cardiomyocytes, delaying their
+inactivation. This leads to increased Na+ influx, which in turn promotes elevated intracellular Ca²+ levels, triggering arrhythmias and loss of
+contractility. In animal experiments, intravenous injection of purified PA-OMVs into mice successfully reproduced cardiac abnormalities and
+increased mortality. Neutralizing key bacterial antigens packaged within OMVs may represent a potential therapeutic strategy for treating ICU
+patients with P. aeruginosa infections [96].
+
+J. Microbiol. Biotechnol.
+
+2026 ⎪ Vol. 36
+
+6
+
+Engineered PA-OMVs for Therapeutic and Vaccine Applications
+Although PA-OMVs exhibit diverse pathogenic mechanisms, they also exert certain protective effects on the host. First, OMVs derived from
+P. aeruginosa possess inherent immunogenicity due to their content of multiple antigens, such as OprF, OprI, and exotoxin A. These antigens can
+be processed and presented to T cells by antigen-presenting cells (APCs) via MHC molecules, thereby initiating an adaptive immune response.
+Simultaneously, cytokine signaling activates B cells, promoting antibody production [97]. Similar to other Gram-negative bacterial OMVs, PAOMVs are recognized by PRRs. This recognition is mediated by PAMPs displayed on OMVs (such as LPS and peptidoglycan) [98]. The
+immunological features and vaccine relevance of major Gram-negative PAMPs are summarized in Table 2. Additionally, PA-OMVs may
+ameliorate lung I/R injury by regulating the balance of Tregs and Th17 cells through the Tim-3 and TLR4/NF-κB pathway [125]. Collectively,
+OMVs represent a promising vaccination platform. For instance, the OMV-based meningococcal vaccine 4CMenB is expected to provide 33% to
+47% protection against gonorrhea [126]. PA-OMV vaccines have demonstrated protective effects in preclinical models. For example,
+immunization of mice with PA-OMVs formulated with aluminum hydroxide adjuvant reduced bacterial colonization, suppressed inflammatory
+cytokine production, and significantly improved survival rates during lethal pulmonary infection challenges [127]. Therefore, OMVs have
+considerable potential for future clinical application. Nonetheless, the intrinsic inflammatory properties of OMVs provide obstacles to their use as
+vaccine platforms.
+Engineered OMVs have been developed via genetic editing, chemical modification, or synthetic biology techniques to enhance their properties,
+such as target specificity and drug-carrying capacity, or to impart novel functionalities. A primary objective is to diminish toxicity and adverse
+effects while enhancing the immunological response, which is especially vital for immunocompromised and debilitated patients.
+PA-OMVs Engineering: Strategies and Technological Innovations
+A novel approach involves biomimetic cationic lipid hybrid vesicles (BCVs) integrated with the CRISPR/Cas9 plasmid delivery system. BCVs
+Table 2. Summary of major bacterial pathogen-associated molecular patterns.
+Immunogenic
+antigens
+
+LPS
+
+Biological function
+
+Immune response induced
+
+• LPS/TLR4/MyD88/NF-κB/MAPK/proinflammatory
+cytokines and inflammation.
+• OM structural barrier.
+LPS/TRAM/TRIF/IRFs/type I interferon and
+• Consists of lipid A (endotoxic), • proinflammatory
+cytokines and inflammation.
+core oligosaccharide, and O•
+Galectin-3-LPS-caspase-11/caspase-4/5/11/GSDMD
+antigen.
+pore/pyroptosis and inflammation.
+• Endotoxity via lipid A.
+• Galectin-3-LPS-caspase-11/caspase-4/5/11/NLRP3/
+GSDMD pore/pyroptosis and inflammation.
+
+Lipoprotein
+
+Potential relevance to vaccine development Reference
+
+• Strong immunogenicity.
+• Detoxification strategies: deoxycholate
+detergent, and genetic LPS modification.
+
+• Key challenge: Balancing low toxicity with [48, 99-103]
+high immunogenicity.
+
+• Octavalent LPS-exotoxin A vaccine in
+Phase 3.
+
+• OprF–OprI vaccine in Phase III trials.
+• OM structural maintenance. • Lipoprotein/TLR2/MyD88/NF-κB/MAPK/pro• Promising immunological efficacy of
+LprO and PlpE lipoproteins.
+• The major consists of OprI, inflammatory cytokines and inflammation.
+[104-109]
+OprL, and Opm efflux porins. • Lipoprotein/NLRP3/Caspase-1/GSDMD pore/pyroptosis • In silico LolB epitopes with 98.6% HLA
+coverage and higher antigenicity.
+• Siderophore recycling (OpmQ). and inflammation (OmpA of A. baumannii OMVs).
+• No product yet
+• Phase Ib clinical trial (Mobilan) confirms
+• Flagellin/TLR5(homodimer)/MyD88/NF-κB/
+safety and immunogenicity.
+
+cytokines and inflammation.
+• As the main component of • proinflammatory
+• Excessive TLR5 activation, inflammation, [110-113]
+TLR5-TLR4 heterodimer/IRF3/IFN-β/JAK/STAT/NO.
+flagellin for bacterial motility.
+poor efficacy hinder approval.
+• Flagellin/NLRC4/caspase-1/GSDMD pore/pyroptosis • and
+Bivalent flagellin vaccine in Phase 3.
+and inflammation.
+• No product yet.
+• Safe for human use (based on preclinical
+and early clinical trials).
+Unmethylated • Bacterial genetic material.
+•
+Limited by short protection duration
+bacterial CpG • Arthritogenic in susceptible • OMV(MID)/BCR/TLR9/IgM and inflammation.
+[114-117]
+(2 weeks).
+DNA
+hosts.
+• No immunoprotective product has been
+Flagellin
+
+approved to date.
+
+• NOD1/NOD2/NF-κB/proinflammatory cytokines
+
+and inflammation.
+• NOD1(iE-DAP)/NOD2(MDP)/TRAF3/TBK1/IKKε/
+• OM scaffold and attachment. IRF.
+Peptidoglycan
+• Maintains OM morphology. • NOD1/NOD2/RIPK2/TAB1-TAK1/IKK/NF-κB/
+proinflammatory cytokines and inflammation.
+• NOD1/NOD2/MKK/TAB1-TAK1/MAPK/inflammation.
+
+• NOD1/NOD2/TLR4 complex adjuvant
+
+for enhanced hepatitis C vaccine immune
+responses.
+• CRISPRi for NOD-1 ligand unmasking [118-124]
+and boosted BCG efficacy.
+• NAGK-dependent MDP phosphorylation
+as a prerequisite for NOD2 activation.
+
+MyD88, myeloid differentiation primary response 88; NF-κB, nuclear factor kappa-light-chain-enhancer of activated B cells; TRAM, TRIF-related adaptor
+molecule; TRIF, TIR-domain-containing adaptor protein inducing interferon-β; GSDMD, gasdermin D; NLRP3, NOD-, LRR- and pyrin domain-containing protein
+3; HLA, human leukocyte antigen; IRF, interferon regulatory factor; IFN-β, interferon-beta; MID, Moraxella IgD-binding protein; BCR, B-cell receptor; iE-DAP,
+D-glutamyl-meso-diaminopimelic acid; MDP, muramyl dipeptide; TRAF3, TNF receptor-associated factor 3; TBK1, TRAF-associated NF-κB activator-binding
+kinase 1; IKKε, inhibitor of nuclear factor kappa-B kinase subunit epsilon; TAB1, TGF-β-activated kinase 1-binding protein 1; TAK1, transforming growth factor-βactivated kinase 1; IKK, IκB kinase; MKK, MAP kinase kinase; BCG, Bacillus Calmette-Guérin; NAGK, N-acetylglucosamine kinase; NOD1/NOD2, nucleotide-binding
+oligomerization domain-containing protein 1/2
+
+J. Microbiol. Biotechnol.
+
+2026 ⎪ Vol. 36
+
+7
+
+utilize the positive charge of lipids to improve targeting specificity while selectively cleaving bacterial DNA for efficient bactericidal and antibiofilm effects [128]. This technique has exhibited superior safety and programmability in animal models, providing a tailored therapeutic
+approach for drug-resistant bacterial infections. Furthermore, detoxified synthetic OMVs (SyBVs) produced through enzymatic treatment and
+ultrasonic fragmentation markedly decrease inflammatory toxicity while preserving the capacity to elicit humoral and cellular immune responses,
+making them promising candidates for vaccine development, especially against viruses like SARS-CoV-2 [129]. An innovative method, nitrogen
+cavitation, mechanically disrupts cell membranes to generate double-layered membrane vesicles (DMVs). In a P. aeruginosa sepsis model, DMVs
+augmented both innate and adaptive immunity, and led to dramatically higher survival rates in mice [130]. This straightforward yet unique
+method has significant potential as a future technology for vaccine development.
+Groundbreaking Investigations on Multifunctional Composite Vesicles
+Research on engineered OMVs has advanced from a singular component or function to multifunctional integrated composite vesicles.
+Hybridized membrane vesicles (HMVs) were created by fusing macrophage membrane vesicles (MMVs) with PA-OMVs, followed by conjugation
+with gold nanoparticles (AuNPs) and bacterial secreted toxins (SPs) to construct the multi-antigen vaccine, AuNP@HMV@SPs [131]. This
+vaccine not only diminished the inflammatory toxicity and hemolytic activity of OMVs but also achieved a 100% survival rate in a P. aeruginosa
+sepsis model, while considerably reducing infection severity in a pneumonia model. Additionally, studies have shown that Pf4-associated OMVs
+carry small RNAs capable of activating the TLR3 pathway and promoting IFN-β production, while also reducing macrophage hyperinflammatory
+responses to LPS [132]. This method offers an innovative tool to regulate the adverse immunological effects linked to combination phage therapy.
+Furthermore, covalent conjugation of diphtheria toxoid (DT) to PA-OMVs has shown exceptional protective efficacy in a burn wound infection
+model, greatly decreasing inflammatory cell infiltration and tissue damage [133]. Additionally, researchers developed a novel vaccine candidate—PaSTING CNP—by encapsulating STING-adjuvanted nanoparticle cores within OMVs derived from highly virulent clinical isolates of P. aeruginosa.
+This vaccine induces robust anti-P. aeruginosa IgG antibody responses at extremely low doses (as low as 0.01 μg) and significantly enhances the
+recruitment and activation of APCs in lymph nodes, demonstrating excellent immunogenicity and potential protective efficacy [134].
+To provide a critical comparison of the major therapeutic targets discussed in this review, we have summarized their key features—including
+supporting evidence, limitations, and translational readiness—in Table 3.
+Key Bottlenecks in the Clinical Translation of OMVs
+Vaccines and treatments are the two main areas of clinical translation of OMVs. However, the development of OMV-based vaccines has
+progressed relatively slowly. Aside from the commercially available 4CMenB vaccine [10], most candidate vaccines remain in preclinical stages,
+with only a handful having advanced to clinical trials. Several key challenges must be addressed to expedite clinical translation: enhancing
+immunogenicity, improving yield, ensuring safety, and maintaining long-term stability.
+To enhance immunogenicity, several strategies have been developed to efficiently display antigens on the OMV surface, thereby eliciting
+stronger protective immune responses. For instance, antigens can be displayed through fusion systems such as cytolysin A and adhesin involved in
+diffuse adherence [138, 139], or via conjugation methods [140]. However, high expression of fusion proteins may exert toxicity effects on bacterial
+Table 3. Summary of therapeutic targets derived from PA-OMVs.
+Therapeutic target
+
+Supporting evidence
+
+Limitations
+
+Translational readiness
+
+Reference
+
+• Cif/USP10/TAP1/MHCI/
+Cif/USP10
+
+impairedCD8+ T cell recognition.
+• No Cif inhibitor or USP10 agonist • Discovery stage (in vitro only).
+• Reduce the secretion of Cl− and HCO3−. reported.
+No USP10 agonists or Cif inhibitors
+• Cif/14,15-epoxyeicosatrienoic acid/15- • Lacks in vivo validation (cell lines only). • reported.
+epi-lipoxin A4/neutrophil migration/ • No clinical correlation established.
+
+[44-45]
+
+DNA+elastase/lung damage.
+
+LPS
+
+OprF
+
+See Table 3 for details
+
+• Major OM porin.
+• Promotes eDNA retention and biofilm • OprF mAbs failed in vivo.
+• Efficacy is conformation-dependent.
+formation.
+• Involved in QS and virulence factor
+• Pleiotropy and pathway redundancy.
+production.
+
+PQS
+
+favorable immunogenicity and
+safety in mice.
+
+[25, 55, 106,
+117, 135-136]
+
+• Inhibitors lacking specificity and
+• Discovery stage.
+• Driving OMV biogenesis.
+disturbing microbiota.
+• Multistep PQS biosynthesis and target [61, 62, 64,
+• Facilitating iron uptake.
+enzyme diversity.
+• Inhibitors with poor biostability.
+• Promoting biofilm formation.
+69, 137]
+•
+Inhibitors facing compensator-y bacterial • No PQS-targeting drugs in clinical
+• Inhibiting B. cenocepacia QS via ShvR. mutations.
+development.
+
+NOD1/NOD2
+
+See Table 3 for details
+
+TseF-PQS-FptA
+
+• TseF-Fe³+-PQS in OMVs /FptA/OprF/
+iron uptake.
+
+• No mammalian infection models
+validation.
+
+• Iron translocation via FptA/OprF
+unclear.
+
+Engineered
+OMVs
+
+• OprF–OprI vaccine in Phase III trials.
+• DNA-OprF/PcrV+CpG with
+
+• Discovery stage (in vitro/silkworm only).
+• Mammalian validation required.
+
+• Clinical approval of 4CMenB vaccine
+(meningococcal).
+• Complexity of OMV engineering.
+• Display multiple PAMPs.
+Lack of a unified framework, standards, • Preclinical stage of PA-OMV vaccines
+• Reduce toxicity, enhance targeting, and • and
+regulatory pathways.
+(mouse models, no trials).
+immunogenicity.
+• Species-dependent variability.
+• Promising engineering strategies for
+
+[95]
+
+[126, 131]
+
+OMVs.
+
+J. Microbiol. Biotechnol.
+
+2026 ⎪ Vol. 36
+
+8
+
+hosts [141], limiting their application. Furthermore, multiple fusion systems must be screened for different target antigens to identify the most
+suitable approach for large-scale production. It is also critical to ensure that surface-displayed antigens maintain their native conformation and
+correct folding to effectively induce specific adaptive immune responses.
+Under normal culture conditions, Gram-negative bacteria usually produce minimal amounts of OMVs. Studies indicate that increasing oxygen
+saturation [142], iron deficiency [143], or adding antibiotics to the medium [144] can all enhance OMVs production. Large-scale synthesis is
+facilitated by bioreactors, which provide improved control over oxygen levels and other parameters. However, scaled-up cultivation may introduce
+larger amounts of undesirable contaminants, such as cytoplasmic proteins [145]. Therefore, developing innovative manufacturing techniques for
+high-yield, high-purity OMV production remains a pressing challenge.
+Safety is another major obstacle. Like other pharmaceuticals, OMV-based products must meet stringent safety and quality standards, yet unified
+standards are currently lacking. LPS, particularly its Lipid A moiety, while effectively inducing immune responses, may also trigger uncontrolled
+inflammatory reactions such as sepsis [146]. Currently, while LPS toxicity can be reduced through detergent treatment or genetic modification of
+LPS [48], detergent treatment may result in the loss of useful surface antigens on OMVs. Moreover, there are substantial technical challenges in
+creating LPS knockout strains. Together, these elements present significant obstacles to safety improvement.
+Finally, long-term stability is also critical for the clinical application of OMVs. Ensuring that the product remains safe and effective for the
+duration of its designated shelf life is a key challenge. Over time, a decrease in product efficacy may result from improper storage conditions that
+jeopardize the vesicles' structural integrity. This undoubtedly poses a significant challenge when scaling up production to meet clinical demands.
+Despite these challenges, recent studies have shown that X-ray-treated PA-OMVs can significantly suppress inflammatory cell infiltration into
+the lungs and reduce pro-inflammatory cytokine production (such as IL-1β and TNF-α) under both prophylactic and therapeutic conditions. This
+markedly alleviates lung injury pathology, offering a potential solution to OMV-based infectious disease therapy [147].
+
+Conclusion
+P. aeruginosa is a highly virulent opportunistic pathogen capable of causing life-threatening acute and chronic infections, particularly in
+immunocompromised individuals with conditions such as bronchiectasis and cystic fibrosis. Antibiotic resistance in P. aeruginosa and the rising
+incidence of lethal infections have raised significant public health concerns, underscoring the urgent need to elucidate its pathogenic mechanisms
+and identify possible therapeutic targets. PA-OMVs have attracted considerable attention due to their immunogenic properties and critical role in
+pathogenesis. Clarifying the pathogenic pathways and possible targets of PA-OMVs is critical for guiding future research.
+On the one hand, PA-OMVs serve as efficient delivery vehicles for virulence factors, facilitating pathogenic processes—including host immune
+evasion and biofilm formation—while exacerbating inflammatory cascades and contributing to tissue damage. On the other hand, PA-OMVs
+carry PAMPs, stimulating both innate and adaptive immune responses in the host. The immunoprotective properties of PA-OMVs have been
+conclusively demonstrated in extensive preclinical studies across multiple animal models, making them highly promising candidates for vaccine
+development and anti-infective treatments.
+The “double-edged sword” nature of OMVs presents a major conundrum: how to maximize their immunostimulatory benefits while
+minimizing their toxicity. A crucial objective is striking a balance to achieve therapeutic benefit. Furthermore, little is known about the
+fundamental processes underpinning OMV biogenesis and host-pathogen interactions, or whether additional, unidentified mechanisms are
+involved. Moreover, a substantial translational gap remains. Although many in vivo studies with animal models show promise, clinical data in
+humans are scarce. Future research should focus on the following areas: developing cost-effective and scalable methods for OMV production and
+purification; applying synthetic biology to enhance OMV immunogenicity; exploring the synergistic effects of OMVs in combination therapies
+(e.g., with antibiotics, phages, or immune checkpoint inhibitors); and attenuating the toxicity of OMV-associated virulence factors. Ultimately, the
+integration of emerging technologies positions engineered PA-OMVs as a promising option for addressing the growing antibiotic resistance crisis,
+and could revolutionize our approach to managing challenging bacterial pathogens. Greater attention should be paid to the potential applications
+of engineered PA-OMVs in the prevention and treatment of P. aeruginosa infections.
+
+Author Contributions
+Shuaiyuan Liang: Project administration, Software, Writing – original draft, Nan Gao: Data curation, Formal Analysis, Methodology,
+Validation, Writing – original draft, Fan Fei: Data curation, Formal analysis, Writing–review & editing, Xiaoqin Jin: Data curation, Formal
+analysis, Writing–original draft, Jiaxin Liu: Data curation, Formal analysis, Writing–original draft, Xiuwei Zhang: Conceptualization,
+Supervision, Writing–review & editing, Xingran Du: Conceptualization, Funding acquisition, Supervision, Writing–review & editing.
+
+Ethical Approval
+This article does not involve any studies with human participants or animals performed by the authors.
+
+References
+1. Jurado-Martín I, Sainz-Mejías M, McClean S. 2021. Pseudomonas aeruginosa: An Audacious Pathogen with an Adaptable Arsenal of Virulence Factors. Int. J. Mol. Sci. 22:
+3128. https://doi.org/10.3390/ijms22063128.
+2. Horcajada JP, Montero M, Oliver A, Sorlí L, Luque S, Gómez-Zorrilla S, et al. 2019. Epidemiology and Treatment of Multidrug-Resistant and Extensively Drug-Resistant
+Pseudomonas aeruginosa Infections. Clin. Microbiol. Rev. 32: e00031-19. https://doi.org/10.1128/cmr.00031-19.
+3. Rice LB. 2008. Federal funding for the study of antimicrobial resistance in nosocomial pathogens: no ESKAPE. J. Infect. Dis. 197: 1079-1081. https://doi.org/10.1086/
+533452.
+4. Sati H, Carrara E, Savoldi A, Hansen P, Garlasco J, Campagnaro E, et al. 2025. The WHO Bacterial Priority Pathogens List 2024: a prioritisation study to guide research,
+development, and public health strategies against antimicrobial resistance. Lancet Infect. Dis. 25: 1033-1043. https://doi.org/10.1016/s1473-3099(25)00118-5.
+
+J. Microbiol. Biotechnol.
+
+2026 ⎪ Vol. 36
+
+9
+
+5. Anonymous. 2024. Global burden of bacterial antimicrobial resistance 1990-2021: a systematic analysis with forecasts to 2050. Lancet 404: 1199-1226. https://doi.org/
+10.1016/s0140-6736(24)01867-1.
+6. Gurunathan S, Thangaraj P, Das J, Kim JH. 2023. Antibacterial and antibiofilm effects of Pseudomonas aeruginosa derived outer membrane vesicles against Streptococcus
+mutans. Heliyon 9: e22606. https://doi.org/10.1016/j.heliyon.2023.e22606.
+7. Tajer L, Paillart JC, Dib H, Sabatier JM, Fajloun Z, Abi Khattar Z. 2024. Molecular Mechanisms of Bacterial Resistance to Antimicrobial Peptides in the Modern Era: An
+Updated Review. Microorganisms 12: 1259. https://doi.org/10.3390/microorganisms12071259.
+8. Wang B, Du L, Dong B, Kou E, Wang L, Zhu Y. 2024. Current Knowledge and Perspectives of Phage Therapy for Combating Refractory Wound Infections. Int. J. Mol. Sci.
+25: 5465. https://doi.org/10.3390/ijms25105465.
+9. Zhao X, Chen Z, Zhang S, Hu Z, Shan J, Wang M, et al. 2024. Application of metal-organic frameworks in infectious wound healing. J. Nanobiotechnol. 22: 387. https://
+doi.org/10.1186/s12951-024-02637-8.
+10. O'Ryan M, Stoddard J, Toneatto D, Wassil J, Dull PM. 2014. A multi-component meningococcal serogroup B vaccine (4CMenB): the clinical development program. Drugs
+74: 15-30. https://doi.org/10.1007/s40265-013-0155-7.
+11. Deatherage BL, Cookson BT. 2012. Membrane vesicle release in bacteria, eukaryotes, and archaea: a conserved yet underappreciated aspect of microbial life. Infect. Immun.
+80: 1948-1957. https://doi.org/10.1128/iai.06014-11.
+12. Bishop DG, Work E. 1965. An extracellular glycolipid produced by Escherichia coli grown under lysine-limiting conditions. Biochem. J. 96: 567–576. https://doi.org/
+10.1042/bj0960567.
+13. Kulp A, Kuehn MJ. 2010. Biological functions and biogenesis of secreted bacterial outer membrane vesicles. Annu. Rev. Microbiol. 64: 163-184. https://doi.org/10.1146/
+annurev.micro.091208.073413.
+14. Jan AT. 2017. Outer Membrane Vesicles (OMVs) of Gram-negative Bacteria: A Perspective Update. Front. Microbiol. 8: 1053. https://doi.org/10.3389/fmicb.2017.01053.
+15. Jeong GJ, Khan F, Tabassum N, Cho KJ, Kim YM. 2024. Bacterial extracellular vesicles: Modulation of biofilm and virulence properties. Acta Biomater. 178: 13-23. https:/
+/doi.org/10.1016/j.actbio.2024.02.029.
+16. Zavan L, Fang H, Johnston EL, Whitchurch C, Greening DW, Hill AF, et al. 2023. The mechanism of Pseudomonas aeruginosa outer membrane vesicle biogenesis
+determines their protein composition. Proteomics 23: e2200464. https://doi.org/10.1002/pmic.202200464.
+17. Kaur M, Mozaheb N, Paiva TO, Herent MF, Goormaghtigh F, Paquot A, et al. 2024. Insight into the outer membrane asymmetry of P. aeruginosa and the role of MlaA in
+modulating the lipidic composition, mechanical, biophysical, and functional membrane properties of the cell envelope. Microbiol. Spectr. 12: e0148424. https://doi.org/
+10.1128/spectrum.01484-24.
+18. Kulkarni HM, Jagannadham MV. 2014. Biogenesis and multifaceted roles of outer membrane vesicles from Gram-negative bacteria. Microbiology (Reading) 160: 21092121. https://doi.org/10.1099/mic.0.079400-0.
+19. Chevalier S, Bouffartigues E, Bodilis J, Maillot O, Lesouhaitier O, Feuilloley MGJ, et al. 2017. Structure, function and regulation of Pseudomonas aeruginosa porins. FEMS.
+Microbiol. Rev. 41: 698-722. https://doi.org/10.1093/femsre/fux020.
+20. Qin S, Xiao W, Zhou C, Pu Q, Deng X, Lan L, et al. 2022. Pseudomonas aeruginosa: pathogenesis, virulence factors, antibiotic resistance, interaction with host, technology
+advances and emerging therapeutics. Signal. Transduct. Target. Ther. 7: 199. https://doi.org/10.1038/s41392-022-01056-1.
+21. Cassin EK, Tseng BS. 2019. Pushing beyond the Envelope: the Potential Roles of OprF in Pseudomonas aeruginosa Biofilm Formation and Pathogenicity. J. Bacteriol. 201.
+https://doi.org/10.1128/jb.00050-19.
+22. Gotoh N, Wakebe H, Yoshihara E, Nakae T, Nishino T. 1989. Role of protein F in maintaining structural integrity of the Pseudomonas aeruginosa outer membrane. J.
+Bacteriol. 171: 983-990. https://doi.org/10.1128/jb.171.2.983-990.1989.
+23. Bouffartigues E, Moscoso JA, Duchesne R, Rosay T, Fito-Boncompte L, Gicquel G, et al. 2015. The absence of the Pseudomonas aeruginosa OprF protein leads to increased
+biofilm formation through variation in c-di-GMP level. Front. Microbiol. 6: 630. https://doi.org/10.3389/fmicb.2015.00630.
+24. Mittal R, Grati M, Gerring R, Blackwelder P, Yan D, Li JD, et al. 2014. In vitro interaction of Pseudomonas aeruginosa with human middle ear epithelial cells. PLoS One 9:
+e91885. https://doi.org/10.1371/journal.pone.0091885.
+25. Wessel AK, Liew J, Kwon T, Marcotte EM, Whiteley M. 2013. Role of Pseudomonas aeruginosa peptidoglycan-associated outer membrane proteins in vesicle formation. J.
+Bacteriol. 195: 213-219. https://doi.org/10.1128/jb.01253-12.
+26. Fito-Boncompte L, Chapalain A, Bouffartigues E, Chaker H, Lesouhaitier O, Gicquel G, et al. 2011. Full virulence of Pseudomonas aeruginosa requires OprF. Infect.
+Immun. 79: 1176-1186. https://doi.org/10.1128/iai.00850-10.
+27. Wylie JL, Worobec EA. 1995. The OprB porin plays a central role in carbohydrate uptake in Pseudomonas aeruginosa. J. Bacteriol. 177: 3021-3026. https://doi.org/10.1128/
+jb.177.11.3021-3026.1995.
+28. Yoneyama H, Nakae T. 1993. Mechanism of efficient elimination of protein D2 in outer membrane of imipenem-resistant Pseudomonas aeruginosa. Antimicrob. Agents
+Chemother. 37: 2385-2390. https://doi.org/10.1128/aac.37.11.2385.
+29. Yang Y, Li X, Sun L, Wang XK, Zhang YW, Pang J, et al. 2025. High level non-carbapenemase carbapenem resistance by overlaying mutations of mexR, oprD, and ftsI in
+Pseudomonas aeruginosa. Microbiol. Spectr. 13: e0139824. https://doi.org/10.1128/spectrum.01398-24.
+30. Trias J, Nikaido H. 1990. Protein D2 channel of the Pseudomonas aeruginosa outer membrane has a binding site for basic amino acids and peptides. J. Biol. Chem. 265:
+15680-15684.
+31. Samanta S, Bodrenko I, Acosta-Gutiérrez S, D'Agostino T, Pathania M, Ghai I, et al. 2018. Getting Drugs through Small Pores: Exploiting the Porins Pathway in
+Pseudomonas aeruginosa. ACS Infect. Dis. 4: 1519-1528. https://doi.org/10.1021/acsinfecdis.8b00149.
+32. Modi N, Ganguly S, Bárcena-Uribarri I, Benz R, van den Berg B, Kleinekathöfer U. 2015. Structure, Dynamics, and Substrate Specificity of the OprO Porin from
+Pseudomonas aeruginosa. Biophys. J. 109: 1429-1438. https://doi.org/10.1016/j.bpj.2015.07.035.
+33. Pongprayoon P, Beckstein O, Wee CL, Sansom MS. 2009. Simulations of anion transport through OprP reveal the molecular basis for high affinity and selectivity for
+phosphate. Proc. Natl. Acad. Sci. USA 106: 21614-21618. https://doi.org/10.1073/pnas.0907315106.
+34. Bhamidimarri SP, Young TR, Shanmugam M, Soderholm S, Baslé A, Bumann D, et al. 2021. Acquisition of ionic copper by the bacterial outer membrane protein OprC
+through a novel binding site. PLoS Biol. 19: e3001446. https://doi.org/10.1371/journal.pbio.3001446.
+35. Gao P, Guo K, Pu Q, Wang Z, Lin P, Qin S, et al. 2020. oprC Impairs Host Defense by Increasing the Quorum-Sensing-Mediated Virulence of Pseudomonas aeruginosa.
+Front. Immunol. 11: 1696. https://doi.org/10.3389/fimmu.2020.01696.
+36. Guragain M, King MM, Williamson KS, Pérez-Osorio AC, Akiyama T, Khanam S, et al. 2016. The Pseudomonas aeruginosa PAO1 Two-Component Regulator CarSR
+Regulates Calcium Homeostasis and Calcium-Induced Virulence Factor Production through Its Regulatory Targets CarO and CarP. J. Bacteriol. 198: 951-963. https://
+doi.org/10.1128/jb.00963-15.
+37. Edrington TC, Kintz E, Goldberg JB, Tamm LK. 2011. Structural basis for the interaction of lipopolysaccharide with outer membrane protein H (OprH) from
+Pseudomonas aeruginosa. J. Biol. Chem. 286: 39211-39223. https://doi.org/10.1074/jbc.M111.280933.
+38. Kwon DH, Lu CD. 2006. Polyamines induce resistance to cationic peptide, aminoglycoside, and quinolone antibiotics in Pseudomonas aeruginosa PAO1. Antimicrob.
+Agents Chemother. 50: 1615-1622. https://doi.org/10.1128/aac.50.5.1615-1622.2006.
+39. Masuda N, Sakagawa E, Ohya S, Gotoh N, Tsujimoto H, Nishino T. 2000. Substrate specificities of MexAB-OprM, MexCD-OprJ, and MexXY-oprM efflux pumps in
+Pseudomonas aeruginosa. Antimicrob. Agents Chemother. 44: 3322-3327. https://doi.org/10.1128/aac.44.12.3322-3327.2000.
+40. Horna G, Ruiz J. 2021. Type 3 secretion system of Pseudomonas aeruginosa. Microbiol. Res. 246: 126719. https://doi.org/10.1016/j.micres.2021.126719.
+41. Langendonk RF, Neill DR, Fothergill JL. 2021. The Building Blocks of Antimicrobial Resistance in Pseudomonas aeruginosa: Implications for Current Resistance-Breaking
+Therapies. Front. Cell. Infect. Microbiol. 11: 665759. https://doi.org/10.3389/fcimb.2021.665759.
+42. MacEachran DP, Ye S, Bomberger JM, Hogan DA, Swiatecka-Urban A, Stanton BA, et al. 2007. The Pseudomonas aeruginosa secreted protein PA2934 decreases apical
+membrane expression of the cystic fibrosis transmembrane conductance regulator. Infect. Immun. 75: 3902-3912. https://doi.org/10.1128/iai.00338-07.
+
+J. Microbiol. Biotechnol.
+
+2026 ⎪ Vol. 36
+
+10
+
+43. Bomberger JM, Maceachran DP, Coutermarsh BA, Ye S, O'Toole GA, Stanton BA. 2009. Long-distance delivery of bacterial virulence factors by Pseudomonas aeruginosa
+outer membrane vesicles. PLoS Pathog. 5: e1000382. https://doi.org/10.1371/journal.ppat.1000382.
+44. Ballok AE, Filkins LM, Bomberger JM, Stanton BA, O'Toole GA. 2014. Epoxide-mediated differential packaging of Cif and other virulence factors into outer membrane
+vesicles. J. Bacteriol. 196: 3633-3642. https://doi.org/10.1128/jb.01760-14.
+45. Bomberger JM, Ely KH, Bangia N, Ye S, Green KA, Green WR, et al. 2014. Pseudomonas aeruginosa Cif protein enhances the ubiquitination and proteasomal degradation
+of the transporter associated with antigen processing (TAP) and reduces major histocompatibility complex (MHC) class I antigen presentation. J. Biol. Chem. 289: 152162. https://doi.org/10.1074/jbc.M113.459271.
+46. Ellis TN, Leiman SA, Kuehn MJ. 2010. Naturally produced outer membrane vesicles from Pseudomonas aeruginosa elicit a potent innate immune response via combined
+sensing of both lipopolysaccharide and protein components. Infect. Immun. 78: 3822-3831. https://doi.org/10.1128/iai.00433-10.
+47. Li X, He S, Li R, Zhou X, Zhang S, Yu M, et al. 2016. Pseudomonas aeruginosa infection augments inflammation through miR-301b repression of c-Myb-mediated immune
+activation and infiltration. Nat. Microbiol. 1: 16132. https://doi.org/10.1038/nmicrobiol.2016.132.
+48. Gao X, Feng Q, Wang J, Zhao X. 2022. Bacterial outer membrane vesicle-based cancer nanovaccines. Cancer Biol. Med. 19: 1290-1300. https://doi.org/10.20892/
+j.issn.2095-3941.2022.0452.
+49. Costerton JW, Stewart PS, Greenberg EP. 1999. Bacterial biofilms: a common cause of persistent infections. Science 284: 1318-1322. https://doi.org/10.1126/
+science.284.5418.1318.
+50. Yang L, Liu Y, Wu H, Song Z, Høiby N, Molin S, et al. 2012. Combating biofilms. FEMS Immunol. Med. Microbiol. 65: 146-157. https://doi.org/10.1111/j.1574695X.2011.00858.x.
+51. Gheorghita AA, Wozniak DJ, Parsek MR, Howell PL. 2023. Pseudomonas aeruginosa biofilm exopolysaccharides: assembly, function, and degradation. FEMS Microbiol.
+Rev. 47. https://doi.org/10.1093/femsre/fuad060.
+52. Murphy K, Park AJ, Hao Y, Brewer D, Lam JS, Khursigara CM. 2014. Influence of O polysaccharides on biofilm development and outer membrane vesicle biogenesis in
+Pseudomonas aeruginosa PAO1. J. Bacteriol. 196: 1306-1317. https://doi.org/10.1128/jb.01463-13.
+53. Schooling SR, Beveridge TJ. 2006. Membrane vesicles: an overlooked component of the matrices of biofilms. J. Bacteriol. 188: 5945-5957. https://doi.org/10.1128/
+jb.00257-06.
+54. Tseng BS, Reichhardt C, Merrihew GE, Araujo-Hernandez SA, Harrison JJ, MacCoss MJ, et al. 2018. A Biofilm Matrix-Associated Protease Inhibitor Protects
+Pseudomonas aeruginosa from Proteolytic Attack. mBio 9. https://doi.org/10.1128/mBio.00543-18.
+55. Cassin EK, Araujo-Hernandez SA, Baughn DS, Londono MC, Rodriguez DQ, Al-Otaibi NS, et al. 2023. OprF Impacts Pseudomonas aeruginosa Biofilm Matrix eDNA
+Levels in a Nutrient-Dependent Manner. J. Bacteriol. 205: e0008023. https://doi.org/10.1128/jb.00080-23.
+56. Zhao Z, Wang L, Miao J, Zhang Z, Ruan J, Xu L, et al. 2022. Regulation of the formation and structure of biofilms by quorum sensing signal molecules packaged in outer
+membrane vesicles. Sci. Total Environ. 806: 151403. https://doi.org/10.1016/j.scitotenv.2021.151403.
+57. Ruhal R, Antti H, Rzhepishevska O, Boulanger N, Barbero DR, Wai SN, et al. 2015. A multivariate approach to correlate bacterial surface properties to biofilm formation by
+lipopolysaccharide mutants of Pseudomonas aeruginosa. Colloids Surf. B. Biointerfaces 127: 182-191. https://doi.org/10.1016/j.colsurfb.2015.01.030.
+58. Esoda CN, Kuehn MJ. 2019. Pseudomonas aeruginosa Leucine Aminopeptidase Influences Early Biofilm Composition and Structure via Vesicle-Associated Antibiofilm
+Activity. mBio 10. https://doi.org/10.1128/mBio.02548-19.
+59. Yang D, Hao S, Zhao L, Shi F, Ye G, Zou Y, et al. 2021. Paeonol Attenuates Quorum-Sensing Regulated Virulence and Biofilm Formation in Pseudomonas aeruginosa. Front.
+Microbiol. 12: 692474. https://doi.org/10.3389/fmicb.2021.692474.
+60. Jimenez PN, Koch G, Thompson JA, Xavier KB, Cool RH, Quax WJ. 2012. The multiple signaling systems regulating virulence in Pseudomonas aeruginosa. Microbiol. Mol.
+Biol. Rev. 76: 46-65. https://doi.org/10.1128/mmbr.05007-11.
+61. Dietrich LE, Price-Whelan A, Petersen A, Whiteley M, Newman DK. 2006. The phenazine pyocyanin is a terminal signalling factor in the quorum sensing network of
+Pseudomonas aeruginosa. Mol. Microbiol. 61: 1308-1321. https://doi.org/10.1111/j.1365-2958.2006.05306.x.
+62. Oh J, Li XH, Kim SK, Lee JH. 2017. Post-secretional activation of Protease IV by quorum sensing in Pseudomonas aeruginosa. Sci. Rep. 7: 4416. https://doi.org/10.1038/
+s41598-017-03733-6.
+63. Kaufmann GF, Sartorio R, Lee SH, Rogers CJ, Meijler MM, Moss JA, et al. 2005. Revisiting quorum sensing: Discovery of additional chemical and biological functions for
+3-oxo-N-acylhomoserine lactones. Proc. Natl. Acad. Sci. USA 102: 309-314. https://doi.org/10.1073/pnas.0408639102.
+64. Schertzer JW, Whiteley M. 2012. A bilayer-couple model of bacterial outer membrane vesicle biogenesis. mBio 3. https://doi.org/10.1128/mBio.00297-11.
+65. Lin J, Cheng J, Wang Y, Shen X. 2018. The Pseudomonas Quinolone Signal (PQS): Not Just for Quorum Sensing Anymore. Front. Cell. Infect. Microbiol. 8: 230. https://
+doi.org/10.3389/fcimb.2018.00230.
+66. Florez C, Raab JE, Cooke AC, Schertzer JW. 2017. Membrane Distribution of the Pseudomonas Quinolone Signal Modulates Outer Membrane Vesicle Production in
+Pseudomonas aeruginosa. mBio 8. https://doi.org/10.1128/mBio.01034-17.
+67. Chen Z, Liu Y, Jiang L, Zhang C, Qian X, Gu J, et al. 2024. Bacterial outer membrane vesicles increase polymyxin resistance in Pseudomonas aeruginosa while inhibiting its
+quorum sensing. J. Hazard. Mater. 478: 135588. https://doi.org/10.1016/j.jhazmat.2024.135588.
+68. Arranz San Martín A, Drees SL, Fetzner S. 2022. A PQS-Cleaving Quorum Quenching Enzyme Targets Extracellular Membrane Vesicles of Pseudomonas aeruginosa.
+Biomolecules 12. https://doi.org/10.3390/biom12111656.
+69. Li X, Wang G, Guo Q, Cui B, Wang M, Song S, et al. 2023. Membrane-enclosed Pseudomonas quinolone signal attenuates bacterial virulence by interfering with quorum
+sensing. Appl. Environ. Microbiol. 89: e0118423. https://doi.org/10.1128/aem.01184-23.
+70. Rumbo C, Fernández-Moreira E, Merino M, Poza M, Mendez JA, Soares NC, et al. 2011. Horizontal transfer of the OXA-24 carbapenemase gene via outer membrane
+vesicles: a new mechanism of dissemination of carbapenem resistance genes in Acinetobacter baumannii. Antimicrob. Agents Chemother. 55: 3084-3090. https://doi.org/
+10.1128/aac.00929-10.
+71. Johnston EL, Zavan L, Bitto NJ, Petrovski S, Hill AF, Kaparakis-Liaskos M. 2023. Planktonic and Biofilm-Derived Pseudomonas aeruginosa Outer Membrane Vesicles
+Facilitate Horizontal Gene Transfer of Plasmid DNA. Microbiol. Spectr. 11: e0517922. https://doi.org/10.1128/spectrum.05179-22.
+72. Martínez MMB, Bonomo RA, Vila AJ, Maffía PC, González LJ. 2021. On the Offensive: the Role of Outer Membrane Vesicles in the Successful Dissemination of New Delhi
+Metallo-β-lactamase (NDM-1). mBio 12: e0183621. https://doi.org/10.1128/mBio.01836-21.
+73. He P, Huang S, Wang R, Yang Y, Yang S, Wang Y, et al. 2024. Novel nitroxoline derivative combating resistant bacterial infections through outer membrane disruption and
+competitive NDM-1 inhibition. Emerg. Microbes. Infect 13: 2294854. https://doi.org/10.1080/22221751.2023.2294854.
+74. Zhang X, Qian C, Tang M, Zeng W, Kong J, Fu C, et al. 2023. Carbapenemase-loaded outer membrane vesicles protect Pseudomonas aeruginosa by degrading imipenem
+and promoting mutation of antimicrobial resistance gene. Drug Resist. Updat. 68: 100952. https://doi.org/10.1016/j.drup.2023.100952.
+75. Wang WB, Wan JY, Yu DJ, Du HX, Zhou HF, Wan HT, et al. 2025. Chlorogenic acid inhibits virulence and resistance gene transfer in outer membrane vesicles of
+carbapenem-resistant Klebsiella pneumoniae. Front. Pharmacol. 16: 1562096. https://doi.org/10.3389/fphar.2025.1562096.
+76. Sabnis A, Ledger EVK, Pader V, Edwards AM. 2018. Antibiotic interceptors: Creating safe spaces for bacteria. PLoS Pathog. 14: e1006924. https://doi.org/10.1371/
+journal.ppat.1006924.
+77. Park AJ, Murphy K, Surette MD, Bandoro C, Krieger JR, Taylor P, et al. 2015. Tracking the Dynamic Relationship between Cellular Systems and Extracellular
+Subproteomes in Pseudomonas aeruginosa Biofilms. J. Proteome. Res. 14: 4524-4537. https://doi.org/10.1021/acs.jproteome.5b00262.
+78. Wang M, Zhang Y, Pei F, Liu Y, Zheng Y. 2025. Loss of OprD function is sufficient for carbapenem-resistance-only but insufficient for multidrug resistance in Pseudomonas
+aeruginosa. BMC Microbiol. 25: 218. https://doi.org/10.1186/s12866-025-03935-3.
+79. López C, Ayala JA, Bonomo RA, González LJ, Vila AJ. 2019. Protein determinants of dissemination and host specificity of metallo-β-lactamases. Nat. Commun. 10: 3617.
+https://doi.org/10.1038/s41467-019-11615-w.
+
+J. Microbiol. Biotechnol.
+
+2026 ⎪ Vol. 36
+
+11
+
+80. Xie Y, Shi YH, Wang LL, Li CW, Wu M, Xu JF. 2025. Outer membrane vesicle contributes to the Pseudomonas aeruginosa resistance to antimicrobial peptides in the acidic
+airway of bronchiectasis patients. MedComm. (2020) 6: e70084. https://doi.org/10.1002/mco2.70084.
+81. Gao L, Qiao X, Zhang L, Wang Y, Wan Y, Chen C. 2022. Nitric oxide inhibits alginate biosynthesis in Pseudomonas aeruginosa and increases its sensitivity to tobramycin by
+downregulating algU gene expression. Nitric Oxide 128: 50-58. https://doi.org/10.1016/j.niox.2022.08.001.
+82. Weimann A, Dinan AM, Ruis C, Bernut A, Pont S, Brown K, et al. 2024. Evolution and host-specific adaptation of Pseudomonas aeruginosa. Science 385: eadi0908. https:/
+/doi.org/10.1126/science.adi0908.
+83. Augustyniak D, Olszak T, Drulis-Kawa Z. 2022. Outer Membrane Vesicles (OMVs) of Pseudomonas aeruginosa Provide Passive Resistance but Not Sensitization to LPSSpecific Phages. Viruses 14. https://doi.org/10.3390/v14010121.
+84. Paulsson M, Che KF, Ahl J, Tham J, Sandblad L, Smith ME, et al. 2018. Bacterial Outer Membrane Vesicles Induce Vitronectin Release Into the Bronchoalveolar Space
+Conferring Protection From Complement-Mediated Killing. Front. Microbiol. 9: 1559. https://doi.org/10.3389/fmicb.2018.01559.
+85. Armstrong DA, Lee MK, Hazlett HF, Dessaint JA, Mellinger DL, Aridgides DS, et al. 2020. Extracellular Vesicles from Pseudomonas aeruginosa Suppress MHC-Related
+Molecules in Human Lung Macrophages. Immunohorizons 4: 508-519. https://doi.org/10.4049/immunohorizons.2000026.
+86. Manning AJ, Kuehn MJ. 2011. Contribution of bacterial outer membrane vesicles to innate bacterial defense. BMC Microbiol. 11: 258. https://doi.org/10.1186/1471-218011-258.
+87. Legendre C, Reen FJ, Mooij MJ, McGlacken GP, Adams C, O'Gara F. 2012. Pseudomonas aeruginosa Alkyl quinolones repress hypoxia-inducible factor 1 (HIF-1) signaling
+through HIF-1α degradation. Infect. Immun. 80: 3985-3992. https://doi.org/10.1128/iai.00554-12.
+88. Park KS, Lee J, Jang SC, Kim SR, Jang MH, Lötvall J, et al. 2013. Pulmonary inflammation induced by bacteria-free outer membrane vesicles from Pseudomonas aeruginosa.
+Am. J. Respir. Cell. Mol. Biol. 49: 637-645. https://doi.org/10.1165/rcmb.2012-0370OC.
+89. Deo P, Chow SH, Han ML, Speir M, Huang C, Schittenhelm RB, et al. 2020. Mitochondrial dysfunction caused by outer membrane vesicles from Gram-negative bacteria
+activates intrinsic apoptosis and inflammation. Nat. Microbiol. 5: 1418-1427. https://doi.org/10.1038/s41564-020-0773-2.
+90. Goman A, Ize B, Jeannot K, Pin C, Payros D, Goursat C, et al. 2025. Uncovering a new family of conserved virulence factors that promote the production of host-damaging
+outer membrane vesicles in gram-negative bacteria. J. Extracell. Vesicles 14: e270032. https://doi.org/10.1002/jev2.70032.
+91. Li C, Peng J, Xiao L, Wu H, Chen J, Chen N. 2025. Pseudomonas aeruginosa-derived extracellular vesicles enhance macrophage aerobic glycolysis that fuels inflammation.
+Front. Microbiol. 16: 1619101. https://doi.org/10.3389/fmicb.2025.1619101.
+92. Li Z, Barnaby R, Nymon A, Roche C, Koeppen K, Ashare A, et al. 2024. P. aeruginosa tRNA-fMet halves secreted in outer membrane vesicles suppress lung inflammation
+in cystic fibrosis. Am. J. Physiol. Lung Cell. Mol. Physiol. 326: L574-l588. https://doi.org/10.1152/ajplung.00018.2024.
+93. Cassat JE, Skaar EP. 2013. Iron in infection and immunity. Cell Host Microbe 13: 509-519. https://doi.org/10.1016/j.chom.2013.04.010.
+94. Zhang H, Yang J, Cheng J, Zeng J, Ma X, Lin J. 2024. PQS and pyochelin in Pseudomonas aeruginosa share inner membrane transporters to mediate iron uptake. Microbiol.
+Spectr. 12: e0325623. https://doi.org/10.1128/spectrum.03256-23.
+95. Lin J, Zhang W, Cheng J, Yang X, Zhu K, Wang Y, et al. 2017. A Pseudomonas T6SS effector recruits PQS-containing outer membrane vesicles for iron acquisition. Nat.
+Commun. 8: 14888. https://doi.org/10.1038/ncomms14888.
+96. Kumar N, Matoo SS, Sanghvi S, Ellendula MP, Mahajan S, Planner C, et al. 2026. Pseudomonas aeruginosa-mediated cardiac dysfunction is driven by extracellular vesicles
+released during infection. mBio 17: e0309125. https://doi.org/10.1128/mbio.03091-25.
+97. Mansouri E, Gabelsberger J, Knapp B, Hundt E, Lenz U, Hungerer KD, et al. 1999. Safety and immunogenicity of a Pseudomonas aeruginosa hybrid outer membrane
+protein F-I vaccine in human volunteers. Infect. Immun. 67: 146-1470. https://doi.org/10.1128/iai.67.3.1461-1470.1999.
+98. Kaparakis-Liaskos M, Ferrero RL. 2015. Immune modulation by bacterial outer membrane vesicles. Nat. Rev. Immunol. 15: 375-387. https://doi.org/10.1038/nri3837.
+99. Hernández-Cuellar E, Tsuchiya K, Medina-Contreras O, Valle-Ríos R. 2025. The Role of Inflammasomes in LPS and Gram-Negative Bacterial Sepsis. J. Clin. Med. 14.
+https://doi.org/10.3390/jcm14197102.
+100. Santos JC, Dick MS, Lagrange B, Degrandi D, Pfeffer K, Yamamoto M, et al. 2018. LPS targets host guanylate-binding proteins to the bacterial outer membrane for noncanonical inflammasome activation. Embo. J. 37. https://doi.org/10.15252/embj.201798089.
+101. Vanaja SK, Russo AJ, Behl B, Banerjee I, Yankova M, Deshmukh SD, et al. 2016. Bacterial Outer Membrane Vesicles Mediate Cytosolic Localization of LPS and Caspase-11
+Activation. Cell 165: 1106-1119. https://doi.org/10.1016/j.cell.2016.04.015.
+102. Chen S, Yang D, Wen Y, Jiang Z, Zhang L, Jiang J, et al. 2018. Dysregulated hemolysin liberates bacterial outer membrane vesicles for cytosolic lipopolysaccharide sensing.
+PLoS Pathog. 14: e1007240. https://doi.org/10.1371/journal.ppat.1007240.
+103. Zuercher AW, Imboden MA, Jampen S, Bosse D, Ulrich M, Chtioui H, et al. 2006. Cellular immunity in healthy volunteers treated with an octavalent conjugate
+Pseudomonas aeruginosa vaccine. Clin. Exp. Immunol. 143: 132-138. https://doi.org/10.1111/j.1365-2249.2005.02964.x.
+104. Skerniškytė J, Karazijaitė E, Lučiūnaitė A, Sužiedėlienė E. 2021. OmpA Protein-Deficient Acinetobacter baumannii Outer Membrane Vesicles Trigger Reduced
+Inflammatory Response. Pathogens 10: 407. https://doi.org/10.3390/pathogens10040407.
+105. Takeda K, Akira S. 2004. TLR signaling pathways. Semin. Immunol. 16: 3-9. https://doi.org/10.1016/j.smim.2003.10.003.
+106. Adlbrecht C, Wurm R, Depuydt P, Spapen H, Lorente JA, Staudinger T, et al. 2020. Efficacy, immunogenicity, and safety of IC43 recombinant Pseudomonas aeruginosa
+vaccine in mechanically ventilated intensive care patients-a randomized clinical trial. Crit. Care 24: 74. https://doi.org/10.1186/s13054-020-2792-z.
+107. Huang W, Xu S, Shen L, Chen D, Liu H, Tang Y, et al. 2025. DNA Subunit Vaccine and Recombinant BCG Based on Mycobacterial Lipoprotein LprO Enhance AntiTuberculosis Protection in the Lungs of Mice. Vaccines (Basel) 13: 400. https://doi.org/10.3390/vaccines13040400.
+108. Li Y, Chen L, Xiao J, Feng K, Zhang X, Chang YF, et al. 2025. Immunoprotective efficacy of Escherichia coli-derived outer membrane vesicles displaying PlpE protein of
+Pasteurella multocida. Vaccine 44: 126532. https://doi.org/10.1016/j.vaccine.2024.126532.
+109. Yakobi SH, Nwodo UU. 2026. In Silico Design and Characterization of the Essential Outer-Membrane Lipoprotein LolB-Derived Multi-Epitope Vaccine Candidate
+Against Pseudomonas aeruginosa. Methods Protoc. 9. https://doi.org/10.3390/mps9020052.
+110. Talukder A, Rahman MM, Rahi MS, Pountney DL, Wei MQ. 2025. Flagellins as Vaccine Adjuvants and Cancer Immunotherapy: Recent Advances and Future Prospects.
+Immunology 176: 277-303. https://doi.org/10.1111/imm.70001.
+111. Yang J, Hwang I, Lee E, Shin SJ, Lee EJ, Rhee JH, et al. 2020. Bacterial Outer Membrane Vesicle-Mediated Cytosolic Delivery of Flagellin Triggers Host NLRC4 Canonical
+Inflammasome Signaling. Front. Immunol. 11: 581165. https://doi.org/10.3389/fimmu.2020.581165.
+112. Eremina NV, Kazey VI, Mishugin SV, Leonenkov RV, Pushkar DY, Mett VL, et al. 2020. First-in-human study of anticancer immunotherapy drug candidate mobilan:
+safety, pharmacokinetics and pharmacodynamics in prostate cancer patients. Oncotarget. 11: 1273-1288. https://doi.org/10.18632/oncotarget.27549.
+113. Döring G, Meisner C, Stern M. 2007. A double-blind randomized placebo-controlled phase III study of a Pseudomonas aeruginosa flagella vaccine in cystic fibrosis
+patients. Proc. Natl. Acad. Sci. USA 104: 11020-11025. https://doi.org/10.1073/pnas.0702403104.
+114. Vidakovics ML, Jendholm J, Mörgelin M, Månsson A, Larsson C, Cardell LO, et al. 2010. B cell activation by outer membrane vesicles--a novel virulence mechanism. PLoS
+Pathog. 6: e1000724. https://doi.org/10.1371/journal.ppat.1000724.
+115. Zhou J, Deng GM. 2021. The role of bacterial DNA containing CpG motifs in diseases. J. Leukoc. Biol. 109: 991-998. https://doi.org/10.1002/jlb.3mr1220-748rrrrr.
+116. Klinman DM. 2004. Use of CpG oligodeoxynucleotides as immunoprotective agents. Expert Opin. Biol. Ther 4: 937-946. https://doi.org/10.1517/14712598.4.6.937.
+117. Tian L, He H, Liu H, Zhang Y, Yu X. 2025. CpG-mediated TLR9 signaling pathway enhances the efficacy of the OprF/PcrV DNA vaccine with cGAS-STING-activating
+properties. Life Sci. 380: 123930. https://doi.org/10.1016/j.lfs.2025.123930.
+118. Kaparakis M, Turnbull L, Carneiro L, Firth S, Coleman HA, Parkington HC, et al. 2010. Bacterial membrane vesicles deliver peptidoglycan to NOD1 in epithelial cells. Cell.
+Microbiol. 12: 372-385. https://doi.org/10.1111/j.1462-5822.2009.01404.x.
+119. Hasegawa M, Fujimoto Y, Lucas PC, Nakano H, Fukase K, Núñez G, et al. 2008. A critical role of RICK/RIP2 polyubiquitination in Nod-induced NF-kappaB activation.
+Embo. J. 27: 373-383. https://doi.org/10.1038/sj.emboj.7601962.
+
+J. Microbiol. Biotechnol.
+
+2026 ⎪ Vol. 36
+
+12
+
+120. Correa RG, Milutinovic S, Reed JC. 2012. Roles of NOD1 (NLRC1) and NOD2 (NLRC2) in innate immunity and inflammatory diseases. Biosci. Rep. 32: 597-608. https://
+doi.org/10.1042/bsr20120055.
+121. Chen S, Lei Q, Zou X, Ma D. 2023. The role and mechanisms of gram-negative bacterial outer membrane vesicles in inflammatory diseases. Front. Immunol. 14: 1157813.
+https://doi.org/10.3389/fimmu.2023.1157813.
+122. Masalova OV, Lesnova EI, Kozlov VV, Valuev-Elliston VT, Permyakova KY, Fedorova NE, et al. 2026. Immunogenicity of a Candidate Hepatitis C Vaccine Based on NonStructural DNA-Protein Sequences and a Novel Complex Adjuvant. Vaccines (Basel) 14: 640. https://doi.org/10.3390/vaccines14070640.
+123. Shaku MT, Um PK, Ocius KL, Apostolos AJ, Pires MM, Bishai WR, et al. 2024. A modified BCG with depletion of enzymes associated with peptidoglycan amidation
+induces enhanced protection against tuberculosis in mice. ELife 13. https://doi.org/10.7554/eLife.89157.
+124. Stafford CA, Gassauer AM, de Oliveira Mann CC, Tanzer MC, Fessler E, Wefers B, et al. 2022. Phosphorylation of muramyl peptides by NAGK is required for NOD2
+activation. Nature 609: 590-596. https://doi.org/10.1038/s41586-022-05125-x.
+125. Liu B, Ding F, Cao D, Liu J, Wang Y, Wu C. 2021. Pseudomonas aeruginosa outer membrane vesicles ameliorates lung ischemia-reperfusion injury by regulating the balance
+of regulatory T cells and Th17 cells through Tim-3 and TLR4/NF-κB pathway. Inflamm. Res. 70: 891-902. https://doi.org/10.1007/s00011-021-01483-w.
+126. Whittles LK, Didelot X, White PJ. 2022. Public health impact and cost-effectiveness of gonorrhoea vaccination: an integrated transmission-dynamic health-economic
+modelling analysis. Lancet Infect. Dis. 22: 1030-1041. https://doi.org/10.1016/s1473-3099(21)00744-1.
+127. Zhang X, Yang F, Zou J, Wu W, Jing H, Gou Q, et al. 2018. Immunization with Pseudomonas aeruginosa outer membrane vesicles stimulates protective immunity in mice.
+Vaccine 36: 1047-1054. https://doi.org/10.1016/j.vaccine.2018.01.034.
+128. Jia X, Yuan B, Wang W, Wang K, Ling D, Wei M, et al. 2024. Gene editing tool-loaded biomimetic cationic vesicles with highly efficient bacterial internalization for in vivo
+eradication of pathogens. J. Nanobiotechnology 22: 787. https://doi.org/10.1186/s12951-024-03065-4.
+129. Park KS, Svennerholm K, Crescitelli R, Lässer C, Gribonika I, Andersson M, et al. 2023. Detoxified synthetic bacterial membrane vesicles as a vaccine platform against
+bacteria and SARS-CoV-2. J. Nanobiotechnology 21: 156. https://doi.org/10.1186/s12951-023-01928-w.
+130. Wang S, Gao J, Li M, Wang L, Wang Z. 2018. A facile approach for development of a vaccine made of bacterial double-layered membrane vesicles (DMVs). Biomaterials
+187: 28-38. https://doi.org/10.1016/j.biomaterials.2018.09.042.
+131. Peng X, Luo Y, Yang L, Yang YY, Yuan P, Chen X, et al. 2024. A multiantigenic antibacterial nanovaccine utilizing hybrid membrane vesicles for combating Pseudomonas
+aeruginosa infections. J. Extracell. Vesicles 13: e12524. https://doi.org/10.1002/jev2.12524.
+132. Pennetzdorfer N, Popescu MC, Haddock NL, Dupuy F, Kaber G, Hargil A, et al. 2023. Bacterial outer membrane vesicles bound to bacteriophages modulate neutrophil
+responses to bacterial infection. Front. Cell. Infect. Microbiol. 13: 1250339. https://doi.org/10.3389/fcimb.2023.1250339.
+133. Zare Banadkoki E, Rasooli I, Ghazanfari T, Siadat SD, Shafiee Ardestani M, Owlia P. 2022. Pseudomonas aeruginosa PAO1 outer membrane vesicles-diphtheria toxoid
+conjugate as a vaccine candidate in a murine burn model. Sci. Rep. 12: 22324. https://doi.org/10.1038/s41598-022-26846-z.
+134. Bjånes E, Krishnan N, Koh T, Ngo AT, Cole J, Olson J, et al. 2025. STING-adjuvanted outer membrane vesicle nanoparticle vaccine against Pseudomonas aeruginosa. JCI
+Insight 10: e188105. https://doi.org/10.1172/jci.insight.188105.
+135. Lacroix G, Lenormand JL. 2025. EPY001, a Novel Monoclonal Antibody Against Pseudomonas aeruginosa Targeting OprF. Int. J. Mol. Sci. 26: 10380. https://doi.org/
+10.3390/ijms262110380.
+136. Rawling EG, Martin NL, Hancock RE. 1995. Epitope mapping of the Pseudomonas aeruginosa major outer membrane porin protein OprF. Infect. Immun. 63: 38-42. https:/
+/doi.org/10.1128/iai.63.1.38-42.1995.
+137. Sánchez-Mateos J, Flores-Félix JD. 2026. Quorum sensing inhibition strategies for the control of Pseudomonas aeruginosa infections. World J. Microbiol. Biotechnol. 42:
+342. https://doi.org/10.1007/s11274-026-05014-9.
+138. Rappazzo CG, Watkins HC, Guarino CM, Chau A, Lopez JL, DeLisa MP, et al. 2016. Recombinant M2e outer membrane vesicle vaccines protect against lethal influenza A
+challenge in BALB/c mice. Vaccine 34: 1252-1258. https://doi.org/10.1016/j.vaccine.2016.01.028.
+139. Nicchi S, Giuliani M, Giusti F, Pancotto L, Maione D, Delany I, et al. 2021. Decorating the surface of Escherichia coli with bacterial lipoproteins: a comparative analysis of
+different display systems. Microb. Cell. Fact. 20: 33. https://doi.org/10.1186/s12934-021-01528-z.
+140. van der Ley PA, Zariri A, van Riet E, Oosterhoff D, Kruiswijk CP. 2021. An Intranasal OMV-Based Vaccine Induces High Mucosal and Systemic Protecting Immunity
+Against a SARS-CoV-2 Infection. Front. Immunol. 12: 781280. https://doi.org/10.3389/fimmu.2021.781280.
+141. Weyant KB, Oloyede A, Pal S, Liao J, Jesus MR, Jaroentomeechai T, et al. 2023. A modular vaccine platform enabled by decoration of bacterial outer membrane vesicles
+with biotinylated antigens. Nat. Commun. 14: 464. https://doi.org/10.1038/s41467-023-36101-2.
+142. Gerritzen MJH, Maas RHW, van den Ijssel J, van Keulen L, Martens DE, Wijffels RH, et al. 2018. High dissolved oxygen tension triggers outer membrane vesicle formation
+by Neisseria meningitidis. Microb. Cell. Fact. 17: 157. https://doi.org/10.1186/s12934-018-1007-7.
+143. Prados-Rosales R, Weinrick BC, Piqué DG, Jacobs WR, Jr., Casadevall A, Rodriguez GM. 2014. Role for Mycobacterium tuberculosis membrane vesicles in iron
+acquisition. J. Bacteriol. 196: 1250-1256. https://doi.org/10.1128/jb.01090-13.
+144. Bauwens A, Kunsmann L, Karch H, Mellmann A, Bielaszewska M. 2017. Antibiotic-Mediated Modulations of Outer Membrane Vesicles in Enterohemorrhagic
+Escherichia coli O104:H4 and O157:H7. Antimicrob. Agents Chemother 61. https://doi.org/10.1128/aac.00937-17.
+145. Gerritzen MJH, Salverda MLM, Martens DE, Wijffels RH, Stork M. 2019. Spontaneously released Neisseria meningitidis outer membrane vesicles as vaccine platform:
+production and purification. Vaccine 37: 6978-6986. https://doi.org/10.1016/j.vaccine.2019.01.076.
+146. Warren HS, Fitting C, Hoff E, Adib-Conquy M, Beasley-Topliffe L, Tesini B, et al. 2010. Resilience to bacterial infection: difference between species could be due to proteins
+in serum. J. Infect. Dis. 201: 223-232. https://doi.org/10.1086/649557.
+147. Bi H, Qin J, Huang J, Zhong C, Liu Y. 2024. Outer membrane vesicles from X-ray-irradiated Pseudomonas aeruginosa alleviate lung injury caused by P. aeruginosa
+infection-mediated sepsis. APMIS 132: 646-656. https://doi.org/10.1111/apm.13444.
+
+J. Microbiol. Biotechnol.
+
+2026 ⎪ Vol. 36
+
+13
+
+

@@ -1,0 +1,1388 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43175071），MEDLINE 只收录期刊论文
+# TITLE: Integrating Prospect Theory into a Dual-Process Model of Sugar-Sweetened Beverage Consumption Among Chinese University Students.
+# JOURNAL: Nutrients (2026)
+# DOI: 10.3390/nu18234105
+# AFFILIATIONS: School of Marxism, Nanjing Medical University, Nanjing 211166, China. | Institute of Medical Humanities, Nanjing Medical University, Nanjing 211166, China. | Laboratory for Digital Intelligence & Health Governance, Nanjing Medical University, Nanjing 211166, China.
+# MATCHED: 何源(马克思主义学院/应用心理学课程组,high)
+
+Article
+
+Integrating Prospect Theory into a Dual-Process Model of
+Sugar-Sweetened Beverage Consumption Among Chinese
+University Students
+Zhiqing Hu 1 , 2 , Zixin Gu 1 , Rui Meng 1 , Jizhong He 1
+1
+2
+3
+4
+
+*
+
+and Yuan He 1 , 3 , 4 , *
+
+School of Marxism, Nanjing Medical University, Nanjing 211166, China; [email-redacted] (Z.H.)
+School of Public Health, Nanjing Medical University, Nanjing 211166, China
+Institute of Medical Humanities, Nanjing Medical University, Nanjing 211166, China
+Laboratory for Digital Intelligence & Health Governance, Nanjing Medical University, Nanjing 211166, China
+Correspondence: [email-redacted]
+
+Abstract
+Background/Objectives: Sugar-sweetened beverage (SSB) consumption may reflect both
+deliberate decision-making and automatic influences. We incorporated health domain
+prospect theory parameters into a dual-process model of SSB consumption to examine their
+associations with the model’s reflective component. Methods: Using a multistage sampling
+approach, 1347 university students from Jiangsu Province, China, were recruited for this
+observational study. Participants reported social–cognitive factors, habits, situational cues,
+and SSB intakes over the previous week and completed health-related risk choice tasks.
+Prospect theory parameters were estimated using a staged procedure combining nonlinear
+least-squares estimation and mixed-effects modeling, and hypothesized relationships were
+examined with partial least-squares structural equation modeling. Results: The median loss
+aversion coefficient was 1.781. Habit (β = 0.379), situational cues (β = 0.112), and behavioral
+intention (β = 0.315) were positively associated with SSB intake (p < 0.001). The model
+accounted for 43.4% of the intake variance. Behavioral intention was positively associated
+with perceived behavioral control and subjective norm but negatively associated with
+SSB-related knowledge and unfavorable attitudes toward SSB consumption. Greater lossdomain value-function curvature was associated with less unfavorable attitudes (β = −0.059,
+p = 0.030), whereas greater loss aversion was associated with more unfavorable attitudes
+(β = 0.109, p < 0.001). Conclusions: These findings support a dual-process account of SSB
+consumption while indicating that individual differences in the valuation of health losses
+make only a modest contribution to SSB-related attitude formation. Intervention strategies
+may need to address reflective decision-making and automatic influences by strengthening
+deliberate beverage choices, disrupting habitual consumption, and reducing exposure to
+SSB-related cues.
+Academic Editors: Bernadette
+P. Marriott and Christian Ritz
+Received: 20 September 2026
+
+Keywords: sugar-sweetened beverages; dual-process theory; prospect theory; loss aversion;
+university students
+
+Revised: 4 December 2026
+Accepted: 4 December 2026
+Published: 6 December 2026
+Copyright: © 2026 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license.
+
+Nutrients 2026, 18, 4105
+
+1. Introduction
+Sugar-sweetened beverages (SSBs) contain free sugars [1] and include carbonated
+soft drinks, fruit and vegetable juice drinks, sweetened teas, dairy-based beverages, and
+plant-protein beverages [2]. Their consumption is associated with dental caries, overweight
+and obesity, type 2 diabetes, cardiovascular disease, and other chronic conditions [3–5].
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+2 of 20
+
+Intake is common among young adults [6]; Chinese undergraduates have reported a
+mean daily intake of 446.53 mL, approximately 1.8 standard servings [7]. University years
+involve greater autonomy in food choices and the consolidation of dietary patterns that may
+persist into adulthood [8]. Given the health consequences of SSB intake and the size of the
+university student population, identifying the factors shaping consumption is important
+for reducing future health risks and public health burden [9].
+Behavioral intention is an important predictor of health behavior, yet intentions do
+not always translate into action [10,11]. For SSB intake, behavioral intention explains only
+7–18% of its variance [12,13], indicating that additional psychological processes contribute
+to individual differences in consumption.
+Dual-process theory, particularly Kahneman’s dual-system framework, provides a basis
+for understanding the joint influence of reflective and automatic processes on SSB consumption [14]. System 1 operates rapidly and intuitively, often involving habits, situational cues,
+and reward-driven responses, whereas System 2 is slower and more deliberative, requiring
+cognitive effort to evaluate behavioral consequences [15]. Highly palatable, sugar-rich
+foods can engage reward-processing systems and reinforce consumption through repeated
+reward learning [16]. SSB consumption may therefore reflect both deliberate evaluations
+and automatic responses.
+Research on dietary behavior has increasingly integrated reflective factors, such as intentions and attitudes, with automatic influences, such as habits and situational cues [17,18].
+How individuals subjectively evaluate the potential health gains and losses associated with
+SSB consumption remains insufficiently understood [19,20]. These evaluations may shape
+attitudes toward SSB consumption and, in turn, behavioral intentions.
+Prospect theory offers a complementary behavioral-economic perspective on these
+evaluations. It proposes that people assess outcomes as gains or losses relative to a reference
+point, with nonlinear value functions, probability weighting, and loss aversion shaping decisions under risk [21]. In the SSB context, individuals may weigh the immediate enjoyment
+of consumption against potential adverse health consequences; those who assign greater
+subjective weight to health losses may evaluate continued SSB consumption more negatively.
+Accordingly, this study used dual-process theory as its overarching framework and
+incorporated health-related prospect theory parameters into the reflective pathway. We
+examined how individual differences in reflective and automatic processes and risk preferences were associated with SSB consumption among Chinese university students.
+
+2. Conceptual Framework and Hypotheses
+2.1. Reflective and Automatic Pathways
+Dual-process theory proposes that behavior reflects the joint influence of reflective and
+automatic processes. Reflective processing is slower and requires cognitive effort, enabling
+individuals to consciously evaluate a behavior and its potential consequences [22]. In
+health behavior research, the Theory of Planned Behavior (TPB) is widely used to represent
+reflective determinants [10]. According to the TPB, behavioral intention is a proximal
+determinant of behavior and is shaped by attitude (an individual’s favorable or unfavorable
+evaluation of performing the behavior), subjective norm (perceived approval or expectations
+of important others), and perceived behavioral control (PBC; perceived difficulty and
+controllability of performing the behavior) [10]. The TPB can be extended with additional
+constructs to improve its explanatory relevance in specific behavioral contexts [10,23].
+Knowledge reflects an individual’s understanding of health-related information, including the consequences and risks of behaviors and available preventive measures, and is
+an important cognitive determinant of health decision-making [24]. Previous studies have
+shown that greater knowledge of the health consequences of SSB consumption is associated
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+3 of 20
+
+with stronger intentions to reduce intake and healthier beverage choices [25,26]. Accordingly, SSB-related knowledge was included as an additional cognitive antecedent in the TPB
+reflective pathway. Attitude, subjective norm, PBC, and knowledge were hypothesized to
+predict behavioral intention, the proximal reflective predictor of SSB consumption.
+Automatic processing is rapid and involves limited conscious deliberation. Repeated
+performance of a behavior in stable contexts can strengthen associations between contextual
+cues and behavioral responses, allowing cues to activate learned responses with little
+conscious effort or control [27]. Habit represents an acquired response tendency, whereas
+situational cues refer to external or internal conditions that may trigger SSB consumption,
+including physical, sensory, social, and emotional cues [27]. Previous studies have identified
+habit and environmental cues as relevant predictors of SSB consumption beyond intentionbased explanations [12]. Accordingly, habit and situational cues were included in the
+automatic pathway as direct predictors of SSB consumption. The following hypotheses
+were proposed:
+H1: Behavioral intention significantly predicts sugar-sweetened beverage consumption among
+university students.
+H2: Habit significantly predicts sugar-sweetened beverage consumption among university students.
+H3: Situational cues directly and significantly predict sugar-sweetened beverage consumption among
+university students.
+H4: Subjective norm significantly predicts university students’ intention to consume SSBs.
+H5: Attitude significantly predicts university students’ intention to consume SSBs.
+H6: Perceived behavioral control significantly predicts university students’ intention to consume SSBs.
+H7: Knowledge significantly predicts university students’ intention to consume SSBs.
+2.2. Prospect Theory and Attitudes Toward SSB Consumption
+Prospect theory characterizes decision-making under risk through reference-point
+dependence, nonlinear utility, probability weighting, and loss aversion. Outcomes are
+evaluated as gains or losses relative to a reference point rather than by their absolute
+levels: health outcomes better than the reference point constitute gains, whereas worse
+outcomes constitute losses. The value function may differ in curvature across the two
+domains; probability weighting transforms objective probabilities into subjective decision
+weights; and loss aversion captures the asymmetric valuation of losses relative to equivalent
+gains [28,29].
+Within the dual-process framework adopted in this study, prospect theory complemented the reflective pathway by explaining individual differences in the subjective valuation of health outcomes.
+Attitude was conceptualized as a behavior-specific cognitive link between healthrelated risk preferences and SSB consumption intention. Because attitudes may reflect
+anticipated health gains from reducing intake and potential health losses from continued
+consumption, γ, δ, and λ were considered potential distal antecedents of unfavorable attitudes. Value-function curvature reflects how subjective value changes with the magnitude
+of health gains or losses, whereas loss aversion reflects the greater weight assigned to losses
+than to equivalent gains. Individuals with greater loss aversion may therefore place greater
+weight on the potential health harms of continued SSB consumption and hold more unfa-
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+4 of 20
+
+vorable attitudes. These attitudes were expected to be associated with SSB consumption
+intention, the proximal reflective predictor of consumption. Decision weights at p = 0.5 were
+estimated separately for the gain and loss domains, denoted ω+ (0.5) and ω− (0.5). Because
+only one probability level was elicited, these estimates represent decision weights specific
+to p = 0.5 rather than general probability-weighting tendencies; they were not included in
+the primary structural model, and no corresponding hypotheses were formulated. Figure 1
+presents the integrated conceptual model and hypothesized relationships.
+
+Figure 1. Conceptual model integrating prospect theory and dual-process theory.
+
+In the gain domain, γ determines the curvature of the utility function for health gains.
+In the exponential specification, a higher γ corresponds to a more concave function and
+greater diminishing sensitivity as the magnitude of health gains increases [28,29]. Reducing
+SSB consumption may bring health benefits, including improved weight control and lower
+risks of metabolic and dental problems. For individuals with higher γ, increases in anticipated health benefits produce progressively smaller gains in subjective value. Consequently,
+these benefits may contribute less strongly to unfavorable evaluations of continued SSB
+consumption. Accordingly, we hypothesized:
+H8: 𝛾 is negatively associated with university students’ unfavorable attitudes toward SSB consumption.
+In the loss domain, δ determines the curvature of the utility function for health losses.
+With losses coded as negative outcomes, a higher δ corresponds to a more convex function
+and greater diminishing sensitivity as the magnitude of health losses increases [28,29].
+Continued SSB consumption may contribute to adverse health consequences, including
+weight gain, dental caries, and metabolic dysfunction. For individuals with higher δ, moving
+from a smaller to a larger anticipated health loss produces a smaller additional change in
+subjective value. Consequently, more severe potential health consequences may add less to
+unfavorable evaluations of continued SSB consumption. Accordingly, we hypothesized:
+H9: 𝛿 is negatively associated with university students’ unfavorable attitudes toward SSB consumption.
+The loss aversion coefficient λ captures the relative subjective weight assigned to losses
+compared with equivalent gains. A higher λ indicates stronger loss aversion and greater
+subjective weight assigned to potential health losses [28,29]. Individuals with higher λ
+may therefore place greater emphasis on the long-term health consequences of continued
+SSB consumption and hold more unfavorable attitudes toward SSBs. Accordingly, we
+hypothesized:
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+5 of 20
+
+H10: 𝜆 is positively associated with university students’ unfavorable attitudes toward SSB consumption.
+
+3. Materials and Methods
+3.1. Participants and Data Collection
+The minimum required sample size was estimated a priori using G*Power 3.1 [30] for a
+multiple linear regression model with four predictors: attitude, subjective norm, perceived
+behavioral control, and SSB-related knowledge, with behavioral intention to consume SSBs
+as the outcome. With an effect size of f2 = 0.02, α = 0.05, and 80% power, the minimum
+required sample size was 602 [31].
+The Wenjuanxing online survey platform was used to administer the questionnaires
+and prospect theory (PT) choice tasks. Data collection was conducted in batches during
+prearranged class periods. Before participation, trained research personnel provided a brief
+explanation of the study purpose and procedures, informed students that participation
+was voluntary and that they could withdraw at any time, and obtained verbal informed
+consent in person. Only students who verbally agreed to participate were invited to scan
+the QR code and access the Wenjuanxing survey. The study was conducted in two phases.
+The first phase included PT choice tasks and a questionnaire assessing variables related to
+the dual-process model. Standardized instructions were provided to all participants before
+they began the survey. For the PT choice tasks, researchers explained each decision scenario
+and the task requirements to ensure that participants understood the instructions and
+questions. Participants were informed that there were no correct or incorrect answers and
+were asked to complete the survey independently. The online format facilitated standardized
+presentation of the questionnaires and choice tasks and implementation of the branching
+and skip logic required by the PT tasks. In the second phase, conducted one week later,
+participants completed a beverage intake questionnaire, reporting their SSB consumption
+over the preceding week. After data collection, responses submitted through Wenjuanxing
+were exported and screened by the research team.
+Following Abdellaoui et al. (2008) [32] and Rouyard et al. (2018) [21], five responseconsistency checks were embedded in the PT tasks by repeating selected binary choices
+under identical outcome and probability conditions. For each check, the original response
+was compared with the repeated response, and a mismatch was counted as one inconsistency.
+Participants with inconsistent responses on three or more of the five checks were classified
+as failing the prespecified PT response-consistency criterion.
+A total of 1487 students were recruited. Of these, 140 were excluded because they did
+not complete the study or failed the prespecified PT response-consistency criterion. The
+final analytic sample comprised 1347 participants (90.6%).
+3.2. Measures
+The questionnaire component assessed constructs from the TPB, habit, situational cues,
+SSB-related knowledge, and SSB intake. Items measuring the TPB constructs were developed
+in accordance with established recommendations for TPB questionnaire construction [33]
+and adapted, where appropriate, from a questionnaire previously used by our research
+team in research on SSB consumption among university students [34]. Habit and SSB intake
+were assessed using the corresponding measures employed in our previous research. The
+specific measures used for each variable are described below.
+3.2.1. Behavioral Intention
+Intention was measured with three items referring to planned SSB consumption. One
+item stated, “I intend to drink, on average, more than one bottle of SSBs per day next
+week.” Each item was assessed using a 5-point Likert scale, with responses ranging from 1
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+6 of 20
+
+(strongly disagree) to 5 (strongly agree). Higher scores reflected a stronger intention to
+consume SSBs.
+3.2.2. Attitudes Toward SSB Consumption
+Six items captured participants’ evaluations of SSB consumption and its anticipated
+consequences. For example, participants responded to the statement, “I believe that frequently consuming SSBs can harm my health.” Items were coded using a 5-point Likert scale
+so that higher scores represented a more unfavorable attitude toward SSB consumption.
+3.2.3. Subjective Norm
+Subjective norm was assessed with five items reflecting perceived approval of SSB
+consumption by important others. An example was “Most of my friends support my
+consumption of SSBs.” Participants rated each statement on a five-point scale anchored at 1
+(“strongly disagree”) and 5 (“strongly agree”). Higher scores denoted stronger perceived
+social support for SSB consumption.
+3.2.4. Perceived Behavioral Control
+PBC was measured with five items addressing the perceived ease and feasibility of
+consuming SSBs. One example was “I believe that my regular allowance is sufficient to
+support my unrestricted purchase of SSBs.” Each item was assessed using a five-point Likert
+response format. Higher scores therefore indicated that consuming SSBs was perceived as
+easier to perform.
+3.2.5. SSB-Related Knowledge
+SSB-related knowledge was assessed using a nine-item questionnaire developed for
+the present research. The items covered the health consequences of SSB intake, common
+misconceptions about SSBs, and general knowledge concerning sugar and SSBs. Example
+questions addressed whether SSBs could substitute for drinking water and whether frequent
+long-term consumption increases the risk of metabolic syndrome. Each correct response
+was assigned 1 point and an incorrect response 0 points. Item scores were summed to
+yield a total score ranging from 0 to 9, with higher scores indicating greater SSB-related
+knowledge. The total score was entered into the structural model as an observed variable.
+3.2.6. Situational Cues
+Situational cues were assessed using an SSB-adapted version of the Cues to Action Scale
+developed by Booker and Mullan within the temporal self-regulation theory framework [35],
+with items adapted to the context of SSB consumption among university students. The
+scale assessed five categories of cues that may trigger SSB consumption: physical, sensory,
+social, internal, and emotional cues. For each category, participants first indicated whether
+they experienced the corresponding cue and, if applicable, reported the frequency of
+experiencing the cue and the likelihood of consuming SSBs when the cue occurred. Higher
+scores indicated a stronger influence of SSB-related cues on consumption behavior.
+3.2.7. Habit
+Habit was evaluated with the four-item Self-Report Behavioral Automaticity Index
+(SRBAI), which was derived by Gardner et al. from the Self-Report Habit Index (SRHI) [27].
+The SRBAI focuses on the automatic component of habitual behavior. Participants rated
+each item from 1 (strongly disagree) to 5 (strongly agree). Following previous applications
+in Chinese populations by Xiao et al. (2023), the items were reworded to refer to SSB
+consumption [36]. Higher total scores represented greater automaticity of SSB consumption.
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+7 of 20
+
+3.2.8. SSB Consumption
+SSB consumption during the preceding week was assessed using a culturally adapted
+version of the Beverage Intake Questionnaire (BEVQ-15) [37]. Our research team adapted
+the beverage categories of the original BEVQ-15 to assess six types of SSBs relevant to
+Chinese university students: sugar-sweetened fruit juice, carbonated drinks, sweetened tea,
+sweetened coffee, energy and sports drinks, and sweetened milk. This adapted version was
+previously used among Chinese university students [34].
+For each beverage category, participants reported their consumption frequency and
+usual amount consumed per occasion. Frequency options ranged from “less than once per
+week” to “three or more times per day,” while portion sizes ranged from 8 to more than
+20 fluid ounces. Daily intake for each category was calculated by converting the reported
+frequency to a daily equivalent and multiplying it by the corresponding portion size. The
+total daily SSB intake was obtained by summing the intake across the six categories. Internal
+consistency across the six beverage-category daily intake estimates was high in the present
+sample (Cronbach’s α = 0.929).
+3.3. Elicitation of Health-Domain Prospect Theory Parameters
+The second section consisted of a prospect choice experiment. Drawing on the semiparametric utility-elicitation method developed by Attema et al. [38] and the health outcome
+prospect tasks used by Rouyard et al. [21], we adapted the experimental scenarios, reference
+point, and outcome descriptions to apply to university students. The tasks covered the
+health gain and loss domains and included a mixed prospect for eliciting loss aversion.
+Before the main survey, the tasks were reviewed and pilot-tested by five public health
+professionals and university students. Their feedback was used to refine the instructions,
+scenarios, option wording, and visual presentation.
+Health outcomes were expressed in quality-adjusted life years (QALYs). Participants
+were asked to assume 40 remaining years of life at 100% quality of life, followed by an
+inevitable and painless death. This scenario served as the common reference point and
+was assigned a value of zero. Outcomes above and below the reference point were treated
+as health gains and losses, respectively. Life duration and quality of life were presented
+using color-coded graphical symbols, and QALYs were calculated by weighting life-years
+by the corresponding quality-of-life level. Each task involved a choice between a certain
+health outcome and a prospect with two outcomes, each occurring with a probability of 0.5.
+The experiment included five gain prospects, five loss prospects, and one mixed prospect
+(Table 1). For the gain and loss tasks, the certain outcome was adjusted over five iterations
+using a bisection procedure, and the midpoint of the final interval was taken as the certainty
+equivalent (CE). Figure 2 shows an example of the initial iteration of a gain domain task.
+Response consistency was examined by repeating selected initial choices.
+Table 1. Health outcomes used in the prospect theory tasks in life-years and QALYs.
+
+|x|
+|y|
+
+j=1
+
+j=2
+
+j=3
+
+j=4
+
+j=5
+
+G*
+
+10 [7.5]
+0 [0]
+
+15 [11.25]
+10 [7.5]
+
+25 [18.75]
+15 [11.25]
+
+20 [17]
+5 [3.75]
+
+30 [22.5]
+10 [7.5]
+
+20 [17]
+
+Note: |x| and |y| denote the absolute magnitudes of the two outcomes used in the gain and
+loss prospects.
+
+The prospect choice experiment yielded five participant-level parameters: the gain
+and loss domain curvature parameters (γ and δ), the decision weights at p = 0.5 [ω+ (0.5)
+and ω− (0.5)], and the loss aversion coefficient (λ). Because only one probability level was
+examined, ω+ (0.5) and ω− (0.5) represent decision weights specific to p = 0.5 rather than
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+8 of 20
+
+general probability-weighting tendencies. Details of parameter estimation are provided in
+Data Analysis and Supplementary File S1.
+
+Figure 2. Initial choice in a gain-domain certainty-equivalent task.
+
+3.4. Data Analysis
+IBM SPSS Statistics 27.0 was used for descriptive analyses. Categorical variables are
+presented as counts and percentages, and continuous variables as means with standard
+deviations (SDs). Medians and interquartile ranges (IQRs) are additionally reported for
+selected continuous variables to provide a more complete description of their distributions.
+Questionnaire completeness was reviewed before the analyses were conducted. Fewer than
+1% of observations were missing in the final dataset, with most missing values involving
+demographic information, including family per capita monthly income and monthly living expenses. Given this very limited amount of missing information, its impact on the
+subsequent analyses was considered negligible.
+To reduce the influence of extreme values, and consistent with previous BEVQ- and
+beverage-intake research [39,40], winsorization was applied to daily SSB intake. Specifically,
+the mean plus three standard deviations (mean + 3 SD) of the original, pre-winsorization
+distribution (n = 1347) was used as the upper threshold. Only values exceeding this threshold were replaced with the threshold, while all other values remained unchanged. Based on
+the original, pre-winsorization SSB intake data, the mean was 17.29 oz/day, and the SD was
+34.72 oz/day; thus, the threshold was calculated as 17.29 + 3 × 34.72 = 121.45 oz/day. This
+procedure affected the intake values of 29 participants (2.15%), and all 1347 participants
+were retained in the analysis. Daily SSB intake remained right-skewed after winsorization
+and was therefore transformed before inclusion in the structural model. Because some participants reported no SSB consumption, 1 was added to the winsorized values before taking
+the natural logarithm, yielding ln(x + 1). Prospect theory parameters were estimated using
+R version 4.5.3 (R Foundation for Statistical Computing, Vienna, Austria). Data import
+and manipulation were performed using the readxl package (version 1.6.0) and the dplyr
+package (version 1.2.1), respectively. Group-level nonlinear least-squares estimation was
+conducted using the nls() function in R’s stats package, while participant-level nonlinear
+mixed-effects models were fitted using the nlme package (version 3.1-169). The loss aversion coefficient (λ) was calculated using a custom R function based on the mixed-prospect
+indifference equation. The R code used for parameter estimation is provided in Supplementary File S2. Following the health domain elicitation approach of Attema et al. and Rouyard
+et al., participant-level parameters were derived from the certainty equivalents obtained in
+the gain and loss domain tasks. Exponential value functions were fitted separately for gains
+and losses. A staged estimation procedure combining nonlinear least-squares estimation
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+9 of 20
+
+and mixed-effects modeling was used to obtain the gain domain curvature parameter (γ),
+the loss domain curvature parameter (δ), and the decision weights at p = 0.50 [ω + (0.5)
+and ω − (0.5)]. The loss aversion coefficient (λ) was calculated from the mixed prospect.
+Additional information on parameter estimation is presented in Supplementary File S1. The
+proposed relationships were tested with partial least-squares structural equation modeling
+(PLS-SEM) using SmartPLS 4.0. The model evaluation proceeded in two stages, beginning
+with the measurement model and followed by assessment of the structural model. Reliability
+was examined using Cronbach’s alpha and composite reliability, while convergent validity
+was judged from the average variance extracted. Discriminant validity was evaluated with
+the heterotrait–monotrait ratio. Structural model assessment focused on standardized path
+coefficients, R2 values, and f2 effect sizes. Statistical significance of the estimated paths was
+determined using nonparametric bootstrapping based on 5000 resamples.
+
+4. Results
+4.1. Participant Characteristics
+Table 2 summarizes the demographic and relevant characteristics of the 1347 participants. Their mean age was 19.95 years (SD = 1.47; range, 17–26 years), and 61.10% were
+female. Nearly half were freshmen (49.74%), followed by sophomores (26.43%) and juniors
+(12.32%). Most participants were not only children (63.62%), and 98.07% reported no
+history of chronic disease. The most frequently reported family per capita monthly income
+was CNY 5001–10,000 (37.49%), while the majority reported monthly living expenses of
+CNY 1001–3000 (82.85%). In addition, 42.39% were currently trying to lose weight or
+engaging in fitness training. After winsorization, median daily SSB intake was 7.44 oz/day
+(IQR, 2.86–15.43), while the mean was 15.58 oz/day (SD = 24.07; range, 0–121.45).
+Table 2. Participant characteristics (n = 1347).
+
+Variable
+Age (years)
+Daily SSB intake (oz/day)
+Sex
+Male
+Female
+Grade
+Freshman
+Sophomore
+Junior
+Senior
+Fifth year or above/other
+Only child
+Yes
+No
+History of chronic disease
+Yes
+No
+Family per capita monthly income, CNY
+≤1000
+1001–3000
+3001–5000
+5001–10,000
+≥10,001
+
+Mean ± SD
+
+Median (IQR)
+
+Range
+
+19.95 ± 1.47
+15.58 ± 24.07
+
+20 (19–21)
+7.44 (2.86–15.43)
+
+17–26
+0–121.45
+
+n (%)
+
+524 (38.90)
+823 (61.10)
+670 (49.74)
+356 (26.43)
+166 (12.32)
+62 (4.60)
+93 (6.90)
+490 (36.38)
+857 (63.62)
+26 (1.93)
+1321 (98.07)
+39 (2.90)
+161 (11.95)
+322 (23.90)
+505 (37.49)
+317 (23.53)
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+10 of 20
+
+Table 2. Cont.
+
+Mean ± SD
+
+Variable
+
+Median (IQR)
+
+Range
+
+Monthly living expenses, CNY
+≤1000
+1001–3000
+3001–5000
+5001–10,000
+≥10,001
+Currently losing weight or engaging in fitness
+training
+Yes
+No
+
+n (%)
+112 (8.31)
+1116 (82.85)
+93 (6.90)
+24 (1.78)
+0 (0.00)
+
+571 (42.39)
+776 (57.61)
+
+Notes: Continuous variables are presented as mean ± SD and median (IQR); categorical variables
+are presented as n (%). M—mean; SD—standard deviation; IQR—interquartile range; SSB—sugarsweetened beverage. Daily SSB intake is reported after winsorization and before logarithmic transformation. The winsorization threshold was 121.45 oz/day (original-sample mean + 3 SD).
+
+4.2. Health-Domain Prospect Theory Parameters
+Table 3 indicates the median prospect theory parameters based on the individuallevel estimates. The median value function curvature parameter was 0.173 in the gain
+domain (γ; P25–P75: 0.039–0.259) and 0.034 in the loss domain (δ; P25–P75: −0.133–0.150).
+Both coefficients were significantly different from 0 (γ, p < 0.001; δ, p = 0.004). Under
+the signed-outcome convention used in the present study, the positive median γ indicates
+concave utility in the gain domain, whereas the median δ was close to zero, suggesting
+approximately linear utility in the loss domain, with slight convexity at the median. The
+median decision weights associated with a probability of 0.5 were 0.248 in the gain domain
+(ω+ ; P25–P75: 0.184–0.316) and 0.644 in the loss domain (ω− ; P25–P75: 0.559–0.800).
+Both differed significantly from the objective probability of 0.5 (p < 0.001), indicating
+underweighting of a 0.5 probability in the gain domain and overweighting of the same
+probability in the loss domain. The median loss aversion coefficient λ was 1.781 (P25–P75:
+0.601–4.429) and was significantly greater than 1 (p < 0.001), indicating that participants
+generally exhibited loss aversion and assigned greater subjective weight to health losses
+than to equivalent health gains.
+Table 3. Estimates of health domain prospect theory parameters.
+
+Median
+IQR
+
+𝜸
+
+𝝎+
+
+𝜹
+
+𝝎−
+
+𝝀
+
+0.173
+0.039–0.259
+
+0.248
+0.184–0.316
+
+0.034
+−0.133–0.150
+
+0.644
+0.559–0.800
+
+1.781
+0.601–4.429
+
+Note 1: γ and δ represent value function curvatures in the gain and loss domains, respectively. Gains
+were coded as positive outcomes and losses as negative outcomes. Under the exponential specification
+used in this study, γ > 0, γ = 0, and γ < 0 indicate concave, linear, and convex utilities in the gain
+domain, whereas δ < 0, δ = 0, and δ > 0 indicate concave, linear, and convex utilities in the loss domain,
+respectively. Note 2: ω+ and ω− denote the decision weights assigned to an objective probability
+of 0.50 in the gain and loss domains, respectively. Values below, equal to, or above 0.50 indicate
+underweighting, linear weighting, or overweighting of that probability, respectively. For λ, values
+greater than, equal to, or less than 1 indicate loss aversion, neutrality, or gain seeking, respectively.
+Note 3: The parameters were tested against their theoretical reference values of 0 for γ and δ, 0.50 for
+ω+ and ω− , and 1 for λ. All parameters differed significantly from their respective reference values
+(δ: p = 0.004; all others: p < 0.001).
+
+4.3. Measurement Model Assessment
+Measurement quality was evaluated in SmartPLS 4.0. Reliability criteria were met
+for all latent constructs, with Cronbach’s alpha and composite reliability (CR) exceeding
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+11 of 20
+
+0.70. Convergent validity was also acceptable, as average variance extracted (AVE) values
+ranged between 0.615 and 0.878 (Table 4) [41]. Discriminant validity was assessed through
+the heterotrait–monotrait ratio (HTMT); the largest HTMT value was 0.613, and all values
+remained below the recommended threshold of 0.90 (Table 5) [42].
+Table 4. Reliability and convergent validity of the measurement model.
+
+Factors
+
+Cronbach’s Alpha
+
+CR
+
+AVE
+
+Subjective norm
+Attitude
+PBC
+Situational cues
+Habit
+Intention
+
+0.890
+0.937
+0.842
+0.907
+0.918
+0.931
+
+0.919
+0.950
+0.888
+0.930
+0.942
+0.956
+
+0.695
+0.759
+0.615
+0.728
+0.803
+0.878
+
+Note: CR—composite reliability; AVE—average variance extracted.
+
+Table 5. Discriminant validity assessed using the heterotrait–monotrait ratio.
+
+Constructs
+
+SN
+
+Attitude
+
+PBC
+
+Situational Cues
+
+Habit
+
+Subjective norm
+Attitude
+PBC
+Situational cues
+Habit
+Intention
+
+0.057
+0.409
+0.305
+0.455
+0.351
+
+0.044
+0.022
+0.139
+0.163
+
+0.324
+0.578
+0.391
+
+0.377
+0.215
+
+0.613
+
+Intention
+
+Common method variance was explored using Harman’s single-factor procedure. The
+first unrotated factor explained 21.8% of the overall variance, indicating that the measured
+variables were not dominated by a single common factor [43].
+4.4. Structural Model and Hypothesis Testing
+The structural model results were evaluated based on R2 values, standardized path
+coefficients, and their bootstrapped significance, using 5000 resamples. R2 was 0.434 for
+SSB intake (adjusted R2 = 0.433), 0.218 for behavioral intention (adjusted R2 = 0.215),
+and 0.014 for unfavorable attitudes toward SSB consumption (adjusted R2 = 0.012). As
+shown in Table 6, habit showed the largest positive association with SSB intake (β = 0.379,
+p < 0.001), followed by behavioral intention (β = 0.315, p < 0.001) and situational cues
+(β = 0.112, p < 0.001). The estimated model showed an SRMR of 0.066, indicating an
+acceptable model fit.
+For behavioral intention, PBC (β = 0.235, p < 0.001) and subjective norm (β = 0.206,
+p < 0.001) showed positive associations, whereas SSB-related knowledge (β = −0.186,
+p < 0.001) and unfavorable attitude toward SSB consumption (β = −0.105, p < 0.001)
+showed negative associations. Among the prospect theory parameters, loss aversion (λ)
+was positively related to unfavorable attitude (β = 0.109, p < 0.001), while loss-domain
+value-function curvature (δ) showed a negative association (β = −0.059, p = 0.030). No significant association was observed for gain-domain value-function curvature (γ) (β = −0.022,
+p = 0.463).
+The f2 results further showed that habit contributed most strongly to SSB intake
+(f2 = 0.158), followed by behavioral intention (f2 = 0.119) and situational cues (f2 = 0.019).
+For behavioral intention, f2 values ranged from 0.014 for attitude to 0.060 for PBC. The
+prospect theory parameters made only small incremental contributions to unfavorable
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+12 of 20
+
+attitude, where f2 values ranged from below 0.001 to 0.010. Overall, H1–H7, H9, and H10
+were supported, whereas H8 was not.
+Table 6. Structural path estimates and hypothesis tests.
+
+Hypothesis
+
+Structural Path
+
+𝛃 (SE)
+
+p
+
+f2
+
+H1
+H2
+H3
+H4
+H5
+H6
+H7
+H8
+H9
+H10
+
+Intention → SSB intake
+Habit → SSB intake
+Situational cues → SSB intake
+SN → Intention
+Attitude → Intention
+PBC → Intention
+SSB-related knowledge → Intention
+γ → Attitude
+δ → Attitude
+λ → Attitude
+
+0.315 (0.026)
+0.379 (0.027)
+0.112 (0.022)
+0.206 (0.025)
+−0.105 (0.025)
+0.235 (0.027)
+−0.186 (0.026)
+−0.022 (0.030)
+−0.059 (0.027)
+0.109 (0.026)
+
+<0.001
+<0.001
+<0.001
+<0.001
+<0.001
+<0.001
+<0.001
+0.463
+0.030
+<0.001
+
+0.119
+0.158
+0.019
+0.047
+0.014
+0.060
+0.041
+<0.001
+0.003
+0.010
+
+Note: β—standardized path coefficient; SE—standard error; f2 —effect size; SN—subjective norm;
+PBC—perceived behavioral control; SSB—sugar-sweetened beverage.
+
+5. Discussion
+5.1. Principal Findings
+The average daily consumption of SSBs by university students in this study was approximately 461 mL (15.58 oz), or about 1.8 250 mL servings. This level of intake is slightly
+higher than the 446.53 mL/day reported in a recent study of Chinese undergraduates [7].
+The observed intake would equal approximately 41.5 g of sugar per day from SSBs alone,
+using the median sugar content of beverages marketed in Beijing (9.0 g/100 mL) as an
+approximate benchmark [44]. To put this in perspective, the World Health Organization
+recommends that free sugars make up less than 10% of the total daily calorie intake, or
+around 50 g/day for a diet of 2000 kcal. For further health benefits, it recommended reducing this amount to less than 5%, or roughly 25 g/day [45]. Therefore, the SSB consumption
+amount found in this study has obvious implications for public health and emphasizes how
+crucial it is to find modifiable psychological and environmental factors linked to SSB intake
+among college students.
+To our knowledge, this study is the first to integrate prospect theory parameters into a
+dual-process framework to examine SSB consumption among Chinese university students.
+The model incorporated reflective cognitive factors and automatic influences to capture the
+psychological processes underlying SSB consumption. Overall, the structural model showed
+that SSB consumption was directly associated with behavioral intention in the reflective
+pathway and with situational cues and habit in the automatic pathway. Together, these
+components of the dual-process model explained 43.4% of the variance in SSB consumption
+among Chinese university students. These findings are consistent with previous evaluations
+of integrated dual-process models in other behavioral domains [46–48]. Extending previous
+work, the present study also examined whether individual differences in health-related risk
+preferences, as characterized by prospect theory parameters, were associated with attitudes
+toward SSB consumption.
+5.2. Reflective Factors Associated with SSB Consumption
+The results for the reflective pathway aligned with the core hypotheses of the TPB. SSB
+consumption was linked to behavioral intention, which in turn was linked to attitude, subjective norm, and PBC [46,49]. The structural model showed that attitudes, subjective norm,
+PBC, and knowledge together explained 21.8% of the variance in intention to consume SSBs
+(adjusted R2 = 0.215). Among these factors, PBC showed the strongest association with
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+13 of 20
+
+behavioral intention (β = 0.235), suggesting that students who perceived SSB consumption
+as easier and more accessible were more likely to report stronger consumption intentions.
+This result is in line with earlier studies on eating habits [50]. Previous research has shown
+that PBC is an important predictor of healthy eating intentions among adolescents and
+young adults, as dietary behavior is influenced not only by cognitive evaluations but also
+by resources and environmental conditions that facilitate or constrain its enactment [51].
+SSBs are readily accessible on Chinese university campuses, with many campuses offering
+multiple purchasing channels, including milk tea outlets and vending machines that sell a
+wide range of SSBs, while food delivery platforms have further increased the purchasing
+convenience [52]. Therefore, universities and government agencies could consider choice
+architecture interventions that make healthier beverages more salient and SSBs less prominent or convenient, such as reducing SSB shelf space in vending machines and placing
+water or unsweetened beverages in more prominent positions.
+Furthermore, PBC may also be influenced by cost and affordability. SSB affordability
+rose significantly in China between 1990 and 2016, according to a cross-national study [53].
+University students may find it easier to afford SSBs due to this development. Raising the
+price of SSBs may help reduce consumption in this demographic, as there is evidence that
+higher SSB prices are linked to decreased purchasing and intake [54]. A 20% tax-induced
+increase in SSB costs could result in significant health and financial benefits over the ensuing
+decades, including fewer premature deaths, increases in healthy life-years, and more tax
+revenue according to modeling studies conducted in China at the population level [55].
+These findings suggest that policymakers may consider price-based interventions, including
+SSB taxation, informed by international evidence and implementation experience [56]. SSB
+consumption intention was also strongly correlated with subjective norm, attitude, and
+knowledge of SSBs. Students’ general assessments of SSB use and its expected effects were
+mirrored in their attitudes in the current study. These results imply that in addition to
+addressing environmental and economic factors, academic institutions and public health
+authorities should think about ways to increase negative perceptions of SSB consumption,
+promote social norms that encourage cutting back on SSB intake, and raise students’ awareness of the health risks associated with it. These strategies could encourage more thoughtful
+beverage choices and reduce intentions to consume SSBs. These tactics could be put into
+practice through general health classes, health education initiatives, and campus communication channels that offer easily understandable information regarding the sugar content of
+SSBs and their possible health effects. Such efforts may improve students’ understanding of
+SSB-related health risks and promote less favorable attitudes toward their consumption.
+Social influences could also be leveraged through student organizations, peer role models,
+campus campaigns, and normative feedback to create a campus environment in which
+reducing SSB intake and choosing water are perceived as desirable behaviors. Previous
+research has shown that health risk information and social norm messages can increase
+intentions to reduce SSB consumption, while combining the two types of information may
+further enhance readiness for subsequent behavior change [57].
+5.3. Prospect Theory Parameters and SSB-Related Attitudes
+Beyond these social cognitive factors, the present study further incorporated prospect
+theory parameters into the reflective pathway of the dual-process model to examine whether
+individual differences in health-related risk preferences were associated with attitudes toward SSB consumption. Regarding the overall pattern of prospect theory parameters, the
+median loss aversion coefficient (λ) was 1.781 and differed significantly from 1 (p < 0.001).
+This finding is consistent with previous studies that applied cumulative prospect theory to
+health-related decisions [21,28,38] and indicates that in the health outcome decision context
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+14 of 20
+
+examined in the present study, university students generally exhibited loss aversion—that is,
+they assigned greater subjective weight to health losses than to equivalent health gains. At a
+probability of 0.5, the median decision weight was 0.248 in the gain domain and 0.644 in the
+loss domain, both of which differed significantly from the objective probability of 0.5 (both
+p < 0.001). This pattern suggests that participants tended to underweight a 0.5 probability
+for health gains while overweighting the same probability for health losses, consistent
+with nonlinear probability weighting reported in previous health-decision-making studies [28,38]. Further structural model analyses showed that the loss-domain value-function
+curvature parameter (δ) and loss aversion parameter (λ) were significantly associated
+with attitudes toward SSB consumption. However, prospect theory parameters explained
+only 1.4% of the variance in SSB consumption attitudes (R2 = 0.014), indicating that their
+overall explanatory contribution was relatively limited. Therefore, these findings should be
+interpreted as evidence of an association between health-related risk preferences and SSB
+consumption attitudes, rather than as indicating that these parameters are major determinants of attitude formation. Nevertheless, given the exploratory nature of this study, these
+findings provide preliminary evidence for understanding the relationship between individual differences in risk preferences and attitudes toward a specific dietary behavior and offer
+directions for future research. This modest explanatory power may partly reflect features
+of the elicitation task. The standardized reference scenario of 40 remaining life-years at
+100% quality of life, together with the use of QALYs, may have limited the correspondence
+between the estimated parameters and attitudes toward a specific dietary behavior. In
+addition, decision weights elicited only at a probability of 0.50 cannot characterize the full
+probability-weighting function [58]. Specifically, sentiments toward SSB intake were most
+strongly associated with loss aversion. One possible explanation is that when evaluating
+SSB consumption and its potential health consequences, people with higher levels of loss
+aversion may assign greater subjective weight to potential health losses, leading to more unfavorable attitudes toward SSB consumption [59]. This finding is consistent with the central
+premise of prospect theory that losses are assigned greater subjective weight than equivalent gains. Building on the differential valuation of gains and losses proposed by prospect
+theory, previous health behavior research has often presented behavioral outcomes using
+gain- or loss-framed messages to examine how alternative ways of communicating health
+consequences affect decision-making. Previous reviews have suggested that gain-framed
+messages may be more effective than loss-framed messages for promoting certain preventive
+health behaviors [60], indicating that framing effects may depend on the specific behavioral
+context and the way in which information is presented. In addition, experimental studies of
+beverage choice have shown that nutrition warning labels can promote healthier beverage
+choices and increase consumers’ awareness of the adverse health consequences associated
+with sugar consumption [61]. Although prospect theory parameters explained only a small
+proportion of the variance in SSB consumption attitudes in the present study, these findings
+suggest that the presentation of health risk information represents a potentially useful
+direction for further research. Interventions targeting SSB consumption among college
+students could consider making the potential health harms associated with SSB intake more
+salient, which may increase attention to adverse health consequences and, in turn, influence
+evaluations of SSB consumption and consumption intentions. Given the high prevalence
+of SSB consumption among college students, even relatively small effects on individual
+attitudes or behavior may have cumulative public health implications at the population
+level. At the university level, more intuitive forms of health risk communication could be
+considered. For example, graphic representations of sugar content or cautionary images
+showing health consequences such as dental caries could be displayed in cafeterias and near
+vending machines to increase awareness of the potential health risks associated with SSB
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+15 of 20
+
+intake [62]. Another possible strategy would be to provide easy-to-understand nutrition
+information, such as a traffic light labeling system, to help students identify the nutritional
+risks of SSBs more readily [63]. Future studies could also explore presenting SSB-related
+health consequences in more concrete and cumulative terms, for example, by showing how
+sustained SSB consumption is associated with weight gain, metabolic abnormalities, and
+other adverse health outcomes, thereby making long-term health losses more salient and
+easier to understand. These potential applications require further experimental evaluation
+to determine whether they can produce meaningful changes in attitudes or behavior. In
+addition to loss aversion, the loss-domain value-function curvature parameter (δ) was also
+significantly associated with attitudes toward SSB consumption. This finding suggests that
+individual differences in the subjective evaluation of changes in health losses may be related
+to attitudes toward specific dietary behaviors. Given the direction of the association found
+in this study, individuals with higher δ values may be relatively less sensitive to additional
+changes in health losses, leading to comparatively less negative attitudes toward SSB intake.
+However, given the small magnitude of this association, the underlying mechanism should
+be interpreted cautiously. Future studies could further examine whether different forms of
+health loss information produce differential responses according to individual differences
+in loss-domain value-function curvature. In contrast, the gain-domain value-function curvature parameter (γ) was not significantly associated with attitudes toward SSB consumption,
+suggesting that in the present study, the subjective valuation of changes in health gains
+was not clearly associated with SSB consumption attitudes. One possible explanation is
+that the health risks associated with SSB consumption tend to accumulate with sustained
+intake [62], whereas the health benefits of reducing consumption may be relatively indirect.
+Consequently, when evaluating SSB consumption, individuals may rely more strongly on
+their subjective valuation of potential health losses than on their valuation of health gains.
+However, this explanation remains exploratory and requires further validation in other
+samples and experimental studies.
+5.4. Habit and Situational Cues
+The findings further indicated that in addition to reflective cognitive factors, automatic processes also play an important role in SSB consumption among college students.
+Specifically, habits and situational cues were significantly associated with SSB consumption,
+suggesting that students’ consumption behavior is shaped not only by conscious intentions
+but also by previously established behavioral patterns and relevant cues in the immediate
+consumption context. This finding is consistent with previous research based on Temporal Self-Regulation Theory (TST). According to TST, although behavioral intention is an
+important predictor of behavior, previously formed habits and situational cues capable of
+activating behavioral responses constitute behavioral prepotency, which can explain actual
+behavior beyond the effects of intention [12,13].
+From the standpoint of behavioral mechanisms, the instant rewards offered by highly
+appetizing foods and drinks, such as SSBs, may repeatedly reinforce associations between
+particular consumption contexts and behavioral responses, progressively moving consumption from conscious decision-making toward more automatic responding. Previous studies
+have demonstrated that rewarding food stimuli, such as sweet tastes, can activate brain
+systems involved in motivational regulation and reward processing. They may also increase
+attention to and approach tendencies toward related food cues, which may help sustain
+the consumption of highly palatable foods [64,65]. Developmental neuroscience research
+shows that while brain circuits involved in reward processing become functionally active
+earlier, prefrontal systems supporting cognitive control continue to mature throughout
+early adulthood [66,67]. Therefore, when exposed to highly appealing meals and bever-
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+16 of 20
+
+ages, college students in their early adult years may continue to be especially sensitive to
+situational and reward-related cues. These results emphasize how crucial it is to recognize
+and treat habitual SSB consumption throughout college to promote the long-term establishment of healthier eating habits. For example, implementation intention interventions
+may help individuals establish alternative “situation–behavior” associations in advance,
+allowing healthier beverages to replace SSBs and gradually weakening existing consumption habits [68]. Mental contrasting with implementation intentions (MCII) may further
+help individuals identify critical situations that trigger unhealthy dietary behaviors and
+formulate context-specific coping responses, thereby reducing habitual responding [69].
+At the same time, because environmental cues play an important role in eliciting automatic
+consumption responses, modifying the consumption environment represents another potentially important strategy for reducing SSB intake among college students. Approaches
+such as environmental restructuring and choice architecture may therefore be particularly
+useful [70,71]. By altering environmental constraints or making healthier options the easiest
+and most feasible choices at key decision points, these approaches may facilitate healthier
+beverage choices with less reliance on deliberate self-regulation.
+5.5. Limitations and Strengths
+There are several limitations to this study. First, because of its observational design,
+the relationships identified in the structural model should be interpreted as associations
+rather than evidence of causality. Second, prospect theory parameters were estimated using
+hypothetical QALY-based scenarios with a standardized reference point. Although QALYbased elicitation tasks have been used to assess risk preferences in previous health decisionmaking studies, these hypothetical scenarios may not fully reflect the real-life decisions
+faced by university students regarding SSB consumption. Trading hypothetical years of
+healthy life against future health outcomes differs from responding to immediate food cues
+or considering relatively distant consequences such as weight gain or dental problems. This
+mismatch may partly account for the relatively small contribution of the prospect theory
+parameters to SSB-related attitudes (R2 = 0.014). In addition, decision weights were elicited
+only at a probability of 0.50, preventing characterization of the full probability-weighting
+function [58]. Future studies should consider using more behavior-specific elicitation tasks
+and experimental designs to examine whether risk preferences assessed in contexts more
+closely aligned with actual beverage decisions show stronger associations with SSB-related
+attitudes and behavior. Third, SSB consumption was assessed using self-reporting and may
+have been affected by recall bias, social desirability bias, and reporting errors in consumption
+frequency or portion size. BMI and other anthropometric measures were unavailable; future
+studies should assess potential confounding by these factors.
+Despite these limitations, the present study has several strengths. First, this study integrated health domain prospect theory parameters with behavior-specific social–cognitive
+factors within a dual-process framework of SSB consumption. This integration enriched the
+reflective pathway by linking individual differences in the subjective valuation of uncertain
+health outcomes to attitudes toward a specific dietary behavior. Second, prospect theory
+parameters were elicited directly from health outcomes rather than monetary outcomes,
+providing a more contextually relevant assessment of health-related risk preferences. Third,
+the study assessed intentions to consume SSBs and actual consumption behavior, extending
+the model from intention formation to behavioral enactment and allowing reflective and automatic factors associated with actual SSB intake to be examined within a single framework.
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+17 of 20
+
+6. Conclusions
+This study integrated health domain prospect theory parameters into the reflective
+pathway of a dual-process model of SSB consumption among Chinese university students.
+SSB intake was associated with reflective and automatic processes, with habit showing
+the strongest association, followed by behavioral intention and situational cues. Attitude,
+subjective norm, PBC, and SSB-related knowledge were associated with intention, while
+loss-domain value-function curvature and loss aversion were associated with SSB-related
+attitudes. By linking the subjective valuations of health gains and losses to behavior-specific
+attitudes, this study adds a behavioral–economic perspective to the reflective pathway of
+the dual-process model.
+Supplementary Materials: The following supporting information can be downloaded at: https://
+www.mdpi.com/article/10.3390/nu18234105/s1, Supplementary File S1: Estimation of PT parameters.
+Supplementary File S2: R code for estimating prospect theory parameters. References [21,28] are
+cited in Supplementary File S1.
+Author Contributions: Conceptualization, Z.H. and Y.H.; methodology, Z.H. and Y.H.; formal
+analysis, Z.H.; investigation, Z.H., Z.G., R.M. and J.H.; data curation, Z.H., Z.G. and R.M.; writing—
+original draft preparation, Z.H.; writing—review and editing, Z.G., R.M., J.H. and Y.H.; supervision,
+Y.H. All authors have read and agreed to the published version of the manuscript.
+Funding: This work was supported by the National Natural Science Foundation of China (Grant
+Nos. 72574106, 72174092) and the Nanjing Medical University New-Quality Science and Technology
+Innovation Breakthrough Program: 2026 Special Program for Medicine-Humanities Integration
+and Development.
+Institutional Review Board Statement: The study was conducted in accordance with the Declaration
+of Helsinki and approved by the Ethics Committee of Sir Run Run Hospital, Nanjing Medical University
+(protocol code 2023-SR-052; ethics committee meeting held on 16 January 2024).
+Informed Consent Statement: Verbal informed consent was obtained from all participants. The
+ethics committee approved verbal rather than written consent because the survey was anonymous
+and involved minimal risk.
+Data Availability Statement: The data presented in this study are available from the corresponding
+author upon reasonable request. The data are not publicly available due to privacy and ethical restrictions.
+Conflicts of Interest: The authors declare no conflicts of interest.
+
+Abbreviations
+SSB
+TPB
+PBC
+SN
+PLS-SEM
+AVE
+HTMT
+
+sugar-sweetened beverage
+Theory of Planned Behavior
+perceived behavioral control
+subjective norm
+partial least-squares structural equation modeling
+average variance extracted
+heterotrait–monotrait ratio
+
+References
+1.
+2.
+
+3.
+
+Malik, V.S.; Hu, F.B. The role of sugar-sweetened beverages in the global epidemics of obesity and chronic diseases. Nat. Rev.
+Endocrinol. 2022, 18, 205–218. [CrossRef] [PubMed]
+Guo, J.; Luo, S.; Su, Z.; Fu, J.; Ma, J.; Zhong, X.; Zeng, C.; Huang, J.; Zhang, W.; Zhang, Z.; et al. Consumption Patterns of
+Sugar-Sweetened Beverages and Association with Undernutrition among Children Aged 9–17 Years in Guangzhou, China: A
+Cross-Sectional Study. Nutrients 2024, 16, 650. [CrossRef] [PubMed]
+Valenzuela, M.J.; Waterhouse, B.; Aggarwal, V.R.; Bloor, K.; Doran, T. Effect of sugar-sweetened beverages on oral health: A
+systematic review and meta-analysis. Eur. J. Public Health 2021, 31, 122–129. [CrossRef] [PubMed]
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+4.
+
+5.
+
+6.
+7.
+8.
+
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+
+26.
+27.
+
+28.
+
+18 of 20
+
+Nguyen, M.; Jarvis, S.E.; Tinajero, M.G.; Yu, J.; Chiavaroli, L.; Mejia, S.B.; Khan, T.A.; Tobias, D.K.; Willett, W.C.; Hu, F.B.; et al.
+Sugar-sweetened beverage consumption and weight gain in children and adults: A systematic review and meta-analysis of
+prospective cohort studies and randomized controlled trials. Am. J. Clin. Nutr. 2023, 117, 160–174. [CrossRef] [PubMed]
+Lane, M.M.; Travica, N.; Gamage, E.; Marshall, S.; Trakman, G.L.; Young, C.; Teasdale, S.B.; Dissanayaka, T.; Dawson, S.L.;
+Orr, R.; et al. Sugar-Sweetened Beverages and Adverse Human Health Outcomes: An Umbrella Review of Meta-Analyses of
+Observational Studies. Annu. Rev. Nutr. 2024, 44, 383–404. [CrossRef] [PubMed]
+Ge, C.; Xiong, J.; Zhu, R.; Hong, Z.; He, Y. Global burden of high sugar-sweetened beverage consumption among young adults.
+Diabetol. Metab. Syndr. 2025, 17, 259. [CrossRef] [PubMed]
+Zhu, J.; Zhu, Y.; Zhao, Z.; Huang, Q.; Liu, C.; Zeng, Z. Association between body esteem and sugar-sweetened beverage intake
+among Chinese undergraduate students: A cross-sectional study. Front. Nutr. 2025, 11, 1465518. [CrossRef] [PubMed]
+Appannah, G.; Murray, K.; Trapp, G.; Dymock, M.; Oddy, W.H.; Ambrosini, G.L. Dietary pattern trajectories across adolescence
+and early adulthood and their associations with childhood and parental factors. Am. J. Clin. Nutr. 2021, 113, 36–46. [CrossRef]
+[PubMed]
+Yang, F.; Xu, K.; Huang, Y.; Pu, K.; Lin, J. Healthy lifestyle promote Chinese university students’ well-being: A cross-sectional
+network analysis. BMC Public Health 2025, 25, 1770. [CrossRef] [PubMed]
+Ajzen, I. The theory of planned behavior. Organ. Behav. Hum. Decis. Process. 1991, 50, 179–211. [CrossRef]
+Armitage, C.J.; Conner, M. Efficacy of the Theory of Planned Behaviour: A meta-analytic review. Br. J. Soc. Psychol. 2001, 40,
+471–499. [CrossRef] [PubMed]
+McAlpine, T.; Mullan, B.A. The role of environmental cues in sugar-sweetened beverage consumption using a temporal selfregulation theory framework. Appetite 2022, 169, 105828. [CrossRef] [PubMed]
+Moran, A.; Mullan, B. Exploring temporal self-regulation theory to predict sugar-sweetened beverage consumption. Psychol.
+Health 2021, 36, 334–350. [CrossRef] [PubMed]
+Evans, J.S.; Stanovich, K.E. Dual-Process Theories of Higher Cognition: Advancing the Debate. Perspect. Psychol. Sci. A J. Assoc.
+Psychol. Sci. 2013, 8, 223–241.
+Strack, F.; Deutsch, R. Reflective and impulsive determinants of social behavior. Personal. Soc. Psychol. Rev. Off. J. Soc. Personal.
+Soc. Psychol. Inc. 2004, 8, 220–247. [CrossRef] [PubMed]
+De Cock, N.; Van Lippevelde, W.; Vervoort, L.; Vangeel, J.; Maes, L.; Eggermont, S.; Braet, C.; Lachat, C.; Huybregts, L.; Goossens,
+L.; et al. Sensitivity to reward is associated with snack and sugar-sweetened beverage consumption in adolescents. Eur. J. Nutr.
+2016, 55, 1623–1632. [CrossRef] [PubMed]
+Phipps, D.J.; Hagger, M.S.; Hamilton, K. Predicting limiting ‘free sugar’ consumption using an integrated model of health behavior.
+Appetite 2020, 150, 104668. [CrossRef] [PubMed]
+Van Malderen, E.; Kemps, E.; Claes, L.; Verbeken, S.; Goossens, L. A Dual-Pathway Perspective on Food Choices in Adolescents:
+The Role of Loss of Control Over Eating. Front. Psychol. 2021, 12, 630000. [CrossRef] [PubMed]
+Hall, P.A.; Fong, G.T. Temporal self-regulation theory: A model for individual health behavior. Health Psychol. Rev. 2007, 1, 6–52.
+[CrossRef]
+Sheeran, P.; Gollwitzer, P.M.; Bargh, J.A. Nonconscious processes and health. Health Psychol. 2013, 32, 460–473. [CrossRef]
+[PubMed]
+Rouyard, T.; Attema, A.; Baskerville, R.; Leal, J.; Gray, A. Risk attitudes of people with ‘manageable’ chronic disease: An analysis
+under prospect theory. Soc. Sci. Med. (1982) 2018, 214, 144–153. [CrossRef] [PubMed]
+Hagger, M.S.; Trost, N.; Keech, J.J.; Chan, D.K.C.; Hamilton, K. Predicting sugar consumption: Application of an integrated
+dual-process, dual-phase model. Appetite 2017, 116, 147–156. [CrossRef] [PubMed]
+Hagger, M.S.; Hamilton, K. Progress on theory of planned behavior research: Advances in research synthesis and agenda for
+future research. J. Behav. Med. 2025, 48, 43–56. [CrossRef] [PubMed]
+Nutbeam, D. Health literacy as a public health goal: A challenge for contemporary health education and communication strategies
+into the 21st century. Health Promot. Int. 2000, 15, 259–267. [CrossRef]
+Wang, C.-W.; Chen, D.-R. Associations of sugar-sweetened beverage knowledge, self-efficacy, and perceived benefits and barriers
+with sugar-sweetened beverage consumption in adolescents: A structural equation modeling approach. Appetite 2022, 168, 105663.
+[CrossRef] [PubMed]
+Gregorio-Pascual, P.; Mahler, H.I.M. Effects of interventions based on the theory of planned behavior on sugar-sweetened beverage
+consumption intentions and behavior. Appetite 2020, 145, 104491. [CrossRef] [PubMed]
+Gardner, B.; Abraham, C.; Lally, P.; de Bruijn, G.J. Towards parsimony in habit measurement: Testing the convergent and predictive
+validity of an automaticity subscale of the Self-Report Habit Index. Int. J. Behav. Nutr. Phys. Act. 2012, 9, 102. [CrossRef]
+[PubMed]
+Attema, A.E.; Brouwer, W.B.; I’Haridon, O. Prospect theory in the health domain: A quantitative assessment. J. Health Econ. 2013,
+32, 1057–1065. [CrossRef] [PubMed]
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+29.
+30.
+31.
+32.
+33.
+34.
+
+35.
+36.
+37.
+
+38.
+39.
+40.
+
+41.
+42.
+43.
+44.
+45.
+46.
+
+47.
+48.
+49.
+50.
+
+51.
+52.
+53.
+
+19 of 20
+
+Bouchouicha, R.; Vieider, F.M. Accommodating stake effects under prospect theory. J. Risk Uncertain. 2017, 55, 1–28. [CrossRef]
+Faul, F.; Erdfelder, E.; Buchner, A.; Lang, A.-G. Statistical power analyses using G*Power 3.1: Tests for correlation and regression
+analyses. Behav. Res. Methods 2009, 41, 1149–1160. [CrossRef] [PubMed]
+Cohen, J. Statistical Power Analysis for the Behavioral Sciences; Routledge: London, UK, 2013.
+Abdellaoui, M.; Bleichrodt, H.; L’Haridon, O. A tractable method to measure utility and loss aversion under prospect theory. J.
+Risk Uncertain. 2008, 36, 245–266. [CrossRef]
+Ajzen, I. Constructing a TPB Questionnaire: Conceptual and Methodological Considerations; University of Massachusetts Amherst:
+Amherst, MA, USA, 2002; revised 2006.
+Hu, Z.; Meng, R.; Sheng, T.; Cao, Q.; Sun, Y.; Yin, J.; He, Y. Using an integrated model of the extended theory of planned behavior
+and the temporal self-regulation theory to explain the sugar-sweetened beverage consumption in college students. Appetite 2025,
+213, 108140. [CrossRef] [PubMed]
+Booker, L.; Mullan, B. Using the temporal self-regulation theory to examine the influence of environmental cues on maintaining a
+healthy lifestyle. Br. J. Health Psychol. 2013, 18, 745–762. [CrossRef] [PubMed]
+Xiao, H.-L.; Jin, C.-Y.; Zhang, G.-D.; Zhang, C.-Q. Applying the temporal self-regulation theory to understand sugar-sweetened
+beverage consumption among Chinese college students. Health Psychol. Behav. Med. 2023, 11, 2208213. [CrossRef] [PubMed]
+Hedrick, V.E.; Savla, J.; Comber, D.L.; Flack, K.D.; Estabrooks, P.A.; Nsiah-Kumi, P.A.; Ortmeier, S.; Davy, B.M. Development of a
+brief questionnaire to assess habitual beverage intake (BEVQ-15): Sugar-sweetened beverages and total beverage energy intake. J.
+Acad. Nutr. Diet. 2012, 112, 840–849. [CrossRef] [PubMed]
+Attema, A.E.; Brouwer, W.B.; L’Haridon, O.; Pinto, J.L. An elicitation of utility for quality of life under prospect theory. J. Health
+Econ. 2016, 48, 121–134. [CrossRef] [PubMed]
+Heaton, B.; Wright, J.A.; Bond, J.C.; Quintiliani, L.M. A Measure Development Study of Sugar-Sweetened Beverage-Related
+Knowledge, Self-Efficacy, and Intention among Urban, Low-Income Adults. BMC Public Health 2021, 21, 69. [CrossRef] [PubMed]
+Imamura, F.; Schulze, M.B.; Sharp, S.J.; Guevara, M.; Romaguera, D.; Bendinelli, B.; Salamanca-Fernández, E.; Ardanaz, E.;
+Arriola, L.; Aune, D.; et al. Estimated Substitution of Tea or Coffee for Sugar-Sweetened Beverages Was Associated with Lower
+Type 2 Diabetes Incidence in Case–Cohort Analysis across 8 European Countries in the EPIC-InterAct Study. J. Nutr. 2019, 149,
+1985–1993. [CrossRef] [PubMed]
+Hair, J.F.; Risher, J.J.; Sarstedt, M.; Ringle, C.M. When to use and how to report the results of PLS-SEM. Eur. Bus. Rev. 2019, 31,
+2–24. [CrossRef]
+Henseler, J.; Ringle, C.M.; Sarstedt, M. A new criterion for assessing discriminant validity in variance-based structural equation
+modeling. J. Acad. Mark. Sci. 2015, 43, 115–135. [CrossRef]
+Podsakoff, P.M.; MacKenzie, S.B.; Lee, J.-Y.; Podsakoff, N.P. Common method biases in behavioral research: A critical review of
+the literature and recommended remedies. J. Appl. Psychol. 2003, 88, 879–903. [CrossRef]
+Wen, J.; Ma, H.; Yu, Y.; Zhang, X.; Guo, D.; Yin, X.; Yu, X.; Yin, N.; Wang, J.; Zhao, Y. Sugar Content of Market Beverages and
+Children’s Sugar Intake from Beverages in Beijing, China. Nutrients 2021, 13, 4297. [CrossRef] [PubMed]
+World Health Organization. Guideline: Sugars Intake for Adults and Children; World Health Organization: Geneva, Switzerland,
+2015.
+Brown, D.J.; Hagger, M.S.; Morrissey, S.; Hamilton, K. Predicting fruit and vegetable consumption in long-haul heavy goods
+vehicle drivers: Application of a multi-theory, dual-phase model and the contribution of past behaviour. Appetite 2018, 121,
+326–336. [CrossRef] [PubMed]
+Hamilton, K.; Kirkpatrick, A.; Rebar, A.; Hagger, M.S. Child sun safety: Application of an Integrated Behavior Change model.
+Health Psychol. Off. J. Div. Health Psychol. Am. Psychol. Assoc. 2017, 36, 916–926. [CrossRef] [PubMed]
+Tappe, K.A.; Glanz, K. Measurement of exercise habits and prediction of leisure-time activity in established exercise. Psychol.
+Health Med. 2013, 18, 601–611. [CrossRef] [PubMed]
+Hagger, M.S.; Chatzisarantis, N.L. Integrating the theory of planned behaviour and self-determination theory in health behaviour:
+A meta-analysis. Br. J. Health Psychol. 2009, 14, 275–302. [CrossRef] [PubMed]
+Riebl, S.K.; MacDougal, C.; Hill, C.; Estabrooks, P.A.; Dunsmore, J.C.; Savla, J.; Frisard, M.I.; Dietrich, A.M.; Davy, B.M. Beverage
+Choices of Adolescents and Their Parents Using the Theory of Planned Behavior: A Mixed Methods Analysis. J. Acad. Nutr. Diet.
+2016, 116, 226–239.e221. [CrossRef] [PubMed]
+Grønhøj, A.; Bech-Larsen, T.; Chan, K.; Tsang, L. Using theory of planned behavior to predict healthy eating among Danish
+adolescents. Health Educ. 2012, 113, 4–17. [CrossRef]
+Dai, X.; Wu, L.; Hu, W. Nutritional quality and consumer health perception of online delivery food in the context of China. BMC
+Public Health 2022, 22, 2132. [CrossRef] [PubMed]
+Blecher, E.; Liber, A.C.; Drope, J.M.; Nguyen, B.; Stoklosa, M. Global trends in the affordability of sugar-sweetened beverages,
+1990–2016. Prev. Chronic Dis. 2017, 14, E37. [CrossRef] [PubMed]
+
+https://doi.org/10.3390/nu18234105
+
+Nutrients 2026, 18, 4105
+
+54.
+55.
+56.
+57.
+
+58.
+59.
+60.
+61.
+62.
+63.
+
+64.
+65.
+66.
+67.
+68.
+
+69.
+
+70.
+
+71.
+
+20 of 20
+
+Teng, A.M.; Jones, A.C.; Mizdrak, A.; Signal, L.; Genç, M.; Wilson, N. Impact of sugar-sweetened beverage taxes on purchases and
+dietary intake: Systematic review and meta-analysis. Obes. Rev. 2019, 20, 1187–1204. [CrossRef] [PubMed]
+Chen, T.; Zhu, J.; Tsuei, S.; Jiang, Y.; Zheng, Y.; Xu, D.; Fu, H. Health and economic effects of increased taxation on tobacco, alcohol,
+and sugar-sweetened beverages in China: A modelling study. Lancet Public Health 2025, 10, e1025–e1035. [CrossRef] [PubMed]
+Andreyeva, T.; Marple, K.; Marinello, S.; Moore, T.E.; Powell, L.M. Outcomes Following Taxation of Sugar-Sweetened Beverages:
+A Systematic Review and Meta-analysis. JAMA Netw. Open 2022, 5, e2215276. [PubMed]
+Rosas, C.E.; Gregorio-Pascual, P.; Driver, R.; Martinez, A.; Price, S.L.; Lopez, C.; Mahler, H.I.M. Effects of Social Norms Information
+and Self-Affirmation on Sugar-Sweetened Beverage Consumption Intentions and Behaviors. Basic Appl. Soc. Psychol. 2017, 39,
+112–126. [CrossRef] [PubMed]
+Gonzalez, R.; Wu, G. On the shape of the probability weighting function. Cogn. Psychol. 1999, 38, 129–166. [CrossRef] [PubMed]
+Kahneman, D.; Tversky, A. Prospect theory: An analysis of decision under risk. In Handbook of the Fundamentals of Financial
+Decision Making: Part I; World Scientific: Singapore, 2013; pp. 99–127.
+Gallagher, K.M.; Updegraff, J.A. Health message framing effects on attitudes, intentions, and behavior: A meta-analytic review.
+Ann. Behav. Med. A Publ. Soc. Behav. Med. 2012, 43, 101–116. [CrossRef] [PubMed]
+Grummon, A.H.; Hall, M.G. Sugary drink warnings: A meta-analysis of experimental studies. PLoS Med. 2020, 17, e1003120.
+[CrossRef] [PubMed]
+Huang, Y.; Chen, Z.; Chen, B.; Li, J.; Yuan, X.; Li, J.; Wang, W.; Dai, T.; Chen, H.; Wang, Y.; et al. Dietary sugar consumption and
+health: Umbrella review. BMJ 2023, 381, e071609. [CrossRef] [PubMed]
+Hock, K.; Acton, R.B.; Jáuregui, A.; Vanderlee, L.; White, C.M.; Hammond, D. Experimental study of front-of-package nutrition
+labels’ efficacy on perceived healthfulness of sugar-sweetened beverages among youth in six countries. Prev. Med. Rep. 2021, 24,
+101577. [CrossRef] [PubMed]
+Stice, E.; Burger, K.S.; Yokum, S. Relative ability of fat and sugar tastes to activate reward, gustatory, and somatosensory regions.
+Am. J. Clin. Nutr. 2013, 98, 1377–1384. [CrossRef] [PubMed]
+Casey, B.J.; Jones, R.M.; Hare, T.A. The adolescent brain. Ann. N. Y. Acad. Sci. 2008, 1124, 111–126. [CrossRef] [PubMed]
+Sunstein, C.R. Adolescent risk-taking and social meaning: A commentary. Dev. Rev. 2008, 28, 145–152. [CrossRef]
+Steinberg, L. A social neuroscience perspective on adolescent risk-taking. Dev. Rev. 2008, 28, 78–106. [CrossRef] [PubMed]
+Judah, G.; Mullan, B.; Yee, M.; Johansson, L.; Allom, V.; Liddelow, C. A Habit-Based Randomised Controlled Trial to Reduce
+Sugar-Sweetened Beverage Consumption: The Impact of the Substituted Beverage on Behaviour and Habit Strength. Int. J. Behav.
+Med. 2020, 27, 623–635. [CrossRef] [PubMed]
+Adriaanse, M.A.; Oettingen, G.; Gollwitzer, P.M.; Hennes, E.P.; De Ridder, D.T.; De Wit, J.B. When planning is not enough:
+Fighting unhealthy snacking habits by mental contrasting with implementation intentions (MCII). Eur. J. Soc. Psychol. 2010, 40,
+1277–1293. [CrossRef]
+Hollands, G.J.; Shemilt, I.; Marteau, T.M.; Jebb, S.A.; Kelly, M.P.; Nakamura, R.; Suhrcke, M.; Ogilvie, D. Altering microenvironments to change population health behaviour: Towards an evidence base for choice architecture interventions. BMC
+Public Health 2013, 13, 1218. [CrossRef] [PubMed]
+Bucher, T.; Collins, C.; Rollo, M.E.; McCaffrey, T.A.; De Vlieger, N.; Van der Bend, D.; Truby, H.; Perez-Cueto, F.J.A. Nudging
+consumers towards healthier choices: A systematic review of positional influences on food choice. Br. J. Nutr. 2016, 115, 2252–2263.
+[CrossRef] [PubMed]
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual
+author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury
+to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+
+https://doi.org/10.3390/nu18234105
+
+

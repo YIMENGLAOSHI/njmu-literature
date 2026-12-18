@@ -1,0 +1,1620 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42936671），MEDLINE 只收录期刊论文
+# TITLE: Nanovaccination Against &lt;i&gt;Pseudomonas aeruginosa&lt;/i&gt;: Immune Mechanisms, Antigen Design Strategies, and Nanocarrier Platforms.
+# JOURNAL: International journal of nanomedicine (2026)
+# DOI: 10.2147/ijn.s636952
+# AFFILIATIONS: Department of Pulmonary and Critical Care Medicine, The Affiliated Jiangning Hospital with Nanjing Medical University, Nanjing, Jiangsu, 211100, People's Republic of China.
+# MATCHED: 杜兴冉(南京医科大学附属江宁医院（南京市江宁医院）/呼吸与危重症医学科,high)
+
+International Journal of Nanomedicine
+Open Access Full Text Article
+
+REVIEW
+
+International Journal of Nanomedicine downloaded from https://www.dovepress.com/
+For personal use only.
+
+Nanovaccination Against Pseudomonas aeruginosa:
+Immune Mechanisms, Antigen Design Strategies,
+and Nanocarrier Platforms
+Xiaoqin Jin
+
+*, Shan Li
+
+*, Shuaiyuan Liang, Jiaxin Liu
+
+, Fan Fei, Qingping Bian
+
+, Xingran Du
+
+Department of Pulmonary and Critical Care Medicine, The Affiliated Jiangning Hospital with Nanjing Medical University, Nanjing, Jiangsu, 211100,
+People’s Republic of China
+*These authors contributed equally to this work
+Correspondence: Xingran Du, Department of Pulmonary and Critical Care Medicine, The Affiliated Jiangning Hospital with Nanjing Medical
+University, Nanjing, Jiangsu, 211100, People’s Republic of China, Email [email-redacted]
+
+Abstract: Multidrug-resistant (MDR) Pseudomonas aeruginosa (PA) poses a formidable global public health threat, primarily due to
+its extensive antimicrobial resistance, diverse virulence mechanisms, propensity to form robust biofilms, and ability to evade immune
+clearance, particularly in respiratory infections. In recent decades, the delivery of multivalent antigens and the effectiveness of immune
+activation have both been greatly enhanced by nanovaccines. This review aims to elucidate recent advances in PA nanovaccines. We
+categorize innovative antigen design strategies for PA vaccines and highlight five major nanocarrier platforms used in PA nanovac­
+cines: biodegradable polymeric nanocarriers, lipid-based nanocarriers, self-assembling protein nanoparticles, inorganic nanocarriers,
+and biomimetic nanocarriers. We emphasize how their unique physicochemical properties enhance targeted antigen delivery and
+antigen-presenting cell (APC) reprogramming, and summarize the self-adjuvanting properties exhibited by specific nanocarrier
+platforms. Finally, we discuss the major barriers to clinical translation of PA nanovaccines and potential strategies to overcome
+them, providing perspectives on antigen design strategies and functional expansion of future PA nanovaccines.
+Keywords: nanovaccines, Pseudomonas aeruginosa, mucosal immunity, reverse vaccinology, outer membrane vesicles
+
+Introduction
+Pseudomonas aeruginosa (PA) is a highly adaptable Gram-negative opportunistic pathogen widely distributed in soil,
+water, and clinical settings. It colonizes the human host through several pathways, resulting in a broad spectrum of
+clinical complications, including severe pneumonia, urinary tract infections, burn infections, and bloodstream infections.1
+The prevalence of PA is globally distributed, particularly common among patients suffering from chronic diseases and
+those admitted to intensive care units (ICUs), with the proportion of MDR strains steadily increasing. In 2021, PA was
+associated with an estimated 276,000 deaths from lower respiratory infections worldwide, according to the GBD 2021
+Microbe database.2 As the third most common Gram-negative pathogen in ICUs,3,4 PA is detected in the respiratory tract
+of patients with ventilator-associated pneumonia (VAP) at rates up to 25%.5 Beyond acute hospital-acquired infections,
+PA can establish persistent airway colonization and chronic infection in patients with underlying airway diseases such as
+cystic fibrosis (CF), with 60–80% of adults with CF ultimately developing chronic PA infection.6
+Of particular concern is PA’s multifaceted resistance, driven by intrinsic, acquired, and adaptive mechanisms. These
+are facilitated by multidrug efflux pumps, virulence factor secretion, quorum sensing (QS)-mediated regulation, hor­
+izontal gene transfer, and biofilm formation.7 A global systematic review and meta-analysis including 31 studies from 16
+countries revealed that MDR PA accounted for 33.0% (95% confidence interval, 27.7–38.3%) of PA-associated VAP
+cases, underscoring the substantial burden of antimicrobial resistance in severe respiratory infections.8 In 2017, the World
+Health Organization (WHO) first published its “Bacterial Priority Pathogens List” (BPPL). Carbapenem-resistant
+https://doi.org/10.2147/IJN.S636952
+Received: 1 July 2026
+Accepted: 2 October 2026
+Published: 22 October 2026
+
+International Journal of Nanomedicine 2026:21 636952
+
+1
+
+© 2026 Jin et al. This work is published and licensed by Dove Medical Press Limited. The full terms of this license are available at https://www.dovepress.com/terms.php
+and incorporate the Creative Commons Attribution – Non Commercial (unported, v4.0) License (http://creativecommons.org/licenses/by-nc/4.0/). By accessing the work
+you hereby accept the Terms. Non-commercial uses of the work are permitted without any further permission from Dove Medical Press Limited, provided the work is properly attributed. For
+permission for commercial use of this work, please see paragraphs 4.2 and 5 of our Terms (https://www.dovepress.com/terms.php).
+
+Jin et al
+
+P. aeruginosa (CR-PA) was classed as a critical-priority bacterium.9 In the 2024 update, CR-PA was reclassified as
+a high-priority bacterium.10
+A few high-risk epidemic clones, namely CG235 and CG111, are the main cause of the present outbreak of AMR in
+PA.11 Under antibiotic pressure, these clones exhibit enhanced resistance and transmissibility advantages, rendering
+conventional antibiotic therapy largely ineffective. Moreover, PA infection exhibits clinical heterogeneity and spans both
+acute and chronic respiratory conditions. In acute infections, especially among critically ill patients on mechanical
+ventilation, rapid microbial proliferation and toxin-induced tissue injury may culminate in severe pneumonia. In chronic
+infections, PA experiences adaptive modifications, such as changes in flagella, pili, and lipopolysaccharides (LPS), along
+with increased biofilm development, promoting enduring colonization, immune evasion, and sustained inflammation. The
+intricate biology and pathogenic processes of PA biofilms have been well examined in various publications.
+Consequently, immunological interventions aimed at establishing durable protective immunity through vaccination
+have emerged as a crucial approach in combating PA infections.
+PA vaccine research dates back to the 1970s,12 progressing from initial whole-cell inactivated vaccines to subunit
+vaccines, conjugate vaccines, and toxoid vaccines. Despite decades of work, there is still no approved PA vaccination for
+clinical use in humans. Contemporary PA vaccine development has progressed from traditional single-antigen strategies
+to encompass multivalent formulations, innovative virulence-associated antigens, polysaccharide/conjugate vaccines,
+live-attenuated vaccines, and emerging platforms including nanotechnology- and RNA-based vaccines. These strategies
+seek to broaden antigenic coverage, augment both mucosal and systemic immune responses, and bolster defense against
+the various infection phenotypes of PA. However, the majority candidates are still at the preclinical phase, with only
+a select few advancing to clinical assessment.13–15 Clinical-stage PA vaccine candidates have largely been administered
+via intramuscular or subcutaneous injection, primarily elicits peripheral humoral immune responses. However, effective
+protection against PA, particularly in respiratory infections, relies heavily on mucosal Th1/Th17 cellular immunity and
+secretory IgA (sIgA) responses. Furthermore, PA exhibits extensive antigenic diversity, with at least 20 distinct O-antigen
+serotypes. The protective efficacy of conventional monovalent vaccines that target LPS, type III secretion system (T3SS)
+proteins, and outer membrane proteins (OprF, OprI) is limited since they only cover a subset of strains. In addition, the
+dense extracellular polymeric substance (EPS) matrix of PA biofilms may obstruct the penetration and accessibility of
+vaccine-induced antibodies to bacteria, hindering antibody-mediated protection. Consequently, the protective efficacy of
+these candidates remains suboptimal.
+Over the past decades, nanovaccines have emerged as a promising technical platform for PA treatment and prevention. By
+efficiently delivering antigens and activating the immune system in conjunction with adjuvants, nanocarriers can significantly
+enhance antigen presentation and broaden immune responses, offering new possibilities to overcome the limitations of
+traditional vaccines. The administration of mucosal or targeted nanovaccines could strengthen local sIgA responses and
+stimulate tissue-resident memory T (TRM) cell immunity,16 with multivalent antigen presentation or co-delivery of multiple
+antigens potentially widening strain coverage. Rationally constructed nanocarriers may also facilitate penetration into biofilm
+matrices, rendering vaccine components more accessible to bacteria. However, ongoing research on PA nanovaccines is
+fragmented among immunology, materials science, and microbiology, with considerable discrepancies in antigen selection,
+nanocarrier architecture, and recorded immune responses. This review therefore systematically summarizes recent advances
+in PA nanovaccines, focusing on the key immune mechanisms, antigen design strategies, and five major nanocarrier
+platforms involved, while discussing current challenges and prospects for clinical translation. We also introduce machine
+learning-driven antigen design, which remains at an early stage in PA with limited PA-specific evidence. Nonetheless,
+existing PA nanovaccine studies are generally confined to preclinical animal models, and their protective efficacy against
+chronic pulmonary infections remains inadequately validated.
+
+Immunomodulatory Mechanisms of Nanovaccines in the Pulmonary
+Environment
+The immune activation process of nanovaccines is illustrated in Figure 1. Nanovaccines activate the immune system
+through the same fundamental pathways as conventional vaccines, including antigen uptake by dendritic cells (DCs),
+
+2
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+International Journal of Nanomedicine 2026:21
+
+Jin et al
+
+Figure 1 Nanoparticle-mediated antigen presentation. (A) Subcutaneous administration of nanovaccines. (B) Large NPs are internalized by immature dendritic cells (DCs)
+in peripheral tissues. Antigens remain in endosomes, while adjuvants engage TLRs to induce DC maturation and CCR7 expression, promoting lymphatic migration. (C) Small
+and partially large NPs enter mature DCs in lymph nodes: ① Endosomal antigens are degraded into peptides, loaded onto MHC-II, and presented to CD4+ T cells, regulating
+humoral and cellular immunity. ② Adjuvants induce IRF3 phosphorylation and activate NF-κB signaling, leading to cytokine production. ③ Following endosomal escape,
+antigens undergo proteasomal degradation, TAP-mediated transport into the ER, ERAP1 trimming, MHC-I loading, and presentation to CD8+ T cells. ④ Escaped adjuvants
+activate cytosolic RIG-I and NLRP3 and ER-localized STING, converging on pathway ②. A subset of NPs engages TLR4 to activate Rab34 and promote lysosomal
+redistribution. Created using Adobe Illustrator 2026.
+Abbreviations: NP, nanoparticle; TLR, Toll-like receptors; MyD88, myeloid differentiation factor 88; CCR7, C-C chemokine receptor type 7; STING, stimulator of
+interferon genes; RIG-I, retinoic acid-inducible gene I; NLRP3, NOD-, LRR-, and pyrin domain–containing protein 3; TAP, transporter associated with antigen processing;
+ERAP1, endoplasmic reticulum aminopeptidase 1; IRF3, interferon regulatory factor 3; MHC, major histocompatibility complex.
+
+processing and presentation via major histocompatibility complex (MHC) pathways, and the subsequent induction of
+humoral and cellular immunity. In addition, nanotechnology enables precise regulation of immune pathways by tuning
+particle size,17 surface charge,18 and material composition.19 Particle size is an important determinant of lymphatic
+drainage and lymph-node access, with smaller nanoparticles (<100 nm) generally exhibiting more efficient lymphatic
+transport and DCs uptake than larger particles (>200 nm).20 Nonetheless, these effects are contingent upon context and
+are jointly conditioned by other physicochemical properties. The morphology of particles may influence the uptake by
+macrophages and DCs whereas the surface charge affects interactions between nanoparticles and membranes, cellular
+absorption, and biodistribution.21,22 Therefore, nanoparticle trafficking and immune activation are determined by the
+combined effects of multiple physicochemical characteristics. Basic studies have shown that TLR4-mediated, Rab34dependent lysosomal redistribution regulate antigen degradation and enhance MHC-I-mediated cross-presentation in
+DCs.23 This improved cross-presentation can foster stronger activation of cytotoxic T lymphocyte (CTL) responses,24
+which are often suboptimal following conventional subunit vaccination.25 Growing evidence indicates that nanovaccine
+platforms can modulate endosomal-lysosomal trafficking to optimize intracellular antigen delivery and crosspresentation. Recent studies have revealed the viability of intentionally targeting lysosomal compartments for
+
+International Journal of Nanomedicine 2026:21
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+3
+
+Jin et al
+
+nanovaccine administration, including an inhalable polymeric nanovaccine that enabled lysosome-targeted codistribution of antigen and a TLR7 agonist and stronger defense against PA infection.26 This investigation provides
+significant insight to the fusion of lysosomal targeting and nanovaccine development to adjust intracellular antigen
+processing and immune responses. However, the contribution of this pathway may differ across nanovaccine platforms.
+In addition to the physicochemical characteristics of carriers for antigen delivery, nanovaccines amplify immune
+responses by activating pattern recognition receptors (PRRs). This is achieved through the intrinsic adjuvanticity of the
+carrier or via surface-modified pathogen-associated molecular patterns (PAMPs).27 Common pathways include mem­
+brane-bound TLRs and intracellular sensors such as STING, NLRP3, and RIG-I.28 Different types of TLRs activate NFκB, IRF3, or IRF7 pathways through certain adaptors (such as MyD88), resulting in varying cytokine release and T cell
+polarization: Surface TLR2 and TLR4 promote pro-inflammatory cytokine expression and drive Th1/Th2 responses;
+endosomal TLR3, TLR7, and TLR9 induce type I interferon (IFN-I) production and enhance CTL responses.29 T-cell
+activation promotes antigen presentation and T-cell priming, stimulates DCs and macrophages, and initiates the secretion
+of key cytokines, including interleukin-6 (IL-6), interleukin-12 (IL-12), and IFN-α/β.30–32
+However, a critical challenge in immunotherapy is avoiding the “cytokine storm” associated with systemic TLR
+overactivation. A randomized, double-blind, placebo-controlled study of 274 patients demonstrated that the TLR-4
+inhibitor TAK-242 failed to reduce cytokine levels in severe sepsis, which highlights the limitations of non-targeted
+modulation.33 Although this trial evaluated TLR4 inhibition as an anti-inflammatory treatment instead of a vaccine
+adjuvant, it illustrates the difficulties of systemically regulating TLR signaling in intricate inflammatory environments.
+Nanotechnology may address this by covalently modifying PAMPs or adjuvants, confining immune activation to the local
+microenvironment and minimize systemic toxicity.
+Inhaled nanovaccines restore local pulmonary microenvironmental homeostasis through mucosal immunity, as
+depicted in Figure 2. Inducible bronchus-associated lymphoid tissue (iBALT) is a tertiary lymphoid structure located
+in the basal aspect of the bronchial epithelium. It serves as a site for lymphocyte antigen presentation and proliferation,
+typically consisting of relatively organized B cell follicle regions and T cell zones.34 Inflammation onset activates the
+iBALT maturation. M cells in the epithelium facilitate the trans-epithelial transfer of antigens from the airway lumen to
+the underlying DCs. This promotes DCs maturation and cytokine release, which further recruit and activate B cells and
+T cells.35,36 Meanwhile, in response to nanovaccines or PAMPs, macrophages within the local inflammatory micro­
+environment polarize from the anti-inflammatory M2 phenotype to the pro-inflammatory M1 phenotype, a process
+mediated by the activation of innate immune signaling pathways, such as TLRs. In this shift, macrophages decrease the
+generation of immunosuppressive cytokines such as IL-10 and TGF-β and increase the secretion of pro-inflammatory
+mediators, including IL-6, TNF-α, and IL-1β. They also enhance inducible nitric oxide synthase (iNOS) expression and
+promote reactive oxygen species (ROS) production, thus improving their bactericidal activity and antigen-presenting
+ability.37 During PA infection, M1 macrophages secrete reactive nitrogen and oxygen species together with proinflammatory cytokines, facilitating acute bacterial eradication and constraining their spread in the lung.38
+Crucially, unlike subcutaneous administration, mucosal nanovaccines may enhance iBALT formation and elicit
+localized immune responses at the initial site of PA invasion. Further, they induce the synthesis of sIgA and help the
+differentiation of CD8+ T cells into TRM cells. These cells provide long-term surveillance, persisting in the lung mucosa
+for months to years, and exert immediate cytotoxic activity upon re-exposure to PA, thereby maintaining immunological
+homeostasis while preventing tissue damage from chronic inflammation.39,40
+
+Key Components of Nanovaccines for P. aeruginosa
+The immunological efficacy of nanovaccines hinges on three elements: antigens, nanocarriers, and adjuvants. Their
+combined effects influence antigen presentation efficiency, immune pathway engagement, and long-term immune protection.
+
+Antigen Design: From Empirical Screening to Rational AI-Targeting
+An antigen is a molecule or molecular fragment recognized by the immune system that elicits an immune response. Its
+sources are varied, encompassing proteins, polysaccharides, lipids, and nucleic acids, as well as whole pathogens or their
+constituent parts.41
+
+4
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+International Journal of Nanomedicine 2026:21
+
+Jin et al
+
+Figure 2 Inhaled nanovaccines modulate the pulmonary protective immune microenvironment via mucosal immunity, including three key processes: polarization of M2
+macrophages to M1 macrophages; differentiation of B cells into plasma cells with sIgA production; and conversion of CD8+ T cells into TRM cells. Short arrow annotations
+indicate changes in cytokine levels (upward arrows denote increases, whereas downward arrows denote decreases). Created using Adobe Illustrator 2026.
+Abbreviations: iBALT, inducible bronchus-associated lymphoid tissue; sIgA, secretory IgA; TRM, tissue-resident memory T cells; DC, dendritic cell.
+
+OprF/I antigen combination is among the earliest and most widely investigated antigens in PA vaccine research42 and
+remains a principal focus in current PA nanovaccine development. Although a clinical trial of the IC43 recombinant PA
+vaccine in mechanically ventilated ICU patients did not reduce 28-day all-cause mortality compared with placebo, this
+outcome may have been influenced by the high-risk ICU population, the use of all-cause mortality as the primary
+endpoint, and the timing of vaccination relative to PA infection.43 Furthermore, IC43 exclusively focuses on OprF/I,
+possibly offering inadequate protection against the diverse virulence strategies of PA. The vaccine was nevertheless well
+accepted and elicited robust OprF/I-specific antibody responses. Consequently, these findings do not diminish the value
+of OprF/I as a vaccine antigen, but underscore the necessity to refine the target demographic, timing of vaccination,
+antigen diversity, and technique of administration. Nanovaccine strategies may address these limitations by incorporating
+OprF/I with additional targets like T3SS proteins or polysaccharide antigens using metal-organic frameworks (MOFs) or
+synthetic polymers, while mucosal inhalation may induce respiratory immunity more efficiently and locally. As
+the second most commonly used antigen in PA nanovaccines, PcrV protein is a key component of the PA T3SS,
+a major virulence mechanism that has been extensively studied.44 A recent work employed an mRNA lipid nanoparticle
+(LNP) platform, combining PcrV with OprF/I antigens for vaccine design, revealing strong immunogenicity and
+protective efficacy in animal models.45 However, its safety and efficacy in humans remain to be evaluated. Moreover,
+PA outer membrane vesicles (PA-OMVs) naturally carry multiple protective antigens, including membrane proteins such
+as OprF, OprI, and PcrV, as well as certain virulence factors, together with immunostimulatory molecules. Via activating
+innate and adaptive immunity,46 OMVs have lately become a focal point in the advancement of PA nanovaccines.
+
+International Journal of Nanomedicine 2026:21
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+5
+
+Jin et al
+
+The selection of antigens for PA is crucial to achieving strong immune defence with nanovaccines. Conventional
+approaches mostly depend on direct modification or empirical evaluation of established antigens. Although these
+strategies have played an important role in the early stages of vaccine development, they are often hampered by limited
+efficacy and a narrow protective spectrum. To surpass these restrictions, modern vaccinology has gradually transitioned
+to “rational design”, integrating computational science, structural biology, and artificial intelligence to enable precise
+antigen detection and optimization.47 Current antigen design strategies for PA can be categorized into three types: (i)
+traditional antigen design, involving chemically synthesized or glycoconjugate antigens, recombinant protein antigens,
+and empirical screening based on native lysates, virulence factors, or outer membrane vesicles and their derivatives; (ii)
+bioinformatics-driven antigen discovery, utilizing genome-wide screening and immunogenicity prediction; (iii) machine
+learning-driven antigen prediction, leveraging deep learning and graph-based algorithms for broad, high-precision
+identification and optimisation of antigens.
+
+Traditional Antigen Design
+Chemical synthesis uses selected glycoconjugates as vaccine antigens. In contrast to LPS derived from natural sources,
+chemically synthesised glycans provide distinctive and consistent architectures with specific O-antigen repeat units.
+These synthetic oligosaccharides can be covalently bonded to immunogenic carrier proteins by effective conjugation
+chemistry, making it possible to create an innovative glycoconjugate vaccine.48–50 For instance, García et al synthesized
+a trisaccharide corresponding to the O5 serotype of PA and then linked it to a protein carrier to form a glycoconjugate
+antigen. In serological assessments, this glycol-conjugate induced specific antibody responses against key O-antigen
+epitopes, indicating favorable immunogenicity.51 Chemical synthesis affords precise control over glycan structure and
+epitope display, enabling the construction of glycoconjugate antigens with defined configurations.
+Recombinant proteins rank as the most used antigens in PA vaccine research. This approach entails the cloning and
+expression of key outer membrane proteins, virulence-associated factors, or conserved surface antigens (OprF, OprI,
+PilA, and PcrV),52–54 yielding highly purified antigens with well-defined composition. Such antigens are exceptionally
+safe, scalable, and compatible with various adjuvants or delivery systems. Nevertheless, protection conferred by
+recombinant proteins often relies on a single epitope, resulting in limited coverage and vulnerability to strain variation.
+The integration of nanodelivery systems with recombinant protein antigens presents a novel avenue to broaden protective
+efficacy and coverage.55,56
+Empirically driven antigen screening draws immunogens directly from bacterial sources, covering inactivated whole
+cells,57,58 bacterial lysates, classical virulence factors, and, more recently, extracellular vesicles (EVs), such as OMVs59
+and OIMVs.60 This approach leverages the multi-antigenic and multi-epitope nature of bacterial products to induce
+immune responses, but their inherent complexity and batch-to-batch variability limit clinical translation.
+
+Bioinformatics-Driven Antigen Discovery
+Modern vaccine development is evolving from empirical screening and toward rational design with the advent of
+bioinformatics-driven antigen design, especially reverse vaccinology. This approach uses computational tools to analyze
+the pathogen’s whole genome or pangenome rapidly. It can detect potential protective antigens missed by traditional
+methods.61 Researchers have utilized bioinformatics to combine epitopes from different pathogens into a single antigenic
+structure. Rahbar et al engineered an “all-in-one” multi-pathogen antigen by integrating key linear epitopes from the
+SARS-CoV-2 Spike protein, Acinetobacter baumannii OmpA, and P. aeruginosa OprF onto a single protein scaffold.62
+This case suggests that bioinformatics-driven antigen design may not only facilitate the identification of novel singletarget antigens but also guide the development of broad-spectrum vaccines against MDR pathogens. Nonetheless,
+bioinformatic has inherent limitations. Reliance on a single reference genome may not adequately capture intraspecies
+genetic diversity, while computationally predicted antigenicity does not necessarily translate into protective efficacy
+in vivo. Therefore, consideration of strain diversity and subsequent experimental validation remain essential.
+
+Machine Learning-Driven Antigen Prediction
+Machine learning can be viewed as an extension of reverse vaccinology within a computational framework, predicting
+protein structural features, immunogenic epitopes, and MHC binding affinities from amino acid sequences to accelerate
+
+6
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+International Journal of Nanomedicine 2026:21
+
+Jin et al
+
+antigen screening and evaluation.63 Current machine learning approaches primarily fall into three categories: supervised
+learning, unsupervised learning, and reinforcement learning.64 However, their application to PA remains limited, with
+current evidence largely derived from computational prediction or early-stage experimental validation. Recent studies
+have applied machine learning to PA and other ESKAPE pathogens. For example, PAPreC integrates protein embedding
+and ensemble learning for cross-species antigen prediction, while unsupervised clustering has been used to classify
+unannotated proteins from PA and other ESKAPE pathogens.65,66 Furthermore, the research team employed EDEN™ to
+prioritize seven immunodominant antigens from the PA proteome. These antigens, when formulated as a composite
+vaccine, conferred significant protection in a murine chronic biofilm lung infection model.67 Nevertheless, these studies
+should be interpreted cautiously. Computational prediction or clustering alone does not establish antigen protective
+efficacy, and the available experimental evidence remains limited to a small number of studies and animal models. PA
+exhibits substantial antigenic and structural diversity, which may constrain model generalizability across strains, infection
+phenotypes, and clinical settings.
+An emerging methodological framework known as Reverse Vaccinology 3.0 (RV3.0) employs machine learning and
+deep learning algorithms to accomplish precise prediction and even de novo design of antigens at the protein sequence
+and structural levels. Representative tools include the protein structure predictor AlphaFold3, generative artificial
+intelligence platform RFdiffusion, and sequence optimization model ProteinMPNN. In a 2026 comment in Nature
+Reviews Microbiology, Rappuoli’s group formally introduced the idea of Reverse Vaccinology 3.0.63
+RV3.0 currently resides in rapid development, with existing research mainly focusing on viral antigen prediction and
+model validation, whereas its applications against complex pathogens such as PA remain limited. On another note,
+machine learning approaches generally rely on high-quality, large-scale experimentally annotated datasets. Antigens from
+PA display significant variability and structural complexity, presenting substantial challenges to model training and
+generalization efficacy. Accordingly, the implementation of RV3.0 for vaccine design targeting PA remains in the
+preliminary exploratory phase, and further optimization and refinement integrating experimental immunological valida­
+tion and structural biology methodologies are warranted in future investigations. Another major focus in vaccine antigen
+design is structure-based antigen design, though it is primarily applied in viral vaccine development. To begin, this
+approach finds critical conformational epitopes by analyzing high-resolution, three-dimensional antigen structures. After
+that, scientists will carry out reasonable genetic modification or conformational reinforcement, ensuring that the antigen
+consistently and stably exhibits its protective properties in vivo.
+Representative instances include prefusion-stabilized vaccines based on the respiratory syncytial virus (RSV)
+F protein,68 influenza hemagglutinin (HA),69 and SARS-CoV-2 Spike.70 These viral antigens demonstrate distinct
+conformational dependency, with neutralizing antibodies often targeting only specific conformations. In contrast, PA
+antigens are predominantly transmembrane proteins, membrane-associated receptors, or virulence factors that require
+complex membrane environments to maintain their native states, complicating high-resolution structural determination.
+Moreover, the absence of well-defined conformationally protective epitopes and stable conformations limits structurebased antigen design in PA vaccine development.
+
+Nanocarriers: Materials Engineering for Precision Delivery
+Nanocarriers are material systems engineered at the nanoscale (normally between 1 and 200 nm),71 capable of efficiently
+encapsulating and delivering antigens. They can be divided into natural carriers and synthetic carriers.72 Nanocarriers
+play a central role in antigen protection, not only facilitating targeted distribution to DCs and lymphoid organs, but also
+prolonging in vivo retention and adjuvant-assisted immune potentiation.73,74 A “carrier-free vaccine” concept has been
+proposed, suggesting that the elimination of exogenous carriers may reduce manufacturing costs and potential immuno­
+logical safety risks.75,76 To date, this strategy remains largely unexplored in PA nanovaccine research. Based on
+constituent materials and construction strategies, nanocarriers for PA vaccines fall into five major groups: (i) biodegrad­
+able polymer-based nanocarriers, such as chitosan and poly(lactic-co-glycolic acid) (PLGA); (ii) lipid-based nanocarriers,
+encompassing LNPs, liposomes, and nanoemulsions (NEs); (iii) protein self-assembled nanocarriers, involving virus-like
+particles, ferritin nanoparticles, cage-like architectures, and other engineered peptide or protein nanocages; (iv) inorganic
+nanocarriers, such as gold nanoparticles, silica nanoparticles, and hydroxyapatite; and (v) biomimetic nanocarriers,
+
+International Journal of Nanomedicine 2026:21
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+7
+
+Jin et al
+
+primarily represented by OMVs. The five major nanocarrier platforms employed in PA nanovaccines are summarized in
+Figure 3.
+
+Biodegradable Polymer-Based Nanocarriers
+Biodegradable polymer-based nanocarriers, characterized by excellent biocompatibility and controllable degradation,77
+utilize hydrophobic domains to stabilize lipophilic molecules while employing hydrophilic domains to create a protective
+microenvironment for proteins and nucleic acids antigens. By modulating the hydrophilic-hydrophobic equilibrium, these
+carriers can enhance the bioavailability and distribution of encapsulated or adsorbed antigens. Biodegradable polymers
+are broadly classified into two categories according to their origin and structural design: natural polymers (alginate,
+chitosan, and gelatin) and synthetic polymers (PLGA, polylactic acid, and polycaprolactone). Certain degradable
+hydrogel systems, such as polyethylene glycol diacrylate, may act as auxiliary carriers, guaranteeing superior structural
+adaptability and adjustable microenvironments for antigen delivery and protection.
+PLGA
+PLGA is a biodegradable copolymer composed of lactic acid (LA) and glycolic acid (GA) at defined ratios. Approved by
+the U.S. Food and Drug Administration (FDA), PLGA has been widely used in drug delivery and tissue engineering. In
+PA treatment, PLGA is often employed as a drug delivery mechanism, particularly for encapsulating ciprofloxacin to
+address chronic infections in cystic fibrosis patients attributed to PA.78,79 These studies illustrate the effectiveness of
+
+Figure 3 Five classifications of nanocarriers. Created using Adobe Illustrator 2026.
+Abbreviations: NCs, nanocarriers; NPs, nanoparticles; PLGA, poly (lactic-co-glycolic acid); LNPs, lipid nanoparticles; NEs, nanoemulsions; VLPs, virus-like particles; MOFs,
+metal-organic frameworks; OMV, outer membrane vesicles; OIMV, outer membrane–integrated vesicle.
+
+8
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+International Journal of Nanomedicine 2026:21
+
+Jin et al
+
+PLGA as a drug delivery system for PA therapy. In nanovaccine design, not only does PLGA create a mildly acidic
+microenvironment that favors antigen processing through the endo-lysosomal pathway,80 but it also supports the
+integration of antigens and adjuvants into multicomponent nanostructures, ensuring stable loading and sustained release.
+PLGA is mainly used as a conventional delivery carrier rather than undergoing structural engineering in PA vaccine
+research.81,82 Although PLGA may increase the immunogenicity of antigens via its particulate delivery characteristics, its
+immunomodulatory effects appear to depend on particle properties, antigen-loading strategies, and administration
+routes.83,84
+Chitosan
+Chitosan is a derivative arising from the partial deacetylation of chitin. This procedure generates deacetylated
+units with positive charges, enabling the polymer to interplay with anionic components on bacterial surfaces and
+exert antimicrobial activity.85 Based on studies, chitosan exhibits stronger antibacterial activity against Grampositive bacteria than against Gram-negative bacteria.86 As a tunable material, its antibacterial efficacy against PA
+can be enhanced by compositing with metal ions or introducing hydrophobic groups.87,88 The bactericidal activity
+of chitosan is readily influenced by pH, molecular weight, concentration, and other variables.89 Despite being
+proved in 2016 to enhance DC maturation and Th1-type cellular immunity via a cGAS-STING-dependent type
+IFN-I pathway,90 chitosan functions overwhelmingly as a chemically modified anti-biofilm agent in PA research,
+while its application as a nanovaccine carrier against PA is still comparatively restricted. This may be attributable
+to several factors. Chitosan, being a highly cationic polymer, can establish robust electrostatic contacts with
+negatively charged antigens or nucleic acids, which may influence antigen release.91 Conversely, chitosan has the
+potential to significantly stimulate the NLRP3 inflammasome,92,93 potentially resulting in heightened inflamma­
+tion. Therefore, future applications of chitosan in PA nanovaccines could gain from methodologies like
+PEGylation and carboxymethylation to mitigate surface charge and enhance hydrophilicity. Additionally, the
+incorporation of hydrogel networks could enhance the aqueous compatibility of chitosan-based delivery systems,
+prolong antigen retention, and foster controlled release via the establishment of hydrated three-dimensional
+networks.91,94
+Hydrogel
+Hydrogels are three-dimensional polymer networks formed through chemical or physical cross-linking, able to
+absorb large amounts of water and maintain a stable gel state. With a small effective mesh size, hydrogels
+facilitate the recruitment and activation of essential immune cells in vivo, thus creating a confined immunological
+milieu and enhancing vaccination efficacy.95 A notable example is a bivalent DNA vaccine targeting OprF/PcrV,
+delivered via polyaspartamide/polyethylene glycol di-aldehyde (PSIH/PEG DA) hydrogel system.96 This formula­
+tion demonstrated exceptional biodegradability and histocompatibility, alongside significant potentiation of
+immune protection within a murine pneumonia model. Recent research has explored the integration of hydrogels
+and LNPs for mRNA vaccine delivery, with evidence showing that the hydrogel matrix can enhance humoral
+immune responses and prolong their duration.97,98 Its precise underlying mechanisms still need to be explained.
+Apart from their immunological roles, hydrogels accelerate infected wound healing by strengthening collagen
+deposition and angiogenesis.99
+
+Lipid-Based Nanocarriers
+Assembled by phospholipids and cholesterol into membrane-like structures, lipid-based nanocarriers possess superior
+membrane fluidity and encapsulation capability. This structural flexibility protects antigens from enzymatic degradation
+in vivo. Meanwhile, these nanocarriers can improve cellular uptake via promoting transmembrane endocytosis and fusing
+with endosomal membranes.100 Lipid-based nanocarriers have been extensively investigated in vaccine development and
+medication delivery, showing considerable promise in various fields. The most widely employed among these include
+LNPs, liposomes, and nanoemulsions (NEs).
+
+International Journal of Nanomedicine 2026:21
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+9
+
+Jin et al
+
+LNPs
+LNPs are the most widely used mRNA vaccine delivery vehicles, consisting of an ionizable lipid core containing
+ionizable lipids, structural lipids, cholesterol, and surface-modified lipids that encapsulate nucleic acids or other
+antigens.101 Since the coronavirus disease 2019 (COVID-19) pandemic, LNP-mRNA vaccines (BNT162b2 and
+mRNA-1273) have received initial approval and have been widely deployed, representing a pivotal milestone. These
+advancements highlight the clinical feasibility of LNP platforms.102,103 Integrating mRNA vaccine technology with
+nanoparticle-based delivery systems may yield an innovative method for administering bacterial virulence factors and
+immune-modulating molecules, potentially resulting in more robust and extended immunity. An LNP-based mRNA
+vaccine was developed against the PA PcrV antigen. This research creates a PureCap approach, a refinement of
+conventional mRNA vaccine synthesis that can mitigate excess IFN responses and induce high-quality immune protec­
+tion. In mouse models, this vaccine markedly elevates antibody levels, prolongs survival, and diminishes bacterial load
+and lung damage.104 However, these findings are currently based on a single acute PA infection model, and their
+applicability to non-human primates, intricate clinical infection scenarios, and chronic PA infections has yet to be
+established. Encouragingly, recent evidence has provided preliminary support for the long-lasting immunity conferred by
+LNP-mRNA vaccination against PA. The latest study revealed that pulmonary mRNA-LNP immunization can induce
+a swift and long-lasting defense against PA, covering clinically drug-resistant variants, in murine models, indicating that
+suitable lipid formulation and pulmonary delivery could enhance prolonged antibacterial immunity.105 Meanwhile, the
+underlying molecular mechanisms driving this durable protection and its relevance to complex human settings remain to
+be elucidated. In addition to immunological efficacy, stability of the formulation is a crucial factor for LNP-based
+vaccines. LNPs may undergo changes in particle dimensions, aggregation, or cargo retention during storage, influenced
+by lipid composition, pH, temperature, and formulation conditions, potentially compromising delivery efficiency and
+nucleic acid integrity.106 Enhanced refinement of LNP composition, surface modification, and physicochemical robust­
+ness will therefore be crucial for improving both biological performance and translational feasibility.
+Liposome
+Liposomes consist of a phospholipid bilayer surrounding an aqueous core. This structural similarity to cell membranes
+confers excellent biocompatibility and enables the simultaneous encapsulation of hydrophilic and hydrophobic sub­
+stances. Liposomes, as an established delivery platform, are of significant benefit in drug and antigen transport, involving
+improved stability, favorable biodistribution, higher cellular uptake, and enhanced immunological responses.107 But
+liposomal nanocarriers still face several issues, including high manufacturing costs, poor stability, rapid clearance,
+challenges in sterilizing, potential toxicity at elevated dosages, and the possibility of complement activation-related
+pseudoallergy (CARPA).108,109 To address these limitations, a growing number of liposome-derived platforms have
+recently been developed, such as chylomicron-mimetic lipid nanocarriers and exosome-mimetic liposomes (EMLs).110
+By incorporating a solid or semi-solid lipid core into the conventional liposomal structure, these platforms achieve
+superior stability, reduced immunogenicity, and more precise targeting. A recent study described a liposomal construct
+for PA nanovaccines, in which a thick phosphatidylcholine/sphingomyelin (PC/SM) lipid bilayer serves as the exterior
+coating to encapsulate a polymeric core loaded with CpG, leading to stable lipid-coated nanoparticles. In vitro
+experiments confirmed that the sphingomyelin-rich lipid membrane has a high affinity for multiple PA virulence proteins
+and enhances immune activation in both immunocompetent and immunodeficient mice models.111 However, the specific
+virulence components responsible for the observed protective immunity remain unclear, and the long-term safety of these
+hybrid liposomes has yet to be adequately evaluated.
+Nanoemulsions
+NEs are sophisticated nanoscale dispersions constructed of two immiscible liquids, with one phase dispersed as
+nanometer-sized droplets inside a continuous phase. Surfactants stabilize these systems and yield mean droplet sizes
+of 20–500 nm. Regarding the traits of the scattered and continuous phases, NEs are classified into three types: (i) oil-inwater (O/W) emulsion, characterized by oil droplets dispersed inside an aqueous phase; (ii) water-in-oil (W/O) emulsion,
+with water droplets dispersed in an organic phase; and (iii) bicontinuous emulsion, whereby oil and water phases are
+
+10
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+International Journal of Nanomedicine 2026:21
+
+Jin et al
+
+interspersed within the system.112 By virtue of their great surface-area-to-volume ratio at the oil-water interface, NEs
+exhibit high solubility for hydrophobic compounds and a manageable fabrication process. Additionally, they possess
+substantial mucosal adhesion and penetration capacities. NEs also exert adjuvant-like effects, possibly through the lowlevel activation of TLR2/4 signaling and induction of localized pro-inflammatory responses, promoting mucosal Th17
+polarization and secretory IgA production. All of these merits support the prospective utilization of NEs as vaccine
+delivery platforms for mucosal pathogens, including PA.113,114 L-PaF is a genetic merger of the PA T3SS proteins PcrV
+and PaF with the active subunit LT-A1 of Escherichia coli enterotoxin. Its hydrophobic structure and mucosal delivery
+needs align with the interfacial presentation features of NEs. Considering this structural alignment, L-PaF is often
+included in NE-based platforms to maximize nasal mucosal immune responses.56,115,116 Beyond vaccine delivery, NEs
+have also been explored as anti-virulence platforms for PA therapy. NEs loaded with ascorbic acid or plant-derived
+antimicrobial components markedly reduce the expression of PA virulence factors and inhibit biofilm formation.117,118
+Together, these findings highlight the dual potential of NEs in PA therapy, performing as both antigen delivery vehicles
+and anti-virulence intervention platforms.
+
+Protein Self-Assembled Nanocarriers
+Protein self-assembled nanocarriers are generated from noncovalent interactions among polypeptides or natural protein
+subunits, including hydrogen bonding, hydrophobic forces, and electrostatic attractions. They can adopt diverse geo­
+metric configurations.119 For these nanocarriers, shape is often more critical than size, with spherical structures providing
+pronounced advantages in antigen presentation and immune activation.120 As biologically derived materials, they
+naturally exhibit high biocompatibility and low immunogenicity, promoting host tolerance and minimizing nonspecific
+immune activation. On this basis, its conformation and function are highly programmable, providing exact spatial control
+via rational engineering.121 Another advantage is that its surface is rich in amino acids, making it easy to bind to the
+SpyTag/SpyCatcher covalent conjugation system. This enables targeted and high-density antigen presentation at defined
+sites without disrupting the native architecture of the particles.122,123 Ferritin is an endogenously occurring 24-mer
+nanocage. Once expressed in cells, it assembles into nanoparticles spontaneously, obtaining exceptional stability and
+abundant surface amino acid residues.124 In PA nanovaccines, the primary strategy is to covalently link antigens to the Nterminus of ferritin subunits via the SpyTag/SpyCatcher system, facilitating consistent, targeted, and high-density
+multivalent antigen display on the particle surface.125,126
+Virus-like particles (VLPs) are generally constituted by viral capsid proteins in vitro or heterologous expression
+systems.127 They replicate the symmetrical nanostructure and surface topography of native viruses. Without containing
+any viral genetic material, they are non-replicative and non-infectious. But the implementation of VLPs in PA research
+remains limited. This is largely attributable to the pathogen’s complex disease mechanisms and diverse epitope
+repertoire, which pose considerable challenges; moreover, VLPs are poorly suited for the multi-antigen copresentation and membrane-mimicry required to combat this pathogen.52
+Albumin-based nanocarriers are spherical particles engineered by the unfolding and cross-linking of native proteins,
+such as bovine serum albumin (BSA) or human serum albumin (HSA), via desolvation or self-assembly methods.128
+They boast definitive origins, superior safety, and are capable of diminishing non-specific inflammatory responses.129
+However, due to the absence of intrinsic PAMPs, albumin nanocarriers are hard to combat PA infections independently.
+
+Inorganic Nanocarriers
+Inorganic nanocarriers exhibit high thermal stability, tunable structural properties, and potential immunomodulatory
+properties, with diverse and well-defined geometries. Representative inorganic nanocarriers encompass gold nanoparti­
+cles (AuNPs), silica nanoparticles (SiO2NPs), hydroxyapatite (HAp), metal oxides such as aluminum oxyhydroxide
+(AlOOH) and magnetite (Fe3O4), and metal-organic frameworks (MOFs). Inorganic nanocarriers are mainly investigated
+for therapeutic applications in drug delivery targeting PA infections. In the context of nanovaccines, their use is relatively
+restricted, since challenges associated with limited biodegradability and clearance, as well as safety concerns about the
+formation of reactive oxygen species (ROS) and uncontrolled release of metal ions. MOFs, owing to their highly porous
+structure and tunable functional groups, can achieve efficient co-loading of antigens and immune adjuvants. Chen created
+
+International Journal of Nanomedicine 2026:21
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+11
+
+Jin et al
+
+MIL-101-Al, an aluminum-based MOF, to package CpG oligodeoxynucleotides (CpG ODNs) and bacterial lysate
+antigens generated by multidrug-resistant PAO1.130 Modification of the MOF surface with palmitic acid (PAA) to
+form MIL-BC@PAA enhanced lymph node trafficking while effectively inducing both humoral and cell-mediated
+immune responses. However, the specific role of the MOF scaffold to the observed immune responses is still ambiguous,
+and the long-term safety and potential tissue accumulation of aluminum from the MIL-101-Al nanoparticles have not
+been adequately explored.
+Although aluminum hydroxide-based materials have long been established as classical vaccine adjuvants, nanos­
+tructuring fundamentally alters their structural and immunological profiles. Different from conventional gel-like or
+micron-sized alum, AlOOH nanorods possess an increased surface area and higher surface charge density, favoring
+antigen adsorption and facilitating uptake by antigen-presenting cells (APCs).131–133 Engineered AlOOH nanorods are
+often applied in PA research to adsorb whole-cell antigens.58 Aside from boosting antigen presentation, their rod-like
+structure optimizes interactions with the respiratory tract’s mucosal barriers. Future research should pivot towards
+incorporating biodegradable motifs, organic-inorganic hybrid structures, and biomimetic surface coatings to improve
+both biosafety and immunological specificity.
+
+Biomimetic Nanocarriers
+Biomimetic nanocarriers encompass nanoscale platforms functionalized with natural cell membranes, EVs, or bioinspired
+interfacial structures. These modifications endow the platforms with immune-modulating, targeted delivery, and immuneevasion capabilities that closely mirror native biological structures.134 Distinguished from conventional “morphological
+biomimicry”, these carriers prioritize functional biomimicry. By presenting native membrane receptors, adhesion
+molecules, PAMPs, or lipopolysaccharide-derived interfaces, biomimetic nanocarriers exhibit natural immune recogni­
+tion and modulation.
+Natural membrane structures have several advantages: (i) They sustain native membrane protein conformations,
+making them ideal for broad-spectrum neutralization of bacterial toxins through immune-recognition interfaces that
+imitate pathogens or host cells. (ii) Membrane protein diversity enables cell membrane-coated nanocarriers to act as
+“nano-sponges”, adsorbing and neutralizing virulence factors, forming “nano-toxin” constructs suitable for
+immunization.135 (iii) Their coatings confer superior biocompatibility and immunomodulation, lowering nonspecific
+clearance and boosting antigen presentation, thereby facilitating multivalent vaccine formulation.
+Biomimetic strategies in PA research can be broadly categorized into two directions.
+
+Cell Membrane-Coated Nanocarriers
+Cell membrane-coated nanocarriers comprise synthetic inorganic or organic cores enveloped by reconstructed natural
+membrane vesicles, possessing controllable physical architectures alongside authentic biological interfaces. Central to
+this structure is the total retention of membrane protein spatial conformations and molecular compositions, which imparts
+to carriers the source cell’s biological recognition. Notably, “membrane affinity” underpins their functional performance.
+It refers to the intrinsic binding tendency of pathogen virulence proteins or surface structures to host membrane
+constituents. This largely determines the suitability of different membrane sources for pathogen-mimetic applications.136
+The pathogenesis of PA depends heavily on direct interactions with host immune cell membranes, with multiple
+virulence factors exhibiting strong membrane affinity. For example, LPS triggers inflammatory signaling by engaging
+with the TLR4-CD14 complex on macrophage membranes.137,138 Flagellin (FliC) is detected by TLR5-mediated
+immunological recognition.139,140 Outer membrane proteins OprF and OprI, along with T3SS effectors such as ExoS
+and ExoT, primarily function at immune cell membrane interfaces, contributing to inhibition of phagocytosis and
+modulation of host inflammatory responses.141,142 Immune cell membranes constitute a vital biological contact between
+PA pathogenicity and host immunological responses.
+During the early stages of infection, macrophages serve as the principal cells responsible for detecting and responding
+to PA. Their membranes are naturally enriched with PRRs, scavenger receptors, and other adhesion molecules, promoting
+effective recognition of PA-associated PAMPs and subsequent antigen processing and presentation.143,144 On top of
+pathogen detection, immune cell membranes, particularly those from macrophages, exploit intrinsic adhesion molecules
+
+12
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+International Journal of Nanomedicine 2026:21
+
+Jin et al
+
+like LFA-1 and Mac-1 to imitate leukocyte recruitment processes, actively penetrating dense PA biofilms and accumulat­
+ing at chronic infection sites.145,146
+Recent studies also involve the extraction of virulence-associated lipids or membrane components from PA to recreate
+bacteria-like surfaces for encapsulating synthetic nanocores. Through preserving the natural composition and conforma­
+tional integrity of pathogen-derived membrane antigens, these techniques achieve a higher degree of pathogen biomi­
+micry and bring distinct advantages in eliciting anti-virulence immune responses.111 Despite their considerable potential,
+however, the practical application of cell membrane-coated nanocarriers is hampered by several unresolved challenges.
+One major challenge lies in the pronounced heterogeneity among membrane sources with respect to protein composition,
+immunoregulatory behavior, and virulence factor capture, for which unified selection and optimization principles remain
+lacking. Another concern pertains to the in vivo stability, immunological safety, and long-term memory responses of
+membrane-coated systems, all of which warrant systematic evaluation.
+
+EVs–Based Nanocarriers
+In bacterial research, the term EVs is often used as an umbrella concept. However, in some studies, different vesicle
+subtypes are not strictly distinguished, and OMVs are used interchangeably to refer to bacterial extracellular vesicles.147
+Among the various types of bacterial vesicles, OMVs represent the most extensively investigated and well-established
+platform in PA nanovaccine research.
+OMV
+OMVs are lipid bilayer nanostructures that originate from outward budding of the outer membrane of Gram-negative
+bacteria, with their biogenesis not involving translocation across the inner membrane, and therefore mainly consist of
+outer membrane components and periplasmic contents.148,149 Under the classical definition, OMVs are not expected to
+contain cytoplasmic components such as DNA or RNA. However, accumulating evidence indicates that OMVs may also
+carry peptidoglycan fragments, hydrophobic molecules, or other membrane-associated components that are incidentally
+incorporated during the budding process.150,151
+PA-OMVs play multifaceted roles in establishing pathogenic and resistance-associated phenotypes: (i) As a natural
+multi-antigen display platform, PA-OMVs are enriched in LPS, outer membrane proteins, and iron uptake receptors,
+efficiently inducing specific antibody and T-cell responses.152,153 (ii) PA-OMVs concentrate QS molecules such as PQS,
+and carry various QS-regulated bioactive factors, including PaAP, thereby synergistically enhancing QS-mediated
+regulation and promoting biofilm formation as well as maintenance of resistance-related phenotypes. (iii) PA-OMVs
+exhibit a pronounced growth-phase dependence. Growth-phase EVs transport PQS and other signaling molecules to
+activate QS pathways, promoting biofilm formation. In contrast, death-phase EVs can, through membrane fusion,
+precisely interfere with bacterial iron metabolism and adhesion during the early stage of infection, achieving efficient
+biofilm eradication (up to a 4.8-log reduction).154 (iv) The Pf4-OMV complex activates IFN signaling, inhibits neutrophil
+recruitment and pro-inflammatory responses, thus preventing host bacterial clearance and inspiring PA colonization and
+immune evasion.155 Despite their crucial roles in PA pathogenesis and resistance, PA-OMVs possess certain natural
+characteristics that make them desirable as vaccine carriers. The phospholipid bilayer offers high biocompatibility and
+cargo-loading capacity, with the surface naturally integrating multiple PAMPs, which confers PA-OMV intrinsic adjuvant
+effect.156 Crucially, OMVs can present complex transmembrane protein antigens in original conformations, thereby
+simulating the immune characteristics of pathogens.157 Owing to their intrinsic immunostimulatory potential and multi­
+valent antigen integration, PA-OMVs are regarded as promising scaffolds for PA vaccine development. Available
+evidence suggests that PA-OMV-induced immune responses inhibit biofilm formation effectively by targeting bacterial
+adhesins.158 However, it remains uncertain whether OMVs can affect antibiotic susceptibility or reverse molecular
+resistance phenotypes in PA, requiring more investigation into the underlying mechanisms.
+Natural OMVs (nOMVs) still face several critical challenges: (i) The high LPS content may stimulate innate immune
+system and inflammation excessively.159 (ii) Their complex antigen composition may induce extra non-specific immune
+responses. (iii) Insufficient secretion yield and heterogeneous size distribution hinder scalable production and increase
+batch variability.160 (iv) OMVs can transfer toxins, enzymes, DNA, and small RNAs to bacteria or mammalian cells,
+
+International Journal of Nanomedicine 2026:21
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+13
+
+Jin et al
+
+causing cellular damage.161 To address these issues, studies propose various optimization strategies. Detergent-extracted
+OMVs (dOMVs) decrease LPS and lipoprotein content, lowering immunoreactivity and improving tolerability.162
+Meanwhile, genetic engineering approaches modulate vesicle yield, endotoxicity, and protein composition, generating
+mutant-derived OMVs (mdOMVs) or Generalized Modules for Membrane Antigens (GMMAs).163 In PA studies,
+scientists incubate OMVs with styrene-maleic acid (SMA) copolymers to generate bacterial outer membrane nanodiscs
+(OM-NDs), which show more effective interactions with DCs, with CD40 and CD86 expression levels exceeding those
+induced by free OMVs or red blood cell (RBC).46 Furthermore, OM-NDs exhibit superior size homogeneity, morphology
+uniformity, and stability compared with traditional OMVs, signifying a viable structural reconstruction tool to solve the
+deficiencies of natural OMVs.
+The hybrid biomimetic membrane has gained popularity in PA nanovaccine studies. By integrating macrophage
+membranes with PA-OMVs, this approach transcends the limitations of single-membrane systems. This synergy
+diminishes OMV’s toxicity while retaining its intrinsic immunostimulatory capacity, creating a more comprehensive
+and controllable biomimetic immune interface.164 In vaccine design, OMVs perform principally as sources of highdensity antigens and immunostimulatory signals, and macrophage membranes provide a framework for host immune
+recognition.165 Together, they cooperatively facilitate antigen uptake, antigen-presenting cell maturation, and the induc­
+tion of robust immunological responses. But this strategy is still confined to murine models, and its compatibility with
+human macrophage membranes requires further optimization.
+Engineered OMVs, designated as “Trojan horse” vectors, deliver antigens or therapeutic agents to target cells via
+gene editing or targeted loading techniques.166 To improve their safety, researchers have devised engineered heterologous
+bacterial OMVs. Exemplified by genetically modified E. coli OMVs (FI-mOMVs), this OMV greatly increases vesicle
+output and exogenous protein delivery while eliciting more potent protective immunity against PA. This strategy may
+help mitigate native PA-OMVs toxicity and increase OMVs production scalability.167 However, the mechanisms under­
+lying the enhanced immune response, as well as the safety and scalability of heterologous engineered strains, require
+further investigation.
+OIMV
+Distinct from OMVs, outer membrane-integrated vesicles (OIMVs) exhibit a bilayer structure, involving both the outer
+and inner membranes during vesicle budding, with a thin periplasmic layer containing degraded peptidoglycan fragments
+between these two membranes. OIMVs were initially observed in PA cultures, with their production potentially triggered
+by stress or unfavorable growth conditions.168 In addition, artificial methods like X-ray induction59 or nitrogen
+cavitation60 have also been shown to generate OIMVs. In bacteriology, double-membrane vesicles (DMVs) are
+considered akin to OIMVs. Though research on OIMVs in PA is limited, their unique double-bilayer architecture and
+inclusion of cytoplasmic components suggest significant promise as nanocarriers, with these vesicles likely conveying
+antibiotic resistance determinants or virulence factors.
+The advantages and disadvantages of different nanocarriers and their applications in PA vaccine development are
+summarized in Table 1.
+
+Adjuvants: From Exogenous Additives to Self-Adjuvanting Systems
+Adjuvants direct and enhance specific adaptive immune responses by engaging innate immune cells and activating PRR
+signaling pathways.29,176 Studies revealed that certain delivery vehicles may promote uptake and presentation by APCs
+through imitating the size, shape, or spatial organization of native pathogens. Furthermore, they are capable of directly
+activating innate immune pathways and inducing robust immunological responses without the need for supplementary
+conventional adjuvants.177,178
+
+Self-Adjuvanting Delivery Materials
+Materials that integrate delivery capabilities with intrinsic immune activation are called “self-adjuvanting delivery
+materials”. Notably, in vaccine design, antigens themselves may also exert an intrinsic self-adjuvanting effect by
+harboring endogenous immunostimulatory signals.179 Such materials not only promote IFN production and CTL
+
+14
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+International Journal of Nanomedicine 2026:21
+
+Jin et al
+
+Table 1 Advantages and Disadvantages of Nanocarriers and Their Application in Pseudomonas aeruginosa
+Nanocarrier Type
+
+Nanocarrier
+
+Advantages
+
+Limitations
+
+Reference
+
+Subtype
+Biodegradable
+
+PLGA
+
+Polymeric
+Nanocarriers
+Chitosan
+
+● FDA approved
+● Biocompatibility
+● Good formability
+● Tunable degradation
+● Naturally cationic material
+● High material designability
+● Mucosal delivery potential
+
+● Lack
+
+of
+
+intrinsic
+
+[81–83]
+
+immunostimulation
+
+● Limited
+
+mucosal
+
+immunogenicity
+● Weak
+activity
+
+against
+
+[116]
+
+Gram-negative bacteria
+
+● Formulation-dependent
+antigen release
+
+● Risk of excessive inflamma­
+tory activation
+
+Lipid-based
+
+Hydrogel
+
+● Tissue
+
+LNP
+
+promotion
+● High nucleic
+
+and
+
+wound
+
+repair
+
+acid
+
+delivery
+
+efficiency
+
+Nanocarriers
+Liposome
+
+● Requires
+
+combinations
+with other nanoplatforms
+● Unclear
+long-term
+
+● Mature, scalable production
+● Biomimetic membrane structure
+● Co-encapsulation of hydrophilic
+and hydrophobic molecules
+
+● Lipid-related toxicity
+● High manufacturing cost
+● Limited in vivo stability
+● Potential dose-dependent
+
+Ferritin Nanoparticles
+
+● Mild fabrication
+● Efficient mucosal delivery
+● Self-adjuvanting effect
+● Hollow
+cage-like
+natural
+
+VLPs
+
+● Self-adjuvanting effect
+● High immunogenicity
+● Absence of viral genome
+● Amenable to production
+
+Nanoparticles
+
+activation
+
+antigen-loading
+
+methods
+● Poor long-term stability
+● Limited mucosal delivery
+
+[56,115,116]
+
+[125,126,170]
+
+sion efficiency
+
+● Rapid degradation in vivo
+● Exhibits immune evasion
+in
+
+diverse substrates
+Albumin
+
+risk
+● Limited
+
+● Low recombinant expres­
+
+structure
+● High thermal stability
+
+Assembled
+Nanocarriers
+
+[111,169]
+
+toxicity
+
+● Complement
+
+Protein Self-
+
+[45,104]
+
+mechanisms
+
+● Tunable lipid composition
+
+Nanoemulsions
+
+[96]
+
+● Self-adjuvanting effect
+● High targeting capability
+● High safety
+● Surface rich in functional groups
+
+[52]
+
+capabilities
+
+● Difficult to standardize
+● Poor storage stability
+● Limited HSA availability
+● Potential
+BSA
+
+[128]
+
+immunogenicity
+Inorganic
+
+MOFs
+
+Nanocarriers
+
+● Ordered porous structure
+● pH/enzymatic/temperatureresponsive release
+
+AlOOH
+
+● Large specific surface area
+● Extended mucosal retention
+
+● Potential toxicity of degra­
+
+[130]
+
+dation products
+
+● Challenges
+
+in
+
+production
+● Activates
+
+inflammation-
+
+scalable
+[58]
+
+related pathways
+
+● Structural design challenges
+● Unsuitable for high-load
+complex molecules
+
+(Continued)
+
+International Journal of Nanomedicine 2026:21
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+15
+
+Jin et al
+
+Table 1 (Continued).
+Nanocarrier Type
+
+Biomimetic
+Nanocarriers
+
+Nanocarrier
+Subtype
+
+Advantages
+
+Limitations
+
+Reference
+
+Cell MembraneCoated nanocarriers
+
+● Retains membrane antigens and
+
+● Complex purification
+● Risk of unintended immune
+
+[46,55,82,111,164,171]
+
+receptor structures
+● Provides
+membrane-targeted
+
+activation
+
+delivery
+
+● Certain constructs exhibit selfadjuvanting effects
+Extracellular vesicle–
+based nanocarriers
+
+● Preserves membrane proteins
+and antigens
+
+● Functions simultaneously as anti­
+
+● Complex purification
+● Poor
+batch-to-batch
+
+[60,164,167,172–175]
+
+consistency
+
+gen, carrier, and adjuvant
+
+● Risk of endotoxin or non­
+
+● Amenable to modification
+● Self-adjuvanting effect
+
+specific antigen presence
+
+Abbreviations: PLGA, poly (lactic-co-glycolic acid); FDA, the U.S. Food and Drug Administration; LNPs, lipid nanoparticles; NEs, nanoemulsions; VLPs, virus-like particles;
+HAS, human serum albumin; BSA, bovine serum albumin; MOFs, metal-organic frameworks.
+
+responses,180 but also activate downstream inflammatory signaling pathways by engaging PRRs on APCs.181 Selfadjuvanting effects are not universal across all nanocarriers. Existing evidence suggests that only a subset of nanomater­
+ials, such as VLPs, ferritin nanoparticles, and EVs, are capable of directly stimulating innate immunity without
+supplementary adjuvants.
+
+Stimuli-Responsive Nano-Adjuvant for in situ Microenviroment Remodeling
+Stimuli-responsive nanosystem refers to a nano-adjuvant or nanocarrier engineered to load or elicit immunomodulatory
+agents and to respond to pathogenic cues within a dysregulated immune microenvironment, such as acidic pH, elevated
+ROS levels, or enzymes linked with infection. By exploiting pH-responsive disassembly, ROS-cleavable chemical bonds,
+or multistage release mechanisms,182 nanoparticles promote macrophage polarization toward the antibacterial M1
+phenotype and the formation of TRM cells. These transitions enhance local antigen presentation and cellular immunity
+and ultimately enable in situ remodeling of the immune microenvironment. This strategy is mostly applied in
+oncology.183 Chronic infection by PA drives sustained pulmonary inflammation and establishes an immune microenvir­
+onment characterized by elevated ROS levels,184 dysregulated macrophage polarization,185 and aberrant extracellular
+enzyme activity.186,187 Based on these pathological features, stimuli-responsive nano-adjuvant vaccines may be devel­
+oped to achieve in situ immune modulation and microenvironment remodeling at the site of infection.
+
+Challenges and Perspectives
+Owing to its high virulence and rapidly evolving multidrug resistance, PA poses persistent challenges to both conven­
+tional antibiotic treatment and traditional vaccination strategies. With advances in PA nanovaccine, nanocarriers have
+demonstrated the capacity to integrate multiantigen delivery and modulate the immune milieu, offering new possibilities
+for inducing more effective and durable protective immunity. Future progress depends on addressing three interconnected
+challenges: establishing broad and clinically relevant protective efficacy, achieving safe and reproducible large-scale
+manufacturing, and strengthening translational and regulatory validation.
+Safety stands as a crucial impediment to the clinical application of PA nanovaccines. The prolonged biodistribution,
+degradation, and elimination of nanomaterials remain incompletely understood, prompting apprehensions regarding
+tissue buildup and repeated exposure. Moreover, formation of a protein corona after administration may alter biodis­
+tribution, immune recognition, and pharmacological behavior. A further issue is the possible toxicity of highly cationic
+lipid or polymeric carriers a positive surface charge might facilitate cellular absorption and an overabundance of cationic
+charge may compromise cellular membranes and provoke inflammatory reactions. Wei et al demonstrated that cationic
+
+16
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+International Journal of Nanomedicine 2026:21
+
+Jin et al
+
+liposomes, polyethyleneimine, and chitosan could impair Na(+)/K(+)-ATPase activity, cause intracellular Na+ excess and
+necrotic cell mortality, and subsequently activate TLR9/MyD88-dependent inflammation.188 Instead of solely concen­
+trating on augmenting cellular uptake, forthcoming PA nanovaccines could implement strategies to judiciously modulate
+charges, including ionizable lipids, charge-reversible polymers, or surface-shielding methods that diminish nonspecific
+interactions with membranes and promote effective antigen delivery.
+Repeated administration also requires careful evaluation of anti-carrier immunity. Antibodies against PEG, whether
+pre-existing or produced by treatment, may hasten the elimination of nanoparticles and, in certain instances, contribute to
+complement activation and hypersensitive reactions.189 Thus, safety study should encompass long-term biodistribution,
+clearance, immunotoxicity, and repeated-dose responses, with different surface-shielding tactics considered.
+Manufacturing and quality assurance represent additional barriers to clinical translation. A significant obstacle is the
+consistent scaling of nanovaccine manufacturing. Laboratory-optimized formulations may not preserve identical particle
+size, polydispersity, antigen-loading efficacy, or biological functionality in large-scale production due to variations in
+mixing conditions and other process parameters that influence nanoparticle assembly. Conventional microfluidic and
+impingement jet mixing techniques have shown optimal scalability for LNP products, especially in mRNA vaccine
+development, whereas novel methods like post-formation encapsulation, solvent-free formulation, and continuous
+manufacturing with real-time process monitoring could enhance process adaptability and resilience.190,191 Nonetheless,
+their applicability to PA nanovaccines, notably those containing protein, peptide, or OMV-derived antigens yet to be
+determined.
+Downstream processing represents another potential source of manufacturing variability. Tangential-flow filtration,
+buffer exchange, concentration, and sterile filtration may affect particle integrity and antigen retention via interactions
+between membranes and particles, shear stress, and many process-related variables. Accordingly, the filtration and
+purification parameters need to be tailored for each PA nanovaccine formulation, and the correlation between physico­
+chemical critical quality attributes (CQAs) and biological potency is yet poorly determined. PA nanovaccine studies
+commonly documents particle size, PDI, zeta potential, and antigen-loading efficiency together with immunological
+outcomes, yet rarely establish which CQAs predict antigen presentation, immune activation, or protective efficacy.
+Establishing validated CQA-potency relationships would provide a rational basis for batch release and process control
+during clinical-scale manufacturing.
+Finally, the therapeutic applicability of current preclinical models is restricted by PA strain heterogeneity, the
+predominance of acute infection models, and immunological variations among species. Several nanovaccine strategies
+have been evaluated primarily by individual research groups, with limited independent validation across different
+laboratories and experimental settings. Laboratory strains and acute pneumonia models may fail to accurately reflect
+the variety of clinical isolates or persistent biofilm-associated airway infections, and the protective responses seen in mice
+cannot be directly applied to people. Future studies should incorporate clinically relevant isolates and infection models
+and distinguish preventive from therapeutic vaccine strategies, with appropriate clinical endpoints for each indication.
+Beyond addressing the above translational barriers, future PA nanovaccine development may move beyond the
+pursuit of increasingly complex or novel nanocarriers toward platforms that balance immune potency with safety,
+manufacturability, and clinical feasibility. STNs are nanoplatforms that integrate antigen delivery, immune activation,
+and immune therapeutic functions within a single system. In tumor therapy, non-invasive techniques such as photo­
+thermal therapy (PTT), photodynamic therapy (PDT), and sonodynamic therapy (SDT) have been extensively incorpo­
+rated into nanovaccine strategies,192 inducing immunogenic cell death (ICD) and transforming the therapeutic process
+into an in-situ adjuvant.193 However, STNs remain largely unexplored in the PA infections. Whether stimulus-induced
+immune effects observed in vitro can be reproduced in vivo, and whether external stimuli alter antigen integrity, release,
+or antigen presentation, remain to be established. The scientific worth of PA vaccines extends beyond antibacterial
+applications toward broader immunological and therapeutic applications. Strains like PA mannose-sensitive hemagglu­
+tinin (PA-MSHA) not only induce targeted immune responses but also restructure the dysfunctional immune environment
+by alleviating T-cell exhaustion and inhibiting the invasion of immunosuppressive cells.194 Future nanovaccine engineer­
+ing might leverage the endogenous adjuvant properties of bacterial components to enable immune intervention in noninfectious diseases, provided that their mechanisms, therapeutic window, and safety are rigorously validated.
+
+International Journal of Nanomedicine 2026:21
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+17
+
+Jin et al
+
+Conclusion
+PA nanovaccines provide a promising strategy to address several limitations of conventional PA vaccines by integrating
+rational antigen selection, effective nanocarrier delivery systems, and immune modulation. This is of special significance
+because previous PA vaccine candidates, such as OprF/I- and flagella-based formulations, were primarily concerned with
+systemic antibody responses and failed to provide sufficient protection against severe clinical outcomes. Mucosal
+nanovaccines can induce both local and systemic immune responses in a convenient and patient-friendly manner.
+However, research on PA nanovaccines is still at the preclinical stage. During chronic PA infection, iBALT formation
+is believed to enhance local mucosal immune defense. However, its persistent presence may be associated with chronic
+inflammation and tissue damage.195 Another important concern is safety. Variations in immune responses among
+individuals may compromise the safety of nanomaterials and heighten the risk of inflammation or allergic reactions.
+To minimize adverse effects and maximize therapeutic efficacy, rational modification of the surface properties or
+molecular architecture of nanomaterials will be essential. Among the advances discussed, multivalent antigen delivery
+and rationally engineered nanocarrier–adjuvant systems represent the most clinically actionable near-term opportunities,
+supported by direct mechanistic and preclinical evidence, whereas stimuli-responsive platforms and cross-disease
+immunomodulatory applications remain largely conceptual and require further validation. Future efforts should therefore
+prioritize clinically relevant and innovative vaccine strategies capable of overcoming respiratory physiological barriers
+and achieving precise prevention and control of PA infection.
+
+Funding
+This work was partially funded by Noncommunicable Chronic Diseases-National Science and Technology Major Project
+(2025ZD0549100), the Youth Innovation Research Fund of Jiangning Hospital Affiliated to Nanjing Medical University
+(JNYYZXKY202312) and the Research Development Fund of Kangda College of Nanjing Medical University
+(KD2023KYJJ246).
+
+Disclosure
+The authors report support for the manuscript from Development Center for Medical Science & Technology, National
+Health Commission of the People’s Republic of China, Jiangning Hospital Affiliated to Nanjing Medical University,
+Kangda College of Nanjing Medical University, during the conduct of the study. The authors report no conflicts of
+interest in this work.
+
+References
+1. La Rosa R, Molin S, Johansen HK. Pseudomonas aeruginosa: persistence beyond antibiotic resistance. Trends Microbiol. 2025;33
+(10):1076–1084. doi:10.1016/j.tim.2025.05.004
+2. Zhang ZL, Qian KL, Xiao MZ. Global burden of lower respiratory infections associated with antimicrobial resistance: insights from the Global
+Burden of Disease 2021. Antimicrob Resist Infect Control. 2026;15:45. doi:10.1186/s13756-026-01720-z
+3. Vincent J-L, Sakr Y, Singer M, et al. Prevalence and outcomes of infection among patients in intensive care units in 2017. Jama. 2020;323
+(15):1478. doi:10.1001/jama.2020.2717
+4. Moise PA, Gonzalez M, Alekseeva I, et al. Collective assessment of antimicrobial susceptibility among the most common gram-negative
+respiratory pathogens driving therapy in the ICU. Jac-Antimicrob Resist. 2021;3(1):dlaa129. doi:10.1093/jacamr/dlaa129
+5. Ibn Saied W, Mourvillier B, Cohen Y, et al. A comparison of the mortality risk associated with ventilator-acquired bacterial pneumonia and
+nonventilator ICU-acquired bacterial pneumonia. Crit Care Med. 2019;47(3):345–352. doi:10.1097/CCM.0000000000003553
+6. Parkins MD, Somayaji R, Waters VJ. Epidemiology, Biology, and Impact of Clonal Pseudomonas aeruginosa Infections in Cystic Fibrosis. Clin
+Microbiol Rev. 2018;31(4):e00019–18. doi:10.1128/CMR.00019-18
+7. Pang Z, Raudonis R, Glick BR, Lin T-J, Cheng Z. Antibiotic resistance in Pseudomonas aeruginosa: mechanisms and alternative therapeutic
+strategies. Biotechnol Adv. 2019;37(1):177–192. doi:10.1016/j.biotechadv.2018.11.013
+8. Li Y, Roberts JA, Walker MM, Aslan AT, Harris PNA, Sime FB. The global epidemiology of ventilator-associated pneumonia caused by
+multi-drug resistant Pseudomonas aeruginosa: a systematic review and meta-analysis. Int J Infect Dis. 2024;139:78–85. doi:10.1016/j.
+ijid.2023.11.023
+9. Tacconelli E, Carrara E, Savoldi A, et al. Discovery, research, and development of new antibiotics: the WHO priority list of antibiotic-resistant
+bacteria and tuberculosis. Lancet Infect Dis. 2018;18(3):318–327. doi:10.1016/S1473-3099(17)30753-3
+10. World Health O. WHO bacterial priority pathogens list 2024: bacterial pathogens of public health importance, to guide research, development,
+and strategies to prevent and control antimicrobial resistance. 2024. https://www.who.int/publications/i/item/9789240093461. Accessed
+October 16, 2026.
+
+18
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+International Journal of Nanomedicine 2026:21
+
+Jin et al
+11. Reyes J, Komarow L, Chen L, et al. Global epidemiology and clinical outcomes of carbapenem-resistant Pseudomonas aeruginosa and
+associated carbapenemases (POP): a prospective cohort study. Lancet Microbe. 2023;4(3):e159–e170. doi:10.1016/S2666-5247(22)00329-9
+12. Wesley Alexander J, Fisher MW. Vaccination for Pseudomonas aeruginosa. Am J Surg. 1970;120(4):512. doi:10.1016/S0002-9610(70)80019-8
+13. Döring G, Meisner C, Stern M. for the Flagella Vaccine Trial Study G. A double-blind randomized placebo-controlled Phase III study of
+a Pseudomonas aeruginosa flagella vaccine in cystic fibrosis patients. Proc Natl Acad Sci. 2007;104(26):11020–11025. doi:10.1073/
+pnas.0702403104
+14. Rello J, Krenn C-G, Locker G, et al. A randomized placebo-controlled Phase II study of a pseudomonas vaccine in ventilated ICU patients. Crit
+Care. 2017;21(1):22. doi:10.1186/s13054-017-1601-9
+15. Mansouri E, Blome-Eberwein S, Gabelsberger J, Germann G, Specht B-U. Clinical study to assess the immunogenicity and safety of
+a recombinant Pseudomonas aeruginosa OprF-OprI vaccine in burn patients. FEMS Immunol Med Microbiol. 2003;37(2–3):161–166.
+doi:10.1016/S0928-8244(03)00072-5
+16. Ou Y, Wang Y, Yu T, et al. Intranasal Vaccination with rePcrV Protects against Pseudomonas aeruginosa and Generates Lung Tissue-Resident
+Memory T Cells. J Immunol Res. 2022;2022:1403788. doi:10.1155/2022/1403788
+17. Oyewumi MO, Kumar A, Cui Z. Nano-microparticles as immune adjuvants: correlating particle sizes and the resultant immune responses. Exp
+Rev Vaccines. 2010;9(9):1095–1107. doi:10.1586/erv.10.89
+18. Azharuddin M, Zhu GH, Sengupta A, Hinkula J, Slater NKH, Patra HK. Nano toolbox in immune modulation and nanovaccines. Trends
+Biotechnol. 2022;40(10):1195–1212. doi:10.1016/j.tibtech.2022.03.011
+19. Bachmann MF, Jennings GT. Vaccine delivery: a matter of size, geometry, kinetics and molecular patterns. Nat Rev Immunol. 2010;10
+(11):787–796. doi:10.1038/nri2868
+20. Reddy ST, Van Der Vlies AJ, Simeoni E, et al. Exploiting lymphatic transport and complement activation in nanoparticle vaccines. Nat
+Biotechnol. 2007;25(10):1159–1164. doi:10.1038/nbt1332
+21. Lin J, Miao L, Zhong G, Lin C-H, Dargazangy R, Alexander-Katz A. Understanding the synergistic effect of physicochemical properties of
+nanoparticles and their cellular entry pathways. Commun Biol. 2020;3(1):205. doi:10.1038/s42003-020-0917-1
+22. Ke X, Howard GP, Tang H, et al. Physical and chemical profiles of nanoparticles for lymphatic targeting. Adv Drug Deliv Rev. 2019;151–
+152:72–93. doi:10.1016/j.addr.2019.09.005
+23. Alloatti A, Kotsias F, Pauwels A-M, et al. Toll-like receptor 4 engagement on dendritic cells restrains phago-lysosome fusion and promotes
+cross-presentation of antigens. Immunity. 2015;43(6):1087–1100. doi:10.1016/j.immuni.2015.11.006
+24. Joffre OP, Segura E, Savina A, Amigorena S. Cross-presentation by dendritic cells. Nat Rev Immunol. 2012;12(8):557–569. doi:10.1038/
+nri3254
+25. Hou Y, Chen M, Bian Y, Zheng X, Tong R, Sun X. Advanced subunit vaccine delivery technologies: from vaccine cascade obstacles to design
+strategies. Acta Pharm Sin B. 2023;13(8):3321–3338. doi:10.1016/j.apsb.2023.01.006
+26. Dai C, Zhang H, Hu L, et al. Inhalable Polymeric Nanoparticle Vaccine for Lysosome-Targeting Co-Delivery of Antigen and Adjuvant With
+Enhanced Immunoprotection. Adv Mater. 2026;38(28):e73112. doi:10.1002/adma.73112
+27. Baljon JJ, Kwiatkowski AJ, Pagendarm HM, et al. A cancer nanovaccine for co-delivery of peptide neoantigens and optimized combinations of
+STING and TLR4 agonists. ACS Nano. 2024;18(9):6845–6862. doi:10.1021/acsnano.3c04471
+28. Hennessy EJ, Parker AE, O’Neill LAJ. Targeting toll-like receptors: emerging therapeutics? Nat Rev Drug Discovery. 2010;9(4):293–307.
+doi:10.1038/nrd3203
+29. Zhao T, Cai Y, Jiang Y, et al. Vaccine adjuvants: mechanisms and platforms. Signal Transduction Targeted Ther. 2023;8(1):283. doi:10.1038/
+s41392-023-01557-7
+30. Feng N, Liang L, Fan M, et al. Treating autoimmune inflammatory diseases with an siERN1-nanoprodrug that mediates macrophage
+polarization and blocks toll-like receptor signaling. ACS Nano. 2021;15(10):15874–15891. doi:10.1021/acsnano.1c03726
+31. Lin Y-S, Chang Y-C, Pu T-Y, Chuang T-H, Hsu L-C. Involvement of nucleic acid-sensing toll-like receptors in human diseases and their
+controlling mechanisms. J Biomed Sci. 2025;32(1):56. doi:10.1186/s12929-025-01151-9
+32. Nguyen NT, Le XT, Lee WT, et al. STING-activating dendritic cell-targeted nanovaccines that evoke potent antigen cross-presentation for
+cancer immunotherapy. Bioact Mater. 2024;42:345–365. doi:10.1016/j.bioactmat.2024.09.002
+33. Rice TW, Wheeler AP, Bernard GR, et al. A randomized, double-blind, placebo-controlled trial of TAK-242 for the treatment of severe sepsis*.
+Crit Care Med. 2010;38(8):1685–1694. doi:10.1097/CCM.0b013e3181e7c5c9
+34. Kawamata N, Xu B, Nishijima H, et al. Expression of endothelia and lymphocyte adhesion molecules in bronchus-associated lymphoid tissue
+(BALT) in adult human lung. Respir Res. 2009;10(1):97. doi:10.1186/1465-9921-10-97
+35. Moyron-Quiroz JE, Rangel-Moreno J, Kusser K, et al. Role of inducible bronchus associated lymphoid tissue (iBALT) in respiratory immunity.
+Nat Med. 2004;10(9):927–934. doi:10.1038/nm1091
+36. Du G, Qin M, Sun X. Recent progress in application of nanovaccines for enhancing mucosal immune responses. Acta Pharm Sin B. 2023;13
+(6):2334–2345. doi:10.1016/j.apsb.2022.08.010
+37. Peng M, Li N, Wang H, et al. Macrophages: subtypes, distribution, polarization, immunomodulatory functions, and therapeutics. Medcomm.
+2025;6(8):e70304. doi:10.1002/mco2.70304
+38. B-w Z, H-m L, Xu F, X-h J. The role of macrophage polarization and cellular crosstalk in the pulmonary fibrotic microenvironment: a review.
+Cell Commun Signaling. 2024;22(1):172. doi:10.1186/s12964-024-01557-2
+39. Snyder ME, Finlayson MO, Connors TJ, et al. Generation and persistence of human tissue-resident memory T cells in lung transplantation. Sci
+Immunol. 2019;4(33):eaav5581. doi:10.1126/sciimmunol.aav5581
+40. Wakim LM, Gupta N, Mintern JD, Villadangos JA. Enhanced survival of lung tissue-resident memory CD8+ T cells during infection with
+influenza virus due to selective expression of IFITM3. Nat Immunol. 2013;14(3):238–245. doi:10.1038/ni.2525
+41. Ríhová B, Kovár M. Immunogenicity and immunomodulatory properties of HPMA-based polymers. Adv Drug Delivery Rev. 2010;62
+(2):184–191. doi:10.1016/j.addr.2009.10.005
+42. Santamarina-Fernández R, Fuentes-Valverde V, Silva-Rodríguez A, García P, Moscoso M, Bou G. Pseudomonas aeruginosa vaccine develop­
+ment: lessons, challenges, and future innovations. Int J Mol Sci. 2025;26(5):2012. doi:10.3390/ijms26052012
+
+International Journal of Nanomedicine 2026:21
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+19
+
+Jin et al
+43. Adlbrecht C, Wurm R, Depuydt P, et al. Efficacy, immunogenicity, and safety of IC43 recombinant Pseudomonas aeruginosa vaccine in
+mechanically ventilated intensive care patients—a randomized clinical trial. Crit Care. 2020;24(1):74. doi:10.1186/s13054-020-2792-z
+44. Qin S, Xiao W, Zhou C, et al. Pseudomonas aeruginosa: pathogenesis, virulence factors, antibiotic resistance, interaction with host, technology
+advances and emerging therapeutics. Signal Transduction Targeted Ther. 2022;7(1):199. doi:10.1038/s41392-022-01056-1
+45. Wang X, Liu C, Rcheulishvili N, et al. Strong immune responses and protection of PcrV and OprF-I mRNA vaccine candidates against
+Pseudomonas aeruginosa. Npj Vaccines. 2023;8(1):76. doi:10.1038/s41541-023-00672-4
+46. Noh I, Guo Z, Zhou J, Gao W, Fang RH, Zhang L. Cellular nanodiscs made from bacterial outer membrane as a platform for antibacterial
+vaccination. ACS Nano. 2023;17(2):1120–1127. doi:10.1021/acsnano.2c08360
+47. Vishweshwaraiah YL, Dokholyan NV. Toward rational vaccine engineering. Adv Drug Delivery Rev. 2022;183:114142. doi:10.1016/j.
+addr.2022.114142
+48. Zhang L, Zhang Y, Hua Q, et al. Promoter-controlled synthesis and antigenic evaluation of mannuronic acid alginate glycans of Pseudomonas
+aeruginosa. Org Lett. 2022;24(45):8381–8386. doi:10.1021/acs.orglett.2c03439
+49. Jamshidi MP, Cairns C, Chong S, et al. Synthesis and immunogenicity of a methyl rhamnan pentasaccharide conjugate from Pseudomonas
+aeruginosa a-band polysaccharide. ACS Infect Dis. 2022;8(7):1347–1355. doi:10.1021/acsinfecdis.2c00184
+50. Behera A, Rai D, Kulkarni SS. Total syntheses of conjugation-ready trisaccharide repeating units of Pseudomonas aeruginosa O11 and
+staphylococcus aureus type 5 capsular polysaccharide for vaccine development. J Am Chem Soc. 2020;142(1):456–467. doi:10.1021/
+jacs.9b11309
+51. Tian G, Hu J, Qin C, et al. Chemical synthesis and antigenicity evaluation of an aminoglycoside trisaccharide repeating unit of Pseudomonas
+aeruginosa serotype O5 O-antigen containing a rare dimeric-man pN3NA. J Am Chem Soc. 2024;146(27):18427–18439. doi:10.1021/
+jacs.4c03814
+52. Katseff AS, Toumanios C, Barahim E, McCormick AA, Arnaboldi PM. PcrV in an intranasal adjuvanted tobacco mosaic virus conjugate
+vaccine mediates protection from Pseudomonas aeruginosa via an early Th1/Th17 skewed localized and systemic immune response. Vaccine.
+2025;60:127306. doi:10.1016/j.vaccine.2025.127306
+53. Zhang H, Sheng S, Li C, et al. Mucosal immunization with the lung lactobacillus-derived amphiphilic exopolysaccharide adjuvanted
+recombinant vaccine improved protection against P. aeruginosa infection. PLOS Pathogens. 2024;20(11):e1012696. doi:10.1371/journal.
+ppat.1012696
+54. Asadi Karam MR, Badmasti F, Ahmadi K, Habibi M. Vaccination of mice with hybrid protein containing exotoxin S and PcrV with adjuvants
+alum and MPL protects Pseudomonas aeruginosa infections. Sci Rep. 2022;12(1):1325. doi:10.1038/s41598-022-05157-3
+55. Wei X, Ran D, Campeau A, et al. Multiantigenic nanotoxoids for antivirulence vaccination against antibiotic-resistant gram-negative bacteria.
+Nano Lett. 2019;19(7):4760–4769. doi:10.1021/acs.nanolett.9b01844
+56. Howlader DR, Mandal RS, Lu T, et al. Development of a nano-emulsion based multivalent protein subunit vaccine against Pseudomonas
+aeruginosa. Front Immunol. 2024;15:1372349. doi:10.3389/fimmu.2024.1372349
+57. Ma C, Ma X, Jiang B, et al. A novel inactivated whole-cell Pseudomonas aeruginosa vaccine that acts through the cGAS-STING pathway.
+Signal Transduction Targeted Ther. 2021;6(1):353. doi:10.1038/s41392-021-00752-8
+58. Chen Y, Yang F, Yang J, et al. Aluminum (oxy) hydroxide nanorods activate an early immune response in Pseudomonas aeruginosa vaccine.
+ACS Appl Mater Interfaces. 2018;10(50):43533–43542. doi:10.1021/acsami.8b18164
+59. Zhang L, Shen Z, Chen Y, et al. X-Ray Irradiation of Pseudomonas aeruginosa Induces Biogenesis of Outer-Inner Membrane Vesicles With
+Potential as a Vaccine Against Acute Pneumonia. J Extracell Vesicles. 2025;14(8):e70151. doi:10.1002/jev2.70151
+60. Wang S, Gao J, Li M, Wang L, Wang Z. A facile approach for development of a vaccine made of bacterial double-layered membrane vesicles
+(DMVs). Biomaterials. 2018;187:28–38. doi:10.1016/j.biomaterials.2018.09.042
+61. Huffman A, Ong E, Hur J, D’Mello A, Tettelin H, He Y. COVID-19 vaccine design using reverse and structural vaccinology, ontology-based
+literature mining and machine learning. Briefings Bioinf. 2022;23(4):bbac190. doi:10.1093/bib/bbac190
+62. Rahbar MR, Mubarak SMH, Hessami A, et al. A unique antigen against SARS-CoV-2, acinetobacter baumannii, and Pseudomonas aeruginosa.
+Sci Rep. 2022;12(1):10852. doi:10.1038/s41598-022-14877-5
+63. Andreano E, McLellan JS, Rappuoli R. Reverse vaccinology 3.0. Nat Rev Microbiol. 2026;24(5):305–307. doi:10.1038/s41579-026-01286-y
+64. Asediya VS, Anjaria PA, Mathakiya RA, et al. Vaccine development using artificial intelligence and machine learning: a review. Int J Biol
+Macromol. 2024;282:136643. doi:10.1016/j.ijbiomac.2024.136643
+65. Martins YC, Cerqueira E Costa MO, Palumbo MC, et al. PAPreC: a pipeline for antigenicity prediction comparison methods across bacteria.
+ACS Omega. 2025;10(6):5415–5429. doi:10.1021/acsomega.4c07147
+66. Sicilia C, Corral-Lugo A, Smialowski P, McConnell MJ, Martín-Galiano AJ. Unsupervised machine learning organization of the functional dark
+proteome of gram-negative “superbugs”: six protein clusters amenable for distinct scientific applications. ACS Omega. 2022;7
+(50):46131–46145. doi:10.1021/acsomega.2c04076
+67. Hansen S, Thomsen K, Mattsson AH, Comstedt P, Moser C, Ciofu O. Pseudomonas aeruginosa vaccine identified by the AI-immunology™
+platform improves outcomes in a murine biofilm lung infection model. Vaccine. 2025;61:127416. doi:10.1016/j.vaccine.2025.127416
+68. Stewart-Jones GBE, Chuang G-Y, Xu K, et al. Structure-based design of a quadrivalent fusion glycoprotein vaccine for human parainfluenza
+virus types 1–4. Proc Natl Acad Sci. 2018;115(48):12265–12270. doi:10.1073/pnas.1811980115
+69. Nachbagauer R, Feser J, Naficy A, et al. A chimeric hemagglutinin-based universal influenza virus vaccine approach induces broad and
+long-lasting immunity in a randomized, placebo-controlled Phase I trial. Nat Med. 2021;27(1):106–114. doi:10.1038/s41591-020-1118-7
+70. McCallum M, Walls AC, Bowen JE, Corti D, Veesler D. Structure-guided covalent stabilization of coronavirus spike glycoprotein trimers in the
+closed conformation. Nat Struct Mol Biol. 2020;27(10):942–949. doi:10.1038/s41594-020-0483-8
+71. Liu H, Chen H, Yang Z, et al. Precision nanovaccines for potent vaccination. Jacs Au. 2024;4(8):2792–2810. doi:10.1021/jacsau.4c00568
+72. Guo R, Zhang Z, Zhang S, et al. Innovative nanocarriers: synthetic and biomimetic strategies for enhanced drug delivery. Mater Today Bio.
+2025;34:102180. doi:10.1016/j.mtbio.2025.102180
+73. Nanishi E, Borriello F, O’Meara TR, et al. An aluminum hydroxide: CpG adjuvant enhances protection elicited by a SARS-CoV-2 receptor
+binding domain vaccine in aged mice. Sci Transl Med. 2022;14(629):eabj5305. doi:10.1126/scitranslmed.abj5305
+
+20
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+International Journal of Nanomedicine 2026:21
+
+Jin et al
+74. Petkar KC, Patil SM, Chavhan SS, et al. An overview of nanocarrier-based adjuvants for vaccine delivery. Pharmaceutics. 2021;13(4):455.
+doi:10.3390/pharmaceutics13040455
+75. Chen H, Li Y, Li L, et al. Carrier-free subunit nanovaccine amplifies immune responses against tumors and viral infections. Acta Biomater.
+2023;158:525–534. doi:10.1016/j.actbio.2022.12.042
+76. Pan W, Wang Y, Chen G, Ma X, Min Y. A carrier-free nanovaccine combined with cancer immunotherapy overcomes gemcitabine resistance.
+Biomaterials. 2025;313:122788. doi:10.1016/j.biomaterials.2024.122788
+77. Ryu S, Park S, Lee HY, Lee H, Cho C-W, Baek J-S. Biodegradable nanoparticles-loaded PLGA microcapsule for the enhanced encapsulation
+efficiency and controlled release of hydrophilic drug. Int J Mol Sci. 2021;22(6):2792. doi:10.3390/ijms22062792
+78. Günday Türeli N, Torge A, Juntke J, et al. Ciprofloxacin-loaded PLGA nanoparticles against cystic fibrosis P. aeruginosa lung infections. Eur
+J Pharm Biopharm. 2017;117:363–371. doi:10.1016/j.ejpb.2017.04.032
+79. Günday Türeli N, Türeli AE, Schneider M. Optimization of ciprofloxacin complex loaded PLGA nanoparticles for pulmonary treatment of
+cystic fibrosis infections: design of experiments approach. Int J Pharm. 2016;515(1–2):343–351. doi:10.1016/j.ijpharm.2016.10.025
+80. Zolnik BS, Burgess DJ. Effect of acidic pH on PLGA microsphere degradation and release. J Control Release. 2007;122(3):338–344.
+doi:10.1016/j.jconrel.2007.05.034
+81. Safari Zanjani L, Shapouri R, Dezfulian M, Mahdavi M, Shafiee Ardestani M. Exotoxin a-PLGA nanoconjugate vaccine against Pseudomonas
+aeruginosa infection: protectivity in murine model. World J Microbiol Biotechnol. 2019;35(6):94. doi:10.1007/s11274-019-2669-y
+82. Gao C, Chen Y, Cheng X, et al. A novel structurally identified epitope delivered by macrophage membrane-coated PLGA nanoparticles elicits
+protection against Pseudomonas aeruginosa. J Nanobiotechnol. 2022;20(1):532. doi:10.1186/s12951-022-01725-x
+83. Schaefers MM, Duan B, Mizrahi B, et al. PLGA-encapsulation of the Pseudomonas aeruginosa PopB vaccine antigen improves Th17 responses
+and confers protection against experimental acute pneumonia. Vaccine. 2018;36(46):6926–6932. doi:10.1016/j.vaccine.2018.10.010
+84. Mosannani MH, Maleki M, Salouti M, Shapouri R. Evaluation of PLGA nanoparticle-based conjugate vaccines incorporating lipopolysacchar­
+ide and alginate for inducing immunity against P. aeruginosa: a rabbit model study. J Biomater Sci Polym Ed. 2026;1–15. doi:10.1080/
+09205063.2026.2614052
+85. Silva AO, Cunha RS, Hotza D, Machado RAF. Chitosan as a matrix of nanocomposites: a review on nanostructures, processes, properties, and
+applications. Carbohydr Polym. 2021;272:118472. doi:10.1016/j.carbpol.2021.118472
+86. Sahariah P, Kontogianni G-I, Scoulica E, Sigurjonsson OE, Chatzinikolaidou M. Structure-activity relationship for antibacterial chitosan
+carrying cationic and hydrophobic moieties. Carbohydr Polym. 2023;312:120796. doi:10.1016/j.carbpol.2023.120796
+87. Bernal-Mercado AT, Juarez J, Valdez MA, Ayala-Zavala JF, Del-Toro-Sánchez CL, Encinas-Basurto D. Hydrophobic chitosan nanoparticles
+loaded with carvacrol against Pseudomonas aeruginosa biofilms. Molecules. 2022;27(3):699. doi:10.3390/molecules27030699
+88. Ferreres G, Ivanova K, Torrent-Burgués J, Tzanov T. Multimodal silver-chitosan-acylase nanoparticles inhibit bacterial growth and biofilm
+formation by gram-negative Pseudomonas aeruginosa bacterium. J Colloid Interface Sci. 2023;646:576–586. doi:10.1016/j.jcis.2023.04.184
+89. Sinani G, Sessevmez M, Şenel S. Applications of chitosan in prevention and treatment strategies of infectious diseases. Pharmaceutics. 2024;16
+(9):1201. doi:10.3390/pharmaceutics16091201
+90. Carroll EC, Jin L, Mori A, et al. The vaccine adjuvant chitosan promotes cellular immunity via DNA sensor cGAS-STING-dependent induction
+of type I interferons. Immunity. 2016;44(3):597–608. doi:10.1016/j.immuni.2016.02.004
+91. Ishii-Mizuno Y, Umeki Y, Onuki Y, et al. Improved sustained release of antigen from immunostimulatory DNA hydrogel by electrostatic
+interaction with chitosan. Int J Pharm. 2017;516(1–2):392–400. doi:10.1016/j.ijpharm.2016.11.048
+92. Bueter CL, Lee CK, Wang JP, Ostroff GR, Specht CA, Levitz SM. Spectrum and mechanisms of inflammasome activation by chitosan.
+J Immunol. 2014;192(12):5943–5951. doi:10.4049/jimmunol.1301695
+93. Turley JL, Moran HBT, McEntee CP, et al. Chitin-derived polymer deacetylation regulates mitochondrial reactive oxygen species dependent
+cGAS-STING and NLRP3 inflammasome activation. Biomaterials. 2021;275:120961. doi:10.1016/j.biomaterials.2021.120961
+94. Zhang Y, Kang R, Zhang X, et al. A programmable oral bacterial hydrogel for controllable production and release of nanovaccine for tumor
+immunotherapy. Biomaterials. 2023;299:122147. doi:10.1016/j.biomaterials.2023.122147
+95. Cao H, Duan L, Zhang Y, Cao J, Zhang K. Current hydrogel advances in physicochemical and biological response-driven biomedical
+application diversity. Signal Transduction Targeted Ther. 2021;6(1):426. doi:10.1038/s41392-021-00830-x
+96. Zhang Y, Tian L, Zhao X, et al. Enhanced protective efficacy of an OprF/PcrV bivalent DNA vaccine against Pseudomonas aeruginosa using
+a hydrogel delivery system. Biomed Pharmacother. 2024;172:116264. doi:10.1016/j.biopha.2024.116264
+97. Meany EL, Klich JH, Jons CK, et al. Generation of an inflammatory niche in a hydrogel depot through recruitment of key immune cells
+improves efficacy of mRNA vaccines. Sci Adv. 2025;11(15):eadr2631. doi:10.1126/sciadv.adr2631
+98. Pan W, Wu B, Nie C, et al. NIR-II responsive nanohybrids incorporating thermosensitive hydrogel as sprayable dressing for multidrug-resistantbacteria infected wound management. ACS Nano. 2023;17(12):11253–11267. doi:10.1021/acsnano.2c10742
+99. Chen S, Hou Z, Xiao M, et al. Quaternized chitosan-based photothermal antibacterial hydrogel with pro-vascularization and on-demand
+degradation properties for enhanced infected wound healing. Carbohydr Polym. 2025;355:123350. doi:10.1016/j.carbpol.2025.123350
+100. Verbeke R, Hogan MJ, Loré K, Pardi N. Innate immune mechanisms of mRNA vaccines. Immunity. 2022;55(11):1993–2005. doi:10.1016/j.
+immuni.2022.10.014
+101. Eygeris Y, Gupta M, Kim J, Sahay G. Chemistry of lipid nanoparticles for RNA delivery. Acc Chem Res. 2022;55(1):2–12. doi:10.1021/acs.
+accounts.1c00544
+102. Walsh EE, Frenck RW, Falsey AR, et al. Safety and immunogenicity of two RNA-based covid-19 vaccine candidates. N Engl J Med. 2020;383
+(25):2439–2450. doi:10.1056/NEJMoa2027906
+103. Anderson EJ, Rouphael NG, Widge AT, et al. Safety and immunogenicity of SARS-CoV-2 mRNA-1273 vaccine in older adults. N Engl J Med.
+2020;383(25):2427–2438. doi:10.1056/NEJMoa2028436
+104. Kawaguchi K, Nguyen LBT, Kinoshita M, et al. Highly pure mRNA vaccine provides robust immunization against P. aeruginosa by minimizing
+type I interferon responses. J Control Release. 2025;383:113860. doi:10.1016/j.jconrel.2025.113860
+105. Wei A, Miao Y, Yuan Z, et al. Pulmonary mRNA-LNP vaccines for rapid and durable protection against bacterial infection. Nat Commun.
+2026;17(1):8438. doi:10.1038/s41467-026-75413-x
+
+International Journal of Nanomedicine 2026:21
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+21
+
+Jin et al
+106. Ball R, Bajaj P, Whitehead K. Achieving long-term stability of lipid nanoparticles: examining the effect of pH, temperature, and lyophilization.
+Int J Nanomed. 2016;12:305–315. doi:10.2147/IJN.S123062
+107. Alameh M-G, Tombácz I, Bettini E, et al. Lipid nanoparticles enhance the efficacy of mRNA and protein subunit vaccines by inducing robust
+T follicular helper cell and humoral responses. Immunity. 2022;55(6):1136–1138. doi:10.1016/j.immuni.2022.05.007
+108. Liu D, Li K, Gong L, Fu L, Yang D. Charge reversal yolk-shell liposome co-loaded JQ1 and doxorubicin with high drug loading and optimal
+ratio for synergistically enhanced tumor chemo-immunotherapy via blockade PD-L1 pathway. Int J Pharm. 2023;635:122728. doi:10.1016/j.
+ijpharm.2023.122728
+109. Kim S-J, Puranik N, Yadav D, Jin J-O, Lee PC. Lipid nanocarrier-based drug delivery systems: therapeutic advances in the treatment of lung
+cancer. Int J Nanomed. 2023;18:2659–2676. doi:10.2147/IJN.S406415
+110. Alhakamy NA, Badr-Eldin SM, Ahmed OAA, et al. Piceatannol-loaded emulsomes exhibit enhanced cytostatic and apoptotic activities in colon
+cancer cells. Antioxidants. 2020;9(5):419. doi:10.3390/antiox9050419
+111. Zhuge D, Xiao Y, Huang Y, et al. Lipid-coated nanoparticles enhance the delivery of bacterial virulence factors as a potent toxoid vaccine
+platform against bacterial infections. Cell Rep. 2025;44(6):115786. doi:10.1016/j.celrep.2025.115786
+112. Franklyne JS, Gopinath PM, Mukherjee A, Chandrasekaran N. Nanoemulsions: the rising star of antiviral therapeutics and nanodelivery system
+—current status and prospects. Curr Opin Colloid Interface Sci. 2021;54:101458. doi:10.1016/j.cocis.2021.101458
+113. Bernstein DI, Cardin RD, Bravo FJ, et al. Intranasal nanoemulsion-adjuvanted HSV-2 subunit vaccine is effective as a prophylactic and
+therapeutic vaccine using the Guinea pig model of genital herpes. Vaccine. 2019;37(43):6470–6477. doi:10.1016/j.vaccine.2019.08.077
+114. Huang C-H, Huang C-Y, Ho H-M, et al. Nanoemulsion adjuvantation strategy of tumor-associated antigen therapy rephrases mucosal and
+immunotherapeutic signatures following intranasal vaccination. J Immunother Cancer. 2020;8(2):e001022. doi:10.1136/jitc-2020-001022
+115. Maiti S, Halder P, Howlader DR, et al. Development of a bivalent protein subunit vaccine against infection by Pseudomonas aeruginosa and
+staphylococcus aureus. NPJ Vaccines. 2025;10(1):169. doi:10.1038/s41541-025-01220-y
+116. Howlader DR, Das S, Lu T, et al. Effect of two unique nanoparticle formulations on the efficacy of a broadly protective vaccine against
+Pseudomonas aeruginosa. Front Pharmacol. 2021;12:706157. doi:10.3389/fphar.2021.706157
+117. Gomaa SE, Shaker GH, Mosallam FM, Abbas HA. Knocking down Pseudomonas aeruginosa virulence by oral hypoglycemic metformin nano
+emulsion. World J Microbiol Biotechnol. 2022;38(7):119. doi:10.1007/s11274-022-03302-8
+118. Mosallam FM, Abbas HA, Shaker GH, Gomaa SE. Alleviating the virulence of Pseudomonas aeruginosa and staphylococcus aureus by
+ascorbic acid nanoemulsion. Res Microbiol. 2023;174(7):104084. doi:10.1016/j.resmic.2023.104084
+119. Chen X, Zhang T, Liu H, et al. Shape-anisotropic assembly of protein nanocages with identical building blocks by designed intermolecular π–π
+interactions. Adv Sci. 2023;10(35):2305398. doi:10.1002/advs.202305398
+120. Dolce M, Proietti D, Principato S, et al. Impact of protein nanoparticle shape on the immunogenicity of antimicrobial glycoconjugate vaccines.
+Int J Mol Sci. 2024;25(7):3736. doi:10.3390/ijms25073736
+121. Lv C, Zhang X, Liu Y, et al. Redesign of protein nanocages: the way from 0D, 1D, 2D to 3D assembly. Chem Soc Rev. 2021;50(6):3957–3989.
+doi:10.1039/D0CS01349H
+122. Kim SA, Lee Y, Ko Y, et al. Protein-based nanocages for vaccine development. J Control Release. 2023;353:767–791. doi:10.1016/j.
+jconrel.2022.12.022
+123. Nguyen TD, Le HD, Dang GC, et al. A combined adjuvant and ferritin nanocage based mucosal vaccine against Streptococcus pneumoniae
+induces protective immune responses in a murine model. Nat Commun. 2025;16(1):2871. doi:10.1038/s41467-025-58115-8
+124. Zhang B, Tang G, He J, Yan X, Fan K. Ferritin nanocage: a promising and designable multi-module platform for constructing dynamic
+nanoassembly-based drug nanocarrier. Adv Drug Delivery Rev. 2021;176:113892. doi:10.1016/j.addr.2021.113892
+125. He C, He P, Ye L, et al. Buccal microneedle-delivered ferritin nanovaccines induce strong respiratory immunity against Pseudomonas
+aeruginosa. J Control Release. 2025;388:114280. doi:10.1016/j.jconrel.2025.114280
+126. Wei Y, Cheng X, Liao Y, et al. Recombinant Pseudomonas aeruginosa flagellin delivered using ferritin nanoparticles provides enhanced
+cross-protection against lung infection in mice. Mol Immunol. 2023;163:235–242. doi:10.1016/j.molimm.2023.10.005
+127. Dou Q, Wang J, Mao M, Shui L, Hu TY, Zhang Y. Engineered virus-like nanoparticles enable multimodal protein degradation for enhanced
+tumor therapy. Adv Mater. 2025;37(44):e07608. doi:10.1002/adma.202507608
+128. Maria De Souza Morais S, Ferreira Rodigues N, Ingrid Oliveira Da Silva N, et al. Serum albumin nanoparticles vaccine provides protection
+against a lethal Pseudomonas aeruginosa challenge. Vaccine. 2018;36(43):6408–6415. doi:10.1016/j.vaccine.2018.08.070
+129. Li Z, Lei H, Hu J, et al. Inhaled pH-responsive polymyxin B-loaded albumin nanoparticles against pneumonia caused by carbapenem resistant
+Klebsiella pneumoniae. Mater Today Bio. 2025;31:101590. doi:10.1016/j.mtbio.2025.101590
+130. Chen L, Liu S, Zhang Y, et al. Palmitic acid-capped MIL-101-al as a nano-adjuvant to amplify immune responses against Pseudomonas
+aeruginosa. Nanoscale. 2024;16(21):10306–10317. doi:10.1039/D4NR01180E
+131. Yao Z, Liang Z, Li M, et al. Aluminum oxyhydroxide-poly(I:C) combination adjuvant with balanced immunostimulatory potentials for
+prophylactic vaccines. J Control Release. 2024;372:482–493. doi:10.1016/j.jconrel.2024.06.054
+132. Wang T, Zhen Y, Ma X, Wei B, Wang N. Phospholipid bilayer-coated aluminum nanoparticles as an effective vaccine adjuvant-delivery system.
+ACS Appl Mater Interfaces. 2015;7(12):6391–6396. doi:10.1021/acsami.5b00348
+133. Sun B, Ji Z, Liao Y-P, et al. Engineering an effective immune adjuvant by designed control of shape and crystallinity of aluminum oxyhydroxide
+nanoparticles. ACS Nano. 2013;7(12):10834–10849. doi:10.1021/nn404211j
+134. Chen L, Hong W, Ren W, Xu T, Qian Z, He Z. Recent progress in targeted delivery vectors based on biomimetic nanoparticles. Signal
+Transduction Targeted Ther. 2021;6(1):225. doi:10.1038/s41392-021-00631-2
+135. Wang S, Wang D, Kai M, et al. Design strategies for cellular nanosponges as medical countermeasures. BME Front. 2023;4:0018. doi:10.34133/
+bmef.0018
+136. Krueger E, Brown AC. Inhibition of bacterial toxin recognition of membrane components as an anti-virulence strategy. J Biol Eng. 2019;13
+(1):4. doi:10.1186/s13036-018-0138-z
+137. Park BS, Song DH, Kim HM, Choi B-S, Lee H, Lee J-O. The structural basis of lipopolysaccharide recognition by the TLR4–MD-2 complex.
+Nature. 2009;458(7242):1191–1195. doi:10.1038/nature07830
+
+22
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+International Journal of Nanomedicine 2026:21
+
+Jin et al
+138. Vasudevan SO, Russo AJ, Kumari P, Vanaja SK, Rathinam VA. A TLR4-independent critical role for CD14 in intracellular LPS sensing. Cell
+Rep. 2022;39(5):110755. doi:10.1016/j.celrep.2022.110755
+139. Higgs MG, Greenwald MA, Roca C, et al. Flagellar motility and the mucus environment influence aggregation-mediated antibiotic tolerance of
+Pseudomonas aeruginosa in chronic lung infection. Mbio. 2025;16(6):e00831–25. doi:10.1128/mbio.00831-25
+140. López-Gálvez R, Fleurot I, Chamero P, et al. Airway administration of flagellin regulates the inflammatory response to Pseudomonas
+aeruginosa. Am J Respir Cell Mol Biol. 2021;65(4):378–389. doi:10.1165/rcmb.2021-0125OC
+141. Kroken AR, Gajenthra Kumar N, Yahr TL, et al. Exotoxin S secreted by internalized Pseudomonas aeruginosa delays lytic host cell death.
+PLOS Pathogens. 2022;18(2):e1010306. doi:10.1371/journal.ppat.1010306
+142. Moussouni M, Berry L, Sipka T, Nguyen-Chi M, Blanc-Potard A-B. Pseudomonas aeruginosa OprF plays a role in resistance to macrophage
+clearance during acute infection. Sci Rep. 2021;11(1):359. doi:10.1038/s41598-020-79678-0
+143. Zindel J, Kubes P. DAMPs, PAMPs, and LAMPs in immunity and sterile inflammation. Annu Rev Pathol Mech Dis. 2020;15(1):493–518.
+doi:10.1146/annurev-pathmechdis-012419-032847
+144. Zhou J, Kroll AV, Holay M, Fang RH, Zhang L. Biomimetic nanotechnology toward personalized vaccines. Adv Mater. 2020;32(13):1901255.
+doi:10.1002/adma.201901255
+145. Gao C, Huang Q, Liu C, et al. Treatment of atherosclerosis by macrophage-biomimetic nanoparticles via targeted pharmacotherapy and
+sequestration of proinflammatory cytokines. Nat Commun. 2020;11(1):2622. doi:10.1038/s41467-020-16439-7
+146. Zhang Q, Dehaini D, Zhang Y, et al. Neutrophil membrane-coated nanoparticles inhibit synovial inflammation and alleviate joint damage in
+inflammatory arthritis. Nat Nanotechnol. 2018;13(12):1182–1190. doi:10.1038/s41565-018-0254-4
+147. Toyofuku M, Schild S, Kaparakis-Liaskos M, Eberl L. Composition and functions of bacterial membrane vesicles. Nat Rev Microbiol. 2023;21
+(7):415–430. doi:10.1038/s41579-023-00875-5
+148. Turner L, Praszkier J, Hutton ML, et al. Increased outer membrane vesicle formation in a helicobacter pylori tolB mutant. Helicobacter.
+2015;20(4):269–283. doi:10.1111/hel.12196
+149. Kulp A, Kuehn MJ. Biological functions and biogenesis of secreted bacterial outer membrane vesicles. Annu Rev Microbiol. 2010;64
+(1):163–184. doi:10.1146/annurev.micro.091208.073413
+150. Bitto NJ, Cheng L, Johnston EL, et al. Staphylococcus aureus membrane vesicles contain immunostimulatory DNA, RNA and peptidoglycan
+that activate innate immune receptors and induce autophagy. J Extracell Vesicles. 2021;10(6):e12080. doi:10.1002/jev2.12080
+151. Park AJ, Murphy K, Surette MD, et al. Tracking the dynamic relationship between cellular systems and extracellular subproteomes in
+Pseudomonas aeruginosa biofilms. J Proteome Res. 2015;14(11):4524–4537. doi:10.1021/acs.jproteome.5b00262
+152. Liu G, Ma N, Cheng K, et al. Bacteria-derived nanovesicles enhance tumour vaccination by trained immunity. Nat Nanotechnol. 2024;19
+(3):387–398. doi:10.1038/s41565-023-01553-6
+153. Zhang X, Yang F, Zou J, et al. Immunization with Pseudomonas aeruginosa outer membrane vesicles stimulates protective immunity in mice.
+Vaccine. 2018;36(8):1047–1054. doi:10.1016/j.vaccine.2018.01.034
+154. Saad MG, Beyenal H, Dong W-J. Dual roles of the conditional extracellular vesicles derived from Pseudomonas aeruginosa biofilms:
+promoting and inhibiting bacterial biofilm growth. Biofilm. 2024;7:100183. doi:10.1016/j.bioflm.2024.100183
+155. Pennetzdorfer N, Popescu MC, Haddock NL, et al. Bacterial outer membrane vesicles bound to bacteriophages modulate neutrophil responses
+to bacterial infection. Front Cell Infect Microbiol. 2023;13:1250339. doi:10.3389/fcimb.2023.1250339
+156. Prior JT, Davitt C, Kurtz J, Gellings P, McLachlan JB, Morici LA. Bacterial-derived outer membrane vesicles are potent adjuvants that drive
+humoral and cellular immune responses. Pharmaceutics. 2021;13(2):131. doi:10.3390/pharmaceutics13020131
+157. Schetters STT, Jong WSP, Horrevorts SK, et al. Outer membrane vesicles engineered to express membrane-bound antigen program dendritic
+cells for cross-presentation to CD8+ T cells. Acta Biomater. 2019;91:248–257. doi:10.1016/j.actbio.2019.04.033
+158. Esoda CN, Kuehn MJ. Pseudomonas aeruginosa leucine aminopeptidase influences early biofilm composition and structure via
+vesicle-associated antibiofilm activity. Mbio. 2019;10(6):e02548–19. doi:10.1128/mBio.02548-19
+159. Park KS, Svennerholm K, Crescitelli R, Lässer C, Gribonika I, Lötvall J. Synthetic bacterial vesicles combined with tumour extracellular
+vesicles as cancer immunotherapy. J Extracell Vesicles. 2021;10(9):e12120. doi:10.1002/jev2.12120
+160. Nice JB, Collins SM, Agro SMJ, et al. Heterogeneity of size and toxin distribution in aggregatibacter actinomycetemcomitans outer membrane
+vesicles. Toxins. 2024;16(3):138. doi:10.3390/toxins16030138
+161. Koeppen K, Hampton TH, Jarek M, et al. A novel mechanism of host-pathogen interaction through sRNA in bacterial outer membrane vesicles.
+PLOS Pathogens. 2016;12(6):e1005672. doi:10.1371/journal.ppat.1005672
+162. Micoli F, MacLennan CA. Outer membrane vesicle vaccines. Semin Immunol. 2020;50:101433. doi:10.1016/j.smim.2020.101433
+163. Micoli F, Adamo R, Nakakana U. Outer membrane vesicle vaccine platforms. Biodrugs. 2024;38(1):47–59. doi:10.1007/s40259-023-00627-0
+164. Peng X, Luo Y, Yang L, et al. A multiantigenic antibacterial nanovaccine utilizing hybrid membrane vesicles for combating Pseudomonas
+aeruginosa infections. J Extracell Vesicles. 2024;13(10):e12524. doi:10.1002/jev2.12524
+165. Li C, Peng J, Xiao L, Wu H, Chen J, Chen N. Pseudomonas aeruginosa-derived extracellular vesicles enhance macrophage aerobic glycolysis
+that fuels inflammation. Front Microbiol. 2025;16:1619101. doi:10.3389/fmicb.2025.1619101
+166. Huang W, Wang S, Yao Y, et al. Employing escherichia coli-derived outer membrane vesicles as an antigen delivery platform elicits protective
+immunity against acinetobacter baumannii infection. Sci Rep. 2016;6(1):37242. doi:10.1038/srep37242
+167. Yang Y, Xu L, Li Y, et al. High-yield outer membrane vesicles derived from probiotics as a nanoplatform for precise treatment and prophylaxis
+of Pseudomonas aeruginosa infection. J Extracell Vesicles. 2025;14(12):e70194. doi:10.1002/jev2.70194
+168. Pérez-Cruz C, Delgado L, López-Iglesias C, Mercade E. Outer-inner membrane vesicles naturally secreted by gram-negative pathogenic
+bacteria. PLoS One. 2015;10(1):e0116896. doi:10.1371/journal.pone.0116896
+169. Thanvi R, Nada S, Dissanayake R, et al. Synthesis and evaluation of a self-adjuvanting pseudomonal vaccine based on major outer membrane porin OprF
+epitopes formulated with low-toxicity QS-21-containing liposomes. Bioconjugate Chem. 2023;34(5):893–910. doi:10.1021/acs.bioconjchem.3c00103
+170. Li Y, Pu R, Zhang Y, et al. Self-assembled ferritin nanoparticles displaying PcrV and OprI as an adjuvant-free Pseudomonas aeruginosa
+vaccine. Front Immunol. 2023;14:1184863. doi:10.3389/fimmu.2023.1184863
+171. Zhou J, Krishnan N, Guo Z, et al. Nanotoxoid vaccination protects against opportunistic bacterial infections arising from immunodeficiency. Sci
+Adv. 2022;8(36):eabq5492. doi:10.1126/sciadv.abq5492
+
+International Journal of Nanomedicine 2026:21
+
+Powered by TCPDF (www.tcpdf.org)
+
+https://doi.org/10.2147/IJN.S636952
+
+23
+
+Jin et al
+172. Li P, Wang X, Sun X, Guan Z, Sun W. Outer membrane vesicles displaying a heterologous PcrV-HitA fusion antigen promote protection against
+pulmonary Pseudomonas aeruginosa infection. Msphere. 2021;6(5):e00699–21. doi:10.1128/mSphere.00699-21
+173. Zare Banadkoki E, Rasooli I, Ghazanfari T, Siadat SD, Shafiee Ardestani M, Owlia P. Pseudomonas aeruginosa PAO1 outer membrane
+vesicles-diphtheria toxoid conjugate as a vaccine candidate in a murine burn model. Sci Rep. 2022;12(1):22324. doi:10.1038/s41598-022-26846-z
+174. Ito S, Nakamura J, Fukuta M, et al. Prophylactic and therapeutic vaccine against Pseudomonas aeruginosa keratitis using bacterial membrane
+vesicles. Vaccine. 2021;39(23):3152–3160. doi:10.1016/j.vaccine.2021.04.035
+175. Bjånes E, Krishnan N, Koh T, et al. STING-adjuvanted outer membrane vesicle nanoparticle vaccine against Pseudomonas aeruginosa. JCI
+Insight. 2025;10(17):e188105. doi:10.1172/jci.insight.188105
+176. Coffman RL, Sher A, Seder RA. Vaccine adjuvants: putting innate immunity to work. Immunity. 2010;33(4):492–503. doi:10.1016/j.
+immuni.2010.10.002
+177. Liao Z, Huang J, Lo P-C, Lovell JF, Jin H, Yang K. Self-adjuvanting cancer nanovaccines. J Nanobiotechnol. 2022;20(1):345. doi:10.1186/
+s12951-022-01545-z
+178. Su Q, Song H, Huang P, et al. Supramolecular co-assembly of self-adjuvanting nanofibrious peptide hydrogel enhances cancer vaccination by
+activating MyD88-dependent NF-κB signaling pathway without inflammation. Bioact Mater. 2021;6(11):3924–3934. doi:10.1016/j.
+bioactmat.2021.03.041
+179. Chang T-C, Manabe Y, Ito K, et al. Precise immunological evaluation rationalizes the design of a self-adjuvanting vaccine composed of glycan
+antigen, TLR1/2 ligand, and T-helper cell epitope. RSC Adv. 2022;12(29):18985–18993. doi:10.1039/D2RA03286D
+180. Zhao M, He C, Zheng X, et al. Self-adjuvanting polymeric nanovaccines enhance IFN production and cytotoxic T cell response. J Control
+Release. 2024;369:556–572. doi:10.1016/j.jconrel.2024.04.005
+181. Choi H, Son S. Emerging nano-vaccine technologies to overcome anti-microbial resistance. J Control Release. 2025;386:114076. doi:10.1016/j.
+jconrel.2025.114076
+182. Mao L, Ma P, Luo X, et al. Stimuli-responsive polymeric nanovaccines toward next-generation immunotherapy. ACS Nano. 2023;17
+(11):9826–9849. doi:10.1021/acsnano.3c02273
+183. Huang R, Zhou P, Chen B, Zhu Y, Chen X, Min Y. Stimuli-responsive nanoadjuvant rejuvenates robust immune responses to sensitize cancer
+immunotherapy. ACS Nano. 2023;17(21):21455–21469. doi:10.1021/acsnano.3c06233
+184. Yang H, Wang Y, Fan H, et al. Pseudomonas aeruginosa-induced mitochondrial dysfunction inhibits proinflammatory cytokine secretion and
+enhances cytotoxicity in mouse macrophages in a reactive oxygen species (ROS)-dependent way. J Zhejiang Univ Sci B. 2023;24
+(11):1027–1036. doi:10.1631/jzus.B2300051
+185. Nickerson R, Thornton CS, Johnston B, Lee AHY, Cheng Z. Pseudomonas aeruginosa in chronic lung disease: untangling the dysregulated host
+immune response. Front Immunol. 2024;15:1405376. doi:10.3389/fimmu.2024.1405376
+186. Khan F. Multifaceted strategies for alleviating Pseudomonas aeruginosa infection by targeting protease activity: natural and synthetic
+molecules. Int J Biol Macromol. 2024;278:134533. doi:10.1016/j.ijbiomac.2024.134533
+187. Cigana C, Castandet J, Sprynski N, et al. Pseudomonas aeruginosa elastase contributes to the establishment of chronic lung colonization and
+modulates the immune response in a murine model. Front Microbiol. 2021;11:620819. doi:10.3389/fmicb.2020.620819
+188. Wei X, Shao B, He Z, et al. Cationic nanocarriers induce cell necrosis 

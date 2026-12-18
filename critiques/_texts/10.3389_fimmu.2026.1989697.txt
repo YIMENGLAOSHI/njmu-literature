@@ -1,0 +1,1071 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43189194），MEDLINE 只收录期刊论文
+# TITLE: BTNL9 suppresses lung adenocarcinoma progression and is associated with tumor immune microenvironment remodeling and mitochondrial metabolic reprogramming.
+# JOURNAL: Frontiers in immunology (2026)
+# DOI: 10.3389/fimmu.2026.1989697
+# AFFILIATIONS: The Laboratory Center for Basic Medical Sciences, Nanjing Medical University, Nanjing, China. | Department of Immunology, School of Basic Medical Sciences, Nanjing Medical University, Nanjing, China.
+# MATCHED: 汤华民(基础医学院/免疫学系,high)
+
+TYPE Original Research
+PUBLISHED 30 November 2026
+DOI 10.3389/fimmu.2026.1989697
+
+OPEN ACCESS
+EDITED BY
+
+Qixiang Shao,
+Jiangsu University, China
+REVIEWED BY
+
+Xin Hu,
+The University of Texas MD Anderson
+Cancer Center, United States
+Xiuzhi Zhang,
+Henan Medical College, China
+Yangjing Zhao,
+Jiangsu University, China
+Weili Cai,
+Sichuan Academy of Agricultural
+Sciences, China
+*CORRESPONDENCE
+
+Jingjing Ma
+[email-redacted]
+Huamin Tang
+[email-redacted]
+Benshun Hu
+[email-redacted]
+†
+These authors have contributed equally
+to this work
+
+RECEIVED 05 September 2026
+REVISED 03 November 2026
+ACCEPTED 19 November 2026
+PUBLISHED 30 November 2026
+CITATION
+
+Song M, Jia J, Li S, Cao T, Zhang Y, Li Z,
+Wang F, Liu X, Ma J, Tang H and Hu B
+(2026) BTNL9 suppresses lung
+adenocarcinoma progression and is
+associated with tumor immune
+microenvironment remodeling and
+mitochondrial metabolic
+reprogramming.
+Front. Immunol. 17:1989697.
+doi: 10.3389/fimmu.2026.1989697
+COPYRIGHT
+
+© 2026 Song, Jia, Li, Cao, Zhang, Li,
+Wang, Liu, Ma, Tang and Hu. This is an
+open-access article distributed under the
+terms of the Creative Commons
+Attribution License (CC BY). The use,
+distribution or reproduction in other
+forums is permitted, provided the
+original author(s) and the copyright
+owner(s) are credited and that the
+original publication in this journal is
+cited, in accordance with accepted
+academic practice. No use, distribution
+or reproduction is permitted which does
+not comply with these terms.
+
+BTNL9 suppresses lung
+adenocarcinoma progression
+and is associated with tumor
+immune microenvironment
+remodeling and mitochondrial
+metabolic reprogramming
+Minmin Song 1†, Junli Jia 2†, Shijia Li 2†, Tong Cao 3†, Yu Zhang 2,
+Zhibin Li 2, Fei Wang 4, Xuemei Liu 2, Jingjing Ma 3*,
+Huamin Tang 1,2* and Benshun Hu 5*
+The Laboratory Center for Basic Medical Sciences, Nanjing Medical University, Nanjing, China,
+Department of Immunology, School of Basic Medical Sciences, Nanjing Medical University,
+Nanjing, China, 3 Department of Clinical Laboratory, Children’s Hospital of Nanjing Medical University,
+Nanjing, China, 4 School of Basic Medical Sciences, Nanjing Medical University, Nanjing, China,
+5
+Department of Hepatobiliary Surgery, Afﬁliated Hospital of Jiangnan University, Wuxi, China
+1
+
+2
+
+Background: Lung adenocarcinoma (LUAD) is a leading cause of cancer death
+with limited therapeutic options. Butyrophilin-like protein 9 (BTNL9) is
+downregulated in multiple cancers, but its role in LUAD remains unclear.
+Methods: Public bulk and single-cell transcriptomic datasets were analyzed to
+assess BTNL9 expression and its associations with patient prognosis and immunecell inﬁltration. Tissue expression was examined in paired tumor and adjacent nontumor specimens from six patients with LUAD. Functional effects were evaluated
+using BTNL9 overexpression in A549 and PC9 cells and intratumoral lentiviral
+delivery in a syngeneic Lewis lung carcinoma model. RNA sequencing was
+performed to explore molecular pathways associated with BTNL9 overexpression.
+Results: BTNL9 expression was signiﬁcantly reduced in LUAD tissues at both the
+mRNA and protein level, and low expression was associated with poorer overall
+survival. Functionally, BTNL9 was associated with two biological processes: (i) it was
+associated with immune-related inﬂammatory signaling within the tumor
+microenvironment, with BTNL9-high endothelial cell subpopulations exhibiting
+increased expression of inﬂammation-related genes (IL6, CCL2, and ANXA1), and
+intratumoral BTNL9 overexpression accompanied by increased expression of these
+mediators and an apparent reduction in tumor size in vivo; and (ii) it suppressed cancer
+cell-intrinsic malignancy, reducing colony-forming efﬁciency by approximately 60%
+and inhibiting migration and invasion, accompanied by reduced expression of
+mitochondrial oxidative phosphorylation genes identiﬁed by transcriptomic proﬁling.
+Conclusion: These ﬁndings support a tumor-suppressive role for BTNL9 and its
+potential therapeutic value in LUAD. Its associations with immune-related
+inﬂammatory features and mitochondrial metabolism provide a basis for further
+investigation of the mechanisms underlying its biological effects.
+KEYWORDS
+
+BTNL9, immune inﬁltration, lung adenocarcinoma, mitochondrial metabolism, tumor
+microenvironment
+
+Frontiers in Immunology
+
+01
+
+frontiersin.org
+
+Song et al.
+
+10.3389/fimmu.2026.1989697
+
+endothelial cell expression. This analysis identiﬁed butyrophilinlike protein 9 (BTNL9) as a candidate molecule. BTNL9 belongs to
+the immunoregulatory butyrophilin family and has been implicated
+in tumor progression and innate immune signaling in several
+malignancies (15–23). However, its expression pattern and biological function in LUAD remain poorly understood, and whether
+BTNL9 participates in endothelial cell-mediated regulation of the
+tumor immune microenvironment has not been established.
+In the present study, we ﬁrst investigated whether BTNL9
+expression in the LUAD microenvironment—particularly in endothelial cells—is associated with immune cell inﬁltration and local
+inﬂammatory responses. We further examined whether BTNL9
+exerts direct tumor-suppressive effects on cancer cells themselves
+and explored the underlying molecular mechanisms. Using integrated bioinformatic analyses of public transcriptomic datasets, in
+vitro functional assays in human LUAD cell lines, and a syngeneic
+subcutaneous tumor model, we aimed to clarify the dual role of
+BTNL9 in LUAD and evaluate its potential as a prognostic
+biomarker and therapeutic target.
+
+Introduction
+Lung cancer is one of the most commonly diagnosed malignancies and a leading cause of cancer-related mortality worldwide
+(1). Histologically, lung cancer is broadly classiﬁed into non-small
+cell lung cancer (NSCLC) and small cell lung cancer (SCLC) (2).
+NSCLC accounts for approximately 85% of all lung cancer cases and
+comprises several major subtypes, including lung adenocarcinoma
+(LUAD), lung squamous cell carcinoma (LUSC), and large cell
+carcinoma (LCLC), of which LUAD is the most prevalent (3–5).
+Surgery, chemotherapy, and radiotherapy remain important components of LUAD treatment. However, because early-stage disease
+is frequently asymptomatic and effective early-detection strategies
+remain limited, only approximately 15% of cases are diagnosed at
+an early stage, whereas nearly 75% of patients present with
+advanced or metastatic disease and are therefore no longer eligible
+for curative surgical resection (6). Although earlier surgical intervention, molecularly targeted therapies for tumors harboring actionable driver alterations (7), and immune checkpoint inhibitors
+(ICIs) (8) have substantially improved clinical outcomes, their
+beneﬁts remain limited to selected patient populations. Only a
+subset of patients with NSCLC harbor actionable driver alterations,
+and the development of acquired resistance frequently compromises the long-term efﬁcacy of targeted therapies. Likewise, immunotherapy, either alone or in combination with chemotherapy, can
+enhance antitumor immune responses, improve objective response
+rates, and reduce the risks of disease progression and death;
+nevertheless, durable clinical responses are achieved in only a
+proportion of patients (6, 9). Identifying novel molecular targets
+that can overcome therapeutic resistance and improve antitumor
+immunity therefore remains an important priority in
+LUAD research.
+Antitumor immune responses are governed by continuous
+crosstalk among tumor cells, immune cells, and stromal cells
+within the tumor microenvironment (TME). As an important
+stromal cell population, endothelial cells (ECs) not only form the
+tumor vasculature but also actively regulate the tumor immune
+microenvironment (TIME). Tumor-associated ECs can secrete
+cytokines and chemokines that recruit immunosuppressive cell
+populations, including regulatory T cells (Tregs), thereby supporting tumor growth and metastasis. They can also restrict effector Tcell recruitment and transendothelial migration and directly suppress T-cell activity through the expression of inhibitory molecules
+such as PD-L1, thereby facilitating tumor immune evasion (10–13).
+Recent single-cell sequencing studies have further identiﬁed specialized immunomodulatory EC subpopulations with tissue- and
+vessel-type-speciﬁc regulatory functions (14). These ﬁndings suggest that targeting EC-associated immunoregulatory pathways may
+provide a promising strategy for reprogramming the TIME and
+enhancing antitumor immunity. However, the speciﬁc EC-associated immunoregulatory molecules involved in LUAD progression
+remain incompletely characterized.
+To identify potential regulators of endothelial cell-mediated
+tumor immunity in LUAD, we performed an integrated bioinformatic screening based on differential expression, prognostic relevance, immune checkpoint-related gene classiﬁcation, and
+
+Frontiers in Immunology
+
+Materials and methods
+Bioinformatics and single-cell RNAsequencing analyses
+The pan-cancer expression proﬁle of BTNL9 was analyzed
+using transcriptomic data obtained from The Cancer Genome
+Atlas (TCGA) database. For LUAD, the associations of BTNL9
+expression with pathological stage and overall survival were evaluated using survival and survminer R packages. Patients were
+stratiﬁed into high- and low-BTNL9-expression groups according
+to the median expression level, and survival differences were
+assessed using Kaplan–Meier analysis and the log-rank test. The
+relationship between BTNL9 expression and immune-cell inﬁltration was evaluated using TIMER2.0, and correlations were calculated using Spearman’s correlation analysis.
+Single-cell RNA-sequencing data were obtained from the
+Genome Sequence Archive (GSA; accession no. HRA001130).
+The dataset comprised 268,471 cells collected from 25 patients
+with LUAD across four pathological stages. Data processing, quality
+control, normalization, dimensionality reduction, clustering, and
+cell-type annotation were performed using Seurat, version 4.5.2.
+Quality control was performed to remove low-quality cells. Cells
+with more than 200 and fewer than 6,000 detected genes
+(nFeature_RNA), fewer than 20,000 total UMI counts
+(nCount_RNA), and a mitochondrial gene percentage (percent.mt)
+below 5% were retained for subsequent analyses. The ﬁltered data
+were normalized using the NormalizeData function. Highly variable
+genes were identiﬁed using FindVariableFeatures, followed by data
+scaling with ScaleData. Principal component analysis (PCA) was
+performed for dimensionality reduction. Cell clustering was conducted using the FindNeighbors and FindClusters functions, with
+the resolution parameter set to 0.5. UMAP was used for nonlinear
+dimensionality reduction and visualization of cell clusters.
+
+02
+
+frontiersin.org
+
+Song et al.
+
+10.3389/fimmu.2026.1989697
+
+were subsequently concentrated by ultracentrifugation at 20,000 × g
+for 2 h at 4 °C. Concentrated viral stocks were aliquoted and stored
+at -80 °C until use.
+
+Endothelial cells were identiﬁed on the basis of the expression of
+established markers, including PECAM1, VWF, EMCN, and
+CLDN5. BTNL9 expression across endothelial cell subpopulations
+and pathological stages was subsequently analyzed to assess its
+potential association with disease progression and immune-related
+features of the tumor microenvironment.
+
+Generation of stable BTNL9overexpressing cell lines
+
+Cell lines and tissue samples
+
+Human lung adenocarcinoma cell lines (A549 and PC9) were
+infected with concentrated BTNL9-overexpressing lentivirus or
+empty control lentivirus, respectively. At 48 hours post lentiviral
+infection, cells were subjected to puromycin screening to construct
+stable cell lines with persistent BTNL9 overexpression. The overexpression efﬁciency of BTNL9 in the established cell lines was
+ﬁnally veriﬁed by immunoﬂuorescence staining and Western blotting analysis.
+
+HEK293T, A549, PC9, and murine Lewis lung carcinoma (LLC)
+cells were obtained from our laboratory’s cell bank. All cells were
+cultured in Dulbecco’s modiﬁed Eagle’s medium (DMEM; Gibco)
+supplemented with 10% fetal bovine serum (FBS; Gibco) at 37 °C in
+a humidiﬁed atmosphere containing 5% CO2.
+Paired tumor and adjacent non-tumor tissue specimens were
+collected from six patients with LUAD undergoing surgical resection at the Afﬁliated Hospital of Jiangnan University. None of the
+patients had received chemotherapy or radiotherapy before surgery.
+The study was approved by the Ethics Committee of the Afﬁliated
+Hospital of Jiangnan University (approval no. KXXSC-2026345)
+and conducted in accordance with the Declaration of Helsinki.
+
+In vivo tumor model
+Six-week-old male C57BL/6 mice were purchased from the
+Jiangsu Experimental Animal Center and housed under speciﬁcpathogen-free (SPF) conditions with a 12 h light/12 h dark cycle and
+free access to food and water. All animal procedures were approved
+by the Institutional Animal Care and Use Committee (IACUC) of
+Nanjing Medical University (approval no. IACUC-2412078) and
+conducted in accordance with relevant institutional guidelines
+and regulations.
+Mice were subcutaneously inoculated with 1 × 106 Lewis lung
+carcinoma (LLC) cells in the axillary region. Before treatment,
+tumor dimensions were measured every other day beginning 7
+days after inoculation, and tumor volume was calculated as 0.5 ×
+length × width². When tumor volumes reached approximately 100
+mm³, mice were randomly allocated to three groups (n = 4 per
+group): PBS control, empty-vector lentivirus control, and BTNL9expressing lentivirus treatment. Both BTNL9-expressing and
+empty-vector lentiviruses preparations were adjusted to an identical
+titer of 2.2 × 107 TU/mL before administration. Mice received two
+intratumoral injections of PBS or the corresponding lentiviral
+preparation (50 mL per tumor per injection), administered 3 days
+apart. Seven days after the ﬁnal injection, mice were euthanized by
+cervical dislocation, and tumor tissues were collected for subsequent analyses.
+
+Plasmid construction
+The coding sequences of human BTNL9 (NCBI Gene ID:
+153579) and murine Btnl9 (NCBI Gene ID: 237754) were individually cloned into the pLentiCMVP2A-FLAG-PURO-EGFP
+lentiviral vector to generate BTNL9- and Btnl9-overexpression
+constructs. Additionally, the human BTNL9 (NCBI Gene ID:
+153579) fragment spanning nucleotide positions 112–768 was
+subcloned into the pGEX-6P-1 prokaryotic expression vector for
+recombinant protein production in Escherichia coli BL21 competent cells.
+
+Antibodies
+Recombinant glutathione S-transferase (GST)-tagged BTNL9
+was expressed in Escherichia coli BL21 cells using the pGEX-6P-1–
+BTNL9 (112–768) construct. The puriﬁed recombinant GST-tagged
+BTNL9 fragment was used as an immunogen to generate a mouse
+polyclonal antibody against human BTNL9. Commercial antibodies
+used for immunoblotting included an anti-b-actin antibody
+(Proteintech; catalog no. 60008-1-Ig) and a mouse monoclonal
+anti-FLAG antibody (Sigma-Aldrich; catalog no. F1804).
+
+RNA extraction and quantitative real-time
+PCR
+
+Lentiviral production
+
+Total RNA was isolated from harvested tumor tissues using a
+commercial RNA extraction kit, followed by reverse transcription to
+generate complementary DNA (cDNA). Quantitative real-time
+PCR (qRT-PCR) was conducted on an ABI StepOnePlus PCR
+system with the following thermal cycling protocol: an initial
+denaturation at 95 °C for 1 min, followed by 40 cycles of 95 °C
+for 15 s, 60 °C for 15 s, and 72 °C for 45 s. The relative expression
+levels of target genes were calculated using the 2 DDCt method.
+ACTB (human) and Actb (mouse) were used as endogenous
+reference genes for normalization.
+
+For lentiviral production, HEK293T cells at approximately 70–
+80% conﬂuence were co-transfected with the corresponding overexpression construct and the packaging plasmids pCAG-HIV-gag
+and pCMV-VSV-G-RSV-Rev at a DNA mass ratio of 4:1:1 using
+polyethylenimine (PEI) according to the manufacturer’s instructions. Culture supernatants containing lentiviral particles were
+collected 72 h after transfection and clariﬁed by centrifugation at
+3,000 × g for 10 min to remove cellular debris. Lentiviral particles
+
+Frontiers in Immunology
+
+03
+
+frontiersin.org
+
+Song et al.
+
+10.3389/fimmu.2026.1989697
+
+Western blot analysis
+
+Transwell invasion assay
+
+Cells were lysed in RIPA buffer (Beyotime), and protein lysates
+were separated by SDS-PAGE and transferred onto polyvinylidene
+diﬂuoride (PVDF) membranes. Membranes were incubated with
+primary antibodies overnight at 4 °C, followed by horseradish peroxidase (HRP)-conjugated secondary antibodies. Protein bands were
+visualized using enhanced chemiluminescence (ECL) reagent (Tanon).
+
+The upper chambers (6.5 mm diameter, 8.0 mm pore size;
+Millipore) were pre-coated with Matrigel matrix (Corning) diluted
+at a ratio of 1:30 in serum-free RPMI 1640 medium and incubated
+at 37 °C for 3 h for gel polymerization. Subsequently, 1 × 105 cells
+resuspended in serum-free RPMI 1640 medium were seeded into
+the upper chamber, whereas the lower chamber was ﬁlled with
+RPMI 1640 medium containing 20% FBS to serve as a chemotactic
+attractant. After 24 h of routine culture, the non-invading cells
+remaining on the upper membrane surface were gently wiped off
+with a cotton swab. The invasive cells that migrated to the lower
+membrane surface were ﬁxed with 4% paraformaldehyde and
+stained with 0.1% crystal violet solution. Finally, invasive cells in
+randomly selected ﬁelds were photographed and counted under a
+light microscope for quantitative analysis.
+
+Immunohistochemistry
+Parafﬁn-embedded tissue sections were deparafﬁnized and
+subjected to antigen retrieval in citrate buffer at 80-100 °C for 6–
+10 min. To eliminate endogenous peroxidase activity, sections were
+treated with 3% hydrogen peroxide at room temperature for 30 min.
+After blocking with 1% bovine serum albumin (BSA) for 15 min to
+reduce non-speciﬁc binding, the sections were incubated with
+primary BTNL9 antibody overnight at 4 °C. Subsequently, the
+sections were incubated with HRP-conjugated secondary antibodies
+at 37 °C for 60 min. Immunoreactive signals were visualized using
+3,3’-diaminobenzidine (DAB) chromogen, and cell nuclei were
+counterstained with hematoxylin for morphological observation.
+
+RNA sequencing and differential expression
+analysis
+RNA sequencing was performed using PC9 cells overexpressing
+BTNL9 and corresponding control cells. Differentially expressed
+genes (DEGs) were identiﬁed using the edgeR package. Genes with
+an absolute log2 fold change (|log2FC|) > 1 and an adjusted P value
+< 0.05 were considered signiﬁcantly differentially expressed. Gene
+Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes
+(KEGG) pathway enrichment analyses were subsequently performed to investigate the potential biological functions of the DEGs.
+
+Immunoﬂuorescence staining
+Cells were seeded on coverslips, ﬁxed with 4% paraformaldehyde at 4 °C for 30 min, and permeabilized. After blocking, cells
+were incubated with primary antibody at 37 °C for 30 min, washed
+three times with PBST, and then incubated with ﬂuorescent
+secondary antibody at 37 °C for 30 min. Nuclei were counterstained
+with DAPI, and images were captured using an Olympus BX53
+upright microscope.
+
+Statistical analysis
+All experimental assays in this study were carried out with no
+fewer than three independent biological replicates. All quantitative
+data are expressed as the mean ± standard deviation (SD). Paired
+Student’s t-tests were used to compare matched tumor and adjacent
+non-tumor tissues, whereas unpaired Student’s t-tests were used to
+compare two independent groups. Comparisons among three or
+more independent groups were performed using one-way analysis
+of variance (ANOVA) followed by Tukey’s multiple-comparisons
+test. Statistical signiﬁcance was deﬁned as p < 0.05. Experimental
+data were statistically analyzed and plotted using GraphPad Prism
+version 10.4.0.
+
+Colony formation assay
+Cells were plated at a density of 1 × 10³ cells per well in six-well
+plates and continuously cultured for 7–10 days, with fresh medium
+replaced every 2–3 days. After culture termination, the formed cell
+colonies were ﬁxed with 4% paraformaldehyde for 30 min and
+stained with 0.1% crystal violet solution for 15 min. Colony
+formation ability was ﬁnally evaluated by manual enumeration of
+visible colonies in each well.
+
+Wound-healing assay
+
+Results
+
+Cells were seeded and cultured in six-well plates until reaching
+80%-90% conﬂuence. A straight and uniform wound scratch was
+artiﬁcially generated on the cell monolayer using a sterile 200-mL
+pipette tip. Residual ﬂoating cells and debris were removed by
+gentle PBS washing, and the medium was subsequently replaced
+with serum-free medium to exclude the interference of cell proliferation. Bright-ﬁeld images of the wound area were acquired at 0,
+24, and 48 h under identical microscopic parameters. The migratory
+capacity was quantiﬁed by calculating the relative closure of the
+scratch wound, which was determined by comparing the residual
+wound width at each time point with the initial width at 0 h.
+
+Frontiers in Immunology
+
+Integrated screening identiﬁes BTNL9 as a
+downregulated and prognosis-associated
+candidate in LUAD
+To identify endothelial cell (EC)-associated immunomodulatory molecules in LUAD, four screening criteria were integrated:
+differential expression between LUAD and non-tumor tissues,
+association with patient prognosis, expression in ECs, and inclusion
+in a predeﬁned immune checkpoint-related gene set. This screening
+
+04
+
+frontiersin.org
+
+Song et al.
+
+10.3389/fimmu.2026.1989697
+
+strategy identiﬁed BTNL9 as a candidate molecule for further
+investigation (Figure 1A).
+Pan-cancer analysis revealed that BTNL9 exhibited distinct expression patterns across different malignancies (Figure 1B). In LUAD,
+
+BTNL9 mRNA expression was signiﬁcantly lower in tumor tissues
+than in non-tumor lung tissues (Figure 1C). BTNL9 expression also
+differed across pathological stages, with lower levels observed in more
+advanced disease (Figure 1D). Kaplan–Meier analysis showed that
+
+FIGURE 1
+
+Integrated screening identiﬁes BTNL9 as a downregulated and prognosis-associated candidate in LUAD. (A) Systematic screening of differentially
+expressed genes in LUAD from the TCGA database based on predeﬁned ﬁltering criteria, presented as a Venn diagram. (B) Pan-cancer expression
+proﬁles of BTNL9 across diverse tumor types in the TCGA dataset. ns, p ≥ 0.05; *p < 0.05; **p < 0.01; ***p < 0.001; ****p < 0.0001. (C) Differential
+expression of BTNL9 in LUAD tissues versus paired adjacent non-tumor tissues in the TCGA cohort, analyzed using a paired Student’s t-test.
+(D) Expression levels of BTNL9 across different pathological stages of LUAD based on TCGA data. (E) Correlation between BTNL9 expression and
+overall survival in LUAD patients from the TCGA database, assessed using the log-rank test. (F) Western blot analysis of BTNL9 protein expression in
+six paired clinical LUAD and matched adjacent non-tumor tissue samples. (G) Immunohistochemical staining of BTNL9 in parafﬁn-embedded LUAD
+and adjacent normal tissue sections. Left: adjacent normal tissues; right: LUAD tissues. Scale bar: 50 mm.
+
+Frontiers in Immunology
+
+05
+
+frontiersin.org
+
+Song et al.
+
+10.3389/fimmu.2026.1989697
+
+patients with high BTNL9 expression had signiﬁcantly longer overall
+survival than those with low expression (Figure 1E).
+Consistent with these bioinformatic ﬁndings, Western blot analysis
+of six paired LUAD and adjacent non-tumor tissue specimens showed
+reduced BTNL9 protein expression in tumor tissues (Figure 1F). IHC
+staining revealed weaker BTNL9 signals in LUAD tissues, with predominantly cytoplasmic staining (Figure 1G). Together, these ﬁndings
+suggest that BTNL9 expression is decreased in LUAD, and low BTNL9
+expression is associated with unfavorable clinical outcomes.
+
+immune evasion. Given the distinct biological functions of different
+immune-cell populations within the TME, we analyzed the association
+between BTNL9 expression and immune-cell inﬁltration in LUAD
+using TCGA data. TIMER2.0 analysis showed that higher BTNL9
+expression was positively correlated with the estimated inﬁltration of
+several immune-cell populations, although the direction and magnitude of these associations varied among cell types (Figure 2A). To
+further explore the potential involvement of BTNL9 in LUAD progression, we examined its associations with selected genes implicated in
+antitumor and protumor processes. BTNL9 expression was positively
+correlated with TLR5, CCL14, and CXCL2 (Figure 2B) but negatively
+correlated with SPP1, HIF1A, and CCL7 (Figure 2C; all P < 0.001).
+These results suggest that reduced BTNL9 expression during LUAD
+progression may be associated with changes in the immune-inﬁltration
+landscape and the development of an immunosuppressive
+tumor microenvironment.
+
+BTNL9 expression is associated with
+immune-cell inﬁltration and an
+inﬂammatory endothelial cell state in LUAD
+Immune cells are key components of the tumor microenvironment
+(TME) and play important roles in tumor initiation, progression, and
+
+FIGURE 2
+
+BTNL9 expression is associated with immune-cell inﬁltration and an inﬂammatory endothelial cell state in LUAD. (A) Correlation analysis between
+BTNL9 expression and computationally estimated immune-cell inﬁltration in LUAD using TIMER2.0. ns, p ≥ 0.05; *p < 0.05; **p < 0.01; ***p < 0.001.
+(B) Correlation between BTNL9 expression and the levels of anti-tumor-related genes in LUAD. (C) Correlation between BTNL9 expression and the
+levels of pro-tumor-related genes in LUAD. (D, E) Systematic analysis of BTNL9 expression patterns and their correlation with LUAD progression
+based on the GSA database. ***p < 0.001. (F, G) GO functional enrichment analysis was conducted to explore the association between BTNL9 and
+inﬂammatory responses within the tumor microenvironment.
+
+Frontiers in Immunology
+
+06
+
+frontiersin.org
+
+Song et al.
+
+10.3389/fimmu.2026.1989697
+
+To deﬁne the endothelial cellular context underlying these
+associations, single-cell RNA-sequencing data from patients with
+LUAD in the GSA database were reanalyzed. Endothelial cells were
+identiﬁed based on the expression of canonical markers, including
+CD34, PECAM1, VWF, EMCN, and CLDN5, and were subsequently extracted and partitioned into six subclusters (0–5)
+(Figure 2D, upper panels). Analysis of genes associated with
+tumor angiogenesis and vascular remodeling, including HIF1A,
+HSPG2, ANGPT2, MMP2, CTGF, and NOTCH1, revealed distinct
+expression patterns across the EC subclusters (Figure 2E). These
+transcriptional proﬁles were used to distinguish EC subclusters with
+tumor-associated angiogenic characteristics from those exhibiting a
+relatively normal-like endothelial phenotype.
+Pseudotime analysis placed the normal-like EC populations
+near the beginning of the inferred trajectory, where BTNL9 expression was relatively high. BTNL9 expression subsequently decreased
+along the endothelial cell-state transition toward tumor-associated
+angiogenic phenotypes (Figure 2D, lower panels). Genes exhibiting
+dynamic expression along the inferred trajectory formed distinct
+transcriptional modules enriched in endothelial differentiation, cell
+adhesion, hypoxia responses, cell migration, MAPK signaling, and
+inﬂammatory responses (Figure 2F). These ﬁndings indicate that
+BTNL9 expression is enriched in relatively normal-like endothelial
+cell subclusters and correlates with endothelial cell state alterations
+during LUAD progression. Notably, subcluster 1 was among the EC
+populations with the highest BTNL9 expression and also exhibited
+relatively high expression of inﬂammation-associated genes, including IL6, ANXA1, and CCL2 (Figure 2G). GO enrichment analysis of
+genes upregulated in this subcluster further identiﬁed biological
+processes related to inﬂammatory responses, cytokine production,
+leukocyte activation, and leukocyte migration (Figure 2G). These
+ﬁndings suggest an association between high BTNL9 expression
+and an inﬂammatory endothelial cell state.
+
+BTNL9 overexpression suppresses
+clonogenic growth, migration, and invasion
+of LUAD cells
+To examine the tumor cell-intrinsic effects of BTNL9, stable
+BTNL9-overexpressing A549 and PC9 cells were generated, with
+empty-vector-transduced cells used as controls. BTNL9 overexpression
+was conﬁrmed by immunoﬂuorescence staining (Figures 4A, 5A).
+Colony formation assays showed that BTNL9 overexpression
+reduced colony-forming efﬁciency by approximately 60% compared
+with the corresponding vector controls (Figures 4B, C, 5B, C). In
+wound-healing assays, BTNL9-overexpressing cells exhibited signiﬁcantly reduced wound closure at both 24 and 48 h (Figures 4D,
+E, 5D, E). Transwell assays further demonstrated that BTNL9
+overexpression markedly decreased the number of invading cells
+(Figures 4F, G, 5F, G). Together, these results show that BTNL9
+overexpression suppresses the clonogenic, migratory, and invasive
+capacities of LUAD cells.
+
+BTNL9 overexpression is associated with
+reduced expression of oxidative
+phosphorylation-related genes
+To identify transcriptional programs associated with BTNL9
+overexpression, RNA sequencing was performed in BTNL9-overexpressing and control PC9 cells. BTNL9 overexpression in the
+samples used for sequencing was conﬁrmed by Western blot
+analysis (Figure 6A). Differential expression analysis identiﬁed
+407 differentially expressed genes, including 223 upregulated and
+184 downregulated genes (Figure 6B).
+GO enrichment analysis highlighted biological processes related
+to cellular metabolism and regulation, as well as molecular functions
+involving protein binding and catalytic activity (Figure 6C). KEGG
+pathway analysis identiﬁed oxidative phosphorylation as the most
+signiﬁcantly enriched pathway following BTNL9 overexpression
+(Figure 6D). qRT-PCR validation in PC9 and A549 cells conﬁrmed
+decreased expression of the mitochondrial genes MT-ATP8, MTCO3, MT-ND3, and MT-CYB, together with increased expression of
+ITCH (Figures 6E, F), consistent with the RNA-sequencing results.
+These ﬁndings associate BTNL9 overexpression with transcriptional
+changes involving mitochondrial oxidative phosphorylation, although the functional contribution of this pathway to BTNL9mediated tumor suppression remains to be established.
+
+Intratumoral BTNL9 delivery suppresses
+tumor growth and increases immunerelated gene expression
+To investigate the effects of BTNL9 in vivo, a syngeneic
+subcutaneous Lewis lung carcinoma model was established in
+C57BL/6 mice (Figure 3A). When tumors reached approximately
+100 mm³ (Figure 3B), mice received intratumoral injections of PBS,
+empty-vector lentivirus, or BTNL9-expressing lentivirus.
+Representative images of excised tumors showed an apparent
+reduction in tumor size in the BTNL9-overexpression group compared with the PBS and empty-vector control groups (Figure 3C).
+qRT-PCR analysis of tumor tissues showed that BTNL9 delivery
+increased the expression of several inﬂammation- and tumor
+microenvironment-related genes, including Il6, Anxa1, Ccl2,
+Cd14, Cx3cl1, and Angptl4 (Figure 3D). These ﬁndings demonstrate
+that intratumoral BTNL9 delivery suppresses tumor growth and is
+accompanied by increased expression of immune-related mediators, consistent with an association between BTNL9 and immunerelated features of the tumor microenvironment.
+
+Frontiers in Immunology
+
+Discussion
+Despite substantial advances in targeted therapy and immunotherapy, LUAD remains a leading cause of cancer-related mortality
+worldwide, underscoring the urgent need for novel therapeutic
+targets that can concurrently modulate the tumor immune microenvironment and restrain tumor cell malignancy (2, 3, 24). In this
+study, we identify BTNL9 as a dual-function tumor suppressor in
+
+07
+
+frontiersin.org
+
+Song et al.
+
+10.3389/fimmu.2026.1989697
+
+FIGURE 3
+
+Intratumoral BTNL9 delivery suppresses tumor growth and increases immune-related gene expression. (A) Schematic illustration of the intratumoral
+injection procedure in the C57BL/6 mouse LUAD syngeneic tumor model. (B) Representative photographs of tumor-bearing mice after random
+allocation to the PBS, Control (empty-vector lentivirus), and Btnl9 (Btnl9-expressing lentivirus) groups, taken before the ﬁrst intratumoral injection.
+Group labels indicate the assigned treatments, which had not yet been administered at the time of imaging. (C) Gross morphological comparison of
+isolated tumor tissues from the PBS, control, and BTNL9 overexpression groups at the experimental endpoint. (D) RT-qPCR analysis of the mRNA
+levels of inﬂammatory factors, including IL-6, ANXA1, CCL2, CD14, CX3CL1, and ANGPTL4, in tumor tissues from the three groups (n = 4 mice per
+group). Data are presented as mean ± SD and were analyzed using one-way ANOVA followed by Tukey’s multiple-comparisons test. *p < 0.05.
+
+LUAD. Our ﬁndings demonstrate that BTNL9 is signiﬁcantly
+downregulated in LUAD tissues and that its low expression is
+associated with advanced pathological stage and poor prognosis.
+Functionally, BTNL9 was associated with two biological processes:
+
+Frontiers in Immunology
+
+being associated with increased expression of cytokine-, chemokine-,
+and inﬂammation-related genes involved in tumor immune regulation, and suppressing cancer cell–intrinsic malignant phenotypes
+through modulation of mitochondrial oxidative phosphorylation.
+
+08
+
+frontiersin.org
+
+Song et al.
+
+10.3389/fimmu.2026.1989697
+
+FIGURE 4
+
+BTNL9 expression suppresses colony formation, migration, and invasion of A549 cells. (A) Immunoﬂuorescence staining was performed to detect
+BTNL9 protein expression in control and BTNL9-overexpressing (BTNL9-OE) A549 cells. BTNL9 was labeled with anti-BTNL9 antibody (red
+ﬂuorescence). Scale bar: 50 mm. (B) Colony formation assay. Colony formation ability was assessed in control and BTNL9-OE A549 cells, and cell
+colonies were stained with crystal violet. (C) Quantitative analysis of colony numbers using ImageJ software. Histogram showing the statistical
+differences in colony counts between the two groups. **p < 0.01. (D) Wound-healing assay. Monolayer wound images of control and BTNL9-OE
+A549 cells at 0, 24, and 48 h. The wound boundaries are marked with black lines. (E) Quantitative analysis of wound width using ImageJ software.
+Histogram showing the migrated distances of A549 cells at 24 and 48 h. *p < 0.05. (F) Transwell invasion assay. Control and BTNL9-OE A549 cells
+were seeded in Transwell chambers. Non-invaded cells on the upper membrane were removed, and invasive cells on the lower membrane were
+stained with crystal violet and imaged under a microscope. (G) Quantitative analysis of invasive cell numbers using ImageJ software. *p < 0.05;
+***p < 0.001.
+
+The tumor immune microenvironment is a critical determinant
+of tumor progression and therapeutic response (8). Endothelial cells,
+traditionally viewed as passive structural components of tumor
+vasculature, are now recognized as active regulators of immune cell
+trafﬁcking and functional states within tumors (9–12). Our single-cell
+sequencing analysis revealed that BTNL9 is abundantly expressed in
+normal endothelial cells and is markedly activated during the early
+stages of LUAD development. As tumors progress, BTNL9 expression is progressively attenuated in tumor-associated endothelial cells,
+suggesting that its loss may represent an early event in LUAD
+pathogenesis that contributes to immune dysregulation.
+Consistent with this observation, bioinformatic analysis of TCGA
+data demonstrated that BTNL9 expression was positively associated
+with increased immune cell inﬁltration in LUAD. Furthermore,
+BTNL9 expression was positively correlated with TLR5 and negatively correlated with SPP1 in the TCGA LUAD cohort. This inverse
+association may be interpreted in the context of tumor-associated
+myeloid cell heterogeneity. A pan-cancer single-cell atlas identiﬁed
+diverse myeloid populations, including macrophage states associated
+with angiogenesis, highlighting the importance of cellular context
+
+Frontiers in Immunology
+
+when interpreting immune-related gene expression (25). Another
+recent study demonstrated that IL-1a promoted the expansion of
+immunosuppressive SLC2A1-high, SPP1-high, IFN-low myeloid cells
+during the progression of oral epithelial dysplasia to head and neck
+squamous cell carcinoma (26). Although this tumor type and disease
+setting differ from established LUAD, these ﬁndings raise the
+possibility that the inverse BTNL9–SPP1 association reﬂects differences in myeloid cell abundance or functional states. Beyond myeloid-mediated immune suppression, the transfer of mitochondria
+carrying mtDNA mutations from cancer cells to tumor-inﬁltrating T
+cells has been shown to induce T-cell senescence and impair
+antitumor function (27). This provides a broader context for considering metabolic contributions to immune dysfunction, rather than
+direct evidence for a BTNL9–SPP1 mechanism. Our bulk
+transcriptomic correlations may be inﬂuenced by cellular composition and do not establish direct regulation of SPP1 by BTNL9.
+Whether BTNL9-associated metabolic changes intersect with SPP1associated myeloid programs to inﬂuence the immune microenvironment in LUAD requires further investigation. In the mouse
+subcutaneous syngeneic tumor model, intratumoral delivery of
+
+09
+
+frontiersin.org
+
+Song et al.
+
+10.3389/fimmu.2026.1989697
+
+FIGURE 5
+
+BTNL9 expression suppresses colony formation, migration, and invasion of PC9 cells. (A) Immunoﬂuorescence staining was performed to detect
+BTNL9 protein expression in control and BTNL9-overexpressing (BTNL9-OE) PC9 cells using an anti-BTNL9 antibody (red ﬂuorescence). Scale bar:
+50 mm. (B) Colony formation assay. Colony formation capacity of control and BTNL9-OE PC9 cells was evaluated, and cell colonies were visualized
+via crystal violet staining. (C) Quantitative analysis of colony numbers using ImageJ software. The histogram illustrates the statistical differences in
+colony counts between the two groups. ****p < 0.0001. (D) Wound-healing assay. Representative images of wound monolayers in control and
+BTNL9-OE PC9 cells at 0, 24, and 48 h. The wound boundaries are marked with black lines. (E) Quantitative analysis of wound width using ImageJ
+software. The histogram shows the migratory distances of PC9 cells at 24 h and 48 h. *p < 0.05. (F) Transwell invasion assay. Control and BTNL9-OE
+PC9 cells were cultured in Transwell chambers. Non-invaded cells on the upper membrane were wiped off, and invasive cells on the lower
+membrane were stained with crystal violet and observed under a microscope. (G) Quantitative analysis of invasive cell numbers using ImageJ
+software. ****p < 0.0001.
+
+BTNL9-overexpressing lentivirus not only signiﬁcantly inhibited
+tumor growth but also upregulated the expression of multiple
+inﬂammatory factors, including Il-6, Anxa1, Ccl2, Cd14, Cx3cl1,
+and Angptl4. Given the context-dependent roles of these factors in
+tumor biology, these ﬁndings suggest an association between BTNL9
+expression and inﬂammatory gene expression within the tumor
+microenvironment. However, whether these changes are associated
+with altered immune-cell inﬁltration or antitumor immune function
+remains unclear.
+In addition to its role in the tumor microenvironment, BTNL9
+exerts direct tumor-suppressive effects on LUAD cells. Clinical
+specimens and cell lines consistently showed that BTNL9 is expressed at low levels or is undetectable in LUAD cells. Restoration
+of BTNL9 expression in A549 and PC9 cells reduced colony
+formation efﬁciency by approximately 60% and markedly inhibited
+cell migration and invasion. These results extend the tumorsuppressive function of BTNL9 to LUAD and demonstrate that
+BTNL9 acts as a cell-intrinsic regulator of malignant behavior.
+To elucidate the underlying mechanism, RNA sequencing was
+performed in BTNL9-overexpressing PC9 cells. Transcriptomic
+analysis identiﬁed 407 differentially expressed genes and revealed
+that the oxidative phosphorylation pathway was the most
+
+Frontiers in Immunology
+
+signiﬁcantly enriched KEGG pathway. Notably, overexpression of
+BTNL9 led to signiﬁcant downregulation of several mitochondrially
+encoded genes, including MT-ATP8, MT-CO3, MT-ND3, and MTCYB, and upregulation of the E3 ubiquitin ligase ITCH. Oxidative
+phosphorylation is a central bioenergetic process occurring at the
+inner mitochondrial membrane and is essential for cellular ATP
+production. The coordinated downregulation of multiple mitochondrial electron transport chain components suggests that
+BTNL9 may suppress tumor progression by modulating mitochondrial metabolic reprogramming. Given that mitochondrial metabolism is intimately linked to tumor cell proliferation, invasion, and
+the tumor immune microenvironment (28–30), BTNL9-mediated
+regulation of oxidative phosphorylation may represent a critical
+mechanism by which LUAD cells control their malignant potential.
+The dual role of BTNL9 in both the tumor microenvironment
+and cancer cell metabolism suggests that it may function as an
+integrative node connecting immune regulation with metabolic
+control. Mitochondrial metabolic reprogramming is increasingly
+recognized as a key determinant of the tumor immune landscape
+(28–30). Inhibition of oxidative phosphorylation can inﬂuence
+regulatory T cell differentiation and tumor-associated macrophage
+polarization by altering ATP and lactate dynamics, thereby
+
+10
+
+frontiersin.org
+
+Song et al.
+
+10.3389/fimmu.2026.1989697
+
+FIGURE 6
+
+BTNL9 overexpression is associated with reduced expression of oxidative phosphorylation-related genes. (A) Western blot assay was performed
+to validate BTNL9 protein expression in PC9-Control and PC9-BTNL9-overexpressing (BTNL9-OE) cells using a speciﬁc anti-BTNL9 antibody.
+(B) Screening of differentially expressed genes (DEGs) between PC9-Control and PC9-BTNL9-OE cells. The volcano plot shows the overall
+distribution of DEGs. Red dots represent signiﬁcantly upregulated genes, green dots represent signiﬁcantly downregulated genes, and gray dots
+indicate genes with no signiﬁcant expression alteration. (C) GO functional enrichment analysis of DEGs, including three functional categories:
+biological process, cellular component, and molecular function, to systematically elucidate the potential biological functions of the identiﬁed DEGs.
+(D) KEGG pathway enrichment analysis of DEGs. The x-axis indicates the gene number enriched in each pathway, and the y-axis presents the names
+of enriched signaling pathways. (E, F) RT-qPCR validation of the mRNA expression levels of MT-ATP8, MT-CO3, MT-ND3, MT-CYB, and ITCH in
+control and BTNL9-OE groups in PC9 (E) and A549 (F) cells. *p < 0.05.
+
+Frontiers in Immunology
+
+11
+
+frontiersin.org
+
+Song et al.
+
+10.3389/fimmu.2026.1989697
+
+with altered expression of mitochondrial oxidative phosphorylation-related genes.
+
+reshaping antitumor immune responses (31–35). The observation
+that BTNL9 expression in endothelial cells correlates with immune
+inﬁltration, while its expression in tumor cells modulates mitochondrial metabolism, raises the possibility that BTNL9 coordinates
+a multicellular regulatory network that simultaneously suppresses
+tumor cell ﬁtness and enhances immune surveillance. However,
+whether and how these two mechanisms functionally interact
+remain to be determined.
+Of note, members of the butyrophilin family typically exert
+their immunomodulatory functions through ligand–receptor interactions. For example, BTN3A1 regulates gd T-cell activation by
+binding phosphoantigens and engaging the gd T-cell receptor, while
+other BTN/BTNL molecules interact with speciﬁc immune receptors to transduce activating or inhibitory signals (21, 23). In the
+present study, the precise ligand(s) that engage BTNL9 and the
+downstream signaling pathways activated upon ligand binding
+remain entirely unknown. The molecular mechanisms underlying
+BTNL9-associated changes in mitochondrial gene expression
+remain to be elucidated.
+Several limitations of this study should be acknowledged. First,
+while BTNL9 overexpression was associated with increased inﬂammatory factor expression in vivo, the precise cellular sources of these
+factors—whether derived from tumor cells, endothelial cells, or
+inﬁltrating immune cells—remain to be clariﬁed. Moreover, the
+present study did not directly assess changes in immune-cell
+inﬁltration or antitumor immune function. Further studies using
+ﬂow cytometry and immunohistochemical analysis are required to
+clarify the potential role of BTNL9 in tumor immune regulation.
+Second, the association between BTNL9 and mitochondrial oxidative phosphorylation is based primarily on transcriptomic correlations; functional validation, including assessment of mitochondrial
+membrane potential, ATP production, oxygen consumption rates,
+and metabolic ﬂux analysis, is required to establish a causal
+relationship. Third, as a transmembrane protein, the mechanism
+by which BTNL9 transmits extracellular signals to intracellular
+metabolic machinery remains unknown and warrants investigation
+through subcellular localization studies and protein interaction
+analyses. Fourth, the therapeutic potential of BTNL9 was evaluated
+using intratumoral lentiviral delivery in a syngeneic model; the
+development of more clinically applicable delivery systems and the
+evaluation of BTNL9-targeted strategies in genetically engineered or
+patient-derived syngeneic tumor models represent important future
+directions. Additionally, the relatively small sample size and the
+absence of an a priori power calculation may limit the statistical
+power of the in vivo ﬁndings.
+
+Data availability statement
+The datasets presented in this study can be found in online
+repositories. The names of the repository/repositories and accession
+number(s) can be found below: https://www.ncbi.nlm.nih.gov/,
+PRJNA1522605.
+
+Ethics statement
+The studies involving humans were approved by Ethics
+Committee of the Afﬁliated Hospital of Jiangnan University,
+Wuxi, China. The studies were conducted in accordance with the
+local legislation and institutional requirements. The ethics committee/institutional review board waived the requirement of written
+informed consent for participation from the participants or the
+participants’ legal guardians/next of kin because this retrospective
+study used archived, de-identiﬁed tissue specimens and involved no
+additional intervention or risk to the participants. The animal study
+was approved by Institutional Animal Care and Use Committee
+(IACUC), Nanjing Medical University, Nanjing, China. The study
+was conducted in accordance with the local legislation and institutional requirements.
+
+Author contributions
+MS: Writing – original draft, Conceptualization, Formal analysis,
+Data curation, Writing – review & editing. JJ: Visualization, Formal
+analysis, Data curation, Conceptualization, Writing – review & editing.
+SL: Writing – review & editing, Data curation, Writing – original draft.
+TC: Writing – review & editing, Formal analysis, Visualization.
+YZ: Formal analysis, Writing – review & editing, Visualization.
+ZL: Writing – review & editing, Formal analysis, Data curation.
+FW: Visualization, Writing – review & editing, Formal analysis. XL:
+Writing – original draft, Visualization, Formal analysis, Data curation.
+JM: Data curation, Formal analysis, Conceptualization, Writing –
+review & editing. HT: Funding acquisition, Conceptualization,
+Writing – review & editing. BH: Conceptualization, Funding acquisition, Writing – review & editing.
+
+Conclusion
+Funding
+In summary, our ﬁndings indicate that BTNL9 is associated
+with immune-related inﬂammatory features of the LUAD tumor
+microenvironment, particularly changes in cytokine- and chemokine-related gene expression. In addition, BTNL9 overexpression
+suppresses malignant phenotypes in LUAD cells and is associated
+
+Frontiers in Immunology
+
+The author(s) declared that ﬁnancial support was received for
+this work and/or its publication. This work was supported by the
+Taihu Zhiguang Science and Technology Project (Grant No.
+Y20212015), the Youth Fund Project of Wuxi Municipal Health
+
+12
+
+frontiersin.org
+
+Song et al.
+
+10.3389/fimmu.2026.1989697
+
+Any alternative text (alt text) provided alongside ﬁgures in this
+article has been generated by Frontiers with the support of artiﬁcial
+intelligence and reasonable efforts have been made to ensure
+accuracy, including review by the authors wherever possible. If
+you identify any issues, please contact us.
+
+Commission (Grant No. Q201919), and the Wuxi Science and
+Technology Development Fund Project (Grant No. K20253005).
+
+Conﬂict of interest
+The author(s) declared that this work was conducted in the
+absence of any commercial or ﬁnancial relationships that could be
+construed as a potential conﬂict of interest.
+
+Publisher’s note
+All claims expressed in this article are solely those of the authors
+and do not necessarily represent those of their afﬁliated organizations, or those of the publisher, the editors and the reviewers. Any
+product that may be evaluated in this article, or claim that may be
+made by its manufacturer, is not guaranteed or endorsed by
+the publisher.
+
+Generative AI statement
+The author(s) declared that generative AI was not used in the
+creation of this manuscript.
+
+References
+1. Sung H, Filho AM, Laversanne M, Ferlay J, Siegel RL, Soerjomataram I, et al. Global
+cancer statistics 2024: GLOBOCAN estimates of incidence and mortality worldwide for
+34 cancers in 186 countries. CA: A Cancer J Clin. (2026) 76:e70090. doi: 10.3322/
+caac.70090
+
+17. Ho XD, Phung P, Q Le V, H Nguyen V, Reimann E, Prans E, et al. Whole
+transcriptome analysis identiﬁes differentially regulated networks between osteosarcoma and normal bone samples. Exp Biol Med (Maywood NJ). (2017) 242:1802–11.
+doi: 10.1177/1535370217736512
+
+2. Jain D, Roy-Chowdhuri S. Advances in cytology of lung cancer. Semin In Diagn
+Pathol. (2021) 38:109–15. doi: 10.1053/j.semdp.2021.05.001
+
+18. Hsu Y-L, Hung J-Y, Lee Y-L, Chen F-W, Chang K-F, Chang W-A, et al.
+Identiﬁcation of novel gene expression signature in lung adenocarcinoma by using
+next-generation sequencing data and bioinformatics analysis. Oncotarget. (2017)
+8:104831–54. doi: 10.18632/oncotarget.21022
+
+3. Barta JA, Powell CA, Wisnivesky JP. Global epidemiology of lung cancer. Ann
+Global Health. (2019) 85:8. doi: 10.5334/aogh.2419
+
+19. Jiang Z, Liu F. Butyrophilin-like 9 (BTNL9) suppresses invasion and correlates with
+favorable prognosis of uveal melanoma. Med Sci Monitor Int Med J Exp Clin Res. (2019)
+25:3190–8. doi: 10.12659/msm.914074
+
+4. Nicholson AG, Tsao MS, Beasley MB, Borczuk AC, Brambilla E, Cooper WA, et al.
+The 2021 WHO classiﬁcation of lung tumors: Impact of advances since 2015. J Thorac
+Oncol Off Publ Int Assoc For Study Lung Cancer. (2022) 17:362–87. doi: 10.1016/
+j.jtho.2021.11.003
+
+20. Lebrero-Ferná ndez C, Wenzel UA, Akeus P, Wang Y, Strid H, Simré n M, et al.
+Altered expression of butyrophilin (BTN) and BTN-like (BTNL) genes in intestinal
+inﬂammation and colon cancer. Immunity Inﬂammation Dis. (2016) 4:191–200.
+doi: 10.1002/iid3.105
+
+5. Thai AA, Solomon BJ, Sequist LV, Gainor JF, Heist RS. Lung cancer. Lancet (London
+England). (2021) 398:535–54. doi: 10.1016/s0140-6736(21)00312-3
+6. Xu K, Zhang C, Du T, Gabriel ANA, Wang X, Li X, et al. Progress of exosomes in the
+diagnosis and treatment of lung cancer. Biomedicine Pharmacotherapy = Biomedecine
+Pharmacotherapie. (2021) 134:111111. doi: 10.1016/j.biopha.2020.111111
+
+21. Seo M, Lee S-O, Kim J-H, Hong Y, Kim S, Kim Y, et al. MAP4-regulated dyneindependent trafﬁcking of BTN3A1 controls the TBK1-IRF3 signaling axis. Proc Natl
+Acad Sci United States America. (2016) 113:14390–5. doi: 10.1073/pnas.1615287113
+
+7. Jones GS, Baldwin DR. Recent advances in the management of lung cancer. Clin
+Med (London England). (2018) 18:s41–6. doi: 10.7861/clinmedicine.18-2-s41
+
+22. Subbiah E, Christian SL, Zu D, Licursi M, Komatsu Y, Pongnopparat T, et al.
+Suppression of IFN-induced transcription underlies IFN defects generated by activated
+Ras/MEK in human cancer cells. PloS One. (2012) 7:e44267. doi: 10.1371/
+journal.pone.0044267
+
+8. Forde PM, Chaft JE, Smith KN, Anagnostou V, Cottrell TR, Hellmann MD, et al.
+Neoadjuvant PD-1 blockade in resectable lung cancer. New Engl J Med. (2018)
+378:1976–86. doi: 10.1056/nejmoa1716078
+
+23. Afrache H, Gouret P, Ainouche S, Pontarotti P, Olive D. The butyrophilin (BTN)
+gene family: From milk fat to the regulation of the immune response. Immunogenetics.
+(2012) 64:781–94. doi: 10.1007/s00251-012-0619-z
+
+9. Tan S, Li D, Zhu X. Cancer immunotherapy: Pros, cons and beyond. Biomedicine
+Pharmacotherapy = Biomedecine Pharmacotherapie. (2020) 124:109821. doi: 10.1016/
+j.biopha.2020.109821
+
+24. Chen P, Liu Y, Wen Y, Zhou C. Non-small cell lung cancer in China. Cancer
+Commun (London England). (2022) 42:937–70. doi: 10.1002/cac2.12359
+
+10. Fang J, Lu Y, Zheng J, Jiang X, Shen H, Shang X, et al. Exploring the crosstalk
+between endothelial cells, immune cells, and immune checkpoints in the tumor
+microenvironment: New insights and therapeutic implications. Cell Death Dis.
+(2023) 14:586. doi: 10.1038/s41419-023-06119-x
+
+25. Cheng S, Li Z, Gao R, Xing B, Gao Y, Yang Y, et al. A pan-cancer single-cell
+transcriptional atlas of tumor inﬁltrating myeloid cells. Cell. (2021) 184:792–809.e23.
+doi: 10.1016/j.cell.2021.01.010
+
+11. Motz GT, Coukos G. The parallel lives of angiogenesis and immunosuppression:
+Cancer and other tales. Nat Rev Immunol. (2011) 11:702–11. doi: 10.1038/nri3064
+
+26. Taner H, Gong W, Lanzel EA, Debnath KC, Nör F, Okuyama K, et al. IL-1a
+expands SLC2A1highSPP1highIFNlow myeloid cells to drive immune escape and
+malignant transformation of precancers. Cancer Res. (2026) 86:4856–72.
+doi: 10.1158/0008-5472.can-25-4416
+
+12. Tian L, Goldstein A, Wang H, Ching Lo H, Sun Kim I, Welte T, et al. Mutual
+regulation of tumour vessel normalization and immunostimulatory reprogramming.
+Nature. (2017) 544:250–4. doi: 10.1038/nature21724
+
+27. Ikeda H, Kawase K, Nishi T, Watanabe T, Takenaga K, Inozume T, et al. Immune
+evasion through mitochondrial transfer in the tumour microenvironment. Nature.
+(2025) 638:225–36. doi: 10.1038/s41586-024-08439-0
+
+13. Zhang L, Xu J, Zhou S, Yao F, Zhang R, You W, et al. Endothelial DGKG promotes
+tumor angiogenesis and immune evasion in hepatocellular carcinoma. J Hepatol. (2024)
+80:82–98. doi: 10.1016/j.jhep.2023.10.006
+
+28. DeBerardinis RJ, Chandel NS. Fundamentals of cancer metabolism. Sci Adv. (2016)
+2:e1600200. doi: 10.1126/sciadv.1600200
+
+14. Amersfoort J, Eelen G, Carmeliet P. Immunomodulation by endothelial cells —
+partnering up with the immune system? Nat Rev Immunol. (2022) 22:576–88.
+doi: 10.1038/s41577-022-00694-4
+
+29. Pearce EL, Pearce EJ. Metabolic pathways in immune cell activation and quiescence. Immunity. (2013) 38:633–43. doi: 10.1016/j.immuni.2013.04.005
+
+15. Bao Y, Wang L, Shi L, Yun F, Liu X, Chen Y, et al. Transcriptome proﬁling revealed
+multiple genes and ECM-receptor interaction pathways that may be associated with
+breast cancer. Cell Mol Biol Lett. (2019) 24:38. doi: 10.1186/s11658-019-0162-0
+
+30. Vander Heiden MG, DeBerardinis RJ. Understanding the intersections between
+metabolism and cancer biology. Cell. (2017) 168:657–69. doi: 10.1016/j.cell.2016.12.039
+
+16. Fang J, Chen F, Liu D, Gu F, Chen Z, Wang Y. Prognostic value of immune
+checkpoint molecules in breast cancer. Bioscience Rep. (2020) 40:BSR20201054.
+doi: 10.1042/bsr20201054
+
+31. Angelin A, Gil-de-Gó mez L, Dahiya S, Jiao J, Guo L, Levine MH, et al. Foxp3
+reprograms T cell metabolism to function in low-glucose, high-lactate environments.
+Cell Metab. (2017) 25:1282–93.e7. doi: 10.1016/j.cmet.2016.12.018
+
+Frontiers in Immunology
+
+13
+
+frontiersin.org
+
+Song et al.
+
+10.3389/fimmu.2026.1989697
+
+32. Colegio OR, Chu N-Q, Szabo AL, Chu T, Rhebergen AM, Jairam V, et al.
+Functional polarization of tumour-associated macrophages by tumour-derived lactic
+acid. Nature. (2014) 513:559–63. doi: 10.1038/nature13490
+
+34. Kishton RJ, Barnes CE, Nichols AG, Cohen S, Gerriets VA, Siska PJ, et al. AMPK is
+essential to balance glycolysis and mitochondrial metabolism to control T-ALL cell
+stress and survival. Cell Metab. (2016) 23:649–62. doi: 10.1016/j.cmet.2016.03.008
+
+33. Ippolito L, Morandi A, Giannoni E, Chiarugi P. Lactate: A metabolic driver in the
+tumour landscape. Trends In Biochem Sci. (2019) 44:153–66. doi: 10.1016/
+j.tibs.2018.10.011
+
+35. Mills EL, Kelly B, Logan A, Costa ASH, Varma M, Bryant CE, et al. Succinate
+dehydrogenase supports metabolic repurposing of mitochondria to drive inﬂammatory
+macrophages. Cell. (2016) 167:457–70.e13. doi: 10.1016/j.cell.2016.08.064
+
+Frontiers in Immunology
+
+14
+
+frontiersin.org
+
+

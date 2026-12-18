@@ -1,0 +1,2439 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43151893），MEDLINE 只收录期刊论文
+# TITLE: Context-dependent trained immunity in respiratory infections: from immune reprogramming mechanisms to translational applications.
+# JOURNAL: Frontiers in immunology (2026)
+# DOI: 10.3389/fimmu.2026.1966923
+# AFFILIATIONS: Department of Pulmonary and Critical Care Medicine, The Affiliated Jiangning Hospital with Nanjing Medical University, Nanjing, China. | Department of Pulmonary and Critical Care Medicine, The Second Affiliated Hospital of Nanjing Medical University, Nanjing, China.
+# MATCHED: 杜兴冉(南京医科大学附属江宁医院（南京市江宁医院）/呼吸与危重症医学科,high); 冯旰珠(南京医科大学第二附属医院/呼吸与危重症医学科,high); 冯干珠(第二临床医学院/医疗-呼吸与危重症医学科,high); 冯旰珠(第二临床医学院/内科学（呼吸系病）（省级临床重点专科）,high)
+
+TYPE Review
+PUBLISHED 23 November 2026
+DOI 10.3389/fimmu.2026.1966923
+
+OPEN ACCESS
+EDITED BY
+
+Shahram Salek-Ardakani,
+Yz consulting, United States
+REVIEWED BY
+
+Julio Flores González,
+National Institute of Respiratory
+Diseases-Mexico (INER), Mexico
+Filiz Korkmaz,
+The University of Iowa, United States
+*CORRESPONDENCE
+
+Xingran Du
+[email-redacted]
+Ganzhu Feng
+[email-redacted]
+RECEIVED 13 August 2026
+REVISED 24 October 2026
+ACCEPTED 03 November 2026
+PUBLISHED 23 November 2026
+CITATION
+
+Deng Y, Zhu T, Qi L, Shu X, Du X
+and Feng G (2026) Context-dependent
+trained immunity in respiratory
+infections: from immune reprogramming
+mechanisms to translational applications.
+Front. Immunol. 17:1966923.
+doi: 10.3389/fimmu.2026.1966923
+COPYRIGHT
+
+© 2026 Deng, Zhu, Qi, Shu, Du and Feng.
+This is an open-access article distributed
+under the terms of the Creative
+Commons Attribution License (CC BY).
+The use, distribution or reproduction in
+other forums is permitted, provided the
+original author(s) and the copyright
+owner(s) are credited and that the
+original publication in this journal is
+cited, in accordance with accepted
+academic practice. No use, distribution
+or reproduction is permitted which does
+not comply with these terms.
+
+Context-dependent trained
+immunity in respiratory
+infections: from immune
+reprogramming mechanisms
+to translational applications
+Yaqian Deng 1, Tao Zhu 1, Lei Qi 1, Xinchen Shu 1 ,
+Xingran Du 2* and Ganzhu Feng 1*
+1
+Department of Pulmonary and Critical Care Medicine, The Second Afﬁliated Hospital of Nanjing
+Medical University, Nanjing, China, 2 Department of Pulmonary and Critical Care Medicine, The
+Afﬁliated Jiangning Hospital with Nanjing Medical University, Nanjing, China
+
+Respiratory infections impose a substantial global health burden, and host
+immune remodeling plays a key role in shaping infection progression. Trained
+immunity (TRIM) regulates innate immune memory through metabolic and
+epigenetic reprogramming, opening new avenues for the prevention and control
+of respiratory infections. Studies have demonstrated trained immune responses in
+bone marrow hematopoietic progenitors and pulmonary innate immune cells,
+while growing evidence suggests that pulmonary structural cells also exhibit
+immune memory-like features. The initial stimulus type, cell type and origin, and
+local pulmonary microenvironment jointly shape the functional outcomes of
+trained responses, which can enhance antimicrobial defense and tissue protection or induce excessive inﬂammation and lung tissue injury. This review integrates evidence from bacterial, viral, and fungal infections to systematically assess
+the translational potential of bacillus Calmette–Gué rin (BCG), bacterium-derived
+preparations, metabolic–epigenetic modulation, and targeted delivery strategies.
+Although some interventions have shown signiﬁcant beneﬁts in infection prevention, the extent to which TRIM contributes to these beneﬁts, clinical biomarkers for assessing trained immune states, and the safety of these interventions
+require further validation. Translating TRIM into clinical prevention and treatment
+of respiratory infections faces key challenges, including deﬁning the optimal
+timing and target populations for immune induction and modulation, so as to
+maximize anti-infective protection while avoiding excessive inﬂammation and
+aggravation of tissue injury.
+KEYWORDS
+
+clinical translation, epigenetic reprogramming, immunometabolism, respiratory
+infections, trained immunity
+
+Frontiers in Immunology
+
+01
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+Recent studies have further revealed that TRIM involves multilayered regulation spanning from the hematopoietic system to
+local tissues (Figure 1). Given the limited lifespan of many mature
+innate immune cells, some long-lasting trained responses may be
+maintained through the reprogramming of hematopoietic stem and
+progenitor cells (HSPCs), a process referred to as central TRIM (12,
+15). In parallel, peripheral TRIM may involve tissue-resident
+macrophages, epithelial cells, and other cell types. However,
+whether persistent functional alterations observed in certain structural and immune cells following microbial exposure meet the
+criteria for TRIM requires further investigation (12, 16).
+
+1 Introduction
+1.1 The need for immune regulation in the
+prevention and management of respiratory
+infections
+Respiratory infections remain among the leading contributors
+to the global burden of infectious diseases. According to the Global
+Burden of Disease Study 2023, lower respiratory infections (LRIs)
+were estimated to cause 2.5 million deaths (95% uncertainty
+interval: 2.2–2.8 million) (1). Older adults and immunocompromised individuals are particularly vulnerable to severe outcomes
+and mortality following respiratory infections (2, 3).
+Currently, antimicrobial agents and vaccines remain the cornerstone of infection prevention and control; however, antimicrobial resistance and pathogen evolution continue to pose challenges
+to their effectiveness (4–6). Some patients may develop persistent
+inﬂammation and immune dysfunction following infection, accompanied by an increased risk of secondary infections, highlighting the
+importance of host immune regulation in shaping disease outcomes
+(6). In this context, the long-term functional adaptation of innate
+immunity, particularly trained immunity (TRIM), has attracted
+increasing attention.
+
+1.3 Characteristics of TRIM shaped by the
+respiratory microenvironment
+The respiratory microenvironment is particularly relevant to
+TRIM, as repeated exposure to inhaled microorganisms requires
+coordinated regulation of pathogen defense, immune tolerance, and
+inﬂammatory responses to maintain tissue homeostasis (16–18).
+Anatomical and functional differences between the upper and lower
+respiratory tract further contribute to the heterogeneity of local
+immune responses (19). The local microenvironment, characterized
+by variations in oxygen availability, microbial exposure, and
+inﬂammatory signals, inﬂuences the functional states of alveolar
+macrophages (AMs) and airway epithelial cells and may consequently affect their responses to subsequent infections (16).
+Despite growing evidence of persistent innate immune
+reprogramming following respiratory infections, how cellular
+origin, pathogen exposure, and the local tissue environment inﬂuence the persistence and functional consequences of these responses
+remains incompletely understood. This review integrates the
+molecular mechanisms of TRIM with central and tissuespeciﬁc immune regulation, examines how different respiratory
+pathogens shape innate immune responses, and discusses the
+therapeutic potential and limitations of targeting TRIM, with
+particular emphasis on the balance between host protection
+and immunopathology.
+
+1.2 Trained immunity: an emerging
+paradigm of innate immune memory and
+its multilevel regulation
+Although immunological memory was traditionally considered
+a feature of adaptive immunity, the concept of TRIM proposed by
+Netea and colleagues challenged this view by highlighting the
+capacity of innate immune cells to acquire memory-like properties
+(7). More speciﬁcally, TRIM refers to persistent alterations in innate
+immune responsiveness to subsequent challenges, including heterologous stimuli, after the initial activation has subsided, with
+metabolic and epigenetic reprogramming contributing to these
+functional changes (8, 9). This distinguishes TRIM from transient
+priming and persistent inﬂammation, while changes in cellular
+differentiation or population composition alone are insufﬁcient to
+establish TRIM (9). Innate immune tolerance represents a distinct
+response pattern, generally characterized by reduced responsiveness
+upon restimulation (9). Trained immune responses can persist for
+weeks to months and enhance protection against subsequent
+infections, although their duration and functional consequences
+vary across experimental settings (9–11).
+TRIM is not a uniform or ﬁxed program; instead, diverse
+stimuli can shape functionally distinct trained states (12). This
+plasticity may contribute to host protection but also represents a
+major challenge for precise regulation during clinical translation.
+Depending on the nature and duration of the stimulus, the
+responding cell population, and the tissue microenvironment,
+trained immune responses may enhance antimicrobial defense or
+contribute to excessive inﬂammation and tissue injury (13, 14).
+Therefore, understanding the mechanisms underlying these divergent outcomes is essential for the safe therapeutic application
+of TRIM.
+
+Frontiers in Immunology
+
+2 Molecular mechanisms underlying
+TRIM in respiratory infections
+2.1 Metabolic–epigenetic coupling drives
+the establishment of TRIM in respiratory
+infections
+2.1.1 Metabolic reprogramming of glycolysis and
+oxidative phosphorylation
+Glycolytic reprogramming is a well-established metabolic feature of TRIM (20, 21). In the classical b-glucan-trained monocyte
+model, activation of the mechanistic target of rapamycin (mTOR)
+and hypoxia-inducible factor 1a (HIF-1a) promotes aerobic glycolysis, which contributes to the induction of TRIM (20). Other bglucan-trained macrophage models exhibit concurrent increases in
+
+02
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+FIGURE 1
+
+Induction, reprogramming, and context-dependent outcomes of trained immunity in respiratory infections. (A) Initial exposure: Pathogens, microbial
+products, and vaccines can initiate trained immunity (TRIM)-associated processes through pattern recognition receptors (PRRs) and cytokine
+signaling. (B) Central and peripheral reprogramming: Reprogramming of bone marrow hematopoietic stem and progenitor cells (HSPCs) can
+generate trained myeloid progeny that migrate to peripheral tissues; pulmonary immune and structural cells can also undergo local reprogramming.
+Metabolic and epigenetic changes contribute to these processes, although memory-like features in some cell types require functional validation.
+(C) Resting interval and secondary challenge: Training-associated changes can persist after initial activation subsides and inﬂuence responses to
+secondary challenge. (D) Context-dependent outcomes: Trained responses can enhance pathogen clearance, tissue protection, and repair or
+exacerbate inﬂammation and tissue injury. These outcomes are shaped by stimulus type and duration, cell type and origin, and the tissue
+microenvironment. Host age is another relevant contextual factor, although its speciﬁc effects on respiratory TRIM remain incompletely deﬁned. The
+dashed box on the right depicts innate immune tolerance as distinct from TRIM, characterized by reduced responsiveness upon restimulation.
+
+glycolysis and OXPHOS, accompanied by enhanced phagocytosis,
+reactive oxygen species (ROS) production, and antimicrobial
+activity (22). In murine models, intranasal administration of
+b-glucan nanoparticles enhanced both glycolytic and OXPHOS
+activity in macrophages, conferring heterologous protection against
+Escherichia coli and Streptococcus pneumoniae (S. pneumoniae)
+infections (23). Notably, b-glucan-induced training can counteract
+age-associated metabolic decline by enhancing glycolytic activity
+and mitochondrial OXPHOS, thereby remodeling macrophage
+gene expression proﬁles (24). Beyond b-glucan, bacterial pathogen-associated molecular patterns (PAMPs) can induce distinct
+metabolic adaptations in trained innate immune cells, with enhanced glycolysis reported in several experimental models (25–28).
+Importantly, OXPHOS is not exclusive to TRIM, as certain innate
+immune tolerance states also involve a greater reliance on oxidative
+metabolism (29). Overall, glycolytic and OXPHOS reprogramming
+are important metabolic features of TRIM, although their relative
+contributions vary according to the inducing stimulus and cell type.
+
+molecule involved in immune regulation (30). Recent studies have
+demonstrated that lactate serves as an important physiological
+carbon source for trained immune cells and can modulate cytokine
+production and immune functions through metabolic
+reprogramming (31). Further studies have identiﬁed lactate as a
+critical link between immunometabolism and epigenetic regulation.
+Lactate serves as a substrate for histone lactylation, particularly
+histone H3 lysine 18 lactylation (H3K18la), thereby enhancing
+chromatin accessibility and promoting the expression of proinﬂammatory genes, which contributes to the establishment of
+TRIM in monocytes and macrophages (32). Notably, lactate preexposure has been shown to induce persistent macrophage
+hyporesponsiveness to subsequent lipopolysaccharide (LPS) stimulation after a resting period, a phenomenon termed “trained
+immunosuppression” (33). Mechanistically, lactate fuels the tricarboxylic acid (TCA) cycle and promotes histone H3 lysine 27
+acetylation (H3K27ac), facilitating transcriptional repression of
+pro-inﬂammatory responses (33). In turn, pre-established TRIM
+may alter macrophage responses to lactate accumulation. In respiratory infection-associated lung injury models, b-glucan-induced
+TRIM was shown to enhance the adaptation of AMs to lactate
+accumulation through the AKT serine/threonine kinase 2 (AKT2)–
+pyruvate dehydrogenase kinase 1 (PDK1) signaling axis, thereby
+attenuating lactate-mediated immunosuppression and improving
+
+2.1.2 Lactate-mediated metabolic–epigenetic
+regulation
+Lactate, a product of glycolysis, is increasingly recognized
+not merely as a metabolic byproduct but also as a signaling
+
+Frontiers in Immunology
+
+03
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+acute lung injury outcomes (34). Together, these ﬁndings highlight
+the context-dependent effects of lactate-associated metabolic and
+epigenetic regulation on innate immune responses.
+
+is sufﬁcient to induce TRIM (40). Furthermore, monomethyl
+fumarate induces training in human monocytes, accompanied by
+mitochondrial activation (41). The ﬁndings further support that
+metabolic reprogramming not only contributes to epigenetic
+remodeling but may also sustain the functional capacity of trained
+immune cells.
+Succinate also accumulates in trained innate immune cells (42).
+Succinate serves as a competitive inhibitor of a-ketoglutarate (aKG)-dependent dioxygenases, inhibiting histone and DNA
+demethylase activities, thereby enhancing pro-inﬂammatory gene
+expression and consolidating the pro-inﬂammatory epigenetic
+imprints of TRIM (40, 43). By inhibiting prolyl hydroxylases,
+succinate stabilizes HIF-1a, which in turn promotes interleukin1b (IL-1b) transcription and glycolytic reprogramming while inducing histone-modifying enzyme expression, thereby integrating
+metabolism with epigenomic remodeling (40, 44, 45). In b-glucaninduced TRIM, b-glucan upregulates SDH expression, facilitating
+the conversion of succinate to fumarate and maintaining TCA cycle
+continuity, thereby supporting the fumarate–KDM5–H3K4me3
+axis (38). Notably, succinate alone did not enhance cytokine
+responses upon restimulation in the human monocyte model,
+unlike fumarate (40).
+
+2.1.3 Host metabolites participate in the
+regulation of TRIM
+2.1.3.1 Itaconate
+Itaconate is produced from the TCA cycle intermediate cisaconitate by aconitate decarboxylase 1 (ACOD1), encoded by the
+immune-responsive gene 1 (IRG1) (35). Inﬂammatory stimulation
+upregulates IRG1 expression, promoting itaconate accumulation in
+immune cells, particularly macrophages (35). In bacterium-induced
+TRIM, monophosphoryl lipid A (MPLA)-preconditioned macrophages accumulate itaconate through TCA cycle reprogramming,
+enhancing bactericidal activity against Pseudomonas aeruginosa (P.
+aeruginosa) within the acidic phagolysosomal compartment (36).
+Staphylococcus aureus (S. aureus) infection also induces macrophage mitochondrial stress, increasing IRG1 and itaconate production (37). Itaconate directly inhibits bacterial aldolase activity,
+disrupts glycolysis, and imposes metabolic stress on S. aureus,
+thereby restricting bacterial growth (37). Moreover, distinct pathogens induce divergent patterns of itaconate metabolism. Bacterial
+PAMPs can promote broader TCA cycle reprogramming, whereas
+fungal PAMPs predominantly induce selective itaconate accumulation (25). These differences may inﬂuence the antimicrobial effects
+of itaconate-mediated TRIM.
+In the context of sepsis-associated immune dysregulation, LPSinduced itaconate production contributes to innate immune tolerance in human monocytes through inhibition of succinate
+dehydrogenase (SDH) and subsequent succinate accumulation
+(38). Conversely, b-glucan-induced TRIM counteracts this tolerance by suppressing IRG1 expression and increasing SDH expression, thereby supporting TCA cycle function and enhancing
+responses to secondary stimulation (38). Importantly, the immunological effects of itaconate vary across different tissue environments. Recent studies have shown that, in contrast to its antiinﬂammatory effects reported in bone marrow-derived macrophages, itaconate promotes pro-inﬂammatory responses in tissueresident alveolar macrophages (TR-AMs) and exacerbates LPSinduced acute lung injury (39). These ﬁndings highlight the need
+to carefully evaluate how the pulmonary microenvironment shapes
+the immunological effects of itaconate before clinical translation.
+
+2.1.3.3 Proline and arginine
+Amino acid metabolic pathways have emerged as important
+regulators of TRIM by modulating cellular bioenergetics and
+inﬂammatory responses. In a murine model combining pneumonia
+virus of mice infection with ovalbumin sensitization, trained macrophages exhibited enhanced proline biosynthesis (46). Inhibition
+of this pathway prevented the establishment of the trained macrophage phenotype and alleviated subsequent allergic airway inﬂammation, whereas exogenous proline supplementation restored the
+trained state (46). These ﬁndings suggest that proline may serve as a
+critical metabolic node regulating TRIM in the respiratory tract.
+Arginine, as an important immunometabolic substrate, has been
+recently demonstrated to participate in the establishment of TRIM.
+During b-glucan training, arginine metabolism is enhanced in
+monocytes; arginine deprivation or arginase inhibition signiﬁcantly
+reduces interleukin-6 (IL-6) and tumor necrosis factor (TNF)
+production upon LPS restimulation (47). Arginine deprivation
+also decreased mitochondrial oxygen consumption without affecting glycolysis, indicating a role for arginine in TRIM-associated
+metabolic reprogramming (47). Arginase and inducible nitric oxide
+synthase (iNOS) compete for arginine, directing its metabolism
+toward ornithine and nitric oxide (NO) production, respectively,
+with reciprocal regulation between these pathways (48). However,
+the speciﬁc contribution of iNOS-derived NO to b-glucan-induced
+TRIM remains to be established.
+
+2.1.3.2 Fumarate and succinate
+Fumarate and succinate are TCA cycle intermediates that link
+metabolic reprogramming to epigenetic regulation in TRIM (38,
+40). In b-glucan-trained monocytes, glutaminolysis drives fumarate
+accumulation by anaplerotically replenishing the TCA cycle; fumarate in turn induces epigenetic reprogramming of monocytes
+through inhibition of lysine demethylase 5 (KDM5) histone
+demethylases, thereby reinforcing activating marks such as
+trimethylation of histone H3 lysine 4 (H3K4me3) at proinﬂammatory loci. More importantly, exogenous fumarate alone
+
+Frontiers in Immunology
+
+2.1.3.4 Glutamine and S-adenosylmethionine
+Glutamine and S-adenosylmethionine (SAM) contribute to TRIM
+through distinct metabolic functions: glutamine replenishes TCA cycle
+intermediates, whereas SAM provides methyl groups for epigenetic
+modiﬁcations (29, 49, 50). During b-glucan-induced TRIM,
+
+04
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+monocytes exhibit enhanced glutamine uptake and catabolism.
+Consistently, glutamine withdrawal or glutaminase inhibition impairs
+TRIM induction, demonstrating the essential role of glutamine metabolism in this process (40). Moreover, enhanced glutaminolysis
+generates a-KG, which provides precursors for the accumulation of
+pro-inﬂammatory metabolites such as fumarate and succinate, thereby
+sustaining the high glycolytic ﬂux required for TRIM (29, 51).
+As a major methyl donor, SAM serves as a key metabolic link
+between cellular metabolic status and epigenetic regulation. A high
+SAM/S-adenosylhomocysteine (SAH) ratio promotes activating histone modiﬁcations such as H3K4me3 and trimethylation of histone H3
+lysine 36 (H3K36me3), maintains chromatin accessibility at inﬂammatory genes including Il6 and Tnf, and thereby supports the maintenance of TRIM-associated functions (49, 52). Further studies revealed
+that Aurora kinase A (AurA), a serine/threonine kinase, regulates
+intracellular SAM metabolism through the mTOR–forkhead box O3
+(FOXO3)–glycine N-methyltransferase (GNMT) axis; inhibition of
+AurA decreases the SAM/SAH ratio and reduces activating histone
+modiﬁcations at inﬂammatory gene promoters, thereby impairing
+secondary responses of TRIM (49). Representative metabolites and
+their roles in TRIM-related regulation are summarized in Table 1.
+
+associated with TRIM (53, 54). Following initial stimulation, some
+histone modiﬁcations persist after stimulus withdrawal and may
+inﬂuence transcriptional responses upon secondary challenge (10, 54).
+Current studies on TRIM have primarily focused on histone
+methylation and acetylation. These histone modiﬁcations exhibit
+distinct functional distributions: H3K4me3 primarily marks active
+gene promoters, histone H3 lysine 4 monomethylation (H3K4me1)
+is enriched at distal enhancer regions, and H3K27ac is associated
+with open and active chromatin (54). Conversely, histone H3
+lysine 9 trimethylation (H3K9me3) and histone H3 lysine 27
+trimethylation (H3K27me3) are generally associated with repressive
+chromatin states and transcriptional silencing (55, 56). The functional consequences of repressive histone modiﬁcations depend on
+the inﬂammatory context. In allergic airway inﬂammation,
+H3K27me3 demethylase lysine demethylase 6B (KDM6B) is upregulated in monocytes from house dust mite-sensitized children,
+leading to reduced H3K27me3 levels and subsequent derepression
+of pro-inﬂammatory genes, thereby establishing a persistent proinﬂammatory epigenetic memory that correlates with recurrent
+allergic symptoms (57). In contrast, during secondary bacterial
+infections following viral infection, loss of SET domain bifurcated
+2 (SETDB2) reduces H3K9me3 levels, enhancing bacterial clearance
+and alleviating pulmonary tissue injury (58). In LPS-induced
+endotoxin tolerance models, G9a (histone methyltransferase
+EHMT2)-dependent H3K9 methylation contributes to TNF transcriptional silencing and reduced responsiveness to subsequent LPS
+stimulation (59). These examples illustrate context-dependent epigenetic regulation of inﬂammatory responses; histone changes
+alone are insufﬁcient to establish TRIM.
+
+2.2 Epigenetic remodeling: molecular
+imprints of respiratory TRIM memory
+2.2.1 Histone modiﬁcations: dynamic functional
+imprints of respiratory TRIM memory
+Histone modiﬁcations regulate chromatin accessibility and gene
+transcription and are central to the epigenetic reprogramming
+
+TABLE 1
+
+Representative metabolites linking metabolic remodeling to epigenetic regulation of TRIM.
+
+Metabolite
+
+Major source/key
+metabolic node
+
+Metabolic–
+epigenetic
+mechanisms
+
+Effects on training
+and related
+responses
+
+Experimental context
+
+References
+
+Lactate
+
+Lactate dehydrogenasemediated conversion of
+pyruvate to lactate
+
+H3K18la-associated training;
+H3K27ac-associated
+immunosuppressive
+programming
+
+Enhanced trained cytokine
+responses; LPS tolerance after
+lactic acid pre-exposure
+
+Improved AM adaptation to
+lactate in experimental lung
+injury
+
+(30–34)
+
+Itaconate
+
+ACOD1-mediated
+conversion of cis-aconitate
+
+Regulates SDH activity and
+inﬂammatory metabolic states
+
+Context-dependent
+antimicrobial effects and
+tolerance regulation
+
+MPLA-associated antimicrobial
+responses; resident-AM
+inﬂammation in acute lung
+injury
+
+(35–39)
+
+Fumarate
+
+Accumulation through
+glutamine-derived
+anaplerosis into the TCA
+cycle
+
+Inhibits KDM5 histone
+demethylases, promoting
+H3K4me3 enrichment
+
+Promotes TRIM induction
+and enhanced cytokine
+responses
+
+Human monocyte training;
+infection resistance in
+Caenorhabditis elegans
+
+(40, 41)
+
+Succinate
+
+TCA cycle intermediate
+accumulated during
+trained metabolic states
+
+Can inhibit a-KG-dependent
+dioxygenases; stabilizes HIF-1a
+
+Succinate alone did not
+enhance recall cytokine
+responses
+
+Monocyte training and LPSstimulated macrophage models
+
+(38, 40, 43, 44,
+132)
+
+Glutamine
+
+Glutaminase-mediated
+glutamate production and
+TCA-cycle anaplerosis
+
+Supports fumarate
+accumulation and KDM5
+inhibition
+
+Supports b-glucan-induced
+training
+
+b-Glucan-trained human
+monocytes
+
+(29, 40, 50, 51)
+
+SAM
+
+Generated by methionine
+adenosyltransferases
+
+Provides methyl groups for
+H3K4me3 and H3K36me3
+
+Supports trained cytokine
+responses
+
+b-Glucan-trained mouse
+macrophages
+
+(49, 52)
+
+Findings derive from distinct experimental models; trained responses, innate immune tolerance, and acute inﬂammatory effects should be distinguished. Monomethyl fumarate was used in the
+experiments reported in reference 41.
+TRIM, trained immunity; H3K18la, histone H3 lysine 18 lactylation; H3K27ac, histone H3 lysine 27 acetylation; LPS, lipopolysaccharide; AM, alveolar macrophage; ACOD1, aconitate
+decarboxylase 1; SDH, succinate dehydrogenase; MPLA, monophosphoryl lipid A; TCA, tricarboxylic acid cycle; KDM5, lysine demethylase 5; H3K4me3, histone H3 lysine 4 trimethylation; aKG, a-ketoglutarate; HIF-1a, hypoxia-inducible factor 1a; SAM, S-adenosylmethionine; H3K36me3, histone H3 lysine 36 trimethylation.
+
+Frontiers in Immunology
+
+05
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+inﬂammatory chemokine locus) uses contacts enabled by threedimensional chromatin architecture to direct the WD repeat-containing protein 5–mixed-lineage leukemia protein 1 (WDR5–MLL1)
+complex to chemokine promoters, enhancing H3K4me3 deposition
+and epigenetic priming (73, 74). Among the various lncRNAs
+implicated in TRIM regulation, tuberculosis resister-derived
+CLOCK regulator 1 (TRCR1) has emerged as an exosomal mediator
+linking pulmonary and systemic immune responses (75). The
+Mycobacterium tuberculosis (Mtb)-secreted protein MPT53 induces
+lung epithelial cells to release TRCR1-enriched exosomes (75). In
+monocytes, TRCR1 interacts with the RNA-binding protein fragile X
+messenger ribonucleoprotein 2 (FXR2) to stabilize circadian locomotor output cycles kaput (CLOCK) mRNA and enhance its expression
+(75). CLOCK promotes histone H3 lysine 9 acetylation (H3K9ac) and
+histone H3 lysine 14 acetylation (H3K14ac) enrichment at immune
+gene promoters, increasing chromatin accessibility and facilitating
+the establishment of TRIM (75). In addition, lncRNAs can restrain
+trained responses. AMANZI promotes interleukin-37 (IL-37) transcription through long-range chromatin contacts, thereby limiting
+IL-1b expression and the induction of TRIM (76).
+MicroRNAs (miRNAs) are a class of small non-coding RNAs
+that regulate gene expression post-transcriptionally by binding to
+the 3′ untranslated regions of target mRNAs (77). miRNAs primarily regulate the metabolic–epigenetic axis of TRIM by targeting
+and promoting the degradation of speciﬁc mRNAs. Among these
+regulators, miR-9-5p functions as a positive modulator of TRIM by
+targeting the metabolic enzyme isocitrate dehydrogenase (NAD+) 3
+catalytic subunit alpha (IDH3a), suppressing its expression and
+resulting in the accumulation of fumarate (70). Fumarate subsequently inhibits KDM5 activity, promoting the persistence of
+H3K4me3 and reinforcing the trained immune state (70).
+Moreover, several miRNAs, including miR-146a, miR-155, and
+miR-221, have been shown to regulate innate immune cell tolerance
+by targeting key components of Toll-like receptor (TLR) signaling
+pathways, modulating the expression of pro- and anti-inﬂammatory mediators, and inﬂuencing chromatin remodeling processes
+(78). Dysregulation of these miRNAs may also contribute to
+immune paralysis following respiratory infections and increase
+susceptibility to secondary infections (79). Together, histone modiﬁcations, DNA methylation, and non-coding RNAs constitute
+interconnected layers of epigenetic regulation associated with
+TRIM (Figure 2), although their contributions to the persistence
+of trained responses may vary across experimental contexts.
+
+Although histone modiﬁcations contribute to TRIM, their
+reversibility and potential dilution during cell division raise questions about how trained states are maintained over time (60). A
+proposed model links histone modiﬁcation-mediated activation to
+persistent DNA methylation changes that may help sustain longterm TRIM (60).
+
+2.2.2 DNA methylation and the persistence of
+TRIM
+A temporal epigenetic model proposes that histone modiﬁcations contribute to TRIM induction, while persistent DNA hypomethylation helps maintain trained states (60). Initial activating
+histone marks may facilitate locus-speciﬁc DNA demethylation,
+creating a permissive scaffold for their rapid re-establishment
+upon secondary challenge (60, 61). Whether this regulatory
+sequence is shared across training stimuli and cell types remains
+to be established.
+In a human monocyte bacillus Calmette–Gué rin (BCG)-training
+model, H3K27ac changes preceded DNA methylation remodeling,
+linking the two epigenetic layers (62). The same study identiﬁed a
+BCG-associated methylation signature in circulating monocytes more
+than a year after neonatal vaccination (62). In adults, whole-blood
+methylation changes over 90 days were associated with enhanced
+cytokine responses of peripheral blood mononuclear cells to heterologous stimulation (63). DNA methylation is regulated by complementary enzymatic processes: ten-eleven translocation (TET)
+dioxygenases initiate demethylation by oxidizing methylated cytosines (64). Furthermore, ubiquitin-like with PHD and RING ﬁnger
+domains 1 (UHRF1)-dependent recruitment of DNA methyltransferase 1 (DNMT1) supports the transmission of existing methylation
+patterns during replication (65, 66). These processes provide a
+potential basis for the establishment and persistence of TRIMassociated DNA methylation patterns.
+Metabolic reprogramming may further contribute to the establishment and maintenance of DNA methylation states through
+regulation of chromatin-modifying enzymes (60, 67). TET
+dioxygenases rely on a-KG as a cofactor to facilitate DNA demethylation (51). During TRIM induction, enhanced glutaminolysis
+increases intracellular a-KG levels through TCA cycle remodeling;
+however, the concomitant accumulation of TCA intermediates can
+competitively inhibit a-KG-dependent dioxygenases (40, 68–70).
+Therefore, epigenetic remodeling is determined by the dynamic
+balance between a-KG availability and inhibitory metabolites
+rather than by a-KG accumulation alone.
+
+2.2.3 Non-coding RNA-mediated regulation of
+TRIM
+
+3 Coordinated regulation of
+respiratory TRIM by central
+hematopoietic and local tissue
+responses
+
+Long non-coding RNAs (lncRNAs) are regulatory RNA molecules longer than 200 nucleotides that lack protein-coding capacity
+(71, 72). By serving as molecular scaffolds, lncRNAs facilitate the
+assembly of chromatin-remodeling complexes and orchestrate epigenetic modiﬁcations (73). Recent studies have revealed that immune
+gene promoter-associated lncRNAs represent an important class of
+regulatory molecules that contribute to the epigenetic regulation of
+TRIM. Among these, UMLILO (upstream master lncRNA of the
+Frontiers in Immunology
+
+3.1 Central TRIM: HSPC-mediated
+hematopoietic reprogramming
+TRIM was initially characterized as a property of mature
+myeloid cells. However, the short lifespan of circulating monocytes
+
+06
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+FIGURE 2
+
+Multilayered epigenetic regulation of trained immunity. (A) Histone modiﬁcations: H3K4me3 primarily marks active gene promoters, H3K4me1 is
+enriched at enhancer regions, and H3K27ac is associated with enhancer activation. (B) DNA methylation: A proposed model of long-term
+maintenance suggests that initial activating histone marks may facilitate locus-speciﬁc DNA demethylation; hypomethylation retained during the
+resting phase may facilitate the re-establishment of activating histone marks upon restimulation. The applicability of this model across stimuli and
+cell types remains to be established. (C) Non-coding RNA regulation: The long non-coding RNA (lncRNA) UMLILO directs the WDR5–MLL1 complex
+to chemokine promoters, promoting H3K4me3 deposition and epigenetic priming. In b-glucan-trained monocytes, microRNA (miRNA) miR-9-5p
+suppresses IDH3a expression, promoting fumarate accumulation and reducing KDM5 activity, thereby enhancing H3K4me3 enrichment at target
+gene promoters. H3K4me3, histone H3 lysine 4 trimethylation; H3K4me1, histone H3 lysine 4 monomethylation; H3K27ac, histone H3 lysine 27
+acetylation; CpG, cytosine–phosphate–guanine; UMLILO, upstream master lncRNA of the inﬂammatory chemokine locus; WDR5, WD repeatcontaining protein 5; MLL1, mixed-lineage leukemia protein 1; IDH3a, isocitrate dehydrogenase (NAD+) 3 catalytic subunit alpha; KDM5, lysine
+demethylase 5.
+
+could not fully explain protective effects lasting several months. The
+discovery that TRIM can also be established in HSPCs helped
+explain this persistence (80). Kaufmann and colleagues demonstrated that BCG vaccination reprograms bone marrow hematopoietic stem cells (HSCs) via an interferon-g (IFN-g)-dependent
+pathway, promotes proliferation of Lin−Sca-1+c-Kit+ (LSK) cells,
+and induces multipotent progenitors (MPPs) to differentiate toward
+the myeloid lineage, thereby driving the hematopoietic system
+to generate “trained” monocytes/macrophages with speciﬁc
+transcriptomic and epigenomic signatures, ultimately mediating
+TRIM (81). Similarly, b-glucan reshapes the metabolic state of
+bone marrow progenitors through IL-1b and granulocyte–macrophage colony-stimulating factor (GM-CSF) signaling, promoting
+the expansion of CD41+ HSCs and multipotent progenitor 3
+(MPP3) myeloid progenitors, thereby improving survival during
+pulmonary infections (82). b-glucan derived from Candida albicans
+(C. albicans) activates bone marrow HSPCs through dendritic cellassociated C-type lectin 1 (Dectin-1) signaling and, together with
+TLR pathways, promotes trained macrophage generation, enhancing cytokine production and antimicrobial activity against invasive
+candidiasis (83). In contrast, Mtb can impair TRIM responses by
+activating type I interferon (IFN-I) signaling in HSCs (84). This
+pathway induces iron metabolism dysregulation, mitochondrial
+
+Frontiers in Immunology
+
+membrane depolarization, and myeloid progenitor cell death,
+ultimately compromising host protective responses against Mtb
+infection (84). Collectively, these ﬁndings indicate that stimulusdependent HSPC reprogramming can enhance or impair the
+protective functions of downstream myeloid cells.
+
+3.2 Peripheral regulation: trained immune
+responses in local tissues
+3.2.1 TRIM features of immune cells
+AMs are the key effector cells of pulmonary TRIM. Pre-existing
+TR-AMs maintain alveolar homeostasis, whereas recruited monocytes can differentiate into monocyte-derived AMs (Mo-AMs)
+during inﬂammation, altering the composition and function of
+the AM compartment (85–87). In mice, intranasal adenoviral
+vector stimulation induces memory in TR-AMs through CD8+ T
+cell-derived IFN-g, enhancing chemokine production and neutrophil recruitment during secondary S. pneumoniae infection (88). In
+a murine SARS-CoV-2 recovery model, airway-resident AMs
+acquire antiviral epigenetic memory that depends on viral pattern
+recognition and IFN-I signaling (89). A study using a mouse model
+of inﬂuenza infection has shown that TR-AMs undergo limited
+
+07
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+stage. How NK-cell memory is maintained and whether it can be
+harnessed to protect against human respiratory infections remain to
+be established.
+Dendritic cells (DCs) have also been reported to acquire innate
+memory-like features in a murine model of respiratory cryptococcal
+infection (101). Immunization with the IFN-g-producing H99g
+strain induces an M1-like DC phenotype and enhances cytokine
+recall responses after infection clearance; methyltransferase inhibitors suppress these responses, supporting a role for histone
+modiﬁcations (101). These ﬁndings extend evidence for innate
+immune memory to DCs in the context of respiratory fungal
+infection. Subsequent studies further revealed that, during respiratory syncytial virus (RSV) infection in mice, thymic stromal
+lymphopoietin (TSLP) drives epigenetic reprogramming of DCs,
+leading to the acquisition of a trained immune state characterized
+by increased expression of costimulatory molecules and proinﬂammatory cytokines (102). Adoptive transfer of these bone
+marrow-derived dendritic cells (BMDCs) exacerbates allergic disease, linking early-life respiratory infection to subsequent maladaptive immune responses (102). Therefore, DC reprogramming may
+inﬂuence the outcomes of TRIM in the respiratory tract.
+Neutrophils also contribute to trained immune responses
+during respiratory infections. In healthy adults, BCG vaccination
+induces neutrophil functional reprogramming, with enhanced antimicrobial activity and altered H3K4me3 proﬁles detectable three
+months after vaccination (103). In mice, neutrophils contribute to
+the establishment of BCG-associated protection against pulmonary
+Mtb infection, although this early protection does not require
+nucleotide-binding oligomerization domain-containing protein 2
+(NOD2)-dependent TRIM (104). b-glucan-induced TRIM promotes the generation of a regulatory neutrophil subset, which is
+recruited to the lung by retinoic acid receptor-related orphan
+receptor gt (RORgt)-positive T cells (105). These neutrophils
+promote disease tolerance to IAV infection, preserving lung
+tissue integrity and improving survival without reducing viral
+burden (105). Beyond their intrinsic reprogramming, neutrophil
+accumulation is also regulated by trained AMs: KLF4 depletion
+in these macrophages impairs efferocytosis and increases pulmonary neutrophil accumulation and activation (93). Notably,
+trained neutrophils may contribute to the respiratory TRIM network by modulating the functions of neighboring immune cells,
+such as T cells (73). However, their speciﬁc transcriptional signatures and subset heterogeneity remain to be fully elucidated
+(106, 107). Therefore, therapeutic strategies targeting neutrophilassociated TRIM should balance antimicrobial protection and
+tissue preservation.
+In recent years, innate lymphoid cells (ILCs) have been increasingly recognized as critical regulators of mucosal immunity (108).
+They rapidly produce immunoregulatory cytokines and contribute
+to the shaping of adaptive immune responses through interactions
+with other immune cell populations (109–111). In addition, certain
+ILC subsets can exhibit long-lasting memory-like responses. For
+example, infection-induced ILC1s can persist in tissues and produce
+enhanced IFN-g upon secondary stimulation, contributing to antibacterial and antiviral defense (112, 113). In mice, allergen- or
+interleukin-33 (IL-33)-activated ILC2s can acquire memory-like
+
+epigenetic alterations following inﬂuenza A virus (IAV) infection,
+whereas Mo-AMs are recruited to the lung through a C-C chemokine receptor 2 (CCR2)-dependent pathway after inﬂuenza infection (90). These recruited Mo-AMs produced increased IL-6 and
+enhanced protection against secondary S. pneumoniae infection one
+month after inﬂuenza (90). Although Mo-AMs persisted at two
+months, their enhanced IL-6 production and antibacterial protection were no longer evident (90). Beyond this time-dependent
+antibacterial protection, Mo-AMs can also contribute to adverse
+outcomes during viral infection. In another mouse study, both naïve
+and inﬂammation-experienced bone marrow monocyte-derived
+AMs worsened IAV disease and displayed a pro-inﬂammatory
+phenotype (91). During aging, these cells progressively replaced
+fetal monocyte-derived AMs and contributed to greater disease
+severity (91). Therefore, the translational application of AM-based
+TRIM requires careful consideration of cellular origin, timing of
+infection, metabolic state, and age-related factors to balance antimicrobial protection against inﬂammatory injury.
+In mice, intranasal low-dose LPS induces AM training involving
+IFN-I signaling, fatty acid oxidation, and glutaminolysis, enhancing
+responsiveness to subsequent infections (92). However, adoptive
+transfer of trained AMs increased bacterial burden and tissue
+damage upon subsequent pneumococcal infection (92). Another
+mouse study found that repeated exposure to LPS or P. aeruginosa
+expanded a proresolving TR-AM subset with increased resistance to
+cell death and enhanced efferocytosis, promoting injury resolution
+(93). The transcription factor Krüppel-like factor 4 (KLF4) promotes this proresolving phenotype by upregulating the efferocytosis
+receptor MER proto-oncogene tyrosine kinase (MERTK) (93).
+Beyond AMs, prior Nippostrongylus brasiliensis infection induced
+local training of nerve- and airway-associated macrophages
+(NAMs), a subset of interstitial macrophages, promoting disease
+tolerance to subsequent inﬂuenza infection through reduced tissue
+injury without lowering viral burden (94). Together, these studies
+suggest that local macrophage training can inﬂuence infection
+outcomes by altering antimicrobial responses or enhancing
+tissue protection.
+In recent years, the memory-like properties of natural killer
+(NK) cells have emerged as an important complement to the study
+of innate immune memory. Mouse NK cells exhibit memory-like
+characteristics, whereby they return to a quiescent state after initial
+activation but display enhanced IFN-g production upon secondary
+stimulation (95–97). Subsequent studies identiﬁed cytokine-induced memory-like NK cells in humans, which produce IFN-g to
+facilitate pathogen clearance and exhibit enhanced responses upon
+re-exposure (98). In addition, BCG vaccination can confer memorylike features on human NK cells, resulting in increased production
+of pro-inﬂammatory cytokines upon secondary stimulation (99). S.
+pneumoniae infection can also induce long-lasting, speciﬁc, and
+protective NK cell memory (100). Following infection, NK cells
+undergo transcriptional and functional reprogramming, generating
+distinct memory subsets with enhanced proliferative capacity that
+can further activate surrounding endogenous NK cells (100).
+Notably, unlike TRIM, S. pneumoniae-induced NK cell memory
+exhibits antigen speciﬁcity. Currently, research on NK cell-mediated immune memory in respiratory infections remains at an early
+
+Frontiers in Immunology
+
+08
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+pretreatment of lung epithelial A549 cells with b-glucan or
+muramyl dipeptide enhances subsequent IL-6 and interleukin-8
+(IL-8) responses to S. aureus stimulation, accompanied by increased
+H3K27ac, suggesting that epithelial cells may acquire TRIM-like
+responses through epigenetic reprogramming (126). Similarly,
+Lactococcus lactis pre-exposure enhances A549 IL-6 and IL-8
+responses to subsequent S. aureus challenge, extending these
+observations to a live bacterial stimulus (126). In mice recovering
+from IAV infection, alveolar type II epithelial cells (AECII) exhibit
+sustained transcriptional changes associated with altered chromatin
+accessibility, affecting proliferation and intensifying interferonrelated responses to secondary S. pneumoniae infection in a
+serotype-dependent manner (127). These ﬁndings further suggest
+that TRIM-like mechanisms may also contribute to the responses of
+respiratory epithelial cells upon subsequent viral or bacterial challenges.
+Currently, investigations into TRIM in stromal cells remain at
+an early stage. Although human lung ﬁbroblasts have been reported
+to retain inﬂammatory memory and exhibit enhanced responses
+upon secondary exposure, the study employed a 24-hour washout
+period between two stimulations, which may be insufﬁcient to
+demonstrate durable trained effects after restoration of cellular
+homeostasis (128). Human microvascular endothelial cells infected
+with Middle East respiratory syndrome coronavirus exhibit upregulation of pro-inﬂammatory cytokines, accompanied by timedependent differential expression of glycolytic enzymes and various
+epigenetic regulatory enzymes (129). These transcriptomic features
+are consistent with the characteristic metabolic and epigenetic
+reprogramming patterns associated with TRIM (129). However,
+these conclusions were derived primarily from analyses of public
+transcriptomic datasets, and further in vitro and in vivo functional
+studies are required to validate the biological relevance of TRIM in
+endothelial cells (129).
+Collectively, central hematopoietic reprogramming and local
+tissue responses can both shape respiratory TRIM. Persistent
+changes in HSPCs inﬂuence myeloid cell production and function,
+while the pulmonary microenvironment further modulates immune
+and structural cell responses, contributing to outcomes that depend
+on cellular origin and tissue context.
+
+properties and exhibit enhanced responses to subsequent exposure
+to unrelated allergens, exacerbating allergic lung inﬂammation
+(114). Moreover, ILC3s have been shown to enhance intestinal
+defense through TRIM mechanisms (115). Current studies have
+demonstrated that ILC3s reside in mucosal barrier tissues, including
+the lung, where they rapidly produce cytokines to coordinate
+inﬂammatory responses and provide essential protection at barrier
+surfaces (116). In the context of respiratory infections, ILC3s have
+been implicated in regulating host defense against pulmonary
+pathogens. During pulmonary Mtb infection, ILC3-derived interleukin-17 and interleukin-22 contribute to early host defense (117).
+However, whether the rapid accumulation and effector functions of
+ILC3s during tuberculosis infection involve TRIM mechanisms
+remains to be elucidated.
+gd T cells exhibit both innate-like and adaptive immune
+characteristics and can develop pathogen-speciﬁc memory as well
+as TRIM-like responses to heterologous stimuli (118, 119). For
+example, measles–mumps–rubella vaccination and BCG vaccination have been shown to induce transcriptional and functional
+alterations associated with TRIM-like responses in gd T cells (119,
+120). In particular, BCG vaccination induces transcriptional
+reprogramming of human gd T cells, enhancing their responsiveness to heterologous bacterial and fungal stimuli (121). Moreover,
+RSV infection induces pulmonary gd T cell expansion and metabolic reprogramming in mice (122). These reprogrammed gd T cells
+can activate pulmonary antigen-presenting cells and promote the
+generation of SARS-CoV-2-reactive T cells through cross-priming,
+thereby providing heterologous protection (122). Although these
+studies provide evidence for TRIM-like phenomena in gd T cells,
+the underlying epigenetic and molecular mechanisms remain
+incompletely understood and require further investigation.
+
+3.2.2 Contribution of structural cells to
+respiratory TRIM
+Beyond immune cells, structural cells can also undergo epigenetic reprogramming in response to infection or inﬂammatory
+stimuli. Bronchial epithelial cells (BECs), which serve as the ﬁrst
+line of defense in the airway, can acquire trained immune characteristics following exposure to microbial components (123). In vitro
+studies have shown that ﬂagellin priming enhances pro-inﬂammatory cytokine responses in human BECs upon secondary challenge,
+an effect that is dependent on histone modiﬁcations (123).
+Subsequent in vitro studies from the same group showed that
+ﬂagellin pre-exposure differentially modiﬁes BEC responses to
+fungal pathogens, potentially relevant to sequential bacterial and
+fungal colonization in cystic ﬁbrosis (124). These ﬁndings suggest
+that BECs may adapt to fungal challenges through differential
+inﬂammatory regulation, potentially contributing to immune
+homeostasis in chronic airway diseases.
+Beyond epithelial memory-like responses, TRIM can also protect epithelial cells through myeloid–epithelial crosstalk (125). In a
+murine lung injury model, b-glucan-trained AMs promote resolvin
+D1 production, which induces epithelial sirtuin 1 (SIRT1) expression via formyl peptide receptor 2 (Fpr2) signaling, reducing
+epithelial apoptosis (125). Furthermore, studies have shown that
+
+Frontiers in Immunology
+
+4 Heterogeneous features of TRIM
+induced by respiratory pathogens and
+stimuli
+4.1 Bacterial infections
+4.1.1 BCG: a classical model for systemic TRIM
+induction
+BCG, an attenuated strain of Mycobacterium bovis used clinically since 1921, is one of the most extensively studied inducers of
+TRIM (130, 131). In monocytes, BCG-induced training involves
+NOD2 signaling and AKT/mTOR-dependent metabolic–epigenetic
+reprogramming, enhancing cytokine responses to subsequent
+
+09
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+immune memory, low-dose pneumococcal endopeptidase O
+(PepO) can induce protective TRIM through macrophage epigenetic reprogramming (140). Trained macrophages secrete complement component 3 (C3), which activates peritoneal B cells and
+enhances their bactericidal capacity (140). Trained macrophagederived granulocyte colony-stimulating factor (G-CSF) also contributes to PepO-induced central training (140). Together, these
+mechanisms confer broad protection against multiple pathogens in
+mice (140). Conversely, pneumococcal virulence factors can also
+alter host histone modiﬁcations in ways that favor bacterial survival
+(141). Pneumolysin, a pore-forming cytotoxin, disrupts epithelial
+tight junction integrity and induces DNA damage, while pyruvate
+oxidase SpxB contributes to pneumolysin release (142, 143).
+Pneumolysin and SpxB-derived hydrogen peroxide promote host
+protein phosphatase 1 (PP1) activation and histone H3 serine 10
+(H3S10) dephosphorylation, favoring intracellular pneumococcal
+survival (141). Together, these ﬁndings link pneumococcal infection
+outcomes to prior epithelial imprinting, protective innate training,
+and pathogen-driven histone changes, which represent distinct
+forms of host–pathogen regulation.
+
+unrelated microbial stimuli (131, 132). Furthermore, BCG reshapes
+the bone marrow hematopoietic niche and promotes myeloid
+skewing of MPPs, generating macrophages with enhanced protective capacity against Mtb infection (81). Clinical studies further
+suggest that BCG vaccination may reduce the incidence of acute
+respiratory infections in older adults and enhance cross-protection
+against viral infections (133, 134). A recent study showed that
+subcutaneous BCG vaccination in mice upregulates major histocompatibility complex class II (MHC II) expression on skin-derived
+ILC1s and promotes their migration to the lung, where they present
+inﬂuenza virus antigens and prime T helper 1 (Th1) responses,
+supporting antiviral protection through a skin–lung axis (135).
+Collectively, these ﬁndings indicate that BCG enhances host defense
+against respiratory infections through multilayered immune
+reprogramming. However, the extent to which these mechanisms
+mediate BCG-associated protection against respiratory infections in
+humans remains to be established.
+
+4.1.2 Mtb: induction of TRIM and host immune
+remodeling
+Mtb can modulate macrophage glucose metabolism and exploit
+host lipids to support its intracellular persistence and replication
+(136). TRIM induction offers a potential means of strengthening
+antimycobacterial defense. BCG reprograms HSCs to generate
+macrophages with enhanced protective capacity against Mtb infection (81). b-Glucan also protects mice against pulmonary Mtb
+infection through IL-1-dependent signaling, accompanied by
+HSPC expansion and increased myelopoiesis (137). A review of
+epidemiological and mechanistic evidence further proposed that
+BCG-induced TRIM may contribute to early Mtb clearance, with
+potential implications for tuberculosis prevention (138). Beyond
+BCG and b-glucan, Mtb-derived molecules and host cytokines can
+also induce TRIM. Mtb-secreted MPT53 induces TRCR1-enriched
+exosome release from pulmonary epithelial cells, promoting monocyte epigenetic reprogramming through the TRCR1–FXR2–
+CLOCK axis and enhancing antimycobacterial TRIM (75). In
+addition, prior exposure to interleukin-4 (IL-4) and interleukin13 (IL-13) induces innate training in human and murine macrophages in vitro, enhancing pro-inﬂammatory cytokine responses to
+subsequent mycobacterial stimulation (139). Collectively, these
+ﬁndings support further investigation of metabolic and epigenetic
+modulation of TRIM for tuberculosis prevention.
+
+4.1.4 S. aureus: infection-associated metabolic
+remodeling and cross-tissue immune regulation
+Studies of S. aureus illustrate how metabolic and epigenetic
+regulation can strengthen trained antibacterial responses, while
+bacterial metabolic adaptation can impair this protection (144,
+145). Listeria-derived peptidoglycan skeleton (pBLP) induces macrophage training, enhancing phagocytosis and secondary cytokine
+responses (26). It also protects mice against S. aureus infection
+without pathogen-speciﬁc antigens and improves protection against
+methicillin-resistant Staphylococcus aureus (MRSA) when combined with a subunit vaccine (26). IFN-g also induces training in
+human monocytes through mechanistic target of rapamycin complex 1 (mTORC1)-dependent glutaminolysis and fumarate-associated epigenetic remodeling, enhancing subsequent MRSA killing
+(144). Beyond monocytes and macrophages, b-glucan or
+Lactococcus lactis pretreatment enhances subsequent S. aureusinduced IL-6 and IL-8 responses in human osteoblast-like MG-63
+cells and lung epithelial A549 cells in vitro (126). Conversely,
+S. aureus small-colony variants (SCVs) can impair host training
+by upregulating fumarate hydratase (fumC) and depleting local
+fumarate (145, 146). In a mouse skin infection model, this adaptation impaired protection against secondary S. aureus challenge
+(145, 146).
+Beyond antimicrobial defense, cutaneous S. aureus infection
+induces long-lasting epigenetic and metabolic changes in bone
+marrow eosinophils in mice, exacerbating subsequent allergeninduced lung inﬂammation (147). IL-33 and complement component 5a (C5a) contribute to this eosinophil reprogramming and the
+pulmonary allergic response (147). These ﬁndings suggest that
+infection-induced eosinophil memory can link prior skin infection
+to heightened pulmonary inﬂammation. Its relevance to respiratory
+infection outcomes remains to be established.
+
+4.1.3 S. pneumoniae: interactions between
+pathogen-derived stimuli and host immune
+regulation
+Recent studies have implicated innate immune memory and
+training in shaping host responses to pneumococcal infection (127,
+140). In a murine model, prior IAV infection leaves epigenetic and
+transcriptional imprints in AECII, accompanied by serotypedependent responses during secondary S. pneumoniae infection
+(127). How these epithelial imprints contribute to serotype-speciﬁc
+infection outcomes remains unresolved. Beyond infection-induced
+
+Frontiers in Immunology
+
+10
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+4.1.5 P. aeruginosa: dual regulation of
+antimicrobial defense and pulmonary
+homeostasis
+
+determinant of trained macrophage function, with implications for
+antibacterial defense after inﬂuenza.
+
+4.2.2 RSV: maladaptive TRIM and inﬂammatory
+reprogramming
+
+P. aeruginosa causes severe or persistent respiratory infections,
+particularly in patients with chronic lung disease or impaired host
+defenses (148, 149). Its interaction with respiratory TRIM exhibits
+context-dependent and bidirectional effects (148, 149). In a mouse
+peritoneal infection model, b-glucan training enhances innate
+leukocyte recruitment and local clearance of P. aeruginosa (22).
+In a secondary P. aeruginosa infection model, pre-trained AMs
+exhibited enhanced efferocytic capacity, facilitating the clearance of
+apoptotic neutrophils, alleviating pulmonary injury, and improving
+host survival (93). These ﬁndings indicate that TRIM contributes to
+both antimicrobial defense and tissue protection during
+P. aeruginosa infection. Moreover, P. aeruginosa-derived stimuli
+can also shape subsequent epithelial responses to other pathogens
+(124). In vitro, ﬂagellin pre-exposure alters BEC inﬂammatory and
+antifungal responses in a fungal species-dependent manner (124).
+Notably, host metabolites can also shape bacterial adaptation: P.
+aeruginosa can exploit itaconate to support bioﬁlm formation and
+persistent infection (150). P. aeruginosa responds to itaconate by
+reducing LPS and increasing extracellular polysaccharide production (150). These polysaccharides promote myeloid-cell itaconate
+production, reinforcing a host–pathogen metabolic loop permissive
+of persistent infection (150). Through a distinct host-directed
+mechanism, the P. aeruginosa-derived quorum-sensing molecule
+2-aminoacetophenone (2-AA) promotes histone deacetylase 1
+(HDAC1)-mediated H3K18 deacetylation and attenuates subsequent pro-inﬂammatory responses, producing innate immune
+tolerance rather than enhanced TRIM responses (151). These
+studies distinguish enhanced bacterial clearance, injury resolution,
+and immune tolerance as separate outcomes of exposure-dependent
+host–pathogen interactions.
+
+Early-life RSV infection in mice can induce DCs to acquire an
+innate immune memory-like state. BMDCs generated four weeks
+after infection retain increased costimulatory molecule and cytokine
+expression, and their adoptive transfer exacerbates allergic disease
+(102). TSLP contributes to this trained phenotype and associated
+chromatin remodeling. In RSV-infected BMDCs, thymic stromal
+lymphopoietin receptor (TSLPR) deﬁciency enhances IFN-I-associated gene expression while reducing inﬂammatory gene expression, accompanied by corresponding changes in chromatin
+accessibility (102). Related studies identify additional chromatin
+regulators of RSV-induced DC dysfunction (156, 157). KDM6A/B
+promote inﬂammatory and antigen-presentation programs,
+whereas KDM5B restrains IFN-I production and favors T helper
+2 (Th2)-associated pathology (156, 157). These chromatin-regulatory pathways may help shape the inﬂammatory bias of RSVassociated trained responses, although their roles in maintaining
+these states remain to be established.
+At the metabolic level, RSV infection induces mitochondrial
+dysfunction in DCs, characterized by reduced OXPHOS and
+accumulation of mitochondrial reactive oxygen species (mROS),
+which are further exacerbated under SIRT1 deﬁciency (158). RSVinfected SIRT1-deﬁcient BMDCs promote Th2 and T helper 17
+cytokine responses and reduce IFN-g production in DC–T-cell
+cocultures, linking metabolic dysfunction to pathological immune
+polarization (158). In addition, the uric acid pathway supports
+epithelial IL-33 and TSLP expression and macrophage IL-1b
+production during RSV infection (159). IL-33 ampliﬁes type 2
+inﬂammation through the ILC2 axis, whereas IL-1b enhances
+macrophage inﬂammatory responses, together contributing to
+RSV-associated immunopathology (159). Together, mitochondrial dysfunction and uric acid–dependent cytokine signaling
+may contribute to the inﬂammatory bias of RSV-associated
+trained responses.
+
+4.2 Viral infections
+4.2.1 Inﬂuenza virus: post-infection immune
+remodeling and TRIM in antibacterial defense
+Previous inﬂuenza infection can impair antibacterial defense
+and increase susceptibility to secondary bacterial pneumonia, while
+excessive inﬂammatory responses may further exacerbate pulmonary injury (152–154). Maladaptive TRIM has been proposed to
+contribute to exaggerated inﬂammatory responses during secondary bacterial infection following inﬂuenza (14). Conversely, in mice
+recovering from inﬂuenza, Mo-AMs confer protection against
+secondary infection at one month, but this enhanced protection is
+no longer evident at two months despite their persistence in the
+lung (90). Recent studies have revealed that IAV infection can
+establish persistent IFN-I-associated transcriptional imprints in
+lung-resident AMs, enabling enhanced immune responsiveness
+upon heterologous challenges (155). However, this IFN-I-associated
+trained state can simultaneously impair the antibacterial training
+capacity of AMs (155). These ﬁndings identify IFN-I signaling as a
+
+Frontiers in Immunology
+
+4.2.3 SARS-CoV-2: antiviral immune memory and
+inﬂammatory dysregulation
+In mice, SARS-CoV-2 infection establishes antiviral innate
+immune memory in AMs through viral pattern recognition and
+canonical IFN-I signaling (89). This memory enhances secondary
+antiviral responses and limits inﬂammatory dysregulation and
+mortality following IAV challenge (89). However, the intense
+inﬂammatory activation associated with severe COVID-19, including cytokine storms and immune dysregulation, has been proposed
+to predispose to maladaptive TRIM (14, 160). Supporting a link
+between acute inﬂammation and persistent innate immune
+memory, human COVID-19 data and a mouse coronavirus model
+implicate acute-phase IL-6 receptor signaling in lasting epigenetic
+changes in HSPCs and monocytes (161). Maladaptive TRIM has
+
+11
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+can inﬂuence b-glucan exposure on the fungal cell wall and
+subsequent macrophage recognition (166). These ﬁndings suggest
+a potential link between fungal metabolic state and TRIM induction
+that remains to be tested. Representative TRIM-related mechanisms
+and outcomes across different pathogen and stimulus models are
+summarized in Table 2.
+
+also been proposed as a contributor to persistent inﬂammation in
+long COVID, although its causal contribution remains unresolved
+(14, 162).
+
+4.3 Fungal infections
+4.3.1 C. albicans: cell wall recognition and
+induction of TRIM
+Dectin-1 recognition of C. albicans cell wall b-glucans induces
+monocyte training through noncanonical Raf-1 signaling, accompanied by H3K4me3 changes and enhanced cytokine responses
+upon restimulation (163). In mice lacking functional T and B cells,
+prior C. albicans infection confers monocyte-dependent protection
+against reinfection (163). Beyond b-glucan, N-linked mannans also
+contribute to C. albicans-induced monocyte training through
+Dectin-2, with the a1,6-mannose backbone supporting enhanced
+cytokine responses upon restimulation (163, 164). Extending training to the progenitor compartment, transient exposure to live C.
+albicans programs murine HSPCs to generate trained neutrophils
+through Dectin-1- and TLR2-dependent mechanisms (165). These
+neutrophils show enhanced phagocytosis and mROS-dependent
+fungicidal activity, and their adoptive transfer reduces fungal
+burden in neutrophil-depleted mice with invasive candidiasis
+(165). Notably, the mitochondrial respiratory state of C. albicans
+TABLE 2
+
+5 Translational perspectives of TRIM in
+respiratory infections
+5.1 Biomarkers for assessing trained
+immune states: current challenges
+The lack of clinically validated biomarkers for minimally
+invasive monitoring remains a major barrier to TRIM translation.
+Current studies mainly rely on several complementary approaches
+to biomarker assessment, each of which faces substantial translational challenges (29, 63). At the level of DNA methylation, wholeblood methylation changes after BCG vaccination correlate with
+altered heterologous IL-1b and IFN-g responses (63). However,
+limited cell-type speciﬁcity of whole-blood proﬁling, restricted
+coverage of methylation arrays, and small validation cohorts have
+
+TRIM-related mechanisms and outcomes in representative pathogen and stimulus models.
+
+Pathogen/
+stimulus
+
+Key signals
+
+TRIM-related
+mechanisms
+
+Responding
+cells
+
+Functional
+outcomes
+
+Evidence
+type
+
+Mtb-derived
+MPT53
+
+Epithelial
+TRCR1-enriched
+exosomes
+
+TRCR1–FXR2–CLOCK axis
+promotes monocyte H3K9ac/
+H3K14ac enrichment
+
+Lung epithelial cells
+(signal source);
+monocytes (trained
+cells)
+
+TRCR1 training enhances
+anti-Mtb protection and BCG
+vaccine efﬁcacy in mice
+
+Human sample
+analysis; in vitro;
+mouse in vivo
+
+(75)
+
+S.
+pneumoniaederived rPepO
+
+Macrophagederived C3 and
+G-CSF
+
+Macrophage epigenetic
+reprogramming and G-CSFdependent central training
+
+Macrophages;
+hematopoietic
+progenitors; peritoneal
+B cells
+
+Protection against multiple
+pathogens in mice
+
+In vitro; mouse
+in vivo
+
+(140)
+
+S. aureus SCV
+infection
+
+Increased
+bacterial fumC
+expression
+
+Local fumarate depletion
+impairs TRIM induction
+
+Macrophages
+
+Failure to establish protection
+against secondary skin
+infection
+
+In vitro; mouse
+skin infection
+model
+
+(145, 146)
+
+P. aeruginosa
+or LPS
+exposure
+
+KLF4–MERTK
+pathway
+
+MERTK upregulation and
+enhanced efferocytosis
+
+Tissue-resident AMs
+
+Enhanced lung injury
+resolution and survival after
+P. aeruginosa challenge
+
+Mouse in vivo;
+isolated-AM
+functional assays
+
+(93)
+
+IAV infection
+
+IFN-I signaling
+
+Persistent IFN-I-associated
+transcriptional imprinting
+
+Lung-resident AMs
+
+Limited antibacterial trained
+responses
+
+Mouse in vivo; ex
+vivo
+
+(155)
+
+Early-life RSV
+infection
+
+TSLP signaling
+
+TSLP-associated chromatin
+remodeling
+
+BMDCs
+
+Transfer of post-RSV BMDCs
+exacerbates allergic disease
+
+Mouse in vivo;
+BMDC culture
+
+(102)
+
+SARS-CoV-2
+infection
+
+Viral pattern
+recognition and
+IFN-I signaling
+
+Increased chromatin
+accessibility at antiviral gene
+loci
+
+Airway-resident AMs
+
+Reduced inﬂammatory injury
+and mortality after IAV
+challenge
+
+Mouse in vivo; ex
+vivo
+
+(89)
+
+C. albicans and
+cell wall
+components
+
+Dectin-1/Raf-1;
+Dectin-2;
+Dectin-1/TLR2
+
+Monocyte H3K4me3
+remodeling; HSPC
+programming toward trained
+neutrophils
+
+Monocytes; HSPCs;
+neutrophils
+
+Enhanced recall cytokine
+responses and antifungal
+protection
+
+Human in vitro;
+mouse in vitro/in
+vivo
+
+(163–165)
+
+References
+
+Mechanisms and outcomes summarized within a row may derive from distinct experimental models.
+TRIM, trained immunity; Mtb, Mycobacterium tuberculosis; MPT53, soluble secreted antigen MPT53; TRCR1, tuberculosis resister-derived CLOCK regulator 1; FXR2, fragile X messenger
+ribonucleoprotein 2; CLOCK, circadian locomotor output cycles kaput; H3K9ac, histone H3 lysine 9 acetylation; H3K14ac, histone H3 lysine 14 acetylation; BCG, bacillus Calmette–Gué rin;
+rPepO, recombinant pneumococcal endopeptidase O; C3, complement component 3; G-CSF, granulocyte colony-stimulating factor; HSPCs, hematopoietic stem and progenitor cells; SCV,
+small-colony variant; fumC, fumarate hydratase-encoding gene; LPS, lipopolysaccharide; KLF4, Krüppel-like factor 4; MERTK, MER proto-oncogene tyrosine kinase; AMs, alveolar
+macrophages; IAV, inﬂuenza A virus; IFN-I, type I interferon; RSV, respiratory syncytial virus; TSLP, thymic stromal lymphopoietin; BMDCs, bone marrow-derived dendritic cells; SARSCoV-2, severe acute respiratory syndrome coronavirus 2; H3K4me3, histone H3 lysine 4 trimethylation; TLR2, Toll-like receptor 2.
+
+Frontiers in Immunology
+
+12
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+models (173). Their application to TRIM-based respiratory vaccines
+remains a potential extension. These approaches offer opportunities
+to optimize BCG-based strategies, but their ability to translate
+enhanced TRIM into protection against respiratory infections
+requires further evaluation.
+
+hindered the clinical translation of these epigenetic biomarkers (63).
+At the level of histone modiﬁcations, genome-wide proﬁling of
+active chromatin marks, such as H3K27ac and H3K4me3 peaks, can
+facilitate the identiﬁcation of trained immune cells (29).
+Metabolically, increased glycolytic ﬂux and accumulation of metabolites such as fumarate and succinate have been associated with
+trained states (29). However, these signatures remain difﬁcult to
+assess in clinical populations. Circulating proteins offer another
+potential monitoring approach. In a murine b-glucan-training
+model, multi-omic analyses identiﬁed serum amyloid A3 (SAA3)
+as a candidate marker, with increased serum levels after LPS
+restimulation (167). However, human SAA3 is a pseudogene, and
+whether other SAA family members can indicate trained states in
+humans remains to be tested (167). Therefore, validated surrogate
+markers are urgently needed to deﬁne individual trained immune
+states, including speciﬁc cytokine signatures, cellular surface
+markers, and circulating metabolic indicators measurable in
+blood samples.
+
+5.2.2 Bacterial lysates and polybacterial
+immunostimulants
+MV130 is a polyvalent mucosal vaccine composed of heatkilled Gram-positive (90%) and Gram-negative (10%) bacteria
+(174, 175). Studies have demonstrated that MV130 promotes the
+reprogramming of murine bone marrow progenitor cells and
+human monocytes in vitro through the mTOR pathway, inducing
+enhanced cytokine production dependent on metabolic shifts and
+providing broad protection against diverse pathogens (176).
+Clinical studies have shown that MV130 administration reduces
+the frequency of viral and bacterial infections in patients with
+recurrent respiratory tract infections (174, 177). A retrospective
+real-world study conducted by a Spanish research group involving
+nearly 600 patients across different age groups demonstrated that
+MV130 represents an effective strategy for preventing respiratory
+infections and reducing associated antibiotic consumption (178).
+Oral bacterial suspensions (BSs) and bacterial lysates (BLs) are
+approved immunotherapeutic agents for preventing recurrent respiratory tract infections (RTIs) in children and older adults (179,
+180). In vitro, BSs and BLs induce training-associated transcriptional and phenotypic changes in human macrophages, including
+enhanced IL-1b production upon subsequent M. tuberculosis stimulation (27). Among these preparations, OM-85 induces TLR2/4mediated immunomodulatory gene expression in human myeloid
+cells (181). Using a mouse coronavirus A59 infection model, one
+study demonstrated that treatment with Broncho-Vaxom OM-85
+induced TRIM in pulmonary macrophages and enhanced early
+IFN-I responses, thereby accelerating viral clearance and reducing
+pulmonary tissue apoptosis (182). Clinically, a prospective sequential study reported fewer infections following OM-85 treatment in
+patients with recurrent RTIs and underlying respiratory conditions
+(183). Beyond established preparations, the phase II RESILIENCE
+trial (NCT05421325) evaluates innate immune training with
+QBKPN, a lung-targeted bacterial immunomodulator, in adults
+aged ≥65 years, with respiratory infection outcomes included as
+secondary endpoints (184). These approaches warrant further
+evaluation for recurrent RTI prevention, including the contribution
+of TRIM to clinical protection.
+
+5.2 TRIM-inducing interventions and their
+applications in respiratory infection control
+5.2.1 BCG-based strategies and next-generation
+derivatives
+BCG vaccination provides a clinical framework for exploring
+TRIM-based infection prevention. Its heterologous protective effects have been demonstrated in randomized controlled trials
+(RCTs) (134). In elderly individuals vaccinated with BCG at
+hospital discharge, the incidence of infection within 12 months
+was reduced to 25.0% (134). However, a meta-analysis of RCTs
+found reduced non-tuberculous respiratory infections with substantial between-trial heterogeneity, but no clear protection against
+COVID-19 (168). In animal models, BCG protected against IAV
+but not SARS-CoV-2 infection (169). These variable outcomes
+support further evaluation of how host factors and vaccination
+routes inﬂuence BCG-induced TRIM and protection. Vaccination
+timing is one such factor: morning BCG vaccination elicits stronger
+trained and adaptive immune responses than evening vaccination (170).
+Several optimization strategies have been explored. Mucosal
+administration of the recombinant BCG strain rBCGPPE27 induces
+TRIM in AMs through mechanistic target of rapamycin complex 2
+(mTORC2)- and hexokinase 1 (HK-1)-mediated reprogramming of
+aerobic glycolysis, providing new vaccine strategies for improving
+tuberculosis or coronavirus variant vaccinations (171). BCG-derived membrane vesicles (BCG-MVs) offer another experimental
+approach (172). In mice, subcutaneous BCG-MVs combined with
+an Escherichia coli–derived vesicle adjuvant reduced lung bacterial
+burden after BCG challenge to levels comparable to live BCG
+vaccination (172). Separately, BCG-MV exposure enhanced IL-6
+gene expression upon LPS restimulation in macrophages, supporting their potential to induce innate immune memory (172). BCG
+cell wall skeleton (BCG-CWS) nano-adjuvants formulated with
+poly(lactic-co-glycolic acid) (PLGA) have also enhanced antigen
+presentation while limiting acute systemic toxicity in cancer vaccine
+
+Frontiers in Immunology
+
+5.2.3 TLR agonists as TRIM inducers
+Selected TLR agonists can induce TRIM-associated metabolic
+and functional reprogramming and are also being investigated as
+vaccine adjuvants (185). Bacterial lipoprotein (BLP), a TLR2
+agonist, induces training-associated metabolic reprogramming in
+murine bone marrow-derived macrophages, whose adoptive transfer enhances bacterial clearance, attenuates systemic inﬂammation,
+and improves survival in septic mice (28). MPLA, a clinically used
+TLR4 agonist, induces sustained macrophage metabolic
+
+13
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+reprogramming associated with enhanced antimicrobial function
+and infection resistance in mice (186, 187). Flagellin, a Toll-like
+receptor 5 (TLR5) agonist, induces memory-like responses in
+human BECs in vitro (124). Separately, intranasal ﬂagellin administration protects mice against pneumococcal pneumonia (188).
+
+5.4 Targeted modulation of metabolic–
+epigenetic–signaling networks
+5.4.1 Metabolic targeting strategies
+Given the critical role of arginine in TRIM-associated metabolic
+reprogramming, monitoring and restoring circulating arginine
+levels may be necessary before implementing interventions that
+aim to promote TRIM (47). Furthermore, local arginine depletion
+induced by pegylated recombinant human arginase 1 (Arg1) can be
+investigated as a means of restraining excessive trained inﬂammatory responses, although its effects on TRIM remain to be established (47). However, the efﬁcacy and safety of these approaches in
+modulating TRIM require clinical validation, with dosing and
+timing yet to be deﬁned. The itaconate–IRG1 axis represents a
+double-edged metabolic target for intervention in respiratory infections (38). Genetic polymorphisms in IRG1 and SDH subunits
+may contribute to interindividual differences in susceptibility to
+respiratory infections, suggesting that therapeutic targeting of this
+axis should be guided by genotype-informed precision strategies (38).
+Cellular metabolic pathways provide an additional opportunity
+to intervene in and modulate the epigenetic reprogramming underlying TRIM. Pharmacological inhibition of mTOR signaling
+using rapamycin or metformin can effectively suppress TRIM (8).
+In addition, lysosome-associated processes provide a further point
+of intervention in TRIM (196). In vitro, chloroquine and
+hydroxychloroquine administered during training attenuate
+trained responses to virus-like stimuli and interferons, while
+hydroxychloroquine also prevents training-associated histone modiﬁcations in human monocytes (197). Dihydroartemisinin suppresses TRIM induced by heat-inactivated C. albicans through
+modulation of mTOR signaling and the absent in melanoma 2
+
+5.3 Nanotechnology-enabled delivery
+strategies for TRIM
+Nanodelivery strategies may support TRIM-based interventions
+by improving the targeting and controlled release of immunetraining stimuli. Intranasal administration directly targets the
+respiratory mucosa and mimics the natural route of pathogen
+entry, thereby eliciting local immune responses (189–191). Zheng
+and colleagues developed an intranasal biomimetic nanovaccine
+incorporating the TLR3 agonist polyinosinic–polycytidylic acid
+(poly(I:C)) and SARS-CoV-2 receptor-binding domain antigen,
+which activated innate immune signaling in vitro and increased
+respiratory secretory immunoglobulin A responses in mice (192).
+These ﬁndings illustrate a respiratory delivery platform that could
+be adapted for TRIM inducers, although TRIM was not directly
+assessed in this study. Notably, TRIM-directed delivery must
+account for exposure-dependent immune outcomes, including
+excessive inﬂammation or the induction of tolerance rather than
+enhanced responsiveness (193, 194). To address these risks, stimuliresponsive nanocarriers offer a potential means of controlling
+TRIM-inducer release in space and time, for example through
+local pH or enzyme activity, while limiting excessive immune
+stimulation (195). However, clinical translation will require
+improved targeting, formulation stability, and manufacturing
+scalability, alongside validation of durable TRIM and long-term
+safety in respiratory infection settings. Representative TRIM-related
+strategies and their translational status are summarized in Table 3.
+
+TABLE 3
+
+TRIM-related strategies for respiratory infection control and their translational progress.
+
+Strategy/
+agent
+
+TRIM-related
+mechanisms
+
+Delivery route
+
+Evidence type
+
+Translational status
+
+References
+
+Live attenuated
+vaccine: BCG
+
+Monocyte metabolic–epigenetic
+reprogramming; HSPC training
+
+Intradermal; intranasal
+in mouse studies
+
+Human mechanistic
+studies; mouse studies;
+RCTs and meta-analysis
+
+Established TB vaccine; variable
+clinical evidence for heterologous
+respiratory protection
+
+(81, 132, 134,
+168, 171)
+
+Bacterial lysate:
+OM-85
+
+TLR2/4-mediated
+immunomodulation; early IFN-I
+responses
+
+Oral administration
+
+Human in vitro; mouse in
+vivo; clinical before–after
+study
+
+Clinical use for recurrent RTIs;
+reported reductions in infection
+frequency
+
+(181–183)
+
+Polybacterial
+immunostimulant:
+MV130
+
+Metabolic–epigenetic training;
+mTOR-associated antiviral
+protection
+
+Sublingual; intranasal
+in mouse studies
+
+Human in vitro; mouse in
+vivo; retrospective clinical
+study
+
+Fewer RTI episodes and
+antibiotic courses reported in a
+retrospective study
+
+(176, 178)
+
+TLR agonists:
+MPLA and
+ﬂagellin
+
+MPLA: macrophage metabolic
+reprogramming; ﬂagellin:
+epithelial memory-like responses
+
+MPLA: systemic
+injection; ﬂagellin:
+intranasal in mouse
+studies
+
+MPLA: mouse in vitro/in
+vivo; ﬂagellin: human in
+vitro, mouse in vivo
+
+MPLA: vaccine-adjuvant use;
+ﬂagellin: preclinical respiratory
+studies
+
+(124, 186–188)
+
+Biomimetic
+nanovaccine: poly
+(I:C)/RBD
+
+TLR3/IFN-I signaling activation
+
+Intranasal in mouse
+studies
+
+In vitro; mouse in vivo
+
+Preclinical platform; TRIM not
+directly assessed
+
+(192)
+
+TRIM, trained immunity; BCG, bacillus Calmette–Gué rin; HSPC, hematopoietic stem and progenitor cell; RCT, randomized controlled trial; TB, tuberculosis; TLR, Toll-like receptor; IFN-I, type
+I interferon; RTI, respiratory tract infection; mTOR, mechanistic target of rapamycin; MPLA, monophosphoryl lipid A; poly(I:C), polyinosinic–polycytidylic acid; RBD, receptor-binding
+domain.
+
+Frontiers in Immunology
+
+14
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+route, and intervention timing inﬂuence beneﬁts and risks, while
+exploring targeted delivery to improve the cell and tissue speciﬁcity
+of TRIM modulation. These studies will inform the optimization of
+TRIM-based interventions across populations and infection contexts, supporting their translation into respiratory infection prevention and treatment while limiting inﬂammatory injury and
+preserving tissue homeostasis.
+
+(AIM2) inﬂammasome, thereby reducing TRIM-associated excessive inﬂammation in mice and providing a potential therapeutic
+approach for TRIM-mediated inﬂammatory disorders (198). These
+ﬁndings support investigating metabolic inhibition to restrain
+maladaptive TRIM, while accounting for its potential to impair
+protective trained responses.
+
+5.4.2 Epigenetic targeting strategies
+Histone-modifying enzymes and DNA methylation-associated
+enzymes represent potential pharmacological targets for modulating TRIM. For example, histone acetyltransferase activators and
+H3K4me3-targeting compounds may enhance histone acetylation
+and promoter accessibility, thereby increasing the production of
+pro-inﬂammatory and effector molecules and strengthening the
+responsiveness of trained cells (199). Inhibitors of histone
+deacetylases, histone methyltransferases, and DNA methyltransferases offer additional approaches to modulating epigenetic regulation of TRIM (199). Their effects should be evaluated for speciﬁc
+targets and experimental settings. In addition, the bromodomain
+inhibitor I-BET151 suppresses immune responses and TRIM induction by disrupting the recognition of acetylated histone marks
+(200, 201). However, the cell-type speciﬁcity and spatiotemporal
+controllability of epigenetic drugs remain limited, and their longterm safety and translational potential require further validation.
+
+Author contributions
+YD: Investigation, Writing – original draft, Conceptualization.
+TZ: Writing – original draft, Investigation. LQ: Writing – original
+draft, Investigation. XS: Writing – original draft, Investigation. XD:
+Writing – review & editing, Supervision, Conceptualization. GF:
+Writing – review & editing, Supervision, Conceptualization,
+Funding acquisition.
+
+Funding
+The author(s) declared that ﬁnancial support was received for
+this work and/or its publication. This work was supported by the
+National Natural Science Foundation of China (82570019
+and 82370014).
+
+6 Conclusions and future perspectives
+Conﬂict of interest
+
+Respiratory TRIM is a context-dependent functional adaptation
+of innate immunity whose protective or maladaptive outcomes are
+shaped by the nature of the initial stimulus, the responding cell type,
+and the pulmonary microenvironment, with metabolic and epigenetic reprogramming contributing to its establishment and maintenance. However, the mechanisms sustaining trained states over
+time and the relative contributions of resident-cell reprogramming,
+progenitor training, and cell population replacement to subsequent
+immunity remain to be clariﬁed in speciﬁc infection contexts. BCG
+and bacterium-derived preparations have shown promise for infection prevention, but whether experimentally observed trained
+phenotypes predict protection or inﬂammatory injury in humans,
+and the extent to which TRIM mediates clinical beneﬁt, remain
+incompletely understood.
+
+The author(s) declared that this work was conducted in the
+absence of any commercial or ﬁnancial relationships that could be
+construed as a potential conﬂict of interest.
+
+Generative AI statement
+The author(s) declared that generative AI was not used in the
+creation of this manuscript.
+Any alternative text (alt text) provided alongside ﬁgures in this
+article has been generated by Frontiers with the support of artiﬁcial
+intelligence and reasonable efforts have been made to ensure
+accuracy, including review by the authors wherever possible. If
+you identify any issues, please contact us.
+
+6.1 Future directions
+Future studies should combine longitudinal monitoring after
+the initial stimulus has subsided with rechallenge in experimental
+models and metabolic and epigenetic analyses to elucidate the
+mechanisms maintaining trained states. Functional evidence
+should also guide the distinction between training, tolerance, and
+persistent activation. Longitudinal human studies should integrate
+cellular functional assessments with molecular measurements to
+identify biomarkers that reﬂect the persistence of trained states and
+predict protection against infection or inﬂammatory injury. Clinical
+studies should assess how host characteristics, dose, administration
+
+Frontiers in Immunology
+
+Publisher’s note
+All claims expressed in this article are solely those of the authors
+and do not necessarily represent those of their afﬁliated organizations,
+or those of the publisher, the editors and the reviewers. Any product
+that may be evaluated in this article, or claim that may be made by its
+manufacturer, is not guaranteed or endorsed by the publisher.
+
+15
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+References
+1. GBD 2023 Causes of Death Collaborators. Global burden of 292 causes of death in
+204 countries and territories and 660 subnational locations, 1990-2023: a systematic
+analysis for the Global Burden of Disease Study 2023. Lancet (London England). (2025)
+406:1811–72. doi: 10.1016/s0140-6736(25)01917-8
+
+functional, metabolic, and transcriptional adaptations. J Leukocyte Biol. (2024)
+115:358–73. doi: 10.1093/jleuko/qiad120
+26. Jia Z, Niu L, Guo J, Wang J, Li H, Liu R, et al. Pathogen-derived peptidoglycan
+skeleton enhances innate immune defense against Staphylococcus aureus via mTORHIF-1a-HK2-mediated trained immunity. Microbiol Res. (2025) 296:128160.
+doi: 10.1016/j.micres.2025.128160
+
+2. Almirall J, Serra-Prat M, Bolı́bar I, Balasso V. Risk factors for community-acquired
+pneumonia in adults: a systematic review of observational studies. Respiration; Int Rev
+Thorac Dis. (2017) 94:299–311. doi: 10.1159/000479089
+
+27. Romero-Rodrı́guez DP, Montes E, Rocha-Gonzá lez HI, Torres M, Zú ñiga J, Juá rez
+E. Immunomodulation by bacterial products promotes innate signatures favorable to
+macrophage responses in tuberculosis infection. Front Immunol. (2025) 16:1664444.
+doi: 10.3389/ﬁmmu.2025.1664444
+
+3. Prina E, Ranzani OT, Torres A. Community-acquired pneumonia. Lancet (London
+England). (2015) 386:1097–108. doi: 10.1016/s0140-6736(15)60733-4
+4. Nazir A, Nazir A, Zuhair V, Aman S, Sadiq SUR, Hasan AH, et al. The global
+challenge of antimicrobial resistance: mechanisms, case studies, and mitigation
+approaches. Health Sci Rep. (2025) 8:e71077. doi: 10.1002/hsr2.71077
+
+28. Wan Y, Hong Y, Ji X, Xiang J, Liu J, Liang L, et al. Exploring functionally enhanced
+BLP-trained macrophage subpopulations in S. aureus infection: underlying mechanisms and therapeutic signiﬁcance. Advanced Sci (Weinheim Baden-Wurttemberg
+Germany). (2025) 12:e17142. doi: 10.1002/advs.202417142
+
+5. Barouch DH. COVID-19 vaccines - immunity, variants, boosters. N Engl J Med.
+(2022) 387:1011–20. doi: 10.1056/NEJMra2206573
+6. van der Poll T, Shankar-Hari M, Wiersinga WJ. The immunology of sepsis.
+Immunity. (2021) 54:2450–64. doi: 10.1016/j.immuni.2021.10.012
+
+29. Kim HG, Rincon JC, Efron PA, Maile R. DAMP-driven trained immunity:
+metabolic and epigenetic reprogramming in critical illness and chronic inﬂammation.
+Front Immunol. (2025) 16:1669054. doi: 10.3389/ﬁmmu.2025.1669054
+
+7. Netea MG, Quintin J, van der Meer JW. Trained immunity: a memory for innate
+host defense. Cell Host Microbe. (2011) 9:355–61. doi: 10.1016/j.chom.2011.04.006
+
+30. Certo M, Llibre A, Lee W, Mauro C. Understanding lactate sensing and signalling.
+Trends Endocrinol Metabolism: TEM. (2022) 33:722–35. doi: 10.1016/j.tem.2022.07.004
+
+8. Mulder WJM, Ochando J, Joosten LAB, Fayad ZA, Netea MG. Therapeutic targeting
+of trained immunity. Nat Rev Drug Discov. (2019) 18:553–66. doi: 10.1038/s41573-0190025-4
+
+31. Cai H, Chen X, Liu Y, Chen Y, Zhong G, Chen X, et al. Lactate activates trained
+immunity by fueling the tricarboxylic acid cycle and regulating histone lactylation. Nat
+Commun. (2025) 16:3230. doi: 10.1038/s41467-025-58563-2
+
+9. Divangahi M, Aaby P, Khader SA, Barreiro LB, Bekkering S, Chavakis T, et al.
+Trained immunity, tolerance, priming and differentiation: distinct immunological
+processes. Nat Immunol. (2021) 22:2–6. doi: 10.1038/s41590-020-00845-6
+
+32. Ziogas A, Novakovic B, Ventriglia L, Galang N, Tran KA, Li W, et al. Long-term
+histone lactylation connects metabolic and epigenetic rewiring in innate immune
+memory. Cell. (2025) 188:2992–3012.e16. doi: 10.1016/j.cell.2025.03.048
+
+10. Netea MG, Joosten LA, Latz E, Mills KH, Natoli G, Stunnenberg HG, et al. Trained
+immunity: a program of innate immune memory in health and disease. Sci (New York
+NY). (2016) 352:aaf1098. doi: 10.1126/science.aaf1098
+
+33. Shi W, Cassmann TJ, Bhagwate AV, Hitosugi T, Ip WKE. Lactic acid induces
+transcriptional repression of macrophage inﬂammatory response via histone acetylation. Cell Rep. (2024) 43:113746. doi: 10.1016/j.celrep.2024.113746
+
+11. Nankabirwa V, Tumwine JK, Mugaba PM, Tylleskär T, Sommerfelt H. Child
+survival and BCG vaccination: a community based prospective cohort study in Uganda.
+BMC Public Health. (2015) 15:175. doi: 10.1186/s12889-015-1497-8
+
+34. Sun Z, Meng H, Wang X, Guo X, He W, Zhou Y, et al. Trained immunity
+attenuated acute lung injury by activating alveolar macrophages via AKT2-PDK1 axismediated metabolic reprogramming. J Transl Med. (2025) 23:1412. doi: 10.1186/
+s12967-025-06879-4
+
+12. Netea MG, Domı́nguez-André s J, Barreiro LB, Chavakis T, Divangahi M, Fuchs E,
+et al. Deﬁning trained immunity and its role in health and disease. Nat Rev Immunol.
+(2020) 20:375–88. doi: 10.1038/s41577-020-0285-6
+
+35. Liu Y, Zhang P, Kong W, Li J, Yang H, Bai H, et al. IRG1-itaconate axis in
+immunometabolism: mechanistic roles and therapeutic potential in inﬂammatory
+diseases. Front Immunol. (2026) 17:1767601. doi: 10.3389/ﬁmmu.2026.1767601
+
+13. Li X, Wang H, Yu X, Saha G, Kalafati L, Ioannidis C, et al. Maladaptive innate
+immune training of myelopoiesis links inﬂammatory comorbidities. Cell. (2022)
+185:1709–27.e18. doi: 10.1016/j.cell.2022.03.043
+
+36. McBride MA, Caja KR, Patil TK, Owen AM, Luan L, Bohannon JK, et al.
+Immunoresponsive gene 1 facilitates TLR4 agonist-induced augmentation of innate
+antimicrobial immunity. J Leukocyte Biol. (2025) 117:qiae198. doi: 10.1093/jleuko/
+qiae198
+
+14. Sviridov D, Netea MG, Bukrinsky MI. Maladaptive trained immunity in viral
+infections. J Clin Invest. (2025) 135:e192469. doi: 10.1172/jci192469
+
+37. Tomlinson KL, Lung TWF, Dach F, Annavajhala MK, Gabryszewski SJ, Groves
+RA, et al. Staphylococcus aureus induces an itaconate-dominated immunometabolic
+response that drives bioﬁlm formation. Nat Commun. (2021) 12:1399. doi: 10.1038/
+s41467-021-21718-y
+
+15. Ziogas A, Bruno M, van der Meel R, Mulder WJM, Netea MG. Trained immunity:
+target for prophylaxis and therapy. Cell Host Microbe. (2023) 31:1776–91. doi: 10.1016/
+j.chom.2023.10.015
+16. Idiiatullina E, Parker D. Trained immunity in the lung. eLife. (2025) 14:e104918.
+doi: 10.7554/eLife.104918
+17. Whitsett JA, Alenghat T. Respiratory epithelial cells orchestrate pulmonary innate
+immunity. Nat Immunol. (2015) 16:27–35. doi: 10.1038/ni.3045
+
+38. Domı́nguez-André s J, Novakovic B, Li Y, Scicluna BP, Gresnigt MS, Arts RJW,
+et al. The itaconate pathway is a central regulatory node linking innate immune
+tolerance and trained immunity. Cell Metab. (2019) 29:211–20.e5. doi: 10.1016/
+j.cmet.2018.09.003
+
+18. van de Ven JJI, Amatngalim GD, Garssen J, Netea MG, Perdijk O. Microbial
+imprinting of the airway epithelium. Cell Rep. (2026) 45:117705. doi: 10.1016/
+j.celrep.2026.117705
+
+39. Shan M, Zhang S, Luo Z, Deng S, Ran L, Zhou Q, et al. Itaconate promotes
+inﬂammatory responses in tissue-resident alveolar macrophages and exacerbates acute
+lung injury. Cell Metab. (2025) 37:1750–65.e7. doi: 10.1016/j.cmet.2025.05.012
+
+19. Hoytema van Konijnenburg DP, Nigrovic PA, Zanoni I. Regional specialization
+within the mammalian respiratory immune system. Trends Immunol. (2024) 45:871–
+91. doi: 10.1016/j.it.2024.09.011
+
+40. Arts RJ, Novakovic B, Ter Horst R, Carvalho A, Bekkering S, Lachmandas E, et al.
+Glutaminolysis and fumarate accumulation integrate immunometabolic and epigenetic
+programs in trained immunity. Cell Metab. (2016) 24:807–19. doi: 10.1016/
+j.cmet.2016.10.008
+
+20. Cheng SC, Quintin J, Cramer RA, Shepardson KM, Saeed S, Kumar V, et al.
+mTOR- and HIF-1a-mediated aerobic glycolysis as metabolic basis for trained
+immunity. Sci (New York NY). (2014) 345:1250684. doi: 10.1126/science.1250684
+
+41. Pé rez-Herná ndez CA, Kern CC, Butkeviciute E, McCarthy E, Dockrell HM,
+Moreno-Altamirano MMB, et al. Mitochondrial signature in human monocytes and
+resistance to infection in C. elegans during fumarate-induced innate immune training.
+Front Immunol. (2020) 11:1715. doi: 10.3389/ﬁmmu.2020.01715
+
+21. Stothers CL, Luan L, Fensterheim BA, Bohannon JK. Hypoxia-inducible factor-1a
+regulation of myeloid cells. J Mol Med (Berlin Germany). (2018) 96:1293–306.
+doi: 10.1007/s00109-018-1710-1
+
+42. Hao D, McBride MA, Bohannon JK, Hernandez A, Klein B, Williams DL, et al.
+Metabolic adaptations driving innate immune memory: mechanisms and therapeutic
+implications. J Leukocyte Biol. (2025) 117:qiaf037. doi: 10.1093/jleuko/qiaf037
+
+22. Stothers CL, Burelbach KR, Owen AM, Patil NK, McBride MA, Bohannon JK, et al.
+b-Glucan induces distinct and protective innate immune memory in differentiated
+macrophages. J Immunol (Baltimore Md 1950). (2021) 207:2785–98. doi: 10.4049/
+jimmunol.2100107
+
+43. Cloos PA, Christensen J, Agger K, Helin K. Erasing the methyl mark: histone
+demethylases at the center of cellular differentiation and disease. Genes Dev. (2008)
+22:1115–40. doi: 10.1101/gad.1652908
+
+23. Chen Y, Li Z, Jiang H, Wang L, Zhang Y, Zhang X, et al. Biological evaluation of
+curdlan sulfate-based nanoparticles in trained immunity enhancement: in vitro and in
+vivo approaches. Int J Biol Macromol. (2024) 281:136208. doi: 10.1016/j.ijbiomac.2024.
+136208
+
+44. Tannahill GM, Curtis AM, Adamik J, Palsson-McDermott EM, McGettrick AF,
+Goel G, et al. Succinate is an inﬂammatory signal that induces IL-1b through HIF-1a.
+Nature. (2013) 496:238–42. doi: 10.1038/nature11986
+
+24. Hao D, Caja KR, McBride MA, Owen AM, Bohannon JK, Hernandez A, et al.
+Trained immunity enhances host resistance to infection in aged mice. J Leukocyte Biol.
+(2025) 117:qiae259. doi: 10.1093/jleuko/qiae259
+
+45. Batie M, Frost J, Frost M, Wilson JW, Schoﬁeld P, Rocha S. Hypoxia induces rapid
+changes to histone methylation and reprograms chromatin. Sci (New York NY). (2019)
+363:1222–6. doi: 10.1126/science.aau5870
+
+25. McBride MA, Stothers CL, Fensterheim BA, Caja KR, Owen AM, Hernandez A,
+et al. Bacteria- and fungus-derived PAMPs induce innate immune memory via similar
+
+46. Li H, Ma L, Li W, Zheng B, Wang J, Chen S, et al. Proline metabolism
+reprogramming of trained macrophages induced by early respiratory infection
+
+Frontiers in Immunology
+
+16
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+combined with allergen sensitization contributes to development of allergic asthma in
+childhood of mice. Front Immunol. (2022) 13:977235. doi: 10.3389/ﬁmmu.2022.977235
+
+72. Carpenter S. Long noncoding RNA: Novel links between gene expression and
+innate immunity. Virus Res. (2016) 212:137–45. doi: 10.1016/j.virusres.2015.08.019
+
+47. Merlo Pich LM, Ziogas A, Ferreira AV, Sumpter N, Sarlea A, Kostidis S, et al.
+Arginine metabolism supports metabolic reprogramming in trained immunity. J
+Leukocyte Biol. (2025) 117:qiaf080. doi: 10.1093/jleuko/qiaf080
+
+73. Acevedo O, Berrios R, Rodrı́guez-Guilarte L, Lillo-Dapremont B, Kalergis A.
+Molecular and cellular mechanisms modulating trained immunity by various cell
+types in response to pathogen encounter. Front Immunol. (2021) 12:745332.
+doi: 10.3389/ﬁmmu.2021.745332
+
+48. Rath M, Müller I, Kropf P, Closs EI, Munder M. Metabolism via arginase or nitric
+oxide synthase: two competing arginine pathways in macrophages. Front Immunol.
+(2014) 5:532. doi: 10.3389/ﬁmmu.2014.00532
+
+74. Fanucchi S, Fok E, Dalla E, Shibayama Y, Börner K, Chang E, et al. Immune genes
+are primed for robust transcription by proximal long noncoding RNAs located in
+nuclear compartments. Nat Genet. (2019) 51:138–50. doi: 10.1038/s41588-018-0298-2
+
+49. Li M, Jin H, Liu Y, Wang Z, Li L, Wang T, et al. Aurora kinase A promotes trained
+immunity via regulation of endogenous S-adenosylmethionine metabolism. eLife.
+(2025) 14:RP104138. doi: 10.7554/eLife.104138
+
+75. Yu S, Chai Q, Lu Z, Qiu C, Zhong Y, Wang Y, et al. A CLOCK-targeting lncRNA
+induces trained immunity against tuberculosis. Cell Host Microbe. (2026) 34:68–85.e13.
+doi: 10.1016/j.chom.2025.12.002
+
+50. Riksen NP, Netea MG. Immunometabolic control of trained immunity. Mol
+Aspects Med. (2021) 77:100897. doi: 10.1016/j.mam.2020.100897
+
+76. Sun S, Aguirre-Gamboa R, Barreiro L. Molecular and cellular bases of trained
+immunity. Immunity. (2026) 59:897–910. doi: 10.1016/j.immuni.2026.03.001
+
+51. Liu M, Wang X, Qu X, Wang Y, Shen X, Xu L. Divergent metabolic rewiring shapes
+altered innate immunity. Cell Immunol. (2025) 417:105025. doi: 10.1016/j.cellimm.
+2025.105025
+
+77. Bartel D. MicroRNAs: target recognition and regulatory functions. Cell. (2009)
+136:215–33. doi: 10.1016/j.cell.2009.01.002
+
+52. Yu W, Wang Z, Zhang K, Chi Z, Xu T, Jiang D, et al. One-carbon metabolism
+supports S-adenosylmethionine and histone methylation to drive inﬂammatory macrophages. Mol Cell. (2019) 75:1147–1160.e5. doi: 10.1016/j.molcel.2019.06.039
+
+78. Vergadi E, Vaporidi K, Tsatsanis C. Regulation of endotoxin tolerance and
+compensatory anti-inﬂammatory response syndrome by non-coding RNAs. Front
+Immunol. (2018) 9:2705. doi: 10.3389/ﬁmmu.2018.02705
+
+53. Li Y, Chen M, Li J, Hu J. The role of pattern recognition receptors in epigenetic and
+metabolic reprogramming: Insights into trained immunity. J Inﬂammation Res. (2025)
+18:7795–811. doi: 10.2147/jir.S513325
+
+79. Qian C, Cao X, Hoffmann J. Toll-like receptors in innate immunity and inﬂammation: from fundamental biology to clinic insights. Immun Inﬂammation. (2026)
+2:22. doi: 10.1007/s44466-026-00040-6
+
+54. Saeed S, Quintin J, Kerstens H, Rao N, Aghajanirefah A, Matarese F, et al.
+Epigenetic programming of monocyte-to-macrophage differentiation and trained
+innate immunity. Sci (New York NY). (2014) 345:1251086. doi: 10.1126/science.
+1251086
+
+80. Mhlanga M, Fanucchi S, Ozturk M, Divangahi M. Cellular and molecular
+mechanisms of innate memory responses. Annu Rev Immunol. (2025) 43:615–40.
+doi: 10.1146/annurev-immunol-101721-035114
+81. Kaufmann E, Sanz J, Dunn J, Khan N, Mendonça L, Pacis A, et al. BCG educates
+hematopoietic stem cells to generate protective innate immunity against tuberculosis.
+Cell. (2018) 172:176–190.e19. doi: 10.1016/j.cell.2017.12.031
+
+55. Kim J, Kim H. Recruitment and biological consequences of histone modiﬁcation of
+H3K27me3 and H3K9me3. ILAR J. (2012) 53:232–9. doi: 10.1093/ilar.53.3-4.232
+
+82. Mitroulis I, Ruppova K, Wang B, Chen L, Grzybek M, Grinenko T, et al.
+Modulation of myelopoiesis progenitors is an integral component of trained immunity.
+Cell. (2018) 172:147–161.e12. doi: 10.1016/j.cell.2017.11.034
+
+56. Becker J, Nicetto D, Zaret K. H3K9me3-dependent heterochromatin: Barrier to cell
+fate changes. Trends Genet TIG. (2016) 32:29–41. doi: 10.1016/j.tig.2015.11.001
+57. Han L, Li L, Yao L, Bu H, Tian Y, Li Q, et al. H3K27me3 modulates trained
+immunity of monocytes in HDM-allergic diseases. Front Immunol. (2025) 16:1572796.
+doi: 10.3389/ﬁmmu.2025.1572796
+
+83. Bono C, Martı́nez A, Megı́as J, Gozalbo D, Yá ñez A, Gil ML. Dectin-1 stimulation
+of hematopoietic stem and progenitor cells occurs in vivo and promotes differentiation
+toward trained macrophages via an indirect cell-autonomous mechanism. mBio. (2020)
+11:e00781-20. doi: 10.1128/mBio.00781-20
+
+58. Schliehe C, Flynn E, Vilagos B, Richson U, Swaminanthan S, Bosnjak B, et al. The
+methyltransferase Setdb2 mediates virus-induced susceptibility to bacterial superinfection. Nat Immunol. (2015) 16:67–74. doi: 10.1038/ni.3046
+
+84. Khan N, Downey J, Sanz J, Kaufmann E, Blankenhaus B, Pacis A, et al. M.
+tuberculosis reprograms hematopoietic stem cells to limit myelopoiesis and impair
+trained immunity. Cell. (2020) 183:752–770.e22. doi: 10.1016/j.cell.2020.09.062
+
+59. Liu C, Yu Y, Liu F, Wei X, Wrobel J, Gunawardena H, et al. A chromatin activitybased chemoproteomic approach reveals a transcriptional repressome for gene-speciﬁc
+silencing. Nat Commun. (2014) 5:5733. doi: 10.1038/ncomms6733
+
+85. Ginhoux F, Guilliams M. Tissue-resident macrophage ontogeny and homeostasis.
+Immunity. (2016) 44:439–49. doi: 10.1016/j.immuni.2016.02.024
+
+60. Liu M, Shen X, Xu L. DNA methylation and histone modiﬁcations drive the trained
+immunity duration. Trends Immunol. (2026) 47:61–76. doi: 10.1016/j.it.2025.10.004
+
+86. Aegerter H, Lambrecht B, Jakubzick C. Biology of lung macrophages in health and
+disease. Immunity. (2022) 55:1564–80. doi: 10.1016/j.immuni.2022.08.010
+
+61. Migliaccio G, Morikka J, Del Giudice G, Vaani M, Möbus L, Serra A, et al.
+Methylation and transcriptomic proﬁling reveals short term and long term regulatory
+responses in polarized macrophages. Comput Struct Biotechnol J. (2024) 25:143–52.
+doi: 10.1016/j.csbj.2024.08.018
+
+87. Campo M, Dill-McFarland K, Peterson G, Benson B, Skerrett S, Hawn T. Human
+alveolar and monocyte-derived human macrophage responses to Mycobacterium
+tuberculosis. J Immunol (Baltimore Md 1950). (2024) 213:161–9. doi: 10.4049/
+jimmunol.2300885
+
+62. Bannister S, Kim B, Domı́nguez-André s J, Kilic G, Ansell B, Neeland M, et al.
+Neonatal BCG vaccination is associated with a long-term DNA methylation signature
+in circulating monocytes. Sci Adv. (2022) 8:eabn4002. doi: 10.1126/sciadv.abn4002
+
+88. Yao Y, Jeyanathan M, Haddadi S, Barra N, Vaseghi-Shanjani M, Damjanovic D,
+et al. Induction of autonomous memory alveolar macrophages requires T cell help and
+is critical to trained immunity. Cell. (2018) 175:1634–1650.e17. doi: 10.1016/
+j.cell.2018.09.042
+
+63. Qi C, Liu Z, Kilic G, Sarlea A, Debisarun P, Liu X, et al. Long-term DNA
+methylation changes mediate heterologous cytokine responses after BCG vaccination.
+Genome Biol. (2025) 26:180. doi: 10.1186/s13059-025-03611-9
+
+89. Lercher A, Cheong J, Bale M, Jiang C, Hoffmann H, Ashbrook A, et al. Antiviral
+innate immune memory in alveolar macrophages following SARS-CoV-2 infection
+ameliorates secondary inﬂuenza A virus disease. Immunity. (2024) 57:2530–2546.e13.
+doi: 10.1016/j.immuni.2024.08.018
+
+64. Wu X, Zhang Y. TET-mediated active DNA demethylation: mechanism, function
+and beyond. Nat Rev Genet. (2017) 18:517–34. doi: 10.1038/nrg.2017.33
+65. Nishiyama A, Mulholland C, Bultmann S, Kori S, Endo A, Saeki Y, et al. Two
+distinct modes of DNMT1 recruitment ensure stable maintenance DNA methylation.
+Nat Commun. (2020) 11:1222. doi: 10.1038/s41467-020-15006-4
+
+90. Aegerter H, Kulikauskaite J, Crotta S, Patel H, Kelly G, Hessel E, et al.
+Inﬂuenza-induced monocyte-derived alveolar macrophages confer prolonged
+antibacterial protection. Nat Immunol. (2020) 21:145–57. doi: 10.1038/s41590019-0568-x
+
+66. Bronner C, Alhosin M, Hamiche A, Mousli M. Coordinated dialogue between
+UHRF1 and DNMT1 to ensure faithful inheritance of methylated DNA patterns.
+Genes. (2019) 10:65. doi: 10.3390/genes10010065
+
+91. Li F, Piattini F, Pohlmeier L, Feng Q, Rehrauer H, Kopf M. Monocyte-derived
+alveolar macrophages autonomously determine severe outcome of respiratory viral
+infection. Sci Immunol. (2022) 7:eabj5761. doi: 10.1126/sciimmunol.abj5761
+
+67. Li X, Egervari G, Wang Y, Berger S, Lu Z. Regulation of chromatin and gene
+expression by metabolic enzymes and metabolites. Nat Rev Mol Cell Biol. (2018)
+19:563–78. doi: 10.1038/s41580-018-0029-7
+
+92. Zahalka S, Starkl P, Watzenboeck M, Farhat A, Radhouani M, Deckert F, et al.
+Trained immunity of alveolar macrophages requires metabolic rewiring and type 1
+interferon signaling. Mucosal Immunol. (2022) 15:896–907. doi: 10.1038/s41385-02200528-5
+
+68. Abhimanyu, Longlax S, Nishiguchi T, Ladki M, Sheikh D, Martinez A, et al. TCA
+metabolism regulates DNA hypermethylation in LPS and Mycobacterium tuberculosisinduced immune tolerance. PNAS. (2024) 121:e2404841121. doi: 10.1073/
+pnas.2404841121
+
+93. Chakraborty S, Singh A, Wang L, Wang X, Sanborn MA, Ye Z, et al. Trained
+immunity of alveolar macrophages enhances injury resolution via KLF4-MERTKmediated efferocytosis. J Exp Med. (2023) 220:e20221388. doi: 10.1084/jem.20221
+388
+
+69. Chen L, Morchelle C, Cheng Z, Chen X, Xu Y, Gao Y, et al. Itaconate inhibits TET
+DNA dioxygenases to dampen inﬂammatory responses. Nat Cell Biol. (2022) 24:353–
+63. doi: 10.1038/s41556-022-00853-8
+
+94. Damani-Yokota P, Yordanov Y, Bernier ED, Sreenivasaiah C, KhodadadiJamayran A, Kugler MC, et al. Type 2 immune history trains lung macrophages for
+viral disease tolerance. Nature. (2026). doi: 10.1038/s41586-026-11060-y
+
+70. Su H, Liang Z, Weng S, Sun C, Huang J, Zhang T, et al. miR-9-5p regulates
+immunometabolic and epigenetic pathways in b-glucan-trained immunity via IDH3a.
+JCI Insight. (2021) 6:e144260. doi: 10.1172/jci.insight.144260
+
+95. Cooper M, Elliott J, Keyel P, Yang L, Carrero J, Yokoyama W. Cytokine-induced
+memory-like natural killer cells. PNAS. (2009) 106:1915–9. doi: 10.1073/
+pnas.0813192106
+
+71. Rinn J, Chang H. Genome regulation by long noncoding RNAs. Annu Rev
+Biochem. (2012) 81:145–66. doi: 10.1146/annurev-biochem-051410-092902
+
+Frontiers in Immunology
+
+17
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+96. O’Leary J, Goodarzi M, Drayton D, von Andrian U. T cell- and B cell-independent
+adaptive immunity mediated by natural killer cells. Nat Immunol. (2006) 7:507–16.
+doi: 10.1038/ni1332
+
+122. Adam A, Wu W, Jones MC, Hao H, Aditi, Samir P, et al. Respiratory syncytial
+virus infection induces heterologous protection against SARS-CoV-2 through gd T cellmediated trained immunity and the activation of SARS-CoV-2-reactive mucosal T
+cells. J Virol. (2026) 100:e0165825. doi: 10.1128/jvi.01658-25
+
+97. Sun J, Beilke J, Lanier L. Adaptive immune features of natural killer cells. Nature.
+(2009) 457:557–61. doi: 10.1038/nature07665
+
+123. Bigot J, Guillot L, Guitard J, Rufﬁn M, Corvol H, Chignard M, et al. Respiratory
+epithelial cells can remember infection: a proof-of-concept study. J Infect Dis. (2020)
+221:1000–5. doi: 10.1093/infdis/jiz569
+
+98. Romee R, Schneider S, Leong J, Chase J, Keppel C, Sullivan R, et al. Cytokine
+activation induces human memory-like NK cells. Blood. (2012) 120:4751–60.
+doi: 10.1182/blood-2012-04-419283
+
+124. Bigot J, Rufﬁn M, Guitard J, Vellaissamy S, Thorez S, Corvol H, et al. Effect of
+ﬂagellin pre-exposure on the inﬂammatory and antifungal response of bronchial
+epithelial cells to fungal pathogens. J Fungi (Basel Switzerland). (2022) 8:1268.
+doi: 10.3390/jof8121268
+
+99. Kleinnijenhuis J, Quintin J, Preijers F, Joosten L, Jacobs C, Xavier R, et al. BCGinduced trained immunity in NK cells: Role for non-speciﬁc protection to infection.
+Clin Immunol (Orlando Fla). (2014) 155:213–9. doi: 10.1016/j.clim.2014.10.005
+
+125. Kang YY, Kim DY, Lee SY, Kim HJ, Kim T, Cho JA, et al. Innate immune training
+initiates efferocytosis to protect against lung injury. Advanced Sci (Weinheim BadenWurttemberg Germany). (2024) 11:e2308978. doi: 10.1002/advs.202308978
+
+100. Torné J, Chica C, Camarasa T, Jagla B, Dias M, Zellner A, et al. NK cells undergo
+transcriptional and functional reprogramming following Streptococcus pneumoniae
+infection. Mucosal Immunol. (2026) 19:1718–34. doi: 10.1016/j.mucimm.2025.11.012
+
+126. Chaumond E, Peron S, Daniel N, Le Gouar Y, Gué don É , Williams DL, et al.
+Development of innate immune memory by non-immune cells during Staphylococcus
+aureus infection depends on reactive oxygen species. Front Immunol. (2023)
+14:1138539. doi: 10.3389/ﬁmmu.2023.1138539
+
+101. Hole CR, Wager CML, Castro-Lopez N, Campuzano A, Cai H, Wozniak KL, et al.
+Induction of memory-like dendritic cell responses in vivo. Nat Commun. (2019)
+10:2955. doi: 10.1038/s41467-019-10486-5
+102. Malinczak CA, Parolia A, Fonseca W, Morris S, Rasky AJ, Bawa P, et al. TSLPdriven chromatin remodeling and trained systemic immunity after neonatal respiratory
+viral infection. J Immunol (Baltimore Md 1950). (2021) 206:1315–28. doi: 10.4049/
+jimmunol.2001205
+
+127. Boehme JD, Jeron A, Schultz K, Melcher L, Schott K, Gelmez E, et al. Epigenetic
+changes and serotype-speciﬁc responses of alveolar type II epithelial cells to
+Streptococcus pneumoniae in resolving inﬂuenza A virus infection. Cell
+Communication Signaling CCS. (2025) 23:278. doi: 10.1186/s12964-025-02284-y
+
+103. Moorlag S, Rodriguez-Rosales YA, Gillard J, Fanucchi S, Theunissen K,
+Novakovic B, et al. BCG vaccination induces long-term functional reprogramming of
+human neutrophils. Cell Rep. (2020) 33:108387. doi: 10.1016/j.celrep.2020.108387
+
+128. Yap JMG, Ueda T, Kanemitsu Y, Takeda N, Fukumitsu K, Fukuda S, et al.
+Human lung ﬁbroblasts exhibit induced inﬂammation memory via increased IL6
+gene expression and release. Front Immunol. (2022) 13:921728. doi: 10.3389/
+ﬁmmu.2022.921728
+
+104. Bickett TE, McLean J, Creissen E, Izzo L, Hagan C, Izzo AJ, et al. Characterizing
+the BCG induced macrophage and neutrophil mechanisms for defense against
+Mycobacterium tuberculosis. Front Immunol. (2020) 11:1202. doi: 10.3389/
+ﬁmmu.2020.01202
+
+129. Shao Y, Saredy J, Xu K, Sun Y, Saaoud F, Drummer CT, et al. Endothelial
+immunity trained by coronavirus infections, DAMP stimulations and regulated by antioxidant NRF2 may contribute to inﬂammations, myelopoiesis, COVID-19 cytokine
+storms and thromboembolism. Front Immunol. (2021) 12:653110. doi: 10.3389/
+ﬁmmu.2021.653110
+
+105. Khan N, Tran KA, Chevre R, Locher V, Richter M, Sun S, et al. b-glucan
+reprograms neutrophils to promote disease tolerance against inﬂuenza A virus. Nat
+Immunol. (2025) 26:174–87. doi: 10.1038/s41590-024-02041-2
+
+130. Ottenhoff TH, Kaufmann SH. Vaccines against tuberculosis: where are we and
+where do we need to go? PloS Pathog. (2012) 8:e1002607. doi: 10.1371/
+journal.ppat.1002607
+
+106. Lawrence SM, Corriden R, Nizet V. How neutrophils meet their end. Trends
+Immunol. (2020) 41:531–44. doi: 10.1016/j.it.2020.03.008
+
+131. Chen J, Gao L, Wu X, Fan Y, Liu M, Peng L, et al. BCG-induced trained immunity:
+history, mechanisms and potential applications. J Transl Med. (2023) 21:106.
+doi: 10.1186/s12967-023-03944-8
+
+107. Burn GL, Foti A, Marsman G, Patel DF, Zychlinsky A. The neutrophil. Immunity.
+(2021) 54:1377–91. doi: 10.1016/j.immuni.2021.06.006
+108. Sonnenberg GF, Hepworth MR. Functional interactions between innate lymphoid
+cells and adaptive immunity. Nat Rev Immunol. (2019) 19:599–613. doi: 10.1038/
+s41577-019-0194-8
+
+132. Arts RJW, Carvalho A, La Rocca C, Palma C, Rodrigues F, Silvestre R, et al.
+Immunometabolic pathways in BCG-induced trained immunity. Cell Rep. (2016)
+17:2562–71. doi: 10.1016/j.celrep.2016.11.011
+
+109. Tsymala I, Kuchler K. Innate lymphoid cells-underexplored guardians of immunity. PloS Pathog. (2023) 19:e1011678. doi: 10.1371/journal.ppat.1011678
+
+133. Moorlag S, Arts RJW, van Crevel R, Netea MG. Non-speciﬁc effects of BCG
+vaccine on viral infections. Clin Microbiol Infection. (2019) 25:1473–8. doi: 10.1016/
+j.cmi.2019.04.020
+
+110. Srivastava RK, Sapra L, Bhardwaj A, Mishra PK, Verma B, Baig Z. Unravelling the
+immunobiology of innate lymphoid cells (ILCs): implications in health and disease.
+Cytokine Growth Factor Rev. (2023) 74:56–75. doi: 10.1016/j.cytogfr.2023.09.002
+
+134. Giamarellos-Bourboulis EJ, Tsilika M, Moorlag S, Antonakos N, Kotsaki A,
+Domı́nguez-André s J, et al. Activate: randomized clinical trial of BCG vaccination
+against infection in the elderly. Cell. (2020) 183:315–323.e9. doi: 10.1016/
+j.cell.2020.08.051
+
+111. Fol M, Karpik W, Zablotni A, Kulesza J, Kulesza E, Godkowicz M, et al. Innate
+lymphoid cells and their role in the immune response to infections. Cells. (2024) 13:335.
+doi: 10.3390/cells13040335
+
+135. Yu D, Gao X, Shao F, Liu Z, Liu A, Zhao M, et al. Antigen-presenting innate
+lymphoid cells induced by BCG vaccination promote a respiratory antiviral immune
+response through the skin–lung axis. Cell Mol Immunol. (2025) 22:390–402.
+doi: 10.1038/s41423-025-01267-w
+
+112. Chen Y, Tian Z, Peng H. Immunological memory: ILC1s come into view. Cell Mol
+Immunol. (2019) 16:895–6. doi: 10.1038/s41423-019-0311-4
+113. Hsu AT, Gottschalk TA, Tsantikos E, Hibbs ML. The role of innate lymphoid cells
+in chronic respiratory diseases. Front Immunol. (2021) 12:733324. doi: 10.3389/
+ﬁmmu.2021.733324
+
+136. Sheedy FJ, Divangahi M. Targeting immunometabolism in host defence against
+Mycobacterium tuberculosis. Immunology. (2021) 162:145–59. doi: 10.1111/
+imm.13276
+
+114. Martinez-Gonzalez I, Mathä L, Steer CA, Ghaedi M, Poon GF, Takei F. Allergenexperienced group 2 innate lymphoid cells acquire memory-like properties and
+enhance allergic lung inﬂammation. Immunity. (2016) 45:198–208. doi: 10.1016/
+j.immuni.2016.06.017
+
+137. Moorlag S, Khan N, Novakovic B, Kaufmann E, Jansen T, van Crevel R, et al. bglucan induces protective trained immunity against Mycobacterium tuberculosis
+infection: a key role for IL-1. Cell Rep. (2020) 31:107634. doi: 10.1016/
+j.celrep.2020.107634
+
+115. Seraﬁni N, Jarade A, Surace L, Goncalves P, Sismeiro O, Varet H, et al. Trained
+ILC3 responses promote intestinal defense. Sci (New York NY). (2022) 375:859–63.
+doi: 10.1126/science.aaz8777
+
+138. Koeken V, Verrall AJ, Netea MG, Hill PC, van Crevel R. Trained innate immunity
+and resistance to Mycobacterium tuberculosis infection. Clin Microbiol Infection.
+(2019) 25:1468–72. doi: 10.1016/j.cmi.2019.02.015
+
+116. Ardain A, Porterﬁeld JZ, Kløverpris HN, Leslie A. Type 3 ILCs in lung disease.
+Front Immunol. (2019) 10:92. doi: 10.3389/ﬁmmu.2019.00092
+
+139. Lundahl MLE, Mitermite M, Ryan DG, Case S, Williams NC, Yang M, et al.
+Macrophage innate training induced by IL-4 and IL-13 activation enhances
+OXPHOS driven anti-mycobacterial responses. eLife. (2022) 11:e74690.
+doi: 10.7554/eLife.74690
+
+117. Ardain A, Domingo-Gonzalez R, Das S, Kazer SW, Howard NC, Singh A, et al.
+Group 3 innate lymphoid cells mediate early protective immunity against tuberculosis.
+Nature. (2019) 570:528–32. doi: 10.1038/s41586-019-1276-2
+118. Hu Y, Hu Q, Li Y, Lu L, Xiang Z, Yin Z, et al. gd T cells: origin and fate, subsets,
+diseases and immunotherapy. Signal Transduction Targeted Ther. (2023) 8:434.
+doi: 10.1038/s41392-023-01653-8
+
+140. Xu W, Yuan Y, Shu Z, Guo T, Liu B, Xiao J, et al. Streptococcus pneumoniae
+endopeptidase O induces trained immunity and confers protection against various
+pathogenic infections. Clin Immunol (Orlando Fla). (2024) 263:110226. doi: 10.1016/
+j.clim.2024.110226
+
+119. Suen TK, Al B, Scarpa A, Dorhoi A, Netea MG, Placek K. A dual nature of gd T
+cell immune memory responses. eLife. (2025) 14:e104887. doi: 10.7554/eLife.104887
+120. Röring RJ, Debisarun PA, Botey-Bataller J, Suen TK, Bulut Ö, Kilic G, et al. MMR
+vaccination induces trained immunity via functional and metabolic reprogramming of
+gd T cells. J Clin Invest. (2024) 134:e170848. doi: 10.1172/jci170848
+
+141. Dong W, Rasid O, Chevalier C, Connor M, Eldridge MJG, Hamon MA.
+Streptococcus pneumoniae infection promotes histone H3 dephosphorylation by
+modulating host PP1 phosphatase. Cell Rep. (2020) 30:4016–4026.e4. doi: 10.1016/
+j.celrep.2020.02.116
+
+121. Suen TK, Moorlag S, Li W, de Bree LCJ, Koeken V, Mourits VP, et al. BCG
+vaccination induces innate immune memory in gd T cells in humans. J Leukocyte Biol.
+(2024) 115:149–63. doi: 10.1093/jleuko/qiad103
+
+142. Rai P, He F, Kwang J, Engelward BP, Chow VT. Pneumococcal pneumolysin
+induces DNA damage and cell cycle arrest. Sci Rep. (2016) 6:22972. doi: 10.1038/
+srep22972
+
+Frontiers in Immunology
+
+18
+
+frontiersin.org
+
+Deng et al.
+
+10.3389/fimmu.2026.1966923
+
+143. Bryant JC, Dabbs RC, Oswalt KL, Brown LR, Rosch JW, Seo KS, et al. Pyruvate
+oxidase of Streptococcus pneumoniae contributes to pneumolysin release. BMC
+Microbiol. (2016) 16:271. doi: 10.1186/s12866-016-0881-6
+
+165. Sobé n M, Guerrero P, Guiu A, Yá ñez A, Gil ML. Candida albicans-stimulated
+hematopoietic stem and progenitor cells generate trained neutrophils with enhanced
+mitochondrial ROS production that defend against infection. PloS Pathog. (2025) 21:
+e1013170. doi: 10.1371/journal.ppat.1013170
+
+144. Murphy DM, Batten I, O’Farrell A, Carlile SR, O’Rourke SA, Court C, et al. IFN-ginduced trained immunity enhances killing of priority pathogens in healthy and
+genetically vulnerable individuals. JCI Insight. (2026) 11:e195866. doi: 10.1172/
+jci.insight.195866
+
+166. Duvenage L, Walker LA, Bojarczuk A, Johnston SA, MacCallum DM, Munro CA,
+et al. Inhibition of classical and alternative modes of respiration in Candida albicans
+leads to cell wall remodeling and increased macrophage recognition. mBio. (2019) 10:
+e02535-18. doi: 10.1128/mBio.02535-18
+
+145. Wong Fok Lung T, Prince A. Consequences of metabolic interactions during
+Staphylococcus aureus infection. Toxins. (2020) 12:581. doi: 10.3390/toxins12090581
+
+167. Gonzá lez-Pé rez M, Baranda J, Pé rez-Rodrı́guez L, Conde P, Calle-Fabregat C,
+Berges-Buxeda MJ, et al. In vitro protocol demonstrating ﬁve functional steps of trained
+immunity in mice: Implications on biomarker discovery and translational research. Cell
+Rep. (2025) 44:116202. doi: 10.1016/j.celrep.2025.116202
+
+146. Wong Fok Lung T, Monk IR, Acker KP, Mu A, Wang N, Riquelme SA, et al.
+Staphylococcus aureus small colony variants impair host immunity by activating host
+cell glycolysis and inducing necroptosis. Nat Microbiol. (2020) 5:141–53. doi: 10.1038/
+s41564-019-0597-0
+
+168. Trunk G, Davidović M, Bohlius J. Non-speciﬁc effects of Bacillus CalmetteGué rin: A systematic review and meta-analysis of randomized controlled trials.
+Vaccines. (2023) 11:121. doi: 10.3390/vaccines11010121
+
+147. Radhouani M, Farhat A, Hakobyan A, Zahalka S, Pimenov L, Fokina A, et al.
+Eosinophil innate immune memory after bacterial skin infection promotes allergic lung
+inﬂammation. Sci Immunol. (2025) 10:eadp6231. doi: 10.1126/sciimmunol.adp6231
+
+169. Kaufmann E, Khan N, Tran KA, Ulndreaj A, Pernet E, Fontes G, et al. BCG
+vaccination provides protection against IAV but not SARS-CoV-2. Cell Rep. (2022)
+38:110502. doi: 10.1016/j.celrep.2022.110502
+
+148. Ferná ndez-Barat L, Ferrer M, De Rosa F, Gabarrú s A, Esperatti M, Terraneo S,
+et al. Intensive care unit-acquired pneumonia due to Pseudomonas aeruginosa with
+and without multidrug resistance. J Infection. (2017) 74:142–52. doi: 10.1016/
+j.jinf.2016.11.008
+
+170. de Bree LCJ, Mourits VP, Koeken VA, Moorlag SJ, Janssen R, Folkman L, et al.
+Circadian rhythm inﬂuences induction of trained immunity by BCG vaccination. J Clin
+Invest. (2020) 130:5603–17. doi: 10.1172/jci133934
+
+149. Valderrey AD, Pozuelo MJ, Jimé nez PA, Maciá MD, Oliver A, Rotger R. Chronic
+colonization by Pseudomonas aeruginosa of patients with obstructive lung diseases:
+cystic ﬁbrosis, bronchiectasis, and chronic obstructive pulmonary disease. Diagn
+Microbiol Infect Dis. (2010) 68:20–7. doi: 10.1016/j.diagmicrobio.2010.04.008
+
+171. Peng X, Zhou Y, Zhang B, Liang X, Feng J, Huang Y, et al. Mucosal recombinant
+BCG vaccine induces lung-resident memory macrophages and enhances trained
+immunity via mTORC2/HK1-mediated metabolic rewiring. J Biol Chem. (2024)
+300:105518. doi: 10.1016/j.jbc.2023.105518
+
+150. Riquelme SA, Prince A. Airway immunometabolites fuel Pseudomonas
+aeruginosa infection. Respir Res. (2020) 21:326. doi: 10.1186/s12931-020-01591-x
+
+172. Yamaguchi T, Samukawa N, Matsumoto S, Shiota M, Matsumoto M, Nakao R,
+et al. BCG-derived acellular membrane vesicles elicit antimycobacterial immunity and
+innate immune memory. Front Immunol. (2025) 16:1534615. doi: 10.3389/ﬁmmu.2025.
+1534615
+
+151. Bandyopadhaya A, Tsurumi A, Maura D, Jeffrey KL, Rahme LG. A quorumsensing signal promotes host tolerance training through HDAC1-mediated epigenetic
+reprogramming. Nat Microbiol. (2016) 1:16174. doi: 10.1038/nmicrobiol.2016.174
+
+173. Liu K, Peng J, Guo Y, Li Y, Qi X, Duan D, et al. Expanding the potential of
+neoantigen vaccines: Harnessing Bacille Calmette-Gué rin cell-wall-based nanoscale
+adjuvants for enhanced cancer immunotherapy. ACS Nano. (2024) 18:11910–20.
+doi: 10.1021/acsnano.4c01691
+
+152. Ellis GT, Davidson S, Crotta S, Branzk N, Papayannopoulos V, Wack A. TRAIL+
+monocytes and monocyte-related cells cause lung damage and thereby

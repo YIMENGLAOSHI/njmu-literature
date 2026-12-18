@@ -1,0 +1,2482 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42979116），MEDLINE 只收录期刊论文
+# TITLE: Eosinophils in autoimmune diseases: context-dependent pathogenesis, functional heterogeneity, and therapeutic translation.
+# JOURNAL: Frontiers in immunology (2026)
+# DOI: 10.3389/fimmu.2026.1962099
+# AFFILIATIONS: Department of Rheumatology and Immunology, Children's Hospital of Nanjing Medical University, Nanjing, China.
+# MATCHED: 樊志丹(南京医科大学附属儿童医院（南京市儿童医院）/风湿免疫科,high); 俞海国(南京医科大学附属儿童医院（南京市儿童医院）/风湿免疫科,high)
+
+TYPE Review
+PUBLISHED 19 October 2026
+DOI 10.3389/fimmu.2026.1962099
+
+OPEN ACCESS
+EDITED BY
+
+Stefania Nicola,
+University of Turin, Italy
+REVIEWED BY
+
+Faiz Ali Khan,
+Fudan University, China
+Federico Spataro,
+University of Bari Aldo Moro, Italy
+*CORRESPONDENCE
+
+Haiguo Yu
+[email-redacted]
+Na Huang
+[email-redacted]
+†
+These authors have contributed
+equally to this work and share
+ﬁrst authorship
+
+RECEIVED 08 August 2026
+REVISED 17 September 2026
+ACCEPTED 29 September 2026
+PUBLISHED 19 October 2026
+CITATION
+
+Fan Z, Zhu W, Huang N and Yu H (2026)
+Eosinophils in autoimmune diseases:
+context-dependent pathogenesis,
+functional heterogeneity, and
+therapeutic translation.
+Front. Immunol. 17:1962099.
+doi: 10.3389/fimmu.2026.1962099
+COPYRIGHT
+
+© 2026 Fan, Zhu, Huang and Yu. This is
+an open-access article distributed under
+the terms of the Creative Commons
+Attribution License (CC BY). The use,
+distribution or reproduction in other
+forums is permitted, provided the
+original author(s) and the copyright
+owner(s) are credited and that the
+original publication in this journal is
+cited, in accordance with accepted
+academic practice. No use, distribution
+or reproduction is permitted which does
+not comply with these terms.
+
+Eosinophils in autoimmune
+diseases: context-dependent
+pathogenesis, functional
+heterogeneity, and therapeutic
+translation
+Zhidan Fan †, Wenjing Zhu †, Na Huang* and Haiguo Yu*
+Department of Rheumatology and Immunology, Children's Hospital of Nanjing Medical University,
+Nanjing, China
+
+Eosinophils are best known for their host defence against helminths and for their
+effector role in type 2 inﬂammation, but an expanding evidence base indicates
+that their functions extend to immune regulation, tissue repair, ﬁbrosis, and
+selected autoimmune phenotypes. This narrative review critically evaluates eosinophil biology across inﬂammatory arthritis, systemic lupus erythematosus
+(SLE), antineutrophil cytoplasmic antibody-associated vasculitis (AAV), autoimmune neurological and endocrine disorders, autoimmune dermatoses, inﬂammatory bowel disease (IBD), and ﬁbrosing connective-tissue disorders. We
+organize the evidence around four recurring processes: tissue recruitment and
+niche imprinting, degranulation and eosinophil extracellular trap formation, cross
+talk with innate and adaptive immune cells, and context-dependent repair or
+ﬁbrotic remodelling. The strength of evidence is highly disease dependent.
+Human mechanistic and interventional data are strongest in eosinophilic
+granulomatosis with polyangiitis (EGPA) and selected eosinophil-rich dermatoses,
+whereas many proposed roles in RA, SLE, central nervous system autoimmunity,
+endocrinopathies, and IBD remain observational or preclinical. Proposed resident/regulatory and inﬂammatory eosinophil states support functional plasticity,
+but several frequently used marker schemes derive predominantly from mouse
+studies and do not yet constitute a standardized human taxonomy.
+Therapeutically, IL-5/IL-5Ra blockade provides clinically validated beneﬁt in
+EGPA, but efﬁcacy should not be extrapolated across autoimmune diseases
+without phenotype-speciﬁc evidence. Transient blood eosinophilia and rare
+eosinophilic complications during IL-4Ra blockade are clinically recognized;
+however, compensatory IL-5 signaling, altered trafﬁcking, and unmasking of
+pre-existing eosinophilic disease remain competing, incompletely resolved explanations. Across the ﬁeld, causal inference is constrained by species differences,
+limited access to representative human tissue, heterogeneous biomarker deﬁnitions, and a scarcity of controlled trials. Eosinophils should therefore be viewed
+not as universal drivers of autoimmunity but as context-dependent immune
+modulators whose pathogenic or protective contribution varies by tissue, disease
+stage, and cellular state. Human tissue–resolved studies and phenotype-guided
+trials will be essential for translating this heterogeneity into precision therapy.
+KEYWORDS
+
+autoimmune diseases, biologics, cellular heterogeneity, EETosis, eosinophils, IL-33/
+ST2, type 2 inﬂammation
+
+Frontiers in Immunology
+
+01
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+The central question of this review is therefore not whether EOS
+are globally “pathogenic” or “protective,” but under which tissue,
+disease-stage, and cellular-state conditions each function emerges.
+We compare eight disease clusters using a common framework:
+recruitment and tissue imprinting; effector injury through degranulation, reactive oxygen species (ROS), and eosinophil extracellular
+traps (EETs); innate–adaptive immune cross talk; and repair/
+ﬁbrotic remodelling. We then evaluate biomarker and therapeutic
+implications against the strength and limitations of the supporting evidence.
+Review approach and literature selection. This article is a
+structured narrative review rather than a systematic review or
+meta-analysis. Literature identiﬁcation used iterative PubMed/
+MEDLINE searches supplemented by citation chaining and targeted searches for disease-speciﬁc mechanisms and therapeutics.
+Search concepts combined “eosinophil*” with terms including
+“autoimmun*,” individual disease names, “EETosis/EETs,” “IL-33/
+ST2,” “IL-5/IL-5R,” “Siglec-8,” “extracellular vesicle*,” “single-cell,”
+“spatial,” and “Mendelian randomization.” The bibliography was
+updated through September 2026. Priority was given to primary
+human studies, controlled trials, meta-analyses, high-quality mechanistic studies, and recent single-cell or spatial studies; duplicate,
+non-relevant, and purely descriptive reports without mechanistic or
+clinical relevance were not prioritized. Because study designs and
+outcomes differ substantially across diseases, we did not calculate
+de-novo pooled effect estimates; instead, representative quantitative
+human ﬁndings are summarized in Table 1.
+Inhaled allergen exposure initiates epithelial-derived alarminsdominated type-2 inﬂammatory cascades in upper airway
+mucosa (Figure 1).
+Epithelial alarmins (TSLP, IL-25, and IL-33) activate ILC2s,
+while antigen presentation promotes T-helper-2 (Th2) differentiation. ILC2- and Th2-derived cytokines support eosinophil recruitment, IgE production, mast-cell activation, mucus production, and
+barrier inﬂammation. ILC2 denotes the innate component of type 2
+immunity, whereas Th2 denotes the adaptive CD4+ T-cell component. Created with .
+
+1 Introduction
+Autoimmune diseases arise from failures of self-tolerance
+combined with tissue-speciﬁc inﬂammatory programs and encompass disorders as diverse as rheumatoid arthritis (RA), SLE, vasculitis, autoimmune neurological disease, inﬂammatory bowel disease,
+and autoimmune dermatoses (1–6). Although adaptive
+autoreactivity remains central to many of these conditions, tissueresident and -recruited innate immune cells can shape the threshold, localization, persistence, and resolution of inﬂammation.
+Eosinophils (EOS) are particularly relevant to this interface because
+their effector repertoire includes preformed granule proteins, lipid
+mediators, cytokines, extracellular traps, and signals that inﬂuence
+epithelium, endothelium, stromal cells, T cells, B cells, and myeloid
+populations (7–16).
+Recent single-cell, spatial, genetic, and interventional studies
+have challenged the assumption that EOS are a homogeneous
+terminal effector population. Tissue niches can imprint distinct
+activation states, and EOS may contribute to barrier defence and
+repair in one context while promoting cytotoxicity, thrombosis,
+ﬁbrosis, or inﬂammatory ampliﬁcation in another (11–15, 17–19).
+This functional plasticity is important for autoimmune disease, but
+the evidence is uneven: some conclusions are supported by human
+tissue or controlled trials, whereas others rely on mouse models, invitro systems, or small observational cohorts. Accordingly, throughout this review, we distinguish association from causation and label
+the evidentiary basis of major mechanistic claims.
+We use the terms autoimmune and autoinﬂammatory non-interchangeably. Autoimmune disease is deﬁned here by adaptive
+autoreactivity, including autoreactive lymphocytes and/or autoantibodies, whereas autoinﬂammatory disease is dominated by dysregulated
+innate sensing and cytokine pathways. EOS are not canonical
+inﬂammasome-driven cells; nevertheless, epithelial alarmins and IL1-family signals, especially IL-33, can connect sterile tissue injury to
+type 2 and eosinophilic programs. This overlap is discussed where it
+informs mechanism, without reclassifying classical autoimmune diseases as autoinﬂammatory disorders.
+
+TABLE 1
+
+Selected quantitative human evidence anchoring major clinical claims.
+
+Disease
+
+Study design
+
+Population
+
+Quantitative ﬁnding
+
+Interpretation/evidence
+boundary
+
+RA
+
+Two-sample Mendelian
+randomization
+
+14,361 cases; 43,923
+controls; 368 eosinophilcount instruments
+
+IVW OR 1.58 (95% CI 1.39–2.68);
+validation OR 1.21 (1.04–1.40)
+
+Genetic-instrument association; not a
+cell-level mechanism (20)
+
+SLE activity
+
+Cross-sectional ROC study
+
+83 SLE (40 ﬂare, 43
+remission) + 85 controls
+
+ELR ≤ 0.0076: ﬂare vs. remission AUC
+0.647; ELR ≤ 0.029: ﬂare vs. controls
+AUC 0.775
+
+Cohort-speciﬁc thresholds; not
+validated for lupus nephritis (21)
+
+Psoriasis
+
+Systematic review/metaanalysis of diagnostic
+pathology studies
+
+5 studies; pooled data 218
+cases
+
+Dermal EOS pooled prevalence 46%
+(95% CI 27%–66%); I² = 89%
+
+High heterogeneity; prevalence does not
+establish severity correlation (22)
+
+EGPA
+
+Randomized placebocontrolled MIRRA trial
+
+136 patients (68/arm)
+
+≥ 24 weeks accrued remission: 28% vs.
+3%; OR 5.91 (2.68–13.03)
+
+Controlled clinical evidence for
+mepolizumab in relapsing/refractory
+EGPA (23)
+
+EGPA
+
+Randomized activecomparator MANDARA
+trial
+
+140 patients
+
+Remission at weeks 36 & 48: ~59%
+benralizumab vs. 56% mepolizumab;
+noninferior
+
+Controlled clinical evidence; does not
+prove one eosinophil subset mediates
+response (24)
+
+Frontiers in Immunology
+
+02
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+FIGURE 1
+
+Type 2 immune circuitry initiated by airborne allergens at the upper-airway barrier. Created in BioRender. Zhu, W. (2026) https://BioRender.com/
+i3l3p9o.
+
+2 Biological characteristics, functional
+heterogeneity, and immunoregulatory
+overview of eosinophils
+
+theoretical groundwork for the subsequent dissection of their
+pathogenesis in autoimmune diseases.
+
+EOS are a granulocyte subset originating from bone marrow
+myeloid progenitors, possessing a unique granular structure and
+multifunctional immune activity. Since their ﬁrst discovery by
+pathologists in the 19th century, the cognitive paradigm has
+undergone multiple subversive iterations: from initially being considered purely as parasite-defending effector cells and hallmark cells
+of type 2 inﬂammation, they have progressively been redeﬁned as
+multifunctional core immune cells with roles in homeostatic regulation, immune modulation, tissue remodelling, and the driving of
+autoimmune pathology, emerging as a key hub cell connecting
+innate immunity, adaptive immunity, and tissue microenvironment
+homeostasis imbalance (25, 26). Traditional immunological systems
+long regarded EOS as terminally differentiated, functionally singular, passive effector cells. However, over the past decade, single-cell
+transcriptomics, spatial immunohistochemistry, gene knockout
+animal models, and targeted depletion clinical studies have conﬁrmed that EOS possess signiﬁcant tissue-speciﬁc plasticity, subset
+heterogeneity, and functional bidirectionality. They play markedly
+different, even entirely antagonistic, biological roles in physiological
+homeostasis versus autoimmune, chronic inﬂammatory, and ﬁbrotic diseases, fundamentally reshaping the traditional perception
+of these cells (27–29). This section systematically elaborates on the
+foundational biological panorama of EOS from multiple dimensions—including the evolution of their discovery, developmental
+and differentiation regulation, morphological and structural characteristics, tissue distribution and homeostatic residency, subset
+heterogeneity, activation modes, core biological functions, and
+cognitive controversies and research limitations—laying the
+
+Paul Ehrlich named EOS in 1878 on the basis of their eosinophilic
+granules (30, 31). For much of the 20th century, they were viewed
+primarily as terminal effectors in helminth defence and allergic
+inﬂammation (32, 33). Molecular immunology, targeted depletion
+studies, and more recently single-cell and spatial approaches have
+broadened this model by showing that EOS can participate in innate
+defence, tissue remodelling, immune regulation, and context-dependent inﬂammatory injury (26, 27, 34–39). The modern view is
+therefore one of tissue-adapted functional heterogeneity rather than
+a ﬁxed pro-inﬂammatory phenotype; however, many proposed
+subsets remain incompletely validated in humans.
+
+Frontiers in Immunology
+
+2.1 Evolution of the eosinophil concept
+
+2.2 Developmental differentiation and
+survival regulation mechanisms of
+eosinophils
+EOS arise from CD34+ haematopoietic progenitors and mature
+through eosinophil-committed intermediates under coordinated
+transcriptional and cytokine control. IL-5 is particularly important
+for terminal maturation, survival, and mobilization, while PU.1,
+GATA-family factors, and C/EBPe contribute to lineage speciﬁcation and granule-gene programs (40–43). These pathways provide
+the biological rationale for IL-5/IL-5R–directed therapies, but IL-5
+dependence varies by tissue state and does not imply that all
+eosinophil functions are therapeutically interchangeable.
+After bone marrow egress, eosinophil trafﬁcking is shaped by
+CCR3 ligands (including CCL11, CCL24, and CCL26), adhesion
+molecules, epithelial alarmins, and tissue-derived survival signals.
+
+03
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+Local stromal, epithelial, neural, microbial, and metabolic cues can
+alter activation thresholds and mediator release, linking development
+to tissue-speciﬁc function (40–47). Eosinophil development, egress
+from bone marrow and release of granule-associated effector molecules underpin their multifaceted immune functions (Figure 2).
+IL-3, IL-5, and GM-CSF support eosinophil development; IL-5
+is especially important for terminal maturation and survival.
+CCR3–eotaxin signaling contributes to tissue recruitment.
+Activated EOS can release MBP, ECP, EPO, EDN, TNF-a, and
+type 2 cytokines, with context-dependent effects on host defence,
+inﬂammation, and tissue repair. Created with .
+After egressing from the bone marrow, mature EOS retain only
+a small fraction in the peripheral blood circulation (normally
+accounting for 1%–6% of total white blood cells in humans). The
+vast majority migrate to mucosal tissues throughout the body via
+speciﬁc chemotactic signals, with the gastrointestinal tract, respiratory tract, skin, and perivascular tissues as their primary sites of
+residence. Notably, the gastrointestinal mucosa, excluding the
+oesophagus, is the largest site of homeostatic eosinophil residency
+in the human body (44, 45). Under physiological conditions, tissueresident EOS are characterized by a long lifespan, low proliferation,
+and a quiescent state, maintaining tissue microenvironment homeostasis through autocrine and paracrine signals. Under pathological conditions, chemokines such as IL-5, eotaxin (CCL11),
+CCL24, and CCL26 massively recruit peripheral blood EOS to
+inﬂammatory sites while simultaneously prolonging the lifespan
+of local EOS, disrupting the homeostatic balance and triggering
+massive local cell inﬁltration and activation (46). Diverse nichederived cues from stroma, epithelium, microbiota, and nerves
+collectively shape eosinophil functional states (Figure 3).
+
+Microbial metabolites, dietary cues, stromal eotaxins and IL-33,
+extracellular–matrix signals, epithelial ligands, and neuroimmune
+mediators can modify eosinophil state and function. These inputs
+should be interpreted as context-setting signals rather than a single
+conserved differentiation program. Created with .
+Eosinophil survival and activation are highly context dependent. Cytokines and danger signals can prolong survival and alter
+degranulation, oxidative responses, and transcriptional programs,
+whereas epigenetic regulation may contribute to longer lived state
+changes (40, 47). Purinergic signaling provides an additional
+extracellular signaling mechanism regulating eosinophil activation
+and mediator release (48). Evidence for durable “trained” eosinophil immunity remains emerging; the 2023 study by Gurtner et al.
+instead provides strong evidence for tissue-adapted active eosinophil states in intestinal inﬂammation and host defence (49). Thus,
+memory-like terminology should be used cautiously until durable,
+stimulus-speciﬁc reprogramming is demonstrated in human EOS.
+
+2.3 Morphology, granule biology,
+extracellular traps, and vesicular
+communication
+EOS possess a unique morphology and intracellular structure
+distinct from other granulocytes. Their most deﬁning feature is the
+abundance of speciﬁc eosinophilic granules within the cytoplasm,
+which serve as the core vehicle for their biological functions. Mature
+human EOS are round granulocytes with a diameter of 10–12 mm,
+typically featuring a bilobed nucleus with dense chromatin. The
+cytoplasm is ﬁlled with coarse, uniform, orange–red speciﬁc granules that stain intensely with eosin, along with a small number of
+
+FIGURE 2
+
+Eosinophil development, trafﬁcking, and representative effector outputs. Created in BioRender. Zhu, W. (2026) https://BioRender.com/1vjyh68.
+
+Frontiers in Immunology
+
+04
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+FIGURE 3
+
+Tissue-niche signals that shape eosinophil plasticity. Created in BioRender. Zhu, W. (2026) https://BioRender.com/0c5kowm.
+
+primary granules and vesicular structures (31). Compared with
+mouse EOS, human EOS speciﬁcally express Charcot–Leyden
+crystal (CLC) protein (galectin-10), a hallmark characteristic of
+human EOS and an important mediator and biomarker of inﬂammatory injury (50, 51).
+The intracellular granules of EOS are divided into speciﬁc
+secondary granules and primary granules, storing dozens of biologically active toxic proteins, cytokines, chemokines, and lipid
+mediators. This constitutes the material basis for their multifunctional effects, and different activation modes can mediate the
+selective release of different mediators, enabling precise functional
+regulation (52). Speciﬁc secondary granules are the most abundant
+and functionally central granules, primarily containing four classical toxic proteins: eosinophil cationic protein (ECP), eosinophilderived neurotoxin (EDN), eosinophil peroxidase (EPO), and major
+basic protein (MBP) (37). Among these, MBP is the most speciﬁc
+marker of EOS, possessing extremely strong cytotoxicity. It can
+directly damage the cell membranes of epithelial cells, endothelial
+cells, and target cells, inducing apoptosis and tissue injury. ECP and
+EDN possess both cytotoxic and immunomodulatory functions,
+regulating the activation of T cells and dendritic cells and participating in immune response regulation. EPO can catalyze the
+generation of reactive oxygen species, amplifying oxidative stress
+damage and mediating chronic inﬂammation and tissue ﬁbrosis (53).
+In addition to classical granule proteins, eosinophil granules
+and intracellular vesicles also store a large number of pro-inﬂammatory and immunoregulatory mediators, including type 2–associated cytokines (IL-4, IL-5, and IL-13), pro-inﬂammatory factors
+(TNF-a, IL-1b, and IL-6), anti-inﬂammatory factors (IL-10 and
+TGF-b), chemokines (CCL5 and CXCL8), and lipid mediators
+
+Frontiers in Immunology
+
+(leukotriene C4, prostaglandins, and platelet-activating factor)
+(54, 55). This characteristic of simultaneously storing pro-inﬂammatory and anti-inﬂammatory mediators is the core material basis
+for the bidirectional functionality of EOS. Their ultimate functional
+phenotype is entirely determined by the regulation of
+microenvironmental signals, explaining their drastically different
+roles in homeostasis versus disease (56). Recent airway-focused
+literature also highlights eicosanoid metabolism as an important
+inﬂammatory signaling layer relevant to eosinophil biology, although these data should not be extrapolated directly to autoimmune disease (57).
+Eosinophil extracellular trap cell death (EETosis), discovered in
+recent years, is a unique activation-associated death mode of EOS,
+distinct from traditional cell death modalities like apoptosis and
+necrosis (58). Activated EOS can release extracellular traps (EETs)
+composed of DNA, histones, and granular toxic proteins. On one
+hand, EETs can capture and clear pathogens, participating in innate
+immune defence; on the other hand, they can release large amounts
+of CLCs and free granule proteins, persistently stimulating local
+inﬂammatory responses, inducing epithelial damage, ﬁbrosis, and
+self-antigen exposure, thereby breaking immune tolerance. This
+makes EETosis a key mechanism in the initiation and sustained
+progression of autoimmune diseases (51, 58). Clinical studies have
+conﬁrmed that the level of EETosis activation is closely correlated
+with the severity and prognosis of various autoimmune and
+eosinophilic diseases, serving as a novel disease biomarker (59).
+Beyond soluble mediators and extracellular traps, EOS release
+extracellular vesicles (EVs) containing proteins, lipids, messenger
+RNAs, and microRNAs. Human eosinophil-derived EVs can participate in autocrine signaling and modify recipient structural or
+immune cells, with the best developed evidence coming from
+
+05
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+local immune tolerance regulation, preventing the occurrence of
+cutaneous autoimmune reactions (53, 67). Furthermore, recent
+studies have discovered that EOS can reside in non-mucosal tissues
+such as adipose tissue, blood vessels, and bone, participating in
+metabolic regulation, vascular homeostasis maintenance, and bone
+metabolism modulation, expanding the cognitive boundaries of
+their physiological functions (68).
+From a holistic physiological function perspective, the role of
+homeostatic EOS is immune ﬁne-tuning and tissue homeostasis
+maintenance, rather than inﬂammatory injury (26). They suppress
+excessive immune responses by secreting anti-inﬂammatory factors,
+maintain peripheral immune tolerance by modulating the function
+of antigen-presenting cells, and maintain organ structural integrity
+by participating in tissue repair. Previous research has excessively
+focused on their pathological injury functions, neglecting their
+physiological protective roles. In recent years, clinical studies
+involving eosinophil depletion have found that long-term eosinophil deﬁciency can lead to impaired barrier function, microbial
+dysbiosis, and imbalanced immune tolerance, increasing the risk of
+infections and autoimmune diseases, directly conﬁrming their
+indispensable physiological homeostatic functions (69, 70).
+
+asthma and other eosinophilic disorders (60). Their relevance to
+classical autoimmune disease is plausible but remains largely untested
+in disease-speciﬁc human tissue. EVs should therefore be considered
+an emerging communication pathway and biomarker/therapeutic
+candidate rather than an established autoimmune mechanism.
+
+2.4 Tissue distribution, homeostatic
+functions, and physiological regulatory
+roles of eosinophils
+Under physiological homeostasis, EOS are cells for mucosal
+immunity and tissue homeostasis regulation. Their tissue distribution is highly speciﬁc and regular, barely participating in peripheral
+blood circulatory immune responses and primarily residing in
+mucosal barrier tissues, where they participate in barrier maintenance, microbial regulation, tissue repair, and immune tolerance
+maintenance (35, 44). Normal human peripheral blood eosinophil
+counts are maintained at (0.02–0.52) × 109/L, an extremely low
+number in peripheral blood, whereas the number of tissue-resident
+EOS is dozens of times higher, and the phenotype and function of
+tissue-resident EOS in each organ exhibit signiﬁcant tissue speciﬁcity (61).
+The gastrointestinal tract is the primary homeostatic residence
+organ for EOS. Except for the esophageal mucosa, which lacks
+eosinophil inﬁltration under homeostasis, the lamina propria of the
+stomach, small intestine, and colon all contain stable eosinophil
+populations, displaying a numerical gradient distribution along the
+intestinal axis (45, 62). Homeostatic gut EOS do not trigger
+inﬂammatory responses but instead maintain intestinal microenvironment homeostasis through three functions: ﬁrst, regulating
+intestinal barrier integrity by secreting low concentrations of
+TGF-b and IL-10 to maintain epithelial cell tight junctions and
+reduce intestinal permeability damage; second, regulating gut
+microbiota homeostasis by inhibiting excessive proliferation of
+harmful bacteria through antimicrobial mediators, maintaining
+microbial balance; and third, participating in intestinal tissue
+repair and metabolic regulation, promoting mucosal damage
+repair, modulating local intestinal immune tolerance, and preventing the initiation of aberrant inﬂammatory responses (46, 63). The
+homeostatic imbalance and aberrant activation of intestinal EOS are
+closely related to autoimmune-associated intestinal diseases such as
+inﬂammatory bowel disease and eosinophilic gastroenteritis (64,
+65). A panel of core transcription factors endows intestinal EOS
+with tissue-speciﬁc transcriptomic and functional imprints (Figure 4).
+RAR, NF-kB, NOTCH2, AHR, and AHRR-associated programs
+have been linked to intestinal eosinophil recruitment, survival,
+immune regulation, metabolism, and tissue adaptation. These
+signatures are context dependent and should not be interpreted as
+a universal transcriptional taxonomy. Created with .
+The respiratory tract, skin, and urogenital system mucosae also
+harbor homeostatic EOS, participating in mucosal barrier defence
+and immune homeostasis regulation (66). Lung tissue–resident EOS
+can clear trace airway pathogens, regulate airway epithelial repair,
+and suppress excessive inﬂammatory responses. Skin EOS are
+involved in maintaining the skin barrier, wound healing, and
+
+Frontiers in Immunology
+
+2.5 Eosinophil heterogeneity: proposed
+subsets, markers, and evidentiary
+boundaries
+Eosinophil heterogeneity is supported by transcriptional, phenotypic, and functional studies, but there is no universally accepted
+human rEOS/iEOS taxonomy (71). Frequently cited CD62L/CD101
+schemes derive largely from mouse lung studies, and markers such
+as CD11c, PD-L1, and NMUR1 can be tissue- or activation-context
+dependent rather than lineage-deﬁning. Table 1 therefore lists
+candidate phenotypes together with species and evidence-level
+caveats; these markers should not be treated as interchangeable
+diagnostic labels in human autoimmune disease. A recent review
+synthesizing eosinophil diversity and therapeutic targeting further
+emphasizes the need to distinguish subset concepts from validated
+human markers (72).
+The currently recognized core classiﬁcation system divides EOS
+into two major subsets based on activation status and function:
+tissue-resident eosinophils (rEOS) and inﬂammatory activated
+eosinophils (iEOS). These two subsets dynamically transition between physiological homeostasis and pathological states, with
+completely antagonistic functions (39, 73). rEOS are the predominant subset under physiological homeostasis, exhibiting low expression of pro-inﬂammatory mediators and high expression of
+anti-inﬂammatory and repair factors. Their functions are maintaining tissue homeostasis, promoting damage repair, and sustaining immune tolerance. They have low proliferative activity, a long
+lifespan, and no tissue-damaging capacity, primarily residing in
+homeostatic tissues such as the gastrointestinal tract, normal
+airways, and skin mucosa (67, 74). iEOS are an activated subset
+induced by pathological stimulation, derived from peripheral blood
+recruitment and local proliferation and transformation. They highly
+express pro-inﬂammatory cytokines, granular toxic proteins, and
+chemokines, possessing extremely strong pro-inﬂammatory, pro-
+
+06
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+FIGURE 4
+
+Transcriptional regulators associated with tissue adaptation of intestinal eosinophils. Created in BioRender. Zhu, W. (2026) https://BioRender.com/
+egay5bl.
+
+ﬁbrotic, and tissue-damaging capabilities, making them the core
+pathogenic subset in various eosinophilic inﬂammatory and autoimmune diseases (39). In diseases such as chronic rhinosinusitis,
+asthma, and intestinal inﬂammation, the phenotypic switch from
+rEOS to iEOS is a key molecular event in disease initiation and
+progression (75). Distinct eosinophil subsets occupy divergent
+anatomical sites under homeostatic and inﬂammatory disease
+conditions (Figure 5).
+Representative eosinophil phenotypes differ across blood and
+tissue compartments and between homeostatic and inﬂammatory
+settings. Marker combinations shown in the schematic are study
+and species dependent; several derive from mouse models and are
+not standardized for human autoimmune disease. Created with .
+Beyond the classical rEOS/iEOS dichotomy, recent research has
+further identiﬁed multiple novel functional subsets, including regulatory EOS, ﬁbrotic EOS, and immune-activating EOS (27, 76).
+Regulatory EOS speciﬁcally secrete high levels of IL-10 and TGF-b,
+which can suppress the activation of autoreactive T and B cells,
+maintain peripheral immune tolerance, and inhibit autoimmune
+inﬂammation. Fibrotic EOS can continuously secrete pro-ﬁbrotic
+mediators, inducing ﬁbroblast proliferation and extracellular matrix
+deposition, mediating tissue remodelling and organ ﬁbrosis. Immuneactivating EOS can function as antigen-presenting cells, directly
+activating adaptive immune responses and amplifying autoimmune
+reactions (77, 78).
+The plasticity of EOS is manifested by the dynamic interconversion between subsets based on microenvironmental signals.
+Inﬂammatory stimulation can induce the transition of homeostatic
+rEOS to pathogenic iEOS, and upon inﬂammation resolution and
+microenvironment repair, iEOS can revert back to the rEOS phenotype to participate in tissue repair (61). This dynamic plasticity is a
+feature distinguishing EOS from other terminally differentiated
+
+Frontiers in Immunology
+
+immune cells and also explains the cytological mechanisms underlying the ﬂuctuating inﬂammation and repeated relapses characteristic of autoimmune disease courses. Additionally, EOS from different
+tissue sources possess unique tissue imprints. The transcriptomes and
+functional phenotypes of gut, airway, and skin EOS exhibit signiﬁcant
+differences, leading to tissue-speciﬁc pathogenic mechanisms in
+different autoimmune diseases (61, 79). Eosinophil tissue adaptation
+is governed by cellular origin, inﬂammatory milieu, local cell-to-cell
+communication and tissue residence duration (Figure 6).
+Eosinophil state can be shaped by developmental origin, inﬂammatory signals, local cellular and metabolic cues, and duration
+of tissue residence. These determinants interact rather than deﬁning
+ﬁxed, mutually exclusive subsets. Created with .
+
+2.6 Bidirectional eosinophil functions: a
+context-dependent model
+EOS can contribute to cytotoxic injury through granule proteins, ROS, lipid mediators, cytokines, and EETs, while in other
+settings they support barrier integrity, tissue repair, metabolic
+homeostasis, and immune regulation. These functions are not
+mutually exclusive and can change with recruitment route, activation intensity, anatomical niche, and disease stage. The same
+mediator can also have different consequences across tissues;
+accordingly, cell number alone is an incomplete proxy for eosinophil function (11, 27, 39, 56).
+For autoimmune disease, this framework implies three practical
+distinctions: (i) circulating eosinophilia versus tissue eosinophil
+activation, (ii) broad depletion versus state-selective modulation,
+and (iii) association with disease activity versus evidence that EOS
+are necessary or sufﬁcient for pathology. These distinctions recur
+across the disease-speciﬁc sections below and are used to calibrate
+
+07
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+FIGURE 5
+
+Candidate tissue- and disease-associated eosinophil phenotypes across anatomical compartments. Created in BioRender. Zhu, W. (2026) https://
+BioRender.com/exhgu74.
+
+causal language and therapeutic inference. Furthermore, peripheral
+inﬂammatory signals reshape both local tissue eosinophil pools and
+bone marrow hematopoiesis to propagate systemic eosinophilic
+responses (Figure 7).
+Local inﬂammatory cues can alter eosinophil activation, survival, degranulation, and repair functions while also inﬂuencing
+bone marrow eosinophilopoiesis and subsequent recruitment
+through eotaxin pathways. The model emphasizes multilevel
+reprogramming rather than a single linear pathway. Created
+with .
+It is worth noting critically that the function of EOS is not a
+simple binary division of “beneﬁcial/harmful” but rather exhibits
+dose-dependent, spatiotemporally dependent, and environmentdependent characteristics (56). Low-level, quiescent EOS exert
+homeostatic protective effects; moderately activated, locally inﬁltrated EOS initiate mild inﬂammatory responses and participate in
+damage repair; while excessively activated, massively accumulated
+EOS drive pathological inﬂammation and autoimmune injury.
+Concurrently, the function of EOS can undergo dynamic conversion at different stages of the disease course. They may participate in
+damage repair in the early disease stage but mediate ﬁbrotic
+progression in the late stage. This spatiotemporal functional difference constitutes a core difﬁculty and controversy in current mechanistic research on eosinophil-associated diseases (27, 80).
+
+inﬂamed tissue. Third, mouse and human EOS differ in receptor
+repertoire, tissue distribution, and granule biology, so preclinical
+subset and EETosis ﬁndings require explicit species annotation.
+These limitations are revisited in the Discussion and are incorporated into Tables 1–4.
+
+3 Comparative evidence across
+autoimmune disease spectra
+3.1 Mechanisms of eosinophil participation
+in the pathogenesis of inﬂammatory
+arthritis
+To avoid an organ-by-organ catalogue, the disease sections are
+interpreted through the same four mechanistic axes: recruitment/
+tissue imprinting, direct effector injury, immune-network cross talk,
+and repair/ﬁbrosis. Table 3 provides a cross-disease comparison of
+predominant eosinophil roles, candidate biomarkers, and the principal weakness of the evidence. Table 2 separately summarizes
+selected quantitative human ﬁndings so that mechanistic claims
+can be weighed against study design and effect size.
+
+2.7 Major unresolved questions
+
+3.1.1 Rheumatoid arthritis: genetically proxied
+risk, tissue heterogeneity, and an unresolved
+regulatory-eosinophil model
+
+Three uncertainties limit translation. First, human eosinophil
+states lack a standardized, disease-spanning taxonomy. Second,
+most mechanistic studies do not establish whether eosinophil
+activation precedes autoimmunity or is recruited by an already
+
+RA studies support eosinophil heterogeneity but do not yet
+deﬁne a stable human “regulatory eosinophil” lineage. Synovial and
+circulating EOS can display activation-dependent phenotypes, and
+experimental work suggests reciprocal interactions with regulatory
+
+Frontiers in Immunology
+
+08
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+FIGURE 6
+
+Major determinants of tissue eosinophil adaptation and functional heterogeneity. Created in BioRender. Zhu, W. (2026) https://BioRender.com/
+fqlb1jl.
+
+T cells (Tregs). The frequently invoked rEOS/iEOS distinction
+should therefore be treated as a working model rather than an
+established clinical taxonomy; surface-marker deﬁnitions vary by
+species, tissue, and study platform (83–90).
+Genetic evidence adds a population-level signal. A two-sample
+Mendelian randomization analysis using RA GWAS data from
+14,361 cases and 43,923 controls included 368 eosinophil-count
+instrumental variants and reported an inverse-variance-weighted
+association between genetically predicted eosinophil count and RA
+risk (OR 1.58, 95% CI 1.39–2.68), with replication in an independent analysis and multiple sensitivity methods (20). These data
+strengthen the case for a relationship between eosinophil biology
+and RA susceptibility, but heterogeneity among instruments and
+the assumptions inherent to Mendelian randomization preclude
+inference of a direct eosinophil cellular mechanism.
+Preclinical and translational studies further suggest a Treg–
+eosinophil regulatory circuit in arthritis. Hattori et al. reported that
+synovial ST2-expressing Tregs can suppress immunoregulatory
+eosinophil activity in experimental and translational settings (90).
+This ﬁnding is mechanistically provocative, but the phenotype of
+human regulatory EOS is not standardized and may not map
+directly onto murine CD62L/CD101-deﬁned states. Accordingly,
+claims of an rEOS “phenotype switch” in RA should remain
+hypothesis-level until replicated with human tissue–resolved functional studies.
+
+Frontiers in Immunology
+
+It is worth critically noting that current research on the
+bidirectional regulatory mechanisms of EOS in RA still has significant limitations. First, the speciﬁc surface markers for rEos have
+not been fully clariﬁed. The lack of a precise sorting and identiﬁcation system leads to heterogeneity in the cellular deﬁnition and
+functional characteristics of rEos across different studies, making it
+difﬁcult to achieve standardized validation of results (85). Second,
+the upstream regulatory pathways governing eosinophil subtype
+conversion have not been elucidated. What microenvironmental
+signals drive the switch of EOS from a pathogenic phenotype to a
+regulatory phenotype, and what are the spatiotemporal dynamics of
+this conversion, remain core gaps in the ﬁeld. Finally, existing
+research is mostly based on clinical sample observations and animal
+model validation, lacking large-sample prospective cohort studies to
+clarify the precise association between dynamic eosinophil changes
+and RA disease activity, prognosis, and treatment response, which
+limits their clinical translational application (83).
+
+3.1.2 Dual regulatory and homeostatic imbalance
+mechanisms of eosinophils in osteoarthritis
+Osteoarthritis was previously deﬁned as a degenerative joint
+disease. However, research in recent years has conﬁrmed that lowgrade chronic inﬂammation is a core driving factor in the occurrence and development of OA. Micro-inﬂammatory imbalances
+
+09
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+FIGURE 7
+
+Local niche and bone marrow signals shaping eosinophil responses across tissues. Created in BioRender. Zhu, W. (2026) https://BioRender.com/
+5u1vfdq.
+
+mediated by innate immune cells, cartilage degradation, and abnormal bone remodelling collectively drive the pathological process
+of OA (91, 92). Compared with RA, research on EOS in OA started
+later and was long neglected. Early studies only identiﬁed eosinophil
+inﬁltration in the joint microenvironment of OA patients but lacked
+systematic analysis of their functional mechanisms (91). Recent
+immune inﬁltration omics and functional experiments have conﬁrmed that EOS are important regulatory cells in the OA joint
+immune microenvironment, possessing dual functions of both
+inﬂammatory activation and tissue protection. Their functional
+TABLE 2
+
+imbalance is an important trigger for the persistence of low-grade
+inﬂammation and the progression of cartilage degeneration in OA,
+presenting regulatory characteristics distinctly different from those
+in RA (93).
+Under OA pathological conditions, aberrantly activated EOS
+primarily exert pro-inﬂammatory and pro-degenerative effects.
+Cartilage wear and tissue damage in OA joints can release large
+amounts of damage-associated molecular patterns (DAMPs), activating local innate immune responses, inducing the secretion of
+eosinophil-activating factors such as IL-5, and promoting the
+
+Proposed eosinophil phenotypes and candidate markers: functions, species, and evidence limitations.
+
+Proposed state
+
+Candidate markers/
+features
+
+Functional tendency
+
+Evidence base
+
+Key caveat
+
+Homeostatic/resident-like
+
+CD62L+/CD101− (commonly
+cited scheme); tissue-residency
+programs
+
+Homeostasis, barrier support,
+repair
+
+Predominantly mouse; limited
+human tissue validation
+
+Not a standardized human
+rEOS deﬁnition
+
+Inﬂammatory/activated-like
+
+CD62L−/CD101+ in mouse
+lung; activation-dependent
+CD11c in some datasets
+
+Inﬂammatory mediator release,
+tissue injury
+
+Mouse and selected human
+observational datasets
+
+Phenotype varies by tissue and
+stimulus
+
+Regulatory-like
+
+PD-L1, CD80, and
+immunoregulatory programs
+reported in selected tissues
+
+T-cell modulation; potential
+support of immune restraint
+
+Preclinical and limited human
+tissue evidence
+
+No consensus surface-marker
+panel
+
+Neuromedin-responsive/tissueadapted
+
+NMUR1 reported in type 2
+tissue circuits
+
+Niche-dependent activation
+and neuroimmune cross talk
+
+Mainly preclinical/tissuecontext evidence
+
+NMUR1 is not a universal
+EOS-subset marker
+
+Siglec-deﬁned inhibitory axis
+
+Siglec-8 (human); Siglec-F
+(mouse)
+
+Death/inhibitory signaling
+under deﬁned conditions
+
+Human in vitro for Siglec-8;
+mouse in vivo/in vitro for
+Siglec-F (81, 82)
+
+Siglec-8 and Siglec-F are
+related but not equivalent
+
+Intestinal active states
+
+Transcriptional/tissueadaptation programs rather
+than a single canonical marker
+
+Host defence, inﬂammatory
+regulation, epithelial
+interaction
+
+Single-cell/spatial and mouse/
+human comparative work (49)
+
+State labels depend on dataset
+and anatomical compartment
+
+Frontiers in Immunology
+
+10
+
+frontiersin.org
+
+Fan et al.
+
+TABLE 3
+
+10.3389/fimmu.2026.1962099
+
+Cross-disease comparison of eosinophil roles and strength of evidence.
+
+Disease context
+
+Predominant role
+
+Leading
+mechanisms
+
+Candidate
+biomarkers
+
+Evidence level
+
+Main limitation
+
+RA/inﬂammatory
+arthritis
+
+Mixed; pathogenic and
+regulatory states
+proposed
+
+Synovial recruitment;
+Treg–EOS cross talk;
+granule/ROS effects
+
+Blood/tissue EOS;
+candidate rEOS
+signatures
+
+MR + observational +
+preclinical
+
+Human subset markers
+are not standardized;
+treatment evidence sparse
+
+SLE
+
+Context-dependent;
+generally adjunct rather
+than dominant
+
+Tissue recruitment,
+degranulation, immunecell cross talk
+
+Blood EOS/ELR; tissue
+EOS in selected
+phenotypes
+
+Small observational
+studies; limited
+mechanistic data
+
+Organ/subtype
+heterogeneity; biomarker
+cut-offs not validated
+
+EGPA/AAV
+
+Strong pathogenic
+contribution in EGPA;
+uncertain adjunct role in
+GPA/MPA
+
+IL-5–dependent
+expansion, degranulation,
+EETs, vascular/tissue
+injury
+
+Blood EOS; eosinophil
+proteins; clinical
+phenotype
+
+Human tissue +
+randomized trials in
+EGPA
+
+Cannot extrapolate
+EGPA biology or
+treatment response to all
+AAV
+
+CNS autoimmunity
+
+Disease-speciﬁc and
+uncertain outside
+eosinophil-rich NMOSD
+lesions
+
+Barrier trafﬁcking,
+granule toxicity; modeldependent immune
+regulation
+
+CSF/tissue EOS in
+selected settings
+
+Human pathology +
+EAE/preclinical
+
+EAE ﬁndings are not
+equivalent to human MS
+biology
+
+Autoimmune
+endocrinopathies
+
+Possible modulatory role
+
+Islet/thyroid immune
+cross talk; type 2 signals
+
+Peripheral EOS-derived
+indices
+
+Mostly observational/
+preclinical
+
+Direct tissue causality
+and therapeutic relevance
+unproven
+
+Autoimmune dermatoses
+
+Strong in bullous
+pemphigoid; variable in
+psoriasis/CTD skin
+
+Degranulation, proteases,
+EETs, Fc/complement
+cross talk
+
+Tissue EOS, ECP, CLC/
+galectin-10
+
+Human pathology;
+disease-speciﬁc studies
+
+Marked diagnostic and
+disease-stage
+heterogeneity
+
+IBD
+
+Bidirectional and
+compartment dependent
+
+Barrier injury, ROS,
+immune cross talk,
+repair/ﬁbrosis
+
+Tissue EOS; granule
+proteins
+
+Human observational +
+strong preclinical/tissue
+work
+
+Inﬂammatory vs.
+protective states are
+difﬁcult to separate
+
+SSc/EF/morphea
+
+Potential pro-ﬁbrotic
+role; strongest
+eosinophilic signal in EF
+
+Type 2/ﬁbrotic
+mediators; stromal cross
+talk
+
+Blood/tissue EOS in
+selected cohorts
+
+Small cohorts and
+pathology series
+
+Low sample size;
+temporal causality
+unresolved
+
+Pediatric autoimmune
+disease
+
+Insufﬁcient age-speciﬁc
+evidence
+
+Likely disease- and
+developmental-context
+dependent
+
+No validated pediatric
+EOS biomarker panel
+
+Sparse pediatric cohorts
+
+Adult thresholds and
+subset schemes should
+not be extrapolated
+
+maintaining the structural stability of joint bone tissue (68, 87).
+Animal model studies have conﬁrmed that eosinophil-deﬁcient mice
+exhibit signiﬁcant bone loss and exacerbated bone destruction under
+inﬂammatory stimulation, conﬁrming the bone-protective role of
+EOS (87). In the inﬂammatory resolution phase of OA, functional
+EOS can induce synovial ﬁbroblasts to secrete lumican protein,
+activating the TGF-b signaling pathway, effectively inhibiting cartilage matrix degradation and alleviating cartilage damage, thus playing
+a joint-protective role (96). This dual function of “pro-inﬂammatory
+injury–anti-inﬂammatory protection” endows EOS with complex
+spatiotemporally dependent roles in OA: in the early disease stage,
+they primarily play anti-inﬂammatory and homeostatic maintenance
+roles; as inﬂammation persists and the microenvironment becomes
+dysregulated, the eosinophil phenotype undergoes an aberrant
+switch, gradually exerting pro-inﬂammatory and pro-degenerative
+effects, driving the progression of OA from physiological degeneration to pathological inﬂammation (93).
+The controversy in current OA research lies in the functional
+speciﬁcity and disease relevance of EOS. Some clinical studies have
+found that eosinophil levels in the synovial ﬂuid of healthy individuals are signiﬁcantly higher than those in patients with temporomandibular joint OA, suggesting that eosinophil reduction may be
+associated with the onset of OA (96), while other studies have
+conﬁrmed that increased eosinophil inﬁltration exacerbates OA
+
+inﬁltration and activation of peripheral EOS into the joint synovium
+and cartilage tissue (94). Activated EOS can induce chondrocyte
+apoptosis and inhibit cartilage matrix synthesis by releasing oxidative
+stress mediators and pro-inﬂammatory cytokines. Simultaneously,
+they activate the pro-inﬂammatory phenotype of synovial ﬁbroblasts,
+maintaining the state of low-grade chronic inﬂammation in the joint
+and accelerating cartilage degenerative lesions (93). Transcriptomic
+analysis has conﬁrmed that the level of eosinophil inﬁltration in OA
+joint tissue is signiﬁcantly positively correlated with the degree of
+cartilage degeneration and inﬂammation scores, and core genes such
+as FOS can participate in the process of OA immune dysregulation by
+regulating eosinophil inﬁltration (94). Furthermore, studies on metabolic inﬂammatory arthritis such as gouty arthritis have also
+conﬁrmed that EOS can participate in crystal-induced joint inﬂammation by releasing extracellular traps, suggesting they also play a
+pro-inﬂammatory role in metabolism-related joint inﬂammation,
+providing new theoretical support for the metabolic inﬂammatory
+mechanisms in OA (95).
+Simultaneously, EOS exert crucial protective functions in OA,
+primarily manifested in two aspects: maintaining bone homeostasis
+and regulating inﬂammation resolution. Under physiological conditions, EOS can precisely regulate the bone remodelling balance by
+secreting functional factors, speciﬁcally inhibiting the excessive
+activation of osteoclasts, reducing abnormal bone resorption, and
+
+Frontiers in Immunology
+
+11
+
+frontiersin.org
+
+Fan et al.
+
+TABLE 4
+
+10.3389/fimmu.2026.1962099
+
+Comparative mechanism, evidence, and translational trade-offs of eosinophil-related biologic strategies.
+
+Agent/strategy
+
+Target
+
+Effect on
+eosinophils
+
+Highest relevant
+evidence
+
+Safety
+uncertainty
+
+Patientselection/cost
+considerations
+
+High biologic cost;
+patient selection
+supported mainly in
+EGPA
+
+IL-5
+
+Reduces production/
+survival; incomplete
+depletion
+
+EGPA: randomized
+placebo-controlled
+beneﬁt (23)
+
+Generally tolerated;
+infection/malignancy
+excess not established;
+long-term physiological
+consequences of
+sustained suppression
+incompletely deﬁned
+
+IL-5
+
+Reduces blood EOS; not
+complete depletion
+
+Robust asthma evidence;
+autoimmune evidence
+limited
+
+IV administration;
+hypersensitivity/
+anaphylaxis concern;
+limited autoimmune
+long-term data
+
+No established
+autoimmune costeffectiveness evidence
+
+IL-5
+
+Prolonged IL-5
+neutralization; not
+proven subset-selective
+
+Long-acting asthma
+program; autoimmune
+efﬁcacy not established
+
+Long-term deep pathway
+suppression requires
+disease-speciﬁc safety
+data
+
+Convenience may
+improve dosing burden,
+but autoimmune value/
+cost remain unknown
+
+Benralizumab
+
+IL-5Ra
+
+ADCC-mediated nearcomplete blood EOS
+depletion
+
+EGPA: noninferior to
+mepolizumab in
+MANDARA (24)
+
+Long-term consequences
+of near-complete
+depletion remain an
+evidence gap; no
+established malignancy
+signal
+
+Treatment choice should
+consider phenotype and
+steroid-sparing goals, not
+depletion depth alone
+
+CCR3/OXER1 inhibitors
+
+Chemotaxis/activation
+receptors
+
+Primarily blocks
+recruitment/activation
+rather than systemic
+depletion
+
+Early/preclinical; no
+established autoimmune
+indication
+
+Human efﬁcacy and
+long-term safety
+insufﬁciently deﬁned
+
+Experimental; costeffectiveness cannot yet
+be assessed
+
+Established in type 2
+diseases; not a general
+autoimmune EOS
+therapy
+
+Rare eosinophilic
+complications/EGPA-like
+presentations; mechanism
+may include
+redistribution or
+unmasking rather than
+proven IL-5
+compensation
+
+Requires screening for
+pre-existing eosinophilic
+disease and clinical
+monitoring
+
+Mepolizumab
+
+Reslizumab
+
+Depemokimab
+
+Dupilumab
+
+IL-4Ra (IL-4/IL-13
+signaling)
+
+Does not directly deplete
+EOS; may transiently
+raise blood EOS
+
+elevated in the peripheral blood and joint tissues of PsA patients,
+and eosinophil-related immune dysregulation is closely associated
+with complications like PsA uveitis and disease activity (97).
+Meanwhile, core type 2–associated cytokines such as IL-13 can
+participate in the pathogenesis of PsA by regulating eosinophil
+function, and gene-targeted inhibition of IL-13 can signiﬁcantly
+regulate eosinophil-mediated inﬂammatory responses, reducing the
+risk of PsA (98). Gut microbiota dysbiosis can indirectly inﬂuence
+PsA disease progression by modulating eosinophil inﬁltration
+levels, further supporting the interpretation that EOS are a key
+hub cell in the multidimensional pathogenesis of PsA (99).
+Eosinophilic synovitis is a rare speciﬁc inﬂammatory joint
+disease characterized by massive eosinophil inﬁltration of the
+joint synovium and sterile inﬂammation. Its clinical symptoms
+are easily confused with septic arthritis, leading to misdiagnosis
+and missed diagnosis (100). It is more common in children,
+primarily manifested as joint redness, swelling, pain, and limited
+mobility. Pathological biopsy reveals a large number of mature EOS
+speciﬁcally inﬁltrating the synovial tissue, with no evidence of
+bacterial infection (100). The pathogenesis of this disease is closely
+related to excessive type 2 immune activation and IL-5–mediated
+
+inﬂammatory degeneration (94). The core reason for these contradictory conclusions lies in the heterogeneity of OA disease stages,
+lesion locations, and microenvironmental states, as well as the lack of
+standards for identifying eosinophil subtypes. Moreover, compared
+with macrophages and neutrophils, the inﬁltration abundance of EOS
+in OA is relatively low, leading to a long-term underestimation of
+their functional role. Their speciﬁc molecular pathways and cellular
+interaction mechanisms still require further exploration (93).
+
+3.1.3 Pathogenic features of eosinophils in other
+types of inﬂammatory arthritis
+In addition to the two core subtypes of RA and OA, EOS are
+also widely involved in the pathogenesis of special types of inﬂammatory arthritis such as psoriatic arthritis and eosinophilic synovitis, exhibiting disease-speciﬁc pathogenic mechanisms and clinical
+features. Psoriatic arthritis is a chronic inﬂammatory joint disease
+associated with psoriasis, characterized by enthesitis, synovitis, and
+bone erosion. Th2-type inﬂammatory dysregulation and eosinophil
+activation are important immunological features (97). Studies have
+conﬁrmed that eosinophil inﬁltration levels are signiﬁcantly
+
+Frontiers in Immunology
+
+12
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+eosinophil proliferation and inﬁltration. Glucocorticoids and antiIL-5 monoclonal antibodies can effectively suppress eosinophil
+activation and rapidly alleviate joint inﬂammation, supporting the
+interpretation that EOS are the core pathogenic effector cells of this
+disease (100). Furthermore, in paediatric inﬂammatory arthritis
+such as juvenile idiopathic arthritis, immunohistological studies
+have conﬁrmed that abnormal eosinophil inﬁltration is an important marker of immune dysregulation, participating in the maintenance of chronic joint inﬂammation (101).
+
+cells. RA has genetic and mechanistic signals, but human subset
+deﬁnitions and interventional evidence remain limited; OA and
+PsA evidence is more indirect and should not be used to infer
+autoimmune causality. Future studies should pair tissue-resolved
+phenotyping with longitudinal sampling and prespeciﬁed clinical
+outcomes rather than relying on peripheral eosinophil counts alone.
+
+3.2 Mechanisms of eosinophil participation
+in the pathogenesis of systemic lupus
+erythematosus
+
+3.1.4 Therapeutic targets and clinical translation
+controversies of eosinophil-targeted therapies in
+inﬂammatory arthritis
+
+SLE is a heterogeneous systemic autoimmune disease dominated by loss of self-tolerance, autoantibody formation, immunecomplex injury, and type I interferon-associated inﬂammation.
+Eosinophil involvement is less consistent and appears concentrated
+in selected tissue phenotypes rather than across SLE as a whole. The
+evidence below therefore distinguishes peripheral blood changes
+from tissue inﬁltration and avoids treating EOS as a universal SLE
+effector population (107–109).
+
+Based on the core regulatory role of EOS in inﬂammatory
+arthritis, biologics targeting EOS and their upstream regulatory
+pathways have become a research hotspot for novel therapeutic
+strategies in inﬂammatory arthritis. Targeted drugs represented by
+the anti-IL-5 monoclonal antibody mepolizumab have shown good
+efﬁcacy in eosinophil-associated autoimmune vasculitis and arthritis (102, 103). Clinical guidelines explicitly recommend the preferential use of mepolizumab for patients with relapsed, refractory
+eosinophilic granulomatosis with polyangiitis (EGPA) complicated
+by joint inﬂammation, as it can signiﬁcantly reduce peripheral
+blood and tissue eosinophil levels, suppress joint inﬂammation,
+decrease the disease relapse rate, and reduce the dosage of
+glucocorticoids (102, 104). Long-term follow-up studies have conﬁrmed that mepolizumab can achieve long-term remission in
+EGPA patients with good safety and tolerability, providing a
+mature targeted treatment option for eosinophil-mediated inﬂammatory joint diseases (105, 106). In addition, IL-5 receptor antagonists such as benralizumab can effectively control refractory
+eosinophilic autoimmune inﬂammation by depleting activated
+EOS, offering new drug choices for targeted arthritis therapy (104).
+However, the clinical translation of eosinophil-targeted therapy
+for inﬂammatory arthritis still faces signiﬁcant controversies and
+bottlenecks. First, due to the bidirectional regulatory role of EOS in
+RA and OA, indiscriminate inhibition of EOS may disrupt their
+anti-inﬂammatory protective functions, leading to bone homeostasis imbalance, impaired inﬂammatory resolution, and even exacerbation of joint damage. This is the core reason for the poor efﬁcacy
+of broad-spectrum anti-eosinophil drugs in common RA and OA
+(87, 90). Second, existing targeted drugs lack cellular subtype
+speciﬁcity, unable to precisely inhibit pathogenic EOS while preserving the protective functions of regulatory EOS. Insufﬁcient
+targeting precision limits their clinical application scenarios (83).
+Finally, current clinical research is mostly focused on rare eosinophilic autoimmune diseases like EGPA. There is a severe lack of
+large-sample, randomized controlled clinical trials for common
+inﬂammatory arthritis such as RA, OA, and PsA. Core issues
+such as drug efﬁcacy, applicable populations, and optimal intervention timing remain undeﬁned (104).
+
+3.2.1 Pathological distribution heterogeneity and
+characteristic phenotypes of eosinophils in
+systemic lupus erythematosus
+The inﬁltration and activation levels of EOS in the peripheral
+blood and affected tissues of SLE do not follow a uniform pattern
+but rather exhibit strict disease subtype dependency, organ speciﬁcity, and disease course variability. This is the core reason for the
+contradictory conclusions drawn from previous studies, such as
+“EOS is unrelated to SLE pathogenesis” and “EOS participates in
+SLE injury” (110, 111). Recent histopathological studies have
+conﬁrmed that the distribution characteristics of EOS in SLEaffected organs like the skin, kidneys, serosa, and subcutaneous
+fat exhibit signiﬁcant differentiation, and there are clear boundaries
+in the EOS inﬁltration patterns among different clinical subtypes.
+This challenges the traditional one-sided perception that “SLE is
+dominated by neutrophil and lymphocyte inﬁltration, and EOS are
+rare” (112, 113).
+In cutaneous lupus subtypes, EOS inﬁltration exhibits highly
+speciﬁc negative/positive differentiation. In the lesional skin of
+discoid lupus erythematosus (DLE) and subacute cutaneous lupus
+erythematosus (SCLE), EOS are almost completely absent or only
+very sparsely distributed. This feature has been conﬁrmed by
+multiple systematic studies and can serve as a key differential
+pathological indicator for distinguishing cutaneous lupus from
+other eosinophilic inﬂammatory skin diseases (110, 111). In contrast, signiﬁcant EOS inﬁltration is enriched in lupus profundus
+(lupus panniculitis), bullous systemic lupus erythematosus (BSLE),
+and drug-induced lupus skin lesions. A classic study by Peters et al.
+showed that 24% of 33 patients with lupus panniculitis exhibited
+speciﬁc EOS inﬁltration in subcutaneous fat tissue, with some severe
+cases showing massive, aggregated EOS inﬁltration, and the degree
+of inﬁltration positively correlated with the extent of subcutaneous
+fat necrosis and ﬁbrosis (112). Although BSLE lesions are dominated by neutrophil inﬁltration, activated EOS and degranulation
+products can be detected in active lesions and subepidermal blister
+ﬂuid, acting as important auxiliary factors mediating epidermal
+
+3.1.5 Evidence synthesis for inﬂammatory arthritis
+Across inﬂammatory arthritis, EOS are better supported as
+context-dependent modiﬁers than as uniformly dominant effector
+Frontiers in Immunology
+
+13
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+effector mechanism of multi-organ injury in SLE (109, 110). In LN,
+ECP released by activated EOS inﬁltrating the renal
+tubulointerstitium can directly damage renal tubular epithelial
+cells, induce apoptosis and interstitial ﬁbrosis, and simultaneously
+disrupt podocyte homeostasis, exacerbating proteinuria and renal
+function impairment (121). Recent mechanistic studies have conﬁrmed that ECP not only has direct cytotoxicity but can also
+remotely regulate immune responses through the exosomal pathway: aberrant overexpression of ECP in T cells and exosomes can
+induce upregulation of IFN-g secretion, promoting the proliferation
+and differentiation of follicular helper T cells (Tfh) and plasma cells,
+thereby driving the massive production of autoantibodies and
+forming a positive feedback loop of “EOS degranulation–inﬂammation ampliﬁcation–autoimmune activation” (117). In skin and
+subcutaneous tissue injury, EOS granule proteins can induce
+adipocyte necrosis, degradation of dermal collagen, and vascular
+endothelial injury, acting as core mediating factors in the subcutaneous nodules, ulcers, and ﬁbrosis of lupus panniculitis (112).
+Unlike acute necrotic inﬂammation mediated by neutrophils,
+EOS-mediated tissue injury in SLE is characterized by chronic,
+persistent, and low-grade features, lacking massive neutrophil
+inﬁltration, with interstitial chronic inﬂammation and ﬁbrosis as
+the main pathological manifestations. This also explains the clinical
+features of lupus panniculitis, which is slow to resolve and prone to
+scarring (120). Furthermore, in patients with SLE complicated by
+serositis, EOS degranulation products in pleural and pericardial
+tissues can induce increased serosal capillary permeability and
+inﬂammatory exudation, triggering eosinophilic serosal effusions,
+representing a special pathological phenotype of serosal involvement in SLE (113).
+
+basement membrane injury (114). Additionally, in cases of druginduced lupus serositis induced by biologics like adalimumab,
+pleural biopsy tissue reveals a large number of EOS, acute inﬂammatory cells, and lymphoid follicle aggregates, supporting the
+interpretation that lupus inﬂammation induced by exogenous
+interventions can speciﬁcally activate the EOS pathway (113).
+Peripheral eosinophil-based indices have been explored as lowcost activity markers in SLE, but results are cohort dependent and
+should not be generalized to lupus nephritis. In a 2025 crosssectional study, lower eosinophil-to-lymphocyte ratio (ELR) was
+associated with ﬂare: an ELR threshold ≤0.0076 distinguished ﬂare
+from remission with AUC 0.647, whereas ≤0.029 distinguished ﬂare
+from healthy controls with AUC 0.775 (21). These thresholds
+require external validation and should not be presented as universal
+cut-offs or kidney-speciﬁc biomarkers.
+From the perspective of cellular phenotypic characteristics, EOS
+in the SLE microenvironment present a unique activation phenotype distinct from that seen in allergic diseases and EGPA. While
+classical type 2 inﬂammation-induced EOS are characterized by
+high IL-5 receptor expression, persistent degranulation, and potent
+pro-inﬂammatory effects, EOS in SLE are in a state of “low-grade
+activation, persistent stress,” possessing the dual characteristics of
+pro-inﬂammatory mediator secretion and immunomodulatory
+molecule expression (115, 116). Transcriptomic studies have conﬁrmed that EOS derived from SLE patients highly express speciﬁc
+functional genes such as PRG2 and RNASE2. The eosinophil
+granule protein encoded by PRG2 can participate in
+neuroinﬂammation and autoimmune regulation and is closely
+related to the pathogenesis of neuropsychiatric lupus (NPSLE)
+(117). Simultaneously, SLE-EOS can secrete low levels of Th2
+cytokines like IL-4 and IL-13 while responding to the high concentration of IFN-I stimulation in the SLE microenvironment,
+forming a unique phenotype of mixed Th1/Th2 activation. This is
+also a core molecular feature distinguishing them from purely
+eosinophilic inﬂammation (117, 118).
+
+3.2.2.2 Innate immune pathway aberrant activation and
+barrier injury mechanisms
+Epithelial barrier functional deﬁciency is one of the initiating
+factors for autoimmune diseases. Damage to the skin, respiratory
+tract, and renal epithelial barriers can lead to the exposure of selfantigens, triggering subsequent autoimmune cascades (119). EOS
+can participate in SLE epithelial barrier injury by regulating
+epithelial cell apoptosis and the degradation of tight junction
+proteins. Studies have conﬁrmed that inﬂammatory mediators
+secreted by activated EOS can disrupt the tight junctions of skin
+and renal tubular epithelial cells, increase tissue permeability,
+promote the continuous release of self-antigens such as nuclear
+and cytoplasmic antigens, and break autoimmune tolerance (119).
+Simultaneously, the IL-33/ST2 axis is aberrantly activated in the
+SLE microenvironment. As a key epithelium-derived alarmin, IL-33
+can speciﬁcally bind to the ST2 receptor on the EOS surface,
+promoting EOS activation, proliferation, and chemotactic aggregation, further amplifying local inﬂammatory responses and forming
+a vicious cycle between barrier injury and EOS activation (122).
+Additionally, EOS can participate in innate immune
+dysregulation in SLE through pattern recognition receptors. EOS
+express various Toll-like receptors (TLRs) on their surface, which
+can recognize nucleic acid-containing self-antigens abundantly
+present in SLE patients, activating the downstream NF-kB
+
+3.2.2 Core molecular and immune mechanisms
+of eosinophil participation in SLE pathogenesis
+EOS are not passive bystander cells in SLE pathogenesis but
+deeply participate in the initiation, sustained progression, and
+organ-speciﬁc damage of SLE through multiple pathways, including
+degranulation-mediated tissue injury, regulation of adaptive immunity, participation in immune complex deposition, and mediation
+of epithelial barrier damage. Their mechanisms can be divided into
+four major interactive pathways, each forming a complex positive
+feedback regulatory network with the classical SLE IFN-I pathway
+and B-cell activation pathway (119, 120).
+3.2.2.1 Degranulation-mediated direct tissue toxicity
+injury pathway
+The core effector function of EOS depends on the release of
+speciﬁc granule proteins, including ECP, MBP, and eosinophil
+peroxidase (EPO). These toxic proteins can directly damage target
+organ cells and disrupt tissue structural integrity, serving as a direct
+
+Frontiers in Immunology
+
+14
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+axis, among which the CXCL10/CXCR3 and eotaxin/CCR3 pathways are the core regulatory pathways (117, 123). CXCL10 levels are
+signiﬁcantly elevated in the serum and affected tissues of SLE
+patients. This chemokine can speciﬁcally bind to the CXCR3
+receptor on the EOS surface, mediating the targeted inﬁltration of
+EOS into inﬂammatory sites such as the skin, kidneys, and serosa
+(123). Meanwhile, increased secretion of Th2-type chemokines such
+as IL-5 and eotaxin in the SLE microenvironment further promotes
+EOS bone marrow mobilization, peripheral activation, and tissue
+residency, forming a local EOS inﬂammatory microenvironment
+(109). Notably, the activation levels of the CXCL10 and IL-5
+pathways are signiﬁcantly reduced in DLE and SCLE lesions,
+unable to mediate effective EOS inﬁltration. This explains the
+pathological feature of EOS absence in these subtypes from a
+molecular level, supporting the interpretation that the subtypespeciﬁc activation of chemotactic pathways is a mechanism underlying the heterogeneity of EOS distribution in SLE (111, 124).
+
+inﬂammatory pathway, inducing the secretion of pro-inﬂammatory
+cytokines and chemokines, and recruiting more inﬂammatory cell
+inﬁltration (110). Meanwhile, EOS can regulate the balance of type I
+and type II interferons: on one hand, they respond to the classical
+SLE IFN-I inﬂammatory microenvironment, maintaining their own
+activation status; on the other hand, they secrete factors that induce
+upregulation of IFN-g expression, disrupting the Th1/Th2 immune
+balance and exacerbating systemic immune dysregulation (117).
+3.2.2.3 Adaptive immune regulation and autoantibody
+production mechanisms
+In traditional understanding, EOS were considered merely
+terminal effector cells. However, recent research has conﬁrmed
+that they possess potent antigen-presenting and immunoregulatory
+functions and can directly participate in the core links of adaptive
+immune dysregulation in SLE (110). Activated EOS can express
+MHC class II molecules and co-stimulatory molecules (CD80/
+CD86), directly presenting self-antigens to CD4+ T cells, promoting
+the activation and proliferation of autoreactive T cells, and breaking
+central and peripheral immune tolerance (109). Meanwhile, EOS
+can regulate the differentiation of T-cell subsets by secreting
+cytokines: their secreted IL-4 can inhibit excessive activation of
+Th1 and Th17 cells while promoting Th2 cell polarization.
+Hyperactivity of Th2-type immunity is an important trigger for
+humoral immune dysregulation and autoantibody production in
+SLE (117).
+At the level of B-cell regulation, EOS can promote autoantibody
+generation and plasma cell survival through indirect pathways, but this
+mechanism exhibits signiﬁcant context dependency and is a controversy in current research. An animal experimental study by Haberland
+et al. found that in lupus model mice, EOS were not essential cells for
+the maintenance of bone marrow plasma cells or the sustained
+production of autoantibodies. Knockout of EOS did not signiﬁcantly
+reduce autoantibody levels or delay the onset of lupus, suggesting that
+EOS do not participate in the humoral immune regulation during the
+disease maintenance phase of SLE (108). However, multiple clinical
+studies have reached opposite conclusions: in patients with active SLE,
+activated EOS can promote the proliferation and differentiation of B
+cells into plasma cells by secreting inﬂammatory factors and regulating
+Tfh cell function, increasing the titers of autoantibodies such as antidsDNA and antinuclear antibodies, participating in immune activation
+during the acute phase of the disease (117, 119). The above contradictory results suggest that the regulation of adaptive immunity in SLE by
+EOS is disease-course-dependent: in the disease initiation phase, EOS
+participate in the breakdown of immune tolerance and the initial
+production of autoantibodies; in the disease maintenance phase, the
+regulatory role of EOS can be compensated by other immune pathways
+and is not essential. This bidirectional regulatory pattern is an
+important component of the immune heterogeneity in SLE.
+
+3.2.3 Clinicopathological correlates of
+eosinophil-mediated multi-organ-speciﬁc injury
+in SLE
+Based on the molecular mechanisms described above, aberrant
+activation and inﬁltration of EOS can speciﬁcally mediate multiorgan injury in SLE, including the skin, kidneys, serosa, and
+cardiovascular system. Moreover, their injury patterns exhibit
+clear organ speciﬁcity, highly consistent with the different clinical
+phenotypes of SLE, providing novel pathological evidence for
+disease stratiﬁcation and prognosis assessment.
+•
+
+•
+
+3.2.2.4 Chemokine-mediated targeted EOS inﬁltration
+mechanism
+The speciﬁc accumulation of EOS in SLE-affected tissues
+depends on the aberrant activation of the chemokine-receptor
+
+Frontiers in Immunology
+
+15
+
+At the level of skin injury: EOS only participate in the
+pathological damage of deep, bullous, and drug-induced
+lupus, not in the course of superﬁcial cutaneous lupus. The
+chronic inﬂammation and ﬁbrosis of subcutaneous fat
+mediated by EOS inﬁltration in lupus panniculitis are core
+pathological features distinguishing it from common lupus
+erythematosus and erythema nodosum, and also the key
+mechanism underlying the skin atrophy and scarring prone
+to occur in this disease (112, 120). In BSLE, EOS degranulation products assist neutrophils in disrupting the epidermal basement membrane, promoting subepidermal blister
+formation and exacerbating skin erosion and exudation
+(114). In contrast, due to chemotactic pathway inactivation
+and EOS absence, the inﬂammation in DLE and SCLE is
+predominantly lymphocyte-mediated interface dermatitis,
+without eosinophilic inﬂammatory involvement (110, 111).
+At the level of kidney injury: EOS inﬁltration is a speciﬁc
+pathological marker of active LN and is closely associated
+with poor prognosis. Urinary EOS count and ECP levels in
+LN patients can accurately reﬂect the degree of renal
+tubulointerstitial inﬂammation, independent of traditional
+indicators such as anti-dsDNA antibodies and complement
+C3/C4, and can serve as novel non-invasive biomarkers of
+LN activity (118, 121). LN patients with massive interstitial
+EOS inﬁltration have a signiﬁcantly higher risk of renal
+tubular ﬁbrosis and deterioration of renal function,
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+eosinophil ﬁndings should be interpreted as secondary or phenotype-modifying unless stronger evidence emerges (129–136).
+
+representing an independent risk factor for progression to
+end-stage renal disease (121). Unlike the acute necrotizing
+glomerular injury in ANCA-associated vasculitis, EOS-mediated LN injury is characterized by chronic interstitial
+inﬂammation, podocyte injury, and interstitial ﬁbrosis,
+with a more insidious pathological process and poorer
+prognosis (118, 125).
+• At the level of serosal and cardiovascular injury: EOS
+participate in the pathological process of SLE serositis and
+myocarditis. EOS inﬁltration and degranulation in the
+pleura and pericardium of patients with SLE-associated
+eosinophilic serositis can induce serosal thickening, adhesions, and inﬂammatory effusions, acting as an important
+trigger for refractory lupus serositis (113). Simultaneously,
+chronic inﬂammation mediated by EOS activation can
+participate in the pathogenesis of SLE myocarditis. The
+toxic proteins they release can damage cardiomyocytes,
+inducing myocardial interstitial inﬂammation and ﬁbrosis,
+representing a potential mechanism for occult cardiac injury
+in SLE (126, 127). Moreover, acute eosinophilic pneumonia
+and myocardial injury occurring in patients with druginduced lupus are also closely related to excessive EOS
+activation (128).
+• At the level of neuropsychiatric injury: The aberrant expression of the EOS-speciﬁc functional gene PRG2 is closely
+related to neuroinﬂammation and brain tissue injury in
+NPSLE. PRG2-mediated EOS-derived immune dysregulation
+can lead to increased cerebral vascular permeability and
+neuronal inﬂammatory damage, providing a new explanation
+for the occult pathogenesis of NPSLE (117).
+
+3.3.1 Inﬁltration characteristics and pathological
+localization differences of eosinophils in AAV
+subtypes
+Tissue inﬁltration and aberrant activation of EOS are core
+pathological markers distinguishing EGPA from GPA and MPA
+and also the key cytological basis for the differentiation of inﬂammatory phenotypes among AAV subtypes (129, 134). The 2022
+ACR/EULAR updated classiﬁcation criteria for EGPA explicitly
+include signiﬁcantly elevated peripheral blood EOS (>1,000 cells/ml)
+and diffuse tissue eosinophil inﬁltration as core diagnostic indicators, highlighting the speciﬁc pathological status of EOS in this
+disease (137, 138). In stark contrast to EGPA, classical GPA and
+MPA are dominated by neutrophil and lymphocyte inﬁltration.
+Previous research considered that EOS were not involved in these
+two subtypes. However, recent reﬁned pathological studies have
+conﬁrmed the presence of low-level, localized eosinophil inﬁltration
+in the acute-phase vascular injury sites of GPA and MPA.
+Moreover, the abundance of this inﬁltration is positively correlated
+with the degree of vascular necrosis and organ damage prognosis,
+suggesting that EOS also play a potential auxiliary pathogenic role
+in non-EGPA AAV, breaking the traditional dogma that “eosinophils speciﬁcally participate only in EGPA” (130).
+In the pathological process of EGPA, eosinophil inﬁltration
+exhibits temporality and spatial speciﬁcity, forming a three-stage
+pathological mode of “airway prodromal inﬂammation—systemic
+vascular inﬁltration—granulomatous remodelling” (139). In the
+prodromal phase (asthma, chronic rhinosinusitis with nasal
+polyps stage), the local Th2-type inﬂammatory microenvironment
+in the airway mucosa drives the in situ proliferation and activation
+of EOS, releasing small amounts of toxic granule proteins and
+inducing chronic airway inﬂammation and epithelial damage,
+laying an inﬂammatory foundation for subsequent systemic vascular autoimmune activation (140). During the active disease phase,
+activated EOS break through the local mucosal barrier, enter the
+bloodstream, and migrate to the walls of small and medium-sized
+vessels throughout the body, affecting multi-organ vascular tissues
+such as the skin, lungs, kidneys, peripheral nerves, and cardiovascular system. This results in characteristic full-thickness eosinophil
+inﬁltration of the vessel wall, endothelial swelling, ﬁbrinoid necrosis, and perivascular granuloma formation (141, 142). In the endstage injury phase, persistently activated EOS, through chronic
+inﬂammatory stimulation and tissue remodelling, induce target
+organ ﬁbrosis, vascular stenosis, and irreversible functional impairment, serving as a key driving factor for the poor long-term
+prognosis of EGPA (143).
+From the perspective of pathological phenotype stratiﬁcation,
+EGPA can be divided into two major subgroups based on ANCA
+status, and the pathogenic patterns of EOS show signiﬁcant differentiation: MPO-ANCA-positive EGPA is dominated by a vasculitic
+phenotype, where EOS mainly inﬁltrate vessel walls, mediating
+acute vascular necrosis and systemic vascular inﬂammation;
+ANCA-negative EGPA is centered on purely eosinophilic
+
+3.2.4 Evidence limitations in SLE
+The SLE literature is heterogeneous in organ phenotype, treatment exposure, sampling compartment, and eosinophil deﬁnition.
+Most studies are observational, and tissue eosinophilia in selected
+cutaneous, renal, or serosal phenotypes does not establish that EOS
+initiate systemic autoimmunity. Apparent protective and pathogenic signals may reﬂect different disease stages or local niches.
+Until longitudinal human tissue studies establish temporal sequence
+and function, EOS should be considered potential modiﬁers and
+biomarkers in selected SLE endotypes rather than universal drivers.
+
+3.3 Mechanisms of eosinophil participation
+in the pathogenesis of autoimmune
+vasculitis
+Antineutrophil cytoplasmic antibody-associated vasculitis
+(AAV) includes EGPA, granulomatosis with polyangiitis (GPA),
+and microscopic polyangiitis (MPA), but eosinophil biology is not
+equivalent across these disorders. EGPA combines eosinophilic
+inﬂammation with variable ANCA-associated vasculitis and provides the clearest autoimmune setting in which EOS are both
+biologically prominent and therapeutically actionable. In GPA
+and MPA, neutrophil–ANCA mechanisms remain dominant and
+
+Frontiers in Immunology
+
+16
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+inﬂammation and organ inﬁltration, with a milder degree of
+vascular injury, characterized mainly by eosinophil accumulation
+in soft tissues and parenchymal organs and granulomatous hyperplasia (24, 144, 145). This heterogeneity indicates that the pathogenic function of EOS does not solely rely on an increase in cell
+numbers but forms a synergistic regulatory network with the ANCA
+autoimmune pathway and local inﬂammatory microenvironment,
+ultimately determining the clinical phenotype and severity of the
+disease (146).
+
+3.3.2 Core effector mechanisms of eosinophilmediated vascular injury
+Eosinophil-induced vascular injury is not simply a single
+cytotoxic effect but occurs through four pathways—degranulation
+and release of toxic mediators, programmed death via EETosis,
+regulation of coagulation and inﬂammation, and remodelling of the
+immune microenvironment. These pathways mediate vascular
+endothelial injury, vessel wall destruction, inﬂammation ampliﬁcation, and tissue remodelling, forming the core pathological chain of
+autoimmune vasculitis, with synergistic cascade ampliﬁcation effects existing between pathways (131, 147, 148).
+• Direct vascular endothelial injury mediated by granule toxic
+protein release: this is the most classical and core pathogenic
+mechanism of EOS. Activated EOS can release four types of
+speciﬁc toxic granule proteins: MBP, eosinophil cationic
+protein (ECP), eosinophil peroxidase (EPO), and eosinophil-derived neurotoxin (EDN) (147, 148). Among these,
+MBP and ECP carry strong positive charges and can directly
+bind to negatively charged phospholipids on the vascular
+endothelial cell membrane surface. This disrupts endothelial
+cell integrity, induces endothelial cell apoptosis and shedding, leading to vascular endothelial barrier disruption,
+causing increased vascular permeability, local oedema, and
+inﬂammatory cell inﬁltration (131). EPO can catalyze the
+reaction of local hydrogen peroxide with halide ions to
+generate highly toxic oxidative products, exacerbating oxidative stress injury in the vessel wall and inducing ﬁbrinoid
+necrosis. EDN can damage perivascular nerve endings and
+parenchymal cells, mediating the characteristic peripheral
+neuropathy and multi-organ damage of EGPA (149).
+Notably, these toxic proteins can dissociate from EOS and
+deposit in situ on vessel walls and within tissue interstitium.
+Even during phases of eosinophil count decline and clinical
+remission, residual granule proteins can continuously induce
+chronic inﬂammation and tissue remodelling, explaining the
+pathological mechanism of persistent organ damage and
+high relapse rate during EGPA remission (150).
+Furthermore, compared with neutrophil-derived toxic mediators, eosinophil granule proteins have more persistent
+and speciﬁc tissue toxicity, serving as a core molecular
+feature distinguishing EGPA vascular injury from other
+AAV subtypes (133).
+• EETosis-mediated ampliﬁcation of vascular inﬂammation
+and immunothrombosis independent of cell death: this is a
+
+Frontiers in Immunology
+
+•
+
+17
+
+novel, key mechanism discovered in recent years, greatly
+improving the pathogenesis system of AAV. Traditional
+understanding held that extracellular trap-induced injury
+in vasculitis was solely mediated by neutrophil NETosis.
+However, the latest research conﬁrms that a large number of
+EET structures can be detected in the vascular lesion tissues
+of patients with active EGPA, and their abundance is
+signiﬁcantly positively correlated with disease activity
+(BVAS score) and the degree of vascular necrosis (133,
+151). EETosis is a unique programmed inﬂammatory
+death mode of EOS. Activated EOS release extracellular
+reticular structures composed of DNA, histones, and granular toxic proteins. On one hand, these EETs can directly
+adhere to and damage vascular endothelial cells, activating
+the local complement system and amplifying local vascular
+inﬂammatory reactions. On the other hand, EETs can serve
+as a reservoir of autoantigens, exposing hidden intracellular
+antigens, breaking autoimmune tolerance, and inducing the
+production and afﬁnity maturation of ANCA. This forms a
+positive feedback loop of “eosinophil activation—EETs release—self-antigen exposure—ANCA generation—further
+immune activation” (130, 133). Moreover, EETs can activate
+coagulation factor XII, initiating the endogenous coagulation
+pathway and inducing local microthrombus formation in
+blood vessels, thereby aggravating vascular ischaemic injury
+and mediating the characteristic immunothrombotic pathological changes of EGPA. This mechanism is also an
+important trigger for cardiovascular damage and organ
+infarction in EGPA (151, 152). Compared with NETosis,
+the pro-ﬁbrotic and pro-thrombotic effects of EETs are
+stronger, making them unique drivers of chronic vascular
+remodelling in EGPA (151).
+Paracrine regulation by lipid inﬂammatory mediators and
+cytokines ampliﬁes systemic autoimmune inﬂammation:
+activated EOS are not merely effector cells but also important
+immunoregulatory cells. They can synthesize and release
+lipid mediators such as leukotriene B4 and prostaglandin E2,
+as well as type 2–associated cytokines like IL-4, IL-5, and IL13 (153, 154). Among these, IL-5 is the core regulatory factor
+for eosinophil proliferation, activation, and survival. It can
+maintain the sustained activation state of EOS through an
+autocrine pathway and inhibit their apoptosis, leading to
+abnormal eosinophil accumulation in tissues (155). IL-4 and
+IL-13 can induce vascular endothelial cell activation and
+high expression of adhesion molecules, promoting the recruitment of neutrophils, lymphocytes, and more EOS to the
+vessel wall, amplifying local inﬂammatory inﬁltration (153).
+Simultaneously, these type 2–associated cytokines can remodel the overall immune microenvironment of the body,
+disrupt the Th1/Th2 immune balance, inhibit the function of
+immunoregulatory cells, maintain systemic autoimmune
+dysregulation, and provide an immune basis for the sustained progression and relapse of vasculitis (154). Critically,
+previous research has overemphasized the auxiliary role of
+Th2 inﬂammation. The latest genomic studies conﬁrm that
+Th2 inﬂammation in EGPA is not simply allergic
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+inﬂammation but a pathological inﬂammation deeply coupled with autoimmune pathways. The vascular injury it
+mediates has autoimmune speciﬁcity, distinguishing it
+from common allergic eosinophilic inﬂammation (24).
+• Immune cell interactive regulation mediates the pathological
+cascade of vasculitis: EOS can form a multidimensional
+interactive network with the core pathogenic cells of AAV
+(neutrophils, T cells, B cells, macrophages), amplifying
+autoimmune pathological damage (153, 156). First, EOS
+can promote neutrophil activation and NETosis release by
+releasing inﬂammatory mediators, enhancing ANCA-mediated neutrophil cytotoxicity and synergistically aggravating
+vascular wall injury. This explains the pathological feature of
+dual activation of both neutrophils and EOS in some EGPA
+patients (130). Second, EOS can regulate CD4+ T cell
+differentiation, promoting Th2 cell proliferation and inhibiting Treg cell function, weakening the body’s autoimmune
+tolerance capacity (154). Third, activated EOS can stimulate
+B-cell proliferation and differentiation, promoting the production of autoantibodies such as ANCA, directly driving
+the autoimmune response process (24). Fourth, EOS can
+induce macrophage polarization towards the M2 type.
+Excessive activation of M2 macrophages can mediate ﬁbrotic
+remodelling of vessel walls and visceral tissues, leading to
+irreversible long-term organ damage in EGPA (157). This
+complex immune interactive network elevates EOS from
+single effector cells to core regulatory nodes in AAV
+immune dysregulation.
+
+3.3.4 Unresolved questions and dupilumabassociated eosinophilia
+Major uncertainties include the initiating signals for pathological eosinophil activation, the temporal relationship between eosinophilic inﬂammation and ANCA-associated immunity, and the lack
+of validated markers that distinguish pathogenic from homeostatic
+eosinophil states. These gaps are especially important when interpreting treatment-associated eosinophilia.
+Transient peripheral eosinophilia and occasional eosinophilic complications, including EGPA-like presentations, have been reported during
+dupilumab therapy. The mechanism is not established in humans.
+Plausible explanations include altered tissue trafﬁcking after IL-4Ra
+blockade, persistence of IL-5–driven eosinophil production, redistribution of circulating cells, and unmasking of previously subclinical eosinophilic asthma or EGPA. A compensatory IL-5/transcriptionalreprogramming model should therefore be presented as a hypothesis
+rather than the “proposed explanation” of these events (158, 159).
+
+3.3.5 Clinical translation
+The therapeutic evidence base is strongest in EGPA. Mepolizumab
+improved remission and relapse outcomes versus placebo in the
+MIRRA trial (23), and benralizumab was noninferior to mepolizumab
+in the MANDARA trial while producing deeper peripheral eosinophil
+depletion (24). These trials validate IL-5–axis targeting for selected
+EGPA populations but do not establish that complete eosinophil
+depletion is superior, nor do they justify use in GPA/MPA without
+dedicated trials. Treatment selection should integrate phenotype, organ
+involvement, glucocorticoid burden, comorbid eosinophilic disease,
+and long-term safety rather than eosinophil count alone. Real-world
+cohorts and evidence syntheses also report clinical and glucocorticoidsparing beneﬁts of anti-IL-5/IL-5R therapies in EGPA (160–162).
+
+3.3.3 Disease-speciﬁc pathogenic weight
+across AAV
+
+3.4 Mechanisms of eosinophil participation
+in the pathogenesis of autoimmune
+neurological diseases
+
+The contribution of EOS differs sharply across AAV. In EGPA,
+eosinophilic inﬂammation is a deﬁning biological component and
+human interventional data support therapeutic targeting of the IL-5
+axis. In GPA and MPA, by contrast, neutrophil/ANCA biology
+remains dominant; reports of eosinophilia or tissue EOS are
+insufﬁcient to establish an independent eosinophil-driven mechanism. The review therefore avoids extrapolating EGPA-speciﬁc
+mechanistic or therapeutic conclusions to other AAV subtypes
+(24, 129–134, 137–146).
+Within EGPA itself, ANCA status is associated with different
+clinical patterns: ANCA-positive disease more often displays
+vasculitic manifestations, whereas ANCA-negative disease more
+often shows eosinophilic tissue inﬁltration. These are probabilistic
+phenotypes rather than mutually exclusive mechanisms, and both
+eosinophil-mediated and ANCA-associated pathways can coexist
+(24, 130, 144–146).
+This heterogeneity is clinically important because blood eosinophil count, ANCA status, organ involvement, and treatment
+exposure capture different dimensions of disease. Mechanistic
+models should therefore be stratiﬁed by phenotype and sampling
+compartment rather than assuming one eosinophil program
+across EGPA.
+
+Frontiers in Immunology
+
+Autoimmune neurological disorders provide a stringent test of
+eosinophil causality because access to central nervous system (CNS)
+tissue is limited and animal models are heavily used. EOS may
+contribute to selected eosinophil-rich lesions through trafﬁcking
+across vascular barriers, granule toxicity, and local immune cross
+talk, but their importance differs markedly among neuromyelitis
+optica spectrum disorder, multiple sclerosis (MS), and experimental
+autoimmune encephalomyelitis (EAE). Human pathology and
+model-speciﬁc evidence are therefore considered separately (163–
+169). Evidence linking type 2 immune pathways to neurodegenerative disease provides broader neuroimmune context but does not
+establish eosinophil causality in autoimmune CNS disease (170).
+
+3.4.1 Core universal mechanisms of eosinophilmediated CNS autoimmune injury
+The pathological process of eosinophil involvement in autoimmune neurological diseases relies on a complete cascade of “peripheral activation–blood–brain barrier penetration–central
+
+18
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+inﬁltration–degranulation injury–immune microenvironment remodelling.” This pathway differs from its mode of action in
+peripheral allergic diseases, possessing CNS microenvironment
+speciﬁcity, and can form a positive feedback loop with adaptive
+immune dysregulation, continuously driving the progression
+of neuroinﬂammation.
+• Peripheral pre-activation and chemotactic enrichment: peripheral immune imbalance-mediated pre-activation and
+chemotactic enrichment of EOS are prerequisites for the
+initiation of neuroinﬂammation. Patients with autoimmune
+neurological diseases exhibit signiﬁcant abnormalities in
+type 2 immune responses, with sustained high expression
+of typical type 2 cytokines such as IL-4, IL-5, and IL-13.
+Among these, IL-5 is the core cytokine driving the proliferation, maturation, and peripheral activation of bone marrow
+EOS, signiﬁcantly enhancing their chemotactic sensitivity
+and degranulation potential (165). Simultaneously, CNS
+inﬂammatory lesions and peripheral immune organs can
+speciﬁcally secrete eosinophil chemokines such as CCL11
+(Eotaxin-1) and CCL26. By binding to the highly expressed
+CCR3 receptor on the eosinophil surface, these form a
+precise chemotactic gradient, inducing peripherally activated
+EOS to penetrate the damaged blood–brain barrier (BBB)
+and inﬁltrate central lesions (169). It is noteworthy that
+previous research generally considered CCL11 to only mediate allergic inﬂammation. However, the latest mechanistic
+studies conﬁrm that tumor necrosis factor-a (TNF-a) in the
+neuroinﬂammatory microenvironment can signiﬁcantly upregulate CCL11 expression in ﬁbroblasts and glial cells
+through the p38 MAPK-NF-kB signaling pathway, forming
+a positive feedback loop of “inﬂammation–chemotaxis–inﬁltration,” continuously recruiting EOS to accumulate in
+CNS injury regions (171). More groundbreaking research
+has conﬁrmed that CCL11 can exacerbate neuronal
+excitotoxicity and death by activating microglia to produce
+reactive oxygen species (ROS), establishing a direct link
+between eosinophil chemotactic signals and irreversible
+neuronal damage (172).
+• Degranulation-mediated toxic injury: centrally inﬁltrated
+EOS mediate multi-level neural tissue injury through degranulation and release of toxic proteins, which is their core
+pathogenic effect. Activated EOS can release speciﬁc toxic
+granule proteins such as eosinophil cationic protein (ECP),
+eosinophil peroxidase (EPO), and MBP, among which ECP
+is a key effector molecule in central neuroinﬂammation
+(173). Clinical studies have conﬁrmed that ECP levels in
+the cerebrospinal ﬂuid of some MS patients are signiﬁcantly
+elevated and positively correlated with the degree of neurological deﬁcit and lesion activity, suggesting that eosinophil
+granule proteins can serve as potential biomarkers of central
+inﬂammatory activity (173). In the CNS microenvironment,
+these toxic proteins can directly damage oligodendrocytes,
+disrupt myelin sheath structure, induce neuronal apoptosis,
+and simultaneously injure vascular endothelial cells, further
+
+Frontiers in Immunology
+
+•
+
+exacerbating the increase in blood–brain barrier permeability and creating conditions for more immune cell inﬁltration
+(174). Unlike acute oxidative damage from neutrophils,
+eosinophil-mediated neural injury is characterized by persistence, low intensity, and chronic accumulation, representing an important reason for the chronic perpetuation of
+neuroinﬂammation and persistent axonal injury.
+Immune microenvironment remodelling: EOS remodel the
+local immune microenvironment, breaking central immune
+tolerance and amplifying the autoimmune response.
+Traditionally, the CNS was considered to be dominated by
+type 1 immune responses (Th1/Th17) mediating demyelinating inﬂammation, while type 2 immune responses were
+thought to have an immunoprotective role (175). However,
+recent research has overturned this singular understanding,
+supporting the interpretation that inﬁltrating EOS can bidirectionally regulate the differentiation of central T-cell subsets
+by secreting cytokines, chemokines, and co-stimulatory molecules. They can promote Th2 responses via IL-4/IL-13 while
+also activating Th17 cells through antigen-presenting functions, exacerbating autoimmune injury (164). Simultaneously,
+EOS can activate microglia, promote central inﬂammatory
+cytokine storms, and inhibit the immunosuppressive function
+of regulatory T cells (Tregs), completely disrupting CNS
+immune homeostasis and forming a chronic autoimmune
+inﬂammatory loop (165). It is critically worth noting that
+most current mechanistic research is based on animal models.
+The complexity of the human CNS microenvironment far
+exceeds that of model systems. Whether the immunoregulatory function of EOS exhibits cell concentration-dependent
+and spatiotemporally speciﬁc functional conversion in the
+human body has not been fully elucidated, representing a
+limitation of current mechanistic research.
+
+3.4.2 Speciﬁc pathological roles of eosinophils in
+classical autoimmune neurological diseases
+The degree of inﬁltration, activation status, and functional
+effects of EOS exhibit signiﬁcant disease speciﬁcity. They are core
+immune markers distinguishing clinically similar but pathologically
+distinct conditions like neuromyelitis optica spectrum disorder
+(NMOSD) and MS and are key mechanisms explaining the differences in treatment responses and prognostic stratiﬁcation between
+these diseases.
+3.4.2.1 Neuromyelitis optica spectrum disorder: speciﬁc
+pathogenic injury mediated by eosinophils
+NMOSD is a speciﬁc autoimmune CNS disease targeting
+aquaporin-4 (AQP4). Previously long classiﬁed as a subtype of
+MS, the differences in pathological and immune characteristics are
+the core basis for their differentiation, with signiﬁcant eosinophil
+inﬁltration and activation being a hallmark pathological feature
+distinguishing NMOSD from MS (167, 168, 176). A large body of
+
+19
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+clinical pathological studies has conﬁrmed that acute-phase lesions
+in the spinal cord, optic nerve, and brainstem of NMOSD contain
+massive eosinophil inﬁltration, accompanied by signiﬁcant
+perivascular inﬂammatory exudation, complement activation, and
+tissue necrosis. In contrast, eosinophil inﬁltration is extremely rare
+in MS lesions, with only very few severe cases showing sporadic
+eosinophil distribution (177). This pathological difference directly
+determines the inﬂammatory intensity and injury pattern of the two
+diseases: NMOSD is dominated by acute necrotizing inﬂammation
+with severe axonal injury and tissue cavitation, whereas MS is
+characterized mainly by chronic demyelination and mild inﬂammatory inﬁltration (177).
+At the molecular mechanism level, EOS and AQP4-IgG–mediated humoral immune dysregulation form a potent synergistic
+pathogenic effect, constituting the core pathogenic pathway of
+NMOSD. After AQP4-IgG binds to the AQP4 antigen on the
+surface of astrocytes, it activates the classical complement pathway,
+inducing astrocyte injury and death. This, in turn, releases a large
+amount of chemokines and inﬂammatory mediators, speciﬁcally
+recruiting peripheral EOS to inﬁltrate the lesion site (178).
+Inﬁltrated EOS can further amplify astrocyte injury and exacerbate
+AQP4 protein loss through dual mechanisms of antibody-dependent cell-mediated cytotoxicity (ADCC) and complement-dependent cytotoxicity (CDCC), forming a vicious cycle of “autoantibody
+injury–eosinophil inﬁltration–tissue necrosis” (174). Clinical studies have reported elevated eosinophil-related chemokines in acute
+NMOSD and during remission, although the measured analytes and
+sampling compartments differ between studies (171, 179). These
+ﬁndings suggest involvement of eosinophil recruitment pathways
+but do not establish continuous elevation throughout the disease
+course or a causal relationship with relapse and disability.. It is
+noteworthy that clinical ﬁndings show some AQP4-IgG-positive
+NMOSD patients can present with acute eosinophilic meningoencephalitis, characterized by a signiﬁcant increase in peripheral blood
+and cerebrospinal ﬂuid EOS and widespread central inﬂammatory
+necrosis, further supporting the interpretation that EOS are key
+effector cells in the severe phenotype of NMOSD (180).
+A critical analysis of existing research reveals a signiﬁcant
+cognitive bias in the current NMOSD ﬁeld: most studies focus on
+the role of AQP4-IgG and complement, viewing eosinophil inﬁltration as a secondary inﬂammatory manifestation, thereby neglecting their active pathogenic function. In fact, clinical intervention
+studies targeting EOS have shown that antihistamines and eosinophil inhibitors can signiﬁcantly reduce the relapse rate of NMOSD
+and alleviate the degree of lesion inﬂammation, supporting the
+interpretation that EOS are not passive companions but targets
+actively participating in disease progression (181). Furthermore, the
+persistently elevated eosinophil chemotactic factors in NMOSD
+patients during remission suggest they may be involved in relapse
+warning and the maintenance of immune homeostasis imbalance.
+However, the speciﬁc regulatory mechanisms remain unclear and
+represent an important direction for future precision diagnosis and
+treatment research (182).
+
+Frontiers in Immunology
+
+3.4.2.2 Multiple sclerosis and experimental autoimmune
+encephalomyelitis: the controversy over the bidirectional
+function of eosinophils
+MS, as the most common chronic inﬂammatory demyelinating
+disease of the CNS, is pathologically characterized predominantly
+by CD4+ T cell–mediated type 1 immune responses, diffuse demyelination, and lymphocyte inﬁltration. Previous research almost
+completely negated a pathological role for EOS (183). However,
+recent reﬁned pathological analyses and animal model studies have
+completely rewritten this understanding, supporting the interpretation that EOS exert a signiﬁcant spatiotemporally dependent
+bidirectional function in MS and the classic animal model EAE.
+That is, they play pathogenic damaging roles in certain disease
+stages and immune microenvironments, and protective immunomodulatory roles in others. This is the core reason for the longstanding research controversy in this ﬁeld (168).
+•
+
+•
+
+20
+
+Pathogenic aspect: in a minority of severe MS, acute fulminant MS, and drug-induced MS neural injury, EOS play a
+key inﬂammation-amplifying role. Clinical cases show that
+some MS patients, after receiving disease-modifying therapies like natalizumab, daclizumab, or dimethyl fumarate, can
+develop eosinophilia, eosinophilic fasciitis, or even drug
+reaction with eosinophilia and systemic symptoms
+(DRESS) syndrome, accompanied by acute exacerbation of
+central neuroinﬂammation and worsening neurological deficits. This conﬁrms that eosinophil activation can directly
+mediate MS-related neural injury (184–186). Mechanistic
+studies indicate that low-level expression of CCL11 in MS
+lesions can recruit a small number of EOS to inﬁltrate,
+releasing toxic granule proteins that exacerbate local demyelination and axonal injury. Leukotriene B4 (LTB4) can
+directly inﬂuence the severity of EAE by regulating the
+efﬁciency of eosinophil inﬁltration, blocking the LTB4
+receptor signiﬁcantly inhibits eosinophil inﬁltration and
+reduces central inﬂammation (187). Meanwhile, the ECP
+positivity rate in the cerebrospinal ﬂuid of MS patients can
+reach 25%, suggesting that eosinophil activation is a potential pathological feature of a subset of MS patients and can be
+used to explain the heterogeneity in clinical phenotypes and
+prognoses (173).
+Protective aspect: multiple EAE model studies have conﬁrmed that type 2 immune responses and eosinophil activation can signiﬁcantly suppress central autoimmune
+inﬂammation and alleviate clinical disease symptoms.
+Parasite-secreted products can inhibit central inﬂammatory
+inﬁltration and demyelinating injury in the EAE model and
+improve neurological function by inducing IL-5– and IL-33–
+mediated eosinophilia (188). The mechanism is that appropriately activated EOS can remodel the CNS immune
+tolerance microenvironment by inhibiting Th1/Th17 cell
+differentiation, promoting Treg functional activation, and
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+indirectly regulate eosinophil inﬁltration by inhibiting CCL11
+expression through the p38 MAPK-NF-kB pathway. Some patients
+may experience eosinophil-related skin and fascial inﬂammation
+after medication, suggesting its regulatory effect on the eosinophil
+pathway is bidirectional (171, 186).
+Furthermore, B cell–depleting agents like rituximab, commonly
+used for NMOSD and MS, primarily target B cells. However, clinical
+cases have found that they can induce tuberculosis infection and
+systemic immune dysregulation, indirectly affecting eosinophil
+homeostasis and leading to secondary ﬂuctuations in
+neuroinﬂammation (191). These clinical phenomena fully conﬁrm
+that eosinophil homeostatic imbalance is an important factor
+inﬂuencing the treatment prognosis of autoimmune neurological
+diseases. Precisely regulating the level of eosinophil activation is a
+key breakthrough point for optimizing existing treatment regimens
+and reducing drug adverse reactions.
+
+downregulating levels of central inﬂammatory factors,
+thereby exerting an immunoprotective effect (175). The
+core regulatory mechanism of this bidirectional function is
+closely related to the degree of eosinophil activation, cell
+density, disease course, and the cytokine proﬁle of the
+microenvironment. In the acute phase, high concentrations
+of excessively activated EOS exert pathogenic damaging
+effects, while in the chronic phase, low concentrations of
+homeostatically activated EOS exert immunomodulatory
+effects (165).
+From a critical perspective, the limitations of eosinophil research in the MS ﬁeld lie in the disconnect between clinical and
+basic research and the neglect of population heterogeneity. Existing
+animal model studies mostly focus on systemic eosinophil regulation and cannot mimic the spatiotemporal distribution characteristics of EOS in focal MS lesions in humans. Simultaneously, MS
+patients exhibit signiﬁcant heterogeneity in subtypes, disease
+courses, and treatment regimens. The activation status and functional effects of EOS differ signiﬁcantly among different patient
+subgroups, which is also the core reason for the inconsistency in
+conclusions from multiple clinical studies. Future research needs to
+dissect the precise functional mechanisms of EOS in MS based on
+subgroup stratiﬁcation.
+
+3.4.4 Evidence limitations in autoimmune
+neurological disease
+Human evidence is strongest where EOS are directly observed
+in lesions or cerebrospinal compartments, whereas much of the
+mechanistic literature relies on EAE. EAE is useful for pathway
+testing but does not recapitulate the full cellular or molecular
+biology of human MS, and murine eosinophil markers cannot be
+assumed to identify equivalent human states. Proposed
+neuroprotective and neurotoxic eosinophil functions should therefore be labelled by species and disease model.
+
+3.4.3 Eosinophil abnormalities and neurotoxicity
+related to targeted therapy in autoimmune
+neurological diseases
+
+3.5 Mechanisms of eosinophil participation
+in the pathogenesis of autoimmune
+endocrine diseases
+
+Clinical targeted drugs for autoimmune neurological diseases
+can induce aberrant activation and inﬁltration of EOS in the
+periphery and CNS by modulating systemic immune homeostasis,
+leading to secondary neural injury and systemic adverse reactions.
+This “treatment-related eosinophil toxicity” is a pathological phenomenon easily overlooked in clinical practice and an important
+piece of clinical evidence for eosinophil involvement in
+neuroimmune diseases (184). It has been clearly established that
+the ﬁrst-line MS drugs natalizumab, daclizumab, and dimethyl
+fumarate are all associated with eosinophil-related adverse reactions.
+Natalizumab, as a leukocyte chemotaxis inhibitor, treats relapsing-remitting MS by blocking leukocyte migration across the
+blood–brain barrier. However, clinical studies have found that
+this drug can induce peripheral blood eosinophilia, pulmonary
+eosinophilia, and eosinophilic fasciitis. Some patients may experience worsening central neuroinﬂammation. The mechanism is
+drug-mediated systemic immune imbalance, inducing excessive
+activation of type 2 immune responses, promoting eosinophil
+proliferation and activation, and subsequently inducing multiorgan eosinophilic inﬂammatory damage (185, 189). Daclizumab
+treatment for MS can induce severe DRESS syndrome, characterized by signiﬁcant eosinophilia, systemic inﬂammatory response,
+and acute neurological deterioration, which can be life-threatening
+in severe cases, directly supporting the interpretation that excessive
+eosinophil activation can mediate fatal neuroimmune injury (184,
+190). Although dimethyl fumarate has a good safety proﬁle, it can
+
+Frontiers in Immunology
+
+In autoimmune endocrinopathies, evidence for eosinophil involvement is substantially weaker than in EGPA or eosinophil-rich
+skin disease. Studies in type 1 diabetes and Graves’ disease report
+peripheral, genetic, transcriptomic, or experimental signals, but
+direct demonstration of an eosinophil-dependent tissue mechanism
+is limited. The following sections therefore treat EOS as candidate
+modulators within broader immune networks rather than established disease-driving cells (189–193).
+
+3.5.1 Bidirectional immunomodulation and
+pathogenic mechanisms of eosinophils in type 1
+diabetes
+T1DM is the most representative autoimmune endocrine disease, with the core pathological feature being the speciﬁc inﬁltration
+of autoreactive T cells into the pancreatic islets, progressively
+destroying insulin-secreting b cells and ultimately leading to absolute insulin deﬁciency (194). The traditional T1DM pathogenesis
+model was dominated by Th1-type immune responses. However,
+recent research has conﬁrmed that type 2 immune activation and
+abnormal EOS inﬁltration and functional reprogramming are key
+intermediate links connecting immune dysregulation and islet
+injury, breaking the singular perception that “T1DM is merely a
+
+21
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+Animal model studies have precisely recreated the dynamic
+pathological process of EOS involvement in T1DM pathogenesis,
+ﬁlling the mechanistic validation gap that human clinical studies
+cannot achieve due to temporal constraints. Research on the
+BioBreeding (BB) spontaneously diabetic rat model (mimicking
+human spontaneous T1DM) shows that diabetes-prone DRlyp/lyp
+rats exhibit abnormally high expression of the eosinophil chemokine eotaxin in the pancreas in the pre-diabetic phase, which can
+speciﬁcally recruit circulating EOS to inﬁltrate islet tissue, forming
+early insulitis pathological changes, a feature not seen in nonsusceptible rats (202). Inﬁltrated EOS can directly induce b-cell
+apoptosis by releasing granular toxic proteins and pro-inﬂammatory cytokines, synergizing with mast cells and macrophages to
+amplify local islet inﬂammation (203). The streptozotocin-induced
+T1DM-like mouse model further conﬁrmed that over 80% of the
+circulating Ly6G+CD49d+ pro-angiogenic granulocyte subset are
+EOS. This EOS subset highly expresses CXCR4 and VEGFR1, can
+speciﬁcally inﬁltrate pancreatic tissue, remodel the local islet microenvironment, and exacerbate metabolic disorders and immune
+injury (204). Notably, antioxidant intervention studies have found
+that N-acetylcysteine can alleviate the severity of insulitis and
+signiﬁcantly delay the onset of T1DM by regulating peripheral
+EOS abundance and inhibiting EOS-mediated oxidative inﬂammatory injury. However, it cannot completely block disease occurrence, suggesting that EOS are an important regulatory factor in
+T1DM pathogenesis but not the sole determinant factor, precisely
+deﬁning their weight within the pathogenic network (196).
+In clinical scenarios, EOS abnormalities not only participate in
+the primary pathogenesis of T1DM but also mediate treatmentrelated adverse reactions and complication progression, forming a
+complete disease regulatory chain. In immune checkpoint inhibitor-induced secondary T1DM (ICI-T1DM), a rare severe autoimmune endocrine injury, the peripheral blood neutrophil/eosinophil
+ratio is signiﬁcantly elevated. This ratio imbalance can serve as a
+novel inﬂammatory marker for early warning of ICI-T1DM, reﬂecting the degree of systemic immune dysregulation (205). In the
+setting of insulin replacement therapy, the skin tissue at the
+injection sites of patients on continuous subcutaneous insulin
+infusion can exhibit signiﬁcant EOS inﬁltration, accompanied by
+local ﬁbrosis, fat necrosis, and chronic inﬂammation, suggesting
+that EOS-mediated local allergy-like inﬂammatory responses are a
+core trigger for local complications of insulin therapy (206, 207).
+Furthermore, the leukotriene pathway is a key regulatory pathway
+for EOS activation and degranulation. Its inhibitor, montelukast,
+can alleviate T1DM-related inﬂammatory injury by inhibiting EOS
+activation and reducing the release of toxic granules, offering a new
+target for T1DM adjuvant therapy and inversely validating the
+pathogenic function of EOS (208).
+Critically addressing current research controversies, it must be
+pointed out that some cross-sectional clinical studies showing no
+signiﬁcant abnormality or even a mild decrease in peripheral blood
+EOS counts in newly diagnosed T1DM patients do not contradict
+genetic and histopathological research ﬁndings. Instead, they reveal
+the spatiotemporal and tissue speciﬁcity of EOS action (209).
+Peripheral blood EOS counts cannot fully reﬂect local pancreatic
+
+Th1-dominant disease” (195). The role of EOS in T1DM exhibits
+signiﬁcant spatiotemporal bidirectionality: the pre-disease phase is
+dominated by immune regulation and initiation of tolerance
+breakdown, the active progression phase is centered on direct
+tissue injury and ampliﬁcation of inﬂammatory cascades, and the
+end-stage is involved in local ﬁbrosis and complication progression,
+forming a multi-stage, multidimensional pathogenic network
+(194, 196).
+Genome-wide association studies provide underlying genetic
+evidence for EOS involvement in T1DM pathogenesis, overcoming
+the limitation of previous research that solely focused on immune
+function phenotypes. Genome-wide genetic correlation analysis
+conﬁrms a signiﬁcant positive genomic genetic association between
+T1DM and peripheral blood EOS count [r(g) = 0.093, P < 0.05],
+suggesting that they share core genetic susceptibility loci and that
+EOS count abnormality is a genetic risk marker for T1DM rather
+than simply a secondary change due to inﬂammation (197).
+Bidirectional Mendelian randomization studies further supplement
+that an abnormal EOS proportion is a shared risk factor for the
+occurrence of T1DM and can independently participate in the
+comorbidity pathogenesis of T1DM and diabetic nephropathy,
+clarifying the causal regulatory trend of EOS dysregulation on
+T1DM and overturning the one-sided conclusions of some earlier
+studies that “peripheral blood EOS count is not statistically associated with T1DM onset” (198, 199). This coupling at the genetic level
+fundamentally explains the immunological basis of the widespread
+EOS functional abnormalities in T1DM patients and also suggests
+that EOS-related genetic loci can serve as novel genetic markers for
+screening high-risk populations for T1DM.
+At the cellular and molecular mechanism level, speciﬁcally
+activated functional EOS subsets exist in T1DM patients, whose
+phenotype is signiﬁcantly different from normal physiological EOS.
+Classical studies, through cell surface marker identiﬁcation, speciﬁc
+gene expression detection, and confocal microscopy validation,
+have clariﬁed that EOS in the peripheral blood and pancreatic
+inﬁltrates of T1DM patients exhibit a speciﬁc CD15/CD14 phenotype. This subset is in a state of sustained transcriptional activation,
+highly expressing toxic effector molecules such as myeloid adefensins and myeloperoxidase, possessing the ability to directly
+mediate tissue oxidative damage and amplify local inﬂammation
+(200). High-dimensional CyTOF immune proﬁling analysis further
+conﬁrms that long-term T1DM patients have a large number of
+inﬁltrating EOS detectable in pancreatic tissue, and that EOS can
+speciﬁcally regulate T-cell function by secreting galectin-10, achieving targeted regulation of adaptive immune responses. This is also
+the core molecular pathway through which EOS connect innate and
+adaptive immunity and break islet immune tolerance (194). Unlike
+traditional immunosuppressive effects, the T-cell regulation mediated by EOS in the T1DM microenvironment is bidirectional: under
+physiological conditions, galectin-10 can maintain peripheral
+immune tolerance, but under sustained inﬂammatory stimulation,
+overactivation of EOS leads to an imbalance in this regulatory
+pathway, inhibiting regulatory T-cell (Treg) function and activating
+autoreactive effector T cells, thereby accelerating speciﬁc immunemediated damage to islet b cells (194, 201).
+
+Frontiers in Immunology
+
+22
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fimmu.2026.1962099
+
+EOS inﬁltration and activation status. In the early disease stage,
+EOS can massively chemotactically migrate to pancreatic lesions,
+leading to a transient decrease in peripheral blood. As the disease
+progresses and systemic immune dysregulation intensiﬁes, peripheral blood EOS functional abnormalities and ratio imbalances
+gradually become apparent (198, 199). This also explains why
+single peripheral blood cell counts cannot serve as diagnostic
+markers for T1DM, whereas EOS functional status, genetic susceptibility, and tissue inﬁltration characteristics better reﬂect their
+pathogenic value.
+
+signiﬁcantly. The mechanism is that allergic inﬂammation induces
+massive systemic activation and proliferation of EOS, releasing type
+2–associated cytokines such as IL-4 and IL-13. This further ampliﬁes the Th2 immune dominance in GD patients, promotes B-cell
+proliferation and differentiation, and aberrant secretion of TRAb,
+forming a vicious cycle of “allergic inﬂammation–EOS activation–
+GD relapse” (212, 213). This mechanism perfectly explains the
+comorbidity characteristics of GD and allergic diseases and clearly
+identiﬁes EOS as a key bridging cell connecting allergic inﬂammation and thyroid autoimmune dysregulation. Compared with
+healthy individuals, EOS in GD patients are more easily activated
+by inﬂammatory stimuli and have a stronger degranulation capacity, which can sustain and amplify local chronic thyroid inﬂammation, induce thyroid follicular cell proliferation and hyperfunction,
+and maintain the chronic active state of the disease (202).
+In extra-thyroidal complications, EOS speciﬁcally participate in
+the pathological processes of Graves’ ophthalmopathy and local
+thyroid ﬁbrotic remodelling. As the most common refractory
+complication of GD, Graves’ ophthalmopathy patients exhibit
+signiﬁcantly elevated EOS-related inﬂammatory markers in peripheral blood, and the degree of EOS inﬁltration is highly correlated
+with the severity of extraocular muscle inﬂammation and ﬁbrosis
+(199). In thyroid autoimmune ﬁbrotic diseases such as invasive
+ﬁbrous thyroiditis, thyroid tissue shows massive EOS inﬁltration
+and extensive degranulation. The released MBP can directly induce
+ﬁbroblast proliferation and collagen deposition, mediating glandular ﬁbrotic remodelling. In contrast, normal thyroid tissue and
+Hashimoto’s thyroiditis tissue only show a small number of
+quiescent EOS without signiﬁcant degranulation, suggesting that
+EOS-mediated ﬁbrotic injury is the mechanism of long-term
+structural destruction in thyroid autoimmune diseases (214).
+Moreover, adverse reactions related to antithyroid drug therapy
+are also closely associated with aberrant EOS activation.
+Propylthiouracil and methimazole treatment can induce EOSmediated autoimmune drug injuries such as eosinophilic pleurisy
+and vasculitis, further conﬁrming the core effector role of EOS in
+thyroid autoimmune disorders and secondary inﬂammatory injury
+(215, 216).
+
+3.5.2 Immune dysregulation mechanisms and
+clinical value of eosinophils in Graves’ disease
+GD is the most common organ-speciﬁc autoimmune thyroid
+disease. Its core pathogenesis involves the aberrant activation of thyroid
+follicular cells by thyrotropin receptor antibodies (TRAb), leading to
+hyperthyroidism, accompanied by Th2-dominant immune
+dysregulation, local chronic inﬂammation, and tissue remodelling
+(193). Previous research on GD immune mechanisms focused on B
+cell–mediated autoantibody secretion and T-cell aberrant activation.
+Recent studies have clearly identiﬁed EOS as key effector cells in the
+type 2 immune imbalance of GD, participating in the entire process of
+disease occurrence, progression, relapse, and extra-thyroidal complications (Graves’ ophthalmopathy). Moreover, their peripheral blood
+and histological features can accurately differentiate GD from subacute
+thyroiditis, holding signiﬁcant clinical translational value (204, 210).
+Clinical cohort studies have clariﬁed the existence of a speciﬁc
+abnormal EOS phenotype in GD patients, closely related to disease
+activity and immune subtypes. Large-sample controlled studies conﬁrm that the proportion of peripheral blood EOS in untreated, newly
+diagnosed GD patients is signiﬁcantly higher than in healthy individuals and patients with subac

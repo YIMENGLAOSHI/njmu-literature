@@ -63,3 +63,12 @@ python scripts/check_isolation.py    # 隔离与溯源覆盖
 ```
 
 并在 `REDACTION_LOG.md`、`PROVENANCE.csv` 中补齐本次新增文件。
+
+## 8. 本项目具体口径（njmu-literature-ready）
+
+- 名册：学校/学院/医院官网公开师资页，`role=clinician` 不臆断教学身份；同名标 `possible_duplicate` 不合并。
+- 检索：Europe PMC `AFF:"Nanjing Medical University"`，2016–2026；匹配为"单位反查 → 与名册姓名求交"，只保留 high/medium。
+- 全文：PMC / DOAJ / OpenAlex `best_oa_location` / Unpaywall；付费墙只留元数据（`access=paywalled`、`redistributable=no`）。
+- 版本：`peer_reviewed` 取 true/false/unknown，依据 DOI 前缀、平台名、有无 PMID/PMCID、全文页眉与版式声明；所据全文为预印本版时记 false 并在 `peer_reviewed_basis` 说明。
+- 批判：每篇三遍独立成文（方法/统计、证据与结论边界、写作与可复现性），`verdict.md` 汇总；仅摘要者标注"非全文批判"；无法核实逐条列出；文件末行 `DeepSeek`。
+- 已知边界：第一附属医院（江苏省人民医院）等 5 家单位官网不可达，名册为 0 条；未接入 JCR/中科院分区。

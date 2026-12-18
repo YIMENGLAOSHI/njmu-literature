@@ -1,0 +1,1068 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43202001），MEDLINE 只收录期刊论文
+# TITLE: Development and validation of PSMA PET and multiparametric MRI radiomics to predict Gleason score in prostate cancer: a multicenter study.
+# JOURNAL: Frontiers in oncology (2026)
+# DOI: 10.3389/fonc.2026.1991646
+# AFFILIATIONS: Department of Radiation Oncology, The Affiliated Huaian No.1 People's Hospital of Nanjing Medical University, Huai'an, Jiangsu, China. | Department of Urology, The Affiliated Huaian No.1 People's Hospital of Nanjing Medical University, Huai'an, Jiangsu, China. | Department of Nuclear Medicine, Nanjing First Hospital, Nanjing Medical University, Nanjing, Jiangsu, China. | Department of Radiology, The Affiliated Huaian No.1 People's Hospital of Nanjing Medical University, Huai'an, Jiangsu, China.
+# MATCHED: 宋亚颀(南京医科大学附属淮安第一医院（淮安市第一人民医院）/肿瘤放疗科,high); 牛晓兵(南京医科大学附属淮安第一医院（淮安市第一人民医院）/泌尿外科,high); 茆飞(南京医科大学附属淮安第一医院（淮安市第一人民医院）/泌尿外科,high); 王峰(南京医科大学附属南京医院（南京市第一医院）/核医学科,high); 傅广波(南京医科大学附属淮安第一医院（淮安市第一人民医院）/泌尿外科,high); 柏根基(南京医科大学附属淮安第一医院（淮安市第一人民医院）/医学影像科,high); 孙苏安(南京医科大学附属淮安第一医院（淮安市第一人民医院）/病理科,high); 陶维静(南京医科大学附属淮安第一医院（淮安市第一人民医院）/核医学科,high)
+
+TYPE Original Research
+PUBLISHED 02 December 2026
+DOI 10.3389/fonc.2026.1991646
+
+OPEN ACCESS
+EDITED BY
+
+Zhifang Pan,
+Wenzhou Medical University, China
+REVIEWED BY
+
+Gowtham Krishnan Murugesan,
+Bamf Health, United States
+Eleni Bekou,
+Democritus University of Thrace, Greece
+Mustafa Dinckal,
+Izmir American Hospital, Türkiye
+*CORRESPONDENCE
+
+Weijing Tao
+[email-redacted]
+Ronghua Zhu
+[email-redacted]
+†
+These authors have contributed
+equally to this work and share
+ﬁrst authorship
+
+RECEIVED 08 September 2026
+REVISED 03 November 2026
+ACCEPTED 10 November 2026
+PUBLISHED 02 December 2026
+CITATION
+
+Fan L, Liu S, Yang T, Song Y, Niu X,
+Mao F, Jiang Y, Zhang J, Yang F, Wang F,
+Fan J, Sun Z, Fu G, Bai G, Sun S, Zhu R
+and Tao W (2026) Development and
+validation of PSMA PET and
+multiparametric MRI radiomics to predict
+Gleason score in prostate cancer: a
+multicenter study.
+Front. Oncol. 16:1991646.
+doi: 10.3389/fonc.2026.1991646
+COPYRIGHT
+
+© 2026 Fan, Liu, Yang, Song, Niu, Mao,
+Jiang, Zhang, Yang, Wang, Fan, Sun, Fu,
+Bai, Sun, Zhu and Tao. This is an openaccess article distributed under the terms
+of the Creative Commons Attribution
+License (CC BY). The use, distribution or
+reproduction in other forums is
+permitted, provided the original
+author(s) and the copyright owner(s) are
+credited and that the original publication
+in this journal is cited, in accordance
+with accepted academic practice. No
+use, distribution or reproduction is
+permitted which does not comply with
+these terms.
+
+Development and validation of
+PSMA PET and multiparametric
+MRI radiomics to predict Gleason
+score in prostate cancer: a
+multicenter study
+Lulu Fan 1†, Shuhui Liu 1†, Tianshuo Yang 1†, Yaqi Song 2,
+Xiaobing Niu 3, Fei Mao 3, Yiyi Jiang 4, Jun Zhang 4,
+Fengjiao Yang 5, Feng Wang 5, Junfu Fan 1, Zhuxu Sun 1,
+Guangbo Fu 3, Genji Bai 6, Suan Sun 7, Ronghua Zhu 1*
+and Weijing Tao 1*
+1
+Department of Nuclear Medicine, The Afﬁliated Huaian No.1 People’s Hospital of Nanjing Medical
+University, Huai’an, Jiangsu, China, 2 Department of Radiation Oncology, The Afﬁliated Huaian No.1
+People’s Hospital of Nanjing Medical University, Huai’an, Jiangsu, China, 3 Department of Urology, The
+Afﬁliated Huaian No.1 People’s Hospital of Nanjing Medical University, Huai’an, Jiangsu, China,
+4
+Department of Nuclear Medicine, The Afﬁliated Taizhou People’s Hospital of Nanjing Medical
+University, Taizhou, Jiangsu, China, 5 Department of Nuclear Medicine, Nanjing First Hospital, Nanjing
+Medical University, Nanjing, Jiangsu, China, 6 Department of Radiology, The Afﬁliated Huaian No.1
+People’s Hospital of Nanjing Medical University, Huai’an, Jiangsu, China, 7 Department of Pathology,
+The Afﬁliated Huaian No.1 People’s Hospital of Nanjing Medical University, Huai’an, Jiangsu, China
+
+Pre-treatment risk assessment in prostate cancer requires distinguishing high-risk
+(Gleason score [GS] ≥ 8) from low-to-intermediate-risk (GS < 8) pathology. In this
+multicenter study, we integrated prostate-speciﬁc membrane antigen (PSMA)
+positron emission tomography (PET), T2-weighted imaging (T2WI), and apparent
+diffusion coefﬁcient (ADC) maps into a dual-modal radiomics pipeline for noninvasive GS prediction. We retrospectively evaluated 227 patients across three
+hospitals: Center A (n = 186) was partitioned 4:1 for training and internal testing,
+while Centers B and C (n = 41) served as an external validation cohort. Following
+feature extraction, feature selection using the least absolute shrinkage and
+selection operator (LASSO), and comparison of ﬁve machine learning classiﬁers,
+naive Bayes (NB) achieved optimal performance. In external validation, singlemodality models produced area under the receiver operating characteristic curve
+(AUC) values of 0.709 (PET), 0.786 (T2WI), and 0.881 (ADC), whereas dualsequence magnetic resonance imaging (MRI) achieved an AUC of 0.855. The
+full PET/T2WI/ADC fusion model achieved the highest diagnostic efﬁcacy
+(AUC = 0.894, accuracy = 0.854, sensitivity = 0.714, speciﬁcity = 0.926). These
+results suggest that the joint PSMA PET/multiparametric MRI radiomics model
+showed promising performance in a small external validation cohort (n = 41) and
+warrants further evaluation in larger independent multicenter cohorts.
+KEYWORDS
+
+Gleason score, multiparametric magnetic resonance imaging, positron emission
+tomography, prostate cancer, prostate-speciﬁc membrane antigen, radiomics
+
+Frontiers in Oncology
+
+01
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fonc.2026.1991646
+
+In this study, we aimed to establish prediction models based on
+radiomic features extracted from PSMA PET, T2WI, and ADC
+images of PCa lesions before treatment, and to evaluate the
+predictive performances of the various models for GS.
+
+1 Introduction
+Prostate cancer (PCa) is among the most commonly diagnosed
+malignancies in men, and patient prognosis is closely related to the
+pathological grade of the lesion (1). To date, digital rectal examination and measurement of prostate-speciﬁc antigen (PSA) levels
+are the routine screening strategies. If the PSA value is above the
+normal range, magnetic resonance imaging (MRI) is the preferred
+imaging method for detecting PCa lesions and providing anatomical and functional features of prostate tissue based on different
+sequences (2). Speciﬁcally, T2-weighted imaging (T2WI) delineates
+anatomical lesion boundaries, whereas diffusion-weighted imaging
+(DWI) and derived apparent diffusion coefﬁcient (ADC) maps
+quantify restricted water diffusion—a functional surrogate tightly
+coupled with pathological grade and prognosis (3).
+In parallel, prostate-speciﬁc membrane antigen (PSMA) positron emission tomography (PET) delivers high-afﬁnity molecular
+targeting, complementing structural MRI by precisely pinpointing
+primary prostate foci. In particular, PSMA PET targets prostate
+adenocarcinoma cell membrane proteins, enabling us to quantify
+PCa cells and reﬂect their biological characteristics (4, 5).
+Histopathological veriﬁcation remains the gold standard for
+diagnosing PCa and is widely used in patients with elevated serum
+PSA levels and abnormal signals on prostate MRI (6). The pathological Gleason score (GS) is a critical prognostic tool and an
+indicator of PCa aggressiveness (7). However, tissue diagnosis
+requires invasive biopsy, which may cause discomfort and complications such as infection and bleeding.
+Radiomics research has been increasingly explored to minimize
+invasive examinations in patients with PCa, which could be used to
+predict lesion grade by extracting high-throughput features from
+lesion images. Radiomics-based approach has been used for characterizing tumor biology, predicting outcomes, and aiding medical
+decision-making in diseases, such as breast cancer, lung cancer, and
+lymphoma (8–12). Furthermore, radiomics based on MRI and
+PSMA PET images have been independently applied to distinguish
+between low/intermediate- (GS < 8) and high-risk (GS ≥ 8) PCa
+patients (13, 14). GS ≥ 8 corresponds to International Society of
+Urological Pathology (ISUP) grade groups 4–5 and is a high-risk
+criterion in clinical risk stratiﬁcation, providing a clinically relevant
+target for non-invasive pre-treatment prediction. Nevertheless,
+systematic research is required to conﬁrm whether the combination
+of MRI and PSMA PET radiomics can distinguish between low/
+intermediate-risk and high-risk PCa.
+
+2 Materials and methods
+2.1 Patient population
+Conducted under the ethical guidelines of the Declaration of
+Helsinki and relevant regulations, the study protocol was approved
+by the institutional review boards (IRBs) and ethics committees of
+all participating centers. All patients provided written informed
+consent. We retrospectively enrolled 227 PCa patients before
+treatment from three centers who met the following inclusion
+criteria: (a) all patients had undergone PSMA PET from
+December 2020 to May 2023; (b) the GS values were included in
+pathological results; (c) all examinations had performed before
+treatment. The exclusion criteria were as follows: (a) more than a
+2-week interval between pathological results and image examination; (b) lacked prostate MRI images; (c) low-quality images. All
+patients underwent PSMA PET with one of three PSMA-targeted
+radiopharmaceuticals ([18F]F-PSMA-1007, [68Ga]Ga-PSMA-11, or
+[18F]AlF-PSMA-BCH) and multiparametric MRI (mpMRI) before
+treatment. PSMA PET, T2WI, and ADC maps were used in our
+study. GS was determined from 12–14-core systematic transrectal
+ultrasound (TRUS)-guided biopsy specimens. For each patient, the
+highest GS among all systematic biopsy cores was used as the
+pathological reference standard; the binary target was high-grade
+PCa (GS ≥ 8, ISUP grade groups 4–5) versus GS < 8 (grade groups
+1–3). The procedure for screening patients is shown in Figure 1.
+
+2.2 PSMA PET and MRI protocol
+Patients were positioned supine during PSMA PET and MRI
+examinations. For PET imaging, patients received an intravenous
+bolus of PSMA-targeted radiopharmaceuticals (2.0–2.3 MBq/kg)
+via the antecubital vein. Across Centers A and B, hybrid PSMA
+PET/computed tomography (CT) scans were acquired on Biograph
+mCT systems (Siemens Healthineers, Erlangen, Germany), while
+MRI was performed using 3.0 T MRI scanners (Verio, Siemens
+Healthineers). In Center C, PSMA PET/MRI images were acquired
+using a UPMR790 PET/MRI scanner (United Imaging, China) with
+a 3.0 T MRI system. For all patients, PSMA PET and MRI were
+performed within one week. Corrected PET images were used for
+radiomic analysis at all three centers. The speciﬁc sequences and
+their parameters from three centers are shown in Table 1. PSMA
+PET and axial T2WI and ADC images were stored in Digital
+Imaging and Communications in Medicine (DICOM) format for
+subsequent analysis.
+
+Abbreviations: ADC, Apparent diffusion coefﬁcient; AUC, Area under the curve;
+DWI, Diffusion-weighted imaging; GS, Gleason score; ICC, Intraclass correlation
+coefﬁcient; LASSO, Least absolute shrinkage and selection operator; LoG,
+Laplacian of Gaussian; LR, Logistic regression; MRI, Magnetic resonance imaging; NB, Naive Bayes; PCa, Prostate cancer; PET, Positron emission tomography;
+PI-RADS, Prostate Imaging Reporting and Data System; PSA, Prostate-speciﬁc
+
+2.3 Image segmentation and feature
+extraction
+
+antigen; PSMA, Prostate-speciﬁc membrane antigen; RF, Random forest; ROC,
+Receiver operating characteristic; SVM, Support vector machine; T2WI, T2weighted imaging; TRUS, Transrectal ultrasound; VOI, Volumes of interest;
+XGB, extreme gradient boosting; mpMRI, multiparametric magnetic reso-
+
+We extracted radiomic features using 3D Slicer software
+(https://www.slicer.org/, v5.2.0) to separately segment the PCa
+
+nance imaging.
+
+Frontiers in Oncology
+
+02
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fonc.2026.1991646
+
+FIGURE 1
+
+Flow chart for screening prostate cancer (PCa) patients.
+
+lesions in the PSMA PET and MRI images. For Centers A and B
+with separate acquisitions, PET and MRI images were rigidly coregistered based on pelvic anatomical landmarks prior to volumeof-interest (VOI) delineation. Rigid registration was performed
+using the image analysis software, and participating physicians
+visually veriﬁed the alignment quality based on pelvic bony landmarks and the prostate contour. We did not compute per-patient
+quantitative registration error metrics, so residual misalignment
+was compensated by subsequent manual adjustment of the VOIs. A
+lower standardized uptake value threshold for PET images was set
+at 4.0, and a region-growing segmentation algorithm was used to
+
+TABLE 1
+
+generate semiautomated VOIs. Two nuclear medicine physicians
+manually adjusted the VOIs to ensure measurement reliability, and
+two radiologists independently performed manual segmentation of
+the MRI images. We calculated the intraclass correlation coefﬁcient
+(ICC [3.1], two-way mixed-effects model, single measurement,
+absolute agreement) to assess interobserver reproducibility.
+Features were retained for downstream analysis if the lower
+bound of the 95% conﬁdence interval of ICC exceeded 0.750,
+rather than the point estimate alone. When the two readers
+disagreed on VOI boundaries, a third senior reader with more
+than 10 years of experience in PET/CT or prostate MRI
+
+Detailed information about PSMA PET and prostate MRI sequences and detailed parameters of the sequences from different centers.
+
+Hospitals
+
+PET parameter
+
+T2WI parameter
+
+DWI parameter
+
+Center A
+
+Recon method: TrueX+TOF (UltraHDPET);
+Image size 200 × 200;
+Zoom 1.00;
+Filter: Gaussian;
+FWHM 2 mm
+
+Slice thickness 4 mm;
+Slice spacing 0.5 mm;
+TR 4300 ms;
+TE 61 ms;
+FOV 340 × 400 mm
+
+Slice thickness 4 mm;
+Slice spacing 0.5 mm;
+TR 7100 ms;
+TE 95 ms;
+FOV 320 × 380 mm
+
+Center B
+
+Recon method: TrueX+TOF (UltraHDPET);
+Image size 200 × 200;
+Zoom 1.00;
+Filter: Gaussian;
+FWHM 2 mm
+
+Slice thickness 4 mm;
+Slice spacing 0.5 mm;
+TR 4300 ms;
+TE 61 ms;
+FOV 340 × 400 mm
+
+Slice thickness 4 mm;
+Slice spacing 0.5 mm;
+TR 7100 ms;
+TE 95 ms;
+FOV 320 × 380 mm
+
+Center C
+
+Recon method: OSEM+TOF;
+Image size 192 × 192;
+FOV 600 × 600 mm;
+Slice thickness 2.5 mm
+
+Slice thickness 3 mm;
+Slice spacing 0.3 mm;
+TR 3719 ms;
+TE 145.32 ms;
+FOV 200 × 200 mm
+
+Slice thickness 3 mm;
+Slice spacing 0.3 mm;
+TR 4324 ms;
+TE 68.8 ms;
+FOV 340 × 200 mm
+
+Frontiers in Oncology
+
+03
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fonc.2026.1991646
+
+independently reviewed both delineations and adjudicated the ﬁnal
+VOIs, all adjudications were performed without access to the GS.
+For Center C, PET and MRI were acquired on an integrated PET/
+MRI system, and no inter-modality registration was required
+because PET and MRI volumes were inherently aligned by the
+system’s built-in spatial calibration. The vendor-supplied attenuation and scatter correction was used. All physicians involved in the
+data analysis were blinded to the patients’ GS to ensure unbiased
+evaluation. All VOIs were normalized and discretized using a ﬁxed
+bin width of 0.25.
+We employed a resampling method with linear interpolation
+algorithms to normalize voxel sizes to 1×1×1mm3 to mitigate the
+inherent dependence of radiomic features on voxel size. We utilized
+the PyRadiomics library (v3.0.1) in Python (v3.9.13) to extract
+voxel-based radiomic features from MRI and PET images (15).
+To extract additional radiomic features, we transformed the
+original PET, T2WI and ADC maps into wavelet and Laplacian of
+Gaussian (LoG) images using wavelet transform and LoG transform, respectively. Then, three types of radiomic features were
+extracted from the original images, wavelet images, and LoG
+images: ﬁrst-order features, shape features, and texture features.
+These features adhered to the Imaging Biomarker Standardization
+Initiative recommendations.
+
+(NB), random forest (RF), support vector machine (SVM), and
+extreme gradient boosting (XGB). These models were built through
+30 repeated cross-validations on the training set, and the average area
+under the curve (AUC) for the receiver operating characteristic
+(ROC) of the 30 iterations was compared to identify the optimal
+algorithm. The internal testing set was not used in feature normalization, feature selection, or model ﬁtting and served only for the
+evaluation of the ﬁnal models. The data from Centers B and C were
+used for external validation of the constructed model. The overall
+workﬂow for radiomic model development is summarized
+in Figure 2.
+Model development and external validation were carried out in a
+strictly sequential manner, and all modeling steps were performed
+using Center A cases only. Only after the ﬁnal models had been fully
+speciﬁed and locked were the external datasets from Centers B and C
+accessed. Each locked model was applied to this external cohort once,
+and no further modiﬁcation, retraining, or model reselection was
+performed afterward. The external cohort was therefore used solely
+for one-time evaluation, and its results did not feed back into any step
+of model development. No external sample was used for feature
+normalization, LASSO feature selection, classiﬁer comparison, or
+hyperparameter tuning. Normalization parameters were estimated
+from the training set and applied unchanged to external data.
+
+2.4 Feature selection and radiomic model
+construction
+
+2.5 Statistical analysis
+Statistical analysis was performed using R software (V4.3.1). We
+used the “glmnet” package to execute LASSO logistic regression and
+the “pROC” package to construct ROC curves. Each radiomic
+model was evaluated independently. For AUC, 95% CIs were
+estimated using 1,000 patient-level nonparametric bootstrap
+resamples. Patients were sampled with replacement, with each
+resample retaining the original cohort size. The locked models
+were applied without reﬁtting, and the 2.5th and 97.5th percentiles
+of the bootstrap AUC distribution deﬁned the conﬁdence limits. For
+
+The data from Center A were randomly partitioned into a
+training set and an internal testing set at a ratio of 4:1 before any
+feature processing. Radiomic features from the training set were
+normalized to reduce the range of differences among features with
+different properties and selected by the least absolute shrinkage and
+selection operator (LASSO) algorithm. These selected features were
+subsequently used to construct GS prediction models by ﬁve machine
+learning algorithms, namely, logistic regression (LR), naive Bayes
+
+FIGURE 2
+
+PSMA PET and mpMRI radiomics models and analysis workﬂow.
+
+Frontiers in Oncology
+
+04
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fonc.2026.1991646
+
+accuracy, sensitivity, and speciﬁcity, 95% CIs were calculated using
+the Clopper–Pearson exact method for binomial proportions.
+Model performance is reported descriptively for each
+model separately.
+
+3.3 Model construction and performance
+evaluation
+Five machine learning algorithms (LR, NB, RF, SVM, and XGB)
+were explored to construct radiomic models with the selected
+features in the training set with 30 repeated 5-fold cross-validations.
+The predictive performance of the radiomic models with the
+different algorithms was summarized in Figures 4 and 5. The results
+showed that the NB algorithm had the highest mean AUC among
+the single-modal models. Therefore, the NB algorithm was applied
+to construct single-modal and dual-modal models for further
+investigation. In the internal testing cohort, single-sequence NB
+classiﬁers yielded AUCs of 0.897 for ADC, 0.888 for PET, and 0.791
+for T2WI, with corresponding accuracies of 0.865, 0.838, and 0.730.
+Combining T2WI and ADC into a dual-sequence MRI model
+produced a moderate AUC of 0.830 (accuracy: 0.730, sensitivity:
+0.933, speciﬁcity: 0.591). Ultimately, the dual-modal fusion pipeline
+(PET/T2WI/ADC) achieved optimal diagnostic efﬁcacy, reaching
+an AUC of 0.915, an accuracy of 0.838, a sensitivity of 0.667, and a
+speciﬁcity of 0.955 (Table 2).
+In the external validation cohort, single-modality models yielded
+AUCs of 0.881 for ADC, 0.786 for T2WI, and 0.709 for PET
+(Table 3). Combining T2WI and ADC into a dual-sequence MRI
+model achieved an AUC of 0.855, with an accuracy of 0.878,
+sensitivity of 0.714, and speciﬁcity of 0.963. The full dual-modal
+fusion model (PET/T2WI/ADC) demonstrated superior overall predictive efﬁcacy, reaching the highest AUC of 0.894 (accuracy: 0.854,
+sensitivity: 0.714, speciﬁcity: 0.926). The ROC curves of our radiomic
+models in the testing and validation sets are shown Figure 6.
+
+3 Results
+3.1 Patient characteristics
+This multicenter retrospective cohort comprised 227 patients
+across three institutions: Center A (n = 186), Center B (n = 21), and
+Center C (n = 20). Overall, 136 patients presented with low-tointermediate-grade disease (GS < 8), whereas 91 exhibited highgrade pathology (GS ≥ 8). For model development, the Center A
+cohort (109 low/intermediate-grade, 77 high-grade) was randomly
+partitioned into training (n = 149) and internal testing (n = 37) sets
+in a 4:1 ratio. The remaining 41 patients (27 low/intermediate-grade
+and 14 high-grade) from Centers B and C were used as the external
+validation cohort. The distribution of the three PSMA-targeted
+radiopharmaceuticals across the training, internal testing, and
+external validation cohorts is summarized in Supplementary
+Table S1.
+
+3.2 Feature extraction and selection
+For each sequence, 1,409 quantitative three-dimensional
+radiomic features were extracted from the VOIs, yielding 4,227
+features across the three sequences for each patient. The LASSO
+regression method selected 13 radiomic features from the PET maps
+with nonzero coefﬁcients to construct PET radiomic models
+(Figures 3A, D, G). Following the same procedure described
+above, 13 radiomic features from T2WI maps (Figures 3B, E, H)
+and 20 radiomic features from ADC maps were selected to
+construct the radiomic models (Figures 3C, F, I). Figure 3J shows
+the radial bar chart of radiomic features extracted from PET, T2WI,
+and ADC images based on the LASSO regression method.
+
+4 Discussion
+The non-invasive assessment of PCa lesions is crucial toward
+improved decision making of patients. In this study, we demonstrated the radiomics analysis based on mpMRI and PET data
+obtained using three different PSMA-targeted radiopharmaceuticals
+
+FIGURE 3
+
+The least absolute shrinkage and selection operator (LASSO) regression model was used for PET (A, D, G), T2WI (B, E, H), and ADC (C, F, I) radiomics
+feature selection. Radial bar chart (J) of radiomic features extracted from PET, T2WI, and ADC images.
+
+Frontiers in Oncology
+
+05
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fonc.2026.1991646
+
+FIGURE 4
+
+Boxplot showing the area under the curve (AUC) (A), accuracy (B), sensitivity (C), and speciﬁcity (D) of the radiomics models. LR, logistic regression;
+NB, naive Bayes; RF, random forest; SVM, support vector machine; XGB, extreme gradient boosting.
+
+to predict the pathological grade of PCa with the validation of an
+external cohort. In this study, we developed and validated various
+machine learning models with dual-modal features and different
+classiﬁers to predict the GS of PCa patients. NB was selected based
+on its mean AUC in repeated cross-validation within the training
+set. The resulting models were subsequently evaluated in the
+internal testing and external validation cohorts. This superiority is
+likely because LASSO feature selection effectively eliminated collinear and redundant features, allowing NB’s conditional independence assumption to prevent overﬁtting and achieve superior
+generalizability in our moderate-sized cohort compared with
+
+more complex classiﬁers like RF and XGB. The model combining
+PSMA PET and MRI data showed high and stable predictive ability
+for PCa GS in both the testing and validation cohorts. Because the
+present study was framed as high-grade (GS ≥ 8) versus GS < 8, the
+model does not provide ﬁner grade-group prediction; more granular grade-group classiﬁcation remains a direction for future studies
+in larger cohorts.
+Radiomics can extract various quantitative features from medical images while minimizing physical patient trauma. As a quantitative method for analyzing imaging data, radiomics can capture
+potential spatial variations and heterogeneity of tumor tissues to
+
+FIGURE 5
+
+Heat map showing the performance of radiomics models with different algorithms. LR, logistic regression; NB, naive Bayes; RF, random forest; SVM,
+support vector machine; XGB, extreme gradient boosting.
+
+Frontiers in Oncology
+
+06
+
+frontiersin.org
+
+Fan et al.
+
+TABLE 2
+
+10.3389/fonc.2026.1991646
+
+Predictive performances of different radiomics models on the testing cohort.
+
+Testing cohort
+Model
+AUC
+
+TABLE 3
+
+Accuracy
+
+Sensitivity
+
+Speciﬁcity
+
+PET
+
+0.888 (95%CI:0.778-0.998)
+
+0.838 (95%CI: 0.679-0.937)
+
+0.800 (95%CI: 0.519-0.957)
+
+0.864 (95%CI: 0.651-0.970)
+
+T2WI
+
+0.791 (95%CI: 0.647-0.935)
+
+0.730 (95%CI: 0.560-0.858)
+
+1.000 (95%CI: 0.782-1.000)
+
+0.545 (95%CI: 0.322-0.751)
+
+ADC
+
+0.897 (95%CI:0.794-1.000)
+
+0.865 (95%CI: 0.708-0.955)
+
+0.667 (95%CI: 0.384-0.882)
+
+1.000 (95%CI: 0.846-1.000)
+
+T2WI+ADC
+
+0.830 (95%CI:0.680-0.981)
+
+0.730 (95%CI: 0.560-0.858)
+
+0.933 (95%CI: 0.681-0.998)
+
+0.591 (95%CI: 0.364-0.789)
+
+PET+T2WI+ADC
+
+0.915 (95%CI:0.824-1.000)
+
+0.838 (95%CI: 0.679-0.937)
+
+0.667 (95%CI: 0.384-0.882)
+
+0.955 (95%CI: 0.771-0.999)
+
+Predictive performances of different radiomics models on the external validation cohort.
+
+Validation cohort
+Model
+AUC
+
+Accuracy
+
+Sensitivity
+
+Speciﬁcity
+
+PET
+
+0.709 (95%CI:0.534-0.884)
+
+0.756 (95%CI: 0.595-0.874)
+
+0.714 (95%CI: 0.419-0.916)
+
+0.778 (95%CI: 0.577-0.910)
+
+T2WI
+
+0.786 (95%CI: 0.593-0.979)
+
+0.878 (95%CI: 0.737-0.959)
+
+0.643 (95%CI: 0.351-0.872)
+
+1.000 (95%CI: 0.872-1.000)
+
+ADC
+
+0.881 (95%CI:0.741-1.000)
+
+0.878 (95%CI: 0.737-0.959)
+
+0.786 (95%CI: 0.492-0.954)
+
+0.926 (95%CI: 0.758-0.991)
+
+T2WI+ADC
+
+0.855 (95%CI:0.697-1.000)
+
+0.878 (95%CI: 0.737-0.959)
+
+0.714 (95%CI: 0.419-0.916)
+
+0.963 (95%CI: 0.810-0.999)
+
+PET+T2WI+ADC
+
+0.894 (95%CI:0.781-1.000)
+
+0.854 (95%CI: 0.708-0.944)
+
+0.714 (95%CI: 0.419-0.917)
+
+0.926 (95%CI: 0.758-0.991)
+
+FIGURE 6
+
+Receiver operating characteristic (ROC) curves of different models for predicting the Gleason score (GS) of prostate carcinoma (PCa) [(A): internal
+testing cohort; (B): external validation cohort].
+
+developed a single-modal radiomic model to predict high GS in a
+multicenter retrospective study. Their model was trained on 119
+cases and tested on 51 cases, achieving a test AUC of 0.813 (22).
+The current study showed that the radiomic model with the NB
+classiﬁer exhibited the best performance for predicting pathologic
+GS in patients with PCa. The AUC values of radiomic models based
+on T2WI, ADC, and combined T2WI and ADC images were 0.791,
+0.897, and 0.830, respectively in the testing set, and 0.786, 0.881, and
+0.855 in the validation set. These results indicated that the T2WI
+and ADC single-modal models performed well in predicting pathological low-, intermediate-, and high-grade PCa lesions, and the
+ADC model achieved a higher AUC than the T2WI model in our
+study. This advantage may be because ADC quantiﬁes water
+molecule diffusion in tissue, and this diffusion closely relates to
+tumor cell arrangement and tissue structure (23, 24). Several
+previous studies have also reported the good predictive performance of ADC-based radiomic models for PCa GS (25–27). But we
+
+obtain more accurate prediction results, thus providing additional
+information to help clinical practitioners formulate treatment plans
+(16–18).
+The Prostate Imaging Reporting and Data System version 2.1
+(PI-RADS v2.1) recommends the use of mpMRI sequences for
+evaluating prostate lesions, with T2WI and DWI sequences being
+particularly important and accurate (19). ADC, as the image
+generated by DWI, could reﬂect the diffusion degree of water
+molecules in the tissue, and is commonly used in clinical image
+interpretation and radiomics research (20). Chaddad et al. conducted a radiomic study based on prostate T2WI and ADC images
+from 99 patients with PCa. They used combined Joint Intensity
+Matrix (JIM) and Gray-Level Co-occurrence Matrix (GLCM)
+features with a RF classiﬁer. They reported class-speciﬁc AUCs of
+0.7840, 0.8235, and 0.6476 for GS ≤ 6, GS = 3+4, and GS ≥ 4 + 3,
+respectively (21). Zhou et al. applied the LASSO method to select
+radiomic features from T2WI, DWI, and ADC images and
+
+Frontiers in Oncology
+
+07
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fonc.2026.1991646
+
+based on PSMA PET data from three radiopharmaceuticals had an
+AUC of 0.709 for predicting the PCa GS grade, which was inferior
+to that of the combined MRI model. However, the combined model
+remained the best-performing conﬁguration in this external cohort.
+This study has several limitations. Firstly, this was a retrospective
+study that might be susceptible to the potential selection and recall
+biases. Secondly, although all external metrics include 95% CIs, the small
+cohort (n = 41) yielded wide exact binomial intervals for accuracy,
+sensitivity, and speciﬁcity. The combined model’s accuracy was 0.854
+(95% CI: 0.708–0.944), underscoring the need for cautious interpretation and validation in larger independent multicenter cohorts. Thirdly,
+because both PET/CT and PET/MR were used across centers, a
+dedicated subgroup analysis to quantify their impact on radiomic
+features was not performed. Tracer-speciﬁc pharmacokinetic and
+biodistribution differences may have contributed to the decreased
+single-modality PET performance (internal AUC = 0.888, external
+AUC = 0.709). PSMA PET was acquired within one week after
+biopsy, and post-biopsy inﬂammation may have affected PSMA
+uptake and PET radiomic features. Future multicenter studies with
+batch-effect correction and per-tracer subgroup analyses are warranted
+to further validate these ﬁndings. As development used a single center
+and no batch harmonization was performed, these results apply to the
+acquisition conﬁgurations represented here and should not be read as
+generalizability across all vendors, protocols, or tracers. Finally, manual
+segmentation of tumors was a time-consuming process and prone to
+subjective inﬂuences from operators. Notably, deep learning techniques
+have demonstrated advantages in terms of classiﬁcation, registration,
+and segmentation compared with supervised machine learning algorithms (37). Follow-up studies can explore deep learning techniques
+based on PSMA PET and MR to predict GS in patients with PCa.
+
+should not generalize that ADC-only models are always superior
+across all studies.
+PSMA is a transmembrane glycoprotein that is expressed at a 100–
+1000-fold greater level on PCa cell membranes than on normal cell
+membranes and is correlated with the PCa GS grade (28). PSMA PET
+is an imaging technique with various radiopharmaceuticals that target
+PSMA on the membrane of PCa cells. In the present study, PSMA
+PET showed advantages in the construction of dual-modal radiomic
+models. The fused PET/T2WI/ADC model achieved an AUC of 0.894
+for predicting PCa GS, which exceeded that of the combined T2WI
+and ADC MRI model (AUC = 0.855). This superior performance was
+conﬁrmed in the internal testing and external validation cohorts. The
+participating centers used [18F]F-PSMA-1007, [68Ga]Ga-PSMA-11, or
+[18F]AlF-PSMA-BCH. The combined PET, T2WI, and ADC model
+still performed well in the external cohort. The extracted texture
+features may partly reﬂect tumor aggressiveness and cellular heterogeneity, but we cannot rule out tracer-related effects. Further analysis is
+needed to separate these contributions. Our ﬁndings are broadly
+consistent with those of a study by Solari et al., which highlighted
+the complementary values of PSMA PET and ADC in the optimal
+PET+ADC dual-modal radiomic model (29). In addition, Chan et al.
+reported voxel-wise grading accuracy rather than patient-level AUCs
+(26). These different prediction targets and validation designs prevent
+direct comparison with our results. Several nonradiomics studies and
+clinical trials have demonstrated complementarities among imaging
+methods (30–32). Zamboglou et al. and Spohn et al. veriﬁed the link
+between imaging and pathological data and showed that the PSMA
+PET radiomic model was valuable for non-invasive evaluation (33).
+Regarding the evaluation of total tumor volume, mpMRI was more
+likely to underestimate the tumor volume than PSMA PET (33, 34).
+Although PSMA PET had a relatively low ability to predict GS density
+among the single-modal radiomic models in the present study, it was
+still crucial to improve the predictive performance of the dual-modal
+radiomic model.
+We summarize previous radiomics studies for GS or ISUP
+prediction using PSMA PET and mpMRI in Supplementary Table
+S2. Chan et al. (26), Solari et al. (29), and Feliciani et al. (35) have also
+combined these imaging methods. However, our study offers distinct
+contributions. Firstly, we developed our model at Center A and
+externally validated it at two independent centers. Secondly, we directly
+quantiﬁed the incremental value of PSMA PET. Adding PET to T2WI
+and ADC raised the external AUC from 0.855 to 0.894, and this gain
+was also observed in the internal cohort. These features support the
+clinical robustness and transferability of our dual-modal radiomic
+model. Meanwhile, these ﬁndings require further validation in larger
+external samples and additional independent multicenter cohorts.
+Tracer-induced imaging heterogeneity represents a recognized
+challenge in PSMA PET radiomics, given the varying pharmacokinetic proﬁles of agents such as [68Ga]Ga-PSMA-11, [18F]F-PSMA1007, [18F]AlF-PSMA-BCH, and [89Zr]Zr-DFO-PSMA (28). Most
+previous studies used a single PSMA tracer, often [68Ga]Ga-PSMA11 or [18F]F-PSMA-1007 (35, 36). Our training and internal testing
+data included [18F]F-PSMA-1007 and [18F]AlF-PSMA-BCH. The
+external cohort included [18F]F-PSMA-1007 and [68Ga]Ga-PSMA11. This allowed us to examine model performance with different
+tracer combinations used in clinical practice. Our radiomic model
+
+Frontiers in Oncology
+
+5 Conclusions
+In this study, we have developed and validated a dual-modal
+radiomic model based on radiomic features extracted from PSMA
+PET, T2WI, and ADC images. This model could outperform any
+single-modal model for predicting PCa GS and thus provides a noninvasive and quantitative approach for predicting intraprostatic
+lesions in patients with PCa.
+
+Data availability statement
+The raw datasets generated and analyzed during the current
+study are available from the corresponding author upon reasonable
+request due to privacy and ethical restrictions.
+
+Ethics statement
+The studies involving humans were approved by Ethics
+Committee of Huai’an First People’s Hospital, Ethics Committee
+of Nanjing First Hospital, and Ethics Committee of Taizhou
+
+08
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fonc.2026.1991646
+
+multicenter study. We also thank Dr. Lingyun Yang for assistance
+in the radiopharmaceutical preparation.
+
+People’s Hospital. The studies were conducted in accordance with
+the local legislation and institutional requirements. The participants
+provided their written informed consent to participate in this study.
+Written informed consent was obtained from the individual(s) for
+the publication of any potentially identiﬁable images or data
+included in this article.
+
+Conﬂict of interest
+
+Author contributions
+
+The author(s) declared that this work was conducted in the
+absence of any commercial or ﬁnancial relationships that could be
+construed as a potential conﬂict of interest.
+
+GB: Visualization, Writing – review & editing. ZS: Data curation,
+Writing – review & editing. LF: Conceptualization, Writing –
+original draft. TY: Data curation, Formal analysis, Writing –
+review & editing. SL: Conceptualization, Writing – original draft.
+GF: Visualization, Writing – review & editing. WT: Methodology,
+Supervision, Writing – review & editing. XN: Formal analysis,
+Writing – review & editing. FM: Resources, Writing – review &
+editing. RZ: Writing – review & editing. FW: Resources, Writing –
+review & editing. FY: Data curation, Writing – review & editing. JZ:
+Resources, Writing – review & editing. YS: Methodology,
+Supervision, Writing – review & editing. SS: Visualization, Writing
+– review & editing. JF: Methodology, Writing – review & editing. YJ:
+Data curation, Writing – review & editing.
+
+Generative AI statement
+The author(s) declared that generative AI was not used in the
+creation of this manuscript.
+Any alternative text (alt text) provided alongside ﬁgures in this
+article has been generated by Frontiers with the support of artiﬁcial
+intelligence and reasonable efforts have been made to ensure
+accuracy, including review by the authors wherever possible. If
+you identify any issues, please contact us.
+
+Publisher’s note
+Funding
+
+All claims expressed in this article are solely those of the authors
+and do not necessarily represent those of their afﬁliated organizations, or those of the publisher, the editors and the reviewers. Any
+product that may be evaluated in this article, or claim that may be
+made by its manufacturer, is not guaranteed or endorsed by
+the publisher.
+
+The author(s) declared that ﬁnancial support was received for this
+work and/or its publication. This study has received funding from the
+Innovation Key Talents Project of Hospital (grant no. ZC202208 to
+Weijing Tao) and the Noncommunicable Chronic Diseases-National
+Science and Technology Major Project (2024ZD0524000).
+
+Supplementary material
+Acknowledgments
+The Supplementary Material for this article can be found online
+at: https://www.frontiersin.org/articles/10.3389/fonc.2026.1991646/
+full#supplementary-material
+
+We thank all those who assisted with data processing and
+manuscript preparation, which enabled us to complete this
+
+References
+1. Siegel RL, Kratzer TB, Wagle NS, Sung H, Jemal A. Cancer statistics, 2026. CA
+Cancer J Clin. (2026) 76:e70043. doi: 10.3322/caac.70043
+
+6. Ahmed HU, El-Shater Bosaily A, Brown LC, Gabe R, Kaplan R, Parmar MK, et al.
+Diagnostic accuracy of multi-parametric MRI and TRUS biopsy in prostate cancer
+(PROMIS): a paired validating conﬁrmatory study. Lancet. (2017) 389:815–22.
+doi: 10.1016/s0140-6736(16)32401-1
+
+2. Hamm CA, Baumgärtner GL, Biessmann F, Beetz NL, Hartenstein A, Savic LJ, et al.
+Interactive explainable deep learning model informs prostate cancer diagnosis at MRI.
+Radiology. (2023) 307:e222276. doi: 10.1148/radiol.222276
+
+7. Fendler WP, Eiber M, Beheshti M, Bomanji J, Ceci F, Cho S, et al. 68Ga-PSMA PET/
+CT: Joint EANM and SNMMI procedure guideline for prostate cancer imaging: version
+1.0. Eur J Nucl Med Mol Imaging. (2017) 44:1014–24. doi: 10.1007/s00259-017-3670-z
+
+3. Bachl M, Skwierawska D, Hadler D, Schreiter H, Uder M, Janka R, et al. Pros and
+cons of high-performance gradient enabled short-TE prostate DWI: a prospective
+study. Invest Radiol. (2025) 60:592–601. doi: 10.1097/rli.0000000000001171
+
+8. Gillies RJ, Kinahan PE, Hricak H. Radiomics: Images are more than pictures, they
+are data. Radiology. (2016) 278:563–77. doi: 10.1148/radiol.2015151169
+
+4. Cornford P, van den Bergh RCN, Briers E, Chiu P, Eberli D, Epure A, et al. EAUEANM-ESTRO-ESUR-ISUP-SIOG guidelines on prostate cancer-2026 update. Part I:
+Screening, diagnosis, and local treatment with curative intent. Eur Urol. (2026) 90:254–
+69. doi: 10.1016/j.eururo.2026.04.013
+
+9. Lambin P, Leijenaar RTH, Deist TM, Peerlings J, de Jong EEC, van Timmeren J,
+et al. Radiomics: The bridge between medical imaging and personalized medicine. Nat
+Rev Clin Oncol. (2017) 14:749–62. doi: 10.1038/nrclinonc.2017.141
+10. Thawani R, McLane M, Beig N, Ghose S, Prasanna P, Velcheti V, et al. Radiomics
+and radiogenomics in lung cancer: a review for the clinician. Lung Cancer. (2018)
+115:34–41. doi: 10.1016/j.lungcan.2017.10.015
+
+5. Liu Y, Han X, Chen H, Zhang Q. Enhanced ISUP grade prediction in prostate cancer
+using multi-center radiomics data. Abdom Radiol (NY). (2025) 50:4301–10.
+doi: 10.1007/s00261-025-04858-3
+
+Frontiers in Oncology
+
+09
+
+frontiersin.org
+
+Fan et al.
+
+10.3389/fonc.2026.1991646
+
+11. Tao W, Lu M, Zhou X, Montemezzi S, Bai G, Yue Y, et al. Machine learning based
+on multi-parametric MRI to predict risk of breast cancer. Front Oncol. (2021)
+11:570747. doi: 10.3389/fonc.2021.570747
+
+25. Manetta R, Palumbo P, Gianneramo C, Bruno F, Arrigoni F, Natella R, et al.
+Correlation between ADC values and Gleason score in evaluation of prostate cancer:
+multicentre experience and review of the literature. Gland Surg. (2019) 8:S216–22.
+doi: 10.21037/gs.2019.05.02
+
+12. Carriero A, Groenhoff L, Vologina E, Basile P, Albera M. Deep learning in breast
+cancer imaging: State of the art and recent advancements in early 2024. Diagnostics
+(Basel). (2024) 14:848. doi: 10.3390/diagnostics14080848
+
+26. Chan TH, Haworth A, Wang A, Osanlouy M, Williams S, Mitchell C, et al.
+Detecting localised prostate cancer using radiomic features in PSMA PET and
+multiparametric MRI for biologically targeted radiation therapy. EJNMMI Res.
+(2023) 13:34. doi: 10.1186/s13550-023-00984-5
+
+13. Zamboglou C, Carles M, Fechter T, Kiefer S, Reichel K, Fassbender TF, et al.
+Radiomic features from PSMA PET for non-invasive intraprostatic tumor discrimination and characterization in patients with intermediate- and high-risk prostate cancer a comparison study with histology reference. Theranostics. (2019) 9:2595–605.
+doi: 10.7150/thno.32376
+
+27. Fehr D, Veeraraghavan H, Wibmer A, Gondo T, Matsumoto K, Vargas HA, et al.
+Automatic classiﬁcation of prostate cancer Gleason scores from multiparametric
+magnetic resonance images. Proc Natl Acad Sci U.S.A. (2015) 112:E6265-E6273.
+doi: 10.1073/pnas.1505935112
+
+14. Ogbonnaya CN, Alsaedi BSO, Alhussaini AJ, Hislop R, Pratt N, Steele JD, et al.
+Radiogenomics map-based molecular and imaging phenotypical characterization in
+localised prostate cancer using pre-biopsy biparametric MR imaging. Int J Mol Sci.
+(2024) 25:5379. doi: 10.3390/ijms25105379
+
+28. Cheng L, Yang T, Zhang J, Gao F, Yang L, Tao W. The application of radiolabeled
+targeted molecular probes for the diagnosis and treatment of prostate cancer. Korean J
+Radiol. (2023) 24:574–89. doi: 10.3348/kjr.2022.1002
+
+15. van Griethuysen JJM, Fedorov A, Parmar C, Hosny A, Aucoin N, Narayan V, et al.
+Computational radiomics system to decode the radiographic phenotype. Cancer Res.
+(2017) 77:e104-e107. doi: 10.1158/0008-5472.CAN-17-0339
+
+29. Solari EL, Gaﬁta A, Schachoff S, Bogdanović B, Villagrá n Asiares A, Amiel T, et al.
+The added value of PSMA PET/MR radiomics for prostate cancer staging. Eur J Nucl
+Med Mol Imaging. (2022) 49:527–38. doi: 10.1007/s00259-021-05430-z
+
+16. Huang YQ, Liang CH, He L, Tian J, Liang CS, Chen X, et al. Development and
+validation of a radiomics nomogram for preoperative prediction of lymph node
+metastasis in colorectal cancer. J Clin Oncol. (2016) 34:2157–64. doi: 10.1200/
+JCO.2015.65.9128
+
+30. Emmett L, Buteau J, Papa N, Moon D, Thompson J, Roberts MJ, et al. The additive
+diagnostic value of prostate-speciﬁc membrane antigen positron emission tomography
+computed tomography to multiparametric magnetic resonance imaging triage in the
+diagnosis of prostate cancer (PRIMARY): a prospective multicentre study. Eur Urol.
+(2021) 80:682–9. doi: 10.1016/j.eururo.2021.08.002
+
+17. Su C, Jiang J, Zhang S, Shi J, Xu K, Shen N, et al. Radiomics based on multicontrast
+MRI can precisely differentiate among glioma subtypes and predict tumour-proliferative behaviour. Eur Radiol. (2019) 29:1986–96. doi: 10.1007/s00330-018-5704-8
+
+31. Eiber M, Weirich G, Holzapfel K, Souvatzoglou M, Haller B, Rauscher I, et al.
+Simultaneous 68Ga-PSMA HBED-CC PET/MRI improves the localization of primary
+prostate cancer. Eur Urol. (2016) 70:829–36. doi: 10.1016/j.eururo.2015.12.053
+
+18. Shi YJ, Zhu HT, Li XT, Zhang XY, Wei YY, Yan S, et al. Radiomics analysis based
+on multiple parameters MR imaging in the spine: predicting treatment response of
+osteolytic bone metastases to chemotherapy in breast cancer patients. Magn Reson
+Imaging. (2022) 92:10–8. doi: 10.1016/j.mri.2022.05.012
+
+32. Miceli A, Liberini V, Pepe G, Dondi F, Vento A, Jonghi Lavarini L, et al. Prostatespeciﬁc membrane antigen positron emission tomography oncological applications
+beyond prostate cancer in comparison to other radiopharmaceuticals. Diagnostics
+(Basel). (2024) 14:1002. doi: 10.3390/diagnostics14101002
+
+19. Turkbey B, Rosenkrantz AB, Haider MA, Padhani AR, Villeirs G, Macura KJ, et al.
+Prostate imaging reporting and data system version 2.1: 2019 update of prostate
+imaging reporting and data system version 2. Eur Urol. (2019) 76:340–51. doi: 10.1016/
+j.eururo.2019.02.033
+
+33. Zamboglou C, Drendel V, Jilg CA, Rischke HC, Beck TI, Schultze-Seemann W,
+et al. Comparison of 68Ga-HBED-CC PSMA-PET/CT and multiparametric MRI for
+gross tumour volume detection in patients with primary prostate cancer based on slice
+by slice comparison with histopathology. Theranostics. (2017) 7:228–37. doi: 10.7150/
+thno.16638
+
+20. Zuiani C, Mansutti I, Caronia G, Linda A, Londero V, Girometti R. Added value of
+the EUSOBI diffusion levels in breast MRI. Eur Radiol. (2024) 34:3352–63.
+doi: 10.1007/s00330-023-10418-4
+
+34. Spohn S, Jaegle C, Fassbender TF, Sprave T, Gkika E, Nicolay NH, et al.
+Intraindividual comparison between 68 Ga-PSMA-PET/CT and mpMRI for
+intraprostatic tumor delineation in patients with primary prostate cancer: a retrospective analysis in 101 patients. Eur J Nucl Med Mol Imaging. (2020) 47:2796–803.
+doi: 10.1007/s00259-020-04827-6
+
+21. Chaddad A, Kucharczyk MJ, Niazi T. Multimodal radiomic features for the
+predicting Gleason score of prostate cancer. Cancers (Basel). (2018) 10:249.
+doi: 10.3390/cancers10080249
+22. Zhou C, Zhang YF, Guo S, Wang D, Lv HX, Qiao XN, et al. Multiparametric MRI
+radiomics in prostate cancer for predicting Ki-67 expression and Gleason score: a
+multicenter retrospective study. Discov Oncol. (2023) 14:133. doi: 10.1007/s12672-02300752-w
+
+35. Feliciani G, Celli M, Ferroni F, Menghi E, Azzali I, Caroli P, et al. Radiomics
+analysis on [68Ga]Ga-PSMA-11 PET and MRI-ADC for the prediction of prostate
+cancer ISUP grades: preliminary results of the BIOPSTAGE trial. Cancers (Basel).
+(2022) 14:1888. doi: 10.3390/cancers14081888
+
+23. Sato C, Naganawa S, Nakamura T, Kumada H, Miura S, Takizawa O, et al.
+Differentiation of noncancerous tissue and cancer lesions by apparent diffusion
+coefﬁcient values in transition and peripheral zones of the prostate. J Magn Reson
+Imaging. (2005) 21:258–62. doi: 10.1002/jmri.20251
+
+36. Ghezzo S, Mapelli P, Bezzi C, Samanes Gajate AM, Brembilla G, Gotuzzo I, et al.
+Role of [68Ga]Ga-PSMA-11 PET radiomics to predict post-surgical ISUP grade in
+primary prostate cancer. Eur J Nucl Med Mol Imaging. (2023) 50:2548–60. doi: 10.1007/
+s00259-023-06187-3
+
+24. Huang R, Bornman MSR, Stricker PD, Simoni Brum I, Mutambirwa SBA,
+Jaratlerdsiri W, et al. The impact of telomere length on prostate cancer aggressiveness,
+genomic instability and health disparities. Sci Rep. (2024) 14:7706. doi: 10.1038/s41598024-57566-1
+
+Frontiers in Oncology
+
+37. Liu L, Wolterink JM, Brune C, Veldhuis RNJ. Anatomy-aided deep learning for
+medical image segmentation: a review. Phys Med Biol. (2021) 66:11TR01. doi: 10.1088/
+1361-6560/abfbf4
+
+10
+
+frontiersin.org
+
+

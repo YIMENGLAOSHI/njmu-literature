@@ -1,0 +1,2384 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43163385），MEDLINE 只收录期刊论文
+# TITLE: AI and multiomics in stem cell-based repair after ischemic stroke: current evidence and validation priorities.
+# JOURNAL: Frontiers in neuroscience (2026)
+# DOI: 10.3389/fnins.2026.1995076
+# AFFILIATIONS: Wuxi People's Hospital Affiliated to Nanjing Medical University, Wuxi, Jiangsu, China.
+# MATCHED: 程超(南京医科大学附属无锡人民医院（无锡市人民医院）/神经外科,high)
+
+TYPE Review
+PUBLISHED 25 November 2026
+DOI 10.3389/fnins.2026.1995076
+
+OPEN ACCESS
+EDITED BY
+
+Wei Song,
+Shanghai Sixth People’s Hospital
+Affiliated to Shanghai Jiao Tong
+University School of Medicine, China
+REVIEWED BY
+
+Shugang Zhang,
+Ocean University of China, China
+Wai Hong Lo,
+University of Connecticut, United States
+
+AI and multiomics in stem
+cell-based repair after ischemic
+stroke: current evidence and
+validation priorities
+Jun Wu , Haotian Xu , Kewei Li and Chao Cheng *
+Wuxi People’s Hospital Affiliated to Nanjing Medical University, Wuxi, Jiangsu, China
+
+*CORRESPONDENCE
+
+Chao Cheng
+[email-redacted]
+RECEIVED 11 September 2026
+REVISED 06 November 2026
+ACCEPTED 16 November 2026
+PUBLISHED 25 November 2026
+CITATION
+
+Wu J, Xu H, Li K and Cheng C (2026) AI
+and multiomics in stem cell-based repair
+after ischemic stroke: current evidence
+and validation priorities.
+Front. Neurosci. 20:1995076.
+doi: 10.3389/fnins.2026.1995076
+COPYRIGHT
+
+© 2026 Wu, Xu, Li and Cheng. This is an
+open-access article distributed under
+the terms of the Creative Commons
+Attribution License (CC BY). The use,
+distribution or reproduction in other
+forums is permitted, provided the
+original author(s) and the copyright
+owner(s) are credited and that the
+original publication in this journal is
+cited, in accordance with accepted
+academic practice. No use, distribution
+or reproduction is permitted which does
+not comply with these terms.
+
+AI and multiomics can describe therapeutic cell and extracellular-vesicle (EV)
+products and the postischemic environment, but a molecular signature matters only if it changes a defined development or treatment decision. Existing
+reviews address stroke single-cell and spatial biology, AI in stem-cell multiomics,
+or AI-enabled regenerative engineering. This critical narrative review connects
+those topics through three decisions: whether a finished product has reproducible activity, which host conditions permit that activity, and whether a patient
+gains benefit attributable to treatment. We compare integration methods by
+their assumptions for paired, unpaired and mosaic data; distinguish Geneformer,
+scGPT, scFoundation and universal cell embeddings by input encoding and learning objective; and examine why larger pretraining has not produced consistent
+gains over simpler baselines. A worked EV-potency task specifies candidate
+functional labels, independent training units, controls and external validation.
+Representative stroke studies are mapped from molecular description through
+experimentally tested mechanisms to prediction of unseen product lots and
+controlled clinical benefit. The reviewed stroke and adjacent cerebrovascular
+literature includes AI-assisted molecular prioritization, computational graft-host
+analysis and automated behavior quantification, but does not establish an externally validated AI predictor of finished-product potency or treatment-attributable
+patient benefit. Cross-scale virtual-cell and heterogeneous protein representations offer transferable methods, not validated ischemic-repair models. The
+framework identifies the experiments needed to turn molecular associations into
+decisions with measurable biological value.
+KEYWORDS
+
+artificial intelligence, extracellular vesicles, ischemic stroke, neural grafts, potency
+assessment, single-cell multiomics, spatial transcriptomics, stem cell therapy
+
+1 Introduction
+The global burden of stroke remains substantial. The Global Burden of Disease 2021 analysis estimated 11.9 million new strokes and 93.8 million people living with stroke in 2021; these
+figures include hemorrhagic as well as ischemic events (GBD 2021 Stroke Risk Factor
+Collaborators, 2024). Recanalization has transformed care for selected patients with largevessel occlusion, but restoring arterial flow cannot reconstruct all the tissue and circuitry lost
+after an ischemic event (Goyal et al., 2016). Persistent motor, language, and cognitive deficits
+have therefore motivated approaches directed at the surviving brain and its capacity for repair.
+
+Frontiers in Neuroscience
+
+01
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+Cell-based therapies are a diverse group of interventions rather
+than a single regenerative strategy. Intravenous bone marrow stromal
+cells improved outcomes in an early rat study (Chen et al., 2001).
+Subsequent work examined immunomodulation, vascular support,
+changes in host plasticity, direct neuronal integration and the activity
+of cell-derived extracellular vesicles (EVs). These mechanisms imply
+different sites of action and different tests of success. An infusion
+acting mainly through peripheral immunity cannot be evaluated as if
+its intended function were to replace cortical neurons.
+Recent reviews map single-cell and spatial biology after ischemic
+stroke, and a 2026 chapter surveys AI with multiomics in stem-cell
+research; a regenerative-engineering review examines AI-assisted
+small-molecule discovery and repurposing (Wang et al., 2026; Ghosh
+et al., 2026; Hosseini et al., 2026). These works provide useful technology and disease overviews. This review asks a narrower translational
+question: can a computational result support selection of a reproducibly active finished product, identify a host condition that changes its
+action, or predict incremental benefit for a treated patient? We connect model assumptions to those decisions and separate direct stroke
+experiments from methods transferred from other systems.
+The clinical distinction is consequential: primary efficacy endpoints were not met in the randomized MASTERS and TREASURE
+trials of multipotent adult progenitor cells (Hess et al., 2017; Houkin
+et al., 2024). Better molecular annotation may improve a development
+program without changing the standard of clinical proof. A useful
+synthesis must therefore distinguish biological plausibility, functional
+activity of a defined product and treatment-attributable patient
+benefit.
+Our contribution is an evidence-to-decision framework that
+makes the target, experimental unit and validation threshold explicit
+for each claim. We separate four evidence levels: molecular description; a candidate mechanism supported by a targeted functional test;
+prediction of activity for an unseen product lot; and patient-level
+treatment benefit demonstrated in a controlled comparison. Table 1
+compares algorithms by learning objective, pairing regime and failure
+modes; Table 2 places selected stroke and adjacent studies at the level
+their experiments support; Tables 3–5 summarize product mechanisms, engineering comparisons and clinical programs. Figure 1 summarizes the product classes, shared engineering strategies, and
+product-, host-, and patient-level decisions in this framework. This
+organization shows where direct stroke evidence ends and methodological transfer begins. The central interpretation is that AI is currently most defensible for measurement and hypothesis prioritization;
+prospective prediction of finished-product potency and treatment
+benefit remains to be established.
+
+cell embedding", "virtual cell", and protein representation learning.
+Publications from January 2020 to 5 November 2026 were prioritized;
+earlier foundational experimental, methodological and clinical reports
+were retained when essential to the argument.
+Studies were selected purposively when they clarified at least one
+review decision and reported a defined dataset, intervention or computational comparison with an interpretable outcome. Priority was
+given to original adult focal ischemic-stroke experiments, independent comparisons of cell or EV preparations, method-defining algorithm papers, peer-reviewed cross-method benchmarks, controlled
+clinical studies and recent evidence that changed mechanistic interpretation. Computational methods were chosen to span distinct input
+regimes and modeling families, not to claim exhaustive coverage.
+Stroke examples were selected to represent different evidence levels
+and product classes; where available, null or discordant results and
+experiments that perturbed a proposed mediator were retained alongside positive findings. Selection illustrates what a study can support
+rather than ranking studies by favorable outcomes. Single-cell or spatial studies without intervention testing are treated as descriptions of
+host states, not evidence of treatment efficacy. General virtual-cell,
+protein-function and foundation-model literature is marked as
+method-transfer context. Hemorrhagic stroke, neonatal hypoxic–ischemic injury and unrelated tissue regeneration were excluded as direct
+efficacy evidence; one marked moyamoya example illustrates a neighboring cerebrovascular application. Duplicate clinical follow-up
+reports were not counted as independent confirmation, and one sponsor disclosure is identified as non-peer-reviewed. This purposive
+selection does not yield exhaustive screening counts or a formal riskof-bias assessment, and omission or selection bias remains possible.
+
+2 An evidence-to-decision framework
+for product, host and patient
+2.1 Which product has reproducible
+activity?
+An identity assay and a potency assay answer different questions.
+The minimal MSC criteria proposed by the International Society for
+Cellular Therapy standardize adherence, surface markers and in vitro
+differentiation; they do not establish anti-inflammatory or restorative
+activity in a stroke model (Dominici et al., 2006). Preparations from
+different tissues and production processes may meet these criteria
+while releasing different signaling molecules. For EVs, particle concentration, size and commonly measured markers characterize aspects
+of a preparation, but not its effect on a recipient cell (Welsh et
+al., 2024).
+A practical potency question begins with a chosen mechanism:
+suppression of a harmful immune response, support for vascular barrier function, promotion of neurite extension or another testable
+action. The readout must detect differences among finished preparations, including after conditioning, freezing, cargo engineering or
+formulation. An AI model could then be tested as a predictor of that
+prespecified functional readout, using independent donor and production lots rather than numerous technical measurements from one
+lot. Section 3.6 develops this proposal into explicit targets, labels and
+validation steps. The existence of a high-dimensional molecular signature does not itself supply a usable potency endpoint.
+
+1.1 Scope and evidence selection
+This is a critical narrative review, not a systematic review or metaanalysis. The targeted literature update was completed on 5 November
+2026 using PubMed/MEDLINE and searches of journal and publisher
+websites; titles, abstracts and, where accessible, full reports were examined. Search combinations covered ("ischemic stroke" OR "cerebral
+ischemia" OR poststroke) with ("stem cell" OR "neural progenitor" OR
+"mesenchymal stromal" OR "extracellular vesicle") and one or more of
+("single-cell", "spatial transcriptomics", multiomics, proteomics, "artificial intelligence", "machine learning", biomaterial, hydrogel, potency,
+clinical trial). Methods searches additionally included "paired multimodal", "unpaired integration", "mosaic integration", GLUE, totalVI,
+MultiVI, "foundation model", Geneformer, scFoundation, "universal
+Frontiers in Neuroscience
+
+02
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+TABLE 1 Computational architectures compared by learning objective, pairing structure and model limitations.
+
+Method/Family
+
+Learning objective and
+computational output
+Cell-specific weights derived from within-
+
+WNN (Hao et al., 2021)
+
+and cross-modality prediction accuracy;
+combines modality-specific similarities
+into a neighbor graph.
+Conditional VAE jointly models RNA
+
+totalVI (Gayoso et al., 2021)
+
+counts and surface-antibody signals,
+including protein background; returns a
+probabilistic latent representation.
+
+GLUE (Cao and Gao, 2022)
+
+MultiVI (Ashuach et al.,
+2023)
+
+Data pairing/Missing-view
+regime
+
+Assumptions, failure modes,
+or transfer limit
+
+Matched cells with two or more observed
+
+No generative missing-view likelihood;
+
+modalities; commonly RNA + antibody
+
+graph structure is not product potency.
+
+tags or RNA + ATAC.
+
+Modality reliability varies by cell.
+
+Paired RNA + antibody tags; can handle
+studies with unequal measured antibody
+panels.
+
+A missing antibody within CITE-seq is not
+the same task as unpaired RNA-only and
+ATAC-only data. Sensitive to technical/
+biological confounding.
+
+Modality-specific generative encoders,
+
+Principally unpaired RNA/ATAC cells;
+
+Correspondence is inferred; incorrect prior
+
+adversarial cell alignment and graph-
+
+guidance links gene and regulatory
+
+graph or nonoverlapping states can misalign
+
+guided feature embedding.
+
+features.
+
+cells.
+
+Modality-specific VAE likelihoods and
+regularized shared latent representation;
+predicts missing assay view.
+
+Mosaic RNA/ATAC: paired anchor cells +
+RNA-only or ATAC-only cells.
+
+Dependent on informative paired anchors;
+imputation is an estimate, not a
+measurement of rare populations.
+
+Cell2location
+
+Reference-guided probabilistic inference of
+
+Spatial RNA plus cell-state reference; not
+
+Unrepresented postischemic states may be
+
+(Kleshchevnikov et al., 2022)
+
+cell-type abundance in spatial spots.
+
+a paired-omics integrator.
+
+assigned to familiar reference types.
+
+Curated ligand–receptor network
+
+Cell-type expression profiles; optional
+
+Secretion, activation and causal behavioral
+
+inference/ligand-to-target-gene
+
+spatial context and prior signaling
+
+contribution are not measured by the
+
+prioritization.
+
+knowledge.
+
+network.
+
+CellRank 2/moscot (Weiler
+
+Probabilistic fate modeling/optimal-
+
+Multi-timepoint or multiview single-cell
+
+et al., 2024; Klein et al., 2025)
+
+transport mapping across distributions.
+
+profiles.
+
+CellChat/NicheNet (Jin et al.,
+2021; Browaeys et al., 2020)
+
+Geneformer (Theodoris et
+al., 2023)
+
+Expression-rank gene tokens and maskedtoken Transformer pretraining;
+transferable cell/gene embeddings.
+Transformer using gene identity and
+
+scGPT (Cui et al., 2024)
+
+discretized expression values with
+generative pretraining and task adaptation.
+
+scFoundation (Hao et al.,
+2024)
+
+UCE (Rosen et al., 2026)
+
+Asymmetric Transformer-style encoder–
+decoder and expression reconstruction;
+cell/gene representations.
+
+downstream fine-tuning or probing.
+
+Large RNA pretraining corpus; mostly
+transcriptome-based transfer.
+
+Over 50 million human single-cell RNA
+profiles for pretraining.
+
+recruitment or sampling rather than lineage
+change.
+Rank coding loses absolute expression scale;
+a good cell embedding does not establish
+therapeutic potency.
+Binning changes expression resolution;
+perturbation prediction must be
+benchmarked against simple baselines.
+Expression reconstruction and annotation
+accuracy are not potency labels; domain
+shift to products is untested.
+
+Self-supervised cross-species cell
+
+Millions of cells from diverse tissues/
+
+Embedding conservation is not a causal
+
+embedding with transferable latent space
+
+species; transcriptomic input with learned
+
+model of graft integration, potency or
+
+and zero-shot cell representation.
+
+cross-species structure.
+
+human treatment benefit.
+
+Protein sequence + interaction,
+
+Protein-function labels outside stroke; cargo
+
+homology, domain, localization and
+
+activity, uptake and recipient function still
+
+pathway attributes.
+
+need measurement.
+
+Contrastive PPI/homology encoders,
+MIF2GO (Ma et al., 2024)
+
+Large RNA-only pretraining corpora;
+
+Population maps can reflect survival,
+
+hierarchy-aware sequence modeling and
+modality pooling for Gene Ontology
+prediction.
+Perspective framework for connecting
+
+Envisions heterogeneous molecular and
+
+Useful as a design agenda for cross-scale
+
+AI-enabled multi-scale
+
+gene, protein, pathway and cellular
+
+dynamic inputs across scales; does not
+
+experiments, not a validated cell digital
+
+virtual cell (Jiang et al., 2026)
+
+representations; no single end-to-end
+
+report a validated paired training dataset
+
+twin, potency predictor or stroke-repair
+
+model is validated by the review.
+
+for poststroke grafts or EVs.
+
+model.
+
+Architectures are grouped by what is actually paired and what is inferred. “Mosaic” means that some cells have both RNA and ATAC while other cells have one modality. Protein panels
+missing across paired CITE-seq datasets are a different missingness problem. Model complexity or mixing scores do not establish stroke-product potency.
+
+2.2 Which host environment supports the
+intended action?
+
+depends on treatment route and stage. Systemically delivered multipotent adult progenitor cells may act through the spleen, whereas a
+locally implanted neural graft depends on its immediate injury border,
+vascular support and inputs from surviving circuitry (Yang B. et al.,
+2017). A blood signature or a cortical atlas alone will miss part of this
+contrast.
+
+A product encounters the host, not a neutral culture dish. Cerebral
+ischemia alters perfusion, glial activation, immune recruitment and
+the signals that influence transplanted cells. The relevant environment
+Frontiers in Neuroscience
+
+03
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+TABLE 2 Evidence levels supported by computational analyses and functional tests in selected stroke and adjacent studies.
+
+Study/Evidence type
+
+Measured omics and actual
+computational role
+
+Biological test actually
+completed
+
+Remaining AI or
+treatment claim
+
+Stroke host-state description (no AI
+
+Visium and 10X RNA profiles; tDISCO
+
+Lesion-proximal vs distal astrocyte
+
+Whether these states predict the
+
+treatment predictor); Scott et al.
+
+spatially resolved single-cell RNA/protein
+
+populations; lipid-related programs
+
+response to a defined graft or
+
+(2024)
+
+analysis.
+
+including Apoe/Fabp5.
+
+treatment.
+
+Injury-model graft fate experiment
+
+Graft-specific RiboTag RNA analysis,
+
+Injury environments directed
+
+Which specific host cues determine
+
+(not an AI therapeutic predictor);
+
+histology and comparisons across host
+
+transplanted NPCs toward wound-
+
+useful fate in a particular clinical-
+
+O’Shea et al. (2022)
+
+environments.
+
+repair astroglial characteristics.
+
+grade neural product.
+
+Single-nucleus RNA and CellChat
+
+Graft phenotype and recovery; an
+
+Necessity of inferred graft–host
+
+candidate networks; a separate deep-
+
+in-vitro Slit2 migration assay tested
+
+signals for functional recovery, and
+
+learning model quantified behavior.
+
+one suggested functional response.
+
+any AI potency model.
+
+Stroke graft + computation + targeted
+assay; Weber et al. (2025)
+Stroke EV multiomics, product
+
+EV protein, lipid and RNA characterization,
+
+characterization only; Kim et al.
+
+plus manufacturing assays; no learned
+
+(2025)
+
+potency predictor.
+
+Adjacent cerebrovascular disease + AI
+
+EV miRNA profiling; AI-assisted miRNA–
+
+prioritization; Bang et al. (2026),
+
+mRNA prioritization in patient-derived
+
+moyamoya
+
+endothelial cells.
+
+Nonstroke model benchmark;
+Ahlmann-Eltze et al. (2025)
+
+behavioral/MRI outcomes.
+
+Predictive molecular signature
+validated on independent EV
+production lots or patients.
+Transfer of proposed relationships to
+focal ischemic stroke and finishedproduct potency.
+Benchmark applies to perturbation
+
+Compared foundation and other deep
+models with simple baselines for geneperturbation prediction.
+
+No model surpassed the simple
+
+transcriptomes, not stroke or lot-level
+
+baselines on the tested tasks.
+
+potency; metric dependence
+discussed in §3.4.
+
+Exploratory microglial and neuronal
+
+Single-cell RNA days 1/7/14; spatial
+
+association; Wu et al. (2026)
+
+transcriptomics day 7; CellChat inference.
+
+molecular evidence; Yang et al. (2026)
+
+Selected angiogenic and molecular
+phenotypes tested in vitro.
+
+Stroke scRNA/spatial computational
+
+Stroke EV time-window and
+
+Lot consistency and preclinical
+
+Temporal penumbra proteomics and vesicle
+small-RNA sequencing; no AI potency
+
+state shifts associated with MSC
+exposure.
+4/24-h dosing benefited measured
+outcomes; 48-h dosing lacked similar
+protection; proposed miR-9-5p/
+
+model.
+
+Nedd4/Cx43 route.
+
+One biological sample per omics
+condition/time point; requires
+independent animal replication and
+causal tests.
+Transferability of timing and
+mechanism across EV products and
+clinically relevant stages.
+
+Nonstroke metric-calibration
+
+14 perturbation datasets and 18 metrics;
+
+Shows some deep predictors exceed
+
+No demonstration of therapeutic-
+
+benchmark; Miller et al. (2026)
+
+positive/negative metric controls.
+
+uninformative baselines under
+
+product potency or poststroke clinical
+
+metrics sensitive to perturbation-
+
+efficacy.
+
+specific signal.
+Evidence levels progress from molecular description, to a candidate mechanism supported by a targeted assay, to prediction of activity for unseen product lots, and finally to treatment-benefit
+prediction in controlled patients. An AI tool used for behavior quantification is not equivalent to an AI multiomics potency model. Across the selected studies, externally validated lot-level
+potency prediction and treatment-benefit prediction have not been demonstrated. The classification refers to this purposively selected literature, not an exhaustive systematic census.
+
+This is also why the term regeneration needs precision. Prevention
+of early cell death, blood–brain barrier repair, growth of host axons and
+incorporation of transplanted neurons into functional circuits are different biological results. A biomarker that predicts reduced lesion
+volume shortly after treatment need not predict motor restoration
+months later. We distinguish these readouts throughout rather than
+treating them as interchangeable evidence of neural replacement.
+
+described below are generally too small to support high-dimensional
+individual treatment-benefit prediction. This distinction should be
+settled before model selection rather than left to the end of an analysis.
+
+3 What multiomics and AI can
+measure—and what remains to be
+tested
+
+2.3 Which patients benefit because they
+were treated?
+
+3.1 Paired, unpaired and mosaic integration
+require different assumptions
+
+A prognosis model predicts an outcome under the care patients
+receive. A treatment-benefit model must instead estimate how that
+outcome changes because a specific therapy was added. An MRI or
+molecular signature could identify patients likely to recover with rehabilitation alone and still be a poor predictor of the additional effect of
+transplantation. Demonstrating effect modification therefore requires
+treated and appropriate control groups, prospectively specified comparisons and independent evaluation. The early cell-therapy studies
+Frontiers in Neuroscience
+
+Multimodal integration begins with the observation pattern, not
+the software name. In fully paired experiments, each cell has a measured link between modalities, as in CITE-seq RNA and antibodyderived tags or multiome RNA and ATAC. With unpaired data, RNA
+and chromatin accessibility are profiled in different cells, so
+04
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+TABLE 3 Product-specific mechanisms and the evidence needed to support a therapeutic claim.
+
+Product
+
+Main intended
+action
+
+Direct evidence described in this review
+
+Next discriminating test
+
+MSCs/stromal
+
+Immune, vascular and
+
+Experimental angiogenesis and early clinical safety; results differ
+
+Assay matched to final-product activity
+
+products
+
+paracrine support.
+
+with source and trial (Chen et al., 2003; Chung et al., 2021).
+
+across independent donors and lots.
+
+Systemic immune
+
+Experimental immune effects; MASTERS and TREASURE
+
+Prospective product-specific trial with
+
+modulation, including
+
+primary endpoints negative (Yang B. et al., 2017; Hess et al.,
+
+explicit treatment timing and responder
+
+MAPCs
+
+splenic response.
+
+2017; Houkin et al., 2024).
+
+hypotheses.
+
+Bone marrow
+
+Heterogeneous autologous
+
+A randomized ischemic stroke trial did not establish benefit
+
+Do not infer results for purified or
+
+mononuclear cells
+
+cellular intervention.
+
+(Prasad et al., 2014).
+
+expanded MSC products.
+
+Host support,
+
+Vascular and host-plasticity effects, early intracerebral feasibility
+
+Test fate and functional activity of the final
+
+differentiation and possible
+
+and recent comparison of neural differentiation protocols (Horie
+
+product across different differentiation
+
+local circuit repair.
+
+et al., 2011; Muir et al., 2020; Zhang et al., 2026).
+
+batches and host environments.
+
+iPSC-derived cortical
+
+Neuronal integration and
+
+Host synaptic inputs, projections, behavior-related graft activity
+
+Perturb specific graft and host activity to
+
+neural grafts
+
+host-circuit interaction.
+
+(Tornero et al., 2017; Palma-Tortosa et al., 2020).
+
+explain each component of recovery.
+
+Neural stem/
+progenitor grafts
+
+MSC- or NPCderived EVs
+
+Transfer signals to recipient
+cells without living-cell
+implantation.
+
+Neuroplasticity, immunomodulation and large-animal
+experiments (Doeppner et al., 2015; Kim et al., 2025).
+
+Verify target exposure and compare
+molecule-to-activity prediction across
+independent lots.
+
+The categories describe biological products rather than interchangeable “stem-cell” treatments. Product identity, potency and treatment efficacy are different levels of evidence. MSC,
+mesenchymal stromal cell; MAPC, multipotent adult progenitor cell; iPSC, induced pluripotent stem cell; NPC, neural progenitor cell.
+
+correspondence must be inferred through shared biological structure
+or prior gene–regulatory relationships. Mosaic datasets mix paired
+and single-modality observations. Importantly, a missing assay channel within an otherwise sampled cell is distinct from an entirely absent
+biological state: a model can impute a measurement but cannot
+recover a rare treatment-induced population that was never sampled
+(Hao et al., 2021; Cao and Gao, 2022; Ashuach et al., 2023).
+The weighted nearest-neighbor (WNN) procedure builds modality-specific low-dimensional representations and uses neighbors
+defined in each modality to predict the target cell’s representation
+within and across modalities. Relative prediction accuracy determines
+cell-specific modality weights, which are then used to construct a
+combined neighbor graph for clustering and visualization (Hao et al.,
+2021). WNN is not a joint count-generating model, and its direct multimodal graph construction requires jointly profiled cells. TotalVI
+makes a different assumption: a conditional variational autoencoder
+models paired RNA counts and antibody-derived protein counts with
+RNA count likelihoods and a mixture representation of protein foreground and background. It can integrate CITE-seq datasets with
+unequal measured antibody panels, but this form of partial observation should not be confused with integrating independent RNA-only
+and ATAC-only cohorts (Gayoso et al., 2021). Neither method measures secreted proteins merely because it combines RNA with assayed
+surface antigens.
+GLUE tackles largely unpaired RNA–ATAC collections through
+modality-specific encoders and decoders, adversarial alignment of cell
+embeddings, and a feature-guidance graph connecting genes to candidate regulatory elements. The prior graph makes alignment possible
+across distinct feature spaces, but incorrect links, nonoverlapping cell
+populations or strong donor–batch confounding may generate an
+apparently coherent but biologically wrong correspondence (Cao and
+Gao, 2022). MultiVI was designed for mosaic RNA–ATAC data: separate modality encoders and observation models are coordinated
+through a shared latent representation, with distributional regularization encouraging the paired views to agree. Cells profiled with both
+Frontiers in Neuroscience
+
+assays provide a bridge to RNA-only or ATAC-only cells; the estimated missing view remains a prediction, not a new measurement
+(Ashuach et al., 2023). Therefore, a comparison should assess known
+cell-level correspondence, conservation of rare graft states, sensitivity
+to missing paired anchors, imputation error and performance across
+donors, in addition to modality mixing and batch correction.
+Integration benchmarks support task- and data-dependent method
+choice rather than a universal winner (Luecken et al., 2022; Fu et
+al., 2025).
+
+3.2 Spatial localization and inferred cell
+communication
+Cell2location uses reference single-cell profiles to estimate celltype abundance within spatial transcriptomic measurements
+(Kleshchevnikov et al., 2022). Reference choice is consequential after
+ischemia, where previously unrepresented reactive states may be
+mapped to the closest familiar cell population. Anatomical validation
+and an account of reference uncertainty are therefore needed before a
+spatial prediction is interpreted as an injury-defined niche.
+Methods for inferring communication are not interchangeable. NicheNet asks whether candidate ligands can account for
+downstream target-gene programs in putative receiver cells
+(Browaeys et al., 2020). CellChat estimates and compares networks of ligand–receptor communication from expression profiles, using curated interaction information and network analysis
+(Jin et al., 2021). Neither method directly measures ligand secretion or receptor activation. In the stroke xenograft study by Weber
+and colleagues, the authors used CellChat—not NicheNet—to
+identify candidate graft–host interactions, including neurexin,
+neuregulin, NCAM and SLIT-related signaling (Weber et
+al., 2025).
+The same study provided a useful distinction between different
+types of validation. Adding Slit2 increased migration of the neural
+progenitors in a Boyden chamber assay, lending functional support to
+05
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+TABLE 4 Engineered preparations: the reported observation and the control needed to explain it.
+
+Intervention
+
+Observation in cited
+models
+Altered EV product with improved
+
+Hypoxic MSC conditioning
+
+angiogenesis/recovery measures in
+mice (Gregorius et al., 2021).
+miR-124/miR-17–92 strategies linked
+
+EV cargo enrichment
+
+to neurogenesis or plasticity outcomes
+(Yang J. et al., 2017; Xin et al., 2017).
+
+EV surface targeting
+
+Producer-cell conditioning changes
+several cargo components.
+
+Best-matched
+comparison
+Matched conditioned vs
+unconditioned EV lots; recipient
+function and cargo.
+
+Parental-cell manipulation may affect
+
+Matched EV backgrounds plus
+
+more than target miRNA.
+
+mediator-specific perturbation.
+
+Modified EVs investigated for cerebral
+
+Tissue accumulation differs from cell
+
+ischemia delivery (Tian et al., 2018).
+
+uptake and active cargo release.
+
+Improved functional measures in
+Electrical cell modulation
+
+Alternative interpretation to
+test
+
+Dose-matched modified vs
+unmodified EVs and cell-specific
+exposure.
+
+Changes may involve cells, scaffold or
+
+Factorial cell × scaffold × stimulation
+
+host electrical effects.
+
+conditions.
+
+Different cells, formulations, endpoints
+
+Matched cell source, matrix properties
+
+and times.
+
+and longitudinal measures.
+
+Neural graft survival and vascular
+
+Vessel growth, perfusion and circuit
+
+Cells alone, material alone,
+
+infiltration in rats (Wu et al., 2025).
+
+function are distinct.
+
+combination and functional perfusion.
+
+Prolonged exposure may not maximize
+
+Release kinetics, recipient activity and
+
+useful function.
+
+long-term safety/outcomes.
+
+improved early motor outcomes; only
+
+Motor improvement and later graft
+
+Measure identical behaviors across
+
+co-delivery supported longer graft
+
+retention may be mediated by partly
+
+arms and test graft activity after
+
+survival and differentiation (Letko
+
+distinct mechanisms.
+
+maturation.
+
+rodent models (George et al., 2017; Oh
+et al., 2022).
+Lam: neuroblast differentiation
+without early survival gain; Moshayedi:
+
+Neural graft hydrogels
+
+formulation-dependent survival/fate
+(Lam et al., 2014; Moshayedi et al.,
+2016).
+
+Vascular-supporting microgels
+
+EV-retaining/ROS-responsive
+materials
+
+Local EV retention or endogenous
+repair responses in mice (Zhang W. et
+al., 2025; Zhang Q. et al., 2025).
+In rats, separate and combined arms
+
+NPC + ChASE37 sustained-release
+co-delivery
+
+Khait et al., 2026).
+The studies address different intervention components, endpoints and time windows; favorable early motor outcomes do not necessarily indicate later graft-dependent reconstruction. EV,
+extracellular vesicle; NPC, neural progenitor cell; ChASE37, engineered chondroitinase ABC-37; ROS, reactive oxygen species.
+
+one aspect of the proposed pathway (Weber et al., 2025). This does not
+establish that the predicted graft–host SLIT signaling is necessary for
+behavioral recovery in vivo. A convincing causal test would perturb
+the relevant ligand or receptor in its source or target compartment and
+examine both the cellular response and the repair outcome. Simple
+proximity between two cell types cannot resolve this step.
+
+receipt of host inputs, synaptic output and useful behavior.
+Longitudinal lineage information or barcoding can clarify cellular
+origin; electrophysiology and causal perturbation address function. A
+high model-assigned neuronal fate probability cannot replace either
+type of evidence.
+
+3.3 Time, lineage and the problem of
+selective survival
+
+3.4 Foundation models differ in
+tokenization, objectives and transferable
+value
+
+CellRank 2 uses probabilistic models of state transitions and can
+integrate several information sources, including time and inferred
+progression (Weiler et al., 2024). Moscot maps cell distributions across
+time and space using optimal transport (Klein et al., 2025). These
+methods are useful for generating candidate fate relationships, but
+sampled populations do not record each cell’s entire history. In an
+infarcted brain, apparent state changes can also arise when one population dies, another enters the lesion or sampling efficiency changes
+across time.
+Klein and colleagues tested a regulatory prediction in a pancreatic
+differentiation setting, showing a route from a predicted state relationship to experiment (Klein et al., 2025). A neuronal graft requires different reference states and independent outcomes: axonal projection,
+
+Single-cell foundation models also differ at the level of input
+encoding and learning objective. Geneformer represents a cell
+using genes ordered by expression rank and uses masked-token
+pretraining to learn contextual representations; its early demonstrations concerned network-related transfer tasks (Theodoris et
+al., 2023). ScGPT pairs gene identities with binned expression
+values in a generative Transformer framework and has been
+adapted to annotation, integration and perturbation tasks (Cui et
+al., 2024). ScFoundation uses an asymmetric Transformer-style
+encoder–decoder with expression-reconstruction objectives and
+was pretrained on more than 50 million human single-cell profiles (Hao et al., 2024). Universal cell embeddings (UCE) instead
+learn a self-supervised representation that places cells from
+
+Frontiers in Neuroscience
+
+06
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+TABLE 5 Selected clinical programs: design, observed result and appropriate inference.
+
+Study and design
+
+Product; treatment
+context
+
+Prespecified or key
+reported result
+
+Inference
+
+MASTERS; randomized phase 2 (Hess et
+
+Allogeneic MAPCs, IV, 24–48 h after
+
+Primary 90-day global recovery endpoint
+
+The tested product/window did not
+
+al., 2017)
+
+stroke.
+
+not met.
+
+establish primary-endpoint efficacy.
+
+TREASURE; randomized phase 2/3, n =
+
+Allogeneic MAPCs, IV, 18–36 h after
+
+90-day excellent outcome 11.5% vs 9.8%;
+
+Earlier delivery did not establish a
+
+206 (Houkin et al., 2024)
+
+stroke.
+
+no significant primary difference.
+
+primary-endpoint benefit.
+
+Prasad et al. (2014); multicenter
+
+Autologous bone marrow mononuclear
+
+randomized
+
+cells, IV.
+
+PISCES/PISCES-2; early single-arm
+(Kalladka et al., 2016; Muir et al., 2020)
+
+In PISCES-2, one of 23 implanted
+
+Feasibility and exploratory
+
+patients met specified ARAT-subtest
+
+functional observations; efficacy
+
+enrolled 2-13 months after stroke.
+
+improvement criterion at 3 mo.
+
+cannot be estimated.
+
+Early uncontrolled improvement; later
+
+Two-year follow-up is not
+
+phase 2b primary endpoint missed per
+
+independent confirmation; phase
+
+sponsor topline disclosure.
+
+2b source is not peer reviewed.
+
+Primary 3-month disability endpoint not
+
+Secondary signal is hypothesis
+
+improved; secondary leg-motor signal.
+
+generating.
+
+Small final sample; no demonstrated
+
+Safety/pilot findings cannot resolve
+
+disability benefit.
+
+efficacy.
+
+12-week mRS 0–2: 10/25 (40%) vs 1/10
+
+Historical 8.7% threshold was
+
+(10%); difference 30 pp (95% CI −7.8 to
+
+crossed, but concurrent group
+
+65.2); mid-p = 0.080.
+
+comparison remains uncertain.
+
+Exploratory outcomes and tolerability;
+
+Cannot estimate treatment effect or
+
+no control group.
+
+validate responder prediction.
+
+Modified marrow MSCs, intracerebral;
+
+Co., Ltd. and Sumitomo Dainippon Pharma
+
+chronic stroke.
+
+Co., Ltd., 2019)
+
+AMASCIS; randomized pilot (de CelisRuiz et al., 2022)
+
+Preconditioned autologous MSCs, IV.
+
+Allogeneic adipose MSCs, IV.
+
+CL2020; placebo-controlled, n = 35
+
+Allogeneic Muse cells, IV; subacute
+
+(Niizuma et al., 2023)
+
+stroke.
+
+MERIT; open-label phase 1, n = 18 (Cui
+et al., 2026)
+
+MSCs or neural grafts.
+
+PISCES: chronic stroke; PISCES-2:
+
+et al., 2016; Steinberg et al., 2019; SanBio
+
+2021)
+
+Do not generalize to expanded
+
+Human neural stem cells, intracerebral;
+
+SB623 early phase and phase 2b (Steinberg
+
+STARTING-2; randomized (Chung et al.,
+
+No improvement in clinical outcomes.
+
+Umbilical cord MSCs, IV.
+
+mRS, modified Rankin Scale; MAPC, multipotent adult progenitor cell; MSC, mesenchymal stromal cell; IV, intravenous; ARAT, Action Research Arm Test; pp, percentage points; CI,
+confidence interval. Where the primary endpoint was not met, subgroup analyses are exploratory. The SB623 phase 2b result is an original sponsor announcement rather than a full peerreviewed study.
+
+FIGURE 1
+
+Therapeutic products, matched functions and cross-cutting engineering approaches. Adult cell products, local neural grafts and EVs differ in mechanism
+and required evidence. Conditioning, cargo engineering, hydrogels and delivery systems can modify any compatible product; they should be evaluated
+as parts of the final formulation. The lower row distinguishes product activity, host action and treatment-dependent patient benefit. All arrows are
+conceptual. MSC, mesenchymal stromal cell; MAPC, multipotent adult progenitor cell; iPSC, induced pluripotent stem cell; EV, extracellular vesicle.
+
+Frontiers in Neuroscience
+
+07
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+3.6 Computational specification of a
+product-potency predictor
+
+multiple tissues and species in a shared space, emphasizing transfer without task-specific retraining (Rosen et al., 2026). These
+systems differ in what information their tokenization preserves,
+what a training loss rewards, and whether their output is a cell
+embedding or a supervised perturbation estimate. None is trained
+specifically on the release potency of poststroke therapeutic
+products.
+Whether more pretraining improves biological prediction remains
+an empirical question. Ahlmann-Eltze and colleagues found that the
+tested foundation and other deep models did not outperform simple
+linear baselines for gene-perturbation expression prediction on their
+benchmark tasks (Ahlmann-Eltze et al., 2025). A subsequent analysis
+by Miller and colleagues showed that common perturbation metrics
+can be insensitive to biologically specific signal; across 14 datasets and
+18 metrics, models sometimes exceeded uninformative baselines once
+the metrics were calibrated using positive and negative controls
+(Miller et al., 2026). These conclusions address different evaluation
+conditions and should not be collapsed into either ‘deep learning fails’
+or ‘larger models work’. A broader eight-task comparison likewise
+found that foundation models did not consistently dominate taskspecific approaches (Liu et al., 2026). For neural grafts or EV products,
+the benchmark must specify an outcome that can be independently
+measured, test donor and disease-stage shifts, and include simple predictors and meaningful assay controls. Recovery of gene expression or
+cell labels is not a surrogate for therapeutic activity.
+
+A computational potency model begins by defining its experimental unit and training label. For an EV preparation, a candidate label is
+a predeclared, quantitative change in a recipient-cell assay at a fixed
+dose: endothelial permeability during an ischemic challenge, for
+example, or a specified inflammatory response. For MSC preparations,
+a reproducible immune-modulation assay may be more appropriate;
+for a neural graft, survival, synaptic connectivity, and function are
+distinct endpoints. The label must reflect the final administered formulation and document recipient-cell conditions, treatment timing,
+storage, assay variance and negative/positive controls. Independent
+donors and production lots provide biological replication; multiple
+cells, vesicles or assay wells from one lot do not supply independent
+model-training examples.
+Predictor inputs could include process variables, a targeted protein or miRNA panel and, if available, EV lipidomics or matched
+donor-cell RNA and chromatin profiles. An elastic-net model and a
+process-only model provide transparent baselines. Gradient-boosted
+trees may detect nonlinear relations when the number of independent
+lots permits; multimodal encoders or pretrained representations merit
+testing only after demonstrating an advantage on the same held-out
+lots. Learned modality weights and missing-view imputation can
+improve prediction under some sampling patterns, but they can also
+absorb production-site or donor signatures. Model choice should
+follow label reliability, lot count and data structure rather than the size
+of the molecular feature space. The architectures described here are
+proposals; none is presented as an already trained or clinically validated stroke-potency predictor.
+Evaluation should be planned before fitting. Keep all assays
+from a donor or manufacturing lot together in grouped development and test splits; place normalization, imputation, feature selection, batch adjustment and tuning inside training folds. Grouped
+nested cross-validation can compare candidates, but a decisive
+external assessment requires subsequently manufactured lots and,
+where relevant, a new site. For a continuous potency label, report
+absolute error, uncertainty or prediction-interval coverage and
+whether predictions discriminate lots across a prespecified biologically meaningful range; for a pass/fail label, also assess calibration
+and class imbalance. Test against process-only and single-omics
+baselines, examine missing modalities prospectively and verify top
+molecular candidates by perturbing them in otherwise matched
+products. This is separate from patient-level treatment-effect modeling, which needs randomized treatment comparisons and cannot
+borrow an in vitro label as a surrogate for clinical benefit.
+
+3.5 Heterogeneous biological
+representations and cross-scale models
+Cross-scale models ask a harder question than aligning two single-cell modalities: can a measured molecular change be connected,
+through proteins and pathways, to a time-dependent cellular
+response? Jiang and colleagues describe a virtual-cell research framework spanning gene, protein, pathway and cell levels, and identify the
+difficulty of coupling heterogeneous measurements, dynamic feedback
+and uncertainty across scales (Jiang et al., 2026). This is a framework
+and perspective, not a validated digital twin of a neural graft. In ischemic repair, a plausible transfer task would use matched time-resolved
+RNA, protein release and recipient-cell signaling to predict a vascularbarrier response after a defined EV dose. That design would demand
+intervention data and explicit temporal alignment; static transcriptomic coexpression is insufficient to infer the direction of a signaling
+cascade.
+Ma and colleagues' MIF2GO is a complementary example of
+heterogeneous biological representation learning at the protein level.
+It combines interaction and homology networks with domain, localization and pathway annotations using a Siamese contrastive autoencoder, processes amino-acid sequence through a hierarchical
+sequence-language module, and pools the resulting modalities for
+Gene Ontology prediction (Ma et al., 2024). Its reported evaluations
+concern protein-function labels, not delivery or biological activity
+of therapeutic EV cargo. A stroke-focused application could prioritize uncharacterized cargo proteins or ligands for testing, then ask
+whether their abundance, uptake and targeted perturbation explain
+a recipient-cell phenotype. This illustrates a practical cross-scale
+sequence—annotation, measurement, intervention and function—
+without portraying protein annotation as proof of a regenerative
+mechanism.
+
+Frontiers in Neuroscience
+
+3.7 Worked example: prospective EV
+vascular-barrier potency modeling
+Consider a hypothetical study in which each independently manufactured EV lot ℓ has a molecular feature vector Xℓ and a prespecified
+functional response yℓ. At a fixed particle-normalized exposure and
+matched injury challenge, let yℓ be the log ratio of endothelial permeability in vehicle-treated cells to permeability in EV-treated cells; positive values indicate lower measured permeability after EV exposure.
+This is an assay-level surrogate for a proposed vascular-support mechanism, not a patient-outcome label. Each lot would have replicate
+
+08
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+blinded permeability measurements to estimate assay noise, while lot
+provenance, donor and manufacturing conditions would be recorded
+as potential confounders. The minimum number of independent lots
+must be justified by attainable precision rather than by the much larger
+number of single cells measured within those lots.
+A preregistered comparison would fit (i) a process-metadata-only
+baseline, (ii) a prespecified small protein/miRNA panel using penalized regression and (iii) a larger omics or multimodal model if the
+sample size supports it. The same donors and lots must be held out for
+all candidates. Model selection would use grouped training folds, followed by an independent later-manufactured test set; the report would
+include assay repeatability, mean absolute error, interval coverage, and
+the model’s performance for lots near the functional acceptance
+threshold. A prospective cargo-blocking or neutralization experiment
+could then test a predicted mediator. Even a successful study of this
+design would validate prediction of a laboratory potency assay—not
+automatically predict brain exposure, durable repair or clinical benefit.
+
+that a particular pathway causes functional improvement. This illustrates a specific failure mode for AI-enabled niche analysis: cell-level
+precision can obscure uncertainty at the animal level.
+Therapy outside the brain is also relevant. In experimental stroke,
+multipotent adult progenitor cells influenced the splenic immune
+response and recovery (Yang B. et al., 2017). That finding makes the
+tissue compartment part of the mechanism: local brain measurements
+may be insufficient for a systemically acting immunomodulator, while
+splenic signatures alone would be incomplete for a neuron-replacing
+graft. For products with distinct modes of action, a single omics panel
+across all routes and stages is unlikely to be informative.
+
+4.2 Different cell platforms require different
+claims
+MSCs are commonly discussed together despite variation in
+origin, expansion and final formulation. Bone marrow, adipose and
+perinatal tissue-derived preparations cannot be assumed to have the
+same composition or secretory activity. Bone marrow mononuclear
+cells are a mixed cell fraction, not expanded MSCs, and multipotent
+adult progenitor cells have distinct development and manufacturing
+histories. This matters when a positive preclinical experiment is compared with a clinical trial using a different cell population. Table 3
+relates the main platforms to their intended biological actions and the
+outcomes that can test those actions.
+Neural stem and progenitor cells can alter host repair through
+trophic and vascular signaling; regionally specified progenitors
+derived from pluripotent stem cells also have the potential to generate
+neurons for reconstruction. In stroke-injured rats, transplanted
+human iPSC-derived cortical neurons showed integration and functional improvement (Tornero et al., 2013). These observations provide
+a stronger basis for discussing neural reconstruction than expression
+of a neuron-associated marker alone, but the degree of functional
+dependence on the new neurons still needs to be investigated.
+The host can change graft fate in ways that complicate neuronal
+replacement. O’Shea and colleagues used graft-specific RiboTag profiling in mouse CNS transplantation experiments that included subacute
+stroke and spinal cord lesions. NPCs in injured environments developed astroglial profiles associated with wound repair, whereas those
+in uninjured tissue showed different glial differentiation features
+(O’Shea et al., 2022). This result should not be presented as a direct
+contradiction of studies in which human cortically patterned progenitors formed neurons: species, starting cell state, lesion environment,
+transplantation conditions and observation time differ. The comparison instead identifies a precise question for multiomics: which host
+cues divert a particular graft from its intended fate, and can those cues
+be modified reproducibly?
+A 2026 comparison makes the manufacturing component more
+concrete. Zhang and colleagues compared embryoid-body and direct
+non-embryoid-body differentiation routes for neural stem cells and
+examined graft fate after transient middle cerebral artery occlusion.
+The directly differentiated cells showed greater neuronal bias and were
+associated with vascular and motor improvements in mice (Zhang et
+al., 2026). This is evidence that differentiation history can influence a
+transplant preparation; it is not a demonstration that a molecular classifier predicts the performance of future lots. It also cannot resolve, by
+itself, whether a host-specific niche signature explains the same
+outcomes.
+
+4 Stroke experiments: host state, graft
+mechanism and neural circuitry
+4.1 The postischemic niche is spatially and
+temporally heterogeneous
+A major vessel may reopen while capillary perfusion remains
+abnormal. Hall and colleagues showed that pericyte constriction and
+death contribute to impaired capillary flow after ischemia, providing
+a reason to study vascular function beyond macrovascular recanalization (Hall et al., 2014). Vascular density, vessel integrity and tissue
+perfusion should nevertheless be reported as different outcomes; the
+presence of more endothelial structures does not by itself show that
+local tissue receives more oxygen or metabolic support.
+The host environment is not uniform around an infarct. Scott and
+colleagues combined Visium spatial transcriptomics, 10X single-cell
+RNA sequencing and the tDISCO platform for spatially resolved single-cell transcriptomic and proteomic analysis in male mice after cortical ischemia. The integrated data distinguished astrocytes close to
+the lesion from more distant populations; proximal cells showed lipidrelated differences, including Apoe and Fabp5 enrichment (Scott et al.,
+2024). The result is a detailed description of injury-associated spatial
+states, not an intervention showing that a particular astrocyte population supports transplantation. A next experiment would link these
+mapped states to graft fate or a measured host function rather than
+assign a universal “beneficial” label to one state.
+A newly published study supplies a more intervention-linked,
+though still exploratory, example. Wu and colleagues profiled 55,520
+cells after middle cerebral artery occlusion/reperfusion, with singlecell measurements at days 1, 7, and 14 and spatial transcriptomics at
+day 7, including a group given intranasal MSCs (Wu et al., 2026).
+Relative shifts in microglial states, neuronal transcriptional programs
+and CellChat-predicted signaling were reported. Importantly, each
+omics condition or time point was represented by one biological
+sample. The thousands of cells increase within-sample resolution but
+do not establish reproducibility across animals. Thus the study offers
+hypotheses about MSC-associated host responses, not replicated proof
+
+Frontiers in Neuroscience
+
+09
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+4.3 Vascular repair is not one
+VEGF-dependent event
+
+mice, the grafts contained neuronal phenotypes, including
+GABAergic- and glutamatergic-like populations, and were associated with long-term improvements in gait and fine-motor measures.
+Deep learning was used to quantify behavior; single-nucleus transcriptomics and CellChat were used to characterize cells and propose signaling relationships (Weber et al., 2025). The study is
+informative precisely because these methods supported different
+parts of the inference. It did not test whether each predicted ligand–
+receptor pair was necessary for the observed recovery, nor did it
+perform an end-to-end AI integration of multiple omics layers to
+select the graft.
+Taken together, the graft studies argue against two oversimplifications: that improved behavior after transplantation proves neuronal
+replacement, and that graft participation in a circuit explains every
+component of improved behavior. The next discriminating experiments should record the same outcome before and during a selective
+perturbation, preserve information about the stage of graft maturation, and measure host adaptation after removal or silencing of the
+graft. Transcriptomic markers can suggest where to intervene, but the
+causal interpretation comes from the intervention.
+
+After intravenous human bone marrow stromal cell delivery to
+rats, Chen and colleagues observed enhanced angiogenesis near the
+ischemic boundary (Chen et al., 2003). Horie and colleagues went
+further by transplanting human CNS stem cells after stroke and neutralizing graft-derived human VEGF to test its contribution (Horie et
+al., 2011). The intervention provided causal information that cannot
+be inferred from elevated VEGF expression or increased vessel counts.
+The Horie study showed that effects evolved over time. Early
+improvement in blood–brain barrier permeability and suppression of
+inflammatory responses preceded a later increase in neovascularization. Neutralization of human VEGF disrupted important components of vascular remodeling and the delayed recovery response, while
+the early improvement in measured barrier leakage was not simply
+abolished in parallel. VEGF blockade affected selected tight-junction
+and vascular measurements, illustrating that even measurements
+grouped under “barrier repair” are not identical (Horie et al., 2011).
+The findings support a phase-dependent mechanism rather than a
+single causal chain from VEGF to vessels to every aspect of recovery.
+This distinction has consequences for molecular sampling. A transcriptomic profile collected at the time of early barrier improvement
+might identify different pathways from a later sample collected during
+vascular remodeling. If AI models pool both phases under one favorable outcome label, they may learn correlates of treatment timing
+rather than a stable potency feature. Time-matched measurements of
+the graft, host endothelium, astrocytic end-feet, perfusion and behavior would make the mechanistic alternatives testable. Such a design is
+proposed here; it was not implemented as an AI pipeline in the
+Horie study.
+
+4.5 Mitochondrial and metabolic support
+Not all mechanisms of cellular support involve a classical secreted
+ligand or direct neuronal wiring. Babenko and colleagues reported
+transfer of mitochondria from multipotent mesenchymal cells to
+neural cells and greater therapeutic activity when Miro1-associated
+transfer was enhanced, including in a stroke model (Babenko et al.,
+2018). This points to an interaction that may be missed by extracellular ligand–receptor models. Interpretation still depends on which
+cells exchange organelles, how transfer occurs in vivo and whether the
+transferred mitochondria account for sustained functional benefit.
+Metabolic readouts in recipient cells would provide a more relevant
+test than the donor transcriptional profile alone.
+
+4.4 Circuit participation and reversal of a
+neurological deficit are different tests
+Human neural stem cell grafting was associated with enhanced
+host structural plasticity and axonal transport in the ischemic brain
+(Andres et al., 2011). Other experiments moved beyond histological
+proximity. Tornero and colleagues documented sensory-activated synaptic inputs from the stroke-injured host to transplanted human stem
+cell-derived neurons (Tornero et al., 2017). Receipt of inputs is one
+step toward functional integration; it does not yet establish that ongoing graft activity is responsible for a previously observed behavioral
+improvement.
+Palma-Tortosa and colleagues provided an especially informative
+dissociation. Human iPSC-derived cortical neurons projected across
+the stroke-injured rat brain and established synaptic connections with
+host neurons. Transplantation reversed the stroke-induced forelimbuse asymmetry in a cylinder test. Optogenetic inhibition of grafted
+neurons reduced bilateral forelimb motor performance but did not
+reinstate the original asymmetry (Palma-Tortosa et al., 2020). The
+graft was therefore functionally engaged in motor control, yet its
+ongoing neuronal activity did not explain the correction of that particular original deficit at the tested time point. Host circuit remodeling
+and earlier graft-derived signals remain plausible contributors, requiring appropriately timed tests rather than being treated as demonstrated causes.
+Weber and colleagues add a molecular view of the interaction.
+After local transplantation of iPSC-derived NPCs in stroke-injured
+Frontiers in Neuroscience
+
+5 Extracellular vesicles: linking
+molecular composition to activity
+5.1 A cell-free product is not a reduced
+version of every cell therapy
+EVs capture a fraction of the parental cell secretome. They can
+deliver RNA, proteins and lipids to recipient cells, but do not reproduce cell proliferation, adaptation to a changing environment or sustained electrical activity of an integrated neuron. Soluble factors and
+vesicular components must also be distinguished experimentally. We
+use the terms “EV” or “small EV” when supported by available characterization, consistent with the MISEV2023 recommendations, and
+retain “exosome” only when referring to wording used by the original
+study (Welsh et al., 2024).
+The initial preclinical rationale developed through experiments
+that related cargo to recipient-cell responses. Xin and colleagues
+linked MSC-associated transfer of miR-133b to neurite outgrowth
+(Xin et al., 2012). Later work described enhanced poststroke neurovascular plasticity and functional recovery after systemic administration of MSC-derived exosomes in rats (Xin et al., 2013). Doeppner
+10
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+and colleagues found evidence for neuroregeneration together with
+attenuation of postischemic immunosuppression, reminding us that
+immune preservation and local repair are not necessarily opposing
+treatment goals (Doeppner et al., 2015).
+Engineering experiments have strengthened the case for cargoassociated activity without establishing that a single RNA is always
+sufficient. miR-17–92 enrichment was linked to improved neuroplasticity and recovery, followed by observations of axon–myelin remodeling and electrophysiological improvement (Xin et al., 2017; Xin et al.,
+2021). EV-associated white matter repair was also reported in a subcortical ischemic model (Otero-Ortega et al., 2017). Different endpoints, lesion distributions and vesicle preparations make these
+studies complementary rather than interchangeable confirmations.
+Altering parental cells can change other cargo and the final formulation, so mediator-specific perturbations remain important.
+
+one to mechanism ranking and one to treatment-window selection.
+None reports a prospectively validated model of activity for unseen
+EV manufacturing lots. To build such a test, a prespecified recipientcell readout should be measured across independent donors and finished lots, while molecular features must predict held-out lots better
+than process metadata or a single, easily measured cargo marker.
+
+5.3 Exposure, production and the relevant
+test unit
+Target exposure may be a limiting step even for a molecularly active
+preparation. Moon and colleagues examined the biodistribution and
+microRNA features of MSC-derived EVs in stroke-related work (Moon
+et al., 2019). A molecular cargo profile cannot establish where injected
+EVs travel, which cells internalize them or whether cargo becomes active
+after uptake. Formulation and delivery changes should therefore be
+evaluated with both exposure and recipient-response assays.
+Evidence beyond young rodents has increased but remains heterogeneous. Neural stem cell EVs were studied in mouse thromboembolic and porcine ischemic stroke models (Webb et al., 2018b; Webb
+et al., 2018a). MSC small EVs showed neuroprotective and antiinflammatory activity in aged mice (Wang et al., 2022). These experiments address model-specific uncertainties—large-animal anatomy
+in one case, age-related host changes in another—rather than proving
+the same product works across patients with different vascular disease,
+medication use and rehabilitation exposure.
+The appropriate independent unit depends on the question.
+Repeated molecular profiles or assay measurements from one EV
+preparation characterize that preparation; they do not provide independent production examples. The model should be trained and
+tested with donor and lot identifiers intact, with analytic pipelines
+fixed before evaluation. A compact molecular panel may ultimately be
+preferable to full multiomics if it reproduces the desired activity across
+batches and is easier to measure consistently.
+This manufacturing distinction is consistent with a recent synthesis of MSC-EV engineering and bioprocess controls, which emphasizes the gap between improved experimental activity and
+standardized yield, isolation, critical quality attributes and functional
+release assays (Wen and Tang, 2026). The review is useful context
+rather than an additional efficacy experiment. For stroke, the unresolved issue is whether the same independently measured potency
+readout can be maintained after scale-up, storage or changes in donor
+source. A molecular signature that loses that relationship when the
+process changes should not be promoted as a quality-control test.
+
+5.2 What multiomics has added to EV
+characterization
+Kim and colleagues used a three-dimensional production platform for MSC-EVs and characterized preparations through nanoparticle and imaging approaches together with mass-spectrometry
+proteomics, lipidomics and RNA sequencing. They reported lot-to-lot
+consistency and evaluated dosing and activity in mouse stroke experiments before studying behavioral and MRI outcomes in a marmoset
+model (Kim et al., 2025). In this setting multiomics helped describe a
+scalable product, while preclinical tests addressed possible biological
+activity. The study did not demonstrate an AI model that predicts
+potency of unseen manufacturing lots, and clinical-scale production
+should not be mistaken for proven clinical efficacy.
+The distinction becomes clearer when this study is placed beside
+work in another cerebrovascular disease. Bang and colleagues used
+patient-derived iPSC endothelial cells from moyamoya disease, EV
+microRNA analysis and AI-assisted prioritization of putative
+microRNA–mRNA relationships. The prioritized interactions were
+connected to angiogenic phenotypes in cellular experiments (Bang et
+al., 2026). Here AI assisted target ranking and the functional test
+occurred in a patient-derived cell system; it was not an ischemic stroke
+trial and did not determine a release assay for EV batches. The two
+studies occupy different points along the path from profiling to a
+development decision, as shown in Table 2.
+A recent ischemic-stroke experiment addresses a different question: when an EV preparation acts. Yang and colleagues compared
+neural stem cell-derived vesicle administration at 4, 24, and 48 h after
+cerebral ischemia/reperfusion. The early treatment windows improved
+measured infarct, barrier and neurological outcomes, whereas treatment at 48 h failed to show comparable protection. Temporal proteomics of the ischemic penumbra and small-RNA sequencing of the
+vesicles implicated miR-9-5p, Nedd4 and connexin-43 in this stagedependent response (Yang et al., 2026). This links two molecular data
+sources to a functional timing contrast. It does not establish an AI
+potency predictor or show that the same therapeutic window applies
+to MSC-EVs or human stroke. Its principal strength is temporal discrimination, not the number of modalities alone.
+These studies help separate three problems that should not be
+assigned one generic multiomics score. Kim et al. assessed product
+composition and production consistency; Bang et al. prioritized candidate target relationships in a moyamoya cell model; Yang et al. compared intervention timing in experimental ischemia (Kim et al., 2025;
+Bang et al., 2026; Yang et al., 2026). One is closer to manufacturing,
+Frontiers in Neuroscience
+
+6 Engineering and biomaterials:
+separate the effect of each added
+component
+6.1 Preconditioning, cargo modification and
+physical stimulation
+Engineering can alter the state of a producer cell, the material
+carried by its EVs or the tissue exposed to the final product. Hypoxic
+preconditioning of MSCs yielded small EVs with features associated
+with enhanced angiogenesis, remodeling and functional improvement
+after focal ischemia in mice (Gregorius et al., 2021). This result tests
+11
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+an intervention on producer cells; it does not imply that all hypoxiatreated cell sources or production schedules will generate the same EV
+activity. Functional assays need to be performed on the resulting
+preparation, not inferred from the conditioning protocol.
+Cargo and surface modifications address different limitations.
+Delivery of miR-124 through engineered MSC-derived exosomes was
+associated with neurogenesis-related effects after ischemia (Yang J. et
+al., 2017). Surface-functionalized exosomes were studied as targeted
+carriers in cerebral ischemia (Tian et al., 2018). A stronger local signal
+might result from increased target exposure, more efficient uptake or
+altered cargo activity. These explanations can be separated by comparing matched unmodified preparations, tissue accumulation, recipientcell cargo delivery and the final functional readout.
+Physical interventions provide another route. George and colleagues reported improved stroke recovery after electrical preconditioning of cells on a conductive polymer scaffold (George et al., 2017). Oh
+and colleagues later reported improved functional recovery after electrical modulation of transplanted cells (Oh et al., 2022). These are not
+identical treatments. In a combination of cells, scaffold and stimulation,
+changes in secretion or survival, altered host exposure, and direct effects
+of stimulation might all contribute. Factorial controls would identify the
+component responsible; a transcriptomic classifier distinguishing stimulated from unstimulated cells would not answer that question by itself.
+
+and co-delivery all improved motor measures at an early follow-up, but
+only the combined treatment supported long-term graft survival and
+neuronal differentiation in the reported comparison. This dissociation
+matters. An early behavioral benefit is not equivalent to persistent cell
+replacement, and the superior graft survival of a combination does not
+show that neural integration caused the behavioral effect. The study illustrates why component-level comparisons and longitudinal measures
+should precede a model that attempts to optimize a complex scaffold.
+
+6.3 Vascular and EV-retaining materials
+An injectable angiogenic biomaterial promoted repair-related
+tissue responses after stroke without transplanting stem cells (Nih et
+al., 2018). A more recent micropore-forming microgel scaffold combined vascular support with neural progenitor transplantation; the
+study reported graft survival and differentiation alongside endothelial
+infiltration and vessel development in rats (Wu et al., 2025). Although
+both approaches alter the local environment, the second is a combined
+cell-and-material intervention. A comparison of the complete combination with its individual components is needed to identify an added
+effect of the graft, the vascular support and their interaction.
+Local EV retention is another engineering goal. Zhang and colleagues formulated neural stem cell-derived exosomes with hydroxypropyl methylcellulose hydrogel and reported longer retention and
+improved recovery-related measures in mice (Zhang Q. et al., 2025). A
+separate ROS-responsive biomimetic scaffold aimed to influence endogenous repair, including recruitment and differentiation of neural stem
+cells, without supplying transplanted neural cells (Zhang W. et al., 2025).
+Greater retention, injury-responsive degradation and cell recruitment are
+different design outputs. Their therapeutic value depends on whether the
+exposure pattern improves the intended functional outcome without
+creating an undesirable persistent response.
+Table 4 compares what each intervention has changed, competing
+explanations and a matching control. In a broader regenerative-engineering context, Hosseini and colleagues reviewed AI-assisted discovery
+and repurposing of small molecules using screening and predictive platforms (Hosseini et al., 2026). That work concerns regenerative smallmolecule design, not AI selection of a neural graft or EV product for
+ischemic stroke. Nevertheless, it suggests a credible role for computation
+after an explicit optimization objective has been set. Predicting maximal
+graft survival might select a matrix unsuitable for neuronal differentiation; maximizing local EV signal could prolong exposure without
+improving motor function. An interpretable functional objective and
+prospective validation must come before model complexity.
+
+6.2 Hydrogels can change fate without
+improving survival
+The graft carrier is biologically consequential. Lam and colleagues
+used a hyaluronic-acid matrix to deliver iPSC-derived neural progenitors into a stroke cavity. The matrix promoted differentiation toward
+neuroblasts without improving early graft survival at the measured
+time point (Lam et al., 2014). Moshayedi and colleagues systematically
+varied hydrogel characteristics and identified formulations affecting
+human neural stem-cell survival and differentiation after transplantation into the stroke brain (Moshayedi et al., 2016). These results are
+sometimes placed in a single category of “hydrogel-enhanced transplantation,” but their formulations, starting cells, optimized properties
+and measured endpoints differ.
+The comparison is not evidence that one study refutes the other. An
+increase in neuroblast differentiation can occur without a detectable
+increase in early survival, while optimization of matrix properties can
+affect several cellular responses. O’Shea and colleagues further showed
+that injury-associated host cues, and in some conditions the carrier properties themselves, influenced neural progenitor differentiation (O’Shea et
+al., 2022). This gives a reason to analyze both the formulation and its surrounding tissue when interpreting an observed fate shift. It also argues for
+recording material stiffness, chemistry and implantation time alongside
+cellular omics data instead of treating them as nuisance variables.
+Peptide-based scaffolds supported human cortical progenitor
+integration and were associated with reduced atrophy and functional
+improvement in an experimental stroke model (Somaa et al., 2017).
+These observations extend the set of outcomes but should not be used
+to infer that all matrices which promote graft survival will reconstruct
+a functioning neural circuit. Measurements of long-term graft projection and host response need to accompany claims of circuit repair.
+Letko Khait and colleagues recently examined a more explicit combination in subacute rat stroke: human iPSC-derived neural progenitors
+in a laminin-containing hyaluronic-acid hydrogel, together with sustained release of engineered chondroitinase ABC-37 from a separate
+material (Letko Khait et al., 2026). The enzyme formulation, progenitors
+Frontiers in Neuroscience
+
+7 Clinical evidence: promising
+mechanisms have not yet produced
+consistent efficacy
+7.1 Systemic cell treatment and prespecified
+endpoints
+The early clinical MSC program provided preliminary randomized comparisons and longer-term observations but did not establish
+definitive efficacy. Bang and colleagues reported a small randomized
+study (Bang et al., 2005), and Lee and colleagues subsequently evaluated
+a larger open-label, observer-blinded randomized cohort (Lee et al.,
+12
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+2010). Small treatment groups, incomplete blinding and substantial
+post-randomization exclusions in the later study limit causal interpretation; these reports should not be treated as definitive confirmatory evidence. This is especially important because poststroke improvement can
+occur with usual care and rehabilitation.
+A multicenter randomized trial of intravenous autologous bone
+marrow mononuclear cells found no improvement in clinical outcomes
+in ischemic stroke (Prasad et al., 2014). This result does not test every
+expanded MSC or neural progenitor formulation, but it does limit
+claims made for the heterogeneous cell fraction administered in that
+trial. The negative findings of one product should neither be ignored nor
+projected onto products with different identities and modes of action.
+The MAPC studies are more direct tests of acute systemic therapy.
+MASTERS delivered allogeneic cells 24–48 h after ischemic stroke, without meeting its primary 90-day global recovery endpoint (Hess et al.,
+2017). TREASURE treated patients 18–36 h after onset; in the 206 participants, the excellent-outcome proportions at 90 days were 11.5% for
+MAPC and 9.8% for placebo, without a significant primary endpoint difference (Houkin et al., 2024). The earlier window and a different patient
+population did not establish primary-endpoint efficacy. Exploratory signals can motivate a prospectively designed trial, but post hoc subgroup
+discovery is not proof that a molecular or clinical subgroup benefits.
+
+CL2020 requires a more precise interpretation because two statistical comparisons have sometimes been conflated. In the randomized
+placebo-controlled study of allogeneic Muse cells, 10 of 25 treated
+patients (40.0%) and 1 of 10 placebo recipients (10.0%) reached mRS
+0–2 at week 12. The estimated between-group difference was 30.0 percentage points, with a 95% confidence interval from −7.8 to 65.2 percentage points and a mid-P value of 0.080 (Niizuma et al., 2023). The
+treated-group response rate also exceeded a prespecified 8.7% historical registry threshold according to the trial’s criterion. These are different inferential questions. Crossing the external threshold does not
+remove the substantial uncertainty in the contemporaneous betweengroup comparison, while the numerical difference should not be
+described as evidence of no possible effect. A grade 4 episode of status
+epilepticus was reported among adverse reactions.
+The MERIT phase 1 study published in 2026 administered intravenous human umbilical cord-derived MSCs to 18 patients in a singlearm, open-label design. It reported tolerability and exploratory
+recovery information without serious adverse events; possible treatment-related events included epilepsy (Cui et al., 2026). An uncontrolled phase 1 result is appropriately judged for feasibility and safety
+observations, not for a treatment effect it was not designed to estimate.
+Table 5 reports the major clinical programs with design-specific outcomes rather than applying one efficacy label to all of them.
+
+7.2 Intracerebral grafts: feasibility is a
+different clinical target
+
+7.4 What the clinical evidence means for
+AI-based patient selection
+
+The PISCES phase 1 study investigated implantation of a human
+neural stem cell line in chronic ischemic stroke (Kalladka et al., 2016).
+PISCES-2 extended the work in a multicenter, single-arm setting: 23
+patients were implanted, and one met the specified improvement criterion on the selected Action Research Arm Test subtest at three
+months (Muir et al., 2020). These studies provide information on feasibility and suggest questions about residual motor capacity and graft
+placement. Without a controlled comparison, improvement in individual patients cannot establish efficacy.
+The SB623 development history illustrates why follow-up and
+control groups must be kept distinct. An early phase 1/2a study of
+modified bone marrow-derived MSCs described clinical improvement
+after intracerebral transplantation (Steinberg et al., 2016). Its two-year
+report was longer observation of the same early-phase program, not
+another independent trial (Steinberg et al., 2019). The sponsor later
+announced that a sham-controlled phase 2b study missed its primary
+endpoint; we treat that source as a non-peer-reviewed topline disclosure rather than a fully published trial report (SanBio Co., Ltd. and
+Sumitomo Dainippon Pharma Co., Ltd., 2019). The appropriate synthesis is neither that the early observations were meaningless nor that
+they outweigh a negative controlled result.
+
+The trials expose a difficult modeling problem. Products, routes,
+windows and patient eligibility differ, and several controlled studies
+have negative primary endpoints. Combining all treated patients into
+a single “stem-cell responder” dataset would erase differences in the
+biological intervention. In addition, rehabilitation exposure, baseline
+disability, lesion location and residual circuitry may influence outcome. A high-dimensional retrospective model trained on these small,
+heterogeneous samples risks predicting the natural recovery trajectory
+rather than the incremental effect of cells.
+The appropriate next step is not an unrestricted clinical foundation model or the transfer of an in vitro potency score directly to a
+patient. It is a prospectively defined effect-modification question
+within a specific product program. For example, a baseline imaging or
+molecular feature might be evaluated for interaction with randomized
+treatment assignment on a prespecified functional outcome. Model
+performance and calibration would then need independent testing.
+Where trial data are insufficient, a proposed patient-selection signature should be labeled a hypothesis rather than a treatment rule. The
+training label and experimental unit consequently differ from those
+for the lot-level potency model specified in Section 3.6.
+
+7.3 MSC and Muse-cell trials require
+outcome-specific interpretation
+
+8 Discussion: align experiments and
+models with the same translational
+target
+
+STARTING-2 evaluated preconditioned autologous MSCs and did
+not meet the primary three-month modified Rankin Scale outcome;
+a secondary lower-limb motor finding warrants prospective confirmation rather than being recast as overall trial success (Chung et al.,
+2021). AMASCIS was a small randomized pilot study of allogeneic
+adipose-derived MSCs that added safety information without demonstrating disability benefit (de Celis-Ruiz et al., 2022). Their interventions, sample sizes and endpoints differ, so a pooled narrative of
+“positive cell therapy” would be misleading.
+Frontiers in Neuroscience
+
+8.1 Match biological objective, route and
+treatment stage
+A product intended to modulate acute systemic inflammation
+should be evaluated in a different time window and compartment
+13
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+from a local cortical graft intended to reconstruct a chronic circuit.
+Delivery route follows the proposed mechanism: intravenous administration can be compatible with peripheral immune action, whereas
+persistent local neuronal replacement requires access to the target
+region. A material-assisted implant may improve localization but
+increases procedural and manufacturing complexity. These are design
+trade-offs rather than a universal ranking of administration routes.
+PISCES-2 suggested that residual baseline movement may be relevant
+to motor response, but the study did not establish a validated patientselection rule (Muir et al., 2020). Similarly, lesion-adjacent reactive astrocyte states or vascular markers identified after experimental ischemia are
+potential measures of host context, not validated indicators of when a
+particular patient should receive a graft. A useful host signature would
+need to explain variation in a prespecified biological response and be
+reproducible in independent lesions or cohorts.
+
+unseen product lot. Fourth, a patient-selection model would demonstrate
+that a prespecified marker modifies treatment benefit in a controlled comparison. The studies selected here include the first two types of evidence,
+but not a finished-product predictor externally validated across production lots or an AI-guided patient-benefit rule. This classification is
+restricted to the reviewed studies, not an exhaustive claim that no such
+work exists anywhere.
+At each level, the independent unit changes. Cell annotation needs
+held-out donors or biological specimens; lot potency needs independent preparations with an assay label; patient benefit needs independent trial participants with a treatment-control comparison. Repeated
+sections of one brain, multiple wells from one EV lot and single cells
+from the same donor must remain in the same split. All adaptive processing—including normalization, imputation, embedding construction, tuning and threshold selection—belongs within training folds.
+Report appropriate negative and positive controls, prediction uncertainty and the biological range the metric can detect; a high AUC or
+well-mixed UMAP alone offers little evidence that a model makes a
+useful development decision.
+A prediction should also survive realistic shifts in the intended
+setting. Later manufacturing lots, missing molecular assays, different
+storage durations and new production centers can change the input
+distribution. For a product-release classifier, a calibrated probability
+of meeting an activity threshold matters more than a visually separable
+embedding. Attribution maps may nominate a mediator, but mechanistic support requires matched perturbation and, where feasible,
+
+8.2 A prediction is only as independent as
+its test units
+The evidence in Table 2 should be read in four distinct levels. First,
+molecular description maps product or host states (for example, spatially
+variable astrocytes). Second, an algorithm can nominate a biological relationship that is then tested in a specific assay, as in the graft-associated
+SLIT2 migration experiment; that test supports the nominated function
+but not necessarily the causal mechanism of behavioral recovery. Third, a
+validated predictive model would estimate the activity of a previously
+
+FIGURE 2
+
+Evidence map for molecular and computational studies relevant to poststroke cell-based repair. Each row identifies measurements and analyses
+actually completed in the cited study and a distinct decision that remains to be validated. Scott et al. (2024) and O’Shea et al. (2022) concern spatial or
+graft-state biology; Weber et al. (2025) examined graft–host inference and independently assessed behavior; Kim et al. (2025) characterized EVs across
+molecular layers; Bang et al. (2026) is a moyamoya study; and Ahlmann-Eltze et al. (2025) is a nonstroke benchmark. These examples have different
+evidence levels and do not comprise an integrated clinical treatment algorithm.
+
+Frontiers in Neuroscience
+
+14
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+9 Conclusion
+
+rescue. Reproducibility depends on documented provenance, assay
+definitions, preprocessing, software versions and exclusions so that
+another laboratory can assess performance rather than simply regenerate the same latent space.
+
+Cell-based poststroke repair involves several mechanisms, from
+systemic immune modulation and vascular support to host plasticity
+and direct participation of selected neural grafts in circuits. Methods
+described as AI-enabled multiomics are likewise heterogeneous.
+WNN, totalVI, GLUE, and MultiVI accommodate different pairing
+structures and optimize different outputs; foundation models encode
+expression and cell context in different ways. Recent perturbation
+benchmarks disagree partly because predictive objectives and evaluation metrics differ, reinforcing the need to match every computational
+claim to an independently measured endpoint. Cross-scale virtual-cell
+and protein-representation approaches offer routes for forming testable hypotheses but are not validated stroke-potency predictors. This
+review links algorithmic choices to the biological experiments and
+clinical evidence required to act on their predictions.
+For product development, the next step is a reliable functional
+assay paired with later-manufactured lots; for host-state studies, it is
+replicated spatial biology and targeted causal interventions; and for
+patients, it is a controlled evaluation of treatment-attributable benefit.
+The negative primary outcomes of several randomized cell-therapy
+trials remain relevant to the products and treatment windows tested.
+Better multiomics integration may help design the next experiments,
+but its success must be judged by whether it improves a declared biological, manufacturing or clinical decision compared with simpler
+approaches—not by the size of a pretrained model or an apparent gain
+in embedding quality.
+
+8.3 Replace generic cautions with
+discriminating experiments
+The examples reviewed here point to several particularly informative comparisons. For secreted VEGF, early and late vascular outcomes
+should be measured under the same mediator-specific perturbation,
+as the Horie results show why timing matters (Horie et al., 2011). For
+neuronal grafts, reversible inhibition during a behavioral task can
+separate a contribution to present-day circuit activity from the explanation of an earlier recovery trajectory (Palma-Tortosa et al., 2020).
+For communication analysis, a candidate SLIT-related interaction can
+be tested at the level of ligand and receptor localization, in vitro migration and ultimately cell-specific perturbation in vivo (Weber et al.,
+2025). These are not interchangeable validation boxes; each is tailored
+to a causal claim.
+An engineered product calls for an equally discriminating comparison. A hypoxia-conditioned EV preparation should be tested
+against a matched unconditioned preparation, with both cargo composition and recipient response measured. For a cell–hydrogel construct, the scaffold-only and cell-only components should be
+compared with the complete combination, and a proposed advantage
+in survival should not be substituted for a claim about integration. A
+predictive model is valuable if these data help choose a formulation
+that performs better on its intended function; merely identifying
+which formulation is which has little translational value.
+
+Author contributions
+
+8.4 Preclinical models, rehabilitation and
+endpoints
+
+JW: Writing – original draft, Writing – review & editing. HX:
+Writing – original draft, Writing – review & editing. KL: Writing –
+original draft, Writing – review & editing. CC: Writing – original
+draft, Writing – review & editing.
+
+The STEPS 4 recommendations emphasize rigorous study design and
+the alignment of preclinical with clinical questions (Boltze et al., 2019).
+Both sexes, aged or comorbid animals, appropriate treatment delays and
+sustained behavioral follow-up test whether an effect generalizes beyond
+a favorable model. Large-animal work adds anatomical and physiological
+conditions, but does not reproduce all variation found among patients.
+Claims must remain tied to the model and outcome tested.
+Endpoints should follow the intended mechanism and not collapse into the term “regeneration.” Early tissue protection, BBB permeability, perfusion, axon–myelin organization and behavior are
+separable. A lesion-size difference measured soon after intervention
+does not establish later circuit reconstruction. Conversely, a favorable
+motor score does not identify how a graft acted. Rehabilitation is a
+further source of biological and statistical variation: a treatment
+intended to enhance plasticity may interact with practice, so rehabilitation exposure should be documented and balanced when possible
+rather than ignored.
+For now, an evidence-based order of work is more defensible than
+a universal AI pipeline: define the therapeutic action; choose a cell or
+EV product and a matched functional assay; establish what changes
+after administration in the relevant compartment; test candidate
+mediators; then determine whether molecular measurements predict
+that function in independent products. Clinical benefit remains a
+separate question addressed by controlled trials. Figure 2 maps representative studies to the part of this pathway they have actually reached,
+keeping proposed applications visibly distinct from completed tests.
+Frontiers in Neuroscience
+
+Funding
+The author(s) declared that financial support was not received for
+this work and/or its publication.
+
+Conflict of interest
+The author(s) declared that this work was conducted in the
+absence of any commercial or financial relationships that could be
+construed as a potential conflict of interest.
+
+Generative AI statement
+The author(s) declared that Generative AI was not used in the
+creation of this manuscript.
+Any alternative text (alt text) provided alongside figures in this
+article has been generated by Frontiers with the support of artificial
+intelligence and reasonable efforts have been made to ensure accuracy,
+including review by the authors wherever possible. If you identify any
+issues, please contact us.
+15
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+Publisher’s note
+
+organizations, or those of the publisher, the editors and the
+reviewers. Any product that may be evaluated in this article, or
+claim that may be made by its manufacturer, is not guaranteed or
+endorsed by the publisher.
+
+All claims expressed in this article are solely those of the
+authors and do not necessarily represent those of their affiliated
+
+References
+Burden of Disease Study 2021. Lancet Neurol. 23, 973–1003. doi: 10.1016/
+s1474-4422(24)00369-7.
+
+Ahlmann-Eltze, C., Huber, W., and Anders, S. (2025). Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines. Nat. Methods 22,
+1657–1661. doi: 10.1038/s41592-025-02772-6.
+
+George, P. M., Bliss, T. M., Hua, T., Lee, A., Oh, B., Levinson, A., et al. (2017). Electrical
+preconditioning of stem cells with a conductive polymer scaffold enhances stroke recovery. Biomaterials 142, 31–40. doi: 10.1016/j.biomaterials.2017.07.020.
+
+Andres, R. H., Horie, N., Slikker, W., Keren-Gill, H., Zhan, K., Sun, G., et al. (2011).
+Human neural stem cells enhance structural plasticity and axonal transport in the ischaemic brain. Brain 134, 1777–1789. doi: 10.1093/brain/awr094.
+
+Ghosh, B., Das, G., Pal, S., Khatua, S., and Ghosh, Z. (2026). AI in multi-omics analysis
+in stem cell research. Prog. Mol. Biol. Transl. Sci. 222, 129–142. doi: 10.1016/
+bs.pmbts.2026.01.014.
+
+Ashuach, T., Gabitto, M. I., Koodli, R. V., Saldi, G.-A., Jordan, M. I., and Yosef, N. (2023).
+MultiVI: deep generative model for the integration of multimodal data. Nat. Methods 20,
+1222–1231. doi: 10.1038/s41592-023-01909-9.
+
+Goyal, M., Menon, B. K., van Zwam, W. H., Dippel, D. W. J., Mitchell, P. J.,
+Demchuk, A. M., et al. (2016). Endovascular thrombectomy after large-vessel ischaemic
+stroke: a meta-analysis of individual patient data from five randomised trials. Lancet 387,
+1723–1731. doi: 10.1016/s0140-6736(16)00163-x.
+
+Babenko, V., Silachev, D., Popkov, V., Zorova, L., Pevzner, I., Plotnikov, E., et al. (2018).
+Miro1 enhances mitochondria transfer from multipotent mesenchymal stem cells
+(MMSC) to neural cells and improves the efficacy of cell recovery. Molecules 23:687. doi:
+10.3390/molecules23030687.
+
+Gregorius, J., Wang, C., Stambouli, O., Hussner, T., Qi, Y., Tertel, T., et al. (2021). Small
+extracellular vesicles obtained from hypoxic mesenchymal stromal cells have unique
+characteristics that promote cerebral angiogenesis, brain remodeling and neurological
+recovery after focal cerebral ischemia in mice. Basic Res. Cardiol. 116:40. doi: 10.1007/
+s00395-021-00881-9.
+
+Bang, J. H., Kim, J. E., Kim, E. H., Yang, H., Jang, J., and Bang, O. Y. (2026). AI-guided
+patient-derived endothelial modeling identifies a reversible Moyamoya-specific miRNA
+deficiency corrected by stem cell-extracellular vesicles. Transl. Stroke Res. 17:65. doi:
+10.1007/s12975-026-01456-3.
+Bang, O. Y., Lee, J. S., Lee, P. H., and Lee, G. (2005). Autologous mesenchymal stem cell
+transplantation in stroke patients. Ann. Neurol. 57, 874–882. doi: 10.1002/ana.20501
+
+Hall, C. N., Reynell, C., Gesslein, B., Hamilton, N. B., Mishra, A., Sutherland, B. A., et al.
+(2014). Capillary pericytes regulate cerebral blood flow in health and disease. Nature 508,
+55–60. doi: 10.1038/nature13165.
+
+Boltze, J., Modo, M. M., Mays, R. W., Taguchi, A., Jolkkonen, J., Savitz, S. I., et al. (2019).
+Stem cells as an emerging paradigm in stroke 4: advancing and accelerating preclinical
+research. Stroke. 50, 3299–3306. doi: 10.1161/strokeaha.119.025436.
+
+Hao, M., Gong, J., Zeng, X., Liu, C., Guo, Y., Cheng, X., et al. (2024). Large-scale foundation model on single-cell transcriptomics. Nat. Methods 21, 1481–1491. doi: 10.1038/
+s41592-024-02305-7.
+
+Browaeys, R., Saelens, W., and Saeys, Y. (2020). NicheNet: modeling intercellular communication by linking ligands to target genes. Nat. Methods 17, 159–162. doi: 10.1038/
+s41592-019-0667-5.
+
+Hao, Y., Hao, S., Andersen-Nissen, E., Mauck, W. M., Zheng, S., Butler, A., et al. (2021).
+Integrated analysis of multimodal single-cell data. Cell 184, 3573–3587.e29. doi: 10.1016/j.
+cell.2021.04.048.
+
+Cao, Z. J., and Gao, G. (2022). Multi-omics single-cell data integration and regulatory
+inference with graph-linked embedding. Nat. Biotechnol. 40, 1458–1466. doi: 10.1038/
+s41587-022-01284-4.
+
+Hess, D. C., Wechsler, L. R., Clark, W. M., Savitz, S. I., Ford, G. A., Chiu, D., et al. (2017).
+Safety and efficacy of multipotent adult progenitor cells in acute ischaemic stroke
+(MASTERS): a randomised, double-blind, placebo-controlled, phase 2 trial. Lancet
+Neurol. 16, 360–368. doi: 10.1016/s1474-4422(17)30046-7
+
+Chen, J., Li, Y., Wang, L., Zhang, Z., Lu, D., Lu, M., et al. (2001). Therapeutic benefit of
+intravenous administration of bone marrow stromal cells after cerebral ischemia in rats.
+Stroke 32, 1005–1011. doi: 10.1161/01.str.32.4.1005.
+
+Horie, N., Pereira, M. P., Niizuma, K., Sun, G., Keren-Gill, H., Encarnacion, A., et al.
+(2011). Transplanted stem cell-secreted vascular endothelial growth factor effects poststroke recovery, inflammation, and vascular repair. Stem Cells 29, 274–285. doi: 10.1002/
+stem.584.
+
+Chen, J., Zhang, Z. G., Li, Y., Wang, L., Xu, Y. X., Gautam, S. C., et al. (2003). Intravenous
+administration of human bone marrow stromal cells induces angiogenesis in the ischemic
+boundary zone after stroke in rats. Circ. Res. 92, 692–699. doi: 10.1161/01.
+res.0000063425.51108.8d.
+
+Hosseini, F. S., Whitfield, T., Mitchell, J., Li, Y., and Lo, K. W.-H. (2026). Leveraging artificial intelligence in tissue regenerative engineering via small-molecule libraries. Drug
+Discov. Today 31:104623. doi: 10.1016/j.drudis.2026.104623.
+
+Chung, J. W., Chang, W. H., Bang, O. Y., Moon, G. J., Kim, S. J., Kim, S. K., et al. (2021).
+Efficacy and safety of intravenous mesenchymal stem cells for ischemic stroke. Neurology
+96, e1012–e1023. doi: 10.1212/wnl.0000000000011440
+
+Houkin, K., Osanai, T., Uchiyama, S., Minematsu, K., Taguchi, A., Maruichi, K., et al.
+(2024). Allogeneic stem cell therapy for acute ischemic stroke: the Phase 2/3 TREASURE
+randomized clinical trial. JAMA Neurol. 81, 154–162. doi: 10.1001/
+jamaneurol.2023.5200.
+
+Cui, H., Wang, C., Maan, H., Pang, K., Luo, F., Duan, N., et al. (2024). scGPT: toward
+building a foundation model for single-cell multi-omics using generative AI. Nat.
+Methods 21, 1470–1480. doi: 10.1038/s41592-024-02201-0.
+
+Jiang, H., Huang, X., Bi, X., Ma, W., Ni, H., Wei, Z., et al. (2026). Artificial intelligenceenabled multi-scale virtual cell: perspective, challenges, and opportunities. Brief.
+Bioinform. 27:bbag104. doi: 10.1093/bib/bbag104.
+
+Cui, L., Xiao, M., Zhang, Q., Liu, H., Ren, Y., Ma, G., et al. (2026). Intravenous human
+umbilical cord-derived mesenchymal stem cell transplantation for ischemic stroke
+(MERIT): a phase 1 trial. Cell Rep. Med. 7:102836. doi: 10.1016/j.xcrm.2026.102836.
+
+Jin, S., Guerrero-Juarez, C. F., Zhang, L., Chang, I., Ramos, R., Kuan, C.-H., et al. (2021).
+Inference and analysis of cell-cell communication using CellChat. Nat. Commun. 12:1088.
+doi: 10.1038/s41467-021-21246-9
+
+de Celis-Ruiz, E., Fuentes, B., Alonso de Leciñana, M., Gutiérrez-Fernández, M.,
+Borobia, A. M., Gutiérrez-Zúñiga, R., et al. (2022). Final results of allogeneic adipose
+tissue–derived mesenchymal stem cells in acute ischemic stroke (AMASCIS): a phase II,
+randomized, double-blind, placebo-controlled, single-center, pilot clinical trial. Cell
+Transplant. 31:09636897221083863. doi: 10.1177/09636897221083863.
+
+Kalladka, D., Sinden, J., Pollock, K., Haig, C., McLean, J., Smith, W., et al. (2016). Human
+neural stem cells in patients with chronic ischaemic stroke (PISCES): a phase 1, first-inman study. Lancet 388, 787–796. doi: 10.1016/s0140-6736(16)30513-x.
+
+Doeppner, T. R., Herz, J., Görgens, A., Schlechter, J., Ludwig, A. K., Radtke, S., et al.
+(2015). Extracellular vesicles improve post-stroke neuroregeneration and prevent postischemic immunosuppression. Stem Cells Transl. Med. 4, 1131–1143. doi: 10.5966/
+sctm.2015-0078.
+
+Kim, E. H., Son, J. P., Oh, G. S., Park, S., Hong, E., Lee, K. S., et al. (2025). Clinical scale
+MSC-derived extracellular vesicles enhance poststroke neuroplasticity in rodents and
+non-human primates. J. Extracell. Vesicles 14:e70110. doi: 10.1002/jev2.70110
+
+Dominici, M., Le Blanc, K., Mueller, I., Slaper-Cortenbach, I., Marini, F. C., Krause, D. S.,
+et al. (2006). Minimal criteria for defining multipotent mesenchymal stromal cells. The
+International Society for Cellular Therapy position statement. Cytotherapy 8, 315–317.
+doi: 10.1080/14653240600855905.
+
+Klein, D., Palla, G., Lange, M., Klein, M., Piran, Z., Gander, M., et al. (2025). Mapping
+cells through time and space with moscot. Nature 638, 1065–1075. doi: 10.1038/
+s41586-024-08453-2.
+Kleshchevnikov, V., Shmatko, A., Dann, E., Aivazidis, A., King, H. W., Li, T., et al. (2022).
+Cell2location maps fine-grained cell types in spatial transcriptomics. Nat. Biotechnol. 40,
+661–671. doi: 10.1038/s41587-021-01139-4.
+
+Fu, S., Wang, S., Si, D., Li, G., Gao, Y., and Liu, Q. (2025). Benchmarking single-cell
+multi-modal data integrations. Nat. Methods 22, 2437–2448. doi: 10.1038/
+s41592-025-02737-9.
+
+Lam, J., Lowry, W. E., Carmichael, S. T., and Segura, T. (2014). Delivery of iPS-NPCs to
+the stroke cavity within a hyaluronic acid matrix promotes the differentiation of transplanted cells. Adv. Funct. Mater. 24, 7053–7062. doi: 10.1002/adfm.201401483.
+
+Gayoso, A., Steier, Z., Lopez, R., Regier, J., Nazor, K. L., Streets, A., et al. (2021). Joint
+probabilistic modeling of single-cell multi-omic data with totalVI. Nat. Methods 18,
+272–282. doi: 10.1038/s41592-020-01050-x.
+
+Lee, J. S., Hong, J. M., Moon, G. J., Lee, P. H., Ahn, Y. H., and Bang, O. Y. (2010). A longterm follow-up study of intravenous autologous mesenchymal stem cell transplantation
+in patients with ischemic stroke. Stem Cells 28, 1099–1106. doi: 10.1002/stem.430.
+
+GBD 2021 Stroke Risk Factor Collaborators (2024). Global, regional, and national
+burden of stroke and its risk factors, 1990–2021: a systematic analysis for the Global
+
+Frontiers in Neuroscience
+
+16
+
+frontiersin.org
+
+Wu et al.
+
+10.3389/fnins.2026.1995076
+
+Letko Khait, N., Li, D. X., Guo, K., Cui, H., Sirianni, Q., Abdo, D., et al. (2026). Co-delivery
+of sustained release chondroitinase ABC-37 with human iPSC-derived neural progenitors
+promotes transplant survival and functional recovery in a rodent model of stroke. Adv.
+Sci. (Weinh.) e22499. doi: 10.1002/advs.202522499
+
+Tian, T., Zhang, H. X., He, C. P., Fan, S., Zhu, Y. L., Qi, C., et al. (2018). Surface functionalized exosomes as targeted drug delivery vehicles for cerebral ischemia therapy.
+Biomaterials 150, 137–149. doi: 10.1016/j.biomaterials.2017.10.012.
+Tornero, D., Tsupykov, O., Granmo, M., Rodriguez, C., Grønning-Hansen, M., Thelin, J.,
+et al. (2017). Synaptic inputs from stroke-injured brain to grafted human stem cellderived neurons activated by sensory stimuli. Brain 140, 692–706. doi: 10.1093/
+brain/aww347.
+
+Liu, T., Li, K., Wang, Y., Li, H., and Zhao, H. (2026). Evaluating the utilities of foundation models in single-cell data analysis. Adv. Sci. 13:e14490. doi: 10.1002/
+advs.202514490.
+Luecken, M. D., Büttner, M., Chaichoompu, K., Danese, A., Interlandi, M., Mueller, M. F.,
+et al. (2022). Benchmarking atlas-level data integration in single-cell genomics. Nat.
+Methods 19, 41–50. doi: 10.1038/s41592-021-01336-8
+
+Tornero, D., Wattananit, S., Grønning Madsen, M., Koch, P., Wood, J., Tatarishvili, J., et al.
+(2013). Human induced pluripotent stem cell-derived cortical neurons integrate in
+stroke-injured cortex and improve functional recovery. Brain 136, 3561–3577. doi:
+10.1093/brain/awt278.
+
+Ma, W., Bi, X., Jiang, H., Wei, Z., and Zhang, S. (2024). Annotating protein functions via
+fusing multiple biological modalities. Commun. Biol. 7:1705. doi: 10.1038/
+s42003-024-07411-y.
+
+Wang, C., Börger, V., Mohamud Yusuf, A., Tertel, T., Stambouli, O., Murke, F., et al. (2022).
+Postischemic neuroprotection associated with anti-inflammatory effects by mesenchymal
+stromal cell-derived small extracellular vesicles in aged mice. Stroke 53, e14–e18. doi:
+10.1161/strokeaha.121.035821.
+
+Miller, H. E., Mejia, G. M., Leblanc, F. J. A., Swain, B., Wang, B., and de Lima Camillo, L. P.
+(2026). Deep learning perturbation models can outperform baselines on calibrated metrics. Nat. Biotechnol. doi: 10.1038/s41587-026-03307-w
+
+Wang, Z., Hao, Z., Xu, S., Wu, H., Wu, J., Zhao, M., et al. (2026). Opportunities and challenges for the application of single-cell RNA sequencing and spatial transcriptomics in
+ischemic stroke. Exp. Neurol. 404:115901. doi: 10.1016/j.expneurol.2026.115901.
+
+Moon, G. J., Sung, J. H., Kim, D. H., Kim, E. H., Cho, Y. H., Son, J. P., et al. (2019). Application
+of mesenchymal stem cell-derived extracellular vesicles for stroke: biodistribution and
+microRNA study. Transl. Stroke Res. 10, 509–521. doi: 10.1007/s12975-018-0668-1.
+
+Webb, R. L., Kaiser, E. E., Jurgielewicz, B. J., Spellicy, S., Scoville, S. L., Thompson, T. A.,
+et al. (2018a). Human neural stem cell extracellular vesicles improve recovery in a porcine
+model of ischemic stroke. Stroke 49, 1248–1256. doi: 10.1161/strokeaha.117.020353.
+
+Moshayedi, P., Nih, L. R., Llorente, I. L., Berg, A. R., Cinkornpumin, J., Lowry, W. E., et al.
+(2016). Systematic optimization of an engineered hydrogel allows for selective control of
+human neural stem cell survival and differentiation after transplantation in the stroke brain.
+Biomaterials 105, 145–155. doi: 10.1016/j.biomaterials.2016.07.028.
+
+Webb, R. L., Kaiser, E. E., Scoville, S. L., Thompson, T. A., Fatima, S., Pandya, C., et al.
+(2018b). Human neural stem cell extracellular vesicles improve tissue and functional
+recovery in the murine thromboembolic stroke model. Transl. Stroke Res. 9, 530–539. doi:
+10.1007/s12975-017-0599-2.
+
+Muir, K. W., Bulters, D., Willmot, M., Sprigg, N., Dixit, A., Ward, N., et al. (2020).
+Intracerebral implantation of human neural stem cells and motor recovery after stroke:
+multicentre prospective single-arm study (PISCES-2). J. Neurol. Neurosurg. Psychiatry 91,
+396–401. doi: 10.1136/jnnp-2019-322515.
+
+Weber, R. Z., Achón Buil, B., Rentsch, N. H., Perron, P., Halliday, S., Bosworth, A., et al.
+(2025). Neural xenografts contribute to long-term recovery in stroke via molecular grafthost crosstalk. Nat. Commun. 16:8224. doi: 10.1038/s41467-025-63725-3
+
+Nih, L. R., Gojgini, S., Carmichael, S. T., and Segura, T. (2018). Dual-function injectable
+angiogenic biomaterial for the repair of brain tissue following stroke. Nat. Mater. 17,
+642–651. doi: 10.1038/s41563-018-0083-8
+
+Weiler, P., Lange, M., Klein, M., Pe’er, D., and Theis, F. (2024). CellRank 2: unified fate
+mapping in multiview single-cell data. Nat. Methods 21, 1196–1205. doi: 10.1038/
+s41592-024-02303-9.
+
+Niizuma, K., Osawa, S. I., Endo, H., Izumi, S. I., Ataka, K., Hirakawa, A., et al. (2023).
+Randomized placebo-controlled trial of CL2020, an allogenic muse cell–based product,
+in subacute ischemic stroke. J. Cereb. Blood Flow. Metab. 43, 2029–2039. doi:
+10.1177/0271678x231202594.
+
+Welsh, J. A., Goberdhan, D. C. I., O'Driscoll, L., Buzas, E. I., Blenkiron, C., Bussolati, B.,
+et al. (2024). Minimal information for studies of extracellular vesicles (MISEV2023): from
+basic to advanced approaches. J. Extracell. Vesicles 13:e12404. doi: 10.1002/jev2.12404.
+
+O’Shea, T. M., Ao, Y., Wang, S., Wollenberg, A. L., Kim, J. H., Ramos Espinoza, R. A., et al.
+(2022). Lesion environments direct transplanted neural progenitors towards a wound repair
+astroglial phenotype in mice. Nat. Commun. 13:5702. doi: 10.1038/s41467-022-33382-x.
+
+Wen, R., and Tang, B. (2026). Mesenchymal stromal cell-derived extracellular vesicles:
+engineering strategies and bioprocess controls for scalable and reproducible therapeutics.
+Biomed. Eng. [Epub ahead of print]. doi: 10.1186/s12938-026-01628-0
+
+Oh, B., Santhanam, S., Azadian, M., Swaminathan, V., Lee, A. G., McConnell, K. W., et al.
+(2022). Electrical modulation of transplanted stem cells improves functional recovery in a
+rodent model of stroke. Nat. Commun. 13:1366. doi: 10.1038/s41467-022-29017-w.
+
+Wu, Q., Hu, J., Abuliezi, N., Sun, Y., Wu, Y., and Dun, X. (2026). Single-cell and spatial
+transcriptomics reveal mesenchymal stem cell-associated neuroimmune and neuronal
+signaling patterns after ischemic stroke. Neural Regen. Res. [Epub ahead of print]. doi:
+10.4103/NRR.NRRONLINE-D-26-00871
+
+Otero-Ortega, L., Laso-García, F., Gómez-de Frutos, M. d. C., Rodríguez-Frutos, B.,
+Pascual-Guerra, J., Fuentes, B., et al. (2017). White matter repair after extracellular vesicles
+administration in an experimental animal model of subcortical stroke. Sci. Rep. 7:44433.
+doi: 10.1038/srep44433.
+
+Wu, H., Liu, Z., Zhang, Z., Liu, Z., Gao, Z., Mamtilahun, M., et al. (2025). Injectable
+micropore-forming microgel scaffold for neural progenitor cells transplantation and vascularization after stroke. Nat. Commun. 16:9285. doi: 10.1038/s41467-025-64240-1.
+Xin, H., Katakowski, M., Wang, F., Qian, J. Y., Liu, X. S., Ali, M. M., et al. (2017).
+MicroRNA-17–92 cluster in exosomes enhance neuroplasticity and functional recovery
+after stroke in rats. Stroke 48, 747–753. doi: 10.1161/strokeaha.116.015204.
+
+Palma-Tortosa, S., Tornero, D., Grønning Hansen, M., Monni, E., Hajy, M., Kartsivadze, S.,
+et al. (2020). Activity in grafted human iPS cell–derived cortical neurons integrated in
+stroke-injured rat brain regulates motor behavior. Proc. Natl. Acad. Sci. USA 117,
+9094–9100. doi: 10.1073/pnas.2000690117.
+
+Xin, H., Li, Y., Buller, B., Katakowski, M., Zhang, Y., Wang, X., et al. (2012). Exosomemediated transfer of miR-133b from multipotent mesenchymal stromal cells to neural
+cells contributes to neurite outgrowth. Stem Cells 30, 1556–1564. doi: 10.1002/stem.1129.
+
+Prasad, K., Sharma, A., Garg, A., Mohanty, S., Bhatnagar, S., Johri, S., et al. (2014).
+Intravenous autologous bone marrow mononuclear stem cell therapy for ischemic stroke:
+a multicentric, randomized trial. Stroke 45, 3618–3624. doi: 10.1161/strokeaha.114.007028.
+
+Xin, H., Li, Y., Cui, Y., Yang, J. J., Zhang, Z. G., and Chopp, M. (2013). Systemic administration of exosomes released from mesenchymal stromal cells promote functional recovery and neurovascular plasticity after stroke in rats. J. Cereb. Blood Flow. Metab. 33,
+1711–1715. doi: 10.1038/jcbfm.2013.152.
+
+Rosen, Y., Roohani, Y., Agrawal, A., Samotorčan, L., Tabula Sapiens Consortium,
+Quake, S. R., et al (2026). Universal cell embedding provides a foundation model for cell
+biology. Nature 656, 183–191. doi: 10.1038/s41586-026-10689-z.
+
+Xin, H., Liu, Z., Buller, B., Li, Y., Golembieski, W., Gan, X., et al. (2021). miR-17-92
+enriched exosomes derived from multipotent mesenchymal stromal cells enhance axonmyelin remodeling and motor electrophysiological recovery after stroke. J. Cereb. Blood
+Flow. Metab. 41, 1131–1144. doi: 10.1177/0271678x20950489.
+
+SanBio Co., Ltd., and Sumitomo Dainippon Pharma Co., Ltd. (2019). SanBio and
+Sumitomo Dainippon Pharma announce topline results from a phase 2b study in the U.S.
+evaluating SB623, a regenerative cell medicine for the treatment of patients with chronic
+stroke. Sponsor results announcement. Available online at: https://www.sumitomopharma.com/news/20190129.html (Accessed September 10, 2026).
+
+Yang, B., Hamilton, J. A., Valenzuela, K. S., Bogaerts, A., Xi, X., Aronowski, J., et al. (2017).
+Multipotent adult progenitor cells enhance recovery after stroke by modulating the
+immune response from the spleen. Stem Cells 35, 1290–1302. doi: 10.1002/stem.2600.
+
+Scott, E. Y., Safarian, N., Casasbuenas, D. L., Dryden, M., Tockovska, T., Ali, S., et al.
+(2024). Integrating single-cell and spatially resolved transcriptomic strategies to survey
+the astrocyte response to stroke in male mice. Nat. Commun. 15:1584. doi: 10.1038/
+s41467-024-45821-y.
+
+Yang, Z.-F., Li, L., Qiu, X.-Y., Li, Y.-S., Zheng, J.-J., Dong, Y.-F., et al. (2026). Stageassociated efficacy of systemically administered neural stem cell-derived exosomes in
+ischemic stroke through the prevention of Cx43 degradation. ACS Appl. Mater. Interfaces
+18, 58769–58782. doi: 10.1021/acsami.6c08991
+
+Somaa, F. A., Wang, T. Y., Niclis, J. C., Bruggeman, K. F., Kauhausen, J. A., Guo, H., et al.
+(2017). Peptide-based scaffolds support human cortical progenitor graft integration to
+reduce atrophy and promote functional repair in a model of stroke. Cell Rep. 20,
+1964–1977. doi: 10.1016/j.celrep.2017.07.069.
+
+Yang, J., Zhang, X., Chen, X., Wang, L., and Yang, G. (2017). Exosome mediated delivery
+of miR-124 promotes neurogenesis after ischemia. Mol. Ther.—Nucleic Acids 7, 278–287.
+doi: 10.1016/j.omtn.2017.04.010.
+
+Steinberg, G. K., Kondziolka, D., Wechsler, L. R., Lunsford, L. D., Coburn, M. L.,
+Billigen, J. B., et al. (2016). Clinical outcomes of transplanted modified bone marrow–
+derived mesenchymal stem cells in stroke: a phase 1/2a study. Stroke. 47, 1817–1824. doi:
+10.1161/strokeaha.116.012995.
+
+Zhang, T., Li, D., Guan, Q., An, B., Sun, Y., Wang, Q., et al. (2026). Lineage-biased neural
+stem cell grafting promotes neuronal differentiation and vascular repair in the chronic
+phase of stroke. CNS Neurosci. Ther. 32:e70701. doi: 10.1002/cns.70701
+
+Steinberg, G. K., Kondziolka, D., Wechsler, L. R., Lunsford, L. D., Kim, A. S., Johnson, J. N.,
+et al. (2019). Two-year safety and clinical outcomes in chronic ischemic stroke patients
+after implantation of modified bone marrow–derived mesenchymal stem cells (SB623):
+a phase 1/2a study. J. Neurosurg. 131, 1462–1472. doi: 10.3171/2018.5.jns173147.
+
+Zhang, W., Liu, Y., Wu, Y., Wang, Z., Liu, X., Hu, Q., et al. (2025). ROS-triggered biomimetic hydrogel soft scaffold for ischemic stroke repair. Biomaterials 319:123217. doi:
+10.1016/j.biomaterials.2025.123217.
+Zhang, Q., Wang, Y., Zhu, Z., Ahmed, W., Zhou, D., and Chen, L. (2025). Therapeutic
+potential of injectable supramolecular hydrogels with neural stem cell exosomes and
+hydroxypropyl methylcellulose for post-stroke neurological recovery. Int. J. Nanomed. 20,
+2253–2271. doi: 10.2147/ijn.s505792.
+
+Theodoris, C. V., Xiao, L., Chopra, A., Chaffin, M. D., Al Sayed, Z. R., Hill, M. C., et al.
+(2023). Transfer learning enables predictions in network biology. Nature 618, 616–624.
+doi: 10.1038/s41586-023-06139-9.
+Frontiers in Neuroscience
+
+17
+
+frontiersin.org
+
+

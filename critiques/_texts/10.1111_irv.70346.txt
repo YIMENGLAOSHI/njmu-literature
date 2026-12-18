@@ -1,0 +1,2364 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: false | 全文页眉出现预印本声明（preprint doi）
+# TITLE: A Bayesian Latent-Class Model Framework to Estimate Disease Burden of Respiratory Syncytial Virus in Adults Using Imperfect and Heterogeneous Laboratory Diagnostic Data.
+# JOURNAL: Influenza and other respiratory viruses (2026)
+# DOI: 10.1111/irv.70346
+# AFFILIATIONS: Key Laboratory of Public Health Safety and Emergency Prevention and Control Technology of Higher Education Institutions in Jiangsu Province, Nanjing Medical University, Nanjing, China. | Centre for Global Health, Usher Institute, University of Edinburgh, Edinburgh, UK. | Department of Biostatistics, National Vaccine Innovation Platform, School of Public Health, Nanjing Medical University, Nanjing, | Department of Epidemiology, National Vaccine Innovation Platform, School of Public Health, Nanjing Medical University, Nanjing, China. | Key Laboratory of Public Health Safety and Emergency Prevention and Control Technology of Higher Education Institutions in Jiangsu Province, Nanjing Medical University, Nanjing, China. | Centre for Global Health, Usher Institute, University of Edinburgh, Edinburg
+# MATCHED: 王昕(公共卫生学院/,high); 李有(公共卫生学院/,high)
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+1
+
+A Bayesian latent-class model framework to estimate disease burden of respiratory
+
+2
+
+syncytial virus using imperfect and heterogeneous laboratory diagnostic data
+
+3
+
+Bingbing Cong1,2; Durga Kulkarni3; Han Zhang1,2; Caini Wang1,2; Elizabeth Begier4; Caihua Liang5;
+
+4
+
+Andrew Vyse6; Sonal Uppal5; Xin Wang2,3,7,*; Harish Nair1,3; You Li1,2,3,8,*
+
+5
+
+1. Department of Epidemiology, National Vaccine Innovation Platform, School of Public Health,
+
+6
+
+Nanjing Medical University, Nanjing, China
+
+7
+
+2. Key Laboratory of Public Health Safety and Emergency Prevention and Control Technology of
+
+8
+
+Higher Education Institutions in Jiangsu Province, Nanjing Medical University, Nanjing, China
+
+9
+
+3. Centre for Global Health, Usher Institute, University of Edinburgh, Edinburgh, UK
+
+10
+
+4. Pfizer Vaccines, Dublin, Ireland
+
+11
+
+5. Pfizer Inc., Collegeville, PA, USA.
+
+12
+
+6. Pfizer UK Ltd, Tadworth, UK.
+
+13
+
+7. Department of Biostatistics, National Vaccine Innovation Platform, School of Public Health,
+
+14
+15
+16
+
+Nanjing Medical University, Nanjing, China
+8. Changzhou Third People's Hospital, Changzhou Medical Center, Nanjing Medical University,
+Changzhou, China
+
+17
+
+* Correspondence to: Prof. You Li ([email-redacted]), Department of Epidemiology, National
+
+18
+
+Vaccine Innovation Platform, School of Public Health, Nanjing Medical University, Nanjing, China
+
+19
+
+211166; Prof. Xin Wang ([email-redacted]), Department of Biostatistics, National Vaccine
+
+20
+
+Innovation Platform, School of Public Health, Nanjing Medical University, Nanjing, China.
+
+1
+
+NOTE: This preprint reports new research that has not been certified by peer review and should not be used to guide clinical practice.
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+21
+
+Abstract
+
+22
+
+Background: Accurate estimation of respiratory syncytial virus (RSV) disease burden is challenged
+
+23
+
+by the imperfect testing performance that varies by clinical specimens, diagnostic tests, and
+
+24
+
+timing of specimen collection. Although the use of multiple testing approaches (such as testing
+
+25
+
+multiple clinical specimens or additional diagnostic tests) could increase the RSV detection, there
+
+26
+
+is absence of a modelling framework to fully incorporate the complexity of heterogeneous
+
+27
+
+diagnostic data. In this study, we proposed a novel Bayesian latent class model that accounted for
+
+28
+
+heterogeneous data on the number of RSV tests and variable specimen collection time among
+
+29
+
+individual patients, imperfect testing sensitivity and specificity of different combinations of
+
+30
+
+clinical specimen and diagnostic test (i.e., testing approaches), and RSV seasonality.
+
+31
+
+Methods: Using simulated datasets consisting of four different testing approaches that mimic
+
+32
+
+real-world RSV epidemiologic characteristics in the UK under different sample size and testing
+
+33
+
+practice scenarios, we assessed the model performance in estimating RSV disease burden as the
+
+34
+
+annual RSV positive proportion in lower respiratory tract infection (LRTI) cases across three
+
+35
+
+respiratory seasons (August 2021 to July 2024) in four adult age groups: 18 to 49 years, 50 to 64
+
+36
+
+years, 65 to 74 years and ≥ 75 years.
+
+37
+
+Results: We demonstrated that model performance increased substantially with increased
+
+38
+
+sample size, achieving over 80% in accuracy at a sample size of 30,000 tests and 95% in accuracy
+
+39
+
+at a sample size of 60,000 tests; by contrast, smaller sample size could lead to severe
+
+40
+
+over-estimation of the RSV disease burden. In comparison with the existing approaches, both the
+
+41
+
+naïve model and the multiplier model systematically under-estimated the RSV disease burden
+
+42
+
+regardless of sample size. The Bayesian model yielded more accurate estimates when the sample
+
+43
+
+size reached 30,000 tests or more; its advantage over the other two models was even more
+
+44
+
+pronounced if the number of testing approaches reduced to 3.
+
+45
+
+Conclusion: The findings above suggest that the proposed Bayesian model provides a robust
+
+46
+
+framework for estimating RSV burden by integrating complex, individual-level testing data when
+
+47
+
+fitting with sufficient input data, offering a critical tool for generating more accurate RSV disease
+
+48
+
+burden estimates to inform national immunisation policies.
+2
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+49
+
+Keywords: sensitivity; latent class; Bayesian inference; hierarchical model; disease burden;
+
+50
+
+respiratory syncytial virus.
+
+51
+
+Key messages
+
+52
+
+We aimed to develop and validate a novel Bayesian latent-class model to accurately
+
+53
+
+estimate RSV disease burden by accounting for variability in test sensitivity and specificity,
+
+54
+
+sampling timing, individual testing patterns, and RSV seasonality that conventional naive
+
+55
+
+and multiplier models fail to fully account for.
+
+56
+
+Our Bayesian model demonstrated significantly higher accuracy in estimating RSV burden
+
+57
+
+with increased sample size (over 80% at 30,000 tests, over 95% at 60,000 tests),
+
+58
+
+outperforming naïve and multiplier models that systematically underestimated RSV burden
+
+59
+
+regardless of sample size, with its advantage being more pronounced when the number of
+
+60
+
+testing approaches was reduced.
+
+61
+
+This model provides a robust, flexible analytical framework for integrating heterogeneous
+
+62
+
+diagnostic data to generate accurate RSV burden estimates, which is critical for informing
+
+63
+
+RSV immunisation strategies, prioritising high-risk populations, and optimising public health
+
+64
+
+interventions to reduce the impact of RSV-related lower respiratory tract infections.
+
+3
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+65
+
+Introduction
+
+66
+
+Respiratory syncytial virus (RSV) is an important cause of lower respiratory tract infection (LRTI) in
+
+67
+
+older adults1 and younger adults with underlying comorbidities2. However, there is substantial
+
+68
+
+uncertainty regarding the “true” RSV burden in these populations, including both RSV cases
+
+69
+
+detected by existing standard-of-care testing and cases missed that could be identified through
+
+70
+
+additional salvage testing3. As three adult RSV vaccines (including RSVPreF3, GSK; RSVPreF, Pfizer
+
+71
+
+and mRNA-1345, Moderna) are now licensed and being introduced into national immunisation
+
+72
+
+programmes globally, primarily focussing on older adults aged ≥75 years4,5, adults 50 to 75 years
+
+73
+
+with underlying medical conditions4,6, and care home residents6, there is an urgent need to
+
+74
+
+accurately estimate RSV disease burden in adults in order to inform the evidence for broadening
+
+75
+
+the scope (including lowering the age thresholds, identifying risk groups etc.) and optimising the
+
+76
+
+immunisation strategy.
+
+77
+
+However, accurate direct estimation of RSV disease burden in adults is challenging due to several
+
+78
+
+reasons. Firstly, adults are less likely to undergo RSV testing than children in clinical practice,
+
+79
+
+resulting in potential underdiagnosis in the adult population7. Secondly, even when RSV testing is
+
+80
+
+conducted, the relatively low viral loads in RSV-infected adults compared to children could lead
+
+81
+
+to false negative results and subsequent under-detection8; previous meta-analyses reported that
+
+82
+
+compared to a single RT-PCR test of nasal or nasopharyngeal swab, addition of another specimen
+
+83
+
+paired serology would increase the detection of RSV by 42% in adults whereas the increase in
+
+84
+
+children was limited9,10. The third challenge is the rapid decline of viral loads following the first
+
+85
+
+five days after symptom onset, leading to a lower sensitivity when specimen collection was not
+
+86
+
+conducted in time11. Moreover, studies that collected four specimens, nasopharyngeal swab,
+
+87
+
+saliva, sputum and serum (for serology) showed that each of the specimen types added unique
+
+88
+
+RSV detections12,13; compared to nasopharyngeal swab alone, RSV detection was 112% higher
+
+89
+
+when all four specimens were combined12. These challenges inherent to limited laboratory
+
+90
+
+testing highlight the need for appropriate statistical adjustment for a better understanding of the
+
+91
+
+RSV disease burden in adults.
+
+92
+4
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+93
+
+To adjust for the potential under-estimation of RSV disease burden, existing studies have applied
+
+94
+
+multipliers at the population level to upscale the RSV incidence. For example, McLaughlin and
+
+95
+
+colleagues applied a multiplier of 1.5 to account for the under-detection when using
+
+96
+
+nasopharyngeal specimen alone compare to adding sputum or serology14. Likewise, in a
+
+97
+
+systematic review and meta-analysis, Li and colleagues developed a two-step approach to adjust
+
+98
+
+for the use of clinical specimens and diagnostic tests in different studies, resulting an average
+
+99
+
+multiplier of 2.215. The US CDC also developed a multiplier method to adjust for case
+
+100
+
+under-ascertainment due to testing practices over time and test sensitivity16. However, the use of
+
+101
+
+multipliers in these studies over-simplified the adjustment by omitting a number of potentially
+
+102
+
+important factors. First, all adjustments were conducted at the study or population level rather
+
+103
+
+than at the individual level, thus not accounting for the potential heterogeneity in specimen
+
+104
+
+collection time and testing approaches among individuals. Second, existing multi-specimen
+
+105
+
+studies assumed that all RSV cases could have been identified by the prespecified gold standard
+
+106
+
+such as the combination of four specimens (e.g., nasopharyngeal swab, saliva, sputum and serum)
+
+107
+
+while it was possible that adding an additional further specimen could yield additional RSV
+
+108
+
+detection (e.g., bronchoalveolar lavage), leading to underestimation of the true disease burden.
+
+109
+
+Third, although it was well acknowledged that the specificity of RSV diagnostic tests was close to
+
+110
+
+100%, use of a single upscaling factor without adjusting for false positive means that the existing
+
+111
+
+studies theoretically over-estimated the RSV disease burden, particularly when RSV circulation
+
+112
+
+was low (leading to a lower positive predictive value of RSV tests).
+
+113
+
+To overcome these challenges, we proposed a novel Bayesian latent-class model framework to
+
+114
+
+explicitly account for heterogeneous data on the number of RSV tests and specimen collection
+
+115
+
+time at the individual level while adjusting for imperfect sensitivity and specificity of different
+
+116
+
+clinical specimens and diagnostic tests as well as RSV seasonality. By simulating datasets under
+
+117
+
+different sample size and testing practice scenarios, we aimed to assess the accuracy of the
+
+118
+
+model and identify scenarios where the model could be applied to yield robust estimates of RSV
+
+119
+
+disease burden.
+
+5
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+120
+
+Materials and methods
+
+121
+
+Proposed model
+
+122
+
+The proposed model included a latent class analysis indicating RSV infection status of an
+
+123
+
+individual
+
+124
+
+probability of RSV infection was determined by the internal factor of age  (as four age groups:
+
+125
+
+18 to 49 years, 50 to 64 years, 65 to 74 years and ≥ 75 years) and the external factor of RSV
+
+126
+
+circulating strength denoted as calendar month  for a specific year to account for RSV
+
+127
+
+seasonality;  , represented the proportion of RSV infection among LRTI cases in a given age
+
+128
+
+group  and month  among the study population and was the key parameter for estimating
+
+129
+
+RSV disease burden. The corresponding formula is given below:
+
+who met the criteria for RSV testing (e.g., with LRTI). Here, we assumed that the
+
+
+
+130
+
+ ~
+
+ 
+
+,  1
+
+131
+
+Individual
+
+might provide up to four different specimens for RSV diagnostic tests (referred to as
+
+132
+
+testing approach ) with likely time lag in specimen collection resulting in time-varying sensitivity;
+
+133
+
+here, we used the term peak sensitivity for referring the maximum sensitivity of a testing
+
+134
+
+approach , denoted as  , and used the term relative sensitivity for referring to the change
+
+135
+
+of sensitivity over specimen collection time denoted as  ; we assumed that specificity
+
+136
+
+remained constant. Then the RSV positivity result  by a specific testing approach  in an
+
+137
+
+individual
+
+
+
+could be denoted as:
+
+ ~          ,  1     1    2
+ is an unknown parameter for inference; for the specimen
+
+138
+
+Here, peak sensitivity
+
+139
+
+collection time, we prespecified four time slots, [0, 2], (2, 5], (5, 6] and (6, 14] days after
+
+140
+
+presentation to the health-care, with the corresponding relative sensitivity  assumed to be 1,
+
+141
+
+0.8, 0.6 and 0.5, respectively; specificity
+
+142
+
+known and fixed at 0.998, based on the reported high specificity of existing RSV molecular testing
+
+143
+
+approaches9.
+
+144
+
+Therefore, the annual disease burden for a season , as the number of RSV-associated LRTI cases,
+
+ for each testing approach was assumed to be
+
+6
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+145
+
+could be estimated by totalling up the number of RSV-associated LRTI cases across the 12 months,
+
+146
+
+as follows –
+
+ ,   ,   
+,
+
+
+147
+
+（3）
+
+Lastly, the annual proportion of RSV in LRTI cases for that season could be calculated as:
+
+
+,
+
+
+
+ ,
+∑
+
+
+
+
+,
+
+4
+
+148
+
+Simulation
+
+149
+
+To enhance the real-world applicability of the model framework, we selected to simulate RSV
+
+150
+
+testing datasets across three respiratory seasons (August 1, 2021 to July 31, 2024) using adults in
+
+151
+
+the UK as the population under study, and derived parameters from real-world evidence in the
+
+152
+
+UK for the contemporaneous period. We defined each season as 12 calendar months from
+
+153
+
+August 1 to July 31 of the following year given that RSV epidemics usually occurred during the
+
+154
+
+autumn and winter months in the UK17. Detailed parameters and specifications for the simulated
+
+155
+
+datasets are summarised in Table 1. Briefly, we referred to the AvonCAP multi-specimen study18
+
+156
+
+that applied four RSV testing approaches among adults hospitalised due to LRTI for parameters
+
+157
+
+regarding distribution of number of RSV testing approaches across LRTI cases; we referred to
+
+158
+
+surveillance data in the UK19 for the distribution of LRTI cases by calendar month and a published
+
+159
+
+study20 on age-specific LRTI hospitalisation rate for the distribution of LRTI cases by age group.
+
+160
+
+The true values of parameters for inference for generating simulated datasets included the peak
+
+161
+
+sensitivity of the four tests, which were hypothetically set as 80%, 70%, 60%, and 50%,
+
+162
+
+representing the plausible range of sensitivity, and the age- and calendar-month specific RSV
+
+163
+
+positive proportions, which were calibrated to real-world evidence on RSV activity during the
+
+164
+
+simulation time period in the UK, ranging from 0 to 39.7% (details in Text S1 and Figure S1,
+
+165
+
+appendix).
+
+166
+
+To account for the potential variability around testing practices, specifically how the number of
+
+167
+
+tests across different testing approaches and months of a year were determined, we considered a
+7
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+168
+
+total of five testing practice scenarios, including one main scenario that assumed the number of
+
+169
+
+tests was proportional to the sensitivity of the test (i.e., tests with greater sensitivity were used
+
+170
+
+more frequently) and proportional to the number of LRTI patients per month (i.e., individuals had
+
+171
+
+the same chance of receiving the test regardless of calendar month), and four alternative
+
+172
+
+scenarios (detailed in Table 1 and Figure S2). For each testing practice scenario, we considered a
+
+173
+
+total of seven sample size scenarios, defined as the number of LRTI patients receiving at least one
+
+174
+
+RSV test: 2,500, 5,000, 7,500, 10,000, 15,000, 20,000 and 30,000; for all sample size scenarios, we
+
+175
+
+assumed that the total number of RSV tests was twice the number of LRTI patients.
+
+176
+
+For each combination of testing practice scenarios and sample size scenarios, we simulated four
+
+177
+
+datasets; the total number of simulated datasets was 5 testing practice scenarios * 7 sample size
+
+178
+
+scenarios * 4 datasets per scenario = 140.
+
+179
+
+Bayesian inference
+
+180
+
+For all simulated datasets, we implemented Bayesian inference through the Stan software. We
+
+181
+
+used non-informative beta distribution priors for inferring unknown parameters, including the
+
+182
+
+age- and calendar-month specific RSV positive proportion, and the peak sensitivity of testing
+
+183
+
+approaches, as follows –
+, ~
+
+#$ 1,1 5
+
+ ~ #$1,1 6
+184
+
+Model parameters were estimated by using the No-U-Turn sampler of Hamiltonian Monte Carlo
+
+185
+
+implemented through the rstan package21 in R 4.2.1. For each scenario, we ran the same model
+
+186
+
+with 6,000 iterations and a burn-in period of 3,000 iterations, in each of 4 chains. Convergence
+
+187
+
+was assessed using Rhat estimates (Rhat < 1.05 indicating convergence) and visually through
+
+188
+
+trace plots.
+
+189
+
+Model assessment
+
+190
+
+We assessed the model calibration performance using the slope of the calibration curve between
+
+191
+
+the pre-specified true values and Bayesian model estimates, fitted with linear regression models
+8
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+192
+
+with no intercepts; perfect calibration is indicated by a slope of 1, whereas a slope above 1
+
+193
+
+indicates over-estimation of parameters and a slope below 1 indicates under-estimation. We also
+
+194
+
+assessed whether the estimated 95% credible intervals (CrIs) contained the true value for each
+
+195
+
+simulated dataset, and compared the proportion of estimates that contained the true value
+
+196
+
+across different scenarios; when the estimated CrIs did not contain the true value, we further
+
+197
+
+defined under-estimation [over-estimation] as the estimated CrIs being below [above] the true
+
+198
+
+value. The assessment above was conducted for each parameter for inference, 
+
+199
+
+as well as the annual proportion of RSV,  , . The full workflow is summarised in Figure 1.
+
+200
+
+Comparison with existing approaches
+
+201
+
+We further compared the Bayesian model estimates with those obtained by the existing
+
+202
+
+approaches, namely the naïve approach and the multiplier approach.
+
+203
+
+For the naïve approach, no adjustments were made according to the specific testing status of an
+
+204
+
+individual; an individual who tested positive for RSV from any of the testing approaches was
+
+205
+
+regarded as positive and an individual who tested negative for RSV from all testing approaches
+
+206
+
+available was regarded as negative. As in the Bayesian model, we first estimated the RSV positive
+
+207
+
+proportion for each calendar month per age group,  , , and then followed formula (3) and (4)
+
+208
+
+to estimate the age-specific annual RSV positive proportion.
+
+209
+
+For the multiplier approach, we regarded individuals who received all the four testing approaches
+
+210
+
+and tested positive for RSV from any of these approaches as a “practical” gold standard (differing
+
+211
+
+from the “true” gold standard as the four approaches might have missed RSV infected cases), and
+
+212
+
+estimated the practical sensitivity of each possible combination of testing approaches by the
+
+213
+
+ratio of RSV positive proportion among patients who received that combination of tests and
+
+214
+
+those who received all the tests (Table S1, appendix). The reciprocal of the practical sensitivity
+
+215
+
+estimates was then used as multipliers to upscale the RSV positive proportion to yield the RSV
+
+216
+
+positive proportion for each calendar month per age group ( , ), and the age-specific annual
+
+217
+
+RSV positive proportion as done in the naive approach.
+
+218
+
+As an exploratory analysis, we reduced the number of testing approaches to 3 (retaining testing
+9
+
+ and  ,
+
+
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+219
+
+approaches 1, 2, and 3) and repeated the comparison above under the same sample size
+
+220
+
+scenarios.
+
+221
+
+Results
+
+222
+
+Description of simulated datasets
+
+223
+
+The true RSV positive proportion in the simulated datasets varied from 4.8% to 6.5% in adults
+
+224
+
+aged 18 to 49 years; 4.4% to 10.1% in adults aged 50 to 64 years; 4.1% to 9.9% in adults aged 65
+
+225
+
+to 74 years; and 3.4% to 14.8% in adults aged ≥ 75 years, across the three seasons. Overall, the
+
+226
+
+observed nominal positive proportions, defined as the presence of any positive test results, were
+
+227
+
+generally lower than the corresponding true positive proportions (Table 2).
+
+228
+
+Model performance
+
+229
+
+Under the main testing practice scenario for the Bayesian model, the calibration curve revealed a
+
+230
+
+marked improvement in model calibration performance with increasing sample size. The
+
+231
+
+modelled peak sensitivity for four tests closely aligned with the true values when sample size
+
+232
+
+reached 20,000 tests, with a calibration slope ranging from 0.81 to 0.97 for all testing approaches.
+
+233
+
+In contrast, insufficient sample size could lead to severely underestimated sensitivity (Figure 2).
+
+234
+
+Accordingly, the age- and calendar-month specific RSV positive proportion also demonstrated
+
+235
+
+better calibration as sample size increased, with a calibration slope decreasing from 3.60 to 1.07.
+
+236
+
+Overall, over-estimation was observed more frequently than under-estimation. When the sample
+
+237
+
+size was 20,000 tests, the proportion of over- or under-estimation fell below 5%, which further
+
+238
+
+decreased as the sample size increased (Figure 3).
+
+239
+
+Similar patterns were observed when aggregating the RSV positive proportion annually by age
+
+240
+
+group. When the sample size increased to 30,000 tests, the proportion of accurate estimation
+
+241
+
+reached 80%; the proportion of accurate estimation further increased to 95% at a sample size of
+
+242
+
+60,000 tests (Figure 4).
+
+243
+
+Additional analyses that used alternative testing practice scenarios yielded findings consistent
+
+244
+
+with the main scenario (Figures S6–11, appendix). In the exploratory analysis that retained 3
+10
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+245
+
+testing approaches, we found similar patterns for the age- and season-specific RSV positive
+
+246
+
+proportion (Figure S15, appendix).
+
+247
+
+Comparison with existing approaches
+
+248
+
+Across the four age groups, the naive model had consistent under-estimation across all sample
+
+249
+
+sizes, with the ratios of model estimates to the true values ranging from 0.38 to 0.88. Although
+
+250
+
+the multiplier model showed moderate improvement in estimating annual RSV positive
+
+251
+
+proportion, under-estimation persisted across all sample size scenarios. Compared to the existing
+
+252
+
+two approaches, the Bayesian model exhibited severe over-estimation at small sample sizes (≤
+
+253
+
+15,000 tests); as sample size increased to 30,000 tests, the model demonstrated superior
+
+254
+
+accuracy compared to the other two approaches (Figure 5). Stratified analyses by seasons
+
+255
+
+revealed a consistent finding with the three-season aggregated results (Figures S12–14,
+
+256
+
+appendix). When reducing the number of testing approaches to 3, the advantage of the Bayesian
+
+257
+
+model was even more pronounced when the sample size was 30,000 tests or above (Figure S16,
+
+258
+
+appendix).
+
+259
+
+Discussion
+
+260
+
+We developed a novel Bayesian latent-class model to systematically address critical challenges in
+
+261
+
+estimating RSV disease burden from laboratory testing data, including variability in clinical
+
+262
+
+specimens, diagnostic tests, specimen collection time, and individual testing patterns. Through a
+
+263
+
+series of scenario analyses that closely matched the real-world RSV epidemiologic characteristics
+
+264
+
+of real-world data, we found that the Bayesian model performance improved with an increase in
+
+265
+
+sample size. When the sample size reached 30,000 tests or more, the Bayesian model
+
+266
+
+demonstrated high accuracy in estimating annual RSV positive proportion in LRTI cases across all
+
+267
+
+age groups and seasons, superior to the existing naïve model and multiplier model, both of which
+
+268
+
+systematically under-estimated the RSV disease burden irrespective of sample size. Furthermore,
+
+269
+
+the proposed Bayesian model suggested improved RSV disease burden estimation with large and
+
+270
+
+heterogeneous RSV diagnostic data.
+
+271
+
+As expected, the conventional naïve approach consistently under-estimated RSV positive
+11
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+272
+
+proportions across all sample sizes, reflecting the well-documented limitation that it relied solely
+
+273
+
+on nominal test results without accounting for imperfect test sensitivity or heterogeneous tests
+
+274
+
+among individuals. While the multiplier approach showed moderate improvement by
+
+275
+
+incorporating individual-level adjustment for imperfect test sensitivity, it failed to eliminate
+
+276
+
+under-estimation bias as it relied on a “practical” gold standard (i.e., individuals with positive
+
+277
+
+tests out of a finite number of tests), which was not 100% sensitive. Furthermore, the multiplier
+
+278
+
+approach could not account for the varied specimen collection time of individuals, leading to
+
+279
+
+more uncertainty when variations in specimen collection time were substantial among the
+
+280
+
+individual patients.
+
+281
+
+Compared to the two existing approaches, the proposed Bayesian model could simultaneously
+
+282
+
+effectively account for imperfect sensitivity and specificity of different testing approaches, and
+
+283
+
+varied testing patterns in terms of the number of testing approaches and specimen collection
+
+284
+
+time among individual patients. However, the full adjustment of all factors above was limited by
+
+285
+
+sample size. We showed that the estimation could be severely biased upwards when the sample
+
+286
+
+size was small (≤15,000 tests across three seasons); specifically, the model could not reliably
+
+287
+
+attribute a low number of detected RSV cases to imperfect test sensitivity versus a truly low level
+
+288
+
+of RSV prevalence in the case of sparse data. As the sample size increased to 30,000 tests or more,
+
+289
+
+the Bayesian model could effectively separate these factors, mitigate the bias and demonstrate
+
+290
+
+its robustness for real-world data with complex measurement errors22,23.
+
+291
+
+This assessment above provides a critical practical guideline for the design of studies applying
+
+292
+
+multiple testing approaches to understand disease burden of a pathogen such as RSV with
+
+293
+
+imperfect testing performance: a minimum of 15,000 tests (corresponding to 7,500 patients)
+
+294
+
+should be considered and the sample size is ideally above 30,000 tests (corresponding to 15,000
+
+295
+
+patients) for yielding a robust estimation of the disease burden. When necessary, additional
+
+296
+
+simulation and evaluation exercises as in this study might be used to estimate the appropriate
+
+297
+
+sample size when the key parameters or assumptions such as the prevalence of RSV and the test
+
+298
+
+sensitivity vary substantially from those used in this study. For the less ideal scenario of
+
+299
+
+insufficient sample size in a study applying multiple testing approaches, the multiplier approach
+12
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+300
+
+might be used as a conservative estimation of the disease burden provided that all innate
+
+301
+
+limitations of the approach are well acknowledged.
+
+302
+
+A primary strength of this study lies in the comprehensiveness of the model design,
+
+303
+
+complementing and extending existing research on RSV disease burden estimation methods.
+
+304
+
+Through explicit assessment of the model performance and comparison with conventional
+
+305
+
+approaches (naïve and multiplier approaches), this study demonstrated the issue of
+
+306
+
+under-estimation in the conventional approaches and the advantages of the Bayesian model
+
+307
+
+under specific conditions. At the time of drafting our manuscript, a Bayesian latent-class analysis
+
+308
+
+model framework was published that accounted for imperfect test sensitivity and specificity of
+
+309
+
+multiple testing approaches to infer true prevalence18; however, the authors did not account for
+
+310
+
+the variations of test sensitivity by specimen collection time, as was done in our study.
+
+311
+
+Our study has several limitations. First, by assuming a fixed and near-perfect specificity, our
+
+312
+
+model prioritised statistical power for the estimation of sensitivity across different testing
+
+313
+
+approaches. While high specificity is well accepted for molecular assays, cross-contamination or
+
+314
+
+non-specific amplification in practice can lead to false positives24. Second, parameters regarding
+
+315
+
+the relative sensitivity according to the time of specimen were pre-specified based on previous
+
+316
+
+literature11; although such pre-specification reflects the general understanding of declining viral
+
+317
+
+titers, the true values of these factors may vary by individual characteristics, treatment and
+
+318
+
+co-infection status. An alternative approach for improvement was to model relative sensitivity as
+
+319
+
+a function of time since symptom onset based on longitudinal data of specimen collection, as
+
+320
+
+undertaken in a study on SARS-CoV-2 positivity over time25. Third, while our model accounted for
+
+321
+
+time varying specimen collection, it did not account for the time interval between sample
+
+322
+
+collection and laboratory testing. We assumed that all samples were tested immediately
+
+323
+
+following collection, thereby neglecting the potential degradation of viral RNA and the
+
+324
+
+consequent reduction in detectable viral loads over time. However, such degradation has recently
+
+325
+
+been shown to be minimal26. Finally, the model focused on the general patients with LRTI and did
+
+326
+
+not account for individual-level risk factors other than age in determining the RSV positive
+
+327
+
+proportion in a given calendar month, such as comorbidities27.
+13
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+328
+
+Conclusion and Public Health Implications
+
+329
+
+In summary, a novel Bayesian latent-class model was developed and validated to address the
+
+330
+
+complex biases that arise in real-world RSV burden estimation using laboratory testing data. The
+
+331
+
+model explicitly accounts for imperfect and varying sensitivity across diagnostic approaches,
+
+332
+
+heterogeneous individual testing patterns, and temporal trends in viral detection. While
+
+333
+
+conventional naïve and multiplier methods consistently underestimated RSV burden, the
+
+334
+
+proposed Bayesian framework produced accurate and robust estimates when applied to
+
+335
+
+sufficiently large datasets, specifically, when sample sizes reached 30,000 tests (corresponding to
+
+336
+
+15,000 patients) or more. Under such conditions, the model effectively disentangled true
+
+337
+
+infection prevalence from measurement error, providing a more reliable basis for epidemiological
+
+338
+
+inference. These findings establish a principled, flexible, and transparent analytical approach for
+
+339
+
+integrating multi-source diagnostic data, setting a new standard for respiratory pathogen burden
+
+340
+
+estimation in heterogeneous testing environments and supporting more rational vaccine
+
+341
+
+strategies and public health decision-making.
+
+342
+
+Ethics approval
+
+343
+
+Ethics approval is not required for statistical simulation studies.
+
+344
+
+Author contributions
+
+345
+
+YL conceptualised the study, with contributions from HN and XW. BC led data collection, cleaning
+
+346
+
+and analysis with contributions from DK, HZ and CW. YL, HN and XW provided critical oversight to
+
+347
+
+data analysis and interpretation. BC wrote the first draft of the manuscript. All other authors
+
+348
+
+contributed to data interpretation, and critically reviewed the manuscript. All authors read and
+
+349
+
+approved the final manuscript and were responsible for the decision to submit the manuscript
+
+350
+
+for publication.
+
+351
+
+Conflicts of interest
+
+352
+
+YL is an employee of Nanjing Medical University, which was a paid consultant to Pfizer in
+
+353
+
+connection with the conduct of the submitted work and development of this manuscript; YL
+
+354
+
+reports grants from WHO, GSK, and MSD (all to institution), consulting fees from WHO, and
+14
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+355
+
+support from Pfizer, MSD and Sanofi for attending meetings, outside the submitted work. HN is
+
+356
+
+an employee of the University of Edinburgh, which received funding from Pfizer for the submitted
+
+357
+
+work; HN reports grants from WHO, the Innovative Medicines Initiative, the National Institute for
+
+358
+
+Health Research, MSD, Pfizer, and Icosavax / AstraZeneca; and personal fees from the Gates
+
+359
+
+Foundation, Pfizer, GSK, Merck, Icosavax/ AstraZeneca, and Sanofi outside the submitted work.
+
+360
+
+EB, CL, AV and SU are Pfizer employees and may own Pfizer stock. All other authors declared that
+
+361
+
+they have no competing interests.
+
+362
+
+Disclosure Statement
+
+363
+
+The study data used was the outcome of collaboration between University of Bristol and Pfizer.
+
+364
+
+University of Bristol was the study sponsor, and Pfizer is the funder.
+
+365
+
+Data availability
+
+366
+
+The simulated data and code used in this analysis can be found in the following GitHub repository:
+
+367
+
+https://github.com/cbb666/RSV_burden_bayesianStan.
+
+368
+
+Use of artificial intelligence (AI) tools
+
+369
+
+No AI tools were used in preparing this manuscript.
+
+15
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+370
+
+Reference
+
+371
+372
+373
+
+1.
+
+Cong B, Dighero I, Zhang T, Chung A, Nair H, Li Y. Understanding the age spectrum of
+respiratory syncytial virus associated hospitalisation and mortality burden based on
+statistical modelling methods: a systematic analysis. BMC Med. 2023 June 26;21(1):224.
+
+374
+375
+
+2.
+
+Branche AR, Saiman L, Walsh EE, et al. Incidence of Respiratory Syncytial Virus Infection
+Among Hospitalized Adults, 2017-2020. Clin Infect Dis. 2022 Mar 23;74(6):1004–1011.
+
+376
+377
+
+3.
+
+Rozenbaum MH, Begier E, Kurosky SK, et al. Incidence of respiratory syncytial virus infection
+in older adults: Limitations of current data. Infect Dis Ther. 2023 May 23;12(6):1487–1504.
+
+378
+379
+380
+
+4.
+
+CDC. RSV vaccine guidance for adults [Internet]. Respiratory Syncytial Virus Infection (RSV)
+2025 [cited 2025 Dec 23]. Available from:
+https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html
+
+381
+382
+
+5.
+
+RSV vaccine [Internet]. nhs.uk 2024 [cited 2025 Dec 23]. Available from:
+https://www.nhs.uk/vaccinations/rsv-vaccine/
+
+383
+384
+
+6.
+
+Recommendations by the standing committee on vaccination (STIKO) at the robert koch
+institute – 2025.
+
+385
+386
+387
+
+7.
+
+Rozenbaum MH, Judy J, Tran D, Yacisin K, Kurosky SK, Begier E. Low levels of RSV testing
+among adults hospitalized for lower respiratory tract infection in the united states. Infect
+Dis Ther. 2023 Jan 27;12(2):677–685.
+
+388
+389
+390
+
+8.
+
+Li K, Bont LJ, Weinberger DM, Pitzer VE. Relating in vivo respiratory syncytial virus infection
+kinetics to host infectiousness in different age groups. J Infect Dis. 2025 Sept
+15;232(3):691–699.
+
+391
+392
+393
+
+9.
+
+Onwuchekwa C, Moreo LM, Menon S, et al. Underascertainment of Respiratory Syncytial
+Virus Infection in Adults Due to Diagnostic Testing Limitations: A Systematic Literature
+Review and Meta-analysis. J Infect Dis. 2023 Jan 20;228(2):173–184.
+
+394
+395
+396
+
+10.
+
+Onwuchekwa C, Atwell J, Moreo LM, et al. Pediatric Respiratory Syncytial Virus Diagnostic
+Testing Performance: A Systematic Review and Meta-analysis. J Infect Dis. 2023 June
+7;228(11):1516–1527.
+
+397
+398
+399
+
+11.
+
+Walsh EE, Peterson DR, Kalkanoglu AE, Lee FE-H, Falsey AR. Viral shedding and immune
+responses to respiratory syncytial virus infection in older adults. J Infect Dis. 2013 May
+1;207(9):1424–1432.
+
+400
+401
+402
+
+12.
+
+Begier E, Aliabadi N, Ramirez JA, et al. Detection by nasopharyngeal swabs alone
+underestimates respiratory syncytial virus–related hospitalization incidence in adults: The
+multispecimen study’s final analysis. J Infect Dis. 2025 Apr 18;232(1):e126–e136.
+
+403
+404
+405
+
+13.
+
+Ramirez J, Carrico R, Wilde A, et al. Diagnosis of respiratory syncytial virus in adults
+substantially increases when adding sputum, saliva, and serology testing to nasopharyngeal
+swab RT-PCR. Infect Dis Ther. 2023 May 6;12(6):1593–1603.
+16
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+406
+407
+408
+
+14.
+
+McLaughlin JM, Khan F, Begier E, Swerdlow DL, Jodar L, Falsey AR. Rates of Medically
+Attended RSV Among US Adults: A Systematic Review and Meta-analysis. Open Forum
+Infect Dis. 2022 June 17;9(7):ofac300.
+
+409
+410
+411
+
+15.
+
+Li Y, Kulkarni D, Begier E, et al. Adjusting for Case Under-Ascertainment in Estimating RSV
+Hospitalisation Burden of Older Adults in High-Income Countries: a Systematic Review and
+Modelling Study. Infect Dis Ther. 2023 Apr;12(4):1137–1149.
+
+412
+413
+414
+
+16.
+
+Havers FP, Whitaker M, Melgar M, et al. Burden of respiratory syncytial virus-associated
+hospitalizations in US adults, october 2016 to september 2023. JAMA Netw Open. 2024 Nov
+13;7(11):e2444756.
+
+415
+416
+417
+
+17.
+
+Hak SF, Sankatsing VDV, Wildenbeest JG, et al. Burden of RSV infections among young
+children in primary care: A prospective cohort study in five european countries (2021-23).
+Lancet Respir Med. 2025 Feb;13(2):153–165.
+
+418
+419
+420
+
+18.
+
+Lihou K, Challen R, Chatzilena A, et al. Improving the accuracy of respiratory syncytial virus
+(RSV) incidence estimates among hospitalised adults in bristol, UK. BMC Infect Dis. 2025
+Aug 21;25(1):1050.
+
+421
+422
+
+19.
+
+UKHSA data dashboard [Internet]. [cited 2025 June 27]. Available from:
+https://ukhsa-dashboard.data.gov.uk
+
+423
+424
+425
+426
+
+20.
+
+Hyams C, Begier E, Garcia Gonzalez M, et al. Incidence of acute lower respiratory tract
+disease hospitalisations, including pneumonia, among adults in bristol, UK, 2019, estimated
+using both a prospective and retrospective methodology. BMJ Open. 2022
+June;12(6):e057464.
+
+427
+428
+
+21.
+
+About the stan project [Internet]. Stan [cited 2025 Aug 14]. Available from:
+https://mc-stan.org/about/
+
+429
+430
+
+22.
+
+Albert PS, Dodd LE. A cautionary note on the robustness of latent class models for
+estimating diagnostic error without a gold standard. Biometrics. 2004 June;60(2):427–435.
+
+431
+432
+433
+
+23.
+
+Smeden M van, Oberski DL, Reitsma JB, Vermunt JK, Moons KGM, Groot JAH de. Problems
+in detecting misfit of latent class models in diagnostic research without a gold standard
+were shown. J Clin Epidemiol. 2016 June;74:158–166.
+
+434
+435
+
+24.
+
+Huggett JF, Benes V, Bustin SA, et al. Cautionary note on contamination of reagents used for
+molecular detection of SARS-CoV-2. Clin Chem. 2020 Oct 30;66(11):1369–1372.
+
+436
+437
+438
+
+25.
+
+Overton CE, Fyles M, Mellor J, et al. SARS-CoV-2 test sensitivity and duration of positivity in
+the UK during the 2023/2024 winter: A prospective cohort study based on self-reported
+data. J Infect. 2025 June 1;90(6):106485.
+
+439
+440
+441
+
+26.
+
+Lihou K, McGuinness S, Morales-Aza B, et al. Sensitivity of RSV detection by PCR in
+respiratory samples is not reduced by a 24Wh delay from sampling to testing with storage at
+room temperature. Mol Med. 2025 Nov 22;31(1):342.
+
+442
+
+27.
+
+Shi T, Vennard S, Jasiewicz F, Brogden R, Nair H, RESCEU Investigators. Disease Burden
+17
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+443
+444
+445
+
+Estimates of Respiratory Syncytial Virus related Acute Respiratory Infections in Adults With
+Comorbidity: A Systematic Review and Meta-Analysis. The Journal of Infectious Diseases.
+2022 Aug 1;226(Supplement_1):S17–S21.
+
+446
+447
+448
+
+28.
+
+World Population Prospects 2022: Summary of Results | Population Division [Internet].
+[cited 2024 Feb 18]. Available from:
+https://www.un.org/development/desa/pd/content/World-Population-Prospects-2022
+
+449
+450
+
+29.
+
+COVID-19 & respiratory surveillance [Internet]. [cited 2025 June 27]. Available from:
+https://scotland.shinyapps.io/phs-respiratory-covid-19/
+
+451
+
+Tables and Figures
+
+452
+
+Table 1. Key parameters applied to the simulation.
+
+Parameters
+
+Specification
+
+Parameters set as fixed values
+Data period
+
+Three respiratory seasons from August 1, 2021 to July 31,
+2024 (i.e., August 1, 2021 to July 2022, August 1, 2022 to July
+2023, August 1, 2023 to July 2024)
+
+Age groups
+
+18 to 49 years, 50 to 64 years, 65 to 74 years and ≥ 75 years
+
+Distribution of LRTI patients by age
+
+14%, 15%, 23%, and 48% for 18 to 49 years, 50 to 64 years, 65
+
+group
+
+to 74 years and ≥ 75 years, respectively, based on the
+differences between LRTI hospitalisation rate20 and
+population size among age groups28.
+
+Distribution of LRTI patients by
+calendar month
+
+Based on LRTI seasonality data from surveillance in the UK19.
+(details in Figure S3).
+
+Distribution of number of tests per
+patient
+Distribution of specimen collection
+
+1 test: 42%; 2 tests: 28%; 3 tests: 18%; 4 tests: 12% (based on
+distribution in the AvonCAP multi-specimen study18).
+[0, 2]: 37%; (2, 5]: 30%; (5, 6]: 22%; (6, 14]: 11%.
+
+time (days since admission)
+Relative sensitivity of tests at
+different time of specimen
+collection (days since admission)
+Specificity of tests
+
+[0, 2] days: 100%; (2, 5] days: 80%; (5, 6] days; 60%; (6, 14],
+50%11.
+0.9989
+
+Parameters varied by scenario
+Sample size: LRTI patients
+
+2,500; 5,000; 7,500; 10,000; 15,000; 20,000; 30,000
+
+18
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+Distribution of tests by testing
+
+Main scenario: proportional to the sensitivity — 31%, 27%,
+
+approach
+
+23%, and 19% for Tests 1–4;
+
+Alternative scenario 1: equal distribution (i.e., 25% for all);
+Alternative scenario 2: inversely proportionally to the
+sensitivity —19%, 23%, 27%, and 31% for Tests 1–4.
+Distribution of tests by calendar
+month
+
+Main scenario: same to the monthly proportion of patients;
+Alternative scenario 3: equal distribution regardless of
+number of patients;
+
+Alternative scenario 4: disproportionately higher proportion
+during high season.
+(details in Figure S4)
+
+Parameters for inference (set as fixed values in the simulation)
+Testing approach (true sensitivity)
+True proportion of RSV infection in
+LRTI patients by age group and
+calendar month
+
+Test 1 (80%), Test 2 (70%), Test 3 (60%), Test 4 (50%)
+Based on RSV seasonality data from surveillance in the UK29
+and a previous study reporting RSV positive proportion in
+different age groups18.
+(details in Text S1 and Figure S1)
+
+453
+
+RSV: respiratory syncytial virus; LRTI: lower respiratory tract infection.
+
+19
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+454
+
+Table 2. Nominal RSV positive proportion in LRTI cases across sample size scenarios by age
+
+455
+
+group and season from the simulated datasets.
+2021 to 2022
+season
+
+2022 to 2023
+season
+
+2023 to 2024
+season
+
+4.8
+
+6.2
+
+6.5
+
+1.2–4.9
+1.8–4.2
+2.8–3.6
+3.0–3.9
+3.0–4.2
+2.2–2.8
+2.9–4.0
+
+3.1–8.6
+2.0–7.1
+4.0–6.3
+2.8–4.3
+2.9–4.7
+3.5–5.3
+3.4–4.3
+
+3.1–5.4
+2.3–4.3
+4.2–6.0
+2.9–5.1
+2.3–3.6
+2.7–4.0
+2.9–4.0
+
+4.4
+
+10.1
+
+8.4
+
+2.2–5.4
+1.6–6.5
+1.1–4.0
+1.6–3.0
+3.2–4.7
+2.0–4.2
+2.8–3.1
+
+5.7–7.9
+6.4–8.2
+5.7–9.8
+5.7–6.6
+6.5–6.9
+5.0–7.5
+6.6–7.0
+
+6.4–7.8
+4.6–7.7
+4.5–6.1
+6.0–6.7
+5.1–6.1
+5.0–6.8
+4.8–6.3
+
+4.1
+
+9.9
+
+7.8
+
+2.1–2.8
+2.4–4.2
+2.1–2.8
+2.1–3.2
+2.0–2.8
+2.1–2.9
+2.2–3.0
+
+3.2–10.1
+5.8–8.1
+5.2–7.2
+5.8–7.6
+5.6–7.4
+5.5–6.6
+5.8–7.3
+
+3.7–5.5
+3.4–5.9
+4.2–5.9
+4.8–5.6
+4.8–5.5
+4.9–6.5
+4.1–5.9
+
+3.4
+
+14.8
+
+10.5
+
+18 to 49 years
+
+True positive proportion (%)
+Range of nominal positive
+proportion (%) by sample size
+2,500
+5,000
+7,500
+10,000
+15,000
+20,000
+30,000
+50 to 64 years
+
+True positive proportion (%)
+Range of nominal positive
+proportion (%) by sample size
+2,500
+5,000
+7,500
+10,000
+15,000
+20,000
+30,000
+65 to 74 years
+
+True positive proportion (%)
+Range of nominal positive
+proportion (%) by sample size
+2,500
+5,000
+7,500
+10,000
+15,000
+20,000
+30,000
+
+≥ 75 years
+True positive proportion (%)
+Range of nominal positive
+
+20
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+proportion (%) by sample size
+2,500
+5,000
+7,500
+10,000
+15,000
+20,000
+30,000
+
+2021 to 2022
+season
+
+2022 to 2023
+season
+
+2023 to 2024
+season
+
+2.0–2.7
+2.4–3.4
+2.0–2.8
+2.5–3.0
+2.0–2.9
+2.1–2.9
+2.2–2.8
+
+8.6–11.2
+10.3–11.5
+9.4–10.8
+9.6–10.7
+9.1–11.3
+9.3–11.3
+9.8–10.1
+
+5.7–6.8
+5.4–7.8
+7.3–8.8
+6.3–8.0
+6.5–7.6
+7.1–7.5
+7.2–7.6
+
+456
+
+RSV: respiratory syncytial virus; LRTI: lower respiratory tract infection. Each respiratory season
+
+457
+
+begins on 1st of August and ends on 31st of July. Nominal positive proportion was defined as RSV
+
+458
+
+infection by the presence of positive test results by any of the four tests. Four simulated datasets
+
+459
+
+were generated for each sample size scenario.
+
+460
+
+21
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+461
+462
+
+Figure 1. Schematic figure of methods.
+
+463
+
+RSV: respiratory syncytial virus; LRTI: lower respiratory tract infection; 95% CrIs: 95% credible
+
+464
+
+intervals.
+
+22
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+465
+466
+
+Figure 2. Comparison of model estimates and true values of peak sensitivity of tests under
+
+467
+
+varied sample size scenarios.
+
+468
+
+Four simulated datasets were generated for each sample size scenario. Accurate estimation is
+
+469
+
+defined as the 95% credible intervals containing the true values; under [over] estimation denotes
+
+470
+
+the upper [lower] limit of the 95% credible intervals being lower [higher] than the true value.
+
+23
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+471
+472
+
+Figure 3. Comparison of model estimates and true values of age- and calendar-month specific
+
+473
+
+RSV positive proportion under varied sample size scenarios.
+
+474
+
+Four simulated datasets were generated for each sample size scenario. Accurate estimation is
+
+475
+
+defined as the 95% credible intervals containing the true values; under [over] estimation denotes
+
+476
+
+the upper [lower] limit of the 95% credible intervals being lower [higher] than the true value.
+
+24
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+477
+478
+
+Figure 4. Comparison of model estimates and true values of age- and season- specific RSV
+
+479
+
+positive proportion under varied sample size scenarios.
+
+480
+
+Four simulated datasets were generated for each sample size scenario. Accurate estimation is
+
+481
+
+defined as the 95% credible intervals containing the true values; under [over] estimation denotes
+
+482
+
+the upper [lower] limit of the 95% credible intervals being lower [higher] than the true value.
+
+25
+
+484
+
+Figure 5. Comparison of age- specific annual RSV positive proportion from August 1, 2021 to July 31, 2024 among the Bayesian model, naïve model, and
+
+485
+
+multiplier model under varied sample size scenarios.
+
+486
+
+RSV positive proportions. Dots indicate modelled point estimates and corresponding error bars indicate corresponding 95% credible intervals or confidence
+
+487
+
+intervals.
+
+Four simulated datasets were generated for each sample size scenario. Dotted lines represent true values of
+
+26
+
+medRxiv preprint doi: https://doi.org/10.64898/2026.03.24.26349146; this version posted March 25, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+It is made available under a CC-BY-NC-ND 4.0 International license .
+
+483
+
+

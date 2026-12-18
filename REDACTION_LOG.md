@@ -16,3 +16,15 @@
 - `reviewer`：执行人
 
 `deferred` 表示无法可靠脱敏、已暂缓入库，须同时在 `reports/` 说明原因。
+
+## 2026-12-19 入库前批量脱敏
+
+对 `metadata/`、`reports/`、`critiques/`、`profile/`、`roster/` 下的文本产物做 PII 扫描与替换，逐文件状态见 `PROVENANCE.csv` 的 `redaction` 列（`masked` / `none`）。
+
+| date | path | location | field | action | reviewer |
+|---|---|---|---|---|---|
+| 2026-12-19 | metadata/*.jsonl | 字符串内 | email / phone | masked（21,607 处邮箱、308 处手机号，替换为 `[email-redacted]` / `[phone-redacted]`） | automated-scan |
+| 2026-12-19 | reports/、critiques/、profile/、roster/ | 字符串内 | email / phone | masked（同上批次内一并处理） | automated-scan |
+| 2026-12-19 | papers/oa/**/*.pdf | 全文 | - | none（已发表全文原样入库，未追加任何联系方式） | automated-scan |
+
+说明：`papers/oa/**/*.pdf` 为期刊/平台发布的开放获取全文，作者联系方式存在于原文中，属原出版物内容；本仓未新增、未整理、未导出任何联系方式。

@@ -1,0 +1,1407 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43017278），MEDLINE 只收录期刊论文
+# TITLE: Benchmarking metabolic surrogate indices against body mass index for left atrial diameter in atrial fibrillation: a two-cohort study.
+# JOURNAL: Frontiers in endocrinology (2026)
+# DOI: 10.3389/fendo.2026.1968894
+# AFFILIATIONS: Department of Cardiology, the Affiliated Wuxi People's Hospital of Nanjing Medical University, Wuxi People's Hospital, Wuxi Medical Center, Nanjing Medical University, Wuxi, China.
+# MATCHED: 李丹(南京医科大学附属无锡人民医院（无锡市人民医院）/疼痛科,high); 郁志明(南京医科大学附属无锡人民医院（无锡市人民医院）/内科学（心血管病学）,high)
+
+TYPE Original Research
+PUBLISHED 11 November 2026
+DOI 10.3389/fendo.2026.1968894
+
+OPEN ACCESS
+EDITED BY
+
+Cristina Tudoran,
+Victor Babes University of Medicine and
+Pharmacy, Romania
+REVIEWED BY
+
+Swati Chand,
+Westchester Medical Center,
+United States
+Giovanni Ragozzino,
+Università della Campania Luigi Vanvitelli,
+Italy
+
+Benchmarking metabolic
+surrogate indices against
+body mass index for left atrial
+diameter in atrial ﬁbrillation:
+a two-cohort study
+Tianyu Li 1, Jie Zheng 1, Jingxuan Lu 2, Jingru Yang 1, Dan Li 1
+and Zhiming Yu 1*
+
+*CORRESPONDENCE
+
+Zhiming Yu
+[email-redacted]
+RECEIVED 15 August 2026
+REVISED 08 October 2026
+ACCEPTED 18 October 2026
+PUBLISHED 11 November 2026
+CITATION
+
+Li T, Zheng J, Lu J, Yang J, Li D and Yu Z
+(2026) Benchmarking metabolic
+surrogate indices against body mass
+index for left atrial diameter in atrial
+ﬁbrillation: a two-cohort study.
+Front. Endocrinol. 17:1968894.
+doi: 10.3389/fendo.2026.1968894
+COPYRIGHT
+
+© 2026 Li, Zheng, Lu, Yang, Li and Yu.
+This is an open-access article distributed
+under the terms of the Creative
+Commons Attribution License (CC BY).
+The use, distribution or reproduction in
+other forums is permitted, provided the
+original author(s) and the copyright
+owner(s) are credited and that the
+original publication in this journal is
+cited, in accordance with accepted
+academic practice. No use, distribution
+or reproduction is permitted which does
+not comply with these terms.
+
+Frontiers in Endocrinology
+
+1
+Department of Cardiology, the Afﬁliated Wuxi People’s Hospital of Nanjing Medical University, Wuxi
+People’s Hospital, Wuxi Medical Center, Nanjing Medical University, Wuxi, China, 2 Department of
+Endocrinology, Nanjing First Hospital, Nanjing Medical University, Nanjing, China
+
+Background: Metabolic surrogate indices are increasingly used in atrial ﬁbrillation
+(AF), but several algebraically incorporate body mass index (BMI). We examined
+whether their associations with left atrial diameter (LAD) provide information
+beyond a simple anthropometric benchmark.
+Methods: We analyzed 788 patients in a primary AF cohort and 813 in a replication
+cohort. Seven prespeciﬁed metabolic surrogate indices were compared with BMI
+using harmonized linear models. We evaluated adjusted associations and
+incremental R² (DR²), partitioned shared and unique DR² by commonality analysis,
+and quantiﬁed BMI-index DR² differences by paired bootstrap resampling. Sensitivity
+analyses addressed body-size indexing, additional height/BSA covariate adjustment,
+AF-phenotype stratiﬁcation, and covariate speciﬁcation.
+Results: Indices without BMI in their formulas—TyG, TG/HDL-C, TG/G, and CHG
+—added little DR² in either cohort (all <0.4 percentage points). SPISE, TyG-BMI,
+and METS-IR contributed 5.66, 4.79, and 4.45 percentage points in the primary
+cohort and 3.57, 3.51, and 3.35 percentage points in the replication cohort, versus
+6.23 and 4.29 percentage points for BMI. Most DR² of the BMI-containing indices
+was shared with BMI, whereas index-unique components were small. Bootstrap
+comparisons supported numerically similar or greater DR² for BMI, although
+conﬁdence intervals did not uniformly exclude zero. Height-adjusted raw-LAD
+models preserved the comparative pattern, whereas additional BSA adjustment
+substantially attenuated BMI-related associations, supporting a body-size/
+allometric component.
+Conclusions: Indices without BMI in their formulas added little DR² for
+contemporaneous LAD, whereas BMI-containing composites derived most of
+their DR² from variance shared with BMI. BMI provided numerically similar or
+greater DR², although paired bootstrap comparisons were not statistically
+
+01
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fendo.2026.1968894
+
+distinguishable for all comparisons. Additional body-size covariate analyses
+indicated that a substantial component of these associations may reﬂect bodysize/allometric structure. BMI should therefore be an explicit benchmark when
+evaluating metabolic surrogate indices for left atrial size.
+KEYWORDS
+
+atrial ﬁbrillation, body mass index, commonality analysis, insulin resistance, left atrial
+diameter, metabolic surrogate indices, replication
+
+1 Introduction
+
+2 Materials and methods
+
+Atrial ﬁbrillation (AF) is closely linked to cardiometabolic risk,
+and contemporary European and North American guidelines emphasize management of obesity and related metabolic conditions
+alongside conventional AF treatment (1, 2). Direct measurement of
+insulin sensitivity is rarely feasible in routine AF cohorts, so
+observational studies commonly use surrogate indices derived
+from fasting glucose, triglycerides, cholesterol fractions, and anthropometric measures (3).
+The triglyceride-glucose (TyG) index is among the most widely
+studied metabolic surrogates in AF, although reported associations
+vary across populations and outcomes (4, 5). The central question
+for comparative studies, however, is not simply which derived index
+has the largest association, but whether it adds information beyond
+simpler measures already embedded in its construction.
+A methodological problem arises because TyG-BMI, METS-IR,
+and SPISE algebraically incorporate BMI, whereas TyG, TG/HDLC, TG/G, and CHG do not (6–12). Stronger performance of BMIcontaining indices for body-size-related outcomes may therefore
+partly reﬂect formula construction. Direct benchmarking against
+BMI and partitioning shared versus unique DR² are needed to
+determine whether a more complex surrogate contributes information beyond a simple anthropometric benchmark.
+This issue is particularly relevant for left atrial size because
+chamber dimensions depend on body habitus, and contemporary
+echocardiographic guidance favors volumetric and body-size-indexed assessment (13). We therefore conducted a two-cohort
+methodological benchmarking analysis using contemporaneous
+LAD as the primary continuous outcome. We examined whether
+indices without BMI in their formulas added meaningful DR²,
+quantiﬁed shared and unique information for BMI-containing
+composites relative to BMI, and tested whether the comparative
+pattern persisted across body-size and alternative covariate speciﬁcations.
+
+2.1 Study design and populations
+This observational analysis used a primary clinical AF cohort
+and a second, publicly available AF cohort for replication. The
+primary cohort was assembled at Wuxi People’s Hospital from
+January 2019 to December 2025. The source dataset contained 804
+participants with AF. Three records with invalid adult age values
+were excluded, followed by 10 participants with invalid anthropometric/derived-BMI data and three participants with incomplete
+inputs required for the seven-index analysis, leaving 788 common
+complete cases (Figure 1). Quality-control ﬂags for height and BMI
+were not mutually exclusive. This observational study was reported
+in accordance with the Strengthening the Reporting of
+Observational Studies in Epidemiology (STROBE) statement (14).
+The replication cohort was reconstructed from the patient-level
+supporting dataset of Li et al. (15), which included 1,122 hospitalized participants at the First Hospital of Jilin University between
+January 1, 2023 and February 29, 2024. We excluded 309 participants without AF and retained all 813 participants with paroxysmal
+or persistent AF because the variables required for the seven-index
+comparison were complete in that subgroup. Recalculated BMI,
+TyG, and TyG-BMI values were virtually identical to the released
+derived variables (Supplementary Table S2D). Patient-level age and
+AF duration were not present in the released supporting ﬁle and
+were not imputed from aggregate summaries.
+For cross-cohort comparisons, we prespeciﬁed a harmonized
+core adjustment set available in both cohorts: sex, AF phenotype,
+hypertension, diabetes mellitus, coronary artery disease, prior
+stroke, and left ventricular ejection fraction (LVEF). Age and AF
+duration were available only in the primary cohort and were
+incorporated in dedicated bounding analyses. Smoking and drinking status were available in the replication cohort and were added in
+a separate sensitivity analysis.
+
+2.2 Outcomes and clinical variables
+
+Abbreviations: AF, atrial ﬁbrillation; AUC, area under the receiver operating
+characteristic curve; BMI, body mass index; BSA, body surface area; CHG,
+
+The primary outcome was left atrial diameter (LAD), analyzed
+continuously in millimeters. The secondary outcome was a sexspeciﬁc diameter-deﬁned left atrial enlargement (LAE) phenotype,
+deﬁned as LAD >40 mm in men or >38 mm in women (13). Because
+LAE is a dichotomized representation of the same LAD measurement, it was treated as a secondary coarsened analysis rather than as
+an independent validation endpoint. Left atrial volume index was
+not available in both cohorts; contemporary chamber-
+
+cholesterol-high-density lipoprotein glucose index; CI, conﬁdence interval;
+FDR, false discovery rate; FPG, fasting plasma glucose; HDL-C, high-density
+lipoprotein cholesterol; IQR, interquartile range; LA, left atrium; LAD, left atrial
+diameter; LAE, left atrial enlargement; LVEF, left ventricular ejection fraction;
+METS-IR, metabolic score for insulin resistance; SPISE, single-point insulin
+sensitivity estimator; TG, triglycerides; TG/G, triglyceride/glucose ratio; TyG,
+triglyceride-glucose index; TyG-BMI, triglyceride-glucose body mass index; VIF,
+variance inﬂation factor.
+
+Frontiers in Endocrinology
+
+02
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fendo.2026.1968894
+
+FIGURE 1
+
+Study population and analytic sample ﬂow.
+
+from mmol/L to mg/dL when required by the published formulas.
+TyG was calculated as ln[(TG × FPG)/2] (6). TyG-BMI was
+calculated as TyG × BMI (7). METS-IR was calculated as ln(2 ×
+FPG + TG) × BMI/ln(HDL-C) (8). CHG was calculated as ln[(TC ×
+FPG)/(2 × HDL-C)] (9). SPISE was calculated in its original
+direction as 600 × HDL-C^0.185/(TG^0.2 × BMI^1.338), such
+that higher values indicate greater insulin sensitivity (10). TG/HDLC and TG/G were calculated directly from their component
+concentrations (11, 12).
+For interpretation, TyG, TG/HDL-C, TG/G, and CHG were
+classiﬁed as indices that do not algebraically incorporate BMI,
+whereas SPISE, TyG-BMI, and METS-IR algebraically incorporate
+BMI. This classiﬁcation refers only to formula structure and does
+not imply biological independence from adiposity. All seven indices
+and BMI were standardized to cohort-speciﬁc Z scores for the
+primary comparative models. Per-IQR scaling was examined as an
+alternative exposure scale. Direct clamp-based insulin sensitivity
+was not available; the indices were therefore interpreted as pragmatic metabolic surrogates rather than interchangeable measurements of insulin resistance (3).
+
+quantiﬁcation guidance favors volumetric assessment for routine
+evaluation of left atrial size (13).
+Height and weight were used to calculate body surface area
+(BSA) using the Mosteller formula, BSA = sqrt[height(cm) × weight
+(kg)/3600] (16). To examine body-size dependence of the primary
+ﬁndings, we repeated the main models with LAD/BSA (mm/m²)
+and LAD/height (mm/m) as outcomes.
+AF phenotype was categorized as paroxysmal or persistent.
+Hypertension, diabetes mellitus, coronary artery disease, and prior
+stroke were represented as binary clinical variables. In the primary
+cohort, fasting venous blood samples were used for measurement of
+fasting plasma glucose and triglycerides. In the replication cohort, the
+source report likewise documented fasting peripheral venous blood
+collection the following morning for triglycerides and fasting glucose
+(15). At Wuxi People’s Hospital, the institutional standard protocol
+measures LAD by two-dimensional echocardiography in the
+parasternal long-axis view at end-systole, following institutional
+practice based on American Society of Echocardiography chamberquantiﬁcation guidance (13). Rhythm at the time of echocardiographic acquisition was not recorded in the available analytic datasets
+and therefore could not be used as an adjustment or stratiﬁcation
+variable. Reader-level reproducibility data and sufﬁciently detailed
+acquisition metadata for the replication cohort were unavailable,
+precluding full imaging-protocol harmonization across cohorts.
+
+2.4 Statistical analysis
+For the primary LAD analysis, each standardized index and
+BMI were entered separately into linear regression models containing the harmonized core covariates. Effect estimates are reported as
+adjusted LAD differences per 1-SD increase. For each marker, we
+calculated incremental R² (DR²) beyond the clinical covariate
+model. Benjamini-Hochberg false-discovery-rate (FDR) correction
+
+2.3 Metabolic surrogate indices
+We evaluated seven prespeciﬁed metabolic surrogate indices.
+Glucose, triglycerides, total cholesterol, and HDL-C were converted
+
+Frontiers in Endocrinology
+
+03
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fendo.2026.1968894
+
+metrics (absolute standardized b and DR²) and, secondarily, for
+DAUC in the diameter-deﬁned LAE analysis. All analyses were
+conducted in R version 4.5.2. Two-sided P < 0.05 was considered
+statistically signiﬁcant.
+
+was applied across the seven metabolic surrogate indices within
+each testing family (17). BMI was a prespeciﬁed benchmark and was
+intentionally excluded from that multiplicity family; this analytic
+asymmetry was prespeciﬁed, and BMI nominal signiﬁcance was not
+used to claim superiority.
+Because high correlation between BMI and BMI-containing
+indices can destabilize coefﬁcients in joint models, we did not use
+BMI-adjusted index coefﬁcients as the primary evidence for separable information. Instead, for SPISE, TyG-BMI, and METS-IR we
+used commonality analysis to partition DR² beyond the clinical
+model into variance shared by BMI and the index, BMI-unique
+variance, and index-unique variance (18). We quantiﬁed direct
+head-to-head uncertainty using paired participant-level bootstrap
+resampling (3,000 resamples) of the difference DR²_BMI −
+DR²_index. Variance inﬂation factors (VIFs) and tolerance were
+reported for joint BMI-index models, and the corresponding
+coefﬁcients were retained descriptively only.
+Sensitivity analyses addressed several design concerns. First, all
+eight markers were analyzed against LAD/BSA and LAD/height.
+Second, to avoid reliance on ratio indexing, unindexed LAD models
+were reﬁt with height or BSA entered as an additional covariate to
+the harmonized core model (Supplementary Table S15). Third, the
+primary cohort was reﬁt using the harmonized core set, core + age,
+and core + age + AF duration to bound the effect of covariates
+unavailable in the replication cohort. Fourth, reduced models that
+omitted AF phenotype and LVEF were examined to assess sensitivity to potential downstream-variable adjustment. Fifth, the LAD
+models were repeated separately within paroxysmal and persistent
+AF strata, omitting AF phenotype from the stratum-speciﬁc covariate set; this analysis was treated only as a phenotype-based partial
+proxy and not as evidence of actual rhythm at echocardiographic
+acquisition (Supplementary Table S16). Additional analyses excluded participants with diabetes, used HC3 heteroscedasticityconsistent standard errors (19), added smoking and drinking to
+the replication model, and rescaled exposures per IQR.
+Restricted cubic splines with four knots were used for BMI,
+SPISE, TyG-BMI, and METS-IR; overall and nonlinearity tests were
+obtained from nested-model comparisons, and curves were displayed over common central support to limit tail extrapolation (20).
+Exploratory AF-phenotype interactions were tested with marker ×
+phenotype terms and FDR correction. Primary-cohort conditional
+quantile regression was performed at the 0.25, 0.50, 0.75, and 0.90
+LAD quantiles (21). Spearman correlation matrices were reported
+as descriptive supplementary analyses rather than as evidence of
+independent information.
+The secondary diameter-deﬁned LAE analysis used logistic
+regression. We report odds ratios per 1-SD increase, AUC, Brier
+score, and changes in AUC relative to the clinical-only model.
+Paired AUC comparisons used the DeLong method (22). Apparent
+calibration was examined graphically, and 1,000 bootstrap
+resamples were used for optimism-corrected AUC, Brier score,
+calibration slope, and calibration intercept (23). Decision-curve
+analysis was not performed because LAE was a contemporaneous
+dichotomization of LAD rather than a prospective decision outcome. A separate 1,000-resample bootstrap assessed rank stability
+among the seven surrogate indices for continuous-LAD association
+
+Frontiers in Endocrinology
+
+2.5 Ethics
+The primary cohort was approved by the Ethics Committee of
+Wuxi People’s Hospital (approval number KY26162), which waived
+the requirement for written informed consent because of the
+retrospective nature of the study. The replication analysis used
+de-identiﬁed data publicly released with the original PLOS One
+report (15).
+
+3 Results
+3.1 Study population and cohort
+characteristics
+The primary source cohort contained 804 participants. After
+sequential exclusions for invalid age, invalid anthropometric/derived-BMI data, and incomplete seven-index inputs, 788 participants remained. The replication dataset contained 1,122
+participants; excluding 309 without AF left 813 participants with
+paroxysmal or persistent AF (Figure 1).
+In the primary cohort, median age was 63.0 years [57.0, 70.0],
+57.7% were men, and 41.1% had persistent AF. Mean BMI was
+25.17 ± 3.31 kg/m², mean LAD was 40.74 ± 5.54 mm, and 58.6%
+met the diameter-deﬁned LAE criterion. In the replication cohort,
+61.1% were men and 49.7% had persistent AF; mean BMI was 26.06
+± 3.45 kg/m², mean LAD was 39.95 ± 6.09 mm, and 47.7% had LAE.
+Mean BSA was 1.80 ± 0.18 m² and 1.84 ± 0.18 m² in the primary
+and replication cohorts, respectively (Table 1).
+
+3.2 Comparative associations of BMI and
+metabolic surrogate indices with LAD
+The most informative contrast was between indices that did and
+did not algebraically incorporate BMI (Figure 2; Table 2). Among
+the four indices without BMI in their formulas, DR² was small in
+both cohorts. In the primary cohort, DR² values were 0.36 percentage points for TyG, 0.20 for TG/HDL-C, 0.06 for TG/G, and 0.04 for
+CHG. The corresponding replication-cohort values were 0.12,
+<0.01, 0.03, and 0.18 percentage points. None of these four indices
+showed a robust cross-cohort association after FDR correction.
+By contrast, the three BMI-containing indices showed substantially larger associations and DR² values. In the primary cohort,
+SPISE was inversely associated with LAD (b = -1.35 mm per SD,
+95% CI -1.68 to -1.02; DR² = 5.66 percentage points), whereas TyGBMI and METS-IR were positively associated (b = 1.24 and
+1.20 mm; DR² = 4.79 and 4.45 percentage points). In the replication
+cohort, the corresponding DR² values were 3.57, 3.51, and 3.35
+percentage points. BMI itself produced DR² values of 6.23 percentage points in the primary cohort and 4.29 percentage points in the
+replication cohort.
+
+04
+
+frontiersin.org
+
+Li et al.
+
+TABLE 1
+
+10.3389/fendo.2026.1968894
+
+Cohort characteristics.
+
+Characteristic
+
+Primary cohort
+(n=788)
+
+to 3.43), 1.44 for TyG-BMI (0.36 to 2.66), and 1.78 for METS-IR
+(0.57 to 3.48). In the replication cohort, the differences were 0.73
+(-0.39 to 1.98), 0.78 (-0.04 to 1.68), and 0.94 (-0.15 to 2.11)
+percentage points, respectively. Thus, BMI yielded numerically
+similar or greater DR², but the head-to-head difference was not
+statistically distinguishable for every comparison.
+
+Replication
+cohort (n=813)
+
+Age, years, median
+[IQR]
+
+63.0 [57.0, 70.0]
+
+—†
+
+Male sex
+
+455 (57.7%)
+
+497 (61.1%)
+
+Height, cm
+
+166.94 ± 8.13
+
+167.61 ± 7.94
+
+Weight, kg
+
+70.31 ± 11.63
+
+73.42 ± 12.25
+
+BSA, m²
+
+1.80 ± 0.18
+
+1.84 ± 0.18
+
+BMI, kg/m²
+
+25.17 ± 3.31
+
+26.06 ± 3.45
+
+Persistent AF
+
+324 (41.1%)
+
+404 (49.7%)
+
+AF duration, months,
+median [IQR]
+
+24.0 [8.0, 60.0]
+
+—†
+
+Hypertension
+
+476 (60.4%)
+
+429 (52.8%)
+
+Diabetes mellitus
+
+124 (15.7%)
+
+178 (21.9%)
+
+Coronary artery disease
+
+90 (11.4%)
+
+178 (21.9%)
+
+Prior stroke
+
+70 (8.9%)
+
+91 (11.2%)
+
+LVEF, %
+
+62.4 ± 3.9
+
+59.3 ± 7.9
+
+LAD, mm
+
+40.74 ± 5.54
+
+39.95 ± 6.09
+
+LAE
+
+462 (58.6%)
+
+388 (47.7%)
+
+Fasting plasma glucose,
+mmol/L
+
+5.14 ± 0.99
+
+6.00 ± 1.83
+
+Triglycerides, mmol/L,
+median [IQR]
+
+1.32 [0.99, 1.76]
+
+1.54 [1.19, 2.10]
+
+HDL-C, mmol/L
+
+1.09 ± 0.24
+
+1.06 ± 0.24
+
+Total cholesterol, mmol/
+L
+
+4.12 ± 0.98
+
+4.43 ± 1.04
+
+3.4 Body-size-indexed sensitivity analyses
+Body-size indexing materially changed interpretation when
+BSA was used as the denominator (Figure 4; Supplementary
+Table S4). For LAD/BSA, BMI DR² was 2.67 percentage points in
+the primary cohort and 4.77 in the replication cohort. BMI, TyGBMI, and METS-IR coefﬁcients reversed direction, whereas SPISE
+became positive.
+Height indexing preserved the original association directions
+and comparative ordering. For LAD/height, BMI DR² was 6.14
+percentage points in the primary cohort and 4.25 in the replication
+cohort; SPISE contributed 5.52 and 3.32, TyG-BMI 4.72 and 3.28,
+and METS-IR 4.18 and 2.90 percentage points. The four indices
+without BMI in their formulas again contributed little explained
+variance. However, LAD/height is not mathematically independent
+of BMI because height also appears in the denominator of BMI.
+To avoid ratio-indexing artifacts, we retained unindexed LAD
+as the outcome and entered height or BSA as an additional covariate
+(Supplementary Table S15). With height adjustment, DR² values for
+BMI, SPISE, TyG-BMI, and METS-IR were 6.32, 5.73, 4.85, and 4.47
+percentage points in the primary cohort and 4.22, 3.42, 3.38, and
+3.12 in the replication cohort. With BSA adjustment, the corresponding values attenuated to 1.09, 1.18, 0.48, and 0.38 percentage
+points in the primary cohort and 0.23, 0.18, 0.08, and 0.07 in the
+replication cohort. This attenuation is consistent with a substantial
+body-size component.
+
+Values are mean ± SD, median [IQR], or n (%), as appropriate. BSA was calculated using the
+Mosteller formula. †Patient-level age and AF duration were unavailable in the replication
+public AF dataset; aggregate summaries were not used to impute individual-level values.
+
+3.3 Shared and unique explained variance
+relative to BMI
+
+3.5 Covariate and exposure-scaling
+sensitivity analyses
+
+The BMI-containing indices were highly collinear with BMI in
+joint models. VIFs ranged from 3.21 to 7.85 in the primary cohort
+and from 3.92 to 7.39 in the replication cohort, with the highest
+values for TyG-BMI (Supplementary Table S7A). Joint coefﬁcients
+were correspondingly unstable: for example, TyG-BMI and METSIR changed direction in the primary BMI-index models, with wide
+conﬁdence intervals spanning zero (Supplementary Table S7B).
+These coefﬁcients were therefore not interpreted as evidence of
+separable biological effects.
+Commonality decomposition showed that most of each BMIcontaining index’s DR² was shared with BMI (Figure 3; Table 3). In
+the primary cohort, shared components were 5.33 percentage points
+for BMI + SPISE, 4.66 for BMI + TyG-BMI, and 4.38 for BMI +
+METS-IR; index-unique components were 0.34, 0.13, and 0.07
+percentage points. In the replication cohort, shared components
+were 3.52, 3.50, and 3.35 percentage points, whereas index-unique
+components were 0.05, 0.01, and <0.01 percentage points.
+Paired bootstrap comparisons quantiﬁed uncertainty in direct
+DR² differences. In the primary cohort, BMI minus index DR²
+differences were 0.57 percentage points for SPISE (95% CI -1.85
+
+Frontiers in Endocrinology
+
+In the primary cohort, adding age and then AF duration did not
+materially alter the comparative hierarchy (Supplementary Table
+S5). BMI DR² changed from 6.23 percentage points in the harmonized core model to 6.52 after adding age and 6.46 after adding both
+age and AF duration. Corresponding values for SPISE were 5.66,
+6.29, and 6.26; for TyG-BMI, 4.79, 5.12, and 5.08; and for METS-IR,
+4.45, 4.85, and 4.83 percentage points.
+Reduced and minimally adjusted models preserved the broader
+separation between BMI/BMI-containing composites and the
+weaker non-BMI formula indices, although some individual estimates among the latter were model-sensitive, particularly in the
+replication cohort (Supplementary Table S6). In the reduced models
+omitting AF phenotype and LVEF, DR² values for BMI, SPISE,
+TyG-BMI, and METS-IR were 10.39, 8.96, 7.94, and 7.43 percentage
+points in the primary cohort and 4.38, 1.42, 1.95, and 2.03 in the
+replication cohort; the four indices without BMI in their formulas
+remained at or below 0.53 and 0.83 percentage points, respectively.
+Excluding diabetes and using HC3 robust standard errors did not
+materially change the leading hierarchy, and adding smoking and
+
+05
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fendo.2026.1968894
+
+FIGURE 2
+
+(A) Adjusted associations of BMI and metabolic surrogate indices with left atrial diameter (LAD), expressed as adjusted LAD differences per 1-SD
+increase with 95% conﬁdence intervals. (B) Incremental explained variance (DR2, percentage points) beyond the harmonized clinical model for each
+marker in the primary and replication cohorts.
+
+drinking to the replication model produced only modest changes
+(Supplementary Table S13; Supplementary Figure S7). Per-IQR
+scaling yielded the same comparative pattern as the per-SD analysis
+(Supplementary Table S14).
+
+formula indices remained weaker within each stratum. AF phenotype was interpreted only as a partial proxy and not as documentation of rhythm during echocardiographic acquisition. Quantile
+regression showed that the associations of SPISE, TyG-BMI, and
+METS-IR were present across the LAD distribution rather than
+being conﬁned to the largest atria, whereas estimates for the nonBMI formula indices were smaller and less consistent
+(Supplementary Figure S4; Supplementary Table S10). Descriptive
+correlation matrices are provided in Supplementary Figure S1 and
+Supplementary Tables S3A-S3D.
+
+3.6 Dose-response and exploratory
+heterogeneity
+Restricted cubic splines supported overall associations for BMI,
+SPISE, TyG-BMI, and METS-IR in both cohorts (all P overall <
+0.001; Supplementary Figure S2; Supplementary Table S8).
+Evidence of nonlinearity was present for BMI (P = 0.002 primary;
+P = 0.031 replication), TyG-BMI (P = 0.002; P = 0.003), and METSIR (P = 0.002; P < 0.001), whereas SPISE was approximately linear
+(P for nonlinearity = 0.897 and 0.127).
+No AF-phenotype interaction met the prespeciﬁed FDR threshold in either cohort (Supplementary Figure S3; Supplementary
+Table S9). In the primary age- and AF-duration-adjusted analysis,
+TyG-BMI and METS-IR interaction FDR P values were both 0.052,
+but the pattern was not reproduced in the replication cohort. In
+phenotype-stratiﬁed models (Supplementary Table S16), DR² values
+for BMI, SPISE, TyG-BMI, and METS-IR were 5.06, 5.12, 3.54, and
+3.30 percentage points in primary paroxysmal AF and 13.51, 10.87,
+11.40, and 10.55 in primary persistent AF. Corresponding replication-cohort values were 6.65, 6.43, 5.82, and 5.83 in paroxysmal AF
+and 3.93, 3.31, 3.03, and 2.86 in persistent AF. The four non-BMI
+
+Frontiers in Endocrinology
+
+3.7 Secondary diameter-deﬁned LAE
+analyses
+Diameter-deﬁned LAE was analyzed as a secondary dichotomization of LAD rather than as an independent outcome. In the
+primary cohort, AUCs were 0.797 for Clinical + BMI, 0.794 for
+Clinical + SPISE, 0.795 for Clinical + TyG-BMI, and 0.791 for
+Clinical + METS-IR. In the replication cohort, the corresponding
+AUCs were 0.812, 0.815, 0.813, and 0.810 (Supplementary Table
+S11A; Supplementary Figure S5). Bootstrap optimism correction
+produced only modest changes in performance and calibration
+(Supplementary Table S11B). Rank-stability analysis again favored
+SPISE and TyG-BMI for association-based metrics, but rank probabilities varied by metric (Supplementary Figure S6; Supplementary
+Table S12). No decision-curve analysis was performed.
+
+06
+
+frontiersin.org
+
+Li et al.
+
+TABLE 2
+
+10.3389/fendo.2026.1968894
+
+Comparative associations of BMI and metabolic surrogate indices with left atrial diameter.
+
+Cohort
+
+Marker
+
+Adjusted LAD difference per 1-SD (95% CI), mm
+
+Nominal P
+
+FDR P
+
+DR², percentage points
+
+Primary cohort
+
+TyG
+
+0.34 (0.00, 0.67)
+
+0.049
+
+0.086
+
+0.36
+
+Primary cohort
+
+TG/HDLC
+
+0.25 (-0.09, 0.58)
+
+0.146
+
+0.204
+
+0.20
+
+Primary cohort
+
+TG/G ratio
+
+0.14 (-0.20, 0.48)
+
+0.413
+
+0.482
+
+0.06
+
+Primary cohort
+
+CHG
+
+0.12 (-0.22, 0.46)
+
+0.494
+
+0.494
+
+0.04
+
+Primary cohort
+
+SPISE
+
+-1.35 (-1.68, -1.02)
+
+<0.001
+
+<0.001
+
+5.66
+
+Primary cohort
+
+TyG-BMI
+
+1.24 (0.91, 1.57)
+
+<0.001
+
+<0.001
+
+4.79
+
+Primary cohort
+
+METS-IR
+
+1.20 (0.87, 1.54)
+
+<0.001
+
+<0.001
+
+4.45
+
+Primary cohort
+
+BMI
+
+1.42 (1.09, 1.75)
+
+<0.001
+
+—‡
+
+6.23
+
+Replication
+cohort
+
+TyG
+
+0.22 (-0.14, 0.59)
+
+0.230
+
+0.321
+
+0.12
+
+Replication
+cohort
+
+TG/HDLC
+
+0.03 (-0.32, 0.38)
+
+0.885
+
+0.885
+
+Replication
+cohort
+
+TG/G ratio
+
+-0.11 (-0.47, 0.24)
+
+0.532
+
+0.621
+
+0.03
+
+Replication
+cohort
+
+CHG
+
+0.28 (-0.09, 0.66)
+
+0.140
+
+0.246
+
+0.18
+
+Replication
+cohort
+
+SPISE
+
+-1.18 (-1.52, -0.84)
+
+<0.001
+
+<0.001
+
+3.57
+
+Replication
+cohort
+
+TyG-BMI
+
+1.17 (0.83, 1.52)
+
+<0.001
+
+<0.001
+
+3.51
+
+Replication
+cohort
+
+METS-IR
+
+1.16 (0.81, 1.51)
+
+<0.001
+
+<0.001
+
+3.35
+
+Replication
+cohort
+
+BMI
+
+1.28 (0.95, 1.62)
+
+<0.001
+
+—‡
+
+4.29
+
+<0.01
+
+Cross-cohort models use the harmonized core covariate set: sex, AF phenotype, hypertension, diabetes mellitus, coronary artery disease, prior stroke, and LVEF. All markers are standardized
+within cohort. BH-FDR correction is applied to the seven metabolic surrogate indices only. ‡ BMI is a prespeciﬁed benchmark and is intentionally outside that multiplicity family; its signiﬁcance
+is not used to claim superiority.
+
+alignment with contemporaneous LAD after clinical adjustment in
+these AF cohorts. This outcome-speciﬁc ﬁnding does not imply that
+TyG or related markers lack cardiometabolic relevance; it indicates
+that, for LAD, formula complexity and embedded anthropometry
+were more closely related to explanatory strength.
+
+4 Discussion
+4.1 Principal ﬁndings
+This two-cohort study supports a methodological interpretation
+of metabolic surrogate ranking in AF. Indices without BMI in their
+formulas added little DR², whereas BMI-containing composites
+showed stronger associations but shared most of their explanatory
+information with BMI. BMI provided numerically similar or greater
+DR², although not every paired comparison was statistically distinguishable. These ﬁndings support direct benchmarking of complex
+surrogates against simpler constituent or anthropometric measures.
+
+4.3 Shared versus unique information
+relative to BMI
+Joint BMI-index coefﬁcients were difﬁcult to interpret because
+of substantial collinearity. VIFs were highest for the BMI/TyG-BMI
+pair, and some joint coefﬁcients changed sign. We therefore relied
+on commonality decomposition to describe overlap rather than on
+conditional coefﬁcients as evidence of separable effects. Across both
+cohorts, most DR² of the BMI-containing indices was shared with
+BMI, while index-unique components were small and approached
+zero in the replication cohort. This pattern argues against interpreting the composites as clearly additive to BMI. Paired bootstrap
+comparisons added uncertainty information. Some primary-cohort
+BMI-index differences excluded zero, whereas the BMI-SPISE
+comparison and all replication-cohort comparisons did not. Thus,
+BMI provided numerically similar or greater DR², but universal
+statistical superiority is not supported.
+
+4.2 Formula composition and the limits of
+surrogate ranking
+Formula construction is central to interpretation. TyG-BMI
+multiplies TyG by BMI, METS-IR includes BMI directly, and SPISE
+contains BMI^1.338 in the denominator (7, 8, 10). Their stronger
+associations with a body-size-related phenotype are therefore partly
+expected. By contrast, the four non-BMI indices provide a cleaner
+test of lipid-glucose information beyond anthropometry. The consistently small DR² values of the non-BMI indices indicate weak
+
+Frontiers in Endocrinology
+
+07
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fendo.2026.1968894
+
+FIGURE 3
+
+Shared and unique DR² and head-to-head uncertainty. (A) Commonality decomposition in the primary cohort. (B) Commonality decomposition in the
+replication cohort. (C) Paired bootstrap comparisons of BMI minus index DR² in the primary cohort. (D) Corresponding paired bootstrap comparisons
+in the replication cohort. Commonality analysis partitions incremental explained variance (DR²) beyond the harmonized clinical model into
+components shared by BMI and each index, unique to BMI, and unique to the index. Joint BMI-index coefﬁcients are not used to infer separable
+biological effects because of moderate-to-substantial collinearity. Paired bootstrap 95% conﬁdence intervals use the same x-axis range across cohorts.
+
+coefﬁcient reversals under LAD/BSA may reﬂect denominatorrelated mathematical coupling, but they are also compatible with
+a substantial body-size/allometric component of the BMI-LAD
+association. Height indexing preserved the original direction and
+ordering, but it does not fully resolve this issue because height also
+
+4.4 Body-size indexing and interpretation
+of LAD
+Body-size scaling remains an important interpretive issue
+because chamber dimensions depend on body habitus (13). The
+TABLE 3
+
+Head-to-head BMI benchmarking: DR², bootstrap uncertainty, and commonality decomposition.
+
+Cohort
+
+BMIcontaining
+index
+
+BMI
+DR², pp
+
+Index
+DR², pp
+
+Primary
+cohort
+
+SPISE
+
+6.23
+
+5.66
+
+Primary
+cohort
+
+TyG-BMI
+
+6.23
+
+Primary
+cohort
+
+METS-IR
+
+Replication
+cohort
+
+BMI - index DR² (95%
+bootstrap CI), pp
+
+Shared BMIindex DR², pp
+
+BMI-unique
+DR², pp
+
+Indexunique DR²,
+pp
+
+0.57 (-1.85, 3.43)
+
+5.33
+
+0.91
+
+0.34
+
+4.79
+
+1.44 (0.36, 2.66)
+
+4.66
+
+1.58
+
+0.13
+
+6.23
+
+4.45
+
+1.78 (0.57, 3.48)
+
+4.38
+
+1.85
+
+0.07
+
+SPISE
+
+4.29
+
+3.57
+
+0.73 (-0.39, 1.98)
+
+3.52
+
+0.77
+
+0.05
+
+Replication
+cohort
+
+TyG-BMI
+
+4.29
+
+3.51
+
+0.78 (-0.04, 1.68)
+
+3.50
+
+0.80
+
+0.01
+
+Replication
+cohort
+
+METS-IR
+
+4.29
+
+3.35
+
+0.94 (-0.15, 2.11)
+
+3.35
+
+0.94
+
+<0.01
+
+Shared/unique components are commonality partitions of DR² beyond the harmonized clinical model. Positive BMI-index DR² differences favor BMI. Percentile bootstrap conﬁdence intervals
+use paired participant-level resampling (B = 3,000). Components may not sum exactly to displayed standalone DR² values because of rounding; nonzero components below 0.01 percentage points
+are reported as <0.01. VIF/tolerance and descriptive joint BMI-index coefﬁcients are reported separately in Supplementary Tables S7A and S7B.
+
+Frontiers in Endocrinology
+
+08
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fendo.2026.1968894
+
+FIGURE 4
+
+Sensitivity analyses after indexing left atrial diameter to body size. (A) LAD/BSA analysis in the primary cohort. (B) LAD/BSA analysis in the replication
+cohort. (C) LAD/height analysis in the primary cohort. (D) LAD/height analysis in the replication cohort. Points show adjusted coefﬁcients with 95%
+CIs, and labels show DR². LAD/BSA is expressed in mm/m² and LAD/height in mm/m; coefﬁcients from these two indexed outcomes should not be
+compared as though they were on the same physical scale. BSA is calculated using the Mosteller formula and incorporates body weight. BMI-related
+association directions reverse under BSA indexing; these coefﬁcients may reﬂect both denominator-related mathematical coupling and body-size/
+allometric structure. LAD/height avoids body weight in the outcome denominator but still shares height with the denominator of BMI and is
+therefore not a fully independent scaling correction.
+
+appears in the denominator of BMI. The raw-LAD sensitivity
+models therefore provide a complementary assessment.
+Additional height adjustment left the comparative pattern largely
+unchanged, whereas additional BSA adjustment substantially attenuated the incremental contribution of BMI and the BMI-containing
+composites, especially in the replication cohort (Supplementary
+Table S15). This attenuation supports an important body-size
+component, while its magnitude should still be interpreted cautiously because BSA itself incorporates body weight and is not
+mathematically independent of BMI. LAD is a one-dimensional
+measure of left atrial size, whereas contemporary echocardiographic
+guidance favors volumetric assessment (13). The ﬁndings should
+therefore be interpreted as associations with contemporaneous left
+atrial size rather than as evidence of longitudinal atrial remodeling.
+
+near-threshold primary interactions for TyG-BMI and METS-IR
+were not reproduced in the replication cohort. Phenotype-stratiﬁed
+models retained the broad contrast between BMI/BMI-containing
+indices and the non-BMI formula indices, but AF phenotype cannot
+establish the actual rhythm present during echocardiographic
+acquisition. Quantile regression suggested that the leading BMIcontaining indices were associated with LAD across the distribution. These exploratory analyses did not alter the primary benchmarking conclusion.
+
+4.6 Index proliferation and surrogate
+evaluation
+These ﬁndings illustrate a broader problem of index proliferation in cardiometabolic research. Adding inputs or algebraic transformations can strengthen apparent associations without adding
+much unique information, particularly when candidate indices
+share glucose, triglycerides, HDL-C, and BMI.
+Surrogate evaluation should therefore separate three questions.
+Is the marker associated with the outcome? Does it improve model
+ﬁt beyond a clinically relevant simple benchmark? How much of its
+information is unique rather than shared with its constituents?
+
+4.5 Dose-response patterns and
+exploratory heterogeneity
+Spline analyses indicated nonlinearity for BMI, TyG-BMI, and
+METS-IR but not SPISE. These patterns are descriptive and should
+not be interpreted mechanistically in this cross-sectional study. AFphenotype interactions did not survive FDR correction, and the
+
+Frontiers in Endocrinology
+
+09
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fendo.2026.1968894
+
+BMI-containing indices showed stronger associations, but most of
+their DR² was shared with BMI. BMI provided numerically similar
+or greater DR², although paired bootstrap comparisons were not
+statistically distinguishable for all comparisons. Additional bodysize covariate analyses indicated that a substantial component of
+these associations may reﬂect body-size/allometric structure. These
+ﬁndings support explicit benchmarking against simple anthropometric measures and caution against interpreting stronger associations as unique metabolic information.
+
+Formula classiﬁcation, direct benchmarking, uncertainty estimates,
+and variance partitioning provide complementary answers.
+
+4.7 Strengths and limitations
+Strengths include use of the same prespeciﬁed indices in two AF
+cohorts, harmonized core adjustment, formula-based classiﬁcation,
+commonality decomposition, paired bootstrap uncertainty, and
+multiple sensitivity analyses.
+The study is observational and primarily cross-sectional, so
+temporal and causal interpretations are not supported. Patient-level
+age and AF duration were unavailable in the replication cohort;
+primary-cohort bounding analyses were reassuring but cannot
+eliminate residual confounding in the second cohort. Some
+weaker non-BMI associations were adjustment-sensitive, so the
+second cohort should be viewed as replication of the comparative
+pattern rather than validation of identically adjusted effects.
+LAD is an incomplete measure of atrial structure, and the secondary LAE phenotype is a dichotomization of the same measurement
+rather than an independent endpoint. Left atrial volume index would
+provide more complete structural phenotyping (13); future studies
+could additionally evaluate left atrial strain. The primary institution’s
+standard LAD protocol was conﬁrmed, but rhythm at the time of
+echocardiographic acquisition and reader-level reproducibility data
+were unavailable, and sufﬁciently detailed acquisition metadata could
+not be harmonized for the replication cohort. AF-phenotype-stratiﬁed
+analyses therefore provide only a partial phenotype-based proxy and
+cannot substitute for documented rhythm at acquisition.
+Finally, none of the seven indices is a direct measure of insulin
+sensitivity (3), and several share closely related lipid-glucose inputs
+(6–12). Fasting venous blood sampling for glucose and triglycerides
+was documented in both cohorts (15), but this does not convert the
+indices into direct physiological measurements. These limitations
+constrain mechanistic interpretation; within those constraints, the
+results still inform how such surrogates should be benchmarked.
+
+Data availability statement
+The de-identiﬁed replication dataset is publicly available as the
+Supporting Information accompanying Li et al. (15). Data from the
+primary clinical cohort are available from the corresponding author
+upon reasonable request, subject to applicable institutional and
+ethical restrictions.
+
+Ethics statement
+The primary retrospective study involving human participants
+was approved by the Ethics Committee of Wuxi People's Hospital
+(approval number KY26162). The study was conducted in accordance with local legislation and institutional requirements. The
+Ethics Committee waived the requirement for written informed
+consent because of the retrospective nature of the study. The
+replication analysis used de-identiﬁed data publicly released with
+the original PLOS One report (15).
+
+Author contributions
+
+4.8 Clinical and research implications
+
+TL: Formal analysis, Methodology, Data curation, Writing –
+original draft, Visualization, Conceptualization, Validation.
+JZ: Data curation, Writing – review & editing, Investigation.
+JL: Writing – review & editing, Data curation, Formal analysis,
+Methodology. JY: Writing – review & editing, Data curation,
+Investigation. DL: Writing – review & editing, Investigation.
+ZY: Supervision, Writing – review & editing, Resources, Funding
+acquisition, Project administration.
+
+BMI does not directly characterize body composition or regional adiposity (24), so these ﬁndings do not imply that BMI
+replaces metabolic assessment. Rather, BMI should be used as an
+explicit benchmark when a surrogate algebraically contains or
+closely tracks adiposity.
+Future studies should test whether metabolic surrogates improve longitudinal models or imaging phenotypes beyond simple
+anthropometric and laboratory measures, ideally in cohorts with
+standardized volumetric or strain imaging, complete age and
+rhythm data, and more direct metabolic phenotyping.
+
+Funding
+The author(s) declared that ﬁnancial support was received for
+this work and/or its publication. The authors declare that ﬁnancial
+support was received for the research and publication of this article
+from the Wild Goose Matrix Talent Program of Wuxi People’s
+Hospital (Grant No. 2024-YZ-XKDTR-YZM-2024).
+
+5 Conclusion
+Across two AF cohorts, indices that did not algebraically
+incorporate BMI added little DR² for contemporaneous LAD.
+
+Frontiers in Endocrinology
+
+10
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fendo.2026.1968894
+
+Any alternative text (alt text) provided alongside ﬁgures in this
+article has been generated by Frontiers with the support of artiﬁcial
+intelligence and reasonable efforts have been made to ensure
+accuracy, including review by the authors wherever possible. If
+you identify any issues, please contact us.
+
+Acknowledgments
+We thank the investigators who made the replication dataset
+publicly available.
+
+Conﬂict of interest
+
+Publisher’s note
+
+The author(s) declared that this work was conducted in the
+absence of any commercial or ﬁnancial relationships that could be
+construed as a potential conﬂict of interest.
+
+All claims expressed in this article are solely those of the authors
+and do not necessarily represent those of their afﬁliated organizations, or those of the publisher, the editors and the reviewers. Any
+product that may be evaluated in this article, or claim that may be
+made by its manufacturer, is not guaranteed or endorsed by
+the publisher.
+
+Generative AI statement
+The author(s) declared that generative AI was used in the
+creation of this manuscript. During the preparation of this manuscript, ChatGPT (OpenAI, GPT-5.6) was used to assist with
+language editing of the text. All scientiﬁc content, analyses, and
+interpretations were performed exclusively by the authors. The
+authors reviewed and edited all content and take full responsibility
+for the integrity and accuracy of the published work.
+
+Supplementary material
+The Supplementary Material for this article can be found online
+at: https://www.frontiersin.org/articles/10.3389/fendo.2026.1968894/
+full#supplementary-material
+
+References
+1. Van Gelder IC, Rienstra M, Bunting KV, Casado-Arroyo R, Caso V, Crijns HJGM,
+et al. 2024 ESC guidelines for the management of atrial ﬁbrillation developed in
+collaboration with the European Association for Cardio-Thoracic Surgery (EACTS).
+Eur Heart J. (2024) 45:3314–414. doi: 10.1093/eurheartj/ehae176
+
+density lipoprotein, and glucose (CHG) index. J Diabetes Invest. (2025) 16:309–14.
+doi: 10.1111/jdi.14343
+10. Paulmichl K, Hatunic M, Højlund K, Jotic A, Krebs M, Mitrakou A, et al.
+Modiﬁcation and validation of the triglyceride-to-HDL cholesterol ratio as a surrogate
+of insulin sensitivity in white juveniles and adults without diabetes mellitus: The single
+point insulin sensitivity estimator (SPISE). Clin Chem. (2016) 62:1211–9. doi: 10.1373/
+clinchem.2016.257436
+
+2. Joglar JA, Chung MK, Armbruster AL, Benjamin EJ, Chyou JY, Cronin EM, et al.
+2023 ACC/AHA/ACCP/HRS guideline for the diagnosis and management of atrial
+ﬁbrillation: A report of the American College of Cardiology/American Heart
+Association Joint Committee on Clinical Practice Guidelines. Circulation. (2024)
+149:e1–e156. doi: 10.1161/CIR.0000000000001193
+
+11. Abbasi F, Reaven GM. Comparison of two methods using plasma triglyceride
+concentration as a surrogate estimate of insulin action in nondiabetic subjects:
+Triglycerides × glucose versus triglyceride/high-density lipoprotein cholesterol.
+Metab Clin Exp. (2011) 60:1673–6. doi: 10.1016/j.metabol.2011.04.006
+
+3. Gastaldelli A. Measuring and estimating insulin resistance in clinical and research
+settings. Obes (Silver Spring Md). (2022) 30:1549–63. doi: 10.1002/oby.23503
+4. Azarboo A, Behnoush AH, Vaziri Z, Daneshvar MS, Taghvaei A, Jalali A, et al.
+Assessing the association between triglyceride-glucose index and atrial ﬁbrillation: A
+systematic review and meta-analysis. Eur J Med Res. (2024) 29:118. doi: 10.1186/
+s40001-024-01716-8
+
+12. Anoop S, Jebasingh FK, Rebekah G, Kurian ME, Mohan VR, Finney G, et al. The
+triglyceride/glucose ratio is a reliable index of fasting insulin resistance: Observations
+from hyperinsulinaemic-euglycaemic clamp studies in young, normoglycaemic males
+from southern India. Diabetes Metab Syndrome. (2020) 14:1719–23. doi: 10.1016/
+j.dsx.2020.08.017
+
+5. Gong A, Cao Y, Li Z, Li W, Li F, Tong Y, et al. Association between triglyceride
+glucose index and adverse cardiovascular prognosis in patients with atrial ﬁbrillation
+without diabetes: A retrospective cohort study. Lipids Health Dis. (2025) 24:23.
+doi: 10.1186/s12944-025-02447-3
+
+13. Lang RM, Badano LP, Mor-Avi V, Aﬁlalo J, Armstrong A, Ernande L, et al.
+Recommendations for cardiac chamber quantiﬁcation by echocardiography in adults:
+An update from the American Society of Echocardiography and the European
+Association of Cardiovascular Imaging. J Am Soc Echocardiography: Off Publ Am Soc
+Echocardiography. (2015) 28:1–39.e14. doi: 10.1016/j.echo.2014.10.003
+
+6. Simental-Mendı́a LE, Rodrı́guez-Morá n M, Guerrero-Romero F. The product of
+fasting glucose and triglycerides as surrogate for identifying insulin resistance in
+apparently healthy subjects. Metab Syndrome Related Disord. (2008) 6:299–304.
+doi: 10.1089/met.2008.0034
+
+14. von Elm E, Altman DG, Egger M, Pocock SJ, Gøtzsche PC, Vandenbroucke JP. The
+Strengthening the Reporting of Observational Studies in Epidemiology (STROBE)
+statement: Guidelines for reporting observational studies. PloS Med. (2007) 4:e296.
+doi: 10.1371/journal.pmed.0040296
+
+7. Er LK, Wu S, Chou HH, Hsu LA, Teng MS, Sun YC, et al. Triglyceride glucose-body
+mass index is a simple and clinically useful surrogate marker for insulin resistance in
+nondiabetic individuals. PloS One. (2016) 11:e0149731. doi: 10.1371/
+journal.pone.0149731
+
+15. Li X, Shu S, Huang C, Li S. Association of atherogenic index of plasma and
+triglyceride-glucose index with atrial ﬁbrillation: A retrospective study. PloS One.
+(2026) 21:e0338958. doi: 10.1371/journal.pone.0338958
+
+8. Bello-Chavolla OY, Almeda-Valdes P, Gomez-Velasco D, Viveros-Ruiz T, CruzBautista I, Romo-Romo A, et al. METS-IR, a novel score to evaluate insulin sensitivity,
+is predictive of visceral adiposity and incident type 2 diabetes. Eur J Endocrinol. (2018)
+178:533–44. doi: 10.1530/EJE-17-0883
+
+16. Mosteller RD. Simpliﬁed calculation of body-surface area. N Engl J Med. (1987)
+317:1098. doi: 10.1056/NEJM198710223171717
+17. Benjamini Y, Hochberg Y. Controlling the false discovery rate: A practical and
+powerful approach to multiple testing. J R Stat Soc Ser B Stat Methodol. (1995) 57:289–
+300. doi: 10.1111/j.2517-6161.1995.tb02031.x
+
+9. Mansoori A, Nosrati M, Dorchin M, Mohammadyari F, Derakhshan-Nezhad E,
+Ferns G, et al. A novel index for diagnosis of type 2 diabetes mellitus: Cholesterol, high
+
+Frontiers in Endocrinology
+
+11
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fendo.2026.1968894
+
+18. Nimon K, Lewis M, Kane R, Haynes RM. An R package to compute commonality
+coefﬁcients in the multiple regression case: An introduction to the package and a
+practical example. Behav Res Methods. (2008) 40:457–66. doi: 10.3758/brm.40.2.457
+
+22. DeLong ER, DeLong DM, Clarke-Pearson DL. Comparing the areas under two or
+more correlated receiver operating characteristic curves: A nonparametric approach.
+Biometrics. (1988) 44:837–45. doi: 10.2307/2531595
+
+19. Long JS, Ervin LH. Using heteroscedasticity consistent standard errors in the linear
+regression model. Am Stat. (2000) 54:217–24. doi: 10.1080/00031305.2000.10474549
+
+23. Steyerberg EW, Harrell FE Jr, Borsboom GJ, Eijkemans MJ, Vergouwe Y, Habbema
+JD. Internal validation of predictive models: Efﬁciency of some procedures for logistic
+regression analysis. J Clin Epidemiol. (2001) 54:774–81. doi: 10.1016/s0895-4356(01)
+00341-9
+
+20. Harrell FE Jr. Regression Modeling Strategies: With Applications to Linear Models,
+Logistic and Ordinal Regression, and Survival Analysis. 2nd ed. Cham: Springer (2015).
+doi: 10.1007/978-3-319-19425-7
+21. Koenker R, Bassett G Jr. Regression quantiles. Econometrica. (1978) 46:33–50.
+doi: 10.2307/1913643
+
+Frontiers in Endocrinology
+
+24. Stevens J, McClain JE, Truesdale KP. Selection of measures in epidemiologic
+studies of the consequences of obesity. Int J Obes (2005). (2008) 32:S60–6. doi: 10.1038/
+ijo.2008.88
+
+12
+
+frontiersin.org
+
+

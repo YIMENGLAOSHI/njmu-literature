@@ -1,0 +1,2641 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43047547），MEDLINE 只收录期刊论文
+# TITLE: Characteristics of adverse events of inactivated quadrivalent influenza vaccine in healthy populations: a meta-analysis based on randomized controlled trials.
+# JOURNAL: Frontiers in public health (2026)
+# DOI: 10.3389/fpubh.2026.1954409
+# AFFILIATIONS: School of Public Health, Nanjing Medical University, Nanjing, Jiangsu, China.
+# MATCHED: 唐少文(公共卫生学院/流行病学系,high)
+
+TYPE Systematic Review
+PUBLISHED 03 November 2026
+DOI 10.3389/fpubh.2026.1954409
+
+OPEN ACCESS
+EDITED BY
+
+Mohammad Mirzakhani,
+Mashhad University of Medical
+Sciences, Iran
+REVIEWED BY
+
+Venkataramana Kandi,
+Prathima Institute of Medical
+Sciences, India
+Saeed Amini,
+Khomein University of Medical
+Sciences, Iran
+*CORRESPONDENCE
+
+Hui Jin
+[email-redacted]
+Hang Tao
+[email-redacted]
+
+Characteristics of adverse events
+of inactivated quadrivalent
+inﬂuenza vaccine in healthy
+populations: a meta-analysis
+based on randomized controlled
+trials
+Liuyang Kang1,2† , Jing Yang2† , Jingru Cheng3 , Shaowen Tang3 ,
+Youcai An2 , Hang Tao2* and Hui Jin1*
+1
+
+School of Public Health, Southeast University, Nanjing, Jiangsu, China, 2 Medical Affairs Department,
+Ab&B Bio-Tech CO., LTD. JS, Taizhou, Jiangsu, China, 3 School of Public Health, Nanjing Medical
+University, Nanjing, Jiangsu, China
+
+†
+
+These authors have contributed equally
+to this work
+
+RECEIVED 31 July 2026
+REVISED 23 September 2026
+ACCEPTED 15 October 2026
+PUBLISHED 03 November 2026
+CITATION
+
+Kang L, Yang J, Cheng J, Tang S, An Y,
+Tao H and Jin H (2026) Characteristics of
+adverse events of inactivated
+quadrivalent inﬂuenza vaccine in healthy
+populations: a meta-analysis based on
+randomized controlled trials.
+Front. Public Health 14:1954409.
+doi: 10.3389/fpubh.2026.1954409
+COPYRIGHT
+
+© 2026 Kang, Yang, Cheng, Tang, An,
+Tao and Jin. This is an open-access
+article distributed under the terms of the
+Creative Commons Attribution License
+(CC BY). The use, distribution or
+reproduction in other forums is
+permitted, provided the original author(s)
+and the copyright owner(s) are credited
+and that the original publication in this
+journal is cited, in accordance with
+accepted academic practice. No use,
+distribution or reproduction is permitted
+which does not comply with these terms.
+
+Background: Inﬂuenza constitutes a critical global public health issue, and
+quadrivalent inactivated inﬂuenza vaccine (QIV) is widely used, yet systematic
+analyses of its adverse events (AEs) remain lacking. This meta-analysis aimed to
+characterize AEs following QIV vaccination in healthy populations.
+Methods: We searched for randomized controlled trials (RCTs) of QIV
+vaccination in healthy populations, extracted AE data from QIV groups, pooled
+incidence rates, and compared the risks of AEs between QIV and trivalent
+inﬂuenza vaccine (TIV) using a random-effects model. Subgroup analyses,
+meta-regression, and sensitivity analyses were applied to explore heterogeneity
+and result robustness. Publication bias was evaluated utilizing Begg’s and
+Egger’s tests.
+Results: A total of 29 studies published from 2008 to 2025 were included,
+involving 28,410 participants with 8,197 reported AEs in total. The overall
+incidence of AEs after QIV vaccination in healthy populations was 43% (95% CI:
+31%−54%), with an incidence of 27% (95% CI: 18%−37%) for local AEs and 20%
+(95% CI: 14%−26%) for systemic AEs. The incidence of SAEs was 0.96%. The QIV
+group showed signiﬁcantly elevated risks of overall and local AEs relative to TIV
+(P < 0.05), while no signiﬁcant differences were detected in systemic AEs and
+SAEs between the two groups (P > 0.05). Heterogeneity was associated with
+study period, study region, AE collection duration, and vaccine origin. Sensitivity
+analyses and publication bias analyses conﬁrmed result stability.
+Conclusion: This study summarizes AE incidence and features after QIV in
+healthy populations, supporting clinical vaccination and post-vaccination safety
+surveillance with exploratory data.
+Systematic Review Registration: https://www.crd.york.ac.uk/PROSPERO/view/
+CRD420251233388, identiﬁer CRD420251233388.
+KEYWORDS
+
+adverse events, cumulative meta-analysis, healthy populations, quadrivalent inactivated
+inﬂuenza vaccine, safety
+
+Frontiers in Public Health
+
+01
+
+frontiersin.org
+
+Kang et al.
+
+10.3389/fpubh.2026.1954409
+
+1 Introduction
+
+Meta-Analyses (PRISMA) reporting guidelines (13). The study
+protocol was registered with the International Prospective
+Register of Systematic Reviews (PROSPERO), under registration
+number CRD420251233388.
+
+The inﬂuenza virus is the cause of inﬂuenza, an acute
+respiratory viral disease. It is a persistent threat to global public
+health because of its high transmissibility and antigenic diversity,
+which can cause seasonal epidemics and sporadic large-scale
+outbreaks (1). According to the World Health Organization
+(WHO) estimates (2, approximately 1 billion inﬂuenza cases occur
+globally each year, including 3 to 5 million severe cases and 290,000
+to 650,000 respiratory-related fatalities (2). This burden places
+signiﬁcant strain on healthcare systems and generates substantial
+economic costs.
+Vaccination is still a cost-eﬀective method of preventing
+inﬂuenza (3). Conventional trivalent inﬂuenza vaccines (TIVs)
+contain two inﬂuenza A strains (H1N1 and H3N2) and one
+inﬂuenza B strain. Nevertheless, inﬂuenza B viruses have split into
+two antigenically diﬀerent lineages (B/Victoria and B/Yamagata)
+since the 1980s, and there is little cross-protection between them.
+To achieve broader coverage of circulating strains, quadrivalent
+inﬂuenza vaccine (QIV) was developed. QIV gives a tighter match
+to the circulating viruses and potentially broader protection,
+especially against inﬂuenza B, by adding another inﬂuenza B lineage
+(4). Since their approval, QIV has been included in immunization
+programs and widely adopted across numerous countries and
+regions globally (5–7).
+The safety of vaccines is a crucial element aﬀecting public
+acceptance and the eﬃcacy of immunization initiatives. While the
+eﬃcacy of QIV is well established, its safety proﬁle necessitates
+ongoing monitoring and assessment in extensive populations.
+Recent systematic reviews and meta-analysis regarding inﬂuenza
+vaccine safety have primarily concentrated on comparisons among
+various vaccine types (e.g., quadrivalent vs. trivalent), adjuvant
+systems, modes of administration, or particular demographics
+(such as children, pregnant women, and older population)
+(8–12). Nevertheless, systematic meta-analyses focusing on the
+characteristics of adverse events following QIV vaccination in
+healthy populations remain scarce, and systematic and quantitative
+explorations regarding the sources of heterogeneity in AE
+occurrences are still lacking. Therefore, to ﬁll this evidence gap, the
+present meta-analysis incorporated randomized controlled trials on
+QIV vaccination among healthy populations published from 2008
+to 2025. Relevant data on adverse events after QIV vaccination
+were systematically extracted to pool and analyze the overall, local,
+and systemic incidence rates of AEs post-vaccination. Meanwhile,
+a comparative meta-analysis of QIV vs. trivalent inﬂuenza vaccine
+(TIV) was performed based on the internal control data of included
+RCTs, to quantify the excess risk of vaccine-attributable AEs
+and eliminate the interference of baseline background symptoms.
+Subgroup analyses and meta-regression were further performed to
+explore potential sources of between-study heterogeneity, thereby
+providing reference evidence for the clinical application of QIV and
+post-vaccination safety surveillance.
+
+2.1 Data sources
+Literature was identiﬁed through computerized searches of
+PubMed, Web of Science, ClinicalTrials.gov, Embase, the Cochrane
+Library, the China National Knowledge Infrastructure (CNKI),
+and the Wanfang Data Knowledge Service Platform, supplemented
+by manual searches and reference tracing. Collect and archive
+literature related to quadrivalent inﬂuenza vaccines (QIV) until
+December 2025. Searching strategies were as follows: “quadrivalent
+inactivated inﬂuenza vaccine” OR “quadrivalent inﬂuenza vaccine”
+OR “QIV” OR “IIV4” OR) AND (“safety” OR “adverse event”
+OR “adverse reaction” OR “side eﬀect” OR “local reaction” OR
+“systemic reaction”) AND (“randomized controlled trial” OR
+“RCT” OR “randomized controlled trial” OR “controlled clinical
+trial” OR “randomized trial”. Search strategies for every database
+were modiﬁed depending on this string to ﬁt each database’s unique
+syntax and indexing. We have provided a detailed search strategy in
+Supplementary Table S1.
+
+2.2 Literature inclusion and exclusion
+criteria
+2.2.1 Inclusion criteria
+Studies meeting all the subsequent criteria were included:
+(i) Randomized controlled trials (RCTs); (ii) Participants consisted
+of generally healthy persons; (iii) Intervention involved a
+quadrivalent inactivated, non-adjuvanted, egg-based inﬂuenza
+vaccine; (iv) Vaccine was administered via the intramuscular route;
+(v) A single 0.5 ml dose was administered.
+Adverse events (AEs) were deﬁned as all untoward
+medical occurrences following vaccination, regardless of causal
+relationship. The incidence of AEs in this study referred to the
+total frequency of all adverse events. Serious adverse events (SAEs)
+were deﬁned in alignment with ICH-GCP criteria, including events
+resulting in death, hospitalization, persistent disability, congenital
+anomaly, or life-threatening illness. The target follow-up window
+for safety assessment was 28 days post-vaccination; studies with
+shorter follow-up durations (7 or 21 days) were also included to
+maximize data availability.
+
+2.2.2 Exclusion criteria
+Studies were excluded based on any of the following criteria:
+(i) Publications in languages other than English or Chinese;
+(ii) Animal studies or non-RCT designs; (iii) Studies involving
+monovalent, trivalent, live-attenuated, recombinant, adjuvanted,
+universal inﬂuenza vaccines, or cell culture-based vaccines;
+(iv) Non-intramuscular administration routes; (v) Concomitant
+administration with other vaccines; (vi) Administration of
+
+2 Materials and methods
+This meta-analysis was conducted in accordance with
+the Preferred Reporting Items for Systematic Reviews and
+
+Frontiers in Public Health
+
+02
+
+frontiersin.org
+
+Kang et al.
+
+10.3389/fpubh.2026.1954409
+
+risk between QIV and TIV, adjust for interference from baseline
+symptoms in the study population, and assess vaccine-related
+excess risk. Pooled AE incidence was calculated by weighting
+Freeman-Tukey double arcsine-transformed proportions under
+a random-eﬀects model and back-transforming the pooled
+estimate to a proportion (15–17). Freeman-Tukey double arcsine
+transformation was selected in this study to preprocess proportion
+data, aiming to address variance instability when incidence rates are
+extremely low or high. This method obviates continuity correction,
+preserves the integrity of raw data, and pooled estimates were
+obtained using the inverse variance weighting method (18–20).
+Heterogeneity was assessed with respect to study design, clinical
+characteristics (21), and statistical measures, including Cochran’s
+Q test, the I2 statistic, and τ 2 (22, 23). A random-eﬀects model
+was applied when substantial true diﬀerences existed among the
+included studies—for example, in intervention regimens, follow-up
+durations, or baseline participant characteristics—in conjunction
+with I2 > 50%, P < 0.1 for the Q test, and tau2 > 0. Otherwise,
+a ﬁxed-eﬀects model was adopted. Results are presented as
+aggregated incidence rates accompanied by 95% CI.
+Subgroup analyses were performed according to the study
+period, study region, age classiﬁcation, sample size, vaccine
+origin, and adverse event collection duration. Univariate metaregression was adopted to explore the sources of heterogeneity.
+A multivariable model was not used because of potential
+multicollinearity among covariates and substantial missing data. A
+total of six covariates were tested in the meta-regression analyses.
+Multiple comparisons may increase the risk of false positives, and
+thus all meta-regression results were regarded as exploratory rather
+than conﬁrmatory. Between-study variance (tau2 ) was estimated
+using restricted maximum likelihood (REML). Adjusted R2 was
+calculated to quantify the proportion of heterogeneity explained by
+each covariate. Residual heterogeneity was assessed using residual
+tau2 . Publication bias for the aggregated estimates of overall,
+systemic, and local AEs was evaluated utilizing Begg’s and Egger’s
+tests. Sensitivity analysis was utilized to assess the inﬂuence of
+individual studies on the pooled estimates. A P-value of less than
+0.05 was deemed statistically signiﬁcant.
+
+several doses; (vii) A dose volume other than 0.5 ml; (viii)
+Duplicate publications or studies with incomplete data; (ix)
+Secondary research (e.g., reviews, meta-analyses); (x) Gray
+literature, unpublished trial results, and conference abstracts.
+
+2.3 Data extraction
+Two independent researchers performed literature screening
+in accordance with uniﬁed inclusion and exclusion criteria. Any
+discrepancies were resolved through discussion or consultation
+with a third researcher. Initially, preliminary screening was
+conducted by reviewing the titles and abstracts of retrieved
+literature. All potentially eligible studies from the preliminary
+screening were then downloaded for full-text re-screening and data
+extraction. The main extracted information included: (i) primary
+author and publication year; (ii) study period, study region, sample
+size, age of the study population, vaccine origin, and adverse event
+collection duration; (iii) the quantity and incidence of overall, local,
+and systemic AEs. For SAEs, the number of SAEs and investigatorassessed causality were also extracted where available.
+The classiﬁcation of study regions was performed in accordance
+with the country income level criteria established by the World
+Bank based on gross national income (GNI) per capita (14).
+
+2.4 Risk of bias assessment
+The methodological quality of the chosen studies was assessed
+using the Cochrane Risk of Bias tool (RoB 2.0). Assessments
+were conducted independently by two independent researchers. All
+discrepancies were settled via discussion or a third investigator’s
+arbitration. The instrument evaluates ﬁve domains: (i) bias arising
+from the randomization process; (ii) bias resulting from deviations
+from intended interventions; (iii) bias due to missing outcome
+data; (iv) bias in outcome assessment; and (v) bias in the selection
+of reported outcomes. Studies were categorized into one of three
+judgment levels—“low risk of bias,” “some concerns,” or “high risk
+of bias”—according to the responses to signaling questions for each
+topic. A summary ﬁgure generated by RoB 2.0 is available in the
+Supplementary materials.
+No RoB-stratiﬁed sensitivity analyses were performed in this
+study, as most included studies had similar RoB ratings for AErelated domains, and no study with high risk of bias to support
+meaningful stratiﬁcation.
+
+3 Results
+3.1 Characteristics and quality assessment
+of included studies
+A total of 1,826 records were initially discovered, among which
+663 duplicate records were removed. After deleting screening titles
+and abstracts, only 113 articles remained for full-text evaluation.
+After a thorough evaluation, 29 studies that matched all eligibility
+criteria were included in the meta-analysis. Figure 1 shows the
+study selection procedure in detail. For the risk of bias assessment
+of the included studies, most were rated as low risk; only six studies
+were categorized as moderate risk, which was mainly attributed
+to single-blind and open-label study designs. No studies were
+identiﬁed with a high risk of bias (see Supplementary Figure S1 and
+Supplementary Table S7).
+
+2.5 Statistical analysis
+A meta-analysis was conducted with STATA software. Two
+types of analyses were performed in this study: (1) single-arm
+meta-analysis, which pooled the pooled incidence of AEs in the
+QIV group to describe the observed level of adverse events among
+QIV recipients; (2) comparative meta-analysis, which included only
+randomized controlled trials reporting both QIV and TIV arms.
+The relative risk (RR) with 95% conﬁdence interval (CI) of adverse
+events was calculated to evaluate diﬀerences in adverse event
+
+Frontiers in Public Health
+
+03
+
+frontiersin.org
+
+Kang et al.
+
+10.3389/fpubh.2026.1954409
+
+FIGURE 1
+
+Study selection, PRISMA ﬂow chart.
+
+infarction, cerebrovascular disease, and neurological disorders—
+were documented in 17 studies (see Supplementary Table S2). Only
+one study (24) explicitly stated an association between pneumonia
+in older population and vaccination.
+Using a random-eﬀects model, the pooled incidence of overall
+AEs was 43% (95% CI: 31%−54%). The cumulative meta-analysis
+showed that before 2019, the pooled incidence of overall AEs
+remained basically stable at around 60%. After 2019, the pooled
+incidence started to slowly go down, and the conﬁdence intervals
+have also become narrower (Figure 2). However, there was also
+signiﬁcant heterogeneity across studies (I2 = 99.75%, P < 0.05).
+Ten studies included both QIV and TIV comparison groups
+(see Supplementary Table S6). The pooled result showed that
+the RR of overall AEs for QIV vs. TIV was 1.20 (95% CI:
+1.09–1.31, I2 = 87.3%, P < 0.001), with substantial betweenstudy heterogeneity, indicating that the risk of overall AEs was
+signiﬁcantly higher in the QIV group than in the TIV group
+(Figure 3). Using a random-eﬀects model, the pooled incidence
+of SAEs was 0.96% (95% CI: 0.711%−1.21%; I2 = 92.52%, P <
+0.05) (see Supplementary Figure S2). The risk of SAEs was not
+
+Table 1 shows the main features of the studies that were
+included. The vaccines involved were manufactured in Europe,
+America, Asia, and Oceania. The study period mainly spanned
+from 2008 to 2023, and the study regions were predominantly
+high-income, upper-middle-income, and lower-middle-income
+countries and regions, among which three studies were multicenter
+trials. All included studies clearly reported the age groups of the
+study population (speciﬁc age ranges were provided in 12 studies),
+total sample sizes, and adverse event collection durations. In terms
+of adverse event data, 25 studies reported overall AEs (ranging from
+9 to 1,272 cases), 27 studies reported local AEs (ranging from 8 to
+715 cases), and 24 studies reported systemic AEs (ranging from 6 to
+557 cases) (see Supplementary Table S2).
+
+3.2 Meta-analysis of safety
+This analysis of 29 studies found that 25 of them reported a
+total of 8,197 AEs. Among these, 407 SAEs—including myocardial
+
+Frontiers in Public Health
+
+04
+
+frontiersin.org
+
+Study
+
+Publication
+year
+
+Study
+period
+
+Country
+
+Study
+region
+
+Age
+classiﬁcation
+
+Total
+sample
+size
+
+ManufacturerVaccine
+origin
+
+Adverse event
+collection
+duration
+
+Risk of bias
+
+Pépin et al. (43)
+
+2013
+
+2008–2013
+
+France, Germany
+
+High income
+
+≥18 years
+
+1,115
+
+Sanoﬁ
+
+Europe
+
+21
+
+Moderate risk
+
+Kieninger et al. (44)
+
+2013
+
+2008–2013
+
+Germany,
+
+Multiple
+
+≥18 years
+
+3,036
+
+GSK
+
+Europe
+
+21
+
+Moderate risk
+
+Romania, Spain,
+
+countries
+
+Kang et al.
+
+Frontiers in Public Health
+
+TABLE 1 Basic characteristics of the included studies.
+
+South Korea,
+Taiwan, China,
+United States
+Beran et al. (4)
+
+2013
+
+2008–2013
+
+Czechia
+
+High income
+
+18–60 years
+
+105
+
+GSK
+
+Europe
+
+21
+
+Low risk
+
+Greenberg et al.
+
+2013
+
+2008–2013
+
+United States
+
+High income
+
+≥18 years
+
+190
+
+Sanoﬁ
+
+America
+
+21
+
+Moderate risk
+
+2014
+
+2008–2013
+
+The US
+
+Upper-middle
+
+≥18 years
+
+1,260
+
+GSK
+
+America
+
+21
+
+Low risk
+
+≥3 years
+
+1,829
+
+Jiangsu
+
+Asia
+
+28
+
+Low risk
+
+America
+
+21
+
+Low risk
+
+Oceania
+
+28
+
+Moderate risk
+
+(45)
+Tinoco et al. (46)
+
+income
+Wang et al. (47)
+
+2017
+
+2014–2019
+
+China
+
+Upper-middle
+
+Greenberg et al.
+
+2017
+
+2008–2013
+
+United States
+
+High income
+
+≥60 years
+
+225
+
+Sanoﬁ
+
+2017
+
+2014–2019
+
+United States
+
+High income
+
+9–17 years
+
+1,053
+
+Seqirus, GSK
+
+income
+
+KDIBio
+
+05
+
+(48)
+Airey et al. (49)
+
+America
+Treanor et al. (24)
+
+2017
+
+2014–2019
+
+United States
+
+High income
+
+≥18 years
+
+1,721
+
+Seqirus
+
+Oceania
+
+28
+
+Low risk
+
+Claeys et al. (39)
+
+2018
+
+2014–2019
+
+Bangladesh, the
+
+Multiple
+
+≥18 years
+
+119
+
+GSK
+
+Europe
+
+21
+
+Low risk
+
+Czech Republic,
+
+countries
+
+High income
+
+≥18 years
+
+1,666
+
+Sanoﬁ
+
+Europe
+
+21
+
+Low risk
+
+Sanoﬁ
+
+Europe
+
+21
+
+Low risk
+
+Zydus Cadilla
+
+Asia
+
+7
+
+Moderate risk
+
+Europe
+
+28
+
+Low risk
+
+France, Germany,
+Poland, Spain,
+and the
+United States
+Sesay et al. (50)
+
+2018
+
+2014–2019
+
+Belgium, France,
+Germany, and
+
+2018
+
+2014–2019
+
+South Korea
+
+High income
+
+18–60 years
+
+200
+
+Sharma et al. (52)
+
+2018
+
+2014–2019
+
+India
+
+Low income
+
+≥18 years
+
+350
+
+frontiersin.org
+
+Healthcare,
+Sanoﬁ
+Dunkle et al. (53)
+
+2018
+
+2008–2013
+
+America
+
+High income
+
+9–17 years
+
+78
+
+GSK
+
+(Continued)
+
+10.3389/fpubh.2026.1954409
+
+Poland
+Choi et al. (51)
+
+TABLE 1 (Continued)
+
+Song et al. (54)
+
+Publication
+year
+
+Study
+period
+
+Country
+
+Study
+region
+
+Age
+classiﬁcation
+
+Total
+sample
+size
+
+2019
+
+2014–2019
+
+South Korea
+
+High income
+
+≥18 years
+
+647
+
+ManufacturerVaccine
+origin
+Green Cross
+
+Adverse event
+collection
+duration
+
+Risk of bias
+
+Asia
+
+21
+
+Low risk
+
+Kang et al.
+
+Frontiers in Public Health
+
+Study
+
+Corporation
+Claeys et al. (55)
+
+2019
+
+2008–2013
+
+33 centers in the
+
+Multiple
+
+Czech Republic,
+
+countries
+
+17–48 months
+
+241
+
+GSK
+
+Europe
+
+28
+
+Moderate risk
+
+High income
+
+18–60 years
+
+10
+
+GC Pharma
+
+Asia
+
+21
+
+Low risk
+
+Upper-middle
+
+≥3 years
+
+1,160
+
+Sinovac
+
+Asia
+
+28
+
+Low risk
+
+≥60 years
+
+1,918
+
+WIBP, Hualan
+
+Asia
+
+28
+
+Low risk
+
+Asia
+
+28
+
+Low risk
+
+Asia
+
+28
+
+Low risk
+
+WIBP
+
+Asia
+
+28
+
+Low risk
+
+28
+
+Low risk
+
+Poland, Spain,
+and the UK
+Noh et al. (56)
+
+2019
+
+2014–2019
+
+South Korea
+
+Chu et al. (57)
+
+2020
+
+2014–2019
+
+China
+
+income
+Fan et al. (58)
+
+2021
+
+2014–2019
+
+China
+
+Upper-middle
+income
+
+Wang et al. (59)
+
+2021
+
+2014–2019
+
+China
+
+Upper-middle
+
+Bio
+≥3 years
+
+237
+
+income
+Li et al. (60)
+
+2021
+
+2014–2019
+
+China
+
+Upper-middle
+
+>3 years
+
+800
+
+06
+
+income
+Huang et al. (61)
+
+2022
+
+2014–2019
+
+China
+
+Upper-middle
+
+Ab&B Bio,
+Hualan Bio
+Changchun
+Institute of Bio
+
+≥3 years
+
+799
+
+≥18 years
+
+480
+
+income
+Basu et al. (62)
+
+Chen et al. (63)
+
+2022
+
+2022
+
+2014–2019
+
+2020–2023
+
+India
+
+China
+
+Low income
+
+Upper-middle
+
+≥60 years
+
+83
+
+≥9 years
+
+2,198
+
+Abbott, Zydus
+
+Asia
+
+Cadila
+
+Europe
+
+Sanoﬁ
+
+Asia
+
+28
+
+Low risk
+
+Ab&B Bio,
+
+Asia
+
+28
+
+Low risk
+
+income
+Zhang et al. (64)
+
+2022
+
+2020–2023
+
+China
+
+Upper-middle
+income
+
+Hualan Bio
+
+Sanchez et al. (65)
+
+2023
+
+2020–2023
+
+Japan
+
+High income
+
+≥60 years
+
+1051
+
+Sanoﬁ
+
+Europe
+
+28
+
+Low risk
+
+Gao et al. (66)
+
+2024
+
+2020–2023
+
+China
+
+Upper-middle
+
+≥9 years
+
+1,260
+
+Sinovac
+
+Asia
+
+28
+
+Low risk
+
+Chen et al. (67)
+
+2024
+
+2020–2023
+
+China
+
+≥3 years
+
+2,058
+
+Zhejiang
+
+Asia
+
+28
+
+Low risk
+
+Asia
+
+28
+
+Low risk
+
+income
+
+Tianyuan Bio,
+Hualan Bio
+
+frontiersin.org
+
+Liu et al. (68)
+
+2025
+
+2014–2019
+
+China
+
+Upper-middle
+income
+
+≥3 years
+
+2,695
+
+Chongqing
+Zhifei Bio,
+Jiangsu
+KDIBio
+
+10.3389/fpubh.2026.1954409
+
+Upper-middle
+income
+
+Kang et al.
+
+10.3389/fpubh.2026.1954409
+
+FIGURE 2
+
+Cumulative meta-analysis of overall AEs.
+
+FIGURE 3
+
+Forest plot for the comparison of overall AEs between QIV and TIV.
+
+signiﬁcantly diﬀerent between the QIV and TIV groups (RR = 1.26,
+95% CI: 0.95–1.65, I2 = 24.2%, P = 0.044).
+Local AEs were recorded in 27 investigations, totaling
+4,538. Using a random-eﬀects model, the pooled incidence of
+local AEs was 27% (95% CI: 18%−37%). Before 2019, the
+cumulative meta-analysis estimated the pooled incidence of local
+AEs remained basically stable at around 45%. After 2019, the
+pooled incidence declined and conﬁdence intervals narrowed (see
+
+Frontiers in Public Health
+
+Supplementary Figure S3A). However, there was still signiﬁcant
+heterogeneity across studies (I2 = 99.62%, P < 0.05). Ten studies
+reported comparisons between QIV and TIV. The pooled results
+showed that the risk of local AEs was higher in the QIV group than
+in the TIV group, with no signiﬁcant between-study heterogeneity
+(RR = 1.11, 95% CI: 1.06–1.17, I2 = 12.8%, P = 0.325) (see
+Supplementary Figure S5A). Pain at the injection site, reported in
+27 trials, was the most common symptom, with a pooled incidence
+
+07
+
+frontiersin.org
+
+Kang et al.
+
+10.3389/fpubh.2026.1954409
+
+of 27% (95% CI: 18%−38%; I2 = 99.72%, P < 0.001). Erythema
+(22 studies) and swelling (21 studies) at the injection site were less
+common, with rates of 3% (95% CI: 1%−5%; I2 = 97.89%, P <
+0.001) and 2% (95% CI: 1%−3%; I2 = 96.62%, P < 0.001) (Table 2).
+Systemic AEs were documented in 3,536 cases by 24 studies.
+Cumulative analysis revealed that the pooled incidence of systemic
+AEs was 20% (95% CI: 14%−26%; I2 = 99.24%), with a steady
+decreasing trend observed for this pooled incidence (refer to
+Supplementary Figure S4A). The pooled results of 10 studies
+showed that compared with the TIV group, QIV vaccination did
+not signiﬁcantly increase the risk of systemic AEs, with betweenstudy heterogeneity (RR =.06, 95% CI: 0.97–1.16, I2 = 59.8%,
+P = 0.008) (see Supplementary Figure S6A). Pooled incidence
+of particular symptoms was 7% for headache (24 studies; 95%
+CI: 4%−11%; I2 = 99.07%), 8% for myalgia (21 studies; 95% CI:
+4%−14%; I2 = 99.34%), and 6% for fatigue (17 studies; 95% CI:
+3%−11%; I2 = 99.31%). All pooled estimates were signiﬁcant (P <
+0.001) (Table 2).
+
+(adj R2 = 14.32, P = 0.043), 31.34% (adj R2 = 31.34, P
+= 0.003), and 37.99% (adj R2 = 37.99, P = 0.001) of the
+heterogeneity, respectively. The adverse event collection duration
+showed marginal signiﬁcance in the meta-regression of overall
+AEs (adj R2 = 11.91, P = 0.052), suggesting it may serve as a
+potential source of heterogeneity. Regarding local AEs, the study
+region, adverse event collection duration, and vaccine origin were
+identiﬁed as the primary contributors to heterogeneity (P < 0.05).
+For systemic AEs, the study period, study region, adverse event
+collection duration, and vaccine origin were all conﬁrmed as
+sources of heterogeneity (P < 0.05).
+
+3.5 Sensitivity analysis and publication bias
+The aggregated eﬀect estimates for overall, local, and systemic
+AEs were subjected to a “leave-one-out” sensitivity analysis to
+verify the ﬁndings’ reliability. After removing each study, the
+overall estimates remained constant. Overall (43%; 95% CI: 31%54%), local (27%; 95% CI: 18%-37%), and systemic (20%; 95%
+CI: 14%-26%) AEs did not change signiﬁcantly. Figures 4, 5,
+Supplementary Figures S3B, S4B, S5B, and S6B show that the
+conﬁdence intervals and eﬀect direction remained unchanged.
+These sensitivity analyses show that this study’s QIV pooled AE
+estimates are not signiﬁcantly inﬂuenced by any other study.
+Nevertheless, this does not obviate other systematic methodological
+limitations. This study assessed publication bias among the
+included studies using Begg’s rank correlation test, Egger’s linear
+regression test, and funnel plots. The results showed no signiﬁcant
+bias for overall AEs on either Begg’s test (P = 0.148) or Egger’s
+test (P = 0.216), with a largely symmetric distribution of scatter
+points in the funnel plot (see Supplementary Figure S7A). For
+local AEs, Begg’s test reached a borderline level (P = 0.053),
+whereas Egger’s test was not statistically signiﬁcant (P = 0.217),
+and no marked asymmetry was observed in the funnel plot (see
+Supplementary Figure S7B). For systemic AEs, neither Begg’s test (P
+= 0.103) nor Egger’s test (P = 0.130) detected signiﬁcant bias, and
+the funnel plot (see Supplementary Figure S7C) showed a uniform
+distribution. Taken together, no signiﬁcant publication bias was
+detected in the meta-analyses of overall, local, or systemic AEs (all
+P > 0.05), indicating that the pooled eﬀect sizes of this study are
+relatively robust and reliable.
+
+3.3 Subgroup analysis
+Subgroup analyses indicated that age classiﬁcation and sample
+size were not sources of heterogeneity for overall AEs, local AEs,
+or systemic AEs (P > 0.05). In contrast, the study period, study
+region, adverse event collection duration, and vaccine origin were
+identiﬁed as potential factors contributing to the between-study
+heterogeneity (P < 0.05). The pooled incidence rate of overall AEs
+was the lowest in the 2020–2023 period: 25% (95% CI: 10%−43%),
+and the highest in the high-income level group: 72% (95% CI:
+62%−81%). Studies with an adverse event collection period of
+21 days yielded the highest pooled incidence at 78% (95% CI:
+64%−89%). Additionally, the pooled incidence was the highest
+(74%, 95% CI: 73%−76%) for vaccines manufactured in Oceania
+(Table 3).
+For local AEs, the highest pooled incidence was observed
+in high-income regions at 50% (95% CI: 44%−55%); studies
+with an adverse event collection duration within 21 days
+presented the maximum pooled incidence of 52% (95% CI:
+44%−59%); meanwhile, vaccines originating from Asia showed
+the lowest pooled incidence at 12% (95% CI: 7%−19%) (see
+Supplementary Table S3).
+Subgroup analysis also revealed that study period and income
+level may be sources of heterogeneity in systemic AEs, with
+the pooled incidence rate being the lowest in 2020–2023: 9%
+(95% CI: 4%−15%); the pooled incidence rate reported by highincome countries was the highest: 32% (95% CI: 28%−37%) (see
+Supplementary Table S4).
+
+4 Discussion
+The control of seasonal inﬂuenza is a major global public health
+issue. Based on global monitoring data, the WHO recommends
+inﬂuenza vaccine viral compositions for each season. Since
+2012–2013, WHO has recommended including an inﬂuenza B
+lineage virus strain in vaccinations to combat circulating strains
+(25). As a result, some governments and regions have accepted and
+integrated QIV into their immunization programs (26).
+This meta-analysis of 29 randomized controlled trials
+comprehensively evaluated the characteristics of AEs associated
+with QIV vaccination in healthy populations. The pooled
+analysis revealed an overall AEs incidence of 43%. Among
+
+3.4 Meta-regression analysis
+Meta-regression analysis revealed that the explanatory capacity
+and statistical signiﬁcance of each factor for heterogeneity varied
+across analyses (see Supplementary Table S2). For studies reporting
+overall AEs, the study period, study region, and vaccine origin
+were signiﬁcant sources of heterogeneity, accounting for 14.32%
+
+Frontiers in Public Health
+
+08
+
+frontiersin.org
+
+Kang et al.
+
+10.3389/fpubh.2026.1954409
+
+TABLE 2 Meta-analysis of AEs.
+
+Adverse
+events
+
+Number of
+studies
+
+Sample size
+
+I2
+
+P†
+
+Pooled incidence
+(95% CI)
+
+P‡
+
+27
+
+27,217
+
+99.72
+
+<0.001
+
+0.26 (0.18–0.38)
+
+<0.001
+
+Local AEs
+Pain
+Erythema
+
+22
+
+20,130
+
+97.89
+
+<0.001
+
+0.03 (0.01–0.05)
+
+<0.001
+
+Swelling
+
+21
+
+20,733
+
+96.62
+
+<0.001
+
+0.02 (0.01–0.03)
+
+<0.001
+
+Induration
+
+10
+
+11,788
+
+96.33
+
+<0.001
+
+0.01 (0.00–0.02)
+
+<0.001
+
+Pruritus
+
+10
+
+14,954
+
+87.09
+
+<0.001
+
+0.01 (0.00–0.01)
+
+<0.001
+
+Ecchymosis
+
+3
+
+3,116
+
+69.08
+
+0.04
+
+0.00 (0.00–0.01)
+
+0.03
+
+Rash
+
+2
+
+3,318
+
+-
+
+-
+
+0.00 (0.00–0.00)
+
+0.05
+
+24
+
+24,263
+
+99.07
+
+<0.001
+
+0.07 (0.04–0.11)
+
+<0.001
+
+Systemic AEs
+Headache
+Myalgia
+
+21
+
+21,001
+
+99.35
+
+<0.001
+
+0.08 (0.04–0.14)
+
+<0.001
+
+Fever
+
+20
+
+21,468
+
+97.73
+
+<0.001
+
+0.03 (0.02–0.05)
+
+<0.001
+
+Fatigue
+
+17
+
+20,311
+
+99.31
+
+<0.001
+
+0.06 (0.03–0.11)
+
+<0.001
+
+Nausea
+
+12
+
+13,212
+
+96.52
+
+<0.001
+
+0.01 (0.00–0.03)
+
+<0.001
+
+Vomiting
+
+10
+
+13,822
+
+72.51
+
+<0.001
+
+0.01 (0.00–0.01)
+
+<0.001
+
+Diarrhea
+
+10
+
+11,319
+
+93.03
+
+<0.001
+
+0.01 (0.00–0.02)
+
+<0.001
+
+Cough
+
+9
+
+11,537
+
+56.50
+
+0.02
+
+0.01 (0.00–0.01)
+
+<0.001
+
+Malaise
+
+9
+
+5,795
+
+94.76
+
+<0.001
+
+0.11 (0.07–0.15)
+
+<0.001
+
+Chills
+
+7
+
+3,975
+
+68.86
+
+<0.001
+
+0.04 (0.02–0.06)
+
+<0.001
+
+Arthralgia
+
+6
+
+4,433
+
+94.96
+
+<0.001
+
+0.01 (0.00–0.04)
+
+0.11
+
+Allergic reaction
+
+5
+
+8,270
+
+32.63
+
+0.20
+
+0.00 (0.00–0.00)
+
+<0.001
+
+Rhinorrhea
+
+2
+
+4,256
+
+-
+
+-
+
+0.00 (0.00–0.01)
+
+<0.001
+
+Irritability/
+
+3
+
+3,736
+
+99.30
+
+<0.001
+
+0.05 (0.00–0.20)
+
+0.09
+
+2
+
+2,136
+
+-
+
+-
+
+0.00 (0.00–0.01)
+
+0.01
+
+Agitation
+Pharyngalgia
+Rhinorrhea
+
+2
+
+4,256
+
+-
+
+-
+
+0.00 (0.00–0.01)
+
+<0.001
+
+Anorexia
+
+2
+
+1,501
+
+-
+
+-
+
+0.01 (0.01–0.02)
+
+<0.001
+
+Sneezing∗
+
+1
+
+2,058
+
+-
+
+-
+
+-
+
+-
+
+Herpes virus
+
+1
+
+2,058
+
+-
+
+-
+
+-
+
+-
+
+infection∗
+Rash∗
+
+1
+
+2,058
+
+-
+
+-
+
+-
+
+-
+
+∗
+
+Dizziness
+
+1
+
+1,918
+
+-
+
+-
+
+-
+
+-
+
+Upper respiratory
+
+1
+
+78
+
+-
+
+-
+
+-
+
+-
+
+tract infection∗
+† P-value for heterogeneity.
+‡ P-value of the overall/test for overall eﬀect.
+∗ These results are based on a small number of studies with limited evidence and are regarded as exploratory.
+
+local AEs, injection-site pain was the most commonly reported
+symptom (26%, based on 27 studies). Systemic AEs included
+malaise (11%), myalgia (8%), headache (7%), fatigue (6%), and
+irritability/agitation. The majority of AEs were mild to moderate,
+and they resolved on their own. In this study, the pooled incidence
+of SAEs was only 0.96%. Merely one case of pneumonia in an
+older adult participant was considered potentially associated
+with vaccination, and all other SAEs were evaluated to have no
+
+Frontiers in Public Health
+
+deﬁnite correlation with the vaccine. The above ﬁndings are
+basically consistent with the global safety surveillance data of
+QIV (3, 27, 28). These single-arm pooled incidence estimates
+represent observed event rates and carry extremely high betweenstudy heterogeneity; they should be interpreted as exploratory
+descriptive benchmarks rather than deﬁnitive population-level
+risks. Compared with TIV, QIV was associated with a signiﬁcantly
+elevated risk of overall and local AEs, suggesting that safety
+
+09
+
+frontiersin.org
+
+Kang et al.
+
+10.3389/fpubh.2026.1954409
+
+TABLE 3 Subgroup analysis of overall AEs.
+
+Number of
+studies
+
+Sample size
+
+I2
+
+P†
+
+Pooled incidence
+(95% CI)
+
+2008–2013
+
+6
+
+1,954
+
+93.86
+
+<0.001
+
+0.63 (0.53–0.73)
+
+2014–2019
+
+14
+
+15,365
+
+99.80
+
+<0.001
+
+0.41 (0.23–0.59)
+
+2020–2023
+
+5
+
+6,650
+
+99.58
+
+<0.001
+
+0.25 (0.10–0.43)
+
+<18 years old
+
+4
+
+2,742
+
+99.79
+
+<0.001
+
+0.39 (0.06–0.80)
+
+18–59 years old
+
+4
+
+1,407
+
+99.39
+
+<0.001
+
+0.62 (0.22–0.94)
+
+≥60 years old
+
+6
+
+4,532
+
+99.49
+
+<0.001
+
+0.41 (0.20–0.62)
+
+Subgroup
+
+Study period
+
+Age classiﬁcation§
+
+Total sample size
+<1,000
+
+13
+
+4,245
+
+99.43
+
+<0.001
+
+0.51 (0.30–0.71)
+
+≥1,000
+
+12
+
+19,724
+
+99.84
+
+<0.001
+
+0.34 (0.19–0.52)
+
+Income level
+High-income
+
+11
+
+7,861
+
+98.77
+
+<0.001
+
+0.72 (0.62–0.81)
+
+Upper-middle-income
+
+11
+
+15,037
+
+98.16
+
+<0.001
+
+0.19 (0.15–0.24)
+
+Lower-middle-income
+
+2
+
+830
+
+-
+
+-
+
+0.10 (0.08–0.12)
+
+∗
+
+1
+
+241
+
+-
+
+-
+
+0.62 (0.56–0.68)
+
+1
+
+176
+
+-
+
+-
+
+0.11 (0.07–0.17)
+
+Multicenter
+
+Adverse event collection duration
+7∗
+21
+
+7
+
+8,573
+
+98.61
+
+<0.001
+
+0.78 (0.64–0.89)
+
+28
+
+17
+
+19,661
+
+99.69
+
+<0.001
+
+0.30 (0.19–0.42)
+
+Asia
+
+15
+
+16,110
+
+99.52
+
+<0.001
+
+0.26 (0.17–0.37)
+
+Europe
+
+8
+
+4,757
+
+98.91
+
+<0.001
+
+0.56 (0.41–0.70)
+
+America
+
+2
+
+415
+
+-
+
+-
+
+0.69 (0.65–0.74)
+
+Oceania
+
+2
+
+2,513
+
+-
+
+-
+
+0.74 (0.73–0.76)
+
+Vaccine origin
+
+† P-value for heterogeneity.
+§ Only 11 studies reported overall AEs incidence clearly speciﬁed the age stratiﬁcations of the participants.
+∗ Given the limited statistical power, this result is regarded as exploratory and for reference only.
+
+surveillance should be strengthened among recipients receiving
+QIV vaccination.
+This study strictly included randomized controlled trials, which
+reduced selection bias and performance bias to a certain extent.
+Signiﬁcant commonalities and diﬀerences were observed in the
+eﬀects of the six subgroups on the heterogeneity of overall,
+local, and systemic AEs. Study region and vaccine origin were
+the most consistent correlates of heterogeneity across all three
+AE outcomes, with the important caveat that these two factors
+are highly collinear in our dataset: vaccines manufactured in
+Europe, North America, and Oceania were almost exclusively
+tested in high-income settings, while vaccines manufactured in
+Asia were largely evaluated in upper-middle and lower-income
+settings. By contrast, age classiﬁcation and sample size showed
+no signiﬁcant eﬀects on any of the three AE categories. These
+observed associations likely reﬂect a combination of intrinsic
+vaccine manufacturing diﬀerences, cross-setting variation in
+surveillance intensity, and heterogeneity in study design, though
+
+Frontiers in Public Health
+
+the independent contribution of each factor cannot be isolated in
+this analysis.
+Vaccines manufactured in Europe, America, and Oceania
+are predominantly distributed in high-income regions, while
+those produced in Asia are mostly used in upper-middle-income
+and low-income countries. High-income regions are generally
+equipped with sophisticated electronic AE reporting systems and
+standardized active follow-up mechanisms, such as electronic
+questionnaires and telephone follow-ups. Furthermore, the general
+public and medical staﬀ in these regions have higher health
+literacy, accompanied by greater attention to vaccine-related AEs
+and stronger willingness to report them (29), which enables
+comprehensive capture of all adverse events, including mild
+symptoms (30, 31). These robust reporting pathways are embedded
+within well-developed primary health care (PHC) systems, which
+serve as the ﬁrst point of contact between populations and the
+health system and are foundational to timely recognition and
+documentation of vaccine-related events (32, 33). Nevertheless,
+
+10
+
+frontiersin.org
+
+Kang et al.
+
+10.3389/fpubh.2026.1954409
+
+from 2008 to 2013 represented the transitional stage of QIV
+from conceptual veriﬁcation to gradual clinical implementation.
+Subsequent practice has continuously optimized and reﬁned
+its manufacturing processes. Through additional puriﬁcation
+procedures, the use of mild splitting agents, the optimization
+of formaldehyde inactivation techniques, and the elimination of
+traditional preservatives, internal viral proteins and productionrelated impurities can be eﬀectively removed. This process ensures
+that the integrity of antigens is well preserved. These advancements
+have signiﬁcantly reduced the risk of vaccine-induced allergic
+reactions and have lowered the overall incidence of adverse events
+(39). Secondly, from 2014 to 2023, the quality management
+system for clinical trials was continuously improved (40–42). The
+clariﬁcation of AE grading criteria and the standardization of
+reporting timelines and judgment standards reduced recording bias
+and enhanced the accuracy of AE documentation.
+In terms of the inﬂuence of adverse event collection duration,
+studies with a 21-day collection period yielded a signiﬁcantly higher
+AE incidence than those with 7-day and 28-day periods. This
+observed diﬀerence likely reﬂects variation in study design, active
+vs. passive ascertainment methods, and stringency of AE case
+deﬁnitions across trials, rather than an intrinsic optimal biological
+monitoring window. Most acute local reactions to inactivated
+inﬂuenza vaccines occur within the ﬁrst 72 h after vaccination,
+but delayed mild systemic symptoms may extend for up to 2–
+3 weeks post-vaccination. With our aggregated study-level data,
+we cannot isolate the independent eﬀect of follow-up length on
+reported AE rates.
+The strengths of the present study are reﬂected in the
+following aspects. First, it adopts a rigorous study design with
+only randomized controlled trials included. Second, it has a
+large overall sample size and covers populations from multiple
+regional settings. In addition, it incorporates studies conducted
+from 2020 to 2023, which can reﬂect the safety proﬁle of
+QIV in the post-pandemic era and provide the latest evidencebased references for formulating current inﬂuenza immunization
+strategies. Furthermore, we therefore performed an additional
+comparative meta-analysis of adverse events between QIV and TIV,
+using relative risk to quantify between-vaccine safety diﬀerences
+and generate more rigorous evidence for QIV safety evaluation.
+Multidimensional subgroup analyses and meta-regression were
+applied to validate the outcomes and quantify the inﬂuence of
+each factor on heterogeneity, rendering the conclusions more
+scientiﬁcally robust.
+Several limitations must be acknowledged. First, publication
+bias may arise from the exclusion of unpublished negative results
+or gray literature, despite a thorough literature search. Second,
+although all trials were RCTs, the variations in AE deﬁnitions,
+severity grading, and data collection time frames may have
+inﬂuenced the pooled estimates, even with data standardization
+in place. Third, the analysis focused on short-term safety and
+ignored rare or delayed AEs. Fourth, the meta-regression of the
+six covariates should be regarded as an exploratory, study-level
+association analysis. Owing to the risk of false positives arising
+from multiple comparisons and the limited explanatory power
+of these covariates for between-study heterogeneity, the present
+ﬁndings require further validation. Sensitivity analysis using the
+leave-one-out method showed that the pooled estimates did not
+
+FIGURE 4
+
+Sensitivity analysis of overall AEs.
+
+FIGURE 5
+
+Sensitivity analysis for the comparison of overall AEs between QIV
+and TIV.
+
+many low- and middle-income countries still suﬀer from weak
+pharmacovigilance systems, ineﬃcient reporting channels, and
+insuﬃcient professional training (34, 35). Relevant studies have
+indicated that approximately 11% of low-income countries have
+not established corresponding reporting systems at all (36), which
+ultimately results in a lower documented incidence of AEs. To
+narrow this surveillance gap, low- and middle-income countries
+require concerted investment in pharmacovigilance capacity—
+the WHO Global Vaccine Safety Initiative oﬀers a countrylevel support framework through training, harmonized tools, and
+international collaboration (37), and empirical programmes in
+Ethiopia, Pakistan, and Uganda demonstrate that capacity-building
+combined with electronic or smartphone-based reporting tools
+can substantially improve AEFI surveillance and mitigate underreporting (38). Such investments are essential to generate reliable
+vaccine safety evidence in LMICs
+In terms of the research period, the incidence of AEs recorded
+from 2008 to 2013 was signiﬁcantly higher than that observed
+between 2020 and 2023. This discrepancy can be comprehensively
+explained by updates in vaccine manufacturing technologies, the
+optimization of quality management systems for clinical trials,
+and the impacts of the COVID-19 pandemic. First, the period
+
+Frontiers in Public Health
+
+11
+
+frontiersin.org
+
+Kang et al.
+
+10.3389/fpubh.2026.1954409
+
+Visualization, Writing – original draft. ST: Resources, Supervision,
+Visualization, Writing – review & editing. YA: Funding acquisition,
+Writing – review & editing. HT: Funding acquisition, Project
+administration, Supervision, Writing – review & editing.
+HJ: Conceptualization, Methodology, Project administration,
+Supervision, Writing – review & editing.
+
+change materially after excluding any single study. However,
+sensitivity analysis can only assess the stability of results within the
+framework of the included studies; it cannot correct for design-level
+limitations. First, the pooled rates of overall, local, and systemic
+AEs showed high heterogeneity, likely ampliﬁed by between-study
+diﬀerences in population characteristics, follow-up duration, and
+AE ascertainment.
+Subgroup analyses and meta-regression were performed on
+study period, age classiﬁcation, total sample size, income level, AE
+collection duration, and vaccine origin to explore heterogeneity
+sources, yet residual heterogeneity remained; the pooled rates
+should therefore be considered exploratory. Second, the singlearm rate analysis did not include a concurrent control group. To
+address this, we additionally compared QIV vs. TIV using withinRCT control data. Third, although all included studies were RCTs,
+residual between-study confounding cannot be fully excluded in the
+pooled single-arm estimates. Accordingly, the ﬁndings of this study
+should be interpreted with caution, and the single-arm rate results
+require further validation in prospective, controlled studies.
+
+Funding
+The author(s) declared that ﬁnancial support was not received
+for this work and/or its publication.
+
+Conﬂict of interest
+Authors LK, JY, YA, and HT were employed by Ab&B Bio-Tech
+CO., LTD. JS.
+The remaining author(s) declared that this work was conducted
+in the absence of any commercial or ﬁnancial relationships that
+could be construed as a potential conﬂict of interest.
+
+5 Conclusions
+In summary, this study clariﬁed the attributes of AEs
+subsequent to QIV vaccination in healthy cohorts and validated
+that the study period, study region, adverse event collection
+duration, and vaccine origin are potential correlates of the
+variability in AEs incidence following QIV immunization. These
+ﬁndings support the generally acceptable safety proﬁle of QIV for
+routine use. To improve the comparability of global vaccine safety
+data in the future, ongoing research must consistently advocate
+for the standardization of adverse event data collection, fortify the
+development of vaccine safety monitoring systems, and furnish
+more comprehensive and equitable evidence to support global
+inﬂuenza immunization strategies.
+
+Generative AI statement
+The author(s) declared that Generative AI was not used in the
+creation of this manuscript.
+Any alternative text (alt text) provided alongside ﬁgures in
+this article has been generated by Frontiers with the support of
+artiﬁcial intelligence and reasonable eﬀorts have been made to
+ensure accuracy, including review by the authors wherever possible.
+If you identify any issues, please contact us.
+
+Publisher’s note
+Data availability statement
+
+All claims expressed in this article are solely those of the
+authors and do not necessarily represent those of their aﬃliated
+organizations, or those of the publisher, the editors and the
+reviewers. Any product that may be evaluated in this article, or
+claim that may be made by its manufacturer, is not guaranteed or
+endorsed by the publisher.
+
+The original contributions presented in the study are included
+in the article/Supplementary material, further inquiries can be
+directed to the corresponding authors.
+
+Author contributions
+Supplementary material
+
+LK: Conceptualization, Data curation, Investigation,
+Methodology, Project administration, Resources, Software,
+Validation, Visualization, Writing – original draft. JY: Data
+curation, Formal analysis, Investigation, Validation, Writing –
+original draft. JC: Formal analysis, Resources, Software,
+
+Frontiers in Public Health
+
+The Supplementary Material for this article can be found
+online at: https://www.frontiersin.org/articles/10.3389/fpubh.2026.
+1954409/full#supplementary-material
+
+12
+
+frontiersin.org
+
+Kang et al.
+
+10.3389/fpubh.2026.1954409
+
+References
+1. Paules
+C,
+Subbarao
+K.
+Inﬂuenza.
+doi: 10.1016/S0140-6736(17)30129-0
+
+Lancet.
+
+(2017)
+
+390:697–708.
+
+22. Peñaherrera-Vásquez D, Fuenmayor-González L, Fierro G, Andrade MJF,
+Guarderas-Muñoz SJ, Campoverde S, et al. Ocular manifestations of expanded dengue
+syndrome: a systematic review with meta-analysis. Trop Med Health. (2026) 54:185.
+doi: 10.1186/s41182-026-01051-0
+
+2. Iuliano AD, Roguski KM, Chang HH, Muscatello DJ, Palekar R, Tempia S, et al.
+Estimates of global seasonal inﬂuenza-associated respiratory mortality: a modelling
+study. Lancet. (2018) 391:1285–300. doi: 10.1016/S0140-6736(17)33293-2
+
+23. Zhang W, Han J, Han X, Xu H, Wang L, Lin T, et al. Medical students’ attitudes,
+perceptions, and self-reported familiarity with AI in health care: systematic review and
+meta-analysis. JMIR Med Educ. (2026) 12:e89411. doi: 10.2196/89411
+
+3. National Immunization Advisory Committee (NIAC) Technical Working
+Group (TWG), Inﬂuenza Vaccination TWG. Technical guidelines for seasonal
+inﬂuenza vaccination in China (2025–2026). Chin J Epidemiol. (2025) 46:2097–107.
+doi: 10.3760/cma.j.cn112338-20251111-00813
+
+24. Treanor JT, Albano FR, Sawlwin DC, Graves Jones A, Airey J, Formica N, et al.
+Immunogenicity and safety of a quadrivalent inactivated inﬂuenza vaccine compared
+with two trivalent inactivated inﬂuenza vaccines containing alternate B strains in
+adults: a phase 3, randomized noninferiority study. Vaccine. (2017) 35:1856–64.
+doi: 10.1016/j.vaccine.2017.02.066
+
+4. Beran J, Peeters M, Dewé W, Raupachová J, Hobzová L, Devaster J-M.
+Immunogenicity and safety of quadrivalent versus trivalent inactivated inﬂuenza
+vaccine: a randomized, controlled trial in adults. BMC Infect Dis. (2013) 13:224.
+doi: 10.1186/1471-2334-13-224
+
+25. Recommended composition of inﬂuenza virus vaccines for use in the 2012–2013
+northern hemisphere inﬂuenza season. Wkly Epidemiol Rec. (2012) 87:83–95.
+
+5. De Boer PT, Crépey P, Pitman RJ, Macabeo B, Chit A, Postma MJ. Cost-eﬀectiveness
+of quadrivalent versus trivalent inﬂuenza vaccine in the United States. Value Health.
+(2016) 19:964–75. doi: 10.1016/j.jval.2016.05.012
+
+26. Traynor K. First quadrivalent ﬂu vaccine approved. Am J Health Syst Pharm. (2012)
+69:538–538. doi: 10.2146/news120021
+
+6. Tao Y-Y, Li J-X, Hu Y-M, Hu Y-S, Zeng G, Zhu F-C. Quadrivalent inﬂuenza vaccine
+(Sinovac Biotech) for seasonal inﬂuenza prophylaxis. Expert Rev Vaccines. (2021)
+20:1–11. doi: 10.1080/14760584.2021.1875823
+
+27. Grohskopf LA. Prevention and control of seasonal inﬂuenza with vaccines:
+recommendations of the advisory committee on immunization practices —
+United States, 2023–24 inﬂuenza season. MMWR Recomm Rep. (2023) 72:1–25.
+doi: 10.15585/mmwr.rr7202a1
+
+7. Reed C, Meltzer MI, Finelli L, Fiore A. Public health impact of including two lineages
+of inﬂuenza B in a quadrivalent seasonal inﬂuenza vaccine. Vaccine. (2012) 30:1993–8.
+doi: 10.1016/j.vaccine.2011.12.098
+
+28. Gil A, Siu W, Papenburg J. Summary of the national advisory committee on
+immunization (NACI) Seasonal inﬂuenza vaccine statement for 2024–2025. CCDR.
+(2024) 50:381–386. doi: 10.14745/ccdr.v50i11a01
+
+8. Liang Y. Jing-xia G, Ma L, Ni L, Chaolie R, Zhou J, Guo-yang L.
+Immunogenicity and safety levels of inactivated quadrivalent inﬂuenza vaccine
+in healthy adults via meta-analysis. Hum Vaccin Immunother. (2021) 17:3652–61.
+doi: 10.1080/21645515.2021.1932218
+
+29. Lamot M, Kirbiš A. Understanding vaccine hesitancy: a comparison of
+sociodemographic and socioeconomic predictors with health literacy dimensions.
+Vaccines. (2024) 12:1141. doi: 10.3390/vaccines12101141
+
+9. Minozzi S, Lytras T, Gianola S, Gonzalez-Lorenzo M, Castellini G, Galli C,
+et al. Comparative eﬃcacy and safety of vaccines to prevent seasonal inﬂuenza: a
+systematic review and network meta-analysis. eClinicalMedicine. (2022) 46:101331.
+doi: 10.1016/j.eclinm.2022.101331
+
+30. McElﬁsh PA, Selig JP, Scott AJ, Rowland B, Willis DE, Reece S, et al.
+Associations between 5-year inﬂuenza vaccination and sociodemographic
+factors and healthcare access among Arkansans. Vaccine. (2022) 40:3727–31.
+doi: 10.1016/j.vaccine.2022.05.031
+
+10. Egunsola O, Clement F, Taplin J, Mastikhina L, Li JW, Lorenzetti DL, et al.
+Immunogenicity and safety of reduced-dose intradermal vs intramuscular inﬂuenza
+vaccines: a systematic review and meta-analysis. JAMA Netw Open. (2021) 4:e2035693.
+doi: 10.1001/jamanetworkopen.2020.35693
+
+31. DeJonge PM, Monto AS, Malosh RE, Petrie JG, Segaloﬀ HE, McSpadden E, et al.
+Distinct inﬂuenza surveillance networks and their agreement in recording regional
+inﬂuenza circulation: experience from Southeast Michigan. Inﬂuenza Resp Viruses.
+(2022) 16:521–31. doi: 10.1111/irv.12944
+
+11. Kiely M, Tadount F, Lo E, Sadarangani M, Wei SQ, Raﬀerty E, et al. Sex
+diﬀerences in adverse events following seasonal inﬂuenza vaccines: a meta-analysis
+of randomised controlled trials. J Epidemiol Community Health. (2023) 77:791–801.
+doi: 10.1136/jech-2023-220781
+
+32. Koolivand A, Amini S. The importance of PHC-based measures in controlling
+COVID-19 outbreak: Implications for global health system. Ethics Med Public Health.
+(2020) 14:100549. doi: 10.1016/j.jemep.2020.100549
+33. Amini S, Bayyat Z, Abbasi Fijani F, Nikkhah Bahrami K, Shams M, Rezaei M,
+et al. A systematic review of successful experiences of countries in strengthening
+primary health care in critical situations: presenting a practical model. Sadra Med Sci J.
+(2024) 12:123–42. doi: 10.30476/smsj.2024.100355.1451
+
+12. De Bruin O, Phijﬀer E, Ahmadizar F, Van Der Maas N, Wildenbeest J, Sturkenboom
+M, et al. Are maternal vaccines eﬀective and safe for mothers and infants? A systematic
+review and meta-analysis of randomised controlled trials. BMJ Glob Health. (2023)
+8:e012376. doi: 10.1136/bmjgh-2023-012376
+
+34. Wagner AL, Masters NB, Domek GJ, Mathew JL, Sun X, Asturias EJ, et al.
+Comparisons of vaccine hesitancy across ﬁve low- and middle-income countries.
+Vaccines. (2019) 7:155. doi: 10.3390/vaccines7040155
+
+13. Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoﬀmann TC, Mulrow CD, et al.
+The PRISMA 2020 statement: an updated guideline for reporting systematic reviews.
+BMJ (2021) 372:n71. doi: 10.1136/bmj.n71
+
+35. Kiguba R, Olsson S, Waitt C. Pharmacovigilance in low- and middle-income
+countries: a review with particular focus on Africa. Brit J Clin Pharmacol. (2023)
+89:491–509. doi: 10.1111/bcp.15193
+
+14. Pimenta PDC, De Aquino Lima TC, Geraldine VGS, Tourinho FS, Do Nascimento
+MC, Novaes RD, et al. COVID-19 vaccine adverse events by country income level:
+a systematic review and meta-analysis of randomized controlled trials. Am J Health
+Promot. (2026) 40:240–52. doi: 10.1177/08901171251365229
+
+36. Salman O, Topf K, Chandler R, Conklin L. Progress in immunization safety
+monitoring - worldwide, 2010–2019. MMWR Morb Mortal Wkly Rep. (2021) 70:547–
+51. doi: 10.15585/mmwr.mm7015a2
+
+15. Jang J-H, Lee GY, Chun JW, Park S-J, Myung S-K, Kong S-Y. Bile cell-free
+DNA as a tumor-proximal source for molecular proﬁling of biliary tract cancer: a
+systematic review and meta-analysis. Mol Diagn Ther. (2026) doi: 10.1007/s40291-02600870-5
+
+37. Maure CG, Dodoo AN, Bonhoeﬀer J, Zuber PL. The global vaccine safety initiative:
+enhancing vaccine pharmacovigilance capacity at country level. Bull World Health
+Organ. (2014) 92:695–6. doi: 10.2471/BLT.14.138875
+
+16. Ntunga JM, Moshirian Farahi SMM, Cénat JM. Prevalence of depression, anxiety,
+and post-traumatic stress symptoms among black post-secondary students in North
+America: a systematic review and meta-analysis. Compr Psychiatry. (2026) 150:152742.
+doi: 10.1016/j.comppsych.2026.152742
+
+38. Hagos AA, Sahile Z, Ahmed W, Phanouvong S. Leveraging COVID-19 vaccine
+safety monitoring in Ethiopia and Pakistan to enhance system-wide safety surveillance.
+Glob Health Sci Pract. (2024) 12:e2300161. doi: 10.9745/GHSP-D-23-00161
+
+17. Yitageasu G, Tsegaw TK, Alemu EA, Brhan H, Adane KC, Arega FG, et al.
+Epidemiology of intestinal parasitic infections among school-aged children in low- and
+middle-income countries of Africa and Asia: a systematic review and meta-analysis.
+Syst Rev. (2026) 15:60. doi: 10.1186/s13643-025-03063-z
+
+39. Claeys C, Drame M, García-Sicilia J, Zaman K, Carmona A, Tran PM,
+et al. Assessment of an optimized manufacturing process for inactivated
+quadrivalent inﬂuenza vaccine: a phase III, randomized, double-blind, safety and
+immunogenicity study in children and adults. BMC Infect Dis. (2018) 18:186.
+doi: 10.1186/s12879-018-3079-8
+
+18. Zheng YH, Xu L, Cao C, Feng J, Tang HL, Shu MM, et al. Rituximabbased combination therapy in patients with Waldenström macroglobulinemia:
+a systematic review and meta-analysis. Onco Targets Ther. (2019) 12:2751–66.
+doi: 10.2147/OTT.S191179
+
+40. National Medical Products Administration, National Health Commission
+of the People’s Republic of China. Good Clinical Practice for Drug Clinical
+Trials. (2020). Available online at: https://www.gov.cn/zhengce/zhengceku/2020-04/
+28/content_5507145.htm (Accessed March 31, 2026).
+
+19. Dragioti E, Li H, Tsitsas G, Lee KH, Choi J, Kim J, et al. A large-scale meta-analytic
+atlas of mental health problems prevalence during the COVID-19 early pandemic. J
+Med Virol. (2022) 94:1935–49. doi: 10.1002/jmv.27549
+
+41. Announcement of the Center for Drug Evaluation (CDE), National Medical
+Products Administration (NMPA) on Issuing the Guiding Principles for Grading
+Criteria of Adverse Events in Vaccine Clinical Trials (Revised Edition) (2025
+No. 49). Available online at: https://www.cde.org.cn/main/news/viewInfoCommon/
+91d9522d2cdfb617e629c30efe3098c7 (Accessed March 31, 2026).
+
+20. Abdulmajeed J, Chivese T, Doi SAR. Overcoming challenges in prevalence metaanalysis: the case for the Freeman-Tukey transform. BMC Med Res Methodol. (2025)
+25:89. doi: 10.1186/s12874-025-02527-z
+
+42. Announcement by the National Health Commission, PRC, on the Release of Good
+Clinical Practice (GCP) for Pharmaceutical Clinical Trials. Gazette of the State Council
+of the People’s Republic of China. Available online at: https://www.gov.cn/gongbao/
+content/2014/content_2580994.htm (Accessed March 31, 2026).
+
+21. Higgins J, Thomas J, Chandler J. Cochrane Handbook for Systematic Reviews of
+Interventions Version 6.3 (updated February 2022). Version 6.3, Updated February 2022.
+Chichester: Cochrane (2022).
+
+Frontiers in Public Health
+
+13
+
+frontiersin.org
+
+Kang et al.
+
+10.3389/fpubh.2026.1954409
+
+inﬂuenza vaccine in primed versus vaccine-naïve children. Pediatr Infect Dis J. (2019)
+38:203–10. doi: 10.1097/INF.0000000000002217
+
+43. Pépin S, Donazzolo Y, Jambrecina A, Salamand C, Saville M. Safety and
+immunogenicity of a quadrivalent inactivated inﬂuenza vaccine in adults. Vaccine.
+(2013) 31:5572–8. doi: 10.1016/j.vaccine.2013.08.069
+
+56. Noh JY, Jang YS, Lee SN, Choi MJ, Yoon JG Yu DH, Song JY, et al. Randomized,
+single-blind, active-controlled phase I clinical trial to evaluate the immunogenicity and
+safety of GC3114 (high-dose, quadrivalent inﬂuenza vaccine) in healthy adults. Vaccine.
+(2019) 37:5171–6. doi: 10.1016/j.vaccine.2019.07.076
+
+44. Kieninger D, Sheldon E, Lin W-Y, Yu C-J, Bayas JM, Gabor JJ, et al.
+Immunogenicity, reactogenicity and safety of an inactivated quadrivalent inﬂuenza
+vaccine candidate versus inactivated trivalent inﬂuenza vaccine: a phase III,
+randomized trial in adults aged ≥18 years. BMC Infect Dis. (2013) 13:343.
+doi: 10.1186/1471-2334-13-343
+
+57. Chu K, Xu K, Tang R, Tian X, Hu J, Yang T, et al. Immunogenicity and safety of
+an inactivated quadrivalent inﬂuenza vaccine: a randomized, double-blind, controlled
+phase III study in healthy population aged ≥3 years. Vaccine. (2020) 38:5940–6.
+doi: 10.1016/j.vaccine.2020.06.071
+
+45. Greenberg DP, Robertson CA, Noss MJ, Blatter MM, Biedenbender R, Decker MD.
+Safety and immunogenicity of a quadrivalent inactivated inﬂuenza vaccine compared
+to licensed trivalent inactivated inﬂuenza vaccines in adults. Vaccine. (2013) 31:770–6.
+doi: 10.1016/j.vaccine.2012.11.074
+
+58. Fan R, Huang X, Nian X, Ou Z, Zhou J, Zhang J, et al. Safety and immunogenicity
+of a quadrivalent inﬂuenza vaccine in adults aged 60 years or above: a phase
+III randomized controlled clinical study. Hum Vaccin Immunother. (2022) 18:1–9.
+doi: 10.1080/21645515.2021.1967041
+
+46. Tinoco JC, Pavia-Ruz N, Cruz-Valdez A, Aranza Doniz C, Chandrasekaran V,
+Dewé W, et al. Immunogenicity, reactogenicity, and safety of inactivated quadrivalent
+inﬂuenza vaccine candidate versus inactivated trivalent inﬂuenza vaccine in healthy
+adults aged ≥18 years: a phase III, randomized trial. Vaccine. (2014) 32:1480–7.
+doi: 10.1016/j.vaccine.2014.01.022
+
+59. Wang Y, Zhang Y, Wu H, Huang L, Yu H, Xie Z, et al. Safety and immunogenicity
+of a quadrivalent inactivated subunit non-adjuvanted inﬂuenza vaccine: a randomized,
+double-blind, active-controlled phase 1 clinical trial. Vaccine. (2021) 39:3871–8.
+doi: 10.1016/j.vaccine.2021.05.070
+
+47. Wang SY, Liu SZ, Chu K, Zhao Y, Zhu FC, Hu YM, et al. Immunogenicity and safety
+of an inactivated quadrivalent inﬂuenza vaccine candidate versus inactivated trivalent
+inﬂuenza vaccines in participants >/=3 years of age: a double-blind, randomized,
+parallel-controlled phase III clinical trial in China. Expert Rev Vaccines. (2017) 16:1155–
+69. doi: 10.1080/14760584.2017.1374181
+
+60. Li X-B, Guo Z, Xu X, Xu W, Li S, Li L. Safety and immunogenicity of quadrivalent
+inﬂuenza virus vaccine (split virion) in adults and children at ages of more than 3 years.
+Chin J Biol. (2021) 34.
+
+48. Greenberg DP, Robertson CA, Talbot HK, Decker MD. Safety and immunogenicity
+of a quadrivalent inﬂuenza vaccine in adults 65 y of age and older. Hum Vaccin
+Immunother. (2017) 13:2058–64. doi: 10.1080/21645515.2017.1344375
+
+61. Huang X, Fan T, Li L, Nian X, Zhang J, Gao X, et al. Safety and immunogenicity of
+a quadrivalent, inactivated, split-virion inﬂuenza vaccine (IIV4-W) in healthy people
+aged 3-60 years: a phase III randomized clinical noninferiority trial. Hum Vaccin
+Immunother. (2022) 18:2079924. doi: 10.1080/21645515.2022.2079924
+
+49. Airey J, Albano FR, Sawlwin DC, Jones AG, Formica N, Matassa V, et al.
+Immunogenicity and safety of a quadrivalent inactivated inﬂuenza virus vaccine
+compared with a comparator quadrivalent inactivated inﬂuenza vaccine in a pediatric
+population: a phase 3, randomized noninferiority study. Vaccine. (2017) 35:2745–52.
+doi: 10.1016/j.vaccine.2017.03.028
+
+62. Basu I, Agarwal M, Shah V, Shukla V, Naik S, Supe PD, et al. Immunogenicity and
+safety of two quadrivalent inﬂuenza vaccines in healthy adult and elderly participants
+in India - a phase III, active-controlled, randomized clinical study. Hum Vaccin
+Immunother. (2022) 18:1–10. doi: 10.1080/21645515.2021.1885278
+63. Chen J-Y, Hsieh S-M, Hwang S-J, Liu C-S, Li X, Fournier M, et al.
+Immunogenicity and safety of high-dose quadrivalent inﬂuenza vaccine in older adults
+in Taiwan: a phase III, randomized, multi-center study. Vaccine. (2022) 40:6450–4.
+doi: 10.1016/j.vaccine.2022.09.078
+
+50. Sesay S, Brzostek J, Meyer I, Donazzolo Y, Leroux-Roels G, Rouzier R, et al. Safety,
+immunogenicity, and lot-to-lot consistency of a split-virion quadrivalent inﬂuenza
+vaccine in younger and older adults: a phase III randomized, double-blind clinical trial.
+Hum Vaccin Immunother. (2018) 14:596–608. doi: 10.1080/21645515.2017.1384106
+
+64. Zhang Y, Wang Y, Jia C, Li G, Zhang W, Li Q, et al. Immunogenicity and safety of an
+egg culture-based quadrivalent inactivated non-adjuvanted subunit inﬂuenza vaccine
+in subjects ≥3 years: a randomized, multicenter, double-blind, active-controlled phase
+III, non-inferiority trial. Vaccine. (2022) 40:4933–41. doi: 10.1016/j.vaccine.2022.06.078
+
+51. Choi WS, Noh JY, Lee J, Choi JY, Lee J-S, Kim MS, et al. Immunogenicity
+and safety of a split-virion quadrivalent inﬂuenza vaccine in adults 18–60 years
+of age in the Republic of Korea. Hum Vaccin Immunother. (2018) 14:587–92.
+doi: 10.1080/21645515.2017.1381808
+
+65. Sanchez L, Nakama T, Nagai H, Matsuoka O, Inoue S, Inoue T, et al.
+Superior immunogenicity of high-dose quadrivalent inactivated inﬂuenza
+vaccine versus standard-dose vaccine in Japanese Adults ≥ 60 years of age:
+results from a phase III, randomized clinical trial. Vaccine. (2023) 41:2553–61.
+doi: 10.1016/j.vaccine.2023.02.071
+
+52. Sharma S, Singh VB, Kumar S, Prajapati V, Patel J, Vukkala R, et al.
+Immunogenicity and safety of the ﬁrst indigenously developed Indian tetravalent
+inﬂuenza vaccine (split virion) in healthy adults ≥ 18 years of age: a randomized,
+multicenter, phase II / III clinical trial. Hum Vaccin Immunother. (2018) 14:1362–9.
+doi: 10.1080/21645515.2018.1441654
+
+66. Gao Y, Yang X, Li X, Chen H, Li Y, Tan X, et al. Lot-to-lot consistency,
+immunogenicity and safety of a quadrivalent split virion inactivated inﬂuenza vaccine
+in healthy population aged 9–59 years: a randomized, double-blind, controlled, phase
+IV clinical trial. Vaccine. (2024) 42:126182. doi: 10.1016/j.vaccine.2024.126182
+
+53. Dunkle LM, Izikson R, Patriarca PA, Goldenthal KL, Cox M, Treanor JJ. Safety
+and immunogenicity of a recombinant inﬂuenza vaccine: a randomized trial. Pediatrics.
+(2018) 141:e20173021. doi: 10.1542/peds.2017-3021
+54. Song JY, Lee J, Woo HJ, Wie S-H, Lee JS, Kim SW, et al. Immunogenicity
+and safety of an egg-based inactivated quadrivalent inﬂuenza vaccine (GC3110A)
+versus two inactivated trivalent inﬂuenza vaccines with alternate B strains: a phase
+III randomized clinical trial in adults. Hum Vaccin Immunother. (2019) 15:710–6.
+doi: 10.1080/21645515.2018.1536589
+
+67. Chen L, Li J, Zhang J, Liu H. Safety and lmmunogenicity of inﬂuenza virus vaccine
+(split virion) quadrivalent in individuals aged 3 years and above. Pharm Biotechnol.
+(2024) 31:624–30.
+68. Liu S, Wang Ping, Zhang S, Yuan L, Xia W. Phase III clinical trial
+on immunogenicity and safety of a quadrivalent inﬂuenza virus split vaccine
+in population aged 3 years and above. Pract Prev Med. (2025) 32:1025–31.
+doi: 10.3969/j.issn.1006-3110.2025.09.001
+
+55. Claeys C, Chandrasekaran V, García-Sicilia J, Prymula R, Díez-Domingo J, Brzostek
+J, et al. Anamnestic immune response and safety of an inactivated quadrivalent
+
+Frontiers in Public Health
+
+14
+
+frontiersin.org
+
+
