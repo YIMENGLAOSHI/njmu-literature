@@ -1,0 +1,2349 @@
+# SOURCE: xml
+# DOI: 10.1002/cam4.72511
+# TITLE: A Necroptosis-Related Seven-Gene Risk Score Stratifies Prognosis and Predicts Immunotherapy Response and EGFR-TKI Sensitivity in Lung Adenocarcinoma.
+# URL: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13771193/fullTextXML
+
+pmc
+Cancer Med
+Cancer Med
+1974
+canmed
+101595310
+CAM4
+Cancer Medicine
+2045-7634
+Wiley
+PMC13771193
+PMC13771193.1
+13771193
+13771193
+43035398
+10.1002/cam4.72511
+CAM472511
+1710524
+1
+Research Article
+Research Article
+A Necroptosis‐Related Seven‐Gene Risk Score Stratifies Prognosis and Predicts Immunotherapy Response and
+EGFR
+‐
+TKI
+Sensitivity in Lung Adenocarcinoma
+Xiong
+Xinkui
+https://orcid.org/0009-0001-5663-6564
+1
+Chen
+Chen
+1
+Zhang
+Mingzhi
+1
+Tang
+Derong
+1
+Wu
+Qingquan
+1
+Zhao
+Jianqiang
+1
+Zang
+Bao
+1
+zangbaofqin@sina.com
+Xu
+Zhiyun
+https://orcid.org/0000-0003-4436-7704
+1
+zhiyunxu2012@njmu.edu.cn
+1
+Department of Thoracic Surgery
+The Affiliated Huai'an No. 1 People's Hospital of Nanjing Medical University
+Huai'an
+Jiangsu
+China
+*
+Correspondence:
+Zhiyun Xu (
+zhiyunxu2012@njmu.edu.cn
+)
+Bao Zang (
+zangbaofqin@sina.com
+)
+15
+11
+2026
+11
+2026
+15
+11
+524053
+10.1002/cam4.v15.11
+e72511
+12
+10
+2026
+03
+2
+2026
+07
+11
+2026
+15
+11
+2026
+17
+11
+2026
+17
+11
+2026
+© 2026 The Author(s).
+Cancer Medicine
+published by John Wiley & Sons Ltd.
+https://creativecommons.org/licenses/by-nc/4.0/
+This is an open access article under the terms of the
+http://creativecommons.org/licenses/by-nc/4.0/
+License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes. All other rights reserved, including rights for text and data mining and training of artificial intelligence technologies or similar technologies.
+ABSTRACT
+Background
+Necroptosis is a regulated form of inflammatory cell death with context‐dependent roles in tumor progression and immune regulation. However, the prognostic value and therapeutic implications of necroptosis‐related transcriptional programs in lung adenocarcinoma (LUAD) remain incompletely defined.
+Methods
+Transcriptomic profiles and clinical data for LUAD were obtained from TCGA and multiple GEO cohorts. Differentially expressed necroptosis‐related genes were used to construct a prognostic model via LASSO‐Cox regression, generating a necroptosis‐related risk score (NRRS). Prognostic performance was evaluated by Kaplan–Meier analysis, time‐dependent ROC curves, and multivariable Cox regression. A nomogram integrating NRRS and clinicopathological variables was developed and assessed by calibration and decision curve analysis. Functional enrichment, somatic mutations, tumor mutational burden (TMB), and neoantigen load were compared between NRRS strata. The tumor immune microenvironment was evaluated using ESTIMATE, ssGSEA, immune checkpoint analyses, and Immunophenoscore (IPS), with validation in independent immunotherapy cohorts. EGFR‐TKI vulnerability was explored using pharmacogenomic prediction, external clinical datasets, CCLE analyses, and necroptosis inhibition assays in EGFR‐mutant LUAD models.
+Results
+A seven‐gene NRRS consistently stratified LUAD patients into high‐ and low‐risk groups with significantly different survival across TCGA and GEO cohorts. NRRS remained an independent prognostic factor, and the NRRS‐based nomogram improved individualized survival prediction. NRRS‐high tumors were enriched for proliferative and genome‐instability pathways, showed distinct mutation patterns, and had higher TMB/neoantigen load. Despite increased genomic immunogenicity markers, NRRS‐high tumors displayed immune‐depleted features, whereas NRRS‐low tumors had higher immune infiltration, more favorable IPS profiles, and improved outcomes in immunotherapy validation cohorts. Higher NRRS was also associated with greater predicted sensitivity and clinical benefit from EGFR‐TKIs, and necroptosis inhibition attenuated EGFR‐TKI cytotoxicity in EGFR‐mutant LUAD models.
+Conclusions
+NRRS may be associated with EGFR‐TKI vulnerability, immune microenvironment features, and potential immunotherapy responsiveness in LUAD. These exploratory results support further evaluation of NRRS as a candidate biomarker for therapeutic stratification.
+EGFR tyrosine kinase inhibitors
+gene signature
+immunotherapy
+lung adenocarcinoma
+necroptosis
+prognostic model
+prognostic signature
+risk score
+tumor immune microenvironment
+tumor mutational burden
+Nanjing Medical University Science and Technology Development Fund
+NMUB20230112
+Jiangsu Provincial Medical Key Discipline Cultivation Unit
+JSDW202233
+pmc-status-qastatus
+0
+pmc-status-live
+yes
+pmc-status-embargo
+no
+pmc-status-released
+yes
+pmc-prop-open-access
+yes
+pmc-prop-olf
+no
+pmc-prop-manuscript
+no
+pmc-prop-legally-suppressed
+no
+pmc-prop-has-pdf
+yes
+pmc-prop-has-supplement
+yes
+pmc-prop-pdf-only
+no
+pmc-prop-suppress-copyright
+no
+pmc-prop-is-real-version
+no
+pmc-prop-is-scanned-article
+no
+pmc-prop-preprint
+no
+pmc-prop-in-epmc
+yes
+pmc-license-ref
+CC BY-NC
+source-schema-version-number
+2.0
+cover-date
+November 2026
+details-of-publishers-convertor
+Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:15.11.2026
+1
+Introduction
+Lung cancer remains the leading cause of cancer‐related death worldwide, accounting for nearly one‐quarter of all cancer deaths, despite a gradual decline in mortality in recent years [
+1
+,
+2
+]. Lung adenocarcinoma (LUAD), the most common histological subtype of lung cancer, comprises approximately 40% of cases and its incidence continues to rise [
+3
+]. For patients with early‐stage LUAD, anatomical resection (typically lobectomy) remains the standard curative approach [
+4
+]. Nevertheless, even with advances in surgery, chemotherapy, radiotherapy, and precision oncology, long‐term outcomes remain unsatisfactory, and the overall 5‐year survival rate for lung cancer is still low [
+5
+,
+6
+]. Therefore, there is an urgent need to identify robust biomarkers that can improve risk stratification and prognostic prediction in LUAD.
+Targeted therapy has substantially improved outcomes for patients with LUAD harboring actionable driver alterations [
+7
+]. EGFR mutations are particularly prevalent in Asian populations, and EGFR tyrosine kinase inhibitors (EGFR‐TKIs) have markedly improved survival in both advanced disease and the adjuvant setting for EGFR‐mutant LUAD [
+8
+,
+9
+,
+10
+]. However, approximately 20%–30% of EGFR‐mutant patients exhibit primary resistance to EGFR‐TKIs, and reliable strategies to identify this subgroup remain limited [
+11
+]. Beyond EGFR, the expanding repertoire of druggable drivers (e.g., ROS1, RET, NTRK1‐3, BRAF, MET, and ERBB2) has further reshaped the treatment landscape of lung cancer [
+12
+]. Meanwhile, immune checkpoint blockade has transformed the management of advanced lung cancer, yet only a subset of patients achieve durable benefit, highlighting the need for more effective biomarkers to guide patient selection and therapeutic decision‐making [
+13
+].
+Accumulating evidence indicates that necroptosis contributes to tumor initiation and progression. Necroptosis is a regulated, lytic form of programmed cell death that is primarily executed through the RIPK1‐RIPK3‐MLKL axis and is often engaged when apoptotic signaling is compromised [
+14
+,
+15
+,
+16
+]. Notably, necroptosis exerts context‐dependent effects in cancer and may function as either a tumor‐suppressive or tumor‐promoting process [
+17
+]. On the one hand, necroptotic cell death can stimulate antitumor immunity by releasing damage‐associated molecular patterns (DAMPs) and immunoregulatory cytokines that promote dendritic‐cell activation and immune priming [
+18
+,
+19
+]. On the other hand, sustained inflammation may foster angiogenesis, facilitate tumor progression and metastasis, and shape an immunosuppressive tumor microenvironment [
+20
+,
+21
+]. Given its close interplay with immune regulation, pharmacological modulation of necroptosis has emerged as a potential therapeutic strategy [
+22
+]. In several malignancies, necroptosis‐related factors have also been linked to patient prognosis [
+23
+,
+24
+,
+25
+]; however, their prognostic value and clinical implications in LUAD remain insufficiently defined.
+Therefore, we sought to systematically characterize necroptosis‐related genes in LUAD and to elucidate their associations with the tumor immune microenvironment and clinical outcomes. By integrating multi‐cohort transcriptomic data with prognostic modeling and therapeutic implication analyses, we aimed to develop a robust necroptosis‐related risk score for patient stratification and to provide insights that may inform biomarker development and treatment optimization in LUAD.
+2
+Materials and Methods
+2.1
+Data Acquisition and Processing
+RNA‐seq expression profiles, somatic mutation data, tumor mutation burden, and clinicopathological information for LUAD were obtained from TCGA [
+26
+]. For external validation, independent LUAD cohorts were obtained from GEO [
+27
+] using GEOquery [
+28
+]. Each cohort was normalized and analyzed separately; data from different assay platforms were not pooled. GEO expression matrices were log2‐transformed when required and quantile‐normalized within cohort. Endpoint definitions followed the source datasets. Missing clinical covariates were not imputed, and cohort‐specific Cox models used complete cases for the variables entered. The expanded Table
+S4
+reports platform, sample size, endpoint, follow‐up, stage distribution, covariate availability, covariates used, and analysis role for each dataset.
+2.2
+Identification of Differentially Expressed Necroptosis‐Related Genes
+A necroptosis‐related gene set containing 583 genes was downloaded from the GeneCards database (keyword: “Necroptosis”) [
+29
+]. Differentially expressed genes (DEGs) between TCGA‐LUAD tumor and normal samples were identified using the R package “limma” [
+30
+]. Genes with an absolute log2 fold change (|log
+2
+FC|) > 2 and an adjusted
+p
+< 0.05 were considered statistically significant. Differentially expressed necroptosis‐related genes (DE‐NRGs) were defined as the intersection between the DEGs and the necroptosis‐related gene set and were visualized using a Venn diagram.
+2.3
+<styled-content style="fixed-case" toggle="no">HPA</styled-content> Dataset Analysis
+The Human Protein Atlas (HPA) is a publicly available resource that provides protein expression profiles across human tissues and cancer types based on immunohistochemistry (IHC) and other experimental platforms. To validate the protein‐level expression patterns of the necroptosis‐related genes included in the prognostic signature, representative IHC images were retrieved from the HPA database (version 21.0) [
+31
+]. IHC staining for tumor tissues and corresponding normal tissues, when available, was reviewed to qualitatively compare the expression patterns of the model genes and to support transcriptome‐based findings.
+2.4
+Construction and Validation of the Necroptosis‐Related Gene Prognostic Model
+The TCGA‐LUAD cohort was used to develop a necroptosis‐related prognostic signature. Candidate necroptosis‐related genes were first subjected to least absolute shrinkage and selection operator (LASSO) Cox regression using the R package “glmnet” [
+32
+] to reduce collinearity and minimize overfitting. The optimal penalty parameter (
+λ
+) was determined by cross‐validation, and genes with non‐zero coefficients were retained to construct the final model. A necroptosis‐related risk score (NRRS) was calculated for each patient as a linear combination of gene expression levels weighted by their corresponding Cox coefficients, as follows: NRRS =
+Σ
+(
+βᵢ
+× Expr
+ᵢ
+), where
+βᵢ
+represents the regression coefficient of gene
+i
+and Expr
+ᵢ
+denotes the normalized expression level of gene
+i
+. Patients were dichotomized into NRRS‐high and NRRS‐low groups using the median NRRS within the corresponding cohort as the cut‐off. Kaplan–Meier survival curves were generated and compared using the log‐rank test. Time‐dependent receiver operating characteristic (ROC) analysis was performed using the R packages “survival”, “survminer”, and “timeROC” to evaluate the predictive performance of NRRS, and the area under the ROC curve (AUC) was calculated. Principal component analysis (PCA) was further conducted to visualize the distribution of patients stratified by NRRS. For external validation, NRRS was computed in each independent GEO cohort using the same formula and coefficients derived from TCGA. The prognostic value of NRRS was assessed in validation cohorts using the same survival and time‐dependent ROC procedures.
+2.5
+Nomogram
+A nomogram was developed using the R package “rms” to provide an individualized prediction of overall survival (OS) in LUAD patients by integrating the NRRS with clinicopathological variables. The nomogram was constructed to estimate the probabilities of 1, 3, and 5‐year OS. Model discrimination was quantified by the concordance index (C‐index). Calibration curves were generated to assess the agreement between nomogram‐predicted and observed survival probabilities. Decision curve analysis (DCA) was performed to evaluate the clinical utility and net benefit of the nomogram compared with other prognostic parameters. In addition, time‐dependent ROC analyses were conducted to evaluate predictive accuracy at the prespecified time points (including 5 and 10‐year OS).
+2.6
+Independent Prognostic Analysis of <styled-content style="fixed-case" toggle="no">NRRS</styled-content>
+To evaluate whether NRRS serves as an independent prognostic factor in LUAD, univariate and multivariate Cox proportional hazards regression analyses were performed using the R package “survival”. Hazard ratios (HRs) with 95% confidence intervals (CIs) and corresponding
+p
+‐values were reported. In the univariate analysis, NRRS and available clinicopathological variables were evaluated individually. Variables were then jointly assessed in multivariate Cox models to determine whether NRRS remained significantly associated with survival after adjustment for potential confounders. The regression results were visualized as forest plots for intuitive comparison of effect sizes.
+2.7
+Functional Enrichment Analysis
+To explore biological differences between the NRRS‐high and NRRS‐low subgroups, differentially expressed genes (DEGs) between the two groups were obtained (Table
+S5
+) and used for downstream enrichment analyses. Gene Ontology (GO) [
+33
+] and Kyoto Encyclopedia of Genes and Genomes (KEGG) [
+34
+] enrichment analyses were performed using the R package “clusterProfiler” [
+35
+]. Enriched terms/pathways with
+p
+< 0.05 and false discovery rate (FDR) < 0.05 were considered statistically significant. In addition, Gene Set Variation Analysis (GSVA) [
+36
+] and Gene Set Enrichment Analysis (GSEA) [
+37
+] were conducted to assess pathway‐level activity differences between NRRS subgroups. For necroptosis‐related pathway evaluation, a custom necroptosis gene set was constructed based on the top 100 most relevant genes retrieved from GeneCards (keyword: “Necroptosis”). Hallmark gene sets were obtained from the Molecular Signatures Database (MSigDB) [
+38
+] of the Broad Institute and were used for Hallmark GSEA analyses.
+2.8
+Immune Response and Tumor Microenvironment Analysis
+To characterize the tumor immune microenvironment (TIME) associated with the NRRS, immune cell infiltration, stromal content, and tumor purity were estimated for each LUAD sample using the ESTIMATE algorithm [
+39
+], yielding the ImmuneScore, StromalScore, and ESTIMATEScore, as well as inferred tumor purity. To further quantify immune‐related activities, single‐sample gene set enrichment analysis (ssGSEA) [
+40
+] was performed based on the expression profiles of 28 immune signature gene sets. Spearman's correlation analysis was used to assess the associations between NRRS and ssGSEA‐derived immune cell enrichment scores, and
+p
+< 0.05 was considered statistically significant. Consistent with the study design, the correlations between NRRS and immune‐cell infiltration were evaluated across multiple independent LUAD cohorts when applicable. In addition, correlations between NRRS and several key immune checkpoint genes (ICGs) were evaluated to explore potential immunoregulatory differences between NRRS strata. To infer the likelihood of response to immune checkpoint blockade, the Immunophenoscore (IPS) was obtained from The Cancer Immunome Atlas (TCIA) [
+41
+]. Finally, the predictive value of NRRS for immunotherapy outcomes was further evaluated in two independent immunotherapy cohorts (
+GSE135222
+and
+GSE126044
+), (survival analysis in
+GSE135222
+and responder vs. non‐responder comparisons in
+GSE126044
+).
+2.9
+Assessments of Genomic Variance and <styled-content style="fixed-case" toggle="no">TMB</styled-content> Between the Two Subgroups
+Somatic mutation data of TCGA‐LUAD patients were downloaded from the “Masked Somatic Mutation” files generated by the VarScan pipeline. Mutation annotation format (MAF) files were processed and visualized using the R package “maftools” [
+42
+] to summarize mutation landscapes in the NRRS‐high and NRRS‐low groups, including the top frequently mutated genes and their mutation patterns. Co‐occurrence and mutual exclusivity among the top mutated genes were evaluated, and group‐wise mutation differences were compared. In addition, a lollipop plot was generated to illustrate the distribution of mutation sites of representative genes (e.g., ADAMTS12) between NRRS strata. Tumor mutational burden (TMB) was calculated based on somatic mutation profiles and compared between NRRS‐high and NRRS‐low subgroups. The association between NRRS and TMB was further assessed. Neoantigen load data were obtained from published TCGA‐derived resources and were analyzed in relation to NRRS, consistent with the neoantigen comparison.
+2.10
+<styled-content style="fixed-case" toggle="no">GDSC</styled-content> Drug Sensitivity Prediction
+Drug sensitivity was inferred from tumor gene expression profiles using the R package “oncopredict” (version 0.4) [
+43
+] with the Genomics of Drug Sensitivity in Cancer (GDSC) [
+43
+] dataset as the reference. The GDSC resource provides pharmacogenomic profiles of cancer cell lines, including drug response measurements such as IC50 and AUC for a broad panel of compounds; detailed drug information was obtained from GDSC. Spearman correlation analyses were performed to evaluate associations between NRRS and predicted drug sensitivity across compounds, and the top 10 drugs most correlated with NRRS were summarized. In particular, correlations between NRRS and sensitivity to EGFR inhibitors (including erlotinib and gefitinib) were further examined.
+2.11
+<styled-content style="fixed-case" toggle="no">CCLE</styled-content> Dataset Analysis
+Gene expression profiles, mutation annotations, and drug response data of cancer cell lines were obtained from the Cancer Cell Line Encyclopedia (CCLE) [
+43
+]. LUAD‐derived cell lines were selected based on the provided annotation files. For each LUAD cell line, NRRS was calculated using the same gene set and coefficients derived from the TCGA‐based prognostic model. To validate the relationship between NRRS and EGFR‐TKI response at the cell‐line level, correlations between NRRS and erlotinib response metrics (including AUC and IC50) were assessed using Spearman correlation analysis. Differences in necroptosis‐associated signaling between EGFR‐mutant and EGFR‐wild‐type LUAD cell lines were further evaluated using GSEA. In addition, erlotinib sensitivity (AUC and IC50) and NRRS (as well as the expression levels of NRRS model genes) were compared between EGFR‐mutant and EGFR‐wild‐type groups.
+2.12
+Cell Culture
+Human lung adenocarcinoma cell lines PC‐9 (EGFR exon 19 deletion, E746_A750del) and H1975 (EGFR L858R/T790M) were purchased from the American Type Culture Collection (ATCC; Manassas, VA, USA). All cell lines were authenticated by a qualified third‐party laboratory using short tandem repeat (STR) profiling prior to experimentation. Cells were routinely tested for mycoplasma contamination by a PCR‐based assay and confirmed to be mycoplasma‐free before use. Cells were maintained in RPMI‐1640 medium (KeyGen) supplemented with 10% fetal bovine serum (FBS; Life Technologies, Grand Island, NY, USA) at 37°C in a humidified incubator with 5% CO
+2
+.
+2.13
+Cell Viability Assays
+To evaluate the growth and survival responses of LUAD cell lines to single‐agent or combination treatments, cell viability was measured using the CellTiter‐Glo luminescent cell viability assay (Promega, G7571), according to the manufacturer's instructions. Briefly, PC‐9 and H1975 cells were exposed to the indicated EGFR‐TKIs with or without the necroptosis inhibitor (Necrostatin‐1). Luminescence signals were recorded and normalized to the corresponding vehicle controls to calculate relative cell viability.
+2.14
+<styled-content style="fixed-case" toggle="no">MLKL</styled-content> Knockdown, Western Blotting, and <styled-content style="fixed-case" toggle="no">LDH</styled-content>‐Release Assay
+MLKL‐targeting siRNA (siMLKL; target sequence: 5′‐GGTGTGAAGAGATGAAATA‐3′) and non‐targeting control siRNA (siNC) were obtained from Corues (Nanjing, China). PC9 cells were transfected with siRNAs at a final concentration of 50 nM using Lipofectamine RNAiMAX (Invitrogen) according to the manufacturer's instructions. At 48 h after transfection, cells were treated with gefitinib (10 nM) or vehicle (DMSO) for a further 48 h.
+Western blotting was performed using antibodies against phospho‐MLKL (Ser358; Cat. No. 82090‐2‐RR; 1:5000), total MLKL (Cat. No. 66675‐1‐Ig; 1:5000), and GAPDH (Cat. No. 60004‐1‐Ig; 1:10,000), all purchased from Proteintech. Band intensities from three independent experiments were quantified using ImageJ/Fiji software. Both phospho‐MLKL and total MLKL signals were normalized to GAPDH.
+LDH release into the culture supernatant was measured using a Cytotoxicity LDH Assay Kit (MedChemExpress, Cat. No. HY‐K1090) according to the manufacturer's instructions. Absorbance was measured at 490 nm. After subtraction of the medium background, cytotoxicity was calculated as ([A_sample − A_spontaneous]/[A_maximum − A_spontaneous]) × 100%, where A_sample, A_spontaneous, and A_maximum represent the absorbance values of the experimental sample, spontaneous‐release control, and maximum‐release control obtained by cell lysis, respectively. LDH data from three independent biological replicates per group were analyzed by two‐way ANOVA.
+2.15
+Experimental Animals (Zebrafish Xenograft Model)
+AB strain zebrafish were obtained from the China Zebrafish Resource Center (Wuhan, China). Zebrafish larvae at 2 days post‐fertilization (dpf) were used to establish xenograft models. LUAD cells, including PC‐9 and H1975 cells, were labeled with CFSE and injected into the perivitelline space of zebrafish larvae using a Picoliter Microinjector (Warner Instruments, PLI‐100A) with pulled glass capillary needles (Sutter, Q100‐50‐10; needle puller P‐2000).
+After implantation, larvae were screened for successful tumor‐cell engraftment. Only larvae with detectable localized fluorescence in the perivitelline area and normal morphology were included and randomly allocated into treatment groups (
+n
+= 16 per group). Larvae with failed implantation, diffuse fluorescence, abnormal development, death, or poor image quality were not included in randomization. No larvae were excluded after randomization. No blinding was performed during image acquisition or quantification. Larvae were treated with DMSO, Necrostatin‐1, the indicated EGFR‐TKIs, or the combination of EGFR‐TKIs and Necrostatin‐1. The final concentrations were 10 nM for EGFR‐TKIs and 100 μM for Necrostatin‐1, which were selected according to the IC50 values obtained from the in vitro cell experiments. Tumor growth was monitored by fluorescence imaging using a Zeiss AxioZoom V16 microscope at 0, 1, 2, and 3 days post‐injection (dpi). Tumor burden was quantified based on fluorescence signals in the perivitelline area using Fiji/ImageJ. The green fluorescence channel was thresholded using the Otsu setting, and fluorescence intensity was measured under identical imaging parameters. Fluorescence signals at subsequent time points were compared with baseline fluorescence to evaluate tumor growth or inhibition. Drug‐related toxicity was assessed by examining zebrafish larval growth and development, including body length and body shape.
+2.16
+Statistical Analysis
+All statistical analyses were performed using R (version 4.1.0; The R Foundation for Statistical Computing, Vienna, Austria). Survival outcomes were assessed using the Kaplan–Meier method, and differences between groups were compared by a two‐sided log‐rank test. Univariate and multivariate Cox proportional hazards regression analyses were conducted to evaluate prognostic factors and to determine whether NRRS was independently associated with survival; hazard ratios (HRs) with 95% confidence intervals (CIs) and corresponding
+p
+‐values were reported. For comparisons between two groups, continuous variables were assessed for distributional assumptions; Student's
+t
+‐test was used for approximately normally distributed data, and the Wilcoxon rank‐sum test was used otherwise. Categorical variables were compared using the chi‐square test or Fisher's exact test, as appropriate. Correlations between NRRS and continuous variables (e.g., immune signatures, ESTIMATE scores, and predicted drug sensitivity) were evaluated using Spearman's rank correlation. For high‐dimensional analyses (e.g., differential expression and functional enrichment), multiple testing was controlled by reporting false discovery rate (FDR)‐adjusted
+p
+‐values. Time‐dependent ROC analyses were used to evaluate predictive accuracy at prespecified time points where applicable, and nomogram performance was evaluated by discrimination and calibration procedures as described in the corresponding Methods sections. A two‐tailed
+p
+< 0.05 was considered statistically significant unless otherwise stated.
+3
+Results
+3.1
+Identification of Necroptosis‐Related Genes and Construction of <styled-content style="fixed-case" toggle="no">NRRS</styled-content>
+The overall study design is summarized in Figure
+1
+. Using TCGA‐LUAD (510 tumors and 59 normal lung samples), we identified 1622 differentially expressed genes (DEGs) between tumor and normal tissues under the predefined criteria (|log
+2
+FC| > 2 and adjusted
+p
+< 0.05). Intersecting these DEGs with a necroptosis‐related gene set (
+n
+= 583) yielded 61 differentially expressed necroptosis‐related genes (DE‐NRGs) (Figure
+2A
+), among which 39 were upregulated and 22 were downregulated in LUAD tumors (Figure
+2B
+). To construct a parsimonious prognostic signature, LASSO Cox regression analysis further selected seven genes to establish the necroptosis‐related risk score (NRRS) (Figure
+2C,D
+). NRRS was calculated for each patient as follows: NRRS = (0.049 × SNRPE expression) + (0.054 × PLK1 expression) + (0.178 × CCT6A expression) + (0.0406 × PABPC1 expression) + (0.055 × KRT8 expression) + (0.028 × MIF expression) + (0.076 × KRT6A expression). We also evaluated recently proposed model construction strategies and observed that these approaches required more genes without a substantial improvement in model performance (Figure
+S1A–E
+); therefore, the seven‐gene NRRS model was selected for subsequent analyses.
+FIGURE 1
+Study workflow and overall design. Flow chart illustrating data acquisition, identification of differentially expressed necroptosis‐related genes, construction and validation of the necroptosis‐related risk score (NRRS), and downstream analyses including clinical prognostic evaluation, functional enrichment, tumor immune microenvironment profiling, somatic mutation/TMB analyses, drug sensitivity prediction, and experimental validation.
+FIGURE 2
+Development of the necroptosis‐related risk score (NRRS) in TCGA‐LUAD. (A) Venn diagram showing the intersection between differentially expressed genes (tumor vs. normal) and necroptosis‐related genes (NRGs), yielding 61 differentially expressed necroptosis‐related genes (DE‐NRGs). (B) Heatmap of the 61 DE‐NRGs in TCGA‐LUAD tumor and normal samples. (C) LASSO Cox regression for feature selection among DE‐NRGs (cross‐validation curve). (D) Coefficients of the seven genes retained in the final NRRS model. (E) Heatmap of the seven NRRS genes in tumor versus normal tissues. (F) Distribution of NRRS across patients ordered by increasing risk score; patients are stratified into NRRS‐high and NRRS‐low groups by the cohort‐specific median cut‐off. (G) Kaplan–Meier analysis of overall survival (OS) between NRRS‐high and NRRS‐low groups in TCGA‐LUAD. (H) GSEA showing enrichment of the necroptosis‐related gene set between NRRS strata in TCGA‐LUAD. (I) Hallmark/pathway GSEA highlighting representative pathways enriched between NRRS strata (e.g., cell cycle, cellular senescence, DNA replication, p53 signaling).
+All seven NRRS genes were transcriptionally upregulated in LUAD tissues compared with normal lung tissues (Figure
+2E
+), broadly consistent with the available protein‐level evidence from the HPA database, with SNRPE being the exception (Figure
+S2A
+and Table
+S3
+). Univariate Cox regression further showed that higher expression of each NRRS gene was associated with poorer overall survival in TCGA‐LUAD (Figure
+S2B
+). Using the median NRRS as the cut‐off, patients were classified into NRRS‐high and NRRS‐low groups (Figure
+2F
+), with the seven model genes generally showing higher expression in the NRRS‐high group (Figure
+S2C
+). Kaplan–Meier analysis demonstrated significantly worse overall survival in the NRRS‐high group (Figure
+2G
+). Group‐based GSEA showed significant enrichment of the KEGG necroptosis gene set in NRRS‐high tumors (FDR‐adjusted
+p
+= 0.0249; Figure
+2H
+).
+To further examine the relationship between NRRS and the transcriptional components of the canonical RIPK1‐RIPK3‐MLKL axis, we performed Spearman correlation analyses involving RIPK1, RIPK3, MLKL, a composite RIPK1‐RIPK3‐MLKL core‐axis score, and KEGG necroptosis ssGSEA scores calculated before and after excluding the seven NRRS genes. NRRS was positively correlated with MLKL expression (Spearman's
+ρ
+= 0.27,
+p
+< 0.001; Figure
+S2D
+), whereas no significant correlations were observed with RIPK1, RIPK3, the composite core‐axis score, or either necroptosis ssGSEA score. Thus, the group‐level GSEA enrichment did not translate into a significant linear association between NRRS and per‐sample necroptosis pathway activity, suggesting that NRRS captures broader subgroup‐associated transcriptional differences rather than directly measuring canonical necroptosis execution. Additional pathway‐level GSEA showed significant enrichment of cell‐cycle, cellular‐senescence, DNA‐replication, and p53‐signaling pathways in NRRS‐high tumors (Figure
+2I
+). Collectively, these findings indicate that NRRS defines a biologically distinct transcriptional state and shows a partial association with the canonical necroptosis machinery, primarily through MLKL expression, but does not by itself establish RIPK1‐RIPK3‐MLKL‐dependent necroptotic execution.
+3.2
+Construction of a Nomogram and Independent Prognostic Value of <styled-content style="fixed-case" toggle="no">NRRS</styled-content>
+To determine whether NRRS provides prognostic information beyond conventional clinicopathological features, we performed univariate and multivariate Cox regression analyses in the TCGA‐LUAD cohort. Univariate Cox analysis indicated that NRRS, N stage, T stage, and TNM stage were significantly associated with overall survival, whereas multivariate Cox analysis demonstrated that NRRS and TNM stage remained independent prognostic factors (Figure
+3A
+). To facilitate individualized survival prediction, we constructed a nomogram integrating NRRS with clinicopathological variables to estimate 1‐year, 3, and 5‐year overall survival (OS) (Figure
+3B
+). Discrimination analysis showed that the nomogram achieved the highest concordance, with the C‐index of the nomogram and NRRS ranking first and second, respectively (Figure
+3C
+). Calibration plots demonstrated good agreement between the predicted and observed survival probabilities (Figure
+3D
+). Decision curve analysis further indicated that the nomogram provided a greater net clinical benefit than other parameters across two time points (Figure
+3E
+). In addition, time‐dependent ROC analyses suggested that the nomogram exhibited superior predictive accuracy, achieving the largest AUC values at both 5 and 10‐year OS (Figure
+3F,G
+).
+FIGURE 3
+Prognostic evaluation of NRRS and construction of an NRRS‐based nomogram. (A) Univariate and multivariate Cox regression analyses in TCGA‐LUAD (forest plots) evaluating the independent prognostic value of NRRS and clinical variables. (B) Nomogram integrating NRRS and clinical features to predict 1, 3, and 5‐year OS. (C) Concordance index (C‐index) comparison among NRRS, clinical variables, and the nomogram. (D) Calibration curves showing agreement between nomogram‐predicted and observed OS at 1, 3, and 5 years. (E) Decision curve analysis (DCA) comparing the net clinical benefit of NRRS, TNM stage, and the nomogram. (F–G) Time‐dependent ROC curves evaluating predictive performance for 5‐year (F) and 10‐year (G) OS in TCGA‐LUAD. (H–I) Univariate Cox regression of NRRS across multiple independent cohorts for progression‐free survival (PFS) (H) and OS (I).
+NRRS was significantly correlated with MKI67 expression (
+ρ
+= 0.551, FDR < 0.001), the Hallmark‐based cell‐cycle score (
+ρ
+= 0.576, FDR < 0.001), the PanCancerAtlas proliferation score (
+ρ
+= 0.671, FDR < 0.001), and ESTIMATE‐derived tumor purity (
+ρ
+= 0.181, FDR < 0.001) (Figure
+S2E
+). These results indicate that NRRS contains a substantial proliferation‐associated component. Nevertheless, NRRS remained significantly associated with overall survival after adjustment for age, sex, and stage and after additional adjustment for each proliferation‐related variable. In the complete model containing age, sex, stage, MKI67 expression, proliferation score, cell‐cycle score, and tumor purity, each 1‐SD increase in NRRS was associated with a 43% increase in the mortality hazard (HR = 1.67, 95% CI 1.12–2.49,
+p
+= 0.012) (Figure
+S2F
+). Thus, although NRRS is associated with tumor proliferation, its prognostic value is not fully explained by proliferation‐related signatures, MKI67 expression, cell‐cycle activity, or tumor purity.
+3.3
+External Validation Across Multiple Cohorts
+To evaluate the robustness and generalizability of NRRS, we further assessed its prognostic performance across 12 independent GEO LUAD cohorts (Table
+S4
+). Table
+S4
+summarizes the covariates included in each cohort‐specific model and indicates the availability of age, sex, stage/TNM, smoking history, EGFR, KRAS, and TP53 mutation status, and treatment information. Because covariate availability was heterogeneous across these retrospective public datasets, the external‐cohort models were interpreted as supportive cohort‐specific analyses rather than uniformly adjusted validation analyses. The results showed that NRRS was consistently associated with worse outcomes in the majority of datasets, serving as a significant risk factor for PFS in 7 of 9 cohorts and OS in 10 of 11 cohorts (Figure
+3H,I
+). Moreover, cohort‐specific multivariable Cox analyses showed that NRRS remained significantly associated with survival in most external validation cohorts after adjustment for the clinical covariates available in each dataset (Figure
+S3A
+). Importantly, NRRS also showed consistent prognostic trends for both PFS and OS in Stage I LUAD subsets (Figure
+S3B,C
+).
+To further benchmark NRRS against representative regulated cell death‐ and metabolism‐related scores, we compared prognostic discrimination, 3‐year calibration, and clinical utility across three LUAD cohorts. NRRS achieved the highest mean C‐index across the three cohorts, although the apoptosis module showed comparable performance (Figure
+S4A–D
+). Relevant published studies include the lipid‐metabolism/ferroptosis index reported by Zeng et al. [
+44
+] and the pan‐cancer cuproptosis analysis reported by Liu et al. [
+45
+], which provide context for these comparisons. For calibration assessment, cohort‐specific univariable Cox models were used to estimate 3‐year event probabilities, which were compared with Kaplan–Meier estimates across five risk quantiles. NRRS showed acceptable agreement between predicted and observed probabilities after cohort‐specific recalibration (Figure
+S4E–G
+). Decision curve analysis with inverse‐probability‐of‐censoring weighting showed positive net benefit for NRRS over portions of the 0.05–0.50 threshold range, particularly in TCGA‐LUAD and
+GSE30219
+(Figure
+S4H–J
+[
+46
+]). Given cohort heterogeneity and differences in cancer setting, score construction, and intended use among the published models, these exploratory findings suggest that NRRS offers complementary prognostic information and potential clinical utility in LUAD.
+3.4
+Functional Enrichment and Genomic Alterations Associated With <styled-content style="fixed-case" toggle="no">NRRS</styled-content>
+To investigate the biological differences between the NRRS‐high and NRRS‐low groups, we identified DEGs between the two NRRS strata (Table
+S5
+) and conducted functional enrichment analyses. GO enrichment revealed that cell cycle and DNA replication were among the most significantly enriched biological processes (Figure
+4A
+). In KEGG analysis, pathways including p53 signaling, DNA replication, and cell cycle were prominently enriched (Figure
+4B
+), consistent with the proliferative and genome‐instability–related features of NRRS‐high tumors. We next compared somatic mutation landscapes between NRRS strata. As shown in Figure
+4C,D
+, the NRRS‐high group harbored a higher overall mutation burden, and multiple canonical oncogenes/tumor suppressors were frequently mutated in both subgroups, including TP53, TTN, MUC16, and KRAS. Notably, TP53 exhibited the highest mutation frequency in both groups, with a rate of 56% in NRRS‐high and 37% in NRRS‐low tumors. Co‐occurrence and mutual exclusivity analysis of the top mutated genes further indicated that KRAS and TP53 mutations were mutually exclusive (Figure
+4E,F
+). Mutation difference analysis of the top genes between groups is summarized in Figure
+4G
+. Given the pronounced inter‐group difference in ADAMTS12 mutation frequency, we examined its mutation distribution in detail. A lollipop plot demonstrated distinct mutation sites of ADAMTS12 between NRRS strata (Figure
+4H
+), with mutations predominantly located in the Reprolysin family propeptide domain. Importantly, TMB was significantly elevated in the NRRS‐high group (Figure
+4I
+), accompanied by a higher neoantigen load (Figure
+S4
+), supporting increased tumor immunogenicity‐related features in NRRS‐high tumors at the genomic level.
+FIGURE 4
+Functional enrichment and genomic alteration landscape associated with NRRS. (A) GO enrichment analysis of differentially expressed genes (DEGs) between NRRS‐high and NRRS‐low groups. (B) KEGG pathway enrichment analysis of DEGs between NRRS strata. (C,D) Somatic mutation landscapes (oncoplots) of the top frequently mutated genes in NRRS‐high (C) and NRRS‐low (D) groups in TCGA‐LUAD. (E–F) Co‐occurrence and mutual exclusivity patterns among top mutated genes in NRRS‐high (E) and NRRS‐low (F) groups. (G) Differential mutation analysis between NRRS strata (odds ratio with 95% CI). (H) Lollipop plot showing the distribution of ADAMTS12 mutation sites in NRRS‐high and NRRS‐low groups. (I) Comparison of tumor mutational burden (TMB) between NRRS strata.
+3.5
+Patients in the <styled-content style="fixed-case" toggle="no">NRRS</styled-content>‐Low Group May Benefit From Immunotherapy
+To further explore the relationship between NRRS and the tumor immune microenvironment, we quantified tumor purity, ImmuneScore, and StromalScore using the ESTIMATE algorithm. Compared with the NRRS‐low group, the NRRS‐high group exhibited higher tumor purity accompanied by a lower ImmuneScore and lower StromalScore (Figure
+5A–C
+), suggesting an immune‐depleted microenvironment in NRRS‐high tumors. We next applied ssGSEA to estimate the enrichment of 28 immune cell signatures. Spearman correlation analysis indicated that infiltration of most immune cell populations was negatively correlated with NRRS across multiple independent LUAD cohorts (Figure
+5D
+), supporting the notion that immune‐related functions are more active in the NRRS‐low group. In addition, analyses of the associations between TIME features and the model genes suggested an overall negative correlation pattern, with KRT6A showing the strongest immune‐excluded tendency (Figure
+S5
+). To further investigate potential mechanisms underlying this immune‐depleted phenotype, correlation analysis showed that NRRS was positively associated with DNA methylation/epigenetic repression and modestly associated with IFN‐gamma signaling, but negatively associated with HLA‐II antigen presentation and myeloid‐suppression signatures, whereas HLA‐I antigen presentation, T‐cell effector/cytolysis, T‐cell exhaustion/checkpoint, and stromal/CAF barrier signatures showed weak or nonsignificant associations (Figure
+S6A
+).
+FIGURE 5
+NRRS delineates immune phenotypes and predicts potential immunotherapy benefit. (A–C) ESTIMATE analysis comparing tumor purity (A), StromalScore (B), and ImmuneScore (C) between NRRS‐high and NRRS‐low groups in TCGA‐LUAD. (D) Bubble plot of Spearman correlations between NRRS and ssGSEA‐estimated immune cell infiltration signatures (and selected immune checkpoints) across multiple independent LUAD cohorts. (E–H) Comparison of Immunophenoscore (IPS) and IPS subcomponents between NRRS strata: Overall IPS (E), IPS–PD1/PD‐L1/PD‐L2 blocker (F), IPS–CTLA4 blocker (G), and IPS–CTLA4 + PD1/PD‐L1/PD‐L2 blocker (H). (I–O) Kaplan–Meier analyses in the immunotherapy cohort
+GSE135222
+, stratified by expression of NRRS genes (I–N) and by NRRS (O). (P–R) Expression differences of representative NRRS genes between responders and non‐responders in the immunotherapy cohort
+GSE126044
+.
+To infer the likelihood of response to immune checkpoint blockade, we evaluated the Immunophenoscore (IPS) derived from TCIA. IPS analyses showed that the NRRS‐low group tended to have a more favorable immunogenicity profile (Figure
+5E–H
+), indicating that patients with low NRRS may be more likely to benefit from immunotherapy. Finally, we assessed the predictive value of NRRS in two independent immunotherapy cohorts. In the
+GSE135222
+cohort, high NRRS was associated with poorer progression‐free survival compared with low NRRS. Consistently, lower expression of several NRRS‐related genes was observed in patients with more favorable immunotherapy‐related outcomes (Figure
+5I–O
+). In
+GSE126044
+, patients in the low‐NRRS group showed a numerically higher response rate than those in the high‐NRRS group, with an exploratory response OR of 6.16 and an AUC of 0.76 for distinguishing responders from non‐responders (Figure
+S6B,C
+). Moreover, the expression levels of NRRS model genes were lower in responders than in non‐responders (Figure
+5P–R
+). These findings support a potential association between low NRRS and improved immunotherapy responsiveness. Nevertheless, because IPS is an indirect prediction tool and the available immunotherapy cohorts are relatively small, we have revised the conclusion to avoid claiming definitive predictive utility. Collectively, these findings suggest that NRRS is associated with distinct immune phenotypes in LUAD, with NRRS‐low tumors showing relatively greater immune infiltration and a more favorable predicted immunotherapy‐related profile.
+3.6
+<styled-content style="fixed-case" toggle="no">NRRS</styled-content>‐High Tumors Show a Potential Association With <styled-content style="fixed-case" toggle="no">EGFR</styled-content>‐<styled-content style="fixed-case" toggle="no">TKI</styled-content> Vulnerability
+Given that NRRS‐low tumors displayed an immune‐inflamed phenotype and may benefit from immunotherapy, we next sought to identify potential therapeutic options for NRRS‐high patients. We assessed the associations between NRRS and predicted drug responses and summarized the top 10 compounds most correlated with NRRS (Figure
+6A
+and Figure
+S6D
+). Notably, the predicted sensitivity to the EGFR‐TKIs erlotinib and gefitinib showed significant inverse correlations with NRRS (Figure
+6D
+). Because a lower predicted IC50/AUC indicates higher drug sensitivity, this inverse correlation suggests that patients with higher NRRS may exhibit improved responses to EGFR‐TKI treatment. Consistently, the expression levels of NRRS model genes were also inversely associated with predicted responses to erlotinib and gefitinib (Figure
+S6E,F
+). This relationship remained evident in the EGFR‐mutant subgroup (Figure
+6B
+), further supporting a link between the necroptosis‐related signature and EGFR‐TKI sensitivity in LUAD. Evidence from independent datasets further reinforced this observation. In a GEO‐derived model, the EGFR‐TKI–resistant LUAD cell line exhibited a lower NRRS than its parental line (Figure
+6C
+). Moreover, in a cohort of LUAD patients receiving EGFR‐TKI treatment, individuals with higher NRRS or higher expression of NRRS‐related genes demonstrated superior survival outcomes compared with those with lower NRRS or lower gene expression (Figure
+6D
+). However, none of the available patient‐level EGFR‐TKI cohorts provided detailed EGFR mutation subtype annotations, which precluded subgroup analysis according to EGFR mutation subtype and full adjustment for T790M status, EGFR‐TKI generation, treatment line, and clinical stage. As supportive cell‐line‐level evidence, we analyzed LUAD‐derived cell lines in the CCLE dataset. NRRS was calculated in 78 LUAD cell lines (Figure
+S7A
+), and NRRS was significantly inversely correlated with erlotinib sensitivity metrics (Figure
+S7B,C
+). EGFR‐mutant cell lines exhibited an upregulated necroptosis signal (Figure
+S7D
+) and lower AUC and IC50 values for erlotinib than EGFR‐wild‐type cell lines (Figure
+S7E,F
+). In line with these results, EGFR‐mutant cell lines also showed higher NRRS and higher expression of NRRS model genes (Figure
+S7G
+). Finally, we experimentally examined whether EGFR‐TKI cytotoxicity depends on necroptosis. We selected PC9 (EGFR exon 19 deletion, E746_A750del; gefitinib‐sensitive) and H1975 (EGFR L858R/T790M; osimertinib‐sensitive) for in vitro and in vivo dependency experiments. The cytotoxic effects of EGFR‐TKIs were attenuated upon co‐treatment with the necroptosis inhibitor Necrostatin‐1 (Figure
+6E–G
+), indicating that EGFR‐TKI sensitivity is at least partly dependent on necroptosis‐related activity reflected by NRRS. To address potential pharmacological off‐target effects, MLKL was depleted in PC9 cells. EGFR‐TKI increased MLKL phosphorylation, whereas MLKL knockdown reduced p‐MLKL and decreased LDH release from 42.30% ± 1.28% to 18.53% ± 1.30% (
+p
+< 0.001; Figure
+S7H–J
+). These results support a partial MLKL‐dependent necroptotic component of EGFR‐TKI cytotoxicity.
+FIGURE 6
+NRRS‐high tumors show a potential association with EGFR‐TKI‐related vulnerability and necroptosis‐associated dependency. (A) Correlations between NRRS and predicted sensitivity to EGFR‐TKIs (erlotinib and gefitinib) in TCGA‐LUAD; lower predicted IC50 indicates higher drug sensitivity. (B) Correlations between NRRS and predicted sensitivity to EGFR‐TKIs in the EGFR‐mutant subset (erlotinib and osimertinib). (C) Comparison of NRRS and representative NRRS gene expression between parental and erlotinib‐resistant cells in a GEO‐derived resistance model. (D) Kaplan–Meier analyses in an erlotinib‐treated cohort (
+GSE61676
+), stratified by NRRS and representative NRRS genes. (E) Cell viability assays in PC‐9 (treated with gefitinib) and H1975 (treated with osimertinib) with or without the necroptosis inhibitor Necrostatin‐1 (Nec‐1). (F) Representative fluorescence images of zebrafish xenografts under indicated treatments. (G) Quantification of tumor burden (fluorescence + area) over days post‐injection (dpi) under indicated treatments. Statistical significance: *
+p
+< 0.05; **
+p
+< 0.01; ***
+p
+< 0.001; ns, not significant.
+4
+Discussion
+Lung cancer remains the leading cause of cancer‐related mortality worldwide, and lung adenocarcinoma (LUAD) represents the most common histological subtype with persistently unsatisfactory long‐term survival [
+47
+]. In this study, we developed and validated a necroptosis‐related risk score (NRRS) based on seven genes to improve prognostic stratification and inform therapeutic implications in LUAD. NRRS consistently discriminated survival across TCGA and multiple independent GEO cohorts and showed robust predictive accuracy in long‐term outcome estimation (including 5 and 10‐year survival). Beyond prognosis, NRRS stratified LUAD into two biologically and clinically distinct states: NRRS‐low tumors exhibited an immune‐inflamed phenotype and were associated with improved immunotherapy‐related indices and outcomes, whereas NRRS‐high tumors displayed immune‐depleted features and were linked to enhanced predicted sensitivity and clinical benefit from EGFR‐TKI therapy. Collectively, these findings suggest that necroptosis‐related transcriptional programs may provide a hypothesis‐generating framework for prognosis‐related stratification and therapeutic association analyses in LUAD.
+Gene mutations are closely associated with tumor initiation and progression [
+48
+]. In line with this concept, our analyses revealed marked differences in genomic alteration patterns between NRRS‐defined subgroups. Although the mutation frequencies of the seven NRRS model genes themselves were generally low—consistent with previous necroptosis‐related prognostic signatures [
+49
+,
+50
+]—the overall mutation burden was significantly higher in the NRRS‐high group, accompanied by increased mutation frequencies in canonical driver genes such as TP53, TTN, and KRAS, as well as KEAP1 and ADAMTS12 [
+51
+]. Notably, TP53 showed the highest mutation frequency in both subgroups, but occurred substantially more often in NRRS‐high tumors, suggesting that NRRS‐high tumors may represent a genomically unstable and more aggressive disease state. Concordantly, functional enrichment analyses indicated that NRRS‐high tumors were characterized by enrichment of proliferative and genome‐maintenance programs, including cell cycle, DNA replication, and p53‐related pathways, which may mechanistically contribute to the unfavorable prognosis observed in this subgroup. Moreover, ADAMTS12 exhibited one of the most pronounced inter‐group differences [
+52
+]. Raúl Rabadán reported that deletion of ADAMTS12 increased tumor susceptibility in mice, and ADAMTS12 has been proposed as a tumor suppressor whose overexpression can inhibit subcutaneous tumor formation in vivo [
+53
+]. Together with the elevated TMB and neoantigen load observed in NRRS‐high tumors, these results suggest that NRRS captures a necroptosis‐linked molecular state associated with enhanced genomic alterations and proliferative signaling, which may underlie its prognostic impact in LUAD [
+54
+].
+Immunotherapy has revolutionized cancer treatment and improved outcomes for patients with advanced disease, yet only a subset of individuals derive durable benefit from immune checkpoint blockade [
+55
+,
+56
+,
+57
+]. Therefore, identifying biomarkers that better capture the tumor immune microenvironment (TIME) and predict immunotherapy response remains clinically important. In this study, NRRS stratified LUAD into distinct immune phenotypes: NRRS‐low tumors exhibited higher immune and stromal scores with lower tumor purity, and ssGSEA analyses consistently demonstrated greater immune‐cell infiltration and immune activity in NRRS‐low cases across multiple cohorts. Furthermore, NRRS‐low patients showed a more favorable Immunophenoscore (IPS), suggesting increased immunogenic potential and a higher likelihood of responding to PD‐1/CTLA4–based therapy [
+58
+]. Importantly, these observations were supported by external immunotherapy datasets, in which lower NRRS or reduced expression of NRRS model genes was associated with improved outcomes and a higher responder proportion. Notably, although NRRS‐high tumors displayed higher TMB and neoantigen load, immune infiltration remained reduced, implying that increased immunogenicity does not necessarily translate into effective immune engagement and may reflect immune exclusion or suppressive microenvironmental programs. Collectively, our findings support NRRS as a necroptosis‐related signature that reflects TIME heterogeneity and may be associated with immunotherapy responsiveness in LUAD, although this finding remains exploratory because IPS is indirect and the available immunotherapy cohorts are small.
+Targeted therapy has become a cornerstone in the management of LUAD, particularly for tumors harboring actionable driver alterations such as EGFR mutations or ALK fusions [
+59
+]. EGFR mutations are highly prevalent in East Asian populations, and EGFR‐TKIs have substantially improved clinical outcomes [
+60
+]; however, a considerable proportion of patients still exhibit primary resistance or limited benefit, highlighting the need for additional biomarkers to optimize patient selection [
+61
+,
+62
+]. In this study, we observed a consistent association between NRRS and EGFR‐TKI sensitivity across multiple lines of evidence. Drug‐response inference using GDSC‐based prediction indicated that NRRS was inversely correlated with EGFR‐TKI response metrics, where lower predicted IC50/AUC values reflect higher sensitivity, suggesting that NRRS‐high tumors may represent a subgroup more responsive to EGFR‐TKIs. This relationship persisted within the EGFR‐mutant context and was further supported by an independent patient cohort treated with erlotinib, in which higher NRRS or higher expression of NRRS model genes was associated with improved survival; similar observations have also been reported in related work [
+63
+,
+64
+]. Consistently, CCLE analyses demonstrated that EGFR‐mutant LUAD cell lines exhibited higher NRRS, enhanced necroptosis‐related signaling, and greater erlotinib sensitivity compared with EGFR‐wild‐type lines. Finally, pharmacological inhibition of necroptosis using Necrostatin‐1 attenuated the cytotoxic effects of EGFR‐TKIs in EGFR‐mutant cell lines, indicating that EGFR‐TKI efficacy may be at least partly dependent on necroptosis‐related activity captured by NRRS. Together, these results suggest that NRRS reflects a necroptosis‐linked vulnerability that may be associated with EGFR‐TKI‐related vulnerability in LUAD, but prospective validation in well‐annotated EGFR‐mutant cohorts is required before any treatment‐selection implication can be made.
+Several aspects of this study may provide practical value for LUAD research and clinical translation. First, we established a concise seven‐gene necroptosis‐related signature (NRRS) with robust prognostic performance and validated its generalizability across multiple independent cohorts, supporting its potential utility for risk stratification. Second, NRRS was not merely a survival predictor but also captured TIME heterogeneity, distinguishing an immune‐inflamed NRRS‐low state from an immune‐depleted NRRS‐high state, which was further supported by IPS and independent immunotherapy datasets. Third, by integrating pharmacogenomic prediction, patient‐level validation, and experimental inhibition of necroptosis, we provided convergent evidence that NRRS may inform a therapy‐oriented stratification framework in LUAD—suggesting that NRRS‐low patients may be more likely to benefit from immunotherapy, whereas NRRS‐high patients may exhibit greater sensitivity to EGFR‐TKIs. Collectively, these findings highlight necroptosis‐related transcriptional programs as a promising axis linking prognosis, immune contexture, and therapeutic vulnerability in LUAD.
+This study has several limitations that should be acknowledged. First, most analyses were retrospective and based on publicly available transcriptomic datasets with heterogeneous platforms and incomplete clinical annotations; although we performed validation within independent cohorts, residual batch effects and unmeasured confounders cannot be fully excluded. Second, NRRS dichotomization relied on cohort‐specific median cut‐offs, which facilitates within‐cohort stratification but may limit direct clinical transferability; future work is warranted to establish a standardized scoring system and clinically applicable thresholds. Third, immunotherapy‐related validation was conducted in a limited number of cohorts, and treatment regimens and patient characteristics may vary across datasets; larger prospective cohorts are needed to confirm the predictive value of NRRS for immune checkpoint blockade. Fourth, EGFR mutation biology should be considered central when interpreting the EGFR‐TKI‐related findings. Because detailed EGFR mutation subtype, T790M/resistance status, EGFR‐TKI generation, treatment line, and complete clinical stage were not uniformly available, we could not determine whether NRRS is independent of established EGFR‐related factors. Fifth, most immune and cell‐death analyses were based on bulk transcriptomic data, which cannot define whether NRRS genes originate from tumor cells, immune cells, stromal cells, or mixed cellular compartments. Therefore, these results should be interpreted as sample‐level transcriptional associations. Future studies using single‐cell RNA‐seq, spatial transcriptomics, multiplex IHC/IF, and prospective well‐annotated EGFR‐mutant LUAD cohorts are needed. Finally, although pharmacological inhibition experiments supported a functional link between necroptosis and EGFR‐TKI cytotoxicity, off‐target effects of inhibitors cannot be completely ruled out; mechanistic studies targeting key necroptosis mediators (e.g., RIPK3/MLKL) and validation in additional in vivo models will further strengthen causality. Despite these limitations, our findings provide a coherent necroptosis‐related framework for prognostic stratification and therapy‐oriented guidance in LUAD.
+In summary, NRRS provides a necroptosis‐informed prognostic stratification framework in LUAD and is associated with immune microenvironment features, potential immunotherapy responsiveness, and EGFR‐TKI‐related vulnerability. These exploratory findings require validation in prospective, well‐annotated LUAD cohorts before clinical application.
+Author Contributions
+Xinkui Xiong:
+conceptualization, investigation, methodology, validation, visualization, formal analysis.
+Chen Chen:
+conceptualization, investigation, visualization, software, formal analysis.
+Mingzhi Zhang:
+visualization, writing – review and editing, software.
+Derong Tang:
+validation, writing – review and editing, project administration, data curation.
+Qingquan Wu:
+methodology, validation, formal analysis, project administration, resources.
+Jianqiang Zhao:
+investigation, funding acquisition, visualization, project administration, formal analysis.
+Bao Zang:
+conceptualization, investigation, writing – review and editing, visualization, resources, supervision, data curation.
+Zhiyun Xu:
+conceptualization, investigation, funding acquisition, writing – original draft, methodology, validation, project administration, formal analysis, software, visualization, writing – review and editing, supervision.
+Funding
+This work was supported by Nanjing Medical University Science and Technology Development Fund (NMUB20230112) and Jiangsu Provincial Medical Key Discipline Cultivation Unit (JSDW202233). The funders had no role in the study design, data collection, analysis, interpretation, manuscript preparation, or the decision to submit for publication.
+Ethics Statement
+This study was conducted in accordance with the Declaration of Helsinki and was approved by the Ethics Committee of Nanjing Medical University (Reference No. KY‐2025‐309‐10). Owing to the retrospective design of the study, the requirement for written informed consent was waived by the Ethics Committee.
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Supporting information
+Figure S1:
+Comparison with an alternative model construction strategy. (A) Workflow of an alternative (recently used) model construction strategy. (B) Univariate Cox regression of the 61 candidate genes for OS. (C) LASSO Cox regression cross‐validation curve for feature selection. (D) Coefficients of the genes included in the resulting 16‐gene model. (E) C‐index comparison between NRRS and the 16‐gene model.
+Figure S2:
+Protein‐level and additional biological/prognostic evaluation of NRRS. Figure
+S2
+. Additional biological and prognostic characterization of NRRS. (A) HPA immunohistochemistry images showing the protein expression of NRRS genes in LUAD and normal lung tissues. (B) Univariate Cox regression analyses of the seven NRRS genes in TCGA‐LUAD. (C) Heatmap showing the expression patterns of the seven NRRS genes in the NRRS‐low and NRRS‐high groups. (D) Spearman correlations of NRRS with RIPK1, RIPK3, MLKL, the composite RIPK1‐RIPK3‐MLKL core‐axis score, and KEGG necroptosis ssGSEA scores calculated before and after excluding the seven NRRS genes. (E) Correlations of NRRS with MKI67 expression, the cell‐cycle score, the PanCancerAtlas proliferation score, and ESTIMATE‐derived tumor purity. (F) Cox regression analyses comparing NRRS‐high with NRRS‐low after adjustment for clinical characteristics, proliferation‐related factors, and tumor purity. Points and error bars represent hazard ratios and 95% confidence intervals, respectively.
+Figure S3:
+Multivariable validation and Stage I subgroup analyses. (A) Univariate and multivariate Cox regression analyses of NRRS and available clinical variables across multiple independent LUAD cohorts. (B) Univariate Cox regression of NRRS for PFS in Stage I LUAD subsets across cohorts. (C) Univariate Cox regression of NRRS for OS in Stage I LUAD subsets across cohorts.
+Figure S4:
+Prognostic benchmark and neoantigen comparison. (A) Mean C‐index across TCGA‐LUAD,
+GSE31210
+, and
+GSE30219
+, with dots indicating cohort‐specific values. (B) Cohort‐specific C‐indices. (C) Mean 1, 3, and 5‐year time‐dependent AUCs. (D) Ranking by mean C‐index. (E–G) 3‐year calibration curves. (H–J) 3‐year decision curves comparing each score with treat‐all and treat‐none. (K) Neoantigen load comparison between NRRS‐low and NRRS‐high TCGA‐LUAD tumors. The LMF index was included as an exploratory cross‐tumor comparator.
+Figure S5:
+Associations between individual NRRS genes and immune infiltration across cohorts. Bubble plots showing Spearman correlations between expression of each NRRS gene and ssGSEA‐estimated immune cell infiltration signatures (and selected immune checkpoints) across multiple independent LUAD cohorts.
+Figure S6:
+Immune‐response and pharmacogenomic associations. (A) Correlations between NRRS and immune‐evasion‐related expression signatures in TCGA‐LUAD. (B) Response proportions by NRRS group in
+GSE126044
+. (C) Exploratory ROC curve for response in
+GSE126044
+. (D) Correlations between NRRS and predicted sensitivity to representative compounds in TCGA‐LUAD. (E–F) Correlations of NRRS‐gene expression with predicted erlotinib (E) and gefitinib (F) sensitivity.
+Figure S7:
+CCLE validation of NRRS and EGFR‐TKI response in LUAD cell lines. (A) Distribution of NRRS across LUAD‐derived cell lines from CCLE. (B–C) Correlations between NRRS and erlotinib response metrics (AUC in B; IC50 in C). (D) GSEA of necroptosis‐related signaling comparing EGFR‐mutant (EGFR_MT) vs. EGFR‐wild‐type (EGFR_WT) cell lines. (E–F) Comparison of erlotinib response (AUC in E; IC50 in F) between EGFR_MT and EGFR_WT cell lines. (G) Comparison of NRRS and expression of representative NRRS genes between EGFR_MT and EGFR_WT cell lines. (H) Representative p‐MLKL, total MLKL, and GAPDH Western blots after siNC/siMLKL and vehicle/TKI treatment in PC9 cells. (I) Western‐blot quantification. (J) LDH release. Bars represent mean +/− SD from three independent experiments; the normalization denominator and statistical test are specified in Methods.
+Table S1:
+Candidate necroptosis‐related genes retrieved from the GeneCards database.
+Table S2:
+Differentially expressed necroptosis‐related genes (DE‐NRGs) between tumor and normal tissues in TCGA‐LUAD.
+Table S3:
+Sample size and survival endpoint information of GEO cohorts used for external validation (OS/PFS).
+Table S4A:
+Sample sizes, event counts, and clinical covariate availability across survival cohorts. Table S4B. Dataset Characteristics.
+Table S5:
+Differentially expressed genes (DEGs) between NRRS‐high and NRRS‐low groups in TCGA‐LUAD.
+Data Availability Statement
+The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.
+References
+1
+F.
+Bray
+,
+M.
+Laversanne
+,
+H.
+Sung
+, et al., “
+Global Cancer Statistics 2022: GLOBOCAN Estimates of Incidence and Mortality Worldwide for 36 Cancers in 185 Countries
+,”
+CA: A Cancer Journal for Clinicians
+74
+, no.
+3
+(
+2024
+):
+229
+–
+263
+,
+10.3322/caac.21834
+.
+38572751
+2
+R. L.
+Siegel
+,
+A. N.
+Giaquinto
+, and
+A.
+Jemal
+, “
+Cancer Statistics, 2024
+,”
+CA: A Cancer Journal for Clinicians
+74
+, no.
+1
+(
+2024
+):
+12
+–
+49
+,
+10.3322/caac.21820
+.
+38230766
+3
+B. C.
+Bade
+and
+C. S.
+Dela Cruz
+, “
+Lung Cancer 2020: Epidemiology, Etiology, and Prevention
+,”
+Clinics in Chest Medicine
+41
+, no.
+1
+(
+2020
+):
+1
+–
+24
+.
+10.1016/j.ccm.2019.10.001
+32008623
+4
+H.
+Saji
+,
+M.
+Okada
+,
+M.
+Tsuboi
+, et al., “
+Segmentectomy Versus Lobectomy in Small‐Sized Peripheral Non‐Small‐Cell Lung Cancer (JCOG0802/WJOG4607L): A Multicentre, Open‐Label, Phase 3, Randomised, Controlled, Non‐Inferiority Trial
+,”
+Lancet (London, England)
+399
+, no.
+10335
+(
+2022
+):
+1607
+–
+1617
+,
+10.1016/S0140-6736(21)02333-3
+.
+35461558
+5
+F. R.
+Hirsch
+,
+G. V.
+Scagliotti
+,
+J. L.
+Mulshine
+, et al., “
+Lung Cancer: Current Therapies and New Targeted Treatments
+,”
+Lancet (London, England)
+389
+, no.
+10066
+(
+2017
+):
+299
+–
+311
+,
+10.1016/S0140-6736(16)30958-8
+.
+27574741
+6
+N.
+Howlader
+,
+G.
+Forjaz
+,
+M. J.
+Mooradian
+, et al., “
+The Effect of Advances in Lung‐Cancer Treatment on Population Mortality
+,”
+New England Journal of Medicine
+383
+, no.
+7
+(
+2020
+):
+640
+–
+649
+,
+10.1056/NEJMoa1916623
+.
+PMC8577315
+32786189
+7
+D.
+Diwanji
+,
+R.
+Trenker
+,
+T. M.
+Thaker
+, et al., “
+Author Correction: Structures of the HER2‐HER3‐NRG1β Complex Reveal a Dynamic Dimer Interface
+,”
+Nature
+602
+, no.
+7898
+(
+2022
+):
+E26
+,
+10.1038/s41586-021-04299-0
+.
+35132240
+8
+Y. L.
+Wu
+,
+M.
+Tsuboi
+,
+J.
+He
+, et al., “
+Osimertinib in Resected EGFR‐Mutated Non‐Small‐Cell Lung Cancer
+,”
+New England Journal of Medicine
+383
+, no.
+18
+(
+2020
+):
+1711
+–
+1723
+,
+10.1056/nejmoa2027071
+.
+32955177
+9
+J. C.
+Soria
+,
+Y.
+Ohe
+,
+J.
+Vansteenkiste
+, et al., “
+Osimertinib in Untreated EGFR‐Mutated Advanced Non‐Small‐Cell Lung Cancer
+,”
+New England Journal of Medicine
+378
+, no.
+2
+(
+2018
+):
+113
+–
+125
+,
+10.1056/nejmoa1713137
+.
+29151359
+10
+Y.
+Shi
+,
+J. S.
+Au
+,
+S.
+Thongprasert
+, et al., “
+A Prospective, Molecular Epidemiology Study of EGFR Mutations in Asian Patients With Advanced Non‐Small‐Cell Lung Cancer of Adenocarcinoma Histology (PIONEER)
+,”
+Journal of Thoracic Oncology: Official Publication of the International Association for the Study of Lung Cancer
+9
+, no.
+2
+(
+2014
+):
+154
+–
+162
+,
+10.1097/JTO.0000000000000033
+.
+PMC4132036
+24419411
+11
+A.
+Leonetti
+,
+S.
+Sharma
+,
+R.
+Minari
+,
+P.
+Perego
+,
+E.
+Giovannetti
+, and
+M.
+Tiseo
+, “
+Resistance Mechanisms to Osimertinib in EGFR‐Mutated Non‐Small Cell Lung Cancer
+,”
+British Journal of Cancer
+121
+, no.
+9
+(
+2019
+):
+725
+–
+737
+,
+10.1038/s41416-019-0573-8
+.
+PMC6889286
+31564718
+12
+A.
+Drilon
+,
+G. R.
+Oxnard
+,
+D. S. W.
+Tan
+, et al., “
+Efficacy of Selpercatinib in RET Fusion‐Positive Non‐Small‐Cell Lung Cancer
+,”
+New England Journal of Medicine
+383
+, no.
+9
+(
+2020
+):
+813
+–
+824
+,
+10.1056/NEJMoa2005653
+.
+PMC7506467
+32846060
+13
+M.
+Reck
+,
+D.
+Rodríguez‐Abreu
+,
+A. G.
+Robinson
+, et al., “
+Five‐Year Outcomes With Pembrolizumab Versus Chemotherapy for Metastatic Non‐Small‐Cell Lung Cancer With PD‐L1 Tumor Proportion Score ≥ 50
+,”
+Journal of Clinical Oncology: Official Journal of the American Society of Clinical Oncology
+39
+, no.
+21
+(
+2021
+):
+2339
+–
+2349
+,
+10.1200/JCO.21.00174
+.
+PMC8280089
+33872070
+14
+M.
+Pasparakis
+and
+P.
+Vandenabeele
+, “
+Necroptosis and Its Role in Inflammation
+,”
+Nature
+517
+, no.
+7534
+(
+2015
+):
+311
+–
+320
+,
+10.1038/nature14191
+.
+25592536
+15
+X.
+Ma
+,
+S.
+Qiu
+, and
+H.
+He
+, “
+Multi‐Channel EEG Recording During Motor Imagery of Different Joints From the Same Limb
+,”
+Scientific Data
+7
+, no.
+1
+(
+2020
+):
+191
+,
+10.1038/s41597-020-0535-2
+.
+PMC7305171
+32561769
+16
+Y.
+Gong
+,
+Z.
+Fan
+,
+G.
+Luo
+, et al., “
+The Role of Necroptosis in Cancer Biology and Therapy
+,”
+Molecular Cancer
+18
+, no.
+1
+(
+2019
+):
+100
+,
+10.1186/s12943-019-1029-8
+.
+PMC6532150
+31122251
+17
+B.
+Strilic
+,
+L.
+Yang
+,
+J.
+Albarrán‐Juárez
+, et al., “
+Tumour‐Cell‐Induced Endothelial Cell Necroptosis via Death Receptor 6 Promotes Metastasis
+,”
+Nature
+536
+, no.
+7615
+(
+2016
+):
+215
+–
+218
+,
+10.1038/nature19076
+.
+27487218
+18
+N.
+Yatim
+,
+H.
+Jusforgues‐Saklani
+,
+S.
+Orozco
+, et al., “
+RIPK1 and NF‐κB Signaling in Dying Cells Determines Cross‐Priming of CD8
++
+T Cells
+,”
+Science (New York, N.Y.)
+350
+, no.
+6258
+(
+2015
+):
+328
+–
+334
+,
+10.1126/science.aad0395
+.
+PMC4651449
+26405229
+19
+C.
+Atchison
+,
+L. R.
+Bowman
+,
+C.
+Vrinten
+, et al., “
+Early Perceptions and Behavioural Responses During the COVID‐19 Pandemic: A Cross‐Sectional Survey of UK Adults
+,”
+BMJ Open
+11
+, no.
+1
+(
+2021
+):
+e043577
+,
+10.1136/bmjopen-2020-043577
+.
+PMC7783373
+33397669
+20
+D.
+Zhang
+,
+S.
+Yang
+,
+H.
+Xu
+,
+Z.
+Chen
+,
+X.
+Wang
+, and
+Y.
+Sun
+, “
+The Novel Role of DUSP4 in Suppressing Ferroptosis and Promoting Cytotoxicity of CD8(+) T Cells in MSI Colorectal Cancer
+,”
+British Journal of Cancer
+133
+, no.
+8
+(
+2025
+):
+1096
+–
+1110
+,
+10.1038/s41416-025-03119-w
+.
+PMC12532799
+40847010
+21
+L.
+Seifert
+,
+G.
+Werba
+,
+S.
+Tiwari
+, et al., “
+The Necrosome Promotes Pancreatic Oncogenesis via CXCL1 and Mincle‐Induced Immune Suppression
+,”
+Nature
+532
+, no.
+7598
+(
+2016
+):
+245
+–
+249
+,
+10.1038/nature17403
+.
+PMC4833566
+27049944
+22
+R.
+Tang
+,
+J.
+Xu
+,
+B.
+Zhang
+, et al., “
+Ferroptosis, Necroptosis, and Pyroptosis in Anticancer Immunity
+,”
+Journal of Hematology & Oncology
+13
+, no.
+1
+(
+2020
+):
+110
+,
+10.1186/s13045-020-00946-7
+.
+PMC7418434
+32778143
+23
+L.
+Tan
+,
+S.
+Wang
+,
+W.
+Chang
+, et al., “
+Role of Necroptosis‐Related Genes in Immune Activity and Prognosis of Colorectal Cancer
+,”
+Frontiers in Immunology
+16
+(
+2025
+):
+1619749
+,
+10.3389/fimmu.2025.1619749
+.
+PMC12434056
+40959081
+24
+S.
+Zhang
+,
+S.
+Li
+,
+Y.
+Cui
+,
+P.
+Zhao
+,
+X.
+Sun
+, and
+Y.
+Cheng
+, “
+Consideration of Surrogate Endpoints for Overall Survival Associated With First‐Line Immunotherapy in Extensive‐Stage Small Cell Lung Cancer
+,”
+Frontiers in Oncology
+11
+(
+2021
+):
+696010
+,
+10.3389/fonc.2021.696010
+.
+PMC8316832
+34336683
+25
+Z.
+Fu
+,
+S.
+Li
+,
+S.
+Han
+,
+C.
+Shi
+, and
+Y.
+Zhang
+, “
+Antibody Drug Conjugate: The “Biological Missile” for Targeted Cancer Therapy
+,”
+Signal Transduction and Targeted Therapy
+7
+, no.
+1
+(
+2022
+):
+93
+,
+10.1038/s41392-022-00947-7
+.
+PMC8941077
+35318309
+26
+The Cancer Genome Atlas Research Network
+, “
+Comprehensive Molecular Profiling of Lung Adenocarcinoma
+,”
+Nature
+511
+, no.
+7511
+(
+2014
+):
+543
+–
+550
+.
+10.1038/nature13385
+PMC4231481
+25079552
+27
+T.
+Barrett
+,
+S. E.
+Wilhite
+,
+P.
+Ledoux
+, et al., “
+NCBI GEO: Archive for Functional Genomics Data Sets‐Update
+,”
+Nucleic Acids Research
+41
+(
+2013
+):
+D991
+–
+D995
+.
+10.1093/nar/gks1193
+PMC3531084
+23193258
+28
+S.
+Davis
+and
+P. S.
+Meltzer
+, “
+GEOquery: A Bridge Between the Gene Expression Omnibus (GEO) and BioConductor
+,”
+Bioinformatics
+23
+, no.
+14
+(
+2007
+):
+1846
+–
+1847
+,
+10.1093/bioinformatics/btm254
+.
+17496320
+29
+G.
+Stelzer
+,
+N.
+Rosen
+,
+I.
+Plaschkes
+, et al., “
+The GeneCards Suite: From Gene Data Mining to Disease Genome Sequence Analyses
+,”
+Current Protocols in Bioinformatics
+54
+(
+2016
+):
+1.30.1
+–
+31.30.33
+.
+10.1002/cpbi.5
+27322403
+30
+M. E.
+Ritchie
+,
+B.
+Phipson
+,
+D.
+Wu
+, et al., “
+Limma Powers Differential Expression Analyses for RNA‐Sequencing and Microarray Studies
+,”
+Nucleic Acids Research
+43
+, no.
+7
+(
+2015
+):
+e47
+,
+10.1093/nar/gkv007
+.
+PMC4402510
+25605792
+31
+M.
+Uhlén
+,
+L.
+Fagerberg
+,
+B. M.
+Hallström
+, et al., “
+Proteomics. Tissue‐Based Map of the Human Proteome
+,”
+Science
+347
+, no.
+6220
+(
+2015
+):
+1260419
+,
+10.1126/science.1260419
+.
+25613900
+32
+J.
+Friedman
+,
+T.
+Hastie
+, and
+R.
+Tibshirani
+, “
+Regularization Paths for Generalized Linear Models via Coordinate Descent
+,”
+Journal of Statistical Software
+33
+, no.
+1
+(
+2010
+):
+1
+–
+22
+,
+10.18637/jss.v033.i01
+.
+PMC2929880
+20808728
+33
+The Gene Ontology Consortium
+, “
+The Gene Ontology Resource: Enriching a GOld Mine
+,”
+Nucleic Acids Research
+49
+, no.
+D1
+(
+2021
+):
+D325
+–
+D334
+.
+10.1093/nar/gkaa1113
+PMC7779012
+33290552
+34
+M.
+Kanehisa
+,
+M.
+Furumichi
+,
+Y.
+Sato
+,
+M.
+Ishiguro‐Watanabe
+, and
+M.
+Tanabe
+, “
+KEGG: Integrating Viruses and Cellular Organisms
+,”
+Nucleic Acids Research
+49
+(
+2021
+):
+D545
+–
+D551
+,
+10.1093/nar/gkaa970
+.
+PMC7779016
+33125081
+35
+G.
+Yu
+,
+L. G.
+Wang
+,
+Y.
+Han
+, and
+Q. Y.
+He
+, “
+clusterProfiler: An R Package for Comparing Biological Themes Among Gene Clusters
+,”
+OMICS
+16
+, no.
+5
+(
+2012
+):
+284
+–
+287
+,
+10.1089/omi.2011.0118
+.
+PMC3339379
+22455463
+36
+S.
+Hänzelmann
+,
+R.
+Castelo
+, and
+J.
+Guinney
+, “
+GSVA: Gene Set Variation Analysis for Microarray and RNA‐Seq Data
+,”
+BMC Bioinformatics
+14
+(
+2013
+):
+7
+,
+10.1186/1471-2105-14-7
+.
+PMC3618321
+23323831
+37
+A.
+Subramanian
+,
+P.
+Tamayo
+,
+V. K.
+Mootha
+, et al., “
+Gene Set Enrichment Analysis: A Knowledge‐Based Approach for Interpreting Genome‐Wide Expression Profiles
+,”
+Proceedings of the National Academy of Sciences of the United States of America
+102
+, no.
+43
+(
+2005
+):
+15545
+–
+15550
+,
+10.1073/pnas.0506580102
+.
+PMC1239896
+16199517
+38
+A.
+Liberzon
+,
+C.
+Birger
+,
+H.
+Thorvaldsdóttir
+,
+M.
+Ghandi
+,
+J. P.
+Mesirov
+, and
+P.
+Tamayo
+, “
+The Molecular Signatures Database (MSigDB) Hallmark Gene Set Collection
+,”
+Cell Systems
+1
+, no.
+6
+(
+2015
+):
+417
+–
+425
+,
+10.1016/j.cels.2015.12.004
+.
+PMC4707969
+26771021
+39
+K.
+Yoshihara
+,
+M.
+Shahmoradgoli
+,
+E.
+Martínez
+, et al., “
+Inferring Tumour Purity and Stromal and Immune Cell Admixture From Expression Data
+,”
+Nature Communications
+4
+(
+2013
+):
+2612
+,
+10.1038/ncomms3612
+.
+PMC3826632
+24113773
+40
+D. A.
+Barbie
+,
+P.
+Tamayo
+,
+J. S.
+Boehm
+, et al., “
+Systematic RNA Interference Reveals That Oncogenic KRAS‐Driven Cancers Require TBK1
+,”
+Nature
+462
+, no.
+7269
+(
+2009
+):
+108
+–
+112
+,
+10.1038/nature08460
+.
+PMC2783335
+19847166
+41
+P.
+Charoentong
+,
+F.
+Finotello
+,
+M.
+Angelova
+, et al., “
+Pan‐Cancer Immunogenomic Analyses Reveal Genotype‐Immunophenotype Relationships and Predictors of Response to Checkpoint Blockade
+,”
+Cell Reports
+18
+, no.
+1
+(
+2017
+):
+248
+–
+262
+,
+10.1016/j.celrep.2016.12.019
+.
+28052254
+42
+A.
+Mayakonda
+,
+D. C.
+Lin
+,
+Y.
+Assenov
+,
+C.
+Plass
+, and
+H. P.
+Koeffler
+, “
+Maftools: Efficient and Comprehensive Analysis of Somatic Variants in Cancer
+,”
+Genome Research
+28
+, no.
+11
+(
+2018
+):
+1747
+–
+1756
+,
+10.1101/gr.239244.118
+.
+PMC6211645
+30341162
+43
+D.
+Maeser
+,
+R. F.
+Gruener
+, and
+R. S.
+Huang
+, “
+OncoPredict: An R Package for Predicting In Vivo or Cancer Patient Drug Response and Biomarkers From Cell Line Screening Data
+,”
+Briefings in Bioinformatics
+22
+, no.
+6
+(
+2021
+):
+bbab260
+,
+10.1093/bib/bbab260
+.
+PMC8574972
+34260682
+44
+C.
+Zeng
+,
+J.
+Wang
+,
+S.
+Zhao
+, et al., “
+Multi‐Cohort Validation of a Lipid Metabolism and Ferroptosis‐Associated Index for Prognosis and Immunotherapy Response Prediction in Hormone Receptor‐Positive Breast Cancer
+,”
+International Journal of Biological Sciences
+21
+, no.
+9
+(
+2025
+):
+3968
+–
+3992
+,
+10.7150/ijbs.113213
+.
+PMC12223777
+40612672
+45
+J.
+Liu
+,
+Y.
+Lu
+,
+Y.
+Dai
+, et al., “
+A Comprehensive Analysis and Validation of Cuproptosis‐Associated Genes Across Cancers: Overall Survival, the Tumor Microenvironment, Stemness Scores, and Drug Sensitivity
+,”
+Frontiers in Genetics
+13
+(
+2022
+):
+939956
+,
+10.3389/fgene.2022.939956
+.
+PMC9465292
+36105090
+46
+A. J.
+Vickers
+and
+E. B.
+Elkin
+, “
+Decision Curve Analysis: A Novel Method for Evaluating Prediction Models
+,”
+Medical Decision Making
+26
+, no.
+6
+(
+2006
+):
+565
+–
+574
+,
+10.1177/0272989X06295361
+.
+PMC2577036
+17099194
+47
+Erratum to: “Cancer Statistics, 2024”
+.
+Cancer J Clin
+.
+74
+(
+2
+);
+2024
+:
+203
+.
+10.3322/caac.21830
+38363123
+48
+F.
+Martínez‐Jiménez
+,
+F.
+Muiños
+,
+I.
+Sentís
+, et al., “
+A Compendium of Mutational Cancer Driver Genes
+,”
+Nature Reviews Cancer
+20
+, no.
+10
+(
+2020
+):
+555
+–
+572
+,
+10.1038/s41568-020-0290-x
+.
+32778778
+49
+C.
+Zeng
+,
+H.
+Yu
+,
+X.
+Liu
+,
+Q.
+Liu
+, and
+J.
+Jin
+, “
+Identification and Validation of a Novel Necroptosis‐Related Long Noncoding RNA Prognostic Signature for Lung Adenocarcinoma
+,”
+BioMed Research International
+2022
+(
+2022
+):
+9710540
+,
+10.1155/2022/9710540
+.
+PMC9626207
+36330457
+50
+T.
+Zhang
+,
+R.
+Hei
+,
+Y.
+Huang
+, et al., “
+Construction and Experimental Validation of a Necroptosis‐Related lncRNA Signature as a Prognostic Model and Immune‐Landscape Predictor for Lung Adenocarcinoma
+,”
+American Journal of Cancer Research
+13
+, no.
+9
+(
+2023
+):
+4418
+–
+4433
+.
+PMC10560937
+37818057
+51
+W.
+Cai
+,
+D.
+Zhou
+,
+W.
+Wu
+, et al., “
+MHC Class II Restricted Neoantigen Peptides Predicted by Clonal Mutation Analysis in Lung Adenocarcinoma Patients: Implications on Prognostic Immunological Biomarker and Vaccine Design
+,”
+BMC Genomics
+19
+, no.
+1
+(
+2018
+):
+582
+,
+10.1186/s12864-018-4958-5
+.
+PMC6090856
+30075702
+52
+D.
+Szmajda‐Krygier
+,
+Z.
+Nocoń
+,
+J.
+Pietrzak
+,
+A.
+Krygier
+, and
+E.
+Balcerczak
+, “
+Assessment of Methylation in Selected ADAMTS Family Genes in Non‐Small‐Cell Lung Cancer
+,”
+International Journal of Molecular Sciences
+26
+(
+2025
+):
+934
+,
+10.3390/ijms26030934
+.
+PMC11816904
+39940703
+53
+R.
+Rabadán
+,
+Y.
+Mohamedi
+,
+U.
+Rubin
+, et al., “
+Identification of Relevant Genetic Alterations in Cancer Using Topological Data Analysis
+,”
+Nature Communications
+11
+, no.
+1
+(
+2020
+):
+3808
+,
+10.1038/s41467-020-17659-7
+.
+PMC7393176
+32732999
+54
+M.
+Llamazares
+,
+A. J.
+Obaya
+,
+A.
+Moncada‐Pazos
+, et al., “
+The ADAMTS12 Metalloproteinase Exhibits Anti‐Tumorigenic Properties Through Modulation of the Ras‐Dependent ERK Signalling Pathway
+,”
+Journal of Cell Science
+120
+, no.
+20
+(
+2007
+):
+3544
+–
+3552
+.
+10.1242/jcs.005751
+17895370
+55
+G.
+Morad
+,
+B. A.
+Helmink
+,
+P.
+Sharma
+, and
+J. A.
+Wargo
+, “
+Hallmarks of Response, Resistance, and Toxicity to Immune Checkpoint Blockade
+,”
+Cell
+185
+, no.
+3
+(
+2022
+):
+576
+,
+10.1016/j.cell.2022.01.008
+.
+35120665
+56
+M.
+Oliveira
+,
+C. S.
+Lemos
+,
+M. L. S.
+Brazão
+, et al., “
+Immune Landscape of Melanoma: Tumor Microenvironment, Resistance Mechanisms, and Predictive Biomarkers
+,”
+World Journal of Clinical Oncology
+17
+, no.
+1
+(
+2026
+):
+114913
+,
+10.5306/wjco.v17.i1.114913
+.
+PMC12835995
+41608340
+57
+B.
+Ye
+,
+C.
+Wu
+,
+X.
+Quan
+, et al., “
+The Value of DNA Repair Gene and TP53 Co‐Mutation in Predicting the Response of Non‐Small Cell Lung Cancer to Immunotherapy
+,”
+Discover Oncology
+17
+, no.
+1
+(
+2026
+):
+7
+,
+10.1007/s12672-025-03775-7
+.
+PMC12770177
+41489765
+58
+M. B.
+Nilsson
+,
+X.
+Le
+,
+A.
+Poteete
+, et al., “
+Loss of Payload Sensitivity and Other Mechanisms of Resistance to T‐DXd in HER2‐Mutant NSCLC: Implications for Subsequent Responsiveness to HER2 TKIs
+,”
+Journal of Thoracic Oncology: Official Publication of the International Association for the Study of Lung Cancer
+21
+(
+2026
+):
+103555
+,
+10.1016/j.jtho.2026.01.007
+.
+PMC13169646
+41548807
+59
+A. J.
+Cooper
+,
+L. V.
+Sequist
+, and
+J. J.
+Lin
+, “
+Third‐Generation EGFR and ALK Inhibitors: Mechanisms of Resistance and Management
+,”
+Nature Reviews Clinical Oncology
+19
+, no.
+8
+(
+2022
+):
+499
+–
+514
+,
+10.1038/s41571-022-00639-9
+.
+PMC9621058
+35534623
+60
+K. J.
+Liu
+,
+H. R.
+Li
+,
+Q. Q.
+Tan
+, et al., “
+Tumor Immune Microenvironment of NSCLC With EGFR Exon 20 Insertions May Predict Efficacy of First‐Line ICI‐Combined Regimen
+,”
+Lung Cancer (Amsterdam, Netherlands)
+195
+(
+2024
+):
+107933
+,
+10.1016/j.lungcan.2024.107933
+.
+39191079
+61
+A.
+Passaro
+,
+P. A.
+Jänne
+,
+T.
+Mok
+, and
+S.
+Peters
+, “
+Overcoming Therapy Resistance in EGFR‐Mutant Lung Cancer
+,”
+Nature Cancer
+2
+, no.
+4
+(
+2021
+):
+377
+–
+391
+,
+10.1038/s43018-021-00195-8
+.
+35122001
+62
+J.
+Rotow
+and
+T. G.
+Bivona
+, “
+Understanding and Targeting Resistance Mechanisms in NSCLC
+,”
+Nature Reviews Cancer
+17
+, no.
+11
+(
+2017
+):
+637
+–
+658
+,
+10.1038/nrc.2017.84
+.
+29068003
+63
+S. S.
+Lin
+,
+T. M.
+Chang
+,
+A. I.
+Wei
+, et al., “
+Acetylshikonin Induces Necroptosis via the RIPK1/RIPK3‐Dependent Pathway in Lung Cancer
+,”
+Aging
+15
+, no.
+24
+(
+2023
+):
+14900
+–
+14914
+,
+10.18632/aging.205316
+.
+PMC10781480
+38126996
+64
+N.
+Duangthim
+,
+T.
+Lomphithak
+,
+R.
+Saito‐Koyama
+, et al., “
+Prognostic Significance and Response to Immune Checkpoint Inhibitors of RIPK3, MLKL and Necroptosis in Non‐Small Cell Lung Cancer
+,”
+Scientific Reports
+14
+, no.
+1
+(
+2024
+):
+21625
+,
+10.1038/s41598-024-72545-2
+.
+PMC11405766
+39285232

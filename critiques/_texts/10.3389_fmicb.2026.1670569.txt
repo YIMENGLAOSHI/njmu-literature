@@ -1,0 +1,3381 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 41889640），MEDLINE 只收录期刊论文
+# TITLE: Hybrid and conjugated antimicrobial peptides: new tactics to counter bacterial resistance.
+# JOURNAL: Frontiers in microbiology (2026)
+# DOI: 10.3389/fmicb.2026.1670569
+# AFFILIATIONS: Nanjing Medical University, Nanjing, China. | Department of Respiratory and Critical Care Medicine, The Second Affiliated Hospital of Nanjing Medical University, Nanjing, China.
+# MATCHED: 冯旰珠(南京医科大学第二附属医院/呼吸与危重症医学科,high); 冯干珠(第二临床医学院/医疗-呼吸与危重症医学科,high); 冯旰珠(第二临床医学院/内科学（呼吸系病）（省级临床重点专科）,high)
+
+TYPE Review
+PUBLISHED
+
+10 March 2026
+
+DOI 10.3389/fmicb.2026.1670569
+
+OPEN ACCESS
+EDITED BY
+
+Bimal Jana,
+Massachusetts General Hospital
+and Harvard Medical School,
+United States
+
+Hybrid and conjugated
+antimicrobial peptides: new
+tactics to counter bacterial
+resistance
+
+REVIEWED BY
+
+Abdul Bari Shah,
+Al-Farabi Kazakh National University,
+Kazakhstan
+Danieli Fernanda Buccini,
+Dom Bosco Catholic University, Brazil
+Kristin Baker,
+Independent Researcher, Boston, MA,
+United States
+*CORRESPONDENCE
+
+Ganzhu Feng
+[email-redacted]
+RECEIVED 21 July 2025
+REVISED 19 February 2026
+ACCEPTED 19 February 2026
+PUBLISHED 10 March 2026
+CITATION
+
+Zhang Y, Bao C, Feng J, Hong X, Gao N
+and Feng G (2026) Hybrid and
+conjugated antimicrobial peptides: new
+tactics to counter bacterial resistance.
+Front. Microbiol. 17:1670569.
+doi: 10.3389/fmicb.2026.1670569
+COPYRIGHT
+
+© 2026 Zhang, Bao, Feng, Hong, Gao
+and Feng. This is an open-access article
+distributed under the terms of the
+Creative Commons Attribution License
+(CC BY). The use, distribution or
+reproduction in other forums is
+permitted, provided the original author(s)
+and the copyright owner(s) are credited
+and that the original publication in this
+journal is cited, in accordance with
+accepted academic practice. No use,
+distribution or reproduction is permitted
+which does not comply with these terms.
+
+Yuanyuan Zhang1 , Cui Bao1 , Jiao Feng1 , Xiuwen Hong1 ,
+Nan Gao1 and Ganzhu Feng1,2*
+1
+Nanjing Medical University, Nanjing, China, 2 Department of Respiratory and Critical Care Medicine,
+The Second Affiliated Hospital of Nanjing Medical University, Nanjing, China
+
+The phenomenon of bacterial resistance has emerged as a significant challenge
+to global public health. Due to the increasing prevalence of antibiotic resistance,
+there has been interest in developing antimicrobial peptides (AMPs) as alternative
+antimicrobial therapies. However, AMPs resistance is not uncommon; it is
+simply subject to complex ecological and physiological limitations. While AMPs
+demonstrate potent antimicrobial activity in experimental and preclinical studies,
+their clinical efficacy remains limited. This review mainly summarizes the two
+methods of peptide hybridization and conjugation to combat drug-resistant
+bacteria. Hybridization has given AMPs new vitality, which overall enhance
+their antimicrobial spectrum, reduce toxicity, and enhance the bactericidal
+effect on drug-resistant strains. We also reviewed the conjugation of AMPs
+with various active molecules, such as antibiotics, antibodies, fatty acids,
+photosensitizers, phosphodiester oligomers, and nanoparticles. This review
+provides ideas for the design of hybrid peptides and coupled peptides
+in the future, and these AMPs have been shown to have an effect on
+drug-resistant strains after hybridization or coupling, thereby making the
+originally ineffective AMPs regain sensitivity. The transformation of natural
+AMPs has been effective in the laboratory to some extent, and give it
+clinical exploration value. Their clinical performance still falls short of that
+of conventional antibiotics due to challenges related to pharmacokinetics,
+safety, and reduced activity under clinically relevant conditions. To break
+through the bottleneck of clinical transformation of AMPs, it is necessary
+to continue to deepen multi-dimensional research on their physicochemical
+properties and make good use of artificial intelligence technology for
+intelligent design and high-throughput verification of hybrid peptides or
+conjugated peptides.
+KEYWORDS
+
+antibiotic, antimicrobial peptides, conjugation, drug resistance, hybridization
+
+Frontiers in Microbiology
+
+01
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+1 Introduction
+
+natural peptides, which can provide rich resources for hybridization
+or conjugation.
+
+Humans have utilized antimicrobial agents for thousands of
+years, with ancient Chinese employing herbs to combat bacterial
+infections. The 20th century witnessed a landmark breakthrough
+with the discovery of penicillin, marking a pivotal moment
+in antimicrobial development. Since then, antimicrobial drugs
+have proliferated significantly (Gan et al., 2021). According
+to “WHO releases new reports on new tests and treatments
+in development for bacterial infections (2025),” seventeen new
+antibacterial agents against priority bacterial pathogens have
+obtained marketing authorization since July 2017, but only
+two represent a new chemical class. The pipeline now faces
+a dual crisis: scarcity and lack of innovation. Meanwhile, the
+emergence of antimicrobial resistance is accelerating at a pace
+that outstrips current drug discovery capabilities. Alarmingly, new
+drugs often encounter resistance even before their commercial
+release (Gray and Wenzel, 2020).
+The resilience of bacteria arises from multiple adaptive
+mechanisms, namely enzymatic inhibition, biofilm coverage, porin
+mutations, eux pumps and molecular modifications of antibiotic
+targets (Sadeer and Mahomoodally, 2021). Traditional antibiotics
+such as fluoroquinolones, aminoglycosides, and β-lactams, target
+specific cellular components and susceptible to mutation, and
+are primarily eective against metabolically active bacteria but
+ineective against dormant persister cells (Gan et al., 2021).
+Collectively, these strategies have severely undermined the eÿcacy
+of conventional antibiotics and underscored the urgent need for
+alternative therapeutic paradigms. Natural antimicrobial peptides
+(AMPs) have emerged as promising candidates. Acting often
+through disruption of bacterial membranes, AMPs compromise
+the structural integrity of the phospholipid bilayer, leading to its
+death (Yuan et al., 2025). On the one hand, the high metabolic
+cost required for bacterial membrane repair imposes a significant
+metabolic burden, thereby limiting but not precluding the stable
+evolution of resistance to AMPs (Fadaka et al., 2021). On the other
+hand, certain AMPs can also act on dormant bacteria (Mohammadi
+et al., 2025).
+However, resistance to antimicrobial peptides has also emerged.
+AMP-resistant bacteria employ diverse mechanisms, including but
+not limited to proteolytic degradation, extracellular trapping and
+inactivation, active eux, as well as complex modifications in
+bacterial cell wall and membrane structures (Tajer et al., 2024;
+Andersson et al., 2016). Another problem currently faced is their
+systemic toxicity, susceptibility to protease degradation, short halflife, low target specificity, high production costs and rapid renal
+clearance. Their clinical application is limited to local application
+(Fadaka et al., 2021; Silva et al., 2022). Therefore, it needs to be
+transformed.
+The hybrid peptides refer to AMPs that contain fusions of
+two or more naturally occurring peptide sequences to provide
+bifunctional properties, which is expected to increase potency,
+enhance selectivity, reduce cytotoxicity, or produce a dual mode of
+action (Gan et al., 2021; Zhang et al., 2018; Pedron et al., 2023).
+Conjugation to molecules such as polymers, small molecules, and
+nanoparticles may increase the therapeutic potential of AMPs,
+improve stability, reduce toxicity, and reduce susceptibility to
+proteolytic attack (Silva et al., 2022). There are abundant sources of
+Frontiers in Microbiology
+
+2 Antimicrobial peptide source
+Natural AMPs in the APD3s (accessed on 12 July 2025)1
+are classified into six life kingdoms: bacteria (410), archaea
+(prokaryotes) (5), protists (8), fungi (29), plants (268), and animals
+(eukaryotes) (2580) (Wang et al., 2016). The sources, classifications
+and examples of AMPs are listed in Table 1. The human microbiota
+and microbiome are hosts to important peptides. The human
+microbiome is largely composed of bacteria, including major phyla
+such as Firmicutes, Bacteroidetes, Actinobacteria, Proteobacteria,
+and Fusobacteria. Peptides extracted from these bacteria are the
+primary agents exhibiting high antimicrobial activity and have
+been demonstrating this activity for decades. Biosynthetic Gene
+Cluster (BGC) mining and AI prediction tools (such as antiSMASH
+and DeepRiPP) can systematically identify potential anti-resistance
+peptides, providing a crucial molecular resource for future antiresistance strategies (Shah et al., 2025; Shah and Shim, 2025).
+
+3 Factors regulating antimicrobial
+peptide activity
+Antimicrobial peptides exhibit several defining characteristics.
+First, most are short cationic peptides with a net positive
+charge typically ranging from +3 to +11. Second, they contain
+hydrophobic residues that strongly interact with the lipid
+membrane’s hydrophobic core. Third, in the hydrophobic
+environment of lipid bilayers, they adopt distinct secondary
+structures such as α-helices or β-sheets (Islam et al., 2023).
+A significant proportion of natural peptides have failed to
+demonstrate suÿcient antimicrobial activity and pharmacological
+properties in clinical studies. Their poor performance may stem
+from the disparity between the complex clinical environment and
+their natural conditions (Chen and Lu, 2020). To develop
+AMPs with clinical utility, continuous modification and
+optimization of natural AMPs remains imperative. The structural
+and physicochemical parameters that aect the antimicrobial
+activity and toxicity of AMPs include peptide length, net charge,
+conformation, hydrophobicity, amphipathicity, special amino
+acids, etc., (Goki et al., 2024) (see Figure 1). All properties of AMPs,
+such as charge, hydrophobicity, amphipathicity and α-helicity,
+are interrelated, and modifying one parameter aects the others,
+thereby altering the overall properties and antimicrobial activity of
+the individual peptides (Goki et al., 2024).
+
+3.1 Length
+Gagnon et al. (2017) synthesized a series of AMPs with the
+repeating sequence KIAGKIA as the core, ranging from 14 to 28
+
+1
+
+02
+
+https://aps.unmc.edu/AP
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+TABLE 1 The sources, classifications and examples of AMPs.
+
+Source
+
+Classification
+
+References
+
+Description
+
+Phage
+
+Lysins
+
+Sabur et al., 2025
+
+More eective against Gram-positive bacteria than
+Gram-negative bacteria
+
+LysMR-5
+
+VAPGHs
+
+Gutiérrez et al., 2018
+
+Participate in the initial steps of infection by slightly degrading
+peptidoglycan to allow entry of the phage genetic material into
+the bacterial cell
+
+HydH5
+
+Depolymerases
+
+Knecht et al., 2019
+
+Specificly bind to capsular polysaccharides (CPS),
+exopolysaccharides (EPS) or lipopolysaccharide (LPS) of the
+host bacteria
+
+K1
+
+Holins
+
+Bruser and
+Mehner-Breitfeld,
+2022
+
+Generate large membrane lesions that permit the passage of
+endolysins across the cytoplasmic membrane of prokaryotes
+
+HolGH15
+
+Gram-positive
+
+Simons et al., 2020
+
+Represent the major part of bacteriocins
+
+Gram-negative
+
+Simons et al., 2020
+
+Most of them were isolated from Escherichia coli strains
+
+Microcin J25
+
+Peptaibols
+
+Hou et al., 2022
+
+Exhibit a wide range of biological activities, including
+anti-microbial, cytotoxic, and neuroleptic eects
+
+Alamethicin
+
+Fungal defensins
+
+Silva et al., 2014
+
+Active against predominantly Gram-positive bacteria
+
+Plectasin
+
+Microorganism
+
+Fungi
+
+Plant
+
+Animal
+
+Nisin
+
+Thionins
+
+Hong et al., 2021
+
+Found only in plants.
+
+Defensins
+
+Lima et al., 2022
+
+Inhibit microbial growth, inhibit α-amylase and trypsin activity
+
+Dm-AMP1
+
+Hevein-like peptides
+
+Lima et al., 2022
+
+Have a conserved chitin-binding domain and have antifungal
+activity
+
+Hevein
+
+Knottins
+
+Li et al., 2021
+
+Have antimicrobial activity against bacteria, fungi, viruses and
+insects
+
+Ep-AMP1
+
+Stable-like peptides
+
+Lima et al., 2022
+
+Binds to DNA, inhibit RNA and protein synthesis
+
+Lipid transfer proteins
+
+Lima et al., 2022
+
+Inhibit the growth of fungi and bacteria, and participate in plant
+defense systems
+
+CmLTP
+
+Snakins
+
+Lima et al., 2022
+
+Inhibits the growth of certain bacteria and fungi
+
+Snake -1
+
+Cyclotides
+
+Yuan et al., 2025
+
+Cytotoxic, inhibits cancer, membrane-penetrates, induces
+endocytosis.
+
+MCoTI-II
+
+Invertebrates
+
+Brady et al., 2019
+
+Promising antibacterial therapeutic candidates, including low
+toxicity against mammalian cells and anti-inflammatory activity
+
+Cecropins
+
+Fish and amphibians
+
+Wang, 2020;
+Mangoni and
+Casciaro, 2020
+
+Actually the most numerous and the most studied
+
+Ranalexin
+
+Reptiles and birds
+
+van Hoek, 2014
+
+Express major classes of antimicrobial peptides
+
+OH-CATH
+
+Mammals
+
+Bin Hafeez et al.,
+2021
+
+Can act directly on pathogens and can also regulate immune
+responses, apoptosis and wound healing
+
+amino acids in length, with a constant charge (+7). They found that
+the antibacterial activity, hemolysis and membrane leakage of the
+peptides all showed obvious length dependence. As demonstrated
+by leakage experiments, compatibility between peptide length and
+membrane thickness is a prerequisite for the manifestation of
+peptide activity. Indeed, at peptide lengths of 19 amino acids or less,
+hemolysis was almost non-existent even at high concentrations of
+512 µg/mL (Gagnon et al., 2017).
+
+CaThi
+
+–
+
+LL-37
+
+on a universal optimal charge threshold, as this varies across AMPs.
+Instead, an AMP’s optimal charge threshold is often determined
+empirically. For example, in the 26-residue amphipathic α-helical
+antimicrobial peptide L-V13K, the optimal number of positively
+charged residues on the polar surface is seven (net charge +8).
+Reducing the net charge decreases the therapeutic index by 5–20
+times, while increasing the net charge from +8 to +9 significantly
+increases hemolytic activity by more than 32-fold. This indicates
+that there is a threshold between increasing net charge and
+antibacterial activity (Tan et al., 2021; Jiang et al., 2008). Replacing
+Lys in the parent peptide jelleine-1 and its analogues with Arg
+increases antibacterial activity by 2–4 times. This is because the
+physicochemical properties of the side chain functional groups
+of lysine (imino) and arginine (guanidino) are dierent. The
+membrane deformation caused by charged Arg is very similar
+to that of Lys, but it can attract more lipid head groups (Zhou
+et al., 2021). In addition to net charge, charge density and charge
+
+3.2 Charge
+There is a general consensus in the scientific literature that
+increasing net charge is positively correlated with antibacterial
+activity. However, once a peptide’s optimal charge threshold has
+been reached, further charge enrichment increases toxicity rather
+than antibacterial activity (Tan et al., 2021). There is no consensus
+Frontiers in Microbiology
+
+Example
+
+03
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+FIGURE 1
+
+Six key factors regulating antimicrobial peptide activity: peptide length, charge, conformation, hydrophobicity, amphipathicity, and presence of
+special amino acids. GXXXXG, G, glycine; X, other amino acids.
+
+placement within the AMP can also influence antimicrobial and
+toxicity properties. Charge density refers to the net charge relative
+to the number of total residues within the AMP and charge
+placement is the location of charge within the AMP sequence.
+Regarding charge density, Islam et al. (2023) found no consistent
+correlation with antimicrobial activity in their investigation of
+amphibian AMPs. Whether this applies to AMPs from other
+sources is unknown. Stone et al. (2019) concentrated the positive
+charge (Lys) at the N-terminus of AMP 6K-F17 and found that this
+made it easier to target negatively charged bacterial membranes and
+improved the protease resistance of the peptides.
+
+play important roles in maintaining the activity and stability of
+AMPs. “Rana box” refers to a special structural domain commonly
+found in amphibian AMPs (such as Brevinin-like peptides). It is a
+disulfide bond ring structure formed by two cysteine (C) residues
+in the C-terminal sequence. The function of this motif varies across
+dierent peptide families: removal of the Rana box significantly
+reduces the bioactivity of peptides in Ranatuerin-2 and Brevinin1, while the presence of the motif has little eect on peptides in
+esculentin-1 (Lin et al., 2021).
+
+3.4 Hydrophobicity
+3.3 Conformation
+
+Comparative analysis of most AMPs reveals that hydrophobic
+amino acid residues account for approximately 40%–60% of the
+total amino acid residues (Tan et al., 2021). Kumar et al. (2024)
+conducted predictions and statistical analyses of physicochemical
+and structural parameters for a dataset of 3,697 experimentally
+validated peptides. Their findings indicate that AMP exhibits an
+average hydrophobicity parameter of 1.2, demonstrating balanced
+hydrophobicity (Kumar et al., 2024). Wang (2020) performed
+bioinformatics analysis on 1,000 amphibian antimicrobial peptides
+and found that the ratio between hydrophobic and charged amino
+acids is a determinant of the activity spectrum of a peptide.
+
+The secondary structures of AMPs can be classified as αhelix, β-sheet, α-helix-β-sheet, non-αβ peptides or extended
+structure. For some AMPs, the defined secondary structure does
+not necessarily play an important role in antimicrobial activity,
+and only the subtle interaction between positive charge and
+hydrophobicity is suÿcient to produce the desired biological
+activity. Enhanced helicity can increase the antimicrobial activity
+of some AMPs (Goki et al., 2024). Cyclic peptides tend to have
+higher antibacterial activity, stability and longer half-life (Pei et al.,
+2025). For example, the 10-amino acid residue cyclic peptide
+from Jatropha multifida, Lobaditin (Lo), possesses bactericidal
+activity against Staphylococcus aureus. However, its linear analogue
+(L1), was inactive against S. aureus. The cyclic structure of
+Lo may provide a rigid conformation that is key for the selfassembly of peptide nanotubes that induce pore formation in
+large unilamellar vesicles, according to permeability assays and
+dynamic light scattering measurements (Nobre et al., 2016). Other
+conformational domains such as the “Rana box” are thought to
+Frontiers in Microbiology
+
+3.5 Amphipathicity
+Amphipathicity is quantified by the hydrophobic moment,
+which is the vector sum of the individual hydrophobic amino acids
+in the normalized helical structure, with higher values indicating
+greater amphipathicity. The amphiphilicity of antimicrobial
+peptides is related to their ability to permeate membranes.
+04
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+of AMPs, such as point mutation (Ferreira et al., 2021), posttranslational modification or cyclization (Mwangi et al., 2023). This
+article focuses on the hybrid peptide strategy. Hybridization of
+peptides is an eective strategy for generating new AMPs that,
+if designed properly, can minimize cytotoxicity and significantly
+improve antimicrobial activity (Cheng et al., 2021). This approach
+typically involves combining two natural AMPs, or combining
+natural AMPs with other peptides. Hybrid peptides combining
+dierent domains would ideally exhibit two modes of action
+(Guo et al., 2024). Table 2 is a non-exhaustive list of successful
+examples of hybrid peptides reported in the literature. For a more
+complete table, please see Supplementary Table 1. Research has
+focused on hybridization of membrane-permeable AMPs, such
+as cecropin, melittin, magainin, cathelicidin, aurin, LL-37, and
+lactoferrin (Trevellin et al., 2024). Most studies designed hybrid
+peptides by observing their hydrophobicity, amphipathicity, and
+positive charge, and the best hybrid peptides did not correspond to
+the optimal parameter values (Le et al., 2015; Yang H. et al., 2022).
+Peptide hybridization is an underexplored molecular engineering
+tool that has opened up new avenues for the design of bioactive
+peptides (Pedron et al., 2023).
+
+Cheng et al. formed an amphiphilic structure by alternating
+hydrophobic amino acids (Leu, Ile, etc.) and hydrophilic amino
+acids (Arg, Lys, etc.). The cationic residues electrostatically attract
+the negatively charged bacterial membrane, while the hydrophobic
+amino acids insert into the membrane to form pores, ultimately
+leading to bacterial death (Zeng and Cheng, 2022). He et al. (2020)
+studied the optimal amino acid arrangement pattern of amphiphilic
+β-fold antimicrobial peptides and found that a stable amphiphilic
+β-fold structure is closely related to strong antibacterial activity.
+Typically, perfect amphiphilic distribution leads to great broadspectrum antimicrobial activity, simultaneously accompanying
+increased toxicity against healthy cells (He et al., 2020).
+
+3.6 Special amino acids
+Mammalian AMPs tend to be enriched in histidine, proline,
+and arginine, whereas amphibian AMPs often contain higher levels
+of alanine, glycine, and leucine. Natural AMPs simultaneously
+enriched in leucine and lysine are rarely reported, whereas peptides
+rich in proline, tryptophan, and cysteine frequently co-occur with
+arginine (Decker et al., 2022). Tryptophan is very important for
+membrane-peptide interactions. The tryptophan side chain can
+interact with lipids in a variety of ways, including hydrogen
+bonding, hydrophobicity, π-π, cation-π, and anion-π (Straus,
+2024; Le et al., 2015). Cysteine can stabilize β-sheet structures via
+disulfide bonds, while histidine-rich peptides have been explored
+as pH-responsive designs (Tan et al., 2021). Glycine can play a key
+role in transmembrane helical interactions, particularly in double
+glycine motifs such as GXXG, GXXXG, and GXXXXG (Tripathi
+et al., 2017). Tripathi et al. (2017) found a critical role of the
+GXXXXG motif in the modulation cell selectivity of Chrysophsin1, demonstrating that the replacement of glycine with proline can
+reduce cytotoxicity while retaining antibacterial and antiendotoxin
+activities. Indeed, the introduction of proline at the central position
+of some α-helical AMPs has been shown to improve the selectivity
+toward bacterial cells compared to Gly or Ala (Yang S. et al.,
+2022). Proline is commonly known as a helix-breaking amino acid.
+Some proline-rich antimicrobial peptides have been shown to target
+ribosomes and interfere with protein synthesis (Graf et al., 2017).
+Incorporating D-amino acids into the AMP sequence changes the
+chirality of the amino acids. Because of the mismatch between
+chirality and the enzyme’s active site, D-enantiomers are more
+tolerant to endogenous enzymes, especially proteases. Moreover,
+the replacement of D-amino acids tends to change the structure
+and amphipathicity without aecting the hydrophobicity and net
+charge (Jariyarattanarach et al., 2022; Kumar et al., 2018). However,
+some studies have found that the insertion of glycine, proline, and
+D-amino acids can destroy the secondary structure of peptides
+(Dini et al., 2022).
+
+4.1 Hybridization between two natural
+antimicrobial peptides
+Hybridization of dierent AMP can create novel peptides with
+specific properties (Guo et al., 2024), generate more positive charges
+and increase helicity (Masadeh et al., 2022), can sometimes cause
+two peptides that do not inherently possess antimicrobial activity
+to exhibit antimicrobial eects after hybridization (Serafin et al.,
+2023). Eective hybridization does not necessarily require the two
+antimicrobial peptides to have the same mechanism of action, for
+example, the hybridization of membrane-translocating AMPs may
+ultimately lead to membrane permeability, possibly due to changes
+in specific physicochemical properties (Trevellin et al., 2024). Le
+et al. (2015) focused on hydrophobicity and net charge in the
+design of five hybrid peptides based on Indolicidin and Ranalexin
+and the hybrid peptides RN7-IN10, RN7-IN9, RN7-IN8, and RN7IN6 exhibited significant antibacterial activity with MIC values of
+7.81–15.62 µg/ml against Streptococcus pneumoniae, which were
+lower than parent peptides indolicidin (MIC = 15.62–31.25 µg/ml)
+and ranalexin (62.5 µg/ml). Other hybridization approaches may
+focus on limiting toxicity or increasing antimicrobial activity. For
+example, Jiang et al. (2019) designed a hybrid peptide comprising
+melittin and thanatin, in which thanatin exhibited no inhibitory
+activity against S. aureus. The clinical application of Melittin
+is limited due to its strong toxicity (mainly hemolytic activity),
+genotoxicity and eects on gene expression. The hybrid peptide
+demonstrated potent antibacterial activity against S. aureus (MIC
+of 1.2–2.5 µmol/L) similar to melittin (MIC of 0.9–1.5 µmol/L),
+and the hemolytic concentration was greater than 45 µmol/L.
+Structural analysis demonstrated that the α-helical fragment of
+Melittin and the β-layer fragment of Thanatin in the hybrid peptide
+maintained their independence in spatial structure and did not
+interfere with each other, thereby preserving Melittin’s capacity to
+inhibit S. aureus. Therefore, the hybridization of two natural AMPs
+can compensate for the deficiencies of the parent peptides, thereby
+constructing an AMP with enhanced eÿcacy.
+
+4 Hybridization strategies to combat
+drug resistance
+Traditional chemical transformation and modification are
+based on the six factors mentioned above that aect the activity
+Frontiers in Microbiology
+
+05
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+TABLE 2 Examples of different types of hybrid peptide.
+
+Hybridizer
+
+Source
+
+Modification
+
+Linker
+
+Antibacterial
+spectrum
+
+Effect of
+hybridization
+
+References
+
+AGP
+
+E. coli JM109,
+Produce an
+Jiang et al., 2019
+S. aureus,
+anti-S. aureus eect and
+Bacillus subtilis,
+reduce hemolysis
+Salmonella Typhimurium
+
+Hybridization between two natural antimicrobial peptides
+Melittin,
+thanatin
+
+Apis mellifera,
+Podisus
+maculiventris
+
+VmCT1,
+anoplin/protonectin/
+decoralin/temporin A
+
+Vaejovis mexicanus, Truncate the
+G
+Anoplius
+amphipathic segment of
+samariensis/Agelaia the parent peptide
+pallipes/Oreumenes
+decorates/Rana
+temporaria
+
+A. baumannii ATCC
+19606,
+E. coli (ATCC 11775,
+AIC221, AIC222 stains),
+Klebsiella pneumoniae
+ATCC 13883,
+S. aureus ATCC 12600,
+and etc.
+
+Redirect biological
+activity, present
+increased antimicrobial
+activity
+(3.1–128 µmol/L) with
+almost no adverse
+toxicity to erythrocytes
+
+Pedron et al., 2023
+
+Papiliocin,
+magainin II
+
+Papilio xuthus,
+Xenopus laevis
+
+Truncate both parent
+peptide
+
+P/a lysine peptoid
+analogue
+
+B. subtilis KCTC 3068,
+E. faecalis KCTC 2011,
+S. aureus KCTC 1621,
+S. typhi KCTC 1926,
+P. aeruginosa KCTC
+1637,
+E. coli KCTC 1682
+
+Have antibacterial and
+anti-inflammatory
+activities, PapMA-k
+display enhanced
+bacterial selectivity
+
+Shin et al., 2015
+
+Magainin II,
+cecropin B
+
+Xenopus laevis,
+Cecropia moth
+
+Unmodified
+
+Directly linked
+
+E. coli ATCC 25922
+
+Display antibacterial and Zhang et al., 2018
+immunomodulatory
+activities in mice
+
+CopA3,
+Hp1090
+
+Copris tripartitus,
+Unmodified
+Heterometrus petersii
+
+GG/GGGGGG
+
+E. coli (D31 and JM83
+strains)
+
+Have more potent
+bactericidal activity,
+adjust the nature of the
+linker peptide to
+modulate the cytotoxic
+activity
+
+Tonk et al., 2021
+
+BMAP-28,
+LL-37
+
+Bovine neutrophils,
+human
+
+Extract the helical
+Directly linked
+portion of the parent
+peptide,
+BMAP-28: Arg3→Lys3,
+Lys14→Arg14
+substitution,
+LL-37: Phe→Ala,
+Lys→Val substitution
+
+MRSA,
+MDR E. coli,
+S. aureus (29213 and
+BAA-41 stains)
+
+Have higher
+antimicrobial activity
+
+Masadeh
+2022
+
+et
+
+al.,
+
+BF2,
+DesHDAP1
+
+Histone-derived
+AMPs
+
+Unmodified
+
+A/P/G/hydroxyalanine
+
+E. coli, B. subtilis
+
+Have higher
+antimicrobial activity
+with no cytotoxicity
+against eukaryotic cells
+
+Trevellin
+2024
+
+et
+
+al.,
+
+EnterocinK,
+EJ97
+
+Bacteriocins
+
+Truncate both parent
+peptide
+
+YEI
+
+Staphylococcus
+haemolyticus
+
+Dier from other
+bacteriocins in the
+inhibition spectrum
+
+Kranjec et al., 2021
+
+Cesin,
+rombocin
+
+Nisin
+
+Truncate both parent
+peptide
+
+Directly linked
+
+Lactococcus lactis
+MG1363,
+Listeria monocytogenes
+LK132,
+Bacillus cereus CH-85,
+S. aureus LMG10147,
+MASA,
+E. faecium (LMG11423,
+LMG16003 strains)
+
+Improves stability
+Guo et al., 2024
+against trypsin
+degradation to over 50%,
+show no undesired toxic
+eects, remain stable in
+human plasma
+
+Truncate both parent
+peptide
+
+Directly linked
+
+Bind to LPS
+
+Enhanced
+anti-inflammatory
+activity and reduced
+cytotoxicity
+
+Truncate melittin
+(Ala→Lys substitution)
+
+Thymosin
+LL-37(13–
+Human/synthesis/
+36)/YW12D/innate defense chicken
+regulator 1/cathelicidin 2, synthesis/thymic
+TP5/Tα1(17–24)
+stromal cells
+
+Zhang et al., 2019
+
+(Continued)
+
+Frontiers in Microbiology
+
+06
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+TABLE 2 (Continued)
+
+Hybridizer
+
+Source
+
+Modification
+
+Linker
+
+Antibacterial
+spectrum
+
+Effect of
+hybridization
+
+References
+
+Cathelicidin 2,
+TP5
+
+Chicken
+synthesis
+
+Truncate both parent
+peptide, add Gln to the
+C-terminus
+
+Directly linked
+
+S. aureus ATCC 43300
+
+Have eective
+Guo et al., 2021
+antibacterial, antibiofilm,
+and anti-adhesion
+activities
+
+New amyloidogenic antimicrobial peptides
+CPP,
+Synthesis
+Amyloidogenic sequence of
+ribosomal S1 protein of
+P. aeruginosa
+
+Sarcosine12 instead of
+Gly12
+
+GGGG,GG-Sar-G
+
+P. aeruginosa (PA103 and The MIC was
+ATCC 28753 stains)
+comparable to the
+antibiotic gentamicin
+sulfate.
+
+Grishin et al., 2021
+
+CPP,
+Synthesis
+Amyloidogenic sequence of
+ribosomal S1 protein from
+S. aureus
+
+Asi19 instead of Asn19,
+sarcosine instead of Gly
+
+GG-Sar-G
+
+MRSA (ATCC 43300
+strain),
+S. aureus 209P,
+E. coli K12 strain,
+B. cereus IP-5812 strain
+
+Active against
+Gram-positive and
+Gram-negative bacteria
+
+Kravchenko et al.,
+2022
+
+CPP,
+Synthesis
+Amyloidogenic sequence of
+ribosomal S1 protein from
+S. aureus
+
+Replacement of
+canonical amino acid
+residues with other
+canonical or
+non-canonical amino
+acid residues (X)
+
+GG-Sar-G
+
+S. aureus (209P and 129B Exhibit antimicrobial
+strains),
+activity comparable to
+MRSA (SA 180 and
+gentamicin and
+ATCC 43300 strains),
+meropenem
+B. cereus (strain IP 5832),
+P. aeruginosa (ATCC
+28753 and 2943 strains)
+E. coli (MG1655 and K12
+strains)
+
+Kravchenko et al.,
+2024
+
+An LPS binding sequence, Porcine neutrophils Arg instead of Asp
+PMAP-23
+
+PQKP
+
+E. coli ATCC 25922,
+S. aureus (ATCC 25923
+and 29213 strains),
+S. typhi C7731,
+S. epidermidis ATCC
+12228
+
+Enhance LPS aÿnity
+
+Lyu et al., 2023
+
+A targeting peptide binds
+to P. aeruginosa,
+GNU7
+
+GGG
+
+MDR P. aeruginosa
+
+Exhibit a high degree of
+specificity for
+P. aeruginosa
+
+Kim et al., 2020
+
+Targeting peptides
+
+Synthesis
+
+Unmodified
+
+A, alanine; G, glycine; P, proline; S, serine; Q, glutamine; K, lysine; Y, tyrosine; E, glutamic acid; I, isoleucine.
+
+potent immunomodulatory activity relative to that of TP5 and
+Tα1, yet their cytotoxicity impedes their clinical use. Zhang et al.
+(2019) designed eight hybrid peptides by combining the active
+centers of various AMPs (such as LL-37, YW12D, IDR-1, and
+CATH2) with fragments of TP5 or Tα1. The engineered hybrid
+peptide LL-37-Tα1 has been shown to enhance the expression
+of intestinal tight junction proteins, including Occludin and ZO1, while concomitantly reducing the production of inflammatory
+mediators such as TNF-α, IFN-γ, IL-6, and IL-1β (Zhang et al.,
+2019). Cheng et al. (2021) combined three peptide fragments,
+CM4 (1–8 fragment), LL37 (17–30 fragment) and TP5 (1–5
+fragment), to form a hybrid peptide CLP, and eÿciently expressed
+CLP in E. coli using the SUMO fusion expression system. The
+peptide CLP showed potent antibacterial activity against both
+Gram-positive and Gram-negative bacteria, with an MIC range
+of 2–8 µg/mL, which was significantly better than the three
+parent peptides (MIC range of 8–512 µg/mL). Cytotoxicity
+of CLP also appears to be improved as hemolysis of sheep
+erythrocyte cells was less than 6.6% at 100 µg/mL, compared
+with about 30% for human erythrocytes at 90 µg/mL for LL37
+(Cheng et al., 2021).
+
+Despite the numerous documented instances of successful
+hybridization designs, the experimental conditions remain
+comparatively restricted, impeding comprehensive prediction of
+these peptides’ performance within complex biological systems.
+Furthermore, most hybrid peptides are currently designed
+artificially, which may lead to ineectiveness after hybridization,
+resulting in a high failure rate.
+
+4.2 Hybridization of natural antimicrobial
+peptides with other peptides
+4.2.1 Thymosin
+Thymopentin (TP5) is a synthetic peptide composed of 5
+amino acid residues, and thymosin α 1 (Tα1) is a 28 amino
+acid peptide produced by thymic stromal cells. Furthermore,
+TP5 and Tα1 have been demonstrated to exhibit moderate
+immunomodulatory activity and low cytotoxicity. Therefore, they
+are frequently employed in clinical settings for the treatment of
+various types of inflammatory diseases. Some AMPs also possess
+Frontiers in Microbiology
+
+07
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+4.2.2 Targeting peptides
+
+0.5 h incubation, the cell internalization ratio of B6N2 and T11N2
+exceeded 28.3% and 93.5%, respectively, which was higher than that
+of N2 (17.3%). At the same time, the bacterial kill rate increased by
+20%. Kravchenko et al. (2023) linked the TAT and Antp fragments
+of CPPs to the N-terminus and C-terminus of the amyloid peptide,
+respectively. They also synthesized a two-hybrid peptide containing
+the TAT fragment at the N-terminus and the Antp fragment at the
+C-terminus of the amyloid peptide. They found that the TAT-AMP,
+at a concentration of 12 µM, eectively inhibited E. coli growth
+similar to 200 µM gentamicin.
+
+Generally speaking, Specific targeted antimicrobial peptides
+(STAMPs) consist of three parts: a targeting domain, an
+antimicrobial domain, and a linker (Yang H. et al., 2022). Targeting
+peptides bind to pathogens by targeting specific determinants on
+the pathogen surface (e.g., membrane hydrophobicity, charge,
+pheromone receptors, cell wall components, or characteristic
+virulence properties), thereby conferring selectivity to the
+antimicrobial domain. Although a species-specific targeting
+peptides are diÿcult to design, the utilization of targeting
+AMPs as a substitute for traditional antibiotics is a concept that
+holds considerable promise (Kim et al., 2019). Which specific
+components of the bacterial membrane can STAMPs interact
+with, or whether they exert their antibacterial eects through nonmembrane-disrupting mechanisms, requires further investigation
+(Tan et al., 2021).
+Xu et al. (2020) hybridized the Enterococcus faecalis-specific
+pheromone cCF10 as a target domain with the active site of
+the broad-spectrum antimicrobial peptide C6, and optimized the
+specificity by reducing the positive charge. The hybrid peptide
+cCF10-C4 showed highly specific antibacterial activity against
+E. faecalis with a MIC of 8 µM, which was 8 times more active than
+the parent peptide C4, while it had no significant inhibitory eect
+on Staphylococcus aureus, Staphylococcus epidermidis, or all tested
+Gram-negative bacteria. Notably, cCF10-C4 induced minimal or
+no hemolysis against human red blood cells at antimicrobial levels.
+Antimicrobial
+peptides
+can
+also
+hybridize
+with
+Lipopolysaccharide (LPS) binding sequences. LPS only exists
+in the outer membrane of Gram-negative bacteria. The binding of
+AMPs to LPS can reduce the aggregation of LPS and neutralize the
+toxicity of LPS, but it can also hinder the insertion and transport of
+AMPs, which may have a negative impact on bactericidal activity.
+Lyu et al. (2023) used a hinge structure (PQKP) as a linker in the
+middle of the natural porcine antimicrobial peptide PMAP-23,
+and the C-/N-terminal sequence was replaced by the LPS binding
+motif GWKRKRFG. The presence of LPS not only induced the
+secondary structure of the hybrid peptide to transform from
+a random structure to an α-helical structure, but also showed
+excellent binding ability to LPS, which can neutralize LPS and the
+therapeutic index increased by 8 times (Lyu et al., 2023).
+
+4.2.4 New amyloidogenic antimicrobial peptides
+Some amyloidogenic peptides specifically bind to bacterial
+ribosomal S1 proteins, induce their co-aggregation and
+inactivation, thereby blocking key physiological processes of
+bacteria (Grishin et al., 2021). Known amyloidogenic peptides
+include Aβ (1–42), serum amyloid A, micromycin E492, and PG-1
+(Galzitskaya et al., 2022). Hybrid amyloidogenic antimicrobial
+peptides (AAMPs) refer to the combination of antimicrobial
+peptides and amyloidogenic peptides. Hybridization methods have
+broadened the repertoire of AAMPs.
+Galzitskaya et al. (2022) designed hybrid peptides containing
+three functional parts, namely, cell penetrating peptide, linker,
+and amyloidogenic region. The CPP utilized TAT peptide and the
+linker used GGSarG or GGGG sequence. The amyloid regions
+of the ribosomal S1 proteins of four organisms, Thermomyces
+thermophilus (A), E. coli (B), P. aeruginosa (C), and S. aureus (D),
+were predicted using four programs: FoldAmyloid, Waltz, acican,
+and PASTA 2.0. The AAMP constructed based on these regions has
+a MIC comparable to gentamicin against a variety of pathogenic
+microorganisms. It is noteworthy that when additional CPPs are
+introduced into the peptide chain, the peptide chain is lengthened,
+which appears to reduce its tendency to form amyloid structures
+(Kravchenko et al., 2023).
+
+4.3 Connector
+Direct hybridization of two polypeptides may lead to
+misfolding and damage biological activity. Therefore, it is very
+important to choose a suitable linker. If the two polypeptides
+need structural flexibility, flexible linkers such as (GGGGS)n and
+G(n) can be selected; if the two polypeptides need to ensure the
+separation of domains, rigid linkers such as α-helix forming linkers
+(EAAAK)n and proline-rich linkers (XP)n should be selected (Yang
+H. et al., 2022).
+Shin et al. (2015) designed PapMA and PapMA-k, an 18residue hybrid peptide containing N-terminal residues 1 ∼ 8
+of papiliocin and N-terminal residues 4 ∼ 12 of magainin II,
+connected by proline hinge or lysine-like peptoid, respectively.
+The structural flexibility of the PapMA-k peptide containing the
+peptoid can facilitate penetration into the bacterial cell membrane
+and accumulation in the cytoplasm. In contrast, PapMA shows a
+rigid curved structure conferred by proline and cannot penetrate
+the bacterial cell membrane. Yang H. et al. (2022) designed a series
+of hybrid peptides composed of antimicrobial peptide Ce(1–8) and
+LPS targeting peptide Lf(28–34) connected by dierent linkers.
+The peptide CL1, obtained by direct linking Ce(1-8) and Lf(2834), showed no activity against most tested Gram-negative bacteria.
+
+4.2.3 Cell penetrating peptides
+Cell penetrating peptides (CPPs) are peptides that can carry
+substances into cells, similar to AMPs, typically interact strongly
+with membranes and are cationic and amphipathic. Although
+CPPs are generally less hydrophobic than AMPs, there is no strict
+distinction between the two classes of peptides. Many AMPs have
+been shown to be able to cross bacterial membranes in a manner
+similar to CPPs and exert antimicrobial activity by binding to
+intracellular targets, and some CPPs have antimicrobial eects
+(Deshayes et al., 2017). Classic examples of CPPs include the Tat
+peptide derived from the HIV-1 Tat protein, penetratin derived
+from the third helix of the Antennapedia homeodomain protein,
+and oligomers of arginine (Zeiders and Chmielewski, 2021). Li
+et al. (2018) conjugated two CPPs (bLFcin6 and Tat11) to the
+marine AMP N2 and tested the antibacterial eects of these
+conjugates against intracellular Salmonella typhimurium. After
+Frontiers in Microbiology
+
+08
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+drug with a broad spectrum of antibiotic activity that can
+kill antibiotic-resistant strains using dierent or synergistic
+mechanisms (Gambato et al., 2023).
+Gambato et al. covalently linked tobramycin to PrAMP
+fragments [Bac7(1–15) and Bac7(1–35)] through cleavable disulfide
+bonds to form a new type of hybrid antibiotic. The tobramycinPrAMP conjugates eectively inhibited E. coli and all seven
+P. aeruginosa strains, with MIC values ranging from 1 to 4 µM.
+P. aeruginosa strains PA10 and PA21 were resistant to both nonconjugated peptides and tobramycin (MIC ≥ 32 µM), but became
+highly sensitive to conjugates (MIC 2 and 4 µM, respectively).
+While the mechanism of action of the conjugate remains unclear,
+given that the components are ineective individually, the results
+are highly encouraging and suggest that this could be a means
+of re-sensitizing antibiotic-resistant pathogens (Gambato et al.,
+2023). Deshayes et al. (2017) combined CPP (penetratin) with
+tobramycin to develop new membrane active antibiotic peptide
+conjugates (MAAPCs). The conjugant successfully integrated the
+membrane activity of AMP and the function of antibiotics,
+demonstrating permeability in an outer membrane permeability
+assay and restoring tobramycin sensitivity in E. coli and S. aureus
+persister cells. Notably, the conjugant also has an increased molar
+mass, which may facilitate its cellular penetration due to a potential
+decrease in its eux rate. Some studies suggest that eux pump
+eÿciency decreases with increasing molecular weight, for example,
+RND and other multidrug eux pumps primarily eux small to
+medium-sized antibiotics with molecular weights of approximately
+300–600 Da (Deshayes et al., 2017; Li et al., 2015). Ghaar et al.
+(2015) conjugated the broad-spectrum antibiotic levofloxacin to
+the highly hydrophobic AMP indolicidin via an amide bond or an
+unstable ester bond and found that the “permanent” modification
+of levofloxacin (via amide coupling) reduces its antibacterial
+activity while modification of levofloxacin on its N-termini did
+not change its activity. However, the IC50 and MIC values of
+
+The flexible linker G4S provided some interdomain movement,
+leading to interference between the two functional domains and
+resulting in almost no inhibition against all Gram-negative bacteria.
+For the peptide CL5 with the rigid linker leucine-proline, the MIC
+concentration against the tested Gram-negative bacteria was 4–
+32 µM, representing a 2–16 fold increase in activity compared
+to Ce(1-8). Dierent hybrid peptides have dierent requirements
+for the linker type, which may be related to the amino acid
+composition, distribution and properties of the functional domains.
+By adjusting the repeating units of the linker motif, the length of the
+linker can be controlled to meet the optimal distance between the
+functional domains.
+
+5 Coupling strategies to combat
+drug resistance
+Unlike hybridization, which combines peptide domains within
+a single sequence, conjugation focuses on attaching antimicrobial
+peptides to non-peptidic bioactive molecules such as antibiotics,
+antibodies, small active molecules, or nanoparticles. Dierent
+hybridization and coupling types are shown in Figure 2. Examples
+of antimicrobial peptide conjugates and their mechanisms of action
+are shown in Table 3.
+
+5.1 Antibiotic-peptide conjugates (APCs)
+The synergistic mechanism of AMPs and antibiotics may
+include:  Improve the uptake of antibiotics.  Promote
+AMP binding to the cell membrane.  Interfere with bacterial
+metabolism synergistically (Xiao et al., 2023). The goal of such
+research is to obtain a single-molecule but multifunctional
+
+FIGURE 2
+
+Different hybridizations and conjugations. In the future, it may be possible to develop conjugates coupled with  drug-resistance enzyme inhibitors
+ efflux pump inhibitors  outer membrane permeabilizers  biofilm inhibitors. AMP, antimicrobial peptides; ROS, reactive oxygen species.
+
+Frontiers in Microbiology
+
+09
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+TABLE 3 Examples of antimicrobial peptide conjugates and their combined mechanisms of action.
+
+Conjugate
+
+Modification
+
+Linker
+
+Antibacterial
+spectrum
+
+Action mechanism
+
+References
+
+Tobramycin,
+Bac7 (1–35)
+
+Truncate the parent
+peptide
+
+Disulfide bond
+
+E. coli,
+A. baumannii,
+S. enteritidis,
+P. aeruginosa
+
+Single antibacterial components
+are released in the bacterial
+cytoplasm and all target the
+ribosomes.
+
+Gambato et al., 2023
+
+Tobramycin,
+CPP
+
+Unmodified
+
+Amide bond or linked by E. coli MG1655,
+“click” chemistry
+S. aureus S113
+
+Improve the membrane
+permeability of antibiotics;
+Reduce the excretion of
+antibiotics
+
+Deshayes et al., 2017
+
+Penicillin G/Ampicillin,
+e-poly-1-lysine
+
+Unmodified
+
+Covalent coupling
+
+Ampicillin,
+9P2-2
+
+C-terminal modification Disulfide bond or
+thioether bond
+
+E. coli BW 25113,
+A. baumannii ATCC 19606,
+S. epidermidis ATCC 12228
+
+Penetrating the outer membrane Yamauchi et al., 2022
+barrier of Gram-negative bacteria
+(such as A. baumannii, E. coli)
+
+Meropenem,
+Tilapia Piscidin-4
+
+Substitute with D-type
+amino acid
+
+E. coli, A. baumannii,
+S. aureus
+
+Bind to LPS and inhibit the
+NDM-1 β-lactamase
+
+Selvaraj et al., 2024
+
+Levofloxacin,
+NST-2 peptide derived from
+temporin-SHa
+
+Lys4 instead of Gly4,
+β-Alanine
+D-alanine substitution at
+position 10
+
+S. aureus NCTC 13277,
+B. subtilis ATCC 23857,
+S. typhi ATCC 14028,
+E. coli ATCC 25922,
+P. aeruginosa ATCC 10145
+
+Unstudied
+
+Nazir et al., 2024
+
+Unmodified
+
+Covalent coupling
+
+Porphyromonas gingivalis
+strain 381
+
+The antibody targets the outer
+surface of the bacterium.
+
+Franzman et al., 2009
+
+Anoplin with D-amino
+acid substitutions at
+positions 4 and 7
+
+Covalent coupling
+
+E. coli ATCC 25922
+The new peptides exert
+Zhong et al., 2020
+P. aeruginosa ATCC 27853
+antimicrobial eects by typical
+K. Pneumoniae ATCC 700603 non-receptor-mediated
+A. baumannii ATCC 19606 membrane mechanisms as well as
+E. coli ML-35 ATCC 43837
+intracellular targets.
+S. aureus ATCC 25923
+B. subtilis ATCC 23857
+S. epidermidis ATCC 12228
+
+PGLa,
+a π-extended porphyrin
+photosensitizer
+
+Unmodified
+
+Covalent coupling
+
+S. aureus, E. coli
+
+Unstudied
+
+HHC10,
+photosensitizer TPI
+
+Unmodified
+
+Covalent coupling
+
+E. coli, P. aeruginosa,
+S. aureus, MRSA,
+A. baumannii,
+K. pneumoniae, and
+S. pneumoniae
+
+Antimicrobial peptides target the Fan et al., 2024
+membrane; photosensitizers
+generate reactive oxygen species,
+resulting in synergistic
+antimicrobial activity.
+
+Antibiotics
+
+Lysine residue
+
+E. coli ATCC 35218, S. aureus Introduce membrane disruption
+ATCC 29213
+mechanisms to restore the
+sensitivity of conventional
+antibiotics to drug-resistant
+pathogens
+
+Chen et al., 2024
+
+Antibody
+SMAP 28,
+immunoglobulin G
+
+Fatty acid chains
+Anoplin,
+fatty acid chains
+
+Photosensitizer
+Gourlot et al., 2022
+
+Phosphodiamidate morpholino oligomers (PMO)
+(RXR)4 XB,
+PMO target to AcrAB-TolC
+
+Unmodified
+
+Covalent coupling
+
+P. aeruginosa
+
+Inhibit expression of eux
+pumps and restore susceptibility
+to antibiotics
+
+(RXR)4 XB,
+PMO target to MCR-1
+
+Unmodified
+
+Covalent coupling
+
+E. coli
+
+Enhance cellular entry and target Daly et al., 2017
+to MCR-1
+
+(RXR)4 XB/R6G,
+PMO target to acpP/lpxC/rpsJ
+
+Unmodified
+
+Covalent coupling
+
+P. aeruginosa
+
+Target Pseudomonas in a
+Moustafa et al., 2021
+gene-specific, species-specific way
+
+Sturge et al., 2019
+
+(Continued)
+
+Frontiers in Microbiology
+
+10
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+TABLE 3 (Continued)
+
+Conjugate
+
+Modification
+
+Linker
+
+Antibacterial
+spectrum
+
+Action mechanism
+
+References
+
+A synthetic peptide,
+silver nanoparticle
+
+Unmodified
+
+PEG
+
+E. coli ATCC 8739
+
+Unstudied
+
+Gakiya-Teruya et al.,
+2020
+
+Five CPPs,
+liposomes
+
+Unmodified
+
+Covalent coupling
+
+P. aeruginosa, E. coli, MRSA Induce the liposome-cell
+Shao et al., 2023
+membrane fusion and subsequent
+release of AMPs
+
+PGLa,
+glutathione conjugated carbon
+nanotube (CNT)
+
+Unmodified
+
+Covalent coupling
+
+E. coli O157:H7
+
+CNT-bridged 3D graphene oxide Nellore et al., 2015
+helps to trap E. coli and allow
+PGLa to bind easily with E. coli
+O157:H7 bacteria.
+
+P9, poly (ethylene glycol)
+
+Stapled Ac-P9
+
+Covalent coupling
+
+K. pneumoniae
+
+Unstudied
+
+Nanoparticle
+
+Cui et al., 2024
+
+(RXR)4 XB/R6G: R is arginine, X is 6-aminohexanoic acid, B is b-alanine and G is glycine; PEG: P: proline; E: glutamic acid; G:glycine.
+
+the unconjugated physical mixture of the two are lower than
+those of levofloxacin or indolicidin alone (Ghaar et al., 2015).
+Therefore, the possible conjugation sites in the structure of the
+antibiotic under study should be determined, taking into account
+the structures of the peptide and the drug to reduce the risk of
+decreased antibiotic activity after conjugation with the AMPs.
+
+decrease in the MIC of the conjugated peptide until an optimal
+threshold is reached. Conversely, when the fatty acid chain length
+exceeds 12 carbons, the MIC increases by 4–16 times (Zhong et al.,
+2020). Dimeric peptides with the same fatty acid chain length
+exhibited better antibacterial activity than their monomers. When
+the fatty acid chain length increased to 8/10/12 carbons, the newer
+dimers showed the best antibacterial activity with MICs ranging
+from 2 to 16 µM (Zhong et al., 2019).
+Coupling with photosensitizers helps AMPs to eectively kill
+drug-resistant strains because photosensitizers produce reactive
+oxygen species (ROS) after exposure to specific light. Eective
+coupled photosensitizers have been shown to be eosin Y,
+porphyrins, and protoporphyrin (PpIX) (Kang et al., 2022).
+Conjugated peptide eosin-(KLAKLAK)2 binds to liposomes of
+bacterial lipid composition and causes liposomal leakage upon
+irradiation. The eosin moiety of the conjugate mediates bacterial
+killing and lipid bilayer leakage by generating the ROS singlet
+oxygen and superoxide while the (KLAKLAK)2 moiety targets the
+photosensitizer to bacterial lipid bilayers (Johnson et al., 2014).
+Phosphodiamidate morpholino oligomers (PMOs) act as
+antisense molecules that specifically bind complementary target
+mRNA and inhibit translation. PMOs have a neutral backbone
+and cannot eÿciently enter bacterial cells. Conjugating PMOs
+to CPPs increases the delivery of PMOs into cells. Recent data
+suggest that peptide-conjugated phosphorodiamidate morpholino
+oligomers (PPMOs) remain active in the context of multidrugresistant (MDR) strains (Schafer et al., 2021). Moustafa et al.
+(2021) used targeted genes essential for bacterial growth, including
+acpP, rpsJ, and lpxC, to prevent the formation of the target
+proteins, inhibited the in vitro growth of several multidrugresistant clinical P. aeruginosa isolates, and demonstrated that
+alone or in combination with clinically relevant antibiotics, it
+was eective in reducing biofilm and protecting mice in a
+lethal model of acute pneumonia. MCR-1 is a plasmid-mediated
+resistance mechanism to polymyxins. MCR-1 is currently found
+in Gram-negative organisms that already have a high degree of
+resistance mechanisms. Daly et al. (2017) described PPMOs that
+can directly fight bacteria, target genes essential for bacterial growth
+or block MCR-1, thereby restoring polymyxin sensitivity. The
+AcrAB-TolC eux pump has been implicated in resistance to a
+number of important antibiotic classes including fluoroquinolones,
+macrolides, and β-lactams (Sturge et al., 2019). PPMOs targeting
+
+5.2 Antibody-Antimicrobial Conjugates
+Antibody-Antimicrobial Conjugates (AACs) are considered
+to be an eective alternative to antibiotics in the future, in
+which AACs target pathogenic bacteria precisely based on specific
+bacterial antibodies. These specific bacterial antibodies mainly
+target the components on the bacterial cell wall, which can be
+divided into three categories based on their structural dierence:
+surface proteins, lipopolysaccharides, and teichoic acid (Yu L.
+et al., 2023). AACs have emerged as a promising approach to
+improve target specificity and reduce o-target toxicity, which may
+help delay the development of resistance; however, its long-term
+eÿcacy and clinical potential remain to be validated. Franzman
+et al. (2009) conjugated sheep myeloid antimicrobial peptide
+(SMAP) 28 to rabbit immunoglobulin G (IgG) antibodies purified
+from aÿnity protein G that are specific to the outer surface of
+Porphyromonas gingivalis strain 381. The antibacterial agent can
+eliminate P. gingivalis without harming the normal commensal
+flora in vitro (Franzman et al., 2009).
+
+5.3 Other active molecules
+In addition to coupling with known antibiotics or antibodies,
+AMPs can also be coupled with other active molecules, such as fatty
+acids, photosensitizers.
+The connection with fatty acids can promote the ability to form
+secondary structures when in contact with bacterial membranes,
+increase hydrophobicity, and block the action area of proteases.
+Zhong et al. (2020) designed and synthesized a series of new
+peptides after substitution of D-amino acids at positions 4 and 7
+of anoplin and coupling with fatty acid chains of dierent lengths.
+When the length of the conjugated fatty acid chain is in the range
+of 4–12 carbons, the increased hydrophobicity leads to a 4–32 fold
+Frontiers in Microbiology
+
+11
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+animals after exposure to AMP-NP complexes to overcome the
+current obstacles that hinder their clinical application (Gonçalves
+et al., 2022). The preparation process may change the morphology
+of the peptides and their activity, and the encapsulated peptides
+may also interact with the walls of the nanocarriers in the
+nanoenvironment, resulting in incomplete release (Biswaro et al.,
+2018). How to extend the shelf life of nanomedicines is also a
+problem. The cost of nanomaterials and large-scale production
+are one of the obstacles to the eective implementation of these
+products (Imperlini et al., 2023; Teixeira et al., 2020).
+
+the genetic components of the AcrABTolC pump were able
+to reduce E. coli resistance to levofloxacin and azithromycin.
+After PPMO treatment, 2 out of 6 azithromycin-resistant strains
+(≥32 µg/ml) became sensitive (≤16 µg/ml). In 7 levofloxacinresistant strains (≥8 µg/ml), 4 out of 7 had their MICs reduced to
+the intermediate/sensitive range (Sturge et al., 2019).
+
+5.4 Nanoparticles
+Incorporating AMPs into nanoparticles can combine the
+advantages of these two biomolecules and overcome their
+disadvantages (Gan et al., 2021). AMPs can be easily linked or
+encapsulated into nanodelivery carriers by covalent and noncovalent methods.
+Nanocarriers are classified as follows:  Metallic Nanoparticles
+(MNPs): Mainly divided into gold, silver, and copper oxide
+nanomaterials, when MNPs interact with bacteria, they can
+damage the integrity of the cell wall and enter the cytoplasm.
+By releasing ions in the bacterial environment, MNPs disrupt the
+respiratory chain mechanism and further increase the permeability
+of bacterial cells. MNPs can also stimulate oxidative stress and
+the production of ROS, inhibit ATP production and bacterial
+DNA replication, and ultimately lead to bacterial death (Makowski
+et al., 2019).  Polymeric Nanocarriers: PLGA (polylactic-coglycolic acid) nanoparticles are suitable for sustained-release
+delivery of AMPs to improve antibacterial eects. Chitosan
+nanoparticles is a naturally abundant polymer that is nontoxic, biocompatible, biodegradable, and has inherent antibacterial
+activity due to electrostatic interactions that lead to cell membrane
+disruption (Imperlini et al., 2023). Hyaluronic acid nanoparticles
+is a component of the extracellular matrix and possesses high
+biocompatibility (Sowers et al., 2023).  Liposomes: Liposomes can
+improve the biocompatibility of AMPs and reduce cytotoxicity, fuse
+bacterial membranes to enhance antibacterial activity, and protect
+AMPs from protease degradation. They mainly include liposomes,
+solid lipid nanoparticles (SLNs), nanostructured lipid carriers
+(NLCs), and liquid crystal nanoparticles (LCNPs) (Makowski
+et al., 2019).  Carbon-Based Nanomaterials: Dendrimers are
+hyperbranched polymer molecules that have been shown to be
+eective against biofilms, multidrug-resistant bacteria, and viruses
+(Sowers et al., 2023). Carbon Nanotubes (CNTs) and Graphene
+Quantum Dots (GQDs) are suitable for AMPs loading to improve
+cellular uptake and bioavailability (Sowers et al., 2023).
+The application of nanotechnology in the field of AMPs
+can bring many advantages, such as confining AMPs in a rigid
+conformation of supramolecular scaolds, increasing the density
+of positively charged and hydrophobic amino acids, improving
+antimicrobial activity, and avoiding interactions with salts and
+proteases. Controlling the accumulation and release of AMPs
+in specific areas can avoid toxicity and improve targeting (Tan
+et al., 2021). However, carbon nanotubes are expensive to
+synthesize and have poor solubility. The drug loading eÿciency
+and immunogenicity of liposomes are a challenge. Disadvantages of
+polymer nanoparticles include low cell aÿnity and toxic byproducts
+(Fadaka et al., 2021). As for gold and silver, the eects of their
+deposition in the human body require long-term toxicity studies
+(Makowski et al., 2019). Therefore, further research is needed
+on the physiological disorders and adverse immune responses of
+Frontiers in Microbiology
+
+5.5 More ideas for conjugation
+Adjuvants of antibiotics include drug-resistance enzyme
+inhibitors, eux pump inhibitors, outer membrane permeabilizers,
+biofilm inhibitors. Studies have shown that conjugates containing
+antibiotics and adjuvants may solve the problem of inconsistency
+in pharmacodynamics/pharmacokinetics between the two (Gil-Gil
+et al., 2025). Whether this can also be extended to the field of AMPs
+requires further study.
+
+5.5.1 Drug-resistance enzyme inhibitors
+In the face of the increasing threat of drug resistance, the
+combined use of beta-lactamase inhibitors (BLIs) with beta-lactam
+antibiotics is crucial for treating infections caused by drugresistant bacteria (Huang and Zhou, 2025), such as aztreonamavibactam (ATM-AVI) (Al Musawa et al., 2024) and cefepime–
+taniborbactam (Zhanel et al., 2024). In the future, we can consider
+developing AMPs coupled with new β-lactamase inhibitors
+(tanibactam, vilbobactam, avibactam) to improve drug-resistant
+bacterial infections.
+
+5.5.2 Efflux pump inhibitors
+Eux pumps play a central role in enabling bacteria to
+develop resistance to multiple antibiotics, for example, the Neisseria
+gonorrhoeae MtrCDE eux pump extrudes antibiotics and hostproduced antimicrobial peptides (Gaurav et al., 2023). The use
+of eux pump inhibitors can restore the activity of antibiotics
+that are ineective against antibiotic-resistant strains (Gil-Gil
+et al., 2025). To date, several potent eux pump inhibitors
+have been discovered. These eux pump inhibitors belong
+to structurally diverse chemical classes like peptidomimetics,
+piperazines, pyridopyrimidines, and pyranopyrimidines (Gaurav
+et al., 2023). The conjugation of AMPs and eux pump inhibitors
+may enhance bactericidal activity against drug-resistant bacteria.
+
+5.5.3 Outer membrane permeabilizers
+Permeabilizers help in disintegration of LPS layer leading to
+disturbance in lipid fraction of outer membrane (OM) causing
+increase in eÿcacy of antibiotics toward its target. For instance,
+Liproxstatin-1 and MAC-0568743 are the compounds which can
+interact with LPS and help in the disruption of outer membrane
+(Aggarwal et al., 2024). Conjugating OM permeabilizers to AMPs
+might provide additional antimicrobial eects.
+12
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+5.5.4 Biofilm inhibitors
+
+not cleaved or metabolized before reaching the target cells, and
+that a suÿcient concentration of PDCs reaches the target cells
+(Alas et al., 2021).
+
+Antimicrobial peptides themselves can target the bacterial
+membrane and break down the extracellular matrix, destabilizing
+the biofilm structure. Moreover, AMPs may interfere with the initial
+stages of biofilm formation by preventing the adhesion of bacteria
+to surfaces and promoting cell dispersion in the early stages of
+biofilm formation (Azeem et al., 2025). Quorum-Sensing Inhibitors
+(QSIs) can disrupt the coordinated activities of bacterial groups and
+hinder the formation of biofilms by destroying quorum sensing.
+QSIs such as baicalin, cinnamaldehyde, hamamelitannin, N-(2pyrimidyl) butanamide (C11), and furanone C-30 could be used in
+combination with antibiotics (Azeem et al., 2025). Linking AMPs
+and QSIs may enhance biofilm disruption.
+There are no prior literature reports on the conjugation of
+the above adjuvants with antimicrobial peptides, but it is worth
+exploring. The premise of constructing the above-mentioned
+conjugates should be not to destroy their respective structures,
+otherwise it will aect the function of each part.
+
+6 Limitations and challenges
+The success of hybrid or Conjugated peptides is somewhat
+accidental. Even if a hybrid peptide exhibits all the characteristics
+of an AMP, such as amphiphilicity, hydrophobicity, and positive
+charge, it may still lack antimicrobial properties. Conjugated
+peptides are even more complex; dierent coupling sites and
+varying drug loading ratios in nanomaterials lead to highly variable
+pharmacokinetics, eÿcacy, and toxicity (see Table 4). Therefore, the
+design of PDCs faces the problems of long cycles and slow progress.
+First, the activity and toxicity of peptides change after
+hybridization, indicating that structural alterations directly
+aect biological properties. Conjugation of AMP to other
+functional moieties holds promise for overcoming the
+limitations of natural molecules, but the design must be
+carried out in a rational manner to avoid introducing side
+eects. For example, lipolysis of AMP increases the molecule’s
+hydrophobicity, which typically increases its activity, but also
+increases hemolysis and cytotoxicity. Researchers need to
+understand the advantages and disadvantages of the strategy,
+which requires considerable work (Reinhardt and Neundorf,
+2016).
+Second, peptide synthesis remains complex and costly (Rossino
+et al., 2023). Long sequences (>50 amino acids), incorporation
+of unnatural residues, cyclization, or polyethylene glycol (PEG)
+modification often reduce the yield in solid-phase synthesis (Wang
+L. et al., 2022). Scaling up to Good Manufacturing Practice
+(GMP) levels requires re-optimization of coupling eÿciency, byproduct removal, and solvent recovery, which may also increase
+environmental and production burdens (Al Musaimi, 2024).
+Third, the U.S. Food and Drug Administration (FDA)
+and European Medicines Agency (EMA) have not yet issued
+AMP-specific regulatory guidelines. The FDA has published
+general guidance applicable to synthetic peptides (e.g., Guidance
+for Industry – ANDAs for Certain Highly Purified Synthetic
+Peptide Drug Products), but no FDA guidance specifically
+dedicated to AMPs has been identified. Similarly, the EMA
+has published a draft Guideline on the Development and
+Manufacture of Synthetic Peptides, which addresses peptide
+manufacturing and characterization more broadly but is not an
+
+5.6 New connectors
+New connection strategies should be tested, such as selfimmolating linkers that release AMPs or antibiotics at the
+active site after certain stimulation (Dean et al., 2024; Reinhardt
+and Neundorf, 2016). Cleavable linkers can be categorized as
+chemically-cleavable or enzyme-cleavable. For example, enzymecleavable linkers can be designed for selective cleavage in lysosomes
+or designed to be more specifically recognized by enzymes.
+Disulfide bonds in reduction-sensitive linkers are reduced and
+broken in highly reducing intracellular environments (such as high
+concentrations of glutathione), releasing the drug. The success of
+cleavable linkers depends on their ability to eectively distinguish
+between cyclic conditions and target cellular conditions (Alas et al.,
+2021; Bargh et al., 2019). The advantage of uncleavable linkers is
+that they are unlikely to cleave in the plasma like other linker
+chemicals, prematurely releasing some of the drug into the plasma
+before reaching the target site. Chemicals such as succinimidyl
+sulfides, oximes, and triazoles have been used in uncleavable linkers
+(Fu et al., 2023).
+The choice of which type of connector to use requires a
+trade-o between stability and release eÿciency. Finally, the linker
+chemical is selected to allow the conjugate suÿcient cycling time to
+reach its target cells. Overall, the peptide-drug conjugates (PDCs)
+should be stable enough that the peptide, linker, and drug are
+
+TABLE 4 Limitations of natural antimicrobial peptides, and the potential and bottlenecks of hybrid and coupled peptides.
+
+Limitations of natural AMPs Potential improvements by hybrid or Clinical bottlenecks of hybrid or conjugated AMPs
+conjugated AMPs
+Emergence of resistance
+
+Synergistic eects or multi-mechanistic compensation
+
+Risk of cross-resistance under long-term exposure; limited evolutionary
+studies
+
+Cytotoxicity and hemolysis
+
+Targeted delivery and localized release
+
+Target specificity may be reduced in vivo
+
+Proteolytic instability
+
+Nanocarriers or modification of protease-sensitive sites
+
+Complex protease environments and poor translational predictability
+
+Short half-life
+
+Nanocarriers or structural optimization
+
+Dierent hybrids or conjugates have dierent half-lives.
+
+High production cost
+
+No significant improvement
+
+High manufacturing and GMP scale-up costs
+
+Rapid renal clearance
+
+Increased molecular weight or carrier conjugation
+
+Unstudied
+
+Frontiers in Microbiology
+
+13
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+AMP-specific finalized guidance. Recent reviews have highlighted
+that standardized Antimicrobial Susceptibility Testing (AST)
+methods and interpretive breakpoints for AMPs have not been
+established (Mercer et al., 2020). Drug susceptibility testing
+of AMPs needs to take into account dierences in peptides,
+pathogens, and testing environments. Therefore, researchers
+need to describe the testing methods in detail and test
+conventional antibiotics simultaneously as reference values to
+more accurately predict their therapeutic potential (Meurer et al.,
+2021).
+
+2024). Similarly, Torres et al. (2024) extracted 444,054 potential
+small protein families from 1,773 human intestinal metagenomic
+datasets and employed the AmPEP machine learning model to
+predict peptides with potential antibacterial activity. The progress
+of machine learning in the field of antimicrobial peptides in
+recent years is listed in Table 5. The websites in the table were
+accessed on October 16, 2025. More information is provided in the
+Supplementary Table 2.
+Artificial intelligence also plays a role in antimicrobial
+peptide design. Compared with traditional AMP design methods,
+artificial intelligence methods utilize large amounts of sequence
+space information from dedicated AMP databases to calculate
+physicochemical parameters or use pattern recognition methods to
+identify sets of potentially active amino acid substitutions, thereby
+performing sequence optimization driven by machine learning.
+Mishra et al. (2025) improved the antimicrobial properties of
+citropin 1.1 using sequence space information from over 14,743
+functional AMPs, producing a short and potent antistaphylococcal
+peptide, CIT-8 (13 residues), which can eradicate MRSA and
+VRSA. Wang et al. (2025) developed an interpretable deep
+learning model, EvoGradient, that can predict the potency
+of antimicrobial peptides and modify peptide sequences to
+produce more eective antimicrobial peptides, similar to computer
+evolution.
+Key challenges in AI-assisted antimicrobial peptide design
+include:  Limited availability of negative sample data for machine
+learning training;  Insuÿcient interpretability of sequencefunction relationships at critical sites;  Inadequate prediction
+capabilities for multi-target functions such as low toxicity,
+stability, solubility, pathogen specificity, immunomodulation,
+and absorption, distribution, metabolism, excretion (ADME)
+properties;  Inconsistent prediction results across dierent
+computational tools. In the future, it is necessary to standardize
+laboratory processes and obtain accurate experimental data
+for training AI. It is also necessary to integrate with 3D
+structures, diusion models, etc., to achieve breakthroughs in
+design accuracy and eÿciency (Yan et al., 2022; Wang G.
+et al., 2022; Brizuela et al., 2025). The structure of peptides
+is closely related to their antibacterial activity, and adding
+structural features can enhance prediction performance. Rosetta
+and AlphaFold can accurately predict protein structures, and
+GNN and its variants (such as GAT) are eective tools for
+encoding structural information. In addition, transfer learning
+can solve the problem of insuÿcient data (Zhou et al.,
+2025).
+Currently, the success of hybrid or conjugated peptides
+depends on experimenter experimentation; there are no universal
+guidelines, and success is often serendipitous. Perhaps artificial
+intelligence can advance the development of hybrid or conjugated
+peptides. For example, omics tools can be used to discover a
+large number of potential antimicrobial peptides, perform virtual
+hybridization and ultimately validate them through experimental
+testing. However, true virtual hybridization algorithms have
+yet to be established, and existing AI platforms (such as
+DeepAMP, AMPfun, and HemoPI-2) can only predict the
+activity/toxicity of single peptides. In addition, Data must
+be structured, multi-center, and standardized. Rather than
+simply stacking numbers, unified measurements of MIC,
+hemolysis, solubility, and pharmacokinetics must be required.
+
+7 Computer-aided design strategy
+The number of natural AMPs may be in the hundreds of
+trillions, so new strategies are needed to promote the discovery
+and design of new AMPs. Machine learning algorithms are
+computational methods that train input data, self-configuring to
+produce desired outputs from training data while maintaining
+generalizability to unseen data.
+Current research has developed ensemble models that
+combine multiple prediction approaches to evaluate peptide
+activity. For instance, Yao et al. (2024) proposed a three-stage
+prediction framework named “AMPActiPred,” employing a
+cascaded deep forest as the core classification/regression model.
+This framework not only distinguishes antibacterial peptide
+(ABPs) from non-ABPs but also predicts target-specific activity
+against various bacterial species and quantitatively estimates
+activity levels (e.g., MIC values) (Yao et al., 2024). Other
+studies have integrated LightGBM (gradient boosting trees)
+with CNN (convolutional neural networks), where LightGBM
+processes sequence, structural, and physicochemical properties
+while CNN analyzes structural features and residue types
+(Zhong et al., 2024). In addition, there are pipeline models,
+such as using generative models to first generate potential
+AMP sequences, then using predictive models to evaluate
+their antibacterial properties, and finally using toxicity and
+hemolytic activity prediction tools for screening (Capecchi et al.,
+2021).
+Some studies have classified natural AMPs into seven categories
+according to their sources, including amphibians, bacteria,
+mammals, insects, fish, humans and plants, and used machine
+learning models to achieve eÿcient identification of various
+AMPs (Horng et al., 2020). Other research has utilized machine
+learning approaches to predict the activity of antimicrobial
+peptides against specific Gram-negative bacteria, such as E. coli
+and A. baumannii (Teimouri et al., 2023). Some studies have
+constructed a hierarchical (two-level) machine learning prediction
+framework: first determine whether the peptide is an AMP, and
+then further determine whether it has bactericidal activity against
+S. aureus (Khabaz et al., 2023). It can be seen that increasingly
+accurate and concentrated prediction results are the current
+research trend. Another emerging research direction involves
+integrating proteomics with AMP discovery. For instance, Song
+et al. generated approximately 43,000 peptide sequences (8–50
+amino acids in length) from the mucus proteome of Crassostrea
+gigas, then applied the iAMPCN machine learning model to predict
+antimicrobial activity, identifying six potential AMPs (Song et al.,
+Frontiers in Microbiology
+
+14
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+TABLE 5 Progress of artificial intelligence in the field of AMPs in recent years.
+
+Tool
+
+Description
+
+Model
+
+ACC
+
+MCC
+
+Web
+
+References
+
+Year
+
+Prediction model
+CAMPR4
+
+Established independent prediction
+algorithms for both natural and
+synthetic AMPs
+
+SVM, RF, ANN
+
+Natural
+AMP:0.87,
+synthetic
+AMP:0.94
+
+–
+
+http://camp.bicnirrh.res.in/
+
+Gawde et al.,
+2023
+
+2023
+
+AMP0
+
+Supports species-specific AMP
+prediction.
+
+Zero and few shot
+learning
+
+–
+
+–
+
+http://ampzero.
+pythonanywhere.com
+
+Gull and
+Minhas, 2022
+
+2022
+
+CalcAMP
+
+Supports prediction of activity against RF, Extra Trees,
+Gram-positive bacteria,
+LightGBM, XGBoost,
+Gram-negative bacteria, and fungi.
+CatBoost
+
+0.79
+
+0.60
+
+–
+
+Bournez et al.,
+2023
+
+2023
+
+MLBP
+
+Predicts peptides with anticancer,
+CNN-BiGRU
+antidiabetic, antihypertensive,
+anti-inflammatory, and antimicrobial
+properties.
+
+0.71
+
+–
+
+https://github.com/xialabahu/MLBP
+
+Tang et al., 2022
+
+2022
+
+iAMPCN
+
+Identifies AMPs and their 22
+associated biological functions.
+
+CNN
+
+0.99
+
+0.99
+
+https://github.com/joy50706/
+iAMPCN/tree/master
+
+Xu et al., 2023
+
+2023
+
+MSS AMP
+
+Predicts antimicrobial activity of
+peptides against specific microbial
+strains.
+
+RF, SVM, KNN,
+RealAdaBoost,
+Multilayer Perceptron,
+Dl4jMlpClassifier
+
+–
+
+–
+
+https://dbaasp.org/tools?
+page=genomeprediction
+
+Vishnepolsky
+et al., 2022
+
+2022
+
+AMPpred-EL
+
+Predicts the antibacterial potential of LightGBM and logistic
+a given peptide sequence against
+regression
+target bacterial strains.
+
+–
+
+–
+
+https://figshare.com/articles/
+software/A_bacteriaspecific_machine_learning_
+study_of_individual_
+antimicrobial_peptide_
+activity/22129547
+
+Lv et al., 2022
+
+2022
+
+ABP-Finder
+
+Predicts bacterial Gram-staining type RF
+targeted by AMP sequences.
+
+0.8
+
+0.50
+
+–
+
+Ruiz-Blanco
+et al., 2022
+
+2022
+
+PmxPred
+
+Assesses antibacterial potential of
+polymyxin-like peptides against
+Gram-negative bacteria.
+
+0.8
+
+0.56
+
+https://github.com/yanwu20/
+PmxPred
+
+Wang et al.,
+2024
+
+2024
+
+AMP-Detector
+
+Combines pretrained protein
+RF, ExtraTrees, XGBoost, 0.95
+language models with machine
+HistGradientBoosting
+learning for sequence representation.
+
+0.96
+
+–
+
+Medina-Ortiz
+et al., 2024
+
+2024
+
+E-CLEAP
+
+Integrates amino acid composition
+(AAC) and pseudo-amino acid
+composition (PseAAC) features.
+
+Multilayer perceptron
+classifier
+
+0.97
+
+–
+
+https://github.com/
+Wangsicheng52/E-CLEAP
+
+Wang, 2024
+
+2024
+
+AMP-BERT
+
+Suitable for peptide sequences with
+lengths between 10 and 200 amino
+acids.
+
+ProtBERT
+
+0.76
+
+–
+
+https://github.com/GISTCSBL/AMP-BERT
+
+Lee et al., 2022
+
+2023
+
+XGBoost
+
+Identifies peptides active against
+protozoan parasites.
+
+Decision Tree, RF, SVM, 0.97
+Logistic Regression, and
+XGBoost
+
+–
+
+www.soodlab.com/appred
+
+Periwal et al.,
+2024
+
+2024
+
+LABAMPsGCN
+
+Identifies bacteriocins produced by
+lactic acid bacteria.
+
+CNN
+
+–
+
+–
+
+Sun et al., 2022
+
+2022
+
+PTPAMP
+
+Specializes in AMPs derived from
+plant sources.
+
+SVM
+
+http:
+//www.nipgr.ac.in/PTPAMP/
+
+Jaiswal et al.,
+2022
+
+2023
+
+Embedded-AMP
+
+Designed for large-scale proteome
+data analysis.
+
+SVM
+
+–
+
+–
+
+Carballo et al.,
+2023
+
+2023
+
+StaBle-ABPpred
+
+Detects novel ABPs in
+uncharacterized protein sequences.
+
+biLSTM, attention
+0.98
+mechanism, RF, gradient
+boosting, logistic
+regression
+
+0.95
+
+https:
+//stable-abppred.anvil.app
+
+Singh et al., 2022
+
+2022
+
+AMPBenchmark
+
+Supports development and
+benchmarking of various AMP
+prediction models.
+
+RF, SVM
+
+–
+
+–
+
+–
+
+Sidorczuk et al.,
+2022
+
+2022
+
+Multi-CGAN
+
+Generates AMP sequences with
+multiple biological properties.
+
+CGAN
+
+0.82–0.90
+
+–
+
+https://github.com/hqyu/
+Multi-CGAN
+
+Yu L. et al., 2023
+
+2024
+
+GCN, catBoost
+
+0.94
+
+–
+
+(Continued)
+
+Frontiers in Microbiology
+
+15
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+TABLE 5 (Continued)
+
+Tool
+
+Description
+
+Model
+
+ACC
+
+MCC
+
+Web
+
+References
+
+Year
+
+Generative models
+Hydramp
+
+Produces peptides with specific
+antimicrobial activities.
+
+cVAE
+
+–
+
+–
+
+https:
+//hydramp.mimuw.edu.pl/
+
+Szymczak et al.,
+2023
+
+2023
+
+FBGAN
+
+Produces peptides with specific
+antimicrobial activities.
+
+GAN
+
+0.81
+
+–
+
+https://github.com/aretiz/de_
+novo_design_GAN.git
+
+Zervou et al.,
+2024
+
+2024
+
+ACC, accuracy; MCC, Matthews Correlation Coeÿcient; SVM, Support Vector Machine; RF, Random Forest; ANN, Artificial Neural Network; CNN, Convolutional Neural Network;
+LightGBM, Light Gradient Boosting Machine; XGBoost, Extreme Gradient Boosting; GCN, Graph Convolutional Network; CatBoost, Categorical Boosting; CNN-BiGRU, convolutional
+neural network layer and bidirectional gated recurrent unit layer; KNN, K-nearest neighbors; ProtBERT, pre-trained bidirectional encoder representation from transformers; biLSTM,
+bidirectional long-short term memory; CGAN, Conditional Generative Adversarial Network; cVAE, Conditional Variational Autoencoder; GAN, Generative Adversarial Network.
+“–” means no data.
+
+Funding
+
+Otherwise, machine learning models will not be transferable
+across laboratories. AI must also consider whether it can be
+engineered and scaled up for production. The generation of
+large amounts of standardized experimental data can facilitate
+machine learning, e.g., determining whether hybridization
+yields better results and selecting linkers and attachment
+sites, further facilitating the discovery of a large number of
+hybrid/conjugated peptides.
+
+The author(s) declared that financial support was received for
+this work and/or its publication. This article was funded by the
+National Natural Science Foundation of China (82370014).
+
+Conflict of interest
+The author(s) declared that this work was conducted in the
+absence of any commercial or financial relationships that could be
+construed as a potential conflict of interest.
+
+8 Conclusions and future
+perspectives
+Antimicrobial peptides come from a wide range of sources,
+and their structural and functional diversity lays a solid foundation
+for subsequent rationalization. Whether using traditional chemical
+modification strategies, nanomaterials for conformational synergy,
+or machine learning for sequence design, the key physicochemical
+parameters-peptide length, net charge, conformational preference,
+hydrophobicity, amphiphilicity, and specific amino acid residuesare systematically considered and precisely regulated.
+There are approximately 96 Peptide-Drug Conjugates (PDCs)
+in the clinical trial phase, most of which are for cancer indications,
+and Lutathera is currently the only PDC on the market that has
+been approved by the FDA (He et al., 2025; Armstrong et al.,
+2025). No hybrid or coupled peptides with antibacterial indications
+have been under the clinical trial stage. In the future, whether it is
+possible to adopt the strategy of peptide connecting more than two
+antibiotics, or the strategy of dual-target peptide + antimicrobial
+peptide, these are worth further exploration.
+
+Generative AI statement
+The author(s) declared that generative AI was not used in the
+creation of this manuscript.
+Any alternative text (alt text) provided alongside figures in
+this article has been generated by Frontiers with the support of
+artificial intelligence and reasonable eorts have been made to
+ensure accuracy, including review by the authors wherever possible.
+If you identify any issues, please contact us.
+
+Publisher’s note
+All claims expressed in this article are solely those of the
+authors and do not necessarily represent those of their aÿliated
+organizations, or those of the publisher, the editors and the
+reviewers. Any product that may be evaluated in this article, or
+claim that may be made by its manufacturer, is not guaranteed or
+endorsed by the publisher.
+
+Author contributions
+YZ: Writing – original draft, Writing – review & editing.
+CB: Conceptualization, Investigation, Writing – original draft,
+Writing – review & editing. JF: Data curation, Methodology,
+Writing – original draft, Writing – review & editing. XH: Data
+curation, Formal analysis, Writing – original draft, Writing –
+review & editing. NG: Project administration, Validation, Writing –
+original draft, Writing – review & editing. GF: Funding acquisition,
+Project administration, Writing – original draft, Writing –
+review & editing.
+Frontiers in Microbiology
+
+Supplementary material
+The Supplementary Material for this article can be found
+online at: https://www.frontiersin.org/articles/10.3389/fmicb.2026.
+1670569/full#supplementary-material
+16
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+References
+Aggarwal, R., Mahajan, P., Pandiya, S., Bajaj, A., Verma, S. K., Yadav, P., et al. (2024).
+Antibiotic resistance: A global crisis, problems and solutions. Crit. Rev. Microbiol. 50,
+896–921. doi: 10.1080/1040841X.2024.2313024
+
+Deshayes, S., Xian, W., Schmidt, N. W., Kordbacheh, S., Lieng, J., and Wang, J.
+(2017). Designing hybrid antibiotic peptide conjugates to cross bacterial membranes.
+Bioconjug. Chem. 28, 793–804. doi: 10.1021/acs.bioconjchem.6b00725
+
+Al Musaimi, O. (2024). FDA’s stamp of approval: Unveiling peptide breakthroughs
+in cardiovascular diseases, ACE, HIV, CNS, and beyond. J. Pept. Sci. 30:e3627. doi:
+10.1002/psc.3627
+
+Dini, I., De Biasi, M.-G., and Mancusi, A. (2022). An overview of the potentialities of
+antimicrobial peptides derived from natural sources. Antibiotics 11:1483. doi: 10.3390/
+antibiotics11111483
+
+Al Musawa, M., Bleick, C. R., Herbin, S. R., Cani, K. E., Van Helden, S. R., Rybak,
+M. J., et al. (2024). Aztreonam-avibactam: The dynamic duo against multidrugresistant gram-negative pathogens. Pharmacotherapy 44, 927–938. doi: 10.1002/phar.
+4629
+
+Fadaka, A. O., Sibuyi, N. R. S., Madiehe, A. M., and Meyer, M. (2021). Nanotechnologybased delivery systems for antimicrobial peptides. Pharmaceutics 13:1795. doi: 10.
+3390/pharmaceutics13111795
+Fan, D., Liu, X., Ren, Y., Luo, Z., Li, Y. H., Dong, J., et al. (2024). Harnessing
+antimicrobial peptide-coupled photosensitizer to combat drug-resistant biofilm
+infections through enhanced photodynamic therapy. Acta Pharm. Sin. B 14, 1759–
+1771. doi: 10.1016/j.apsb.2023.12.016
+
+Alas, M., Saghaeidehkordi, A., and Kaur, K. (2021). Peptide-drug conjugates with
+dierent linkers for cancer therapy. J. Med. Chem. 64, 216–232. doi: 10.1021/acs.
+jmedchem.0c01530
+
+Ferreira, A. R., Teixeira, C. A., de Sousa, C. F. P. M., Bessa, L. J., Gomes, P., Gameiro,
+P. A., et al. (2021). How insertion of a single tryptophan in the N-terminus of a
+Cecropin A-melittin hybrid peptide changes its antimicrobial and biophysical profile.
+Membranes 11:48. doi: 10.3390/membranes11010048
+
+Andersson, D. I., Hughes, D., and Kubicek-Sutherland, J. Z. (2016). Mechanisms and
+consequences of bacterial resistance to antimicrobial peptides. Drug Resist. Updat. 26,
+43–57. doi: 10.3390/microorganisms12071259
+Armstrong, A., Coburn, F., Nsereko, Y., and Al Musaimi, O. (2025). Peptide-drug
+conjugates: A new hope for cancer. J. Pept. Sci. 31:e70040. doi: 10.1002/psc.70040
+
+Franzman, M. R., Burnell, K. K., Dehkordi-Vakil, F. H., Guthmiller, J. M., Dawson,
+D. V., and Brogden, K. A. (2009). Targeted antimicrobial activity of a specific IgGSMAP28 conjugate against Porphyromonas gingivalis in a mixed culture. Int. J.
+Antimicrob. Agents 33, 14–20. doi: 10.1016/j.ijantimicag.2008.05.021
+
+Azeem, K., Fatima, S., Ali, A. H. M., Ubaid, A., Husain, F. M., Abid, M., et al. (2025).
+Biochemistry of bacterial biofilm: Insights into antibiotic resistance mechanisms and
+therapeutic intervention. Life 15:49. doi: 10.3390/life15010049
+
+Fu, C., Yu, L., Miao, Y., Liu, X., Yu, Z., Wei, M., et al. (2023). Peptide-drug conjugates
+(PDCs): A novel trend of research and development on targeted therapy, hype or hope?
+Acta Pharm. Sin. B 13, 498–516. doi: 10.1016/j.apsb.2022.07.020
+
+Bargh, J. D., Isidro-Llobet, A., Parker, J. S., and Spring, D. R. (2019). Cleavable linkers
+in antibody-drug conjugates. Chem. Soc. Rev. 48, 4361–4374. doi: 10.1039/c8cs00676h
+
+Gagnon, M. C., Strandberg, E., Grau-Campistany, A., Wadhwani, P., Reichert, J.,
+Bürck, J., et al. (2017). Influence of length and charge on the activity of α-helical
+amphipathic antimicrobial peptides. Biochemistry 56, 1680–1695. doi: 10.1021/acs.
+biochem.6b01071
+
+Bin Hafeez, A., Jiang, X., Bergen, P. J., and Zhu, Y. (2021). Antimicrobial peptides:
+An update on classifications and databases. Int. J. Mol. Sci. 22:11691. doi: 10.3390/
+ijms222111691
+Biswaro, L. S., da Costa, Sousa, M. G., Rezende, T. M. B., Dias, S. C., and Franco, O. L.
+(2018). Antimicrobial peptides and nanotechnology, recent advances and challenges.
+Front. Microbiol. 9:855. doi: 10.3389/fmicb.2018.00855
+
+Gakiya-Teruya, M., Palomino-Marcelo, L., Pierce, S., Angeles-Boza, A. M., Krishna,
+V., Rodriguez-Reyes, J. C. F., et al. (2020). Enhanced antimicrobial activity of silver
+nanoparticles conjugated with synthetic peptide by click chemistry. J. Nanopart. Res.
+22:90. doi: 10.1007/s11051-020-04799-6
+
+Bournez, C., Riool, M., de Boer, L., Cordfunke, R. A., de Best, L., van Leeuwen, R.,
+et al. (2023). CalcAMP: A new machine learning model for the accurate prediction of
+antimicrobial activity of peptides. Antibiotics 12:725. doi: 10.3390/antibiotics12040725
+
+Galzitskaya, O. V., Kurpe, S. R., Panfilov, A. V., Glyakina, A. V., Grishin, S. Y.,
+and Kochetov, A. P. (2022). Amyloidogenic peptides: New class of antimicrobial
+peptides with the novel mechanism of activity. Int. J. Mol. Sci. 23:5463. doi: 10.3390/
+ijms23105463
+
+Brady, D., Grapputo, A., Romoli, O., and Sandrelli, F. (2019). Insect cecropins,
+antimicrobial peptides with potential therapeutic applications. Int. J. Mol. Sci. 20:5862.
+doi: 10.3390/ijms20235862
+
+Gambato, S., Bellotto, O., Mardirossian, M., Di Stasi, A., Gennaro, R., Pacor, S.,
+et al. (2023). Designing new hybrid antibiotics: Proline-rich antimicrobial peptides
+conjugated to the aminoglycoside tobramycin. Bioconj. Chem. 34, 1212–1220. doi:
+10.1021/acs.bioconjchem.2c00467
+
+Brizuela, C. A., Liu, G., Stokes, J. M., and de la Fuente-Nunez, C. (2025). AI methods
+for antimicrobial peptides: Progress and challenges. Microb. Biotechnol. 18:e70072.
+doi: 10.1111/1751-7915.70072
+Bruser, T., and Mehner-Breitfeld, D. (2022). Occurrence and potential mechanism of
+holin-mediated non-lytic protein translocation in bacteria. Microb. Cell 9, 159–173.
+doi: 10.15698/mic2022.10.785
+
+Gan, B. H., Gaynord, J., Rowe, S. M., Deingruber, T., and Spring, D. R. (2021). The
+multifaceted nature of antimicrobial peptides: Current synthetic chemistry approaches
+and future directions. Chem. Soc. 50, 7820–7880. doi: 10.1039/d0cs00729c
+
+Capecchi, A., Cai, X., Personne, H., Kohler, T., Van Delden, C., Reymond, J. L., et al.
+(2021). Machine learning designs non-hemolytic antimicrobial peptides. Chem. Sci.
+12, 9221–9232. doi: 10.1039/d1sc01713f
+
+Gaurav, A., Bakht, P., Saini, M. L., Pandey, S., and Pathania, R. (2023). Role of bacterial
+eux pumps in antibiotic resistance, virulence, and strategies to discover novel eux
+pump inhibitors. Microbiology 169:001333. doi: 10.1099/mic.0.001333
+
+Carballo, G. M., Vázquez, K. G., García-González, L. A., Rio, G. D., and Brizuela, C. A.
+(2023). Embedded-AMP: A multi-thread computational method for the systematic
+identification of antimicrobial peptides embedded in proteome sequences. Antibiotics
+12:139. doi: 10.3390/antibiotics12010139
+
+Gawde, U., Chakraborty, S., Waghu, F. H., Barai, R. S., Khanderkar, A., Indraguru, R.,
+et al. (2023). CAMPR4: A database of natural and synthetic antimicrobial peptides.
+Nucleic Acids Res. 51, D377–D383. doi: 10.1093/nar/gkac933
+Ghaar, K. A., Hussein, W. M., Khalil, Z. G., Capon, R. J., Skwarczynski,
+M., Skwarczynski, M., et al. (2015). Levofloxacin and indolicidin for
+combination antimicrobial therapy. Curr. Drug Deliv. 12, 108–114. doi:
+10.2174/1567201811666140910094050
+
+Chen, C. H., and Lu, T. K. (2020). Development and challenges of antimicrobial
+peptides for therapeutic applications. Antibiotics 9:24. doi: 10.3390/antibiotics9010024
+Chen, S., Qian, Y., Wan, D., Li, Y. H., and Zhou, C. (2024). Synthesis and synergistic
+antimicrobial eÿcacy of covalent conjugates composed of Epsilon-Poly-l-lysine and
+beta-lactam antibiotics. ACS Appl. Bio Mater. 7, 1990–1999. doi: 10.1021/acsabm.
+4c00093
+
+Gil-Gil, T., Laborda, P., Martínez, J. L., and Hernando-Amado, S. (2025). Use of
+adjuvants to improve antibiotic eÿcacy and reduce the burden of antimicrobial
+resistance. Expert Rev. Anti Infect. Ther. 23, 31–47. doi: 10.1080/14787210.2024.
+2441891
+
+Cheng, J., Ahmat, M., Guo, H., Wei, X., Zhang, L., Cheng, Q., et al. (2021).
+Expression, purification and characterization of a novel hybrid peptide CLP
+with excellent antibacterial activity. Molecules 26:7142. doi: 10.3390/molecules2623
+7142
+
+Goki, N. H., Tehranizadeh, Z. A., Saberi, M. R., Khameneh, B., and Bazzaz,
+B. S. F. (2024). Structure, function, and physicochemical properties of poreforming antimicrobial peptides. Curr. Pharm. Biotechnol. 25, 1041–1057. doi: 10.2174/
+0113892010194428231017051836
+
+Cui, Z., Crawford, M. A., Rumble, B. A., Krogh, M. M., Hughes, M. A., Letteri, R. A.,
+et al. (2024). Antimicrobial peptide-poly(ethylene glycol) conjugates: Connecting
+molecular architecture, solution properties, and functional performance. ACS Polym.
+Au 4, 45–55. doi: 10.1021/acspolymersau.3c00026
+
+Gonçalves, S., Martins, I. C., and Santos, N. C. (2022). Nanoparticle-peptide conjugates
+for bacterial detection and neutralization: Potential applications in diagnostics
+and therapy. WIREs Nanomed. Nanobiotechnol. 14:e1819. doi: 10.1002/wnan.
+1819
+
+Daly, S. M., Sturge, C. R., Felder-Scott, C. F., Geller, B. L., and Greenberg, D. E.
+(2017). MCR-1 inhibition with peptide-conjugated phosphorodiamidate morpholino
+oligomers restores sensitivity to polymyxin in Escherichia coli. mBio 8:e1315-17. doi:
+10.1128/mBio.01315-17
+
+Gourlot, C., Gosset, A., Glattard, E., Aisenbrey, C., Rangasamy, S., Rabineau, M.,
+et al. (2022). Antibacterial photodynamic therapy in the near-infrared region with a
+targeting antimicrobial peptide connected to a pi-Extended porphyrin. ACS Infect. Dis.
+8, 1509–1520. doi: 10.1021/acsinfecdis.2c00131
+
+Dean, T. T., Jelú-Reyes, J., Allen, A. C., and Moore, T. W. (2024). Peptide-drug
+conjugates: An emerging direction for the next generation of peptide therapeutics.
+J. Med. Chem. 67, 1641–1661. doi: 10.1021/acs.jmedchem.3c01835
+
+Graf, M., Mardirossian, M., Nguyen, F., Seefeldt, A. C., Guichard, G., Scocchi, M., et al.
+(2017). Proline-rich antimicrobial peptides targeting protein synthesis. Nat. Prod. Rep.
+34, 702–711. doi: 10.1039/c7np00020k
+
+Decker, A. P., Mechesso, A. F., and Wang, G. (2022). Expanding the landscape
+of amino acid-rich antimicrobial peptides: Definition, deployment in nature,
+implications for peptide design and therapeutic potential. Int. J. Mol. Sci. 23:12874.
+doi: 10.3390/ijms232112874
+
+Frontiers in Microbiology
+
+Gray, D., and Wenzel, M. (2020). Multitarget approaches against multiresistant
+superbugs. ACS Infect. Dis. 6, 1346–1365. doi: 10.1021/acsinfecdis.0c00001
+
+17
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+Grishin, S. Y., Domnin, P. A., Kravchenko, S. V., Azev, V. N., Mustaeva, L. G.,
+Gorbunova, E. Y., et al. (2021). Is it possible to create antimicrobial peptides based
+on the amyloidogenic sequence of ribosomal S1 Protein of P. aeruginosa? Int. J. Mol.
+Sci. 22:9776. doi: 10.3390/ijms22189776
+
+Kravchenko, S. V., Domnin, P. A., Grishin, S. Y., Panfilov, A. V., Azev, V. N., Mustaeva,
+L. G., et al. (2022). Multiple antimicrobial eects of hybrid peptides synthesized based
+on the sequence of ribosomal S1 protein from Staphylococcus aureus. Int. J. Mol. Sci.
+23:524. doi: 10.3390/ijms23010524
+
+Gull, S., and Minhas, F. (2022). AMP0: Species-specific prediction of anti-microbial
+peptides using zero and few shot learning. IEEE/ACM Trans. Comput. Biol. Bioinform.
+19, 275–283. doi: 10.1109/TCBB.2020.2999399
+
+Kravchenko, S. V., Domnin, P. A., Grishin, S. Y., Vershinin, N. A., Gurina, E. V.,
+Zakharova, A. A., et al. (2023). Enhancing the antimicrobial properties of peptides
+through cell-penetrating peptide conjugation: A comprehensive assessment. Int. J.
+Mol. Sci. 24:16723. doi: 10.3390/ijms242316723
+
+Guo, H. N., Tong, Y. C., Wang, H. L., Zhang, J., Li, Z. X., Abbas, Z., et al. (2021). Novel
+hybrid peptide cathelicidin 2 (1-13)-Thymopentin (TP5) and its derived peptides
+with eective antibacterial, antibiofilm, and anti-adhesion activities. Int. J. Mol. Sci.
+22:11681. doi: 10.3390/ijms222111681
+
+Kravchenko, S. V., Domnin, P. A., Grishin, S. Y., Zakhareva, A. P., Mustaeva,
+L. G., Gorbunova, E. Y., et al. (2024). Optimizing antimicrobial peptide design:
+Integration of cell-penetrating peptides, amyloidogenic fragments, and amino acid
+residue modifications. Int. J. Mol. Sci. 25:6030. doi: 10.3390/ijms25116030
+
+Guo, L., Stoels, K., Broos, J., and Kuipers, O. P. (2024). Engineering hybrid
+lantibiotics yields the highly stable and bacteriocidal peptide cerocin V. Microbiol. Res.
+282:127640. doi: 10.1016/j.micres.2024.127640
+
+Kumar, A., Chadha, S., Sharma, M. S., and Kumar, M. S. (2024). Deciphering optimal
+molecular determinants of non-hemolytic, cell-penetrating antimicrobial peptides
+through bioinformatics and Random Forest. Brief. Bioinform. 26:bbaf049. doi: 10.
+1093/bib/bbaf049
+
+Gutiérrez, D., Fernández, L., Rodríguez, A., and García, P. (2018). Are phage lytic
+proteins the secret weapon to kill Staphylococcus aureus? mBio 9:e1923-17. doi: 10.
+1128/mBio.01923-17
+
+Kumar, P., Kizhakkedathu, J., and Straus, S. (2018). Antimicrobial peptides: Diversity,
+mechanism of action and strategies to improve the activity and biocompatibility
+in vivo. Biomolecules 8:4. doi: 10.3390/biom8010004
+
+He, H., Deng, X., Wang, Z., and Chen, J. (2025). Recent progress in the development
+of peptide-drug conjugates (PDCs) for cancer therapy. Eur. J. Med. Chem. 284:117204.
+doi: 10.1016/j.ejmech.2024.117204
+
+Le, C. F., Mohd Yusof, M. Y., Velayuthan, R. D., Lee, V. S., and Zain, S. M.
+(2015). Antimicrobial activity of novel synthetic peptides derived from indolicidin
+and ranalexin against Streptococcus pneumoniae. PLoS One 10:e0128532. doi: 10.1371/
+journal.pone.0128532
+
+He, S., Yang, Z., Yu, W., Li, J., Li, Z., Wang, J., et al. (2020). Systematically studying
+the optimal amino acid distribution patterns of the amphiphilic structure by using the
+ultrashort amphiphiles. Front. Microbiol. 11:569118. doi: 10.3389/fmicb.2020.569118
+
+Lee, H., Lee, S., Lee, I., and Nam, H. A. M. P. (2022). BERT: Prediction of antimicrobial
+peptide function based on a BERT model. Protein Sci. 32:e4529. doi: 10.1002/pro.4529
+
+Hong, K., Austerlitz, T., Bohlmann, T., and Bohlmann, H. (2021). The thionin family
+of antimicrobial peptides. PLoS One 16:e0254549. doi: 10.1371/journal.pone.0254549
+
+Li, J., Hu, S., Jian, W., Xie, C., and Yang, X. (2021). Plant antimicrobial peptides:
+Structures, functions, and applications. Bot. Stud. 62:5. doi: 10.1186/s40529-02100312-x
+
+Horng, J.-T., Kuo, T. R., Wu, L. C., Lee, T. Y., and Horng, J. T. (2020). Characterization
+and identification of antimicrobial peptides with dierent functional activities. Brief.
+Bioinform. 21, 1098–1114. doi: 10.1093/bib/bbz043
+
+Li, X. Z., Plesiat, P., and Nikaido, H. (2015). The challenge of eux-mediated antibiotic
+resistance in Gram-negative bacteria. Clin. Microbiol. Rev. 28, 337–418. doi: 10.1128/
+CMR.00117-14
+
+Hou, X., Sun, R., Feng, Y., Zhang, R., Zhu, T., Che, Q., et al. (2022). Peptaibols:
+Diversity, bioactivity, and biosynthesis. Eng. Microbiol. 2:100026. doi: 10.1016/j.
+engmic.2022.100026
+
+Li, Z., Wang, X., Teng, D., Mao, R., Hao, Y., and Yang, N. (2018). Improved
+antibacterial activity of a marine peptide-N2 against intracellular Salmonella
+typhimurium by conjugating with cell-penetrating peptides-bLFcin(6)/Tat(11). Eur. J.
+Med. Chem. 145, 263–272. doi: 10.1016/j.ejmech.2017.12.066
+
+Huang, Y. S., and Zhou, H. (2025). Breakthrough advances in beta-lactamase
+inhibitors: New synthesized compounds and mechanisms of action against drugresistant bacteria. Pharmaceuticals 18:206. doi: 10.3390/ph18020206
+Imperlini, E., Massaro, F., and Buonocore, F. (2023). Antimicrobial peptides against
+bacterial pathogens: Innovative delivery nanosystems for pharmaceutical applications.
+Antibiotics 12:184. doi: 10.3390/antibiotics12010184
+
+Lima, A. M., Azevedo, M. I. G., Sousa, L. M., Oliveira, N. S., Andrade, C. R., Freitas,
+C. D. T., et al. (2022). Plant antimicrobial peptides: An overview about classification,
+toxicity and clinical applications. Int. J. Biol. Macromol. 214, 10–21. doi: 10.1016/j.
+ijbiomac.2022.06.043
+
+Islam, M. M., Asif, F., Zaman, S. U., Arnab, M. K. H., Rahman, M. M., Hasan, M. M.,
+et al. (2023). Eect of charge on the antimicrobial activity of alpha-helical amphibian
+antimicrobial peptide. Curr. Res. Microb. Sci. 4:100182. doi: 10.1016/j.crmicr.2023.
+100182
+
+Lin, Y., Liu, S., Xi, X., Ma, C., Wang, L., and Chen, X. (2021). Study on the structureactivity relationship of an antimicrobial peptide, brevinin-2gub, from the skin
+secretion of Hylarana guentheri. Antibiotics 10:895. doi: 10.3390/antibiotics10080895
+
+Jaiswal, M., Singh, A., and Kumar, S. (2022). PTPAMP: Prediction tool for plantderived antimicrobial peptides. Amino Acids 55, 1–17. doi: 10.1007/s00726-02203190-0
+
+Lv, H., Yan, K., Guo, Y., Zou, Q., Hesham, A. E., Liu, B., et al. (2022). AMPpred-EL: An
+eective antimicrobial peptide prediction model based on ensemble learning. Comput.
+Biol. Med. 146:105577. doi: 10.1016/j.compbiomed.2022.105577
+
+Jariyarattanarach, P., Klubthawee, N., Wongchai, M., Roytrakul, S., and Aunpad,
+R. (2022). Novel D-form of hybrid peptide (D-AP19) rapidly kills Acinetobacter
+baumannii while tolerating proteolytic enzymes. Sci. Rep. 12:3154. doi: 10.1038/
+s41598-023-30354-z
+
+Lyu, Y., Tan, M. C., Xue, M., Hou, W., Yang, C., Shan, A., et al. (2023). Broad-spectrum
+hybrid antimicrobial peptides derived from PMAP-23 with potential LPS binding
+ability. Biochem. Pharmacol. 210:115500. doi: 10.1016/j.bcp.2023.115500
+Makowski, M., Pais do Amaral, C., Gonçalves, S., and Santos, N. C. (2019). Advances in
+lipid and metal nanoparticles for antimicrobial peptide delivery. Pharmaceutics 11:588.
+doi: 10.3390/pharmaceutics11110588
+
+Jiang, X., Qian, K., Liu, G., Sun, L., Zhou, G., Li, J., et al. (2019). Design and activity
+study of a melittin–thanatin hybrid peptide. AMB Express 9:14. doi: 10.1186/s13568019-0739-z
+
+Mangoni, M. L., and Casciaro, B. (2020). Development of antimicrobial peptides from
+amphibians. Antibiotics 9:772. doi: 10.3390/antibiotics9110772
+
+Jiang, Z., Vasil, A. I., Hale, J. D., Hancock, R. E. W., Vasil, M. L., and Hodges,
+R. S. (2008). Eects of net charge and the number of positively charged residues on
+the biological activity of amphipathic alpha-helical cationic antimicrobial peptides.
+Biopolymers 90, 369–383. doi: 10.1002/bip.20911
+
+Masadeh, M., Ayyad, A., Haddad, R., Alsaggar, M., Alzoubi, K., and Alrabadi,
+N. (2022). Functional and toxicological evaluation of MAA-41: A novel rationally
+designed antimicrobial peptide using hybridization and modification methods
+from LL-37 and BMAP-28. Curr. Pharm. Des. 28, 2177–2188. doi: 10.2174/
+1381612828666220705150817
+
+Johnson, G. A., Ellis, E. A., Kim, H., Muthukrishnan, N., Snavely, T., Pellois,
+J. P., et al. (2014). Photoinduced membrane damage of E. coli and S. aureus by
+the photosensitizer-antimicrobial peptide conjugate eosin-(KLAKLAK)2. PLoS One
+9:e91220. doi: 10.1371/journal.pone.0091220
+
+Medina-Ortiz, D., Contreras, S., Fernández, D., Soto-García, N., Moya, I., CabasMora, G., et al. (2024). Protein language models and machine learning facilitate
+the identification of antimicrobial peptides. Int. J. Mol. Sci. 25:8851. doi: 10.3390/
+ijms25168851
+
+Kang, S.-J., Nam, S. H., and Lee, B.-J. (2022). Engineering approaches for the
+development of antimicrobial peptide-based antibiotics. Antibiotics 11:1338. doi: 10.
+3390/antibiotics11101338
+
+Mercer, D. K., Torres, M. D. T., Duay, S. S., Lovie, E., Simpson, L., von KöckritzBlickwede, M., et al. (2020). Antimicrobial susceptibility testing of antimicrobial
+peptides to better predict eÿcacy. Front. Cell. Infect. Microbiol. 10:326. doi: 10.3389/
+fcimb.2020.00326
+
+Khabaz, H., Rahimi-Nasrabadi, M., and Keihan, A. H. (2023). Hierarchical machine
+learning model predicts antimicrobial peptide activity against Staphylococcus aureus.
+Front. Mol. Biosci. 10:1238509. doi: 10.3389/fmolb.2023.1238509
+Kim, H., Jang, J. H., Kim, S. C., and Cho, J. H. (2019). Development of a novel hybrid
+antimicrobial peptide for targeted killing of Pseudomonas aeruginosa. Eur. J. Med.
+Chem. 185:111814. doi: 10.1016/j.ejmech.2019.111814
+
+Meurer, M., O’Neil, D. A., Lovie, E., Simpson, L., Torres, M. D. T., de la FuenteNunez, C., et al. (2021). Antimicrobial susceptibility testing of antimicrobial peptides
+requires new and standardized testing structures. ACS Infect. Dis. 7, 2205–2208. doi:
+10.1021/acsinfecdis.1c00210
+
+Kim, H., Jang, J. H., Kim, S. C., and Cho, J. H. (2020). Development of a novel hybrid
+antimicrobial peptide for targeted killing of Pseudomonas aeruginosa. Eur. J. Med.
+Chem. 185:111814. doi: 10.1016/j.ejmech.2019.111814
+Knecht, L. E., Veljkovic, M., and Fieseler, L. (2019). Diversity and function of phage
+encoded depolymerases. Front. Microbiol. 10:2949. doi: 10.3389/fmicb.2019.02949
+
+Mishra, B., Basu, A., Shehadeh, F., Felix, L. O., Kollala, S. S., Chhonker, Y. S.,
+et al. (2025). Antimicrobial peptide developed with machine learning sequence
+optimization targets drug resistant Staphylococcus aureus in mice. J. Clin. Invest.
+135:e185430. doi: 10.1172/JCI185430
+
+Kranjec, C., Kristensen, S. S., Bartkiewicz, K. T., Brønner, M., Cavanagh, J. P.,
+Srikantam, A., et al. (2021). A bacteriocin-based treatment option for Staphylococcus
+haemolyticus biofilms. Sci. Rep. 11:13909. doi: 10.1038/s41598-021-93158-z
+
+Mohammadi, S., Saucedo, D., and Taheri-Araghi, S. (2025). Antimicrobial peptide
+LL37 is potent against non-growing Escherichia coli cells despite a slower action rate.
+mSphere 10:e0021124. doi: 10.1128/msphere.00211-24
+
+Frontiers in Microbiology
+
+18
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+Moustafa, D. A., Wu, A. W., Zamora, D. L., El-Daly, S. M., Sturge, C. R., Pybus, C.,
+et al. (2021). Peptide-conjugated phosphorodiamidate morpholino oligomers retain
+activity against multidrug-resistant Pseudomonas aeruginosa in vitro and in vivo. mBio
+12:e2411-20. doi: 10.1128/mBio.02411-20
+
+Singh, V., Shrivastava, S. K., Kumar-Singh, S., Kumar, A., and Saxena, S. (2022). StaBleABPpred: A stacked ensemble predictor based on biLSTM and attention mechanism
+for accelerated discovery of antibacterial peptides. Brief. Bioinform. 23:bbab439. doi:
+10.1093/bib/bbab439
+
+Mwangi, J., Kamau, P. M., Thuku, R. C., and Lai, R. Y. (2023). Design methods
+for antimicrobial peptides with improved performance. Zool. Res. 44, 1095–1114.
+doi: 10.24272/j.issn.2095-8137.2023.246
+
+Song, J., Liu, K., Huang, K., Yi, W., Cai, Y., Yu, Z., et al. (2024). Machine learningdriven discovery and evaluation of antimicrobial peptides from Crassostrea gigas
+Mucus Proteome. Mar. Drugs 22:385. doi: 10.3390/md22090385
+
+Nazir, S., Khan, A. I., Maharjan, R., Khan, S. N., Akram, M. A., Maresca, M., et al.
+(2024). Synthesis of temporin-SHa retro analogs with lysine addition/substitution and
+antibiotic conjugation to enhance antibacterial, antifungal, and anticancer activities.
+Antibiotics 13:1213. doi: 10.3390/antibiotics13121213
+
+Sowers, A., Wang, G., Xing, M., and Li, B. (2023). Advances in antimicrobial peptide
+discovery via machine learning and delivery via nanotechnology. Microorganisms
+11:1129. doi: 10.3390/microorganisms11051129
+Stone, T. A. D., Cole, G. B., Ravamehr-Lake, D., Nguyen, H. Q., Khan, F. I., and
+Sharpe, S. (2019). Positive charge patterning and hydrophobicity of membrane-active
+antimicrobial peptides as determinants of activity, toxicity, and pharmacokinetic
+stability. J. Med. Chem. 62, 6276–6286. doi: 10.1021/acs.jmedchem.9b00657
+
+Nellore, B. P., Kanchanapally, R., Pedraza, F., Sinha, S. S., Pramanik, A., Hamme, A. T.,
+et al. (2015). Bio-conjugated CNT-Bridged 3D porous graphene oxide membrane for
+highly eÿcient disinfection of pathogenic bacteria and removal of toxic metals from
+water. ACS Appl. Mater. Interfaces 7, 19210–19218. doi: 10.1021/acsami.5b05012
+
+Straus, S. K. (2024). Tryptophan- and arginine-rich antimicrobial peptides: Antiinfectives with great potential. Biochim. Biophys. Acta Biomembr. 1866:184260. doi:
+10.1016/j.bbamem.2023.184260
+
+Nobre, T. M., Volpati, D., Ciancaglini, P., Cilli, E. M., Lorenzón, E. N., Oliveira, O. N.,
+et al. (2016). The importance of cyclic structure for Labaditin on its antimicrobial
+activity against Staphylococcus aureus. Colloids Surf. B Biointerfaces 148, 453–459.
+doi: 10.1016/j.colsurfb.2016.09.017
+
+Sturge, C. R., Felder-Scott, C. F., Pifer, R., Pybus, C., Jain, R., Geller, B. L.,
+et al. (2019). AcrAB-TolC inhibition by peptide-conjugated phosphorodiamidate
+morpholino oligomers restores antibiotic activity in vitro and in vivo. ACS Infect. Dis.
+5, 1446–1455. doi: 10.1021/acsinfecdis.9b00123
+
+Pedron, C. N., Torres, M. T., Oliveira, C. S., Silva, A. F., Andrade, G. P., Wang, Y.,
+et al. (2023). Molecular hybridization strategy for tuning bioactive peptide function.
+Commun. Biol. 6:1067. doi: 10.1038/s42003-023-05254-7
+Pei, Z., Song, Q., Xu, J., Yu, S., and Ma, H. (2025). The cyclic antimicrobial peptide
+C-LR18 has enhanced antibacterial activity, improved stability, and a longer half-life
+compared to the original peptide. Antibiotics 14:312. doi: 10.3390/antibiotics14030312
+
+Sun, T.-J., Bu, H.-L., Yan, X., Sun, Z.-H., Zha, M.-S., and Dong, G.-F. (2022).
+LABAMPsGCN: A framework for identifying lactic acid bacteria antimicrobial
+peptides based on graph convolutional neural network. Front. Genet. 13:1062576.
+doi: 10.3389/fgene.2022.1062576
+
+Periwal, N., Arora, P., Thakur, A., Agrawal, L., Goyal, Y., Rathore, A. S., et al.
+(2024). Antiprotozoal peptide prediction using machine learning with eective feature
+selection techniques. Heliyon 10:e36163. doi: 10.1016/j.heliyon.2024.e36163
+
+Szymczak, P., Możejko, M., Grzegorzek, T., and Jurczak, R. (2023). Discovering highly
+potent antimicrobial peptides with deep generative model HydrAMP. Nat. Commun.
+14:1453. doi: 10.1038/s41467-023-36994-z
+
+Reinhardt, A., and Neundorf, I. (2016). Design and application of antimicrobial
+peptide conjugates. Int. J. Mol. Sci. 17:701. doi: 10.3390/ijms17050701
+
+Tajer, L., Paillart, J. C., Dib, H., Sabatier, J. M., Fajloun, Z., and Abi Khattar,
+Z. (2024). Molecular mechanisms of bacterial resistance to antimicrobial peptides
+in the modern era: An updated review. Microorganisms 12:1259. doi: 10.3390/
+microorganisms12071259
+
+Rossino, G., Marchese, E., Galli, G., Verde, F., Finizio, M., Serra, M., et al. (2023).
+Peptides as therapeutic agents: Challenges and opportunities in the green transition
+era. Molecules 28:7165. doi: 10.3390/molecules28207165
+
+Tan, P., Fu, H., and Ma, X. (2021). Design, optimization, and nanotechnology of
+antimicrobial peptides: From exploration to applications. Nano Today 39:101229.
+doi: 10.1016/j.nantod.2021.101229
+
+Ruiz-Blanco, Y. B., Agüero-Chapin, G., Romero-Molina, S., Antunes, A., Olari, L. R.,
+Spellerberg, B., et al. (2022). ABP-finder: A tool to identify antibacterial peptides
+and the gram-staining type of targeted bacteria. Antibiotics 11:1708. doi: 10.3390/
+antibiotics11121708
+
+Tang, W., Dai, R., Yan, W., Zhang, W., Bin, Y., Xia, E., et al. (2022). Identifying
+multi-functional bioactive peptide functions using multi-label deep learning. Brief.
+Bioinform. 23:bbab414. doi: 10.1093/bib/bbab414
+
+Sabur, A., Khan, A., Borphukan, B., Razzak, A., Salimullah, M., and Khatun, M. (2025).
+The unique capability of endolysin to tackle antibiotic resistance: Cracking the barrier.
+J. Xenobiot. 15:19. doi: 10.3390/jox15010019
+
+Teimouri, H., Medvedeva, A., and Kolomeisky, A. B. (2023). Bacteria-specific feature
+selection for enhanced antimicrobial peptide activity predictions using machinelearning methods. J. Chem. Inf. Model. 63, 1723–1733. doi: 10.1021/acs.jcim.2c01551
+
+Sadeer, N. B., and Mahomoodally, M. F. (2021). Antibiotic potentiation of natural
+products: A promising target to fight pathogenic bacteria. Curr. Drug Targets 22,
+555–572. doi: 10.2174/1389450121666200924113740
+
+Teixeira, M. C., Carbone, C., Sousa, M. C. O., Espina, M. J. C., Garcia, M. L. D. C.,
+Sánchez-López, E. P., et al. (2020). Nanomedicines for the delivery of antimicrobial
+peptides (AMPs). Nanomaterials 10:560. doi: 10.3390/nano10030560
+
+Schafer, M. E., Browne, H. P., Goldberg, J. B., and Greenberg, D. E. (2021). Peptides
+and antibiotic therapy: Advances in design and delivery. Acc. Chem. Res. 54, 2377–
+2385. doi: 10.1021/acs.accounts.1c00040
+
+Tonk, M., Valdés, J. J., Cabezas-Cruz, A., and Vilcinskas, A. (2021). Potent activity
+of hybrid arthropod antimicrobial peptides linked by glycine spacers. Int. J. Mol. Sci.
+22:8919. doi: 10.3390/ijms22168919
+
+Selvaraj, S. P., Lin, K. H., Lin, W. C., You, M. F., Li, T. L., and Chen, J. Y. (2024).
+Rejuvenation of meropenem by conjugation with Tilapia piscidin-4 peptide targeting
+NDM-1 Escherichia coli. ACS Omega 9, 29756–29764. doi: 10.1021/acsomega.4c03352
+
+Torres, M. D. T., Brooks, E. F., Cesaro, A., Sberro, H., Gill, M. O., Nicolaou, C., et al.
+(2024). Mining human microbiomes reveals an untapped source of peptide antibiotics.
+Cell 187, 5453–5467.e15. doi: 10.1016/j.cell.2024.07.027
+
+Serafin, P., Kowalczyk, P., Mollica, A., Stefanucci, A., Laskowska, A. K., Zawadzka, M.,
+et al. (2023). Evaluation of antimicrobial activities against various E. coli strains of a
+novel hybrid peptide-LENART01. Molecules 28:4955. doi: 10.3390/molecules28134955
+
+Trevellin, G. F., Kwag, J., Shui, M. L., Klim, H., Alvarez, V., Darling, L. E. O., et al.
+(2024). Hybrids of membrane-translocating antimicrobial peptides show enhanced
+activity through membrane permeabilization. ACS Med. Chem. Lett. 15, 1918–1924.
+doi: 10.1021/acsmedchemlett.4c00375
+
+Shah, A. B., Cho, H., and Shim, S. H. (2025). Exploring the bioactive landscape:
+Peptides and non-peptides from the human microbiota. NPJ Biofilms Microbiomes
+11:76. doi: 10.1038/s41522-025-00713-x
+
+Tripathi, A. K., Kumari, T., Harioudh, M. K., Yadav, P. K., Kathuria, M., Shukla, P. K.,
+et al. (2017). Identification of GXXXXG motif in Chrysophsin-1 and its implication
+in the design of analogs with cell-selective antimicrobial and anti-endotoxin activities.
+Sci. Rep. 7:3384. doi: 10.1038/s41598-017-03576-1
+
+Shah, A. B., and Shim, S. H. (2025). Human microbiota peptides: Important roles in
+human health. Nat. Prod. Rep. 42, 151–194. doi: 10.1039/d4np00042k
+Shao, H., Zhou, J., Lin, X., Xue, Y., Hong, W., Lin, X., et al. (2023). Bio-inspired
+peptide-conjugated liposomes for enhanced planktonic bacteria killing and biofilm
+eradication. Biomaterials 300:122183. doi: 10.1016/j.biomaterials.2023.122183
+
+van Hoek, M. L. (2014). Antimicrobial peptides in reptiles. Pharmaceuticals 7, 723–
+753. doi: 10.3390/ph7060723
+Vishnepolsky, B., Grigolava, M., Managadze, G., Gabrielian, A., Rosenthal, A., Hurt,
+D. E., et al. (2022). Comparative analysis of machine learning algorithms on the
+microbial strainspecific AMP prediction. Brief Bioinform. 23:bbac233. doi: 10.1093/
+bib/bbac233
+
+Shin, A., Lee, E. Y., Jeon, D., Park, Y. G., Bang, J. K., Park, Y. S., et al. (2015). Peptoidsubstituted hybrid antimicrobial peptide derived from Papiliocin and Magainin 2
+with enhanced bacterial selectivity and anti-inflammatory activity. Biochemistry 54,
+3921–3931. doi: 10.1021/acs.biochem.5b00392
+Sidorczuk, K., Gagat, P., Pietluch, F., Kała, J., Rafacz, D., Bakäła,
+˛
+L., et al. (2022).
+Benchmarks in antimicrobial peptide prediction are biased due to the selection of
+negative data. Brief. Bioinform. 23:bbac343. doi: 10.1093/bib/bbac343
+
+Wang, B., Lin, P., Zhong, Y., Tan, X., Shen, Y., Huang, Y., et al. (2025). Explainable
+deep learning and virtual evolution identifies antimicrobial peptides with activity
+against multidrug-resistant human pathogens. Nat. Microbiol. 10, 332–347. doi: 10.
+1038/s41564-024-01907-3
+
+Silva, A. R. P., Guimarães, M. S., Rabelo, J., Belén, L. H., Perecin, C. J., Farías, J. G., et al.
+(2022). Recent advances in the design of antimicrobial peptide conjugates. J. Mater.
+Chem. B 10, 3587–3600. doi: 10.1039/d1tb02757c
+
+Wang, G. (2020). Bioinformatic analysis of 1000 amphibian antimicrobial peptides
+uncovers multiple length-dependent correlations for peptide design and prediction.
+Antibiotics 9:491. doi: 10.3390/antibiotics9080491
+
+Silva, P. M., Goncalves, S., and Santos, N. C. (2014). Defensins: Antifungal lessons
+from eukaryotes. Front. Microbiol. 5:97. doi: 10.3389/fmicb.2014.00097
+
+Wang, G., Li, X., and Wang, Z. (2016). APD3: The antimicrobial peptide database as
+a tool for research and education. Nucleic Acids Res. 44, D1087–D1093. doi: 10.1093/
+nar/gkv1278
+
+Simons, A., Alhanout, K., and Duval, R. E. (2020). Bacteriocins, antimicrobial
+peptides from bacterial origin: Overview of their biology and their impact against
+multidrug-resistant bacteria. Microorganisms 8:639. doi: 10.3390/microorganisms8050
+639
+
+Frontiers in Microbiology
+
+Wang, G., Vaisman, I. I., and van Hoek, M. L. (2022). Machine learning prediction
+of antimicrobial peptides, in computational peptide science. Methods Mol. Biol. 2405,
+1–37. doi: 10.1007/978-1-0716-1855-4_1
+
+19
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmicb.2026.1670569
+
+Wang, L., Wang, N., Zhang, W., Cheng, X., Yan, Z., and Shao, G. (2022). Therapeutic
+peptides: Current applications and future directions. Signal Transduct. Target. Ther.
+7:48. doi: 10.1038/s41392-022-00904-4
+
+resistance.
+2207
+
+Healthc.
+
+Mater.
+
+12:e2202207.
+
+doi:
+
+10.1002/adhm.20220
+
+Yuan, Z., Kang, J., Wu, S., Dong, A., and Wu, R. (2025). Advances in antimicrobial
+peptide-based biomaterials for combating multidrug-resistant bacterial infections.
+Macromol. Rapid Commun. 46:e2401046. doi: 10.1002/marc.202401046
+
+Wang, S. (2024). E-CLEAP: An ensemble learning model for eÿcient and accurate
+identification of antimicrobial peptides. PLoS One 19:e0300125. doi: 10.1371/journal.
+pone.0300125
+
+Zeiders, S. M., and Chmielewski, J. (2021). Antibiotic-cell-penetrating peptide
+conjugates targeting challenging drug-resistant and intracellular pathogenic bacteria.
+Chem. Biol. Drug Des. 98, 762–778. doi: 10.1111/cbdd.13930
+
+Wang, X., Patil, N. D., Li, F., Li, F., Zhan, H., Schmidt, D. M. A., et al. (2024). PmxPred:
+A data-driven approach for the identification of active polymyxin analogues against
+gram-negative bacteria. Comput. Biol. Med. 168:107681. doi: 10.1016/j.compbiomed.
+2023.107681
+
+Zeng, P., and Cheng, Q. (2022). Hydrophobic-hydrophilic alternation: An eective
+pattern to de novo designed antimicrobial peptides. Curr. Pharm. Des. 28, 3527–3537.
+doi: 10.2174/1381612828666220902124856
+
+Xiao, G., Li, J., and Sun, Z. (2023). The combination of antibiotic and non-antibiotic
+compounds improves antibiotic eÿcacy against multidrug-resistant bacteria. Int. J.
+Mol. Sci. 24:15493. doi: 10.3390/ijms242015493
+
+Zervou, M., Doutsi, E., Pantazis, Y., and Tsakalides, P. (2024). De novo antimicrobial
+peptide design with feedback generative adversarial networks. Int. J. Mol. Sci. 25:5506.
+doi: 10.3390/ijms25105506
+
+Xu, J., Li, F., Li, C., Guo, X., Landersdorfer, C., Shen, H. H., et al. (2023). iAMPCN:
+A deep-learning approach for identifying antimicrobial peptides and their functional
+activities. Brief. Bioinform. 24:bbad240. doi: 10.1093/bib/bbad240
+
+Zhanel, G. G., Mansour, C., Mikolayanko, S., Lawrence, C. K., Zelenitsky, S. A.,
+Ramírez, D., et al. (2024). Cefepime-Taniborbactam: A novel cephalosporin/betalactamase inhibitor combination. Drugs 84, 1219–1250. doi: 10.1007/s40265-02402082-9
+
+Xu, L., Shao, C., Li, G., Shan, A., Chou, S., Wang, J., et al. (2020). Conversion of
+broad-spectrum antimicrobial peptides into species-specific antimicrobials capable
+of precisely targeting pathogenic bacteria. Sci. Rep. 10:944. doi: 10.1038/s41598-02058014-6
+
+Zhang, L., Wei, X., Zhang, R., Petitte, J. N., Si, D., Li, Z., et al. (2019). Design and
+development of a novel peptide for treating intestinal inflammation. Front. Immunol.
+10:1841. doi: 10.3389/fimmu.2019.01841
+
+Yamauchi, R., Kawano, K., Yamaoka, Y., Taniguchi, A., Yano, Y., Takasu, K., et al.
+(2022). Development of Antimicrobial peptide-antibiotic conjugates to improve the
+outer membrane permeability of antibiotics against gram-negative bacteria. ACS
+Infect. Dis. 8, 2339–2347. doi: 10.1021/acsinfecdis.2c00406
+
+Zhang, M., Shan, Y., Gao, H., Wang, B., Liu, X., Dong, Y., et al. (2018). Expression of a
+recombinant hybrid antimicrobial peptide magainin II-cecropin B in the mycelium of
+the medicinal fungus Cordyceps militaris and its validation in mice. Microb. Cell Fact.
+17:18. doi: 10.1186/s12934-018-0865-3
+
+Yan, J., Cai, J., Zhan, B., Wang, Y., Wong, D. F., and Siu, S. W. I. (2022).
+Recent progress in the discovery and design of antimicrobial peptides using
+traditional machine learning and deep learning. Antibiotics 11:1451. doi: 10.3390/
+antibiotics11101451
+
+Zhong, C., Liu, T., Gou, S., He, Y., Zhu, N., Zhu, Y. P., et al. (2019). Design and
+synthesis of new N-terminal fatty acid modified-antimicrobial peptide analogues with
+potent in vitro biological activity. Eur. J. Med. Chem. 182:111636. doi: 10.1016/j.
+ejmech.2019.111636
+
+Yang, H., Wang, L., Yuan, L., Du, H., Pan, B., Lu, K., et al. (2022).
+Antimicrobial peptides with rigid linkers against gram-negative bacteria by targeting
+lipopolysaccharide. J. Agric. Food Chem. 70, 15903–15916. doi: 10.1021/acs.jafc.
+2c05921
+
+Zhong, C., Zhu, N., Zhu, Y. P., Liu, T., Gou, S., Xie, J., et al. (2020). Antimicrobial
+peptides conjugated with fatty acids on the side chain of D-amino acid promises
+antimicrobial potency against multidrug-resistant bacteria. Eur. J. Pharm. Sci.
+141:105123. doi: 10.1016/j.ejps.2019.105123
+
+Yang, S., Kumar, S. D., Kim, E. Y., Min, H. J., Lee, C. W., Shin, S. H., et al.
+(2022). A novel hybrid peptide composed of LfcinB6 and KR-12-a4 with enhanced
+antimicrobial, anti-inflammatory and anti-biofilm activities. Sci. Rep. 12:4365. doi:
+10.1038/s41598-022-08247-4
+
+Zhong, G., Liu, H., and Deng, L. (2024). Ensemble machine learning
+and predicted properties promote antimicrobial peptide identification.
+Interdiscip. Sci. Comput. Life Sci. 16, 951–965. doi: 10.1007/s12539-024-00
+640-z
+
+Yao, L., Guan, J., Xie, P., Chung, C. R., Deng, J., Huang, Y., et al. (2024). AMPActiPred:
+A three-stage framework for predicting antibacterial peptides and activity levels with
+deep forest. Protein Sci. 33:e5006. doi: 10.1002/pro.5006
+
+Zhou, J., Zhang, L., He, Y., Liu, K., Zhang, F., Zhang, H., et al. (2021). An optimized
+analog of antimicrobial peptide Jelleine-1 shows enhanced antimicrobial activity
+against multidrug resistant P. aeruginosa and negligible toxicity in vitro and in vivo.
+Eur. J. Med. Chem. 219:113433. doi: 10.1016/j.ejmech.2021.113433
+
+Yu, H., Wan, R., Qiao, J., and Wei, L. (2023). Multi-CGAN: Deep generative modelbased multiproperty antimicrobial peptide design. J. Chem. Inf. Model. 64, 316–326.
+doi: 10.1021/acs.jcim.3c01881
+
+Zhou, X., Liu, G., Cao, S., and Lv, J. (2025). Deep learning for antimicrobial peptides:
+Computational models and databases. J. Chem. Inf. Model. 65, 1708–1717. doi: 10.
+1021/acs.jcim.5c00006
+
+Yu, L., Shang, Z., Jin, Q., Chan, S. Y., Hong, W., Li, N., et al.
+(2023).
+Antibody-antimicrobial
+conjugates
+for
+combating
+antibiotic
+
+Frontiers in Microbiology
+
+Adv.
+
+20
+
+frontiersin.org
+
+

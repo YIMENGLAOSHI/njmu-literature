@@ -1,0 +1,3266 @@
+# SOURCE: html
+# DOI: 10.3390/jcdd13090472
+# TITLE: Cell-Surface Signatures and Targets of Modulated Vascular Smooth Muscle Cells in Atherosclerosis: From State Identification to Precision Intervention.
+# URL: https://www.mdpi.com/2308-3425/13/9/472
+
+Abstract
+Atherosclerotic plaques contain vascular smooth muscle cell (VSMC)-derived populations that no longer fit a simple contractile-versus-synthetic model. Lineage tracing, single-cell transcriptomics, spatial profiling and multimodal surface-protein measurements now show that VSMC-derived cells occupy heterogeneous lesional states with pathogenic, reversible or plaque-stabilizing properties. This diversity creates a translational bottleneck. Intracellular markers and transcriptomic clusters can define state transitions, but they do not by themselves provide handles for live-cell isolation, molecular imaging, targeted delivery or selective intervention. This narrative review examines how VSMC state discovery can be translated into cell-surface signatures and surface-accessible intervention interfaces. We distinguish state/lineage markers, surface identification and sorting signatures, functional surface interfaces, causally supported candidate targets, and intervention-supported surface targets. Current evidence positions CD29, CD90, CD142, and CD200 primarily as tools for live-cell identification, whereas fibroblast activation protein (FAP) represents the most advanced example of an intervention-supported surface target for the depletion of a disease-associated modulated VSMC state. We propose a state-matched framework in which pathogenic states are selectively depleted, plastic or reversible states are modulated or reprogrammed, and matrix-supportive plaque-stabilizing states are preserved. C-C chemokine receptor type 2 (CCR2), guanylyl cyclase-B/natriuretic peptide receptor 2 (GC-B/NPR2), matrix metalloproteinase 14 (S14), and CD47 span different intermediate levels of therapeutic evidence, from targeted delivery to functional surface modulation and causal intervention, whereas CD36, triggering receptor expressed on myeloid cells 2 (TREM2), and integrins remain constrained by incomplete cell-state or lineage specificity. Major barriers include human protein-level and surface validation, state specificity, spatial accessibility and direct therapeutic testing.
+Keywords:
+vascular smooth muscle cell
+;
+atherosclerosis
+;
+cell surface marker
+;
+phenotypic modulation
+;
+CITE-seq
+;
+targeted delivery
+;
+plaque stability
+;
+FAP
+;
+CD200
+;
+CD47
+1. Introduction
+Atherosclerotic plaques are shaped not only by lipid deposition and immune inflammation but also by the capacity of vascular smooth muscle cells (VSMCs) to change state [
+1
+,
+2
+,
+3
+]. Classical pathology emphasized the migration of medial VSMCs into the intima, proliferation, extracellular matrix production and fibrous cap formation [
+4
+]. Later work reframed this process as phenotypic switching, in which contractile markers decline and synthetic, osteogenic, inflammatory or foam-cell-like features emerge [
+5
+,
+6
+]. More recent lineage-tracing and single-cell studies have sharpened the issue: lesional VSMC-derived cells are heterogeneous, and their contribution to plaque fate depends on which state they enter, where they are located and whether they can return to a stabilizing program [
+7
+,
+8
+,
+9
+,
+10
+].
+This state heterogeneity matters because modulated VSMCs are not intrinsically harmful. Some VSMC-derived cells contribute collagen and extracellular matrix that help maintain fibrous cap integrity [
+8
+,
+11
+]. Others acquire lipid-loaded, inflammatory, matrix-degrading or senescent features that may enlarge the necrotic core, amplify inflammation or weaken plaque structure [
+7
+,
+12
+]. A therapeutic strategy that treats all modulated VSMCs as targets for removal would therefore risk eliminating cells that contribute to plaque stability. The central problem is not whether VSMCs switch phenotype but whether specific VSMC states can be identified, accessed and manipulated without damaging protective VSMC-derived populations.
+Single-cell RNA sequencing has transformed the ability to define VSMC states. It can resolve contractile, fibromyocyte-like, chondromyocyte-like, fibroblast-like, proliferative and foam-cell-like clusters, and it can reconstruct transcriptional trajectories from contractile to modulated states [
+8
+,
+9
+,
+13
+]. However, transcriptional state definitions do not automatically solve translational access. A state can be recognized by RNA yet lack a validated protein marker. A protein can be expressed yet remain intracellular or non-specific [
+10
+]. A cell-surface marker can enable sorting yet have no causal role in disease [
+10
+]. A functional receptor can regulate state yet be shared by immune cells or endothelial cells [
+14
+,
+15
+]. These distinctions are not semantic. They determine whether a molecule should be described as a state/lineage identification marker, a surface identification/sorting signature, a functional surface interface, a causally supported candidate target, or an intervention-supported surface target.
+This review focuses on that translational interface. It is not intended as another general review of VSMC phenotypic switching. Instead, it asks how transcriptionally and spatially defined VSMC states can be converted into surface-accessible identities that support live-cell identification, imaging, targeted delivery and selective intervention. There is an organizing axis: VSMC state heterogeneity → state identification → cell-surface signature → live-cell accessibility → therapeutic actionability → selective intervention → plaque fate. Throughout the review, we apply a translational evidence framework that distinguishes several complementary dimensions, including molecular localization, cellular/state specificity, mechanistic causality, human lesion validation, and therapeutic intervention. These dimensions are complementary rather than strictly ordinal: RNA expression does not establish protein expression or cell-surface localization; surface localization does not establish state specificity; human lesion association does not establish causality; and systemic intervention does not necessarily establish a VSMC-intrinsic mechanism.
+Pathogenic VSMC states with evidence of promoting plaque inflammation, foam-cell burden or matrix destabilization may be candidates for selective depletion [
+16
+,
+17
+,
+18
+]. Plastic or reversible states may be better suited to modulation or reprogramming [
+19
+]. Protective, matrix-producing or plaque-stabilizing states should be preserved [
+20
+]. This deplete-modulate/reprogram-preserve logic provides a more precise alternative to the simple idea that VSMC modulation should be blocked or that modulated VSMCs should be eliminated. The overall translational framework from VSMC state heterogeneity to surface-guided precision intervention is summarized in
+Figure 1
+.
+Figure 1.
+From VSMC states to surface-guided precision targeting. Arrows indicate conceptual relationships; colors distinguish different VSMC states and therapeutic strategies.
+Literature Search and Evidence Selection
+This narrative review was informed by a focused literature search of PubMed and Web of Science covering studies available from database inception through August 2026. Searches used combinations of terms related to vascular smooth muscle cells, atherosclerosis, phenotypic modulation, lineage tracing, single-cell and multimodal profiling, cell-surface markers, targeted delivery, and the individual candidate molecules discussed in this review. Recent mechanistic, single-cell, spatial, and intervention studies were prioritized, while earlier landmark studies were retained where necessary to provide conceptual context. Reference lists of key primary studies and recent reviews were also screened to identify additional relevant reports.
+Priority was given to peer-reviewed original studies providing lineage-resolved evidence, human plaque data, multimodal transcript–protein profiling, direct surface or spatial validation, cell-specific genetic evidence, or in vivo therapeutic intervention. Reviews were used primarily for contextualization and citation tracking, whereas preprints were not used as the sole basis for target-level classification. Studies were considered for inclusion when they directly informed VSMC state identification, lineage attribution, surface accessibility, functional regulation, or therapeutic intervention in atherosclerosis. Studies without clear relevance to VSMC biology or atherosclerosis were excluded, whereas studies with insufficient evidence to support a specific target-level claim were not used as the basis for that classification. Because this is a narrative rather than a systematic review, study selection was guided by relevance to the predefined translational framework rather than by a formal systematic-review protocol.
+2. Conceptual Basis: From VSMC State Heterogeneity to Surface Accessibility
+2.1. VSMC State Heterogeneity and Loss of Traditional Markers
+Traditional VSMC identity has often been defined by markers such as ACTA2, MYH11, transgelin (TAGLN) and calponin 1 (CNN1) [
+21
+]. These markers remain useful for contractile identity, but they become less reliable once VSMCs enter diseased lesions [
+22
+]. Lineage-tracing studies have shown that many VSMC-derived plaque cells downregulate canonical smooth muscle genes and adopt features that overlap with fibroblasts, chondrocytes, macrophages or foam cells [
+23
+,
+24
+]. This loss of marker fidelity creates a persistent interpretation problem. If a cell no longer expresses MYH11 or ACTA2, it may be mistaken for a non-VSMC lineage unless its ancestry is tracked [
+25
+].
+Lineage tracing has therefore become essential for understanding VSMC contribution to plaques [
+7
+,
+26
+,
+27
+]. It has revealed that VSMC-derived cells contribute substantially to lesional cell populations that would be misclassified by canonical markers alone [
+28
+,
+29
+]. At the same time, lineage tracing has also exposed disagreement. Estimates of VSMC-to-macrophage-like transition vary depending on reporter system, digestion strategy, autofluorescence control, fluorescence-activated cell sorting (FACS) gating and transcript thresholding [
+4
+,
+8
+,
+30
+,
+31
+]. Multimodal profiling studies that combine lineage reporters, transcriptomes and surface proteins suggest that bona fide VSMC-derived macrophage-like cells may be less frequent than some earlier interpretations implied, while VSMC-derived fibromyocyte-like, chondromyocyte-like and foam-cell-like states remain robust features of advanced disease [
+32
+,
+33
+].
+The implication is that intracellular or lineage markers define origin and state, but they do not by themselves provide a therapeutic handle. ACTA2 and MYH11 can help identify contractile programs [
+34
+,
+35
+]; Kruppel-like factor 4 (KLF4) can mark a regulatory transition [
+36
+], and lineage reporters can establish ancestry in mice. None of these is naturally suited for live-cell surface sorting or targeted delivery in human disease [
+37
+]. A translation-oriented VSMC review must therefore move from “what state is present?” to “which state can be accessed at the cell surface?”
+A second implication is that state names should not be treated as fixed cell types [
+38
+]. A fibromyocyte-like cell, a chondromyocyte-like cell and a foam-cell-like state associated with VSMC lineage are operational states defined by a combination of lineage, transcriptome, protein expression, spatial location and disease context [
+20
+]. These states may overlap, interconvert or represent different points along a trajectory rather than terminal identities [
+39
+,
+40
+]. A summary of representative disease-associated VSMC states across studies, including their species, vascular beds, evidence basis, defining markers, spatial distribution, and inferred biological functions, is provided in
+Table 1
+. This context is essential because surface targeting requires more than simply naming a cluster. The target must be present on the relevant state at the relevant disease stage, remain accessible in intact tissue, and distinguish the intended state from neighboring protective or unrelated cells [
+41
+]. Without these filters, a state marker may become a misleading therapeutic label.
+Table 1.
+Representative disease-associated VSMC states reported across species, vascular contexts, and disease settings.
+2.2. Why the Cell Surface Is the Translational Interface
+VSMC phenotypic switching is governed by an interconnected regulatory network involving extracellular matrix remodeling, growth factor signaling, inflammatory pathways, and metabolic regulation [
+46
+,
+47
+]. Among these mechanisms, extracellular matrix remodeling represents a critical component of VSMC phenotypic modulation. Matrix metalloproteinases (MMPs), particularly MMP2 and MMP9, have been implicated in extracellular matrix turnover, VSMC migration, and the transition from a contractile phenotype toward synthetic, secretory, and matrix-remodeling states during vascular injury and atherosclerosis [
+48
+,
+49
+,
+50
+,
+51
+]. By modifying the extracellular environment and cell–matrix interactions, MMP activity contributes to the generation of disease-associated VSMC phenotypes [
+51
+]. Transforming growth factor-β1 (TGF-β1) represents another major regulatory axis of VSMC plasticity, integrating extracellular signals with SMAD-dependent and non-SMAD pathways to regulate contractile marker expression, extracellular matrix production, and fibroblast-like transition [
+52
+,
+53
+]. In addition, reduced vitamin D signaling has been associated with vascular remodeling and VSMC dysfunction, potentially affecting proliferation, inflammation, extracellular matrix homeostasis, and phenotypic stability [
+54
+,
+55
+]. Together, these regulatory mechanisms contribute to heterogeneous VSMC states and highlight the need for surface-accessible markers to identify and selectively target disease-relevant populations.
+The cellular lipid bilayer membrane is the point at which cell identity becomes accessible. Cell-surface molecules can be recognized by antibodies, ligands, peptides, nanoparticles, engineered immune effectors and imaging tracers [
+56
+,
+57
+]. They can support fluorescence-activated cell sorting, mass cytometry, cellular indexing of transcriptomes and epitopes by sequencing (CITE-seq), in situ imaging, targeted RNA delivery or receptor modulation [
+58
+]. This accessibility explains why surface biology is a key bridge between single-cell discovery and clinical translation.
+However, surface accessibility has several layers. A transcript must be translated, and the protein must reach the cell surface. Surface localization must be demonstrated in the relevant state, species and lesion stage. Its expression must be sufficiently selective to avoid harming protective VSMCs or other vascular cells. Finally, for therapeutic use, perturbing the molecule must change disease biology in a beneficial way. A molecule can satisfy one layer and fail the next [
+59
+]. CD200 and CD29/CD90/CD142 illustrate the value of surface markers for identification [
+33
+]. Fibroblast activation protein (FAP) illustrates how a state-enriched surface protein can become a depletion handle in preclinical therapy [
+16
+,
+60
+]. CD36 and triggering receptor expressed on myeloid cells 2 (TREM2) illustrate the danger of overextending macrophage or foam-cell biology into VSMC-selective targeting [
+61
+,
+62
+].
+2.3. From Surface Marker to Therapeutic Target: A Translational Evidence Framework
+For claim calibration, this review uses five translational evidence categories, which are each defined by a minimum evidentiary criterion. 1. State/lineage identification markers define VSMC origin or cellular state but do not require demonstrated surface accessibility. 2. Surface identification/sorting signatures require evidence supporting surface-protein expression and utility for live-cell identification or sorting but do not require evidence of therapeutic causality. 3. Functional surface interfaces require evidence supporting a surface-associated or membrane-localized role together with experimental evidence linking the molecule to VSMC phenotype, signaling, or plaque-relevant cellular function. 4. Causally supported candidate targets require perturbational evidence supporting a causal role in VSMC biology or plaque-relevant outcomes with cell- or lineage-restricted genetic evidence considered particularly informative; direct therapeutic targeting of the surface molecule is not required. 5. Intervention-supported surface targets require the direct targeting or exploitation of a surface-accessible molecule or surface-defined population in vivo with demonstrated plaque-relevant therapeutic effects.
+Complementary human lesion-level evidence strengthens, but is not by itself sufficient for, assignment to this category.
+In parallel with these evidence categories, we distinguish the translational role of a molecule or intervention. A surface marker identifies a cellular state or population but need not have a causal role in disease. A targeting handle is a surface-accessible molecule exploited for recognition or delivery without requiring that its direct perturbation alters VSMC biology. A causative therapeutic target is a molecule whose direct perturbation modifies VSMC phenotype or plaque-relevant outcomes. A therapeutic cargo is the delivered effector responsible for the intended biological reprogramming or therapeutic response.
+Importantly, the 1–5 framework represents translational positioning rather than a strictly ordinal ranking of overall evidence strength. Progression from 1 to 5 reflects increasing proximity from state identification to surface-directed therapeutic application, but assignment to a later category does not necessarily indicate stronger evidence across every dimension. For example, cell-specific genetic perturbation may provide stronger evidence of VSMC-intrinsic causality than a systemic pharmacological intervention, whereas the latter may provide greater evidence of therapeutic tractability without establishing a VSMC-specific mechanism. Candidates should therefore also be evaluated across complementary dimensions, including surface localization, cellular/state specificity, mechanistic causality, human lesion validation, and direct intervention evidence. The progression from state/lineage identification to surface accessibility, functional relevance, causal support, and intervention-supported targeting is illustrated in
+Figure 2
+.
+Figure 2.
+Translational evidence framework for VSMC surface markers and candidate targets in atherosclerosis. The arrow indicates increasing proximity to surface-directed therapeutic application; panel colors are used for visual distinction only.
+3. Cell-Surface Signatures for Identifying Modulated VSMCs
+3.1. From Single-Cell Transcriptomics to Surface-Protein Validation
+Single-cell transcriptomics provides the discovery layer for VSMC heterogeneity, but surface-protein validation is needed before transcriptional states can be isolated as live cells [
+16
+]. CITE-seq and related multimodal approaches address this gap by measuring transcriptomes and surface epitopes in the same cell [
+32
+,
+63
+]. In human carotid plaques, high-dimensional single-cell multimodal profiling linked transcriptional SMC/fibroblast-like states to surface proteins and supported the construction of flow cytometry panels for plaque-cell isolation [
+10
+,
+64
+]. In mouse lineage-tracing plaques, CITE-seq combined with rigorous VSMC ancestry assignment also identified surface markers that persist after VSMC modulation [
+13
+].
+The significance of these studies is not merely technical. They show that VSMC states discovered by RNA can be translated into viable-cell workflows [
+65
+]. This changes what can be asked experimentally. Instead of inferring state from dissociated transcriptomes alone, investigators can isolate putative VSMC-derived populations, test their function, culture them, expose them to therapeutic agents or map their spatial distribution [
+64
+,
+65
+,
+66
+]. This is the first step toward precision intervention, but it remains an identification step [
+26
+]. It should not be confused with evidence that the same markers are therapeutic targets [
+67
+].
+3.2. CD29–CD90–CD142: From Transcriptomic State to Live-Cell Sorting
+The CD29/ITGB1-CD90/THY1-CD142/F3 combination is best positioned as a surface signature for live-cell identification and sorting [
+10
+]. Human plaque multimodal profiling used surface-protein information to distinguish SMC-derived and fibroblast-like populations [
+20
+], and the CD29/CD142/CD90 panel provided a practical route to isolate these cells [
+10
+]. CD90 has also been associated with non-contractile or modulated VSMC states in human lesions and lineage-traced mouse plaques, supporting its relevance to VSMC modulation [
+68
+]. CD142/F3 is a central component of tissue-factor–initiated coagulation, raising potential safety and specificity concerns for indiscriminate systemic targeting [
+69
+,
+70
+].
+This distinction matters. The panel is valuable because it addresses a methodological bottleneck: how to recover modulated VSMC-derived cells after contractile markers have declined. It does not prove that CD29, CD90 or CD142 individually drive plaque progression. Nor does it establish that targeting these molecules would selectively remove pathogenic VSMCs. CD29/ITGB1 is a beta1-integrin subunit within extracellular-matrix adhesion signaling in VSMCs rather than a VSMC-specific therapeutic marker [
+71
+]; CD90 is not unique to VSMCs [
+72
+]; and CD142/F3 has coagulation-related functions that could create systemic risk if targeted indiscriminately [
+73
+]. The appropriate language is therefore “surface sorting signature” or “live-cell identification panel”—not “therapeutic target set”.
+3.3. CD200: A Persistent Surface Lineage Marker for VSMC-Derived Cells
+CD200 provides a complementary solution. Multimodal profiling identified CD200 as a cell-surface lineage marker of VSMCs and VSMC-derived cells in atherosclerosis [
+33
+]. The key value of CD200 is persistence [
+33
+]. Because modulated VSMC-derived cells may lose contractile markers, a surface marker that remains detectable across VSMC-derived populations can support lineage-informed identification and isolation [
+74
+].
+CD200 is therefore most useful in the identification layer of the translational pipeline. It helps answer “which cells are VSMC-derived?” and supports live-cell workflows, particularly when combined with exclusion markers such as CD31 and CD45 [
+17
+,
+33
+]. Its VSMC-specific therapeutic relevance remains uncertain, because current evidence supports CD200 primarily as a marker of VSMC-derived plaque cells rather than as a causally validated regulator of plaque progression. Accordingly, CD200 is better regarded as a surface lineage/state marker than as a validated VSMC therapeutic target [
+75
+].
+3.4. Combinatorial Signatures for VSMC State Separation
+No single marker is likely to capture the full diversity of modulated VSMC states [
+76
+]. Atherosclerotic plaques contain cells with overlapping stromal, inflammatory, chondrogenic and lipid-loaded features [
+38
+,
+77
+]. Many surface molecules are shared across VSMCs, fibroblasts, macrophages, endothelial cells or immune cells [
+78
+]. Combinatorial signatures therefore provide a more realistic strategy than single-marker definitions. A panel can combine positive markers for VSMC-derived states, negative markers to exclude immune or endothelial lineages, and state-enriched proteins that distinguish biologically distinct or disease-relevant programs.
+The move from single markers to combinations also reduces overinterpretation. CD90 alone may enrich for a modulated VSMC population in one context but does not uniquely define a single VSMC state across datasets. CD36 may reflect lipid uptake in both macrophages and VSMC-derived foam cells [
+79
+,
+80
+]. TREM2 strongly marks lipid-associated macrophage states and has also been implicated experimentally in SMC foam-cell formation, although its expression is not uniform across lineage-traced SMC-derived foamy populations [
+77
+,
+81
+,
+82
+]. A combinatorial panel could help determine whether these molecules occur on a VSMC-derived background, in a specific plaque region, and at a disease stage where intervention would be meaningful.
+Combinatorial signatures also make it possible to separate technical identification from biological interpretation [
+78
+]. For example, a panel may be optimized to recover viable cells with high purity even if none of its markers is individually causal. This is a strength, not a weakness, when the goal is sorting [
+83
+]. The same panel may be inappropriate for therapy because each component has broad expression or essential functions outside the target state [
+84
+]. In practice, the first generation of VSMC surface signatures should be viewed as enabling technology: they permit the purification, culture, perturbation and spatial validation of cells that were previously accessible mainly through transcriptomic inference.
+3.5. FAP: From Surface-State Identification to Therapeutic Actionability
+FAP currently provides one of the clearest examples of progression from surface-state identification to preclinical therapeutic actionability. A recent human coronary artery disease atlas identified FAP-enriched modulated SMC populations within disease-associated neointimal plaque niches [
+16
+,
+85
+]. Unlike CD200 or CD29/CD90/CD142, whose current value is primarily identification or sorting, FAP provides a surface-accessible handle that has also been directly exploited in preclinical therapeutic intervention. Thus, FAP illustrates how a surface state marker can progress beyond identification when supported by intervention evidence [
+16
+,
+86
+].
+However, although lineage-tracing studies indicate that plaque FAP-positive cells are predominantly derived from Myh11-positive VSMCs, the relative contribution of other FAP-expressing stromal populations to the therapeutic response cannot be completely excluded.
+3.6. From Single Markers to Surface Identity
+The main lesson from
+Section 3
+is that surface identity is layered. CD29/CD90/CD142 and CD200 address the problem of identifying and isolating VSMC-derived cells after transcriptional reprogramming, whereas FAP provides preclinical proof-of-concept that a disease-associated surface state can also become therapeutically actionable. These examples should not be collapsed into a single category. Identification markers provide experimental access, whereas therapeutic targets require additional causal and intervention-level evidence. Together, these observations support a translational evidence framework for interpreting VSMC surface biology rather than a simple catalog of markers [
+87
+].
+4. From Cell-Surface Identity to Selective Intervention and Plaque-Fate Modification
+4.1. FAP: Selective Depletion of Pathogenic VSMC States
+FAP-directed immunotherapy provides the best-developed preclinical example of selective depletion based on a VSMC-associated surface state [
+88
+]. Human plaque profiling identifies FAP-enriched modulated SMC populations, while FAP-directed bispecific T-cell engager (BiTE) therapy reduces atherosclerotic plaque burden in mouse models [
+16
+]. Together, these findings provide proof-of-concept that a surface-defined VSMC state can progress from identification to direct therapeutic intervention.
+Importantly, this strategy should not be generalized to all modulated VSMCs. VSMC modulation is not uniformly detrimental, because some VSMC-derived populations contribute extracellular matrix, collagen deposition and fibrous-cap formation and may therefore support plaque stability [
+89
+,
+90
+]. The therapeutic objective is consequently the selective depletion of a disease-associated FAP-positive population rather than the broad suppression of VSMC phenotypic modulation.
+FAP targeting nevertheless retains important translational limitations. FAP is not restricted to atherosclerotic VSMCs and is also expressed by activated fibroblastic and other stromal populations [
+91
+,
+92
+], raising potential off-target depletion and tissue-remodeling concerns [
+88
+,
+93
+]. Importantly, although lineage-tracing studies have provided evidence that FAP-positive plaque populations include Myh11-positive VSMC-derived cells, available intervention studies do not fully resolve whether the therapeutic benefit of FAP-directed depletion is specifically attributable to the elimination of VSMC-derived FAP-positive cells or also involves other FAP-expressing stromal populations. Thus, the depletion of non-VSMC FAP-positive stromal populations remains a potential off-target effect. Moreover, reduction in plaque burden alone does not establish improved plaque stability; the effects of FAP-directed intervention on collagen content, fibrous-cap integrity, lesion composition, and the preservation of non-target stromal populations and VSMC-derived populations potentially involved in matrix maintenance require further evaluation. FAP is therefore best regarded as an intervention-supported, preclinical surface target for disease-associated FAP-positive plaque populations rather than a definitively validated VSMC-specific therapeutic target.
+4.2. Surface-Directed Delivery: CCR2-Targeted miR-145 as Reprogramming
+C-C chemokine receptor type 2 (CCR2)-targeted microRNA-145 (miR-145) micelles represent a different therapeutic mode [
+94
+]. Here, the goal is not depletion but rather the delivery of a phenotypic reprogramming cargo. miR-145 is a central regulator of contractile VSMC identity, and reduced miR-145 is associated with VSMC modulation. Monocyte chemoattractant protein-1 (MCP-1) peptide-functionalized micelles were designed to exploit CCR2 expression on synthetic VSMCs to deliver miR-145, restore contractile features and suppress atherosclerotic progression in apolipoprotein E (ApoE)-deficient mice [
+19
+].
+This strategy fits a “plastic/reversible state → modulate/reprogram” model, treating VSMC modulation as potentially reversible rather than terminally pathogenic. It also separates the surface handle from the therapeutic cargo: CCR2 provides cellular access, whereas miR-145 provides the reprogramming signal. This distinction is important because CCR2 is not VSMC-specific [
+95
+]. In addition to synthetic VSMCs, CCR2 is expressed by activated endothelial cells and myeloid populations, creating the potential for uptake outside the intended VSMC compartment [
+96
+]. The evidence therefore supports CCR2-targeted miR-145 delivery as a disease-directed reprogramming strategy but not as a VSMC-selective receptor therapy.
+Accordingly, CCR2 should be interpreted as a targeting handle rather than a causative VSMC therapeutic target, whereas miR-145 represents the therapeutic cargo responsible for phenotypic reprogramming.
+4.3. Functional and Causally Supported Surface Interfaces
+4.3.1. GC-B/NPR2 and the CNP/cGMP Axis
+Guanylyl cyclase-B/natriuretic peptide receptor 2 (GC-B/NPR2) is a functional surface receptor that links extracellular C-type natriuretic peptide (CNP) to intracellular cyclic guanosine monophosphate (cGMP) signaling [
+97
+]. Single-cell analysis combined with live-cell cGMP imaging identified the C-type natriuretic peptide/guanylyl cyclase-B/cGMP (CNP/GC-B/cGMP) axis as a marker and regulator of modulated VSMCs in atherosclerosis. Importantly, this approach assessed receptor activity rather than expression alone. Modulated VSMCs showed altered natriuretic-peptide responsiveness, and SMC-specific loss of GC-B increased chondrocyte-like plaque-cell states, providing cell-specific causal evidence that GC-B signaling can influence VSMC phenotypic modulation [
+22
+].
+The current evidence therefore supports GC-B/NPR2 primarily as a functional surface interface for state modulation, with emerging cell-specific causal support, rather than as an intervention-supported surface target. Human validation remains limited, particularly at the protein level, because reliable single-cell tissue detection of GC-B is technically challenging [
+22
+]. Moreover, natriuretic-peptide receptor expression and functional responsiveness can be altered by VSMC isolation and culture, emphasizing the importance of experimental context [
+98
+]. Although the pathway-level manipulation of CNP/cGMP signaling supports biological relevance [
+99
+], direct VSMC-specific GC-B intervention in human atherosclerosis remains unvalidated.
+GC-B/NPR2 also illustrates a broader principle of surface-receptor biology: a receptor may be valuable because its activity reports and regulates a reversible cellular state rather than because it uniquely identifies a lineage. In this setting, the therapeutic concept is the modulation of receptor signaling rather than the depletion of receptor-positive cells. Functional assays are therefore particularly important [
+100
+], because receptor transcript abundance at a single time point may not accurately reflect ligand responsiveness or downstream signaling capacity [
+101
+].
+4.3.2. MMP14 as a Membrane-Associated Regulator of SMC State
+Matrix metalloproteinase 14 (MMP14), also known as MT1-MMP, is a membrane-type metalloproteinase that can regulate extracellular matrix remodeling, migration and signaling [
+102
+]. Adult SMC-specific Mmp14 deletion in Ldlr-deficient mice reduced atherosclerosis progression, enhanced regression and shifted SMC populations away from foam-cell-like states, while human coronary fibroatheromas showed increased SMC-associated MMP14 expression [
+24
+]. Additional vascular evidence shows that MMP14 regulates VSMC signaling through LRP6 shedding, linking its cell-surface proteolytic activity to proliferative and migratory responses [
+103
+]. Together, these findings provide strong support for MMP14 as a VSMC-relevant membrane-associated interface with cell-specific causal evidence in atherosclerosis.
+MMP14 therefore reaches the level of a causally supported candidate target. It has human plaque protein relevance, adult SMC-specific genetic evidence and plaque outcome data. The principal unresolved issues are pharmacological selectivity and therapeutic window. Historically, broad-spectrum MMP inhibitors showed limited clinical benefit and dose-limiting musculoskeletal toxicity, underscoring the need for target-selective inhibition rather than implicating MMP14 specifically [
+104
+]. MMP14 also functions in multiple cell types and tissue-remodeling contexts, creating an additional requirement for cell- and context-selective intervention [
+102
+]. Accordingly, MMP14 is best positioned as a high-priority causally supported candidate target for modulating disease-associated SMC state transitions rather than as a clinically validated surface-directed therapy.
+4.3.3. ChemR23 as a Context-Dependent VSMC-Preserving Receptor
+Chemerin chemokine-like receptor 1 (ChemR23/CMKLR1) illustrates why the cellular compartment matters in surface-receptor biology [
+105
+]. A recent VSMC-focused study showed that non-hematopoietic ChemR23 deficiency increased lesion size, lesional VSMC proliferation and VSMC foam-cell accumulation, while human plaque analyses showed higher CMKLR1 expression in contractile VSMCs. In cultured human aortic SMCs, ChemR23 inhibition promoted synthetic and macrophage-like features, increased proliferation and cholesterol uptake, whereas agonist signaling counteracted several of these responses [
+67
+].
+These findings support ChemR23 as a context-dependent functional receptor that may help preserve contractile VSMC identity and restrain foam-cell-like switching [
+106
+]. However, ChemR23 also functions in immune compartments, particularly in macrophages and other myeloid cells, and its biological effects depend on both cellular context and ligand environment [
+107
+,
+108
+]. Systemic targeting could therefore act through several cell populations rather than VSMCs alone [
+105
+]. ChemR23 is therefore best classified as a functional surface interface with compartment-level causal support and candidate therapeutic potential rather than as a causally validated VSMC-specific therapeutic target.
+4.3.4. CD47: A VSMC-Relevant Surface Checkpoint
+CD47 functions as a “do not eat me” signal that regulates efferocytosis through interactions with signal regulatory protein alpha (SIRPα) on phagocytes. In atherosclerosis, systemic CD47 blockade has been linked to improved efferocytosis and plaque benefit, but that evidence alone does not prove VSMC-specific action [
+109
+]. Newer work strengthens the VSMC case: SMC-specific Cd47 deletion suppresses atherosclerosis, reduces macrophage burden and necrotic area, and increases the efferocytosis of apoptotic VSMCs, while CD47 knockdown in human VSMCs counteracts thrombospondin-1-induced dedifferentiation [
+15
+]. Together, these findings support a model in which VSMC CD47 limits the clearance of apoptotic VSMCs and may thereby contribute to necrotic-core expansion and plaque-destabilizing features [
+110
+].
+CD47 can therefore be classified as a causally supported candidate target with a VSMC-relevant surface-checkpoint function. The appropriate therapeutic claim remains bounded. Genetic deletion in SMCs supports causality, and human VSMC experiments support cell relevance [
+111
+]. Yet systemic CD47 blockade affects multiple cell types and may cause on-target hematologic toxicity [
+112
+]. Within a VSMC-directed framework, CD47 therefore remains better classified as a causally supported candidate target rather than an intervention-supported VSMC surface target of the type represented by FAP.
+The CD47 example is useful because it separates three related but distinct therapeutic ideas. One idea is to block CD47 systemically to restore phagocytosis within plaques [
+12
+,
+110
+]. A second is to reduce CD47 signaling within VSMCs to limit maladaptive phenotypic change and improve the clearance of apoptotic VSMCs. A third is to deliver a VSMC-selective CD47 intervention only to a pathological surface-defined state. The first has broader anti-CD47 precedent, the second is supported by emerging VSMC-specific genetic evidence, whereas the third remains largely conceptual. These intervention levels should not be conflated when evaluating the translational maturity of VSMC-selective CD47 targeting [
+113
+,
+114
+].
+4.3.5. CD36-TREM2: Lipid Uptake, Foam-Cell States and Lineage Ambiguity
+CD36 is a scavenger receptor that mediates modified-lipoprotein uptake. VSMC-derived foam cells contribute to the lipid-laden plaque-cell compartment, and recent studies directly implicate CD36 expression and membrane trafficking in VSMC foam-cell formation [
+18
+,
+74
+]. Older human work identified a smooth-muscle-associated CD36 transcript variant in cultured human VSMCs and atherosclerotic plaques, and antisense inhibition reduced oxidized low-density lipoprotein (oxLDL) uptake [
+115
+]. More recent work linked Axin interactor, dorsalization associated (AIDA) to CD36 membrane translocation, VSMC-derived foam-cell formation and plaque burden [
+18
+]. Taken together, these findings support CD36 as a functional lipid-uptake interface in VSMCs.
+TREM2 requires greater caution. Importantly, a foam-cell phenotype should not be equated with lineage identity; lipid loading or the expression of macrophage-associated genes does not by itself establish VSMC origin [
+10
+]. TREM2 promotes cholesterol uptake and foam-cell formation through mechanisms that include CD36 regulation with experimental evidence involving both macrophages and SMCs [
+81
+]. This creates a mechanistic bridge between TREM2 and CD36 but does not establish TREM2 as a VSMC-selective target. TREM2-positive foam-cell populations are prominent within the myeloid compartment of human atherosclerotic plaques [
+10
+,
+116
+]. Accordingly, TREM2 is best regarded as a macrophage-overlapping foam-cell interface, while current evidence is insufficient to support VSMC-selective therapeutic targeting.
+4.3.6. TRPV1 and Channel-Based Intervention
+Transient receptor potential vanilloid 1 (TRPV1) is a surface ion channel that has been explored as an intervention-accessible pathway in vascular disease. Recent studies further support a functional role for TRPV1 in regulating VSMC proliferation, migration and phenotypic behavior [
+117
+]. Copper sulfide nanoparticles acting as a photothermal switch for TRPV1 signaling attenuated atherosclerosis in preclinical models [
+118
+]. More recent genetic evidence also indicates that the loss of TRPV1 aggravates experimental atherosclerosis and plaque instability, although these effects are not VSMC-specific [
+119
+].
+The evidence is intriguing but remains preclinical. TRPV1 lacks strong human plaque validation as a VSMC-state-specific surface target, and nanoparticle-based photothermal delivery introduces additional translational barriers [
+120
+].
+4.3.7. Integrins: Adhesion Interfaces Rather than Single Targets
+Integrins are central to VSMC adhesion, migration, matrix sensing and phenotype regulation. They are natural surface interfaces because they connect extracellular matrix composition to intracellular signaling [
+71
+]. Recent studies further show that fibronectin-dependent integrin signaling can regulate VSMC phenotypic and inflammatory programs in atherosclerotic lesions, while β1- and αVβ3-containing integrins link matrix remodeling to focal adhesion kinase (FAK), phosphoinositide 3-kinase (PI3K) and related signaling pathways [
+121
+,
+122
+]. However, integrins as a broad class are too heterogeneous and widely distributed to be treated as a single precision target.
+Integrins should therefore be interpreted as heterodimer- and context-dependent functional surface interfaces whose therapeutic relevance depends on the specific heterodimer, VSMC state, lesion compartment and delivery mode.
+Table 2
+summarizes the translational evidence categories, functional roles, and major evidence boundaries of the representative surface markers and candidate targets discussed above.
+Table 2.
+Translational evidence categories of representative VSMC surface markers and candidate targets in atherosclerosis.
+4.4. Plaque Burden, Lesion Composition and Fibrous-Cap Integrity
+Surface-directed VSMC intervention should not be judged only by plaque size. Some interventions may reduce lesion area by suppressing foam-cell formation or inflammatory expansion. Others may alter cellular composition without dramatically changing total plaque burden. FAP-directed depletion, MMP14 deletion, CCR2-miR-145 delivery, TRPV1 activation and ChemR23 modulation all affect plaque biology through different routes. The more meaningful question is whether these changes shift plaques toward a composition associated with greater stability [
+40
+].
+For pathogenic states, depletion may reduce harmful stromal-inflammatory programs. For plastic states, reprogramming may restore contractile or matrix-supportive functions. For protective states, preservation may be more important than suppression [
+89
+]. This is why a surface target’s effect on plaque composition must be interpreted together with its effect on fibrous cap structure, lipid burden, inflammation, necrosis and calcification [
+123
+].
+VSMCs are central to fibrous cap formation and collagen production [
+124
+]. A therapy that reduces VSMC-derived pathogenic cells but also removes cap-supporting cells could increase risk even if plaque area declines [
+125
+]. MMP14 and FAP illustrate the importance of this balance. Adult SMC-specific MMP14 deletion reduced plaque progression, enhanced regression and shifted SMC composition toward fibroblast-like and away from foam-cell-like states, suggesting that disease-promoting SMC programs can be restrained without indiscriminate loss of the SMC compartment [
+24
+]. FAP-directed depletion requires careful interpretation because FAP-positive cells may include activated fibroblastic and other stromal populations involved in matrix remodeling.
+For FAP-directed depletion in particular, reduced plaque burden should not be interpreted as evidence of improved plaque stability in isolation [
+16
+]. Therapeutic evaluation should also consider collagen content, fibrous-cap thickness and integrity, necrotic-core characteristics, and the overall cellular composition of the residual plaque. Whether these plaque features are preserved or improved after FAP-directed intervention requires further investigation.
+The cap-focused endpoint is therefore essential. A precision VSMC therapy should not simply reduce VSMC number. It should reduce the harmful state while preserving or restoring matrix-producing, cap-stabilizing programs [
+126
+].
+This requirement has practical consequences for preclinical study design. Interventions should report not only the en face lesion area or aortic root plaque size but also cap thickness, collagen content, SMC-derived matrix contribution, necrotic core area, macrophage burden, efferocytosis and calcification pattern [
+127
+]. When possible, these endpoints should be linked back to lineage-resolved VSMC states. A therapy that reduces foam-cell-like VSMCs while expanding fibromyocyte-like or collagen-producing states would support the preserve/reprogram logic. A therapy that reduces both harmful and protective VSMC-derived compartments would need a much narrower therapeutic window.
+4.5. Inflammation, Lipid Handling and Calcification
+Modulated VSMCs interact with immune cells through cytokines, chemokines, lipid handling, matrix remodeling and efferocytosis [
+128
+]. CD47 sits at the interface between apoptotic VSMCs and macrophage clearance [
+15
+]. CD36 and TREM2 connect lipid uptake to foam-cell biology [
+81
+]. ChemR23 links vascular cell state to inflammatory resolution pathways [
+67
+]. These interfaces show that VSMC targeting can reshape the plaque microenvironment without directly targeting immune cells.
+Yet this same interdependence creates attribution problems [
+129
+]. If a therapy reduces macrophage burden after manipulating a VSMC surface molecule, the effect may be VSMC-intrinsic, immune-mediated or both. Mechanistic attribution should therefore follow the experimental design: SMC-specific genetic perturbation provides stronger evidence of VSMC-intrinsic causality than systemic ligand or pharmacological treatment [
+130
+]. Human plaque association supports relevance but not mechanism.
+VSMC-derived chondromyocyte-like and osteogenic states contribute to calcification and plaque remodeling. GC-B/NPR2 is particularly relevant here because the CNP/GC-B/cGMP axis is linked to chondrocyte-like VSMC states [
+22
+]. Modulating this pathway may influence calcification-associated state transitions, but the evidence remains largely mechanistic and preclinical.
+Calcification also illustrates why state labels cannot be assumed to be uniformly harmful. Microcalcification, macrocalcification and chondrogenic programs may have different implications depending on plaque stage and spatial pattern [
+131
+]. Surface-directed therapies that affect chondromyocyte-like states should therefore be evaluated by spatial and mechanical plaque outcomes—not only by marker changes.
+4.6. Integrated Therapeutic Benefit and State-Matched Plaque Outcomes
+The final measure of surface-directed VSMC targeting should be integrated plaque benefit. That includes reduced pathogenic cell burden, preserved fibrous cap integrity, lower inflammatory amplification, controlled lipid accumulation, reduced necrotic core expansion and favorable calcification pattern [
+127
+,
+132
+].
+This integrated standard is more demanding than lesion area, but it is necessary for precision intervention [
+133
+]. A target that reduces plaque size while weakening the cap would not be clinically attractive. Conversely, a target that modestly changes plaque area but strongly improves composition could be valuable [
+134
+]. These state-matched therapeutic modes and their intended plaque-fate outcomes are summarized in
+Table 3
+.
+Table 3.
+Deplete–modulate/reprogram–preserve framework.
+5. Challenges and Future Perspectives
+5.1. Surface Specificity, Therapeutic Tractability and Evidence Boundaries
+Therapeutic suitability depends on more than surface expression and requires a consideration of accessibility, state specificity, functional relevance and druggability [
+59
+]. Most candidate molecules are not unique to VSMCs. CD36, TREM2, CD47, integrins, CCR2 and FAP are also expressed in other cell types or disease contexts. Even when a marker is enriched in a VSMC-derived state, enrichment does not imply exclusivity [
+137
+]. Precision targeting will therefore likely require combinatorial recognition, spatially restricted delivery, disease-activated payloads or temporally defined treatment windows [
+138
+,
+139
+].
+Evidence must also be interpreted across molecular and experimental levels. Transcript enrichment does not establish protein abundance or cell-surface localization; surface localization does not establish VSMC-state specificity; and systemic intervention does not establish a VSMC-intrinsic mechanism [
+140
+]. Conversely, cell-specific genetic perturbation can demonstrate causality without establishing pharmacological selectivity or druggability [
+141
+]. Candidate surface targets should therefore be evaluated across complementary dimensions including molecular localization, cellular and state specificity, human lesion relevance and direct intervention evidence [
+142
+].
+Druggability represents an additional barrier. A surface marker can be accessible but biologically inert. CD200 and CD29/CD90/CD142 are useful for identification or sorting, but current evidence does not establish them as VSMC-selective therapeutic targets [
+33
+]. Conversely, MMP14, ChemR23 and GC-B/NPR2 have functional evidence, but therapeutic exploitation requires the careful control of systemic and off-target effects [
+143
+].
+5.2. Harmful Versus Protective Modulated VSMC States
+The field must avoid treating VSMC modulation as a binary loss of identity. Modulated VSMCs can exert pathogenic, reversible or plaque-stabilizing functions depending on their cellular program, spatial location and disease stage [
+8
+,
+144
+]. We therefore propose that the deplete–modulate/reprogram–preserve framework should be viewed as a state-dependent decision model rather than a fixed classification of individual targets. Depletion may be appropriate when a surface-accessible state has evidence of pathogenic activity and can be removed without compromising cap-supportive VSMCs [
+145
+]. Reprogramming may be preferable when a pathological state remains biologically plastic and potentially reversible [
+95
+], whereas preservation may be prioritized for matrix-producing populations that contribute to fibrous-cap integrity [
+146
+]. Assignment to these therapeutic modes should consider pathogenic contribution, surface accessibility, targeting selectivity, phenotypic plasticity, reversibility, regulatory tractability, spatial localization, and disease stage [
+51
+]. FAP-positive modulated SMCs currently provide the clearest example of depletion-oriented intervention [
+147
+,
+148
+], whereas CCR2-directed miR-145 delivery illustrates a reprogramming strategy [
+135
+] and GC-B/NPR2 represents a functional pathway with potential for state modulation [
+22
+]. This state-dependent therapeutic decision framework is illustrated in
+Figure 3
+.
+Figure 3.
+State-guided therapeutic modes for VSMC intervention in atherosclerosis. Red, blue, and green denote depletion, modulation/reprogramming, and preservation strategies, respectively; arrows indicate intervention flow or phenotypic transitions.
+5.3. Species, Spatial and Disease-Stage Heterogeneity
+Mouse models are essential but incomplete. Mouse lineage tracing provides causal ancestry that cannot be replicated easily in humans, but human plaques differ in size, age, hemodynamics, treatment exposure and rupture biology [
+37
+]. Human single-cell and spatial atlases improve relevance but often lack causal perturbation [
+149
+]. The strongest translational evidence will therefore require convergence across lineage-defined causality, human state mapping, protein-level surface localization, spatial validation and direct intervention [
+150
+].
+Spatial context is equally important. The same VSMC-derived state may have different meaning in the fibrous cap, shoulder region, necrotic core border, media or adventitia. A surface target that appears attractive in dissociated cells may be inaccessible, non-specific or functionally different in tissue [
+151
+].
+Human validation should therefore be multi-layered. A convincing human claim should ideally include transcript detection, protein detection, spatial localization, relationship to VSMC-derived or SMC-like identity, and association with plaque features relevant to stability [
+39
+,
+149
+,
+152
+]. For therapeutic claims, human data alone will rarely prove causality, but they can prevent a mouse-specific target from being overpromoted [
+37
+]. Conversely, mouse lineage tracing can prove ancestry and mechanism but cannot substitute for human lesion relevance [
+87
+].
+5.4. Build Spatially Resolved VSMC Surface Atlases
+The next phase should build unbiased, spatially resolved surface atlases of VSMC-derived plaque states. These atlases should combine lineage tracing, CITE-seq, spatial transcriptomics, multiplexed protein imaging and functional validation [
+153
+,
+154
+]. The goal is not only to name markers but rather to identify surface combinations that distinguish pathogenic, plastic and protective states.
+Surface signatures should be interpreted together with spatial information [
+64
+]. A marker’s meaning may depend on whether it is expressed in the fibrous cap, necrotic-core border, shoulder region or media [
+154
+,
+155
+]. Spatially informed targeting may therefore reduce off-target effects by combining molecular identity with lesion location and disease-stage context [
+156
+,
+157
+].
+5.5. State-Matched Intervention, Therapeutic Stratification and Theranostics
+A major future goal is to move from individual surface-targeted interventions toward state-matched therapeutic strategies. Rather than assigning a fixed therapeutic meaning to individual targets, future studies should determine which molecular and spatial signatures identify lesions most likely to benefit from depletion, reprogramming, functional modulation or preservation [
+158
+]. Combination strategies may also become relevant when multiple VSMC states coexist within the same plaque [
+154
+].
+A longer-term goal is to determine whether lesion-level surface signatures can support state-informed therapeutic stratification. FAP-enriched disease-associated stromal states may ultimately favor depletion-oriented approaches, whereas lesions enriched in lipid-loaded VSMC states may be more amenable to lipid-handling or state-modulating interventions [
+159
+,
+160
+]. However, such stratification remains a research framework rather than a clinically actionable algorithm. Prospective studies must establish whether surface signatures reproducibly quantify VSMC-state burden, predict plaque behavior and identify response to state-matched interventions.
+Surface targets also create opportunities for molecular imaging and theranostics. FAP imaging already suggests that surface-accessible plaque biology can be visualized in human disease [
+161
+,
+162
+]. Future imaging strategies could help identify lesions enriched for particular surface-defined states and link molecular imaging phenotypes to state-matched interventions. Such approaches will require careful validation that imaging signals reflect the intended VSMC-derived state rather than broader stromal or inflammatory compartments [
+163
+].
+5.6. Concluding Perspective
+The translational promise of VSMC single-cell biology depends on moving beyond transcriptional state definitions toward surface-accessible, functionally meaningful and therapeutically calibrated targets. Current evidence shows that surface signatures can enable the live-cell identification of modulated VSMC-derived populations, whereas only a smaller subset of surface molecules has sufficient causal or intervention evidence to support therapeutic consideration [
+10
+,
+33
+]. Importantly, VSMC modulation should not be treated as a uniformly harmful process: pathogenic states may warrant depletion, plastic states may be candidates for modulation or reprogramming, and matrix-supportive states may warrant preservation [
+16
+,
+20
+,
+160
+]. Future progress will therefore depend on integrating lineage, surface-protein, spatial, functional and intervention evidence to determine not simply whether VSMCs change state but also which states can be safely identified, accessed and manipulated to improve plaque stability.
+Author Contributions
+Conceptualization, Y.C. and Y.X.; literature search and analysis, Y.X., H.W., Y.W., P.L., J.Z., Z.S. and Z.L.; writing—original draft preparation, Y.X.; writing—review and editing, Y.C., C.Z. and Y.X.; supervision, Y.C.; project administration, Y.C.; funding acquisition, Y.C. All authors have read and agreed to the published version of the manuscript.
+Funding
+This research was funded by the Suzhou “Science and Education for Health” Project (No. ZDXM2025014), the Gusu Health Talent Research Project (No. GSWS2024030), the National Science and Technology Major Project (Nos. 2023ZD0503900 and 2023ZD0503902), and the Suzhou Key Laboratory of Chronic Disease Management (Hypertension and Hyperlipidemia) Project (No. SZS2025014).
+Institutional Review Board Statement
+Not applicable.
+Informed Consent Statement
+Not applicable.
+Data Availability Statement
+No new data were created or analyzed in this paper. Data sharing is not applicable to this article.
+Acknowledgments
+The authors thank all researchers whose studies have contributed to advances in vascular smooth muscle cell biology, cell-surface profiling, and therapeutic targeting in atherosclerosis. During the preparation of this manuscript, the authors used ChatGPT (GPT-5.6 Sol) for language editing, refinement of scientific expression, and improvement of manuscript organization.
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Abbreviations
+Abbreviation
+Definition
+VSMC
+vascular smooth muscle cell
+SMC
+smooth muscle cell
+ECM
+extracellular matrix
+MMPs
+matrix metalloproteinases
+TGF-β1
+transforming growth factor-β1
+CITE-seq
+cellular indexing of transcriptomes and epitopes by sequencing
+scRNA-seq
+single-cell RNA sequencing
+FACS
+fluorescence-activated cell sorting
+FAP
+fibroblast activation protein
+CD29/ITGB1
+integrin β 1
+CD90/THY1
+Thy-1 cell surface antigen
+CD36
+CD36 molecule (fatty acid translocase)
+CD47
+CD47 molecule (integrin-associated protein)
+CD200
+CD200 molecule
+CD142/F3
+tissue factor (coagulation factor III)
+THY1/CD90
+Thy-1 cell surface antigen
+CCR2
+C-C chemokine receptor type 2
+MCP-1
+monocyte chemoattractant protein-1
+miR-145
+microRNA-145
+NPR2
+natriuretic peptide receptor 2
+GC-B
+guanylyl cyclase-B
+cGMP
+cyclic guanosine monophosphate
+CNP
+C-type natriuretic peptide
+CNP/GC-B/cGMP axis
+C-type natriuretic peptide/guanylyl cyclase-B/cyclic guanosine monophosphate signaling axis
+MYH11
+myosin heavy chain 11
+TAGLN
+transgelin
+CNN1
+calponin 1
+KLF4
+Kruppel-like factor 4
+MMP14
+matrix metalloproteinase 14
+ChemR23
+chemerin receptor 23
+SIRPα
+signal regulatory protein alpha
+TREM2
+triggering receptor expressed on myeloid cells 2
+oxLDL
+oxidized low-density lipoprotein
+AIDA
+Axin interactor, dorsalization associated
+TRPV1
+transient receptor potential vanilloid 1
+FAK
+focal adhesion kinase
+PI3K
+phosphoinositide 3-kinase
+References
+Frausto, L.; Scott, M.L.; Orr, A.W.; Yurdagul, A., Jr. Smooth muscle cell phenotypic modulation during atherosclerosis.
+Vasc. Pharmacol.
+2026
+,
+162
+, 107570. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Yu, Y.; Cai, Y.; Yang, F.; Yang, Y.; Cui, Z.; Shi, D.; Bai, R. Vascular smooth muscle cell phenotypic switching in atherosclerosis.
+Heliyon
+2024
+,
+10
+, e37727. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Lambert, J.; Jørgensen, H.F. Epigenetic regulation of vascular smooth muscle cell phenotypes in atherosclerosis.
+Atherosclerosis
+2025
+,
+401
+, 119085. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Chappell, J.; Harman, J.L.; Narasimhan, V.M.; Yu, H.; Foote, K.; Simons, B.D.; Bennett, M.R.; Jørgensen, H.F. Extensive Proliferation of a Subset of Differentiated, yet Plastic, Medial Vascular Smooth Muscle Cells Contributes to Neointimal Formation in Mouse Injury and Atherosclerosis Models.
+Circ. Res.
+2016
+,
+119
+, 1313–1323. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Swirski, F.K.; Nahrendorf, M. Do vascular smooth muscle cells differentiate to macrophages in atherosclerotic lesions?
+Circ. Res.
+2014
+,
+115
+, 605–606. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Francis, G.A.; Allahverdian, S.; Cheroudi, A.C.; Abraham, T.; McManus, B.M. Response to letter regarding article, “contribution of intimal smooth muscle cells to cholesterol accumulation and macrophage-like cells in human atherosclerosis”.
+Circulation
+2015
+,
+131
+, e25. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+][
+Green Version
+]
+Shankman, L.S.; Gomez, D.; Cherepanova, O.A.; Salmon, M.; Alencar, G.F.; Haskins, R.M.; Swiatlowska, P.; Newman, A.A.; Greene, E.S.; Straub, A.C.; et al. KLF4-dependent phenotypic modulation of smooth muscle cells has a key role in atherosclerotic plaque pathogenesis.
+Nat. Med.
+2015
+,
+21
+, 628–637, Correction in
+Nat. Med.
+2016
+,
+22
+, 217. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Wirka, R.C.; Wagh, D.; Paik, D.T.; Pjanic, M.; Nguyen, T.; Miller, C.L.; Kundu, R.; Nagao, M.; Coller, J.; Koyano, T.K.; et al. Atheroprotective roles of smooth muscle cell phenotypic modulation and the TCF21 disease gene as revealed by single-cell analysis.
+Nat. Med.
+2019
+,
+25
+, 1280–1289. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Pan, H.; Xue, C.; Auerbach, B.J.; Fan, J.; Bashore, A.C.; Cui, J.; Yang, D.Y.; Trignano, S.B.; Liu, W.; Shi, J.; et al. Single-Cell Genomics Reveals a Novel Cell State During Smooth Muscle Cell Phenotypic Switching and Potential Therapeutic Targets for Atherosclerosis in Mouse and Human.
+Circulation
+2020
+,
+142
+, 2060–2075. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Bashore, A.C.; Yan, H.; Xue, C.; Zhu, L.Y.; Kim, E.; Mawson, T.; Coronel, J.; Chung, A.; Sachs, N.; Ho, S.; et al. High-Dimensional Single-Cell Multimodal Landscape of Human Carotid Atherosclerosis.
+Arterioscler. Thromb. Vasc. Biol.
+2024
+,
+44
+, 930–945. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Cherepanova, O.A.; Gomez, D.; Shankman, L.S.; Swiatlowska, P.; Williams, J.; Sarmento, O.F.; Alencar, G.F.; Hess, D.L.; Bevard, M.H.; Greene, E.S.; et al. Activation of the pluripotency factor OCT4 in smooth muscle cells is atheroprotective.
+Nat. Med.
+2016
+,
+22
+, 657–665. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Wang, Y.; Nanda, V.; Direnzo, D.; Ye, J.; Xiao, S.; Kojima, Y.; Howe, K.L.; Jarr, K.U.; Flores, A.M.; Tsantilas, P.; et al. Clonally expanding smooth muscle cells promote atherosclerosis by escaping efferocytosis and activating the complement cascade.
+Proc. Natl. Acad. Sci. USA
+2020
+,
+117
+, 15818–15826. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Li, D.Y.; Kundu, S.; Cheng, P.; Gu, W.; Worssam, M.D.; Jackson, W.R.; Zhao, Q.; Nguyen, T.; Yu, A.M.; Monteiro, J.P.; et al. Vascular smooth muscle cell state trajectories mediate molecular mechanisms of coronary disease risk.
+Nat. Commun.
+2026
+,
+17
+, 4059. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Singla, B.; Aithbathula, R.V.; Pervaiz, N.; Kathuria, I.; Swanson, M.; Ekuban, F.A.; Ahn, W.; Park, F.; Gyamfi, M.; Cherian-Shaw, M.; et al. CD47 Activation by Thrombospondin-1 in Lymphatic Endothelial Cells Suppresses Lymphangiogenesis and Promotes Atherosclerosis.
+Arterioscler. Thromb. Vasc. Biol.
+2023
+,
+43
+, 1234–1250. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Pervaiz, N.; Mehmood, R.; Aithabathula, R.V.; Kathuria, I.; Ahn, W.; Le, B.T.; Kim, K.S.; Singh, U.P.; Csanyi, G.; Singla, B. Smooth muscle cell-specific CD47 deletion suppresses atherosclerosis.
+Life Sci.
+2025
+,
+361
+, 123315. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Amrute, J.M.; Jung, I.H.; Yamawaki, T.; Lin, W.L.; Bredemeyer, A.; Diekmann, J.; Hayat, S.; Zhang, X.; Wakefield, D.L.; Luo, X.; et al. Targeting modulated vascular smooth muscle cells in atherosclerosis via FAP-directed immunotherapy.
+Science
+2026
+,
+392
+, eadx1736. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Cai, R.; Chen, X.; Zhang, H.; Wang, Q.; Xie, W.; Pan, X.; Liang, C.; Zhu, H. IRF7 orchestrates maladaptive smooth muscle cell phenotype switching in atherosclerosis.
+Precis. Clin. Med.
+2026
+,
+9
+, pbaf039. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Lyu, R.; He, Z.; Li, N.; Zhang, Z.; Wang, D.W.; Zhou, N.; Lin, L.; Shu, H. Inhibiting AIDA suppresses VSMC-derived foam cell formation and atherosclerosis by hindering CD36 membrane translocation.
+Atherosclerosis
+2026
+,
+416
+, 120746. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Chin, D.D.; Patel, N.; Lee, W.; Kanaya, S.; Cook, J.; Chung, E.J. Long-term, in vivo therapeutic effects of a single dose of miR-145 micelles for atherosclerosis.
+Bioact. Mater.
+2023
+,
+27
+, 327–336. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Goncalves, I.; Pan, M.; Singh, P.; Wang, W.; Zhao, J.; Dib, L.; Sundius, L.; Persson, A.; Gialeli, C.; Fountas, P.; et al. Spatial transcriptomics reveals a key role of fibroblast-like vascular smooth muscle cells in human atherosclerotic cell crosstalk and stability.
+Eur. Heart J.
+2026
+,
+47
+, 3711–3732. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Nagesh, P.T.; Rawal, S.; Nishi, H.; Zahr, T.; Miano, J.M.; Sorci-Thomas, M.; Xu, H.; Akbar, N.; Choudhury, R.P.; Feinberg, M.W.; et al. HDL Regulates TGFβ-Receptor Lipid Raft Partitioning, Restoring Contractile Features of Cholesterol-Loaded Vascular Smooth Muscle Cells.
+JACC Basic Transl. Sci.
+2026
+,
+11
+, 101461. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Lehners, M.; Schmidt, H.; Zaldivia, M.T.K.; Stehle, D.; Krämer, M.; Peter, A.; Adler, J.; Lukowski, R.; Feil, S.; Feil, R. Single-cell analysis identifies the CNP/GC-B/cGMP axis as marker and regulator of modulated VSMCs in atherosclerosis.
+Nat. Commun.
+2025
+,
+16
+, 429. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Yang, S.; Fu, R.; Ren, X.; Sun, M.; Li, Z.; Chen, S.; Yang, B.; Shi, N.; Ye, J.; Shen, C.; et al. Re-analysis of single-cell transcriptomics reveals a critical role of TNS1 gene in driving contractile VSMC transdifferentiation into macrophage-like SMC and atherosclerotic plaque instability.
+Clin. Transl. Med.
+2026
+,
+16
+, e70664. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Jarad, S.; Gu, H.M.; Huang, D.; Amadi, P.; Gill, G.; Spaans, F.; Chatha, A.; Yousef, A.; Graton, M.E.; Patel, R.; et al. Conditional knockout of membrane-type I matrix metalloproteinase in smooth muscle cells of adult mice alleviates atherosclerosis without affecting basic cardiovascular function.
+Clin. Transl. Med.
+2026
+,
+16
+, e70739. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Tu, Y.; Ishimwe, N.; Ofori, B.; Aherrahrou, R.; Dong, K.; Long, X. Generation and validation of a Myh11Dre-Spp1Cre intersectional mouse model for lineage tracing of disease-associated smooth muscle cell states.
+Vasc. Pharmacol.
+2026
+,
+164
+, 107675. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Taylor, J.C.K.; Worssam, M.D.; Oc, S.; Lambert, J.; Mahbubani, K.T.; Foote, K.; Finigan, A.; Chan, Y.H.; Figg, N.; Clarke, M.C.H.; et al. Delineation of a thrombin receptor-stimulated vascular smooth muscle cell transition generating cells in the plaque-stabilizing fibrous cap.
+Cardiovasc. Res.
+2025
+,
+121
+, 1359–1372. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Albarrán-Juárez, J.; Kaur, H.; Grimm, M.; Offermanns, S.; Wettschureck, N. Lineage tracing of cells involved in atherosclerosis.
+Atherosclerosis
+2016
+,
+251
+, 445–453. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Pan, H.; Ho, S.E.; Xue, C.; Cui, J.; Johanson, Q.S.; Sachs, N.; Ross, L.S.; Li, F.; Solomon, R.A.; Connolly, E.S., Jr.; et al. Atherosclerosis Is a Smooth Muscle Cell-Driven Tumor-Like Disease.
+Circulation
+2024
+,
+149
+, 1885–1898. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Dobnikar, L.; Taylor, A.L.; Chappell, J.; Oldach, P.; Harman, J.L.; Oerton, E.; Dzierzak, E.; Bennett, M.R.; Spivakov, M.; Jørgensen, H.F. Disease-relevant transcriptional signatures identified in individual smooth muscle cells from healthy mouse vessels.
+Nat. Commun.
+2018
+,
+9
+, 4567, Correction in
+Nat. Commun.
+2018
+,
+9
+, 5401. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Wang, H.; Huang, X.; Mou, J.; Wang, E.; Li, Y.; Pu, W.; Xie, Y.; Guo, X.; Wang, L.; Chu, M.; et al. Contribution of Gli1(+) Adventitial Stem Cells to Smooth Muscle Cells in Atherosclerosis and Vascular Injury.
+Adv. Sci.
+2026
+,
+13
+, e12897. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Conklin, A.C.; Nishi, H.; Schlamp, F.; Örd, T.; Õunap, K.; Kaikkonen, M.U.; Fisher, E.A.; Romanoski, C.E. Meta-Analysis of Smooth Muscle Lineage Transcriptomes in Atherosclerosis and Their Relationships to In Vitro Models.
+Immunometabolism
+2021
+,
+3
+, e210022. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Ibikunle, C.O.; Garcia, E.J.; Xue, C.; Kim, E.; Yan, H.; Coronel, J.; Zhu, L.Y.; Cui, J.; Chung, A.; Fries, L.E.; et al. Atherosclerosis Profiling Reveals BHLHE40 as a Candidate Modulator of VSMC.
+Circ. Res.
+2026
+,
+139
+, e326821. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Bashore, A.C.; Chung, A.; Ibikunle, C.; Yan, H.; Xue, C.; Li, M.; Bauer, R.C.; Reilly, M.P. Single-Cell Multimodal Profiling of Atherosclerosis Identifies CD200 as a Cell Surface Lineage Marker of Vascular Smooth Muscle Cells and Their Derived Cells.
+Circulation
+2024
+,
+149
+, 1231–1233. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Pepin, M.E.; Schwartzman, W.E.; Fang, S.; Vellarikkal, S.K.; Atri, D.S.; Reddy, A.; Xu, Q.; Hamel, A.R.; Billaud, M.; Segrè, A.V.; et al. Integrative analysis of single-cell transcriptomics and genetic associations identify cell states associated with vascular disease.
+Atherosclerosis
+2025
+,
+403
+, 119108. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Liu, Y.; Zeng, L.; Cai, Q.; Zeng, Y.; Zheng, S.; Gong, X.; Zhou, L.; Tian, M.; Chen, L.; Wu, G.; et al. Cytoskeletal-related genes function as checkpoints for the maintenance of VSMC contractile phenotype and prevent pathological remodeling in arterial diseases.
+J. Adv. Res.
+2026
+,
+81
+, 689–707. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Wang, Z.; Wang, Y.; Yuan, R.; Ji, Q.; Li, Y.; Huo, H.; Zhou, G.; Yan, X.; Shen, L.; Cai, Z.; et al. Sentrin-specific protease 3 (SENP3)-mediated Krüppel-like factor 4 (KLF4) deSUMOylation regulates vascular smooth muscle cell phenotypic switching in atherosclerosis.
+Mol. Biomed.
+2025
+,
+6
+, 124. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Azar, P.; Jarr, K.U.; Gomez, D.; Jorgensen, H.F.; Leeper, N.J.; Bochaton-Piallat, M.L. Smooth muscle cells in atherosclerosis: Essential but overlooked translational perspectives.
+Eur. Heart J.
+2025
+,
+46
+, 4862–4875. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Schäfer, S.; Gogiraju, R.; Rösch, M.; Kerstan, Y.; Beck, L.; Garbisch, J.; Saliba, A.E.; Gisterå, A.; Hermanns, H.M.; Boon, L.; et al. CD8(+) T Cells Drive Plaque Smooth Muscle Cell Dedifferentiation in Experimental Atherosclerosis.
+Arterioscler. Thromb. Vasc. Biol.
+2024
+,
+44
+, 1852–1872. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Kong, D.; Duan, X.; Zhang, T.; Li, Q.; Xie, Y.; Li, K.; Chen, J.; Feng, Y.; Liu, X.; Deng, Z.; et al. Single-cell spatial transcriptomics reveals clonal smooth muscle cell heterogeneity and programs associated with atherosclerotic plaque calcification.
+Clin. Exp. Med.
+2026
+,
+26
+, 224. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Zhai, M.; Lei, Z.; Shi, Y.; Shi, J.; Zeng, Y.; Gong, S.; Jian, W.; Zhuang, J.; Yu, Q.; Feinberg, M.W.; et al. TEAD1-Mediated Trans-Differentiation of Vascular Smooth Muscle Cells into Fibroblast-Like Cells Contributes to the Stabilization and Repair of Disrupted Atherosclerotic Plaques.
+Adv. Sci.
+2025
+,
+12
+, e2407408. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Gastanadui, M.G.; Margaroli, C.; Litovsky, S.; Richter, R.P.; Wang, D.; Xing, D.; Wells, J.M.; Gaggar, A.; Nanda, V.; Patel, R.P.; et al. Spatial Transcriptomic Approach to Understanding Coronary Atherosclerotic Plaque Stability.
+Arterioscler. Thromb. Vasc. Biol.
+2024
+,
+44
+, e264–e276. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Mosquera, J.V.; Auguste, G.; Wong, D.; Turner, A.W.; Hodonsky, C.J.; Alvarez-Yela, A.C.; Song, Y.; Cheng, Q.; Lino Cardenas, C.L.; Theofilatos, K.; et al. Integrative single-cell meta-analysis reveals disease-relevant vascular cell states and markers in human atherosclerosis.
+Cell Rep.
+2023
+,
+42
+, 113380. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Carramolino, L.; Albarrán-Juárez, J.; Markov, A.; Hernández-SanMiguel, E.; Sharysh, D.; Cumbicus, V.; Morales-Cano, D.; Labrador-Cantarero, V.; Møller, P.L.; Nogales, P.; et al. Cholesterol lowering depletes atherosclerotic lesions of smooth muscle cell-derived fibromyocytes and chondromyocytes.
+Nat. Cardiovasc. Res.
+2024
+,
+3
+, 203–220. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Woo, S.H.; Kyung, D.; Lee, S.H.; Park, K.S.; Kim, M.; Kim, K.; Kwon, H.J.; Won, Y.S.; Choi, I.; Park, Y.J.; et al. TXNIP Suppresses the Osteochondrogenic Switch of Vascular Smooth Muscle Cells in Atherosclerosis.
+Circ. Res.
+2023
+,
+132
+, 52–71. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Allahverdian, S.; Chehroudi, A.C.; McManus, B.M.; Abraham, T.; Francis, G.A. Contribution of intimal smooth muscle cells to cholesterol accumulation and macrophage-like cells in human atherosclerosis.
+Circulation
+2014
+,
+129
+, 1551–1559. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Gomez, D.; Owens, G.K. Smooth muscle cell phenotypic switching in atherosclerosis.
+Cardiovasc. Res.
+2012
+,
+95
+, 156–164. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Chen, R.; McVey, D.G.; Shen, D.; Huang, X.; Ye, S. Phenotypic Switching of Vascular Smooth Muscle Cells in Atherosclerosis.
+J. Am. Heart Assoc.
+2023
+,
+12
+, e031121. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Johnson, C.; Galis, Z.S. Matrix metalloproteinase-2 and -9 differentially regulate smooth muscle cell migration and cell-mediated collagen organization.
+Arterioscler. Thromb. Vasc. Biol.
+2004
+,
+24
+, 54–60. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Pauly, R.R.; Passaniti, A.; Bilato, C.; Monticone, R.; Cheng, L.; Papadopoulos, N.; Gluzband, Y.A.; Smith, L.; Weinstein, C.; Lakatta, E.G.; et al. Migration of cultured vascular smooth muscle cells through a basement membrane barrier requires type IV collagenase activity and is inhibited by cellular differentiation.
+Circ. Res.
+1994
+,
+75
+, 41–54. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Newby, A.C. Metalloproteinases and vulnerable atherosclerotic plaques.
+Trends Cardiovasc. Med.
+2007
+,
+17
+, 253–258. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Cao, G.; Xuan, X.; Hu, J.; Zhang, R.; Jin, H.; Dong, H. How vascular smooth muscle cell phenotype switching contributes to vascular disease.
+Cell Commun. Signal. CCS
+2022
+,
+20
+, 180. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Elmarasi, M.; Elmakaty, I.; Elsayed, B.; Elsayed, A.; Zein, J.A.; Boudaka, A.; Eid, A.H. Phenotypic switching of vascular smooth muscle cells in atherosclerosis, hypertension, and aortic dissection.
+J. Cell. Physiol.
+2024
+,
+239
+, e31200. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Recatalá, C.A.; Santoro, M.M. The glucose-to-acetate metabolic flux that drives endothelial-to-mesenchymal transition via TGF-β signaling.
+Cell Metab.
+2023
+,
+35
+, 1093–1095. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Latic, N.; Erben, R.G. Vitamin D and Cardiovascular Disease, with Emphasis on Hypertension, Atherosclerosis, and Heart Failure.
+Int. J. Mol. Sci.
+2020
+,
+21
+, 6483. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Cortese, F.; Costantino, M.F.; Luzi, G.; Di Marino, S.; Giordano, P.; Monitillo, F. Vitamin D and cardiovascular disease risk. A literature overview.
+Mol. Biol. Rep.
+2022
+,
+49
+, 8925–8942. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Ma, R.; Hao, L.; Cheng, J.; He, J.; Yin, Q.; Li, Z.; Qi, G.; Zheng, X.; Wang, D.; Zhang, T.; et al. Hyaluronic acid-modified mesoporous silica nanoprobes for target identification of atherosclerosis.
+Biochem. Biophys. Res. Commun.
+2024
+,
+702
+, 149627. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Zhang, X.; Qiu, L.; Sultan, D.H.; Luehmann, H.P.; Yu, Y.; Zhang, X.; Heo, G.S.; Li, A.; Lahad, D.; Rho, S.; et al. Development of a CCR2 targeted (18)F-labeled radiotracer for atherosclerosis imaging with PET.
+Nucl. Med. Biol.
+2024
+,
+130–131
+, 108893. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Li, X.; Chen, Y.; Cao, X.; Feng, W.; Chen, Y.; Zhang, J. Inflammatory Macrophage-Targeted Atherosclerosis Treatment by miRNA-Delivered, MRI-Visible, and Anti-Inflammatory Nanomedicine.
+ACS Nano
+2025
+,
+19
+, 20472–20490. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+He, J.; Gao, Y.; Yang, C.; Guo, Y.; Liu, L.; Lu, S.; He, H. Navigating the landscape: Prospects and hurdles in targeting vascular smooth muscle cells for atherosclerosis diagnosis and therapy.
+J. Control. Release
+2024
+,
+366
+, 261–281. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Mohmand-Borkowski, A.; Conover, D.O.; Rozmyslowicz, T. Fibroblast Activation Protein Compared with Other Markers of Activated Smooth Muscle Cells, Extracellular Matrix Turnover and Inflammation in a Mouse Model of Atherosclerosis.
+Metabolites
+2025
+,
+15
+, 243. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Chen, X.; Jiang, X.; Hou, S.; Lai, F.; Hu, K.; Li, J.; Yang, T.; Shen, X.; Chen, H.; Chen, S.; et al. Meteorin-like protein inhibits vascular smooth muscle cell-derived foam cell formation and atherosclerosis via KIT- endoplasmic reticulum stress signaling.
+Metabolism
+2026
+,
+176
+, 156459. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Piollet, M.; Porsch, F.; Rizzo, G.; Kapser, F.; Schulz, D.J.J.; Kiss, M.G.; Schlepckow, K.; Morenas-Rodriguez, E.; Sen, M.O.; Gropper, J.; et al. TREM2 protects from atherosclerosis by limiting necrotic core formation.
+Nat. Cardiovasc. Res.
+2024
+,
+3
+, 269–282. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Traeuble, K.; Munz, M.; Pauli, J.; Sachs, N.; Vafadarnejad, E.; Carrillo-Roa, T.; Maegdefessel, L.; Kastner, P.; Heinig, M. Integrated single-cell atlas of human atherosclerotic plaques.
+Nat. Commun.
+2025
+,
+16
+, 8255. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Bleckwehl, T.; Babler, A.; Tebens, M.; Maryam, S.; Nyberg, M.; Bosteen, M.; Halder, M.; Shaw, I.; Fleig, S.; Pyke, C.; et al. Encompassing view of spatial and single-cell RNA sequencing renews the role of the microvasculature in human atherosclerosis.
+Nat. Cardiovasc. Res.
+2025
+,
+4
+, 26–44. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Byun, J.H.; Quintanilla, H.P.; Engin, I.; Aladeeb, R.; Ho, J.; He, Y.; Rios, F.J.; Montezano, A.C.; Touyz, R.M.; Ragoussis, J.; et al. A standardized approach for the isolation of vascular smooth muscle cells from carotid atherosclerotic plaques.
+Sci. Rep.
+2026
+,
+16
+, 1302. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Lambert, J.; Oc, S.; Worssam, M.D.; Häußler, D.; Solomon, C.U.; Figg, N.L.; Baxter, R.; Imaz, M.; Taylor, J.C.K.; Foote, K.; et al. Network-based prioritization and validation of regulators of vascular smooth muscle cell proliferation in disease.
+Nat. Cardiovasc. Res.
+2024
+,
+3
+, 714–733. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Evans, B.R.; Schulz, J.; Triantafyllidou, V.; Yerly, A.; Thakur, M.; Angliker, N.; Siegrist, M.; Jansen, Y.; Yan, Y.; Maas, S.L.; et al. ChemR23 prevents phenotypic switching of vascular smooth muscle cells into macrophage-like foam cells in atherosclerosis.
+Cardiovasc. Res.
+2026
+,
+122
+, 195–213. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Singh, P.; Sun, J.; Cavalera, M.; Al-Sharify, D.; Matthes, F.; Barghouth, M.; Tengryd, C.; Dunér, P.; Persson, A.; Sundius, L.; et al. Dysregulation of MMP2-dependent TGF-ß2 activation impairs fibrous cap formation in type 2 diabetes-associated atherosclerosis.
+Nat. Commun.
+2024
+,
+15
+, 10464, Correction in
+Nat. Commun.
+2025
+,
+16
+, 1567. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Ryan, T.A.J.; Hooftman, A.; Rehill, A.M.; Johansen, M.D.; Brien, E.C.O.; Toller-Kawahisa, J.E.; Wilk, M.M.; Day, E.A.; Weiss, H.J.; Sarvari, P.; et al. Dimethyl fumarate and 4-octyl itaconate are anticoagulants that suppress Tissue Factor in macrophages via inhibition of Type I Interferon.
+Nat. Commun.
+2023
+,
+14
+, 3513, Correction in
+Nat. Commun.
+2023
+,
+14
+, 4374. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Ansari, S.A.; Brake, M.A.; Pathak, N.; Flaumenhaft, J.T.; Ludington, J.G.; Panwar, N.; Turro, E.; Schulman, S. Human missense variants in F3 impair the initiation of blood coagulation.
+Blood
+2026
+,
+147
+, 689–701. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Kapustin, A.N.; Tsakali, S.S.; Whitehead, M.; Chennell, G.; Wu, M.Y.; Molenaar, C.; Kutikhin, A.; Chen, Y.; Ahmad, S.; Bogdanov, L.; et al. Matrix-associated extracellular vesicles modulate human smooth muscle cell adhesion and directionality by presenting collagen VI.
+Elife
+2025
+,
+12
+, RP90375. [
+Google Scholar
+] [
+CrossRef
+]  [
+PubMed
+]
+Sukhavasi, K.; Mocci, G.; Ma, L.; Hodonsky, C.J.; Diez Benevante, E.; Muhl, L.; Liu, J.; Gustafsson, S.; Buyandelger, B.; Koplev, S.; et al. Single-cell RNA sequencing reveals sex differences in the subcellular composition and associated gene-regulatory network activity of human carotid plaques.
+Nat. Cardiovasc. Res.
+2025
+,
+4
+, 412–432. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Moruzzi, S.; Castagna, A.; Spizzo, M.; Udali, S.; Pattini, P.; Pizzolo, F.; Friso, S.; Martinelli, N. Activated Factor VII-Antithrombin Complex, a Biomarker of Tissue Factor-Related Pathways in Different Clinical Settings: A Narrative Review from Cardiovascular Diseases to Cancer.
+Diagnostics
+2024
+,
+14
+, 1711. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Chung, A.; Fries, L.E.; Chang, H.-K.; Pan, H.; Bashore, A.C.; Shuck, K.; Matias, C.V.; Gomez Pardo, J.; Kesner, J.S.; Yan, H.; et al. ADAMTS7 promotes smooth muscle foam cell expansion in atherosclerosis.
+J. Clin. Investig.
+2026
+,
+136
+, e187451. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Hui, D.Y.; Alagarsamy, J.; Haller, A.; Medvedovic, M.; Jaeschke, A. Aortic Single-Cell Transcriptome Analysis Reveals ApoE-Isoform-Specific Influences on Vascular Disease.
+Int. J. Mol. Sci.
+2026
+,
+27
+, 5619. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Mocci, G.; Sukhavasi, K.; Örd, T.; Bankier, S.; Singha, P.; Arasu, U.T.; Agbabiaje, O.O.; Mäkinen, P.; Ma, L.; Hodonsky, C.J.; et al. Single-Cell Gene-Regulatory Networks of Advanced Symptomatic Atherosclerosis.
+Circ. Res.
+2024
+,
+134
+, 1405–1423. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Tan, J.M.E.; Cheng, L.; Calhoun, R.P.; Weller, A.H.; Drareni, K.; Fong, S.; Barbara, E.; Lim, H.-W.; Xue, C.; Winter, H.; et al. PRDM16 regulates smooth muscle cell identity and atherosclerotic plaque composition.
+Nat. Cardiovasc. Res.
+2025
+,
+4
+, 1573–1588. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Bashore, A.C.; Coronel, J.; Xue, C.; Zhu, L.Y.; Reilly, M.P. Single-Cell Multimodal Profiling Reveals a Novel CD26
++
+Fibroblast Subpopulation in Atherosclerosis—Brief Report.
+Arterioscler. Thromb. Vasc. Biol.
+2025
+,
+45
+, 1389–1397. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Govatati, S.; Kumar, R.; Boro, M.; Traylor, J.G., Jr.; Orr, A.W.; Lusis, A.J.; Rao, G.N. TRIM13 reduces cholesterol efflux and increases oxidized LDL uptake leading to foam cell formation and atherosclerosis.
+J. Biol. Chem.
+2024
+,
+300
+, 107224. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Wang, Y.; Zhang, J.; Fan, M.; Hou, X.; Li, X.; Zhang, W.; Liu, W.; Li, Y.; Lu, Y.; Li, F.; et al. Chitinase-like proteins de-N-glycosylating CD36 modify cholesterol metabolism in atherosclerotic macrophages.
+Nat. Commun.
+2026
+,
+17
+, 4976. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Guo, X.; Li, B.; Wen, C.; Zhang, F.; Xiang, X.; Nie, L.; Chen, J.; Mao, L. TREM2 promotes cholesterol uptake and foam cell formation in atherosclerosis.
+Cell. Mol. Life Sci.
+2023
+,
+80
+, 137. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Patterson, M.T.; Xu, Y.; Hillman, H.; Osinski, V.; Schrank, P.R.; Kennedy, A.E.; Barrow, F.; Zhu, A.; Tollison, S.; Shekhar, S.; et al. Trem2 Agonist Reprograms Foamy Macrophages to Promote Atherosclerotic Plaque Stability—Brief Report.
+Arterioscler. Thromb. Vasc. Biol.
+2024
+,
+44
+, 1646–1657. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Berg Luecke, L.; Waas, M.; Littrell, J.; Wojtkiewicz, M.; Castro, C.; Burkovetskaya, M.; Schuette, E.N.; Buchberger, A.R.; Churko, J.M.; Chalise, U.; et al. Surfaceome mapping of primary human heart cells with CellSurfer uncovers cardiomyocyte surface protein LSMEM2 and proteome dynamics in failing hearts.
+Nat. Cardiovasc. Res.
+2023
+,
+2
+, 76–95. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Lemarchant, S.; Engelhardt, B.; Cicchetti, F.; Bix, G.J.; Janus, A.; Godfrin, Y.; Blasco, H.; Campbell, M.; de Rus Jacquet, A. Restoring brain barriers: An innovative approach for treating neurological disorders.
+Fluids Barriers CNS
+2025
+,
+22
+, 72. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Mohmand-Borkowski, A.; Rozmyslowicz, T. Immunohistochemical Localization of Fibroblast Activation Protein in Coronary Arteries with Different Forms of Atherosclerosis.
+Metabolites
+2024
+,
+14
+, 573. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Yao, F.; Wang, L. Precision cardio-immunology: Aligning FAP-targeted immunotherapies with disease trajectories in cardiac fibrosis and atherosclerosis.
+Mol. Med.
+2026
+. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+]
+Som, L.; Smart, N. Bridging the Translational Gap: Rethinking Smooth Muscle Cell Plasticity in Atherosclerosis Through Human-Relevant In Vitro Models.
+Cells
+2025
+,
+14
+, 1913. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Yoshida, S.; Hayashi, H.; Kawahara, T.; Katsuki, S.; Kimura, M.; Hino, R.; Sun, J.; Nakamaru, R.; Tenma, A.; Toyoura, M.; et al. A Vaccine Against Fibroblast Activation Protein Improves Murine Cardiac Fibrosis by Preventing the Accumulation of Myofibroblasts.
+Circ. Res.
+2025
+,
+136
+, 26–40. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Miao, G.; Han, Y.; Chen, J.; Liu, Y.; Zhang, G.; Pei, S.; Zhao, Y.; Xu, Y.; Zheng, L.; Li, Z.; et al. Vascular smooth muscle cell–derived KIF13B inhibits proinflammatory responses to protect against atherosclerosis.
+J. Clin. Investig.
+2026
+,
+136
+, e194175. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Chen, S.J.; Chien, H.C.; Tsai, S.H.; Jheng, Y.S.; Chen, Y.; Hsieh, P.S.; Tsui, P.F.; Chien, S.; Tsai, M.C. Melatonin Ameliorates Atherosclerotic Plaque Vulnerability by Regulating PPARδ-Associated Smooth Muscle Cell Phenotypic Switching.
+J. Pineal Res.
+2024
+,
+76
+, e12988. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Du, H.; You, X.; Zhang, J.; Liu, S.; Zhou, Y.; Wang, Y.; Yang, C.; Meng, Y.; Liu, X.; Zhang, H.; et al. CAR Macrophages Engineered In Vivo for Attenuating Myocardial Ischemia-Reperfusion Injury.
+Circ. Res.
+2025
+,
+137
+, 846–859. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Hess, A.; Renko, A.; Schäfer, A.; Jung, M.; Fraccarollo, D.; Schmitto, J.D.; Diekmann, J.; Thum, T.; Bengel, F.M.; Bauersachs, J.; et al. Spatial FAP Expression as Detected by (68) Ga-FAPI-46 Identifies Myofibroblasts Beyond the Infarct Scar After Reperfusion.
+Mol. Imaging Biol.
+2025
+,
+27
+, 173–183. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Younesi, F.S.; Miller, A.E.; Barker, T.H.; Rossi, F.M.V.; Hinz, B. Fibroblast and myofibroblast activation in normal tissue repair and fibrosis.
+Nat. Rev. Mol. Cell Biol.
+2024
+,
+25
+, 617–638, Correction in
+Nat. Rev. Mol. Cell Biol.
+2024
+,
+25
+, 671. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Suzuki, I.; Ashraf, A.; Patel, N.; Huang, Y.; Lam, B.; Kim, D.; Choroomi, A.; Liu, A.; Johnson, K.; Williams, C.; et al. Clinically relevant dosing of miR-145 micelles curbs atherosclerosis in vivo.
+J. Control. Release
+2025
+,
+384
+, 113930. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Ashraf, A.; Huang, Y.; Choroomi, A.; Johnson, K.; Torres, J.; Chung, E.J. Endothelial-targeting miR-145 micelles restore barrier function and exhibit atheroprotective effects.
+Nanoscale Horiz.
+2025
+,
+10
+, 976–986. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Georgakis, M.K.; Malik, R.; Bounkari, O.E.; Hasbani, N.R.; Li, J.; Huffman, J.E.; Shakt, G.; Tack, R.W.P.; Kimball, T.N.; Asare, Y.; et al. Rare damaging CCR2 variants are associated with lower lifetime cardiovascular risk.
+Genome Med.
+2025
+,
+17
+, 27. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Mishra, S.; Chander, V.; Kass, D.A. Cardiac cGMP Regulation and Therapeutic Applications.
+Hypertension
+2025
+,
+82
+, 185–196. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Rager, C.; Klöpper, T.; Tasch, S.; Whittaker, M.R.; Exintaris, B.; Mietens, A.; Middendorff, R. The Influence of Cell Isolation and Culturing on Natriuretic Peptide Receptors in Aortic Vascular Smooth Muscle Cells.
+Cells
+2025
+,
+14
+, 51. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+He, C.; Du, Y.; Chen, R.; Qiu, Y.; Huang, J.; Lin, L.; Kilby, M.D.; Fu, Y.; Qi, H.; Baker, P.N.; et al. Excess Neprilysin in Placental EVs Impairs CNP-NPRB-Mediated Vasodilation to Trigger Preeclamptic Hypertension.
+Circ. Res.
+2025
+,
+136
+, 1526–1541. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Wolters, M.; Thunemann, M.; Birk, B.; Feil, S.; Nikolaev, V.O.; Lehners, M.; Feil, R. New biosensors and transgenic mice for multiplex cGMP imaging.
+Br. J. Pharmacol.
+2025
+. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Fernández-Chacón, M.; Mühleder, S.; Regano, A.; Garcia-Ortega, L.; Rocha, S.F.; Torroja, C.; Sanchez-Muñoz, M.S.; Lytvyn, M.; Casquero-Garcia, V.; De Andrés-Laguillo, M.; et al. Incongruence between transcriptional and vascular pathophysiological cell states.
+Nat. Cardiovasc. Res.
+2023
+,
+2
+, 2023530–2023549. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Kelly, H.; Inada, M.; Itoh, Y. The Diverse Pathways for Cell Surface MT1-MMP Localization in Migratory Cells.
+Cells
+2025
+,
+14
+, 209. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Chen, H.G.; Gao, D.; Zeng, G.F.; Zhang, G.P.; Yuan, Z.Y.; Pan, D.H.; Qin, Y.K.; Lv, Z.Y.; Tan, X.B.; Chen, G.T.; et al. Matrix metalloproteinase-14 promotes LRP6 shedding in vascular smooth muscle cells and its expression is elevated in the tibial arteries from peripheral artery disease.
+Biochim. Biophys. Acta Gen. Subj.
+2026
+,
+1870
+, 130964. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Almutairi, S.; Kalloush, H.M.; Manoon, N.A.; Bardaweel, S.K. Matrix Metalloproteinases Inhibitors in Cancer Treatment: An Updated Review (2013–2023).
+Molecules
+2023
+,
+28
+, 5567. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Krol, K.; Szczepaniak, P.; Mikolajczyk, T.P. ChemR23 signalling as a potential therapeutic target in atherosclerosis and cardiovascular diseases.
+Cardiovasc. Res.
+2026
+,
+122
+, 166–168. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Zhang, J.; Yin, Z.; Xu, Y.; Wei, C.; Peng, S.; Zhao, M.; Liu, J.; Xu, S.; Pan, W.; Zheng, Z.; et al. Resolvin E1/ChemR23 Protects Against Hypertension and Vascular Remodeling in Angiotensin II-Induced Hypertensive Mice.
+Hypertension
+2023
+,
+80
+, 2650–2664. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Laffranchi, M.; Schioppa, T.; Sozio, F.; Piserà, A.; Tiberio, L.; Salvi, V.; Bosisio, D.; Musso, T.; Sozzani, S.; Del Prete, A. Chemerin in immunity.
+J. Leukoc. Biol.
+2025
+,
+117
+, qiae181. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Lavy, M.; Gauttier, V.; Dumont, A.; Chocteau, F.; Deshayes, S.; Fresquet, J.; Dehame, V.; Girault, I.; Trilleaud, C.; Neyton, S.; et al. ChemR23 activation reprograms macrophages toward a less inflammatory phenotype and dampens carcinoma progression.
+Front. Immunol.
+2023
+,
+14
+, 1196731. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Bamezai, S.; Zhang, Y.; Kumari, M.; Lotfi, M.; Alsaigh, T.; Luo, L.; Kumar, G.S.; Wang, F.; Ye, J.; Puri, M.; et al. Pro-efferocytic nanotherapies reduce vascular inflammation without inducing anemia in a large animal model of atherosclerosis.
+Nat. Commun.
+2024
+,
+15
+, 8034. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Tabas, I. Heart disease: Death-defying plaque cells.
+Nature
+2016
+,
+536
+, 32–33. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Trinh, K.; Coulter, S.; Xu, C.; Sekar, N.C.; Julovi, S.M.; Rogers, N.M. Thrombospondin 1-CD47 Signalling Modulates Vascular Smooth Muscle Cell Senescence in Chronic Kidney Disease.
+Int. J. Mol. Sci.
+2026
+,
+27
+, 755. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Veillette, A.; Tang, Z. Signaling Regulatory Protein (SIRP)α-CD47 Blockade Joins the Ranks of Immune Checkpoint Inhibition.
+J. Clin. Oncol.
+2019
+,
+37
+, 1012–1014. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Bai, L.; Xu, B.; Chen, Y.; Fu, D.; Wang, L.; Ma, D. The CD47 signaling axis regulates the formation and vulnerability of atherosclerotic plaques: Mechanism analysis and targeting strategies.
+Front. Immunol.
+2026
+,
+17
+, 1850727. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Kirtay, M.; Ispirjan, M.; Bonnard, B.; Bruggner, A.L.; Boehringer, L.; Miessler, M.; Frey, N.; Leeper, N.J.; Jarr, K.U. CD47 Blockade Reprograms the Monocyte-Macrophage Axis to Promote Inflammation Resolution in Atherosclerosis.
+bioRxiv
+2026
+. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Zingg, J.M.; Ricciarelli, R.; Andorno, E.; Azzi, A. Novel 5’ exon of scavenger receptor CD36 is expressed in cultured human vascular smooth muscle cells and atherosclerotic plaques.
+Arterioscler. Thromb. Vasc. Biol.
+2002
+,
+22
+, 412–417. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+][
+Green Version
+]
+Zernecke, A.; Erhard, F.; Weinberger, T.; Schulz, C.; Ley, K.; Saliba, A.-E.; Cochain, C. Integrated single-cell analysis-based classification of vascular mononuclear phagocytes in mouse and human atherosclerosis.
+Cardiovasc. Res.
+2023
+,
+119
+, 1676–1689. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Pham, T.H.; Trang, N.M.; Kim, E.N.; Jeong, H.G.; Jeong, G.S. Citropten Inhibits Vascular Smooth Muscle Cell Proliferation and Migration via the TRPV1 Receptor.
+ACS Omega
+2024
+,
+9
+, 29829–29839. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Gao, W.; Sun, Y.; Cai, M.; Zhao, Y.; Cao, W.; Liu, Z.; Cui, G.; Tang, B. Copper sulfide nanoparticles as a photothermal switch for TRPV1 signaling to attenuate atherosclerosis.
+Nat. Commun.
+2018
+,
+9
+, 231. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Zhang, D.; Liu, J.; Liu, T.; Chen, J.; Yu, Z.; Gu, Y.; Dou, F. Capsaicin Receptor TRPV1 Delays Aortic Aging in Atherosclerotic Mice by Inhibiting the ISG15-p53 Pathway.
+J. Cell. Mol. Med.
+2026
+,
+30
+, e71157. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Zhang, Y.; Wang, W.; Li, X.; Li, X.; Zheng, L. Transient receptor potential channels as key regulators of cell death in atherosclerosis.
+Front. Immunol.
+2025
+,
+16
+, 1661805. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Pearson-Gallion, B.; Finney, A.C.; Scott, M.L.; Connelly, Z.; Alam, S.; Peretik, J.M.; Ben Dhaou, C.; Bhuiyan, M.S.; Traylor, J.G., Jr.; DeGrado, W.F.; et al. Fibronectin-dependent integrin signaling drives EphA2 expression in vascular smooth muscle cells.
+Am. J. Physiol. Cell Physiol.
+2025
+,
+328
+, C1623–C1636. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Fang, R.; Yang, Q.; Wu, D.; Zhao, J.; Xu, S. Fibrinopeptide a promotes the proliferation and migration of vascular smooth muscle cells by regulating the integrin αVβ3/PI3K/AKT signaling pathway.
+Mol. Biol. Rep.
+2025
+,
+52
+, 205. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Cheng, J.; Cheng, M.; Sinha, S.; Cely, I.; Charugundla, S.; Han, M.T.; Zhang, G.; Zhou, Z.; Gladkikh, S.; Ahn, I.S.; et al. Trimethylamine-N-oxide affects cell type-specific pathways and networks in mouse aorta to promote atherosclerotic plaque vulnerability.
+bioRxiv
+2025
+. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Feil, S.; Zaldivia, M.T.K.; Kiesel, J.; Roessing, M.; Peter, A.; Morales-Cano, D.; Bentzon, J.F.; Lehners, M.; Feil, R. Smooth Muscle Cell-Derived Fibronectin Promotes an Atheroprotective Smooth Muscle Cell Phenotype Associated With Altered NO-cGMP Signaling.
+J. Am. Heart Assoc.
+2025
+,
+14
+, e040395. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Wang, Y.; Zhao, W.; Zhang, L.; Guo, P.; Zou, Y.; Qin, Z.; Wang, Y.; Wu, X. Melatonin attenuates atherosclerotic plaque vulnerability through SIRT6-dependent regulation of vascular smooth muscle cells senescence.
+Redox Biol.
+2025
+,
+88
+, 103939. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+He, H.; Ding, M.; Zhu, Y.; Jiang, T.; Dong, D.; Xu, X.; Yu, W.; Ou, H. Interleukin-16 upregulates tissue inhibitor of metalloproteinase 3 to promote atherosclerotic plaque stability.
+J. Transl. Med.
+2026
+,
+24
+, 232. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Alonso-Herranz, L.; Albarrán-Juárez, J.; Bentzon, J.F. Mechanisms of fibrous cap formation in atherosclerosis.
+Front. Cardiovasc. Med.
+2023
+,
+10
+, 1254114. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Yao, G.; Luan, T.; Song, D.; Liu, G.; Hu, X.; Feng, Y.; Liang, R.; Zhao, Y.; Liu, H. CXCL16 promotes macrophage-driven inflammation and vascular smooth muscle cell phenotypic switching during carotid plaque destabilization.
+Int. Immunopharmacol.
+2026
+,
+182
+, 116848. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Wang, S.; Tang, Y.; Yu, X.; Liang, Z.; Wang, D.; Xie, M.; Lu, L.; Liu, H. Macrophage extracellular traps accelerate atherosclerosis progression via Rap1 pathway-mediated necroptosis and phenotypic switching in vascular smooth muscle cells.
+J. Transl. Med.
+2026
+. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Chen, S.; Savas, A.; Atici, A.; Lee, Y.; Lane, M.; Aubuchon, E.; Moreira, D.; Hsu-Wilbraham, A.; Shimada, K.; Crother, T.R.; et al. Interleukin-1 Signaling on Vascular Smooth Muscle Cells Accelerates Atherosclerosis in a Murine Model of Kawasaki Disease.
+J. Am. Heart Assoc.
+2025
+,
+14
+, e040687. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Tziotziou, A.; Fontana, F.; Korteland, S.A.; Bierens, J.; Nederkoorn, P.J.; de Jong, P.A.; Eline Kooi, M.; van der Lugt, A.; van der Steen, A.F.W.; Wentzel, J.J.; et al. Carotid Calcification Shape, Size, and Lumen Proximity Are Associated with Ischemic Events.
+Acad. Radiol.
+2025
+,
+32
+, 5468–5477. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Yurdagul, A., Jr. Crosstalk Between Macrophages and Vascular Smooth Muscle Cells in Atherosclerotic Plaque Stability.
+Arterioscler. Thromb. Vasc. Biol.
+2022
+,
+42
+, 372–380. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Budassi, S.; Biccirè, F.G.; Gatto, L.; Scorza, M.; Marco, V.; Porta, Y.; Sammartini, E.; Paoletti, G.; Debelak, C.; Di Pietro, R.; et al. Independent role of atherosclerotic plaque composition and extension in predicting the risk of cardiac events: A CLIMA substudy.
+Int. J. Cardiovasc. Imaging
+2024
+,
+40
+, 2535–2543. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Stone, P.H.; Libby, P.; Boden, W.E. Fundamental Pathobiology of Coronary Atherosclerosis and Clinical Implications for Chronic Ischemic Heart Disease Management-The Plaque Hypothesis: A Narrative Review.
+JAMA Cardiol.
+2023
+,
+8
+, 192–201. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Chin, D.D.; Poon, C.; Wang, J.; Joo, J.; Ong, V.; Jiang, Z.; Cheng, K.; Plotkin, A.; Magee, G.A.; Chung, E.J. miR-145 micelles mitigate atherosclerosis by modulating vascular smooth muscle cell phenotype.
+Biomaterials
+2021
+,
+273
+, 120810. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Misra, A.; Feng, Z.; Chandran, R.R.; Kabir, I.; Rotllan, N.; Aryal, B.; Sheikh, A.Q.; Ding, L.; Qin, L.; Fernández-Hernando, C.; et al. Integrin beta3 regulates clonality and fate of smooth muscle-derived atherosclerotic plaque cells.
+Nat. Commun.
+2018
+,
+9
+, 2073. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Serbulea, V.; Martin, J.M.; Owens, G.K. Role of Diverse Smooth Muscle Cell Phenotypic Transitions in Atherosclerosis Development and Late-Stage Pathogenesis.
+Annu. Rev. Physiol.
+2026
+,
+88
+, 345–370. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Ren, Y.; Zhou, Y.; Xiang, B.; Li, Q.; Zhou, X. Nanotechnology for atherosclerotic plaque stabilisation: Bridging innovation and clinical practice.
+EBioMedicine
+2026
+,
+123
+, 106102. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Wu, Y.; Deng, C.; Xu, J.; Wang, W.; Chen, Y.; Qin, X.; Lv, Q.; Xie, M. Enhanced Local Delivery of microRNA-145a-5P into Mouse Aorta via Ultrasound-Targeted Microbubble Destruction Inhibits Atherosclerotic Plaque Formation.
+Mol. Pharm.
+2023
+,
+20
+, 1086–1095. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Fisher, J.; Wood, O.; Bullers, S.; Murray, L.; Li, L.; Jackson-Wood, M.A. Machine learning predictions surpass individual mRNAs as a proxy of single-cell protein expression.
+Genome Biol.
+2026
+,
+27
+, 185. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Li, Q.; Fu, J.; Park, K.; Shah, H.; Li, Q.; Wu, I.H.; King, G.L. Insulin receptors in vascular smooth muscle cells regulate plaque stability of atherosclerosis.
+Cardiovasc. Res.
+2024
+,
+120
+, 2017–2030. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Parker, S.J.; Van Eyk, J.E. Defining Actionable Cell States in Cardiovascular Disease Through Single-Cell and Spatial Technologies.
+Circ. Res.
+2026
+,
+139
+, e329382. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Nunes, C.; Kramer, A.; Volpatti, L.R. Emerging drug delivery strategies for local immunomodulation in atherosclerosis.
+J. Control. Release
+2025
+,
+388
+, 114261. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Luzzago, S.; Catellani, M.; Di Trapani, E.; Cozzi, G.; Mistretta, F.A.; Bianchi, R.; Pricolo, P.; Conti, A.; Ancona, E.; Piacentini, N.; et al. Confirmatory multiparametric magnetic resonance imaging at recruitment confers prolonged stay in active surveillance and decreases the rate of upgrading at follow-up.
+Prostate Cancer Prostatic Dis.
+2020
+,
+23
+, 94–101, Correction in
+Prostate Cancer Prostatic Dis.
+2020
+,
+23
+, 195. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Childs, B.G.; Baker, D.J.; Wijshake, T.; Conover, C.A.; Campisi, J.; van Deursen, J.M. Senescent intimal foam cells are deleterious at all stages of atherosclerosis.
+Science
+2016
+,
+354
+, 472–477. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Grootaert, M.O.J.; Bennett, M.R. Vascular smooth muscle cells in atherosclerosis: Time for a re-assessment.
+Cardiovasc. Res.
+2021
+,
+117
+, 2326–2339. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Nahrendorf, M. Editing the Plaque: Immunotherapy Targeting Pathogenic Smooth Muscle Cells in Atherosclerosis.
+JACC Basic. Transl. Sci.
+2026
+,
+11
+, 101559. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Aghajanian, H.; Kimura, T.; Rurik, J.G.; Hancock, A.S.; Leibowitz, M.S.; Li, L.; Scholler, J.; Monslow, J.; Lo, A.; Han, W.; et al. Targeting cardiac fibrosis with engineered T cells.
+Nature
+2019
+,
+573
+, 430–433, Correction in
+Nature
+2019
+,
+576
+, E2. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Slenders, L.; Landsmeer, L.P.L.; Cui, K.; Depuydt, M.A.C.; Verwer, M.; Mekke, J.; Timmerman, N.; van den Dungen, N.A.M.; Kuiper, J.; de Winther, M.P.J.; et al. Intersecting single-cell transcriptomics and genome-wide association studies identifies crucial cell populations and candidate genes for atherosclerosis.
+Eur. Heart J. Open
+2022
+,
+2
+, oeab043. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Ravindran, A.; Holappa, L.; Niskanen, H.; Skovorodkin, I.; Kaisto, S.; Beter, M.; Kiema, M.; Selvarajan, I.; Nurminen, V.; Aavik, E.; et al. Translatome profiling reveals Itih4 as a novel smooth muscle cell-specific gene in atherosclerosis.
+Cardiovasc. Res.
+2024
+,
+120
+, 869–882. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Sun, J.; Singh, P.; Shami, A.; Kluza, E.; Pan, M.; Djordjevic, D.; Michaelsen, N.B.; Kennbäck, C.; van der Wel, N.N.; Orho-Melander, M.; et al. Spatial Transcriptional Mapping Reveals Site-Specific Pathways Underlying Human Atherosclerotic Plaque Rupture.
+J. Am. Coll. Cardiol.
+2023
+,
+81
+, 2213–2227. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Xi, X.; Wang, J.; Qin, Y.; Huang, W.; You, Y.; Zhan, J. Glycosylated modification of MUC1 maybe a new target to promote drug sensitivity and efficacy for breast cancer chemotherapy.
+Cell Death Dis.
+2022
+,
+13
+, 708. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Elishaev, M.; Li, B.; Zhou, A.; Salim, K.; Leeper, N.J.; Francis, G.A.; Lai, C.; Wang, Y. Multiplex Imaging for Cell Phenotyping of Early Human Atherosclerosis.
+J. Am. Heart Assoc.
+2024
+,
+13
+, e034990. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Pauli, J.; Garger, D.; Peymani, F.; Wettich, J.; Sachs, N.; Wirth, J.; Steiger, K.; Hillig, C.; Zhang, H.; Tabas, I.; et al. Single cell spatial transcriptomics integration deciphers the morphological heterogeneity of atherosclerotic carotid arteries.
+Nat. Commun.
+2025
+,
+16
+, 11282. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Mizuno, A. Immunity and Identity: From the Arterial Wall to the Architecture of Self.
+JMA J.
+2026
+,
+9
+, 38–39. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Yu, X.; Cui, C.; He, J.; Guan, X.; Zhang, Z. Spatial architecture of atherosclerotic plaques: Coordinating immune responses through mechanotransduction and vesicular trafficking.
+Front. Cell Dev. Biol.
+2026
+,
+14
+, 1844243. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Fang, F.; Wang, E.; Yang, H.; Zhao, T.; Wang, Q.; Zhang, Z.; Song, Y.; Liu, X. Reprogramming mitochondrial metabolism and epigenetics of macrophages via miR-10a liposomes for atherosclerosis therapy.
+Nat. Commun.
+2025
+,
+16
+, 9117. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Zhao, L.; Zhao, L.; Liu, D.; Huang, F.; Peng, Q.; Lu, J.; Zhou, J.; Zheng, S.; Liu, X. Vascular Smooth Muscle Cells: A Therapeutic Target in Atherosclerosis.
+Rev. Cardiovasc. Med.
+2025
+,
+26
+, 28240. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Li, T.; Niu, X.; Lu, L.; Liang, Y.; Zhang, L. Vascular Smooth Muscle Cell Plasticity in Atherosclerosis: Mechanisms, Recent Advances, and Therapeutic Implications.
+Rev. Cardiovasc. Med.
+2026
+,
+27
+, 50363. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Borràs, C.; Rotllan, N.; Griñán, R.; Santos, D.; Solé, A.; Dong, C.; Zhao, Q.; Llorente-Cortes, V.; Mourín, M.; Soto, B.; et al. Restoring cholesterol efflux in vascular smooth muscle cells transitioning into foam cells through Liver X receptor activation.
+Biomed. Pharmacother.
+2025
+,
+188
+, 118178. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Calabretta, R.; Atli, E.; Geist, B.K.; Muin, D.; Zisser, L.; Spielvogel, C.P.; Falkenbach, C.; Kretschmer-Chott, E.; Schmitl, S.; Bergler-Klein, J.; et al. Feasibility of [(68)Ga]Ga-FAPI PET Molecular Imaging in Atherosclerosis Compared with [(18)F]FDG in Oncological Patients.
+Diagnostics
+2025
+,
+15
+, 3099. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Serumula, W.; Pillay, V.; Hadebe, B.; Vorster, M. Fibroblast Activation Protein Inhibitor (FAPI)-Based Theranostics.
+Pharmaceuticals
+2025
+,
+18
+, 522. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Markousis-Mavrogenis, G.; Habib, M.; Huck, D.M.; André, F.; Steen, H.; Mukherjee, M.; Mavrogeni, S.I.; Weber, B. Emerging Imaging Techniques for Atherosclerosis in Systemic Immune-Mediated Inflammatory Conditions.
+Arterioscler. Thromb. Vasc. Biol.
+2025
+,
+45
+, 11–22. [
+Google Scholar
+] [
+CrossRef
+] [
+Scilit
+] [
+PubMed
+]
+Figure 1.
+From VSMC states to surface-guided precision targeting. Arrows indicate conceptual relationships; colors distinguish different VSMC states and therapeutic strategies.
+Figure 1.
+From VSMC states to surface-guided precision targeting. Arrows indicate conceptual relationships; colors distinguish different VSMC states and therapeutic strategies.
+Figure 2.
+Translational evidence framework for VSMC surface markers and candidate targets in atherosclerosis. The arrow indicates increasing proximity to surface-directed therapeutic application; panel colors are used for visual distinction only.
+Figure 2.
+Translational evidence framework for VSMC surface markers and candidate targets in atherosclerosis. The arrow indicates increasing proximity to surface-directed therapeutic application; panel colors are used for visual distinction only.
+Figure 3.
+State-guided therapeutic modes for VSMC intervention in atherosclerosis. Red, blue, and green denote depletion, modulation/reprogramming, and preservation strategies, respectively; arrows indicate intervention flow or phenotypic transitions.
+Figure 3.
+State-guided therapeutic modes for VSMC intervention in atherosclerosis. Red, blue, and green denote depletion, modulation/reprogramming, and preservation strategies, respectively; arrows indicate intervention flow or phenotypic transitions.
+Table 1.
+Representative disease-associated VSMC states reported across species, vascular contexts, and disease settings.
+Table 1.
+Representative disease-associated VSMC states reported across species, vascular contexts, and disease settings.
+Species/Experimental Context
+State Designation
+Evidence Basis
+Representative Markers
+Spatial Context and Functional Interpretation
+Human coronary artery
+Fibromyocyte-like state
+scRNA-seq and spatial profiling (state inference)
+VCAN, COL1A1, LTBP2, TNFRSF11B [
+42
+]
+Neo-intima; associated with ECM remodeling and fibrotic transition
+Mouse atherosclerosis models
+Fibromyocyte-like state associated with VSMC lineage
+Lineage tracing and transcriptomic profiling
+VCAN, COL1A1-related ECM genes
+Neo-intima; ECM remodeling and matrix deposition
+Human coronary artery
+Chondromyocyte-like state
+scRNA-seq and spatial profiling
+CCL19, COMP, POSTN, MGP [
+43
+]
+Neo-intima; chondrogenic-like matrix remodeling
+Mouse atherosclerosis models
+Chondrogenic-like state associated with VSMC lineages
+Lineage-associated studies and transcriptomic profiling
+ECM/chondrogenic-related genes [
+43
+,
+44
+]
+Lesional intima; matrix remodeling
+Mouse plaque models
+VSMC-lineage-derived foam-cell-like state
+Myh11 lineage tracing and transcriptomics
+LGALS3, CD68, LPL, FABP4 [
+7
+,
+45
+]
+Lipid-rich plaque regions; lipid accumulation and inflammatory remodeling
+Human atherosclerotic plaque datasets
+Foam-cell-like state with inferred VSMC contribution
+Transcriptomic and spatial inference
+LGALS3, CD68, LPL-related signatures [
+9
+,
+39
+]
+Plaque regions; inflammatory/lipid-associated remodeling
+Note: Disease-associated VSMC states represent context-dependent cellular states rather than fixed cell types. Similar state labels across species indicate shared molecular or functional features rather than identical cellular identities. Lineage tracing provides direct ancestry evidence in experimental models, whereas human plaque states are inferred mainly from transcriptomic, proteomic, and spatial approaches.
+Table 2.
+Translational evidence categories of representative VSMC surface markers and candidate targets in atherosclerosis.
+Table 2.
+Translational evidence categories of representative VSMC surface markers and candidate targets in atherosclerosis.
+Candidate
+Translational Evidence Category
+Evidence Profile
+Main Use
+Evidence Boundary
+CD29/ITGB1-CD90/THY1-CD142/F3
+2—Surface identification/sorting signature
+RNA + protein + surface validation; human state association
+Live-cell identification and sorting
+Useful as a combinatorial surface signature, but direct therapeutic causality has not been demonstrated [
+10
+]
+CD200
+2—Surface identification/sorting signature
+RNA + protein + lineage/state identification; limited intervention
+Persistent VSMC lineage/state identification
+Supports lineage-aware live-cell identification; no direct intervention evidence [
+33
+]
+FAP
+5—Intervention-supported surface target
+Surface + spatial + lineage + intervention evidence
+Pathogenic-state depletion
+Preclinical FAP-targeted efficacy is supported, but FAP is not VSMC-specific and lineage attribution of the therapeutic benefit remains unresolved [
+16
+]
+CCR2-miR-145
+Targeting strategy (not a causal-target category): CCR2 as targeting handle; miR-145 as therapeutic cargo
+Targeting delivery evidence; cargo-mediated intervention
+Targeted delivery and phenotypic reprogramming
+Preclinical targeted-delivery efficacy is supported, but CCR2 is not VSMC-specific and functions primarily as a targeting handle; the phenotypic reprogramming effect is mediated by the miR-145 cargo [
+19
+,
+94
+]
+GC-B/NPR2
+3—Functional surface interface
+Functional receptor evidence; limited human surface validation
+Functional receptor/state modulation
+Functional regulation of modulated VSMC states is supported, but human protein-level and surface validation remain limited [
+22
+]
+CD47
+4—Causally supported candidate target
+Surface expression + genetic causal evidence; limited intervention
+Surface checkpoint/efferocytosis interface
+SMC-specific genetic evidence supports causality, but a VSMC-selective pharmacological strategy has not been validated [
+15
+]
+CD36
+3—Functional surface interface
+RNA/protein + lipid uptake function; limited VSMC specificity
+Lipid uptake and membrane trafficking
+Supports VSMC lipid-uptake biology, but expression and foam-cell functions are not VSMC-specific [
+18
+,
+74
+]
+TREM2
+3—Functional surface interface
+RNA/protein + foam-cell interface; macrophage overlap
+Macrophage-overlapping foam–cell interface
+Strong myeloid overlap limits lineage specificity; current evidence is insufficient for VSMC-selective therapeutic targeting [
+62
+,
+81
+]
+Integrins
+3—Functional surface interface
+Surface biology + functional signaling; context dependent
+Adhesion, migration and matrix sensing
+Therapeutic interpretation depends on the specific heterodimer, VSMC state, lesion compartment and delivery mode [
+121
+]
+MMP14/MT1-MMP
+4—Causally supported candidate target
+Surface + genetic causal evidence; limited therapeutic targeting
+Membrane-associated state regulation
+Adult SMC-specific genetic evidence supports causality, but selective pharmacological druggability remains unresolved [
+24
+]
+TRPV1
+4—Causally supported candidate target
+Surface + functional intervention evidence; human validation limited
+Channel-based intervention
+Direct preclinical intervention evidence exists, but human plaque validation and VSMC-state specificity remain limited [
+118
+,
+119
+]
+ChemR23/CMKLR1
+3-Functional surface interface
+Functional receptor evidence; compartment-level causal support
+Context-dependent VSMC preservation/state modulation
+Cultured SMC studies support direct functional relevance, while non-hematopoietic deletion provides compartment-level in vivo causal support; however, definitive SMC-specific in vivo genetic validation is lacking [
+67
+]
+Note: Categories indicate translational positioning rather than a strictly ordinal ranking of overall evidence strength. Assignment is based on the minimum defining criteria for each category and does not imply superiority across complementary evidence dimensions or clinical validation. Evidence profiles summarize the major evidence dimensions supporting each candidate, including molecular expression, surface accessibility, spatial validation, human lesion evidence, and intervention data.
+Table 3.
+Deplete–modulate/reprogram–preserve framework.
+Table 3.
+Deplete–modulate/reprogram–preserve framework.
+VSMC State Logic
+Therapeutic Mode
+Candidate Examples
+Plaque-Fate Goal
+Pathogenic, surface-accessible state
+Deplete
+FAP-positive modulated SMCs [
+16
+]
+Reduce harmful stromal/inflammatory burden while monitoring fibrous-cap integrity
+Plastic or reversible state
+Modulate/Reprogram
+CCR2-miR-145 [
+135
+]; GC-B/NPR2 [
+22
+]
+Shift VSMC states toward less pathogenic or more stabilizing programs
+Lipid-loaded foam-cell-like state
+Limit uptake or trafficking
+CD36; TREM2-CD36 axis [
+81
+]; AIDA-CD36 trafficking [
+18
+]
+Reduce foam-cell burden without assuming macrophage specificity
+Matrix-degrading or migratory state
+Functional inhibition
+MMP14 [
+24
+]; selected integrins [
+136
+]
+Reduce progression while preserving cap-supporting SMC functions
+Matrix-producing, cap-supportive VSMC-derived state
+Preserve
+Collagen-producing VSMC-derived/fibromyocyte-like populations [
+8
+,
+40
+]
+Maintain extracellular-matrix production, fibrous-cap integrity and plaque stability
+Note: Assignment to depletion, modulation/reprogramming or preservation is state- and context-dependent rather than an intrinsic property of an individual target. Therapeutic mode should consider pathogenic causality, state reversibility, surface accessibility and selectivity, spatial localization, disease stage and the potential loss of plaque-stabilizing VSMC functions.
+Disclaimer/Publisher’s Note:
+The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+© 2026 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the
+Creative Commons Attribution (CC BY) license
+.
+Article Metrics
+Citations
+Article Access Statistics
+Journal Statistics
+Multiple requests from the same IP address are counted as one view.

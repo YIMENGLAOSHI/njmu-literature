@@ -1,0 +1,1437 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42443786），MEDLINE 只收录期刊论文
+# TITLE: The association between intergenerational financial support and multidimensional health poverty among Chinese older adults: analysis of data from the China Health and Retirement Longitudinal Study (CHARLS).
+# JOURNAL: BMC geriatrics (2026)
+# DOI: 10.1186/s12877-026-07961-2
+# AFFILIATIONS: School of Health Policy and Management, Nanjing Medical University, 101 Longmian Avenue, Nanjing, 211166, China. [email-redacted]. | Centre for Health Management and Policy Research, School of Public Health, Cheeloo College of Medicine, Shandong University, Jinan, 250012, China. [email-redacted].
+# MATCHED: 景正月(医政学院/,high)
+
+The association between intergenerational financial
+support and multidimensional health poverty
+among Chinese older adults: analysis of data from
+the China Health and Retirement Longitudinal Study
+(CHARLS)
+Yue Cai
+Nanjing Medical University
+Yang Xue
+Nanjing Medical University
+Yuanyuan Yao
+Nanjing Medical University
+Zhengyue Jing
+
+Nanjing Medical University
+Yu Xue
+Nanjing Medical University
+
+Research Article
+Keywords: Intergenerational financial support, Multidimensional health poverty, Older adults, China
+Posted Date: January 31st, 2024
+DOI: https://doi.org/10.21203/rs.3.rs-3908373/v1
+License:   This work is licensed under a Creative Commons Attribution 4.0 International License.
+Read Full License
+Additional Declarations: No competing interests reported.
+
+Page 1/22
+
+Abstract
+
+Background
+Previous studies have indicated that intergenerational financial support was associated with health
+poverty among older adults, but few studies have accounted for multidimensional characteristics of
+health. This study aims to investigate the incidence of multidimensional health poverty among older
+adults, and explore the effect of intergenerational financial support on the multidimensional health
+poverty among older adults in China.
+
+Methods
+This study was based on the data from China Health and Retirement Longitudinal Study (CHARLS) 2018.
+A total of 3,937 adults aged 60 years and older were included in this study. Multidimensional health
+poverty was measured through three dimensions: physical health poverty, mental health poverty, and
+social health poverty, and the Alkire-Foster (AF) method was used to evaluate the incidence of
+multidimensional health poverty among older adults. Logistic regression models and OLS regression
+models were employed to explore the association between intergenerational financial support and
+multidimensional health poverty among older adults.
+
+Results
+The index of multidimensional health poverty among older adults was 0.365, and the incidence of
+multidimensional health poverty was 63.3% at the threshold of 1/3. Intergenerational financial support
+was associated with multidimensional health poverty among older adults (OR = 0.880, P < 0.001).
+Furthermore, intergenerational financial support had a negative impact on physical health poverty (Coef.
+= -0.002, P < 0.05), mental health poverty (Coef. = -0.008, P < 0.01), and social health poverty (Coef. =
+-0.009, P < 0.01), respectively.
+
+Conclusions
+This study demonstrates that the incidence of multidimensional health poverty was higher among older
+adults, and intergenerational financial support was negatively associated with multidimensional health
+poverty. Policymakers should explore home-based interventions to reduce the incidence of
+multidimensional health poverty among older adults.
+
+Background
+Poverty is one of the greatest challenges facing the world [1]. As the largest developing country in the
+world, China has eliminated absolute poverty by the end of 2020 [2]. Although China has eliminated
+Page 2/22
+
+absolute poverty, the root cause of poverty still exists, especially health poverty, which was one of the
+main causes of poverty among the rural population in China [3]. According to the Poverty Alleviation
+Office of the State Council of China, 42.3% of poor households were impoverished and returned to poverty
+due to illnesses in 2017. After the COVID-19 pandemic, the problem of health poverty became more acute
+[4]. Previous research on health poverty has mostly explored poverty caused by a single physical
+health/illness, ignoring the multidimensional characteristics of health [5–7]. Based on the World Health
+Organization (WHO) definition of health: a state of complete physical, mental, and social well-being and
+not merely the absence of disease or infirmity. In this study, based on Amartya Sen's capability approach,
+multidimensional health poverty is defined as a state in which an individual is sick or disabled in
+physical, mental, and social dimensions due to a lack of health capital or deprivation of health
+capabilities. The shift from a single health poverty perspective to a multidimensional health poverty
+perspective is essential for formulating health poverty intervention policies and reducing the cost of
+poverty reduction.
+China is facing a serious population aging. The proportion of China's population aged 65 years and over
+is expected to increase from 12.0% (172 million) in 2020 to 26.0% (366 million) in 2050 [8]. In comparison
+with younger individuals, older adults face a complex set of challenges that heighten their susceptibility
+to multidimensional health poverty. First, the natural and irreversible decline in physiological functions
+with age inevitably results in increased vulnerability to health issues [9]. Second, the transition away from
+active participation in the labor market significantly narrows their opportunities for income generation.
+This reduction in financial resources is not merely a matter of lesser income, but also impacts their ability
+to access quality healthcare, afford necessary medications, and maintain a standard of living that
+supports well-being [10, 11]. Finally, changes in social roles and status can lead to a sense of
+displacement and loss of purpose, and diminishing social and economic participation can lead to
+feelings of isolation and declining mental health, resulting in psychological and social discomfort [12].
+These interconnected factors – physiological decline, economic constraints, and social-psychological
+shifts – collectively contribute to a heightened risk of older individuals experiencing a state of
+multidimensional health poverty.
+In traditional Chinese Confucian culture, filial piety is the moral norm and value of respecting and caring
+for one's parents, and the concept of "raising children is an insurance for old age" is deeply rooted in
+people's minds [13]. The financial support given by children to their parents is one of the main
+manifestations of filial piety, which also compensates for the limitations that older adults face in terms of
+income. A study conducted in China revealed that intergenerational financial support from children is
+effective in alleviating health poverty among rural older adults, as measured by self-rated health status,
+social participation, and life satisfaction [14]. In addition, a study of farmers in three provinces in western
+China showed that financial support given to parents by their children had a significant positive effect on
+alleviating health poverty among older adults [15]. However, a study has shown that financial support
+provided by children to their parents increases mental poverty among older adults, especially in towns
+and cities [16].
+Page 3/22
+
+Although most previous studies have indicated that there was a significant association between
+intergenerational financial support from children and health poverty among older adults, it is rare for
+these studies to account for multidimensional characteristics of health. To date, there are few studies to
+explore the relationship between intergenerational financial support and multidimensional health poverty
+among older adults. Therefore, this study aims to investigate the association between intergenerational
+financial support and multidimensional health poverty among Chinese older adults. We first aimed to
+investigate the index and incidence of multidimensional health poverty among older adults using the
+Alkire-Foster (AF) method. Then, we evaluated the association between intergenerational financial
+support and multidimensional health poverty among older adults.
+
+Methods
+
+Data source
+The data used in this study were from the 2018 China Health and Retirement Longitudinal Study
+(CHARLS). The CHARLS study was designed to collect a set of microdata representative of Chinese
+residents aged 45 years and older, with a baseline survey conducted in 2011 in 150 counties and 450
+communities (villages) across 28 provinces (autonomous regions and municipalities directly under the
+central government), and follow-up surveys were conducted in 2013, 2015 and 2018 [17]. CHARLS
+adopted a multi-stage stratified probability-proportional-to-size (PPS) sampling method to select the
+sample, and. face-to-face interviews by trained investigators to collect the data [18].
+In accordance with the purpose of the study, we only included participants older than 60 years and
+excluded adults who had missing values of dependent or independent variables. Finally, a total of 3,937
+older adults aged 60 years and older were included in this study. Ethical approval for data collection in
+CHARLS was obtained from the Biomedical Ethics Review Committee of Peking University.
+
+Measurements
+Multidimensional Health Poverty
+In this study, multidimensional health poverty was measured through three dimensions: physical health
+poverty, mental health poverty, and social health poverty.
+According to previous studies and the variables available in this study [19], the physical health poverty
+dimension was measured by three components: self-rated health status, chronic disease, and functional
+limitations. Self-rated health status poverty was assessed through the question: “Would you say your
+health is very good, good, fair, poor or very poor?”. Responses were “very good”, “good”, fair”, “poor”, and
+“very poor”. We defined self-rated health status poverty as “poor/very poor”. Chronic disease poverty was
+assessed based on self-reported physician diagnoses of 14 chronic diseases. Functional limitations were
+measured by the activities of daily living (ADL) and the instrumental activities of daily living (IADL) scale
+[20]. The ADL scale included dressing, bathing, eating, getting into or out of bed, using the toilet, and
+Page 4/22
+
+controlling urination and defecation, and the IADL scale included doing housework, cooking, making
+phone calls, shopping, taking medicine, and managing finances. Limited ADL or IADL was defined as
+having some or severe limitation in at least one ADL or IADL item, respectively [21, 22].
+The mental health poverty was measured by three indicators: depression, cognitive function, and life
+satisfaction. Depression was measured by the Center for Epidemiologic Studies Depression Scale (CESD), which has a total score ranging from 0 to 30 points, with depression poverty defined as a score
+greater than or equal to 10 [23]. Cognitive function was measured by the Mini-Mental State Examination
+(MMSE) scale, ranging from 0 to 30. Cognitive function poverty was defined as MMSE≤17 for illiterate
+individuals, ≤20 for participants with primary school education, and≤24 for participants with middle
+school education and above. Life satisfaction poverty was assessed by a question from the
+questionnaire: “How satisfied are you with your life-as-a-whole?”. Responses were “completely satisfied”,
+“very satisfied”, “somewhat satisfied”, “not very satisfied” and “not at all satisfied”. We defined life
+satisfaction poverty as “not very satisfied/not at all satisfied”.
+The social health poverty was measured by the question of ‘Have you done any of these activities in the
+last month?’ Those who answered that they did not participate in any of the 11 social activities were
+defined as social health poverty.
+
+Intergenerational financial support
+In previous studies, intergenerational financial support was primarily measured with economic and inkind support [24–26]. In this study, intergenerational financial support refers to the financial support that
+older adults receive from their adult children, which was measured by the total amount of financial
+assistance that older adults have received from their adult children in the past year, including regular and
+irregular monetary and in-kind support. We used the logarithm of the total amount of intergenerational
+financial support as the independent variable.
+
+Covariate variables
+Referring to previous studies, we controlled for the following variables. Age was divided into three groups:
+the young age group (aged 60–69), the middle age group (aged 70–79), and the older age group (aged
+80 or above). Marital status was divided into single (unmarried, divorced, or widowed) and married.
+Household annual income was classified into four categories: Q1, Q2, Q3, and Q4 using quartile methods,
+from the poorest to richest [27]. Household size was categorized into four groups based on the number of
+family members: 1, 2, 3, and 4 or above. In addition, the control variables included gender (male, female),
+education attainment (illiteracy, primary education, junior education, senior education or above), medical
+insurance (yes, no), pension insurance (yes, no), residence area (rural area, urban area), and living region
+(western, eastern, and central).
+
+Model Construction and Statistical Analysis
+Alkire–Foster Counting Methodology
+Page 5/22
+
+We constructed a measure of multidimensional health poverty, which was based on the Alkire-Foster (AF)
+method. First, the sample's poverty status on each indicator was identified. Second, weights were
+assigned to each indicator and the sample's deprivation share on all indicators was calculated and
+compared with the multidimensional health poverty threshold to identify the sample's multidimensional
+health poverty status. The following is the identification and calculation method of multidimensional
+health poverty:
+Suppose that nrepresents the number of individuals and m (m≥2) presents the number of indicators of
+the multidimensional health poverty. First, denoting a n × m matrix y = [yij ], where yij represents the
+value of individual i on indicator j. Second, denoting zj as the deprivation threshold for indicator j. Third,
+denoting the deprivation matrix g = [gij ], where gij = 1 if yij <zj , otherwise gij = 0 . Fourth, denoting
+wj
+
+and k represent the weight of indicator j and the multidimensional health poverty threshold,
+m
+
+respectively. Fifth, denoting the deprivation of individual i in all indicators is scored as ci = ∑j=1 wi gij ,
+where ci = 1 if ci ≥ k, otherwise ci = 0 . Finally, we can calculate the incidence of multidimensional
+health poverty:
+q
+H =
+n
+
+where q is the number of people who are deemed multidimensional health poverty and n is the total
+population.
+The intensity of poverty (A) indicates the average deprivation share among the poor and is given as
+follows:
+n
+
+∑
+
+m
+
+i=1
+
+∑
+
+j=1
+
+wi g
+
+ij
+
+(k)
+
+A =
+q
+
+M
+
+is defined as follows:
+M = H × A
+
+The setting of weights for different indicators is a prerequisite for multidimensional health poverty
+measurement. According to the research of Alkire and Foster [28] and the global multidimensional
+poverty index developed by UNDP’s Human Development Report Office [29], this study adopted the equal
+weight method. Three dimensions were given the same weighting of 1/3, and each indicator was
+weighted equally within its dimension. In the physical health poverty dimension, self-rated health status,
+chronic disease, the activities of daily living (ADL) and the instrumental activities of daily living (IADL)
+were weighted 1/12; depression, cognitive function, and life satisfaction were weighted 1/9 in the mental
+health poverty dimension, and social participation was weighted 1/3 in the social health poverty
+dimension.
+Page 6/22
+
+According to previous studies, the multidimensional health deprivation threshold for this study was taken
+to be 1/3 as a way of identifying older adults as multidimensional health poverty [30, 31].
+
+Statistical Analysis
+First, we used the frequency and percentage to describe the demographic characteristics of older adults.
+Chi-square tests were used to compare the differences between categorical variables. Second, the
+multidimensional health poverty index and incidence were calculated using the AF method for k values of
+0.1, 0.2, 1/3, 0.4, 0.5, 0.6, 0.7, 0.8 and 0.9. Third, we used univariate logistic regression and multivariate
+logistic regression to explore the association between intergenerational financial support from children
+and multidimensional health poverty among older adults using OR and 95% CIs. Finally, we further used
+the OLS regression to explore the effect of intergenerational financial support from children on physical
+health poverty dimension, mental health poverty dimension, and social health poverty dimension,
+respectively [32]. All statistical analyses were performed using Stata version 17.0, and the significant level
+was set at 0.05.
+
+Results
+
+Basic characteristic of respondents
+Table 1 shows the basic characteristics of the older adults. A total of 3,937 older adults were included in
+this study. Of the 3,937 respondents, most of the older adults were female (56.03%), with an age range of
+60–69 years (52.73%), were married (66.17%), with an education level of primary school (47.22%), were
+covered by medical insurance (96.44%) and were not covered by pension insurance (83.13%). At the
+family level, most of the older adults lived in rural areas (76.76%) and had a household size of 2 persons
+(51.79%).
+
+Page 7/22
+
+Table 1
+Demographic characteristics of older adults in China, 2018
+Characteristic
+
+Total
+
+Frequency (%)
+
+3937(100.00)
+
+Multidimensional health poverty
+Poverty
+
+Non-poverty
+
+2491(63.27)
+
+1446(36.73)
+
+Gender
+
+P-value
+
+0.310
+
+Male
+
+1731(43.97)
+
+1080(62.39)
+
+651(37.61)
+
+Female
+
+2206(56.03)
+
+1411(63.96)
+
+795(36.04)
+
+Age (years)
+
+< 0.001
+
+Young age group (60–69)
+
+2076(52.73)
+
+1262(60.79)
+
+814(39.21)
+
+Middle age group (70–79)
+
+1388(35.26)
+
+893(64.34)
+
+495(35.66)
+
+Older age group (80-)
+
+473(12.01)
+
+336(71.04)
+
+137(28.96)
+
+Marital status
+
+0.020
+
+Single
+
+1332(33.83)
+
+876(65.77)
+
+456(34.23)
+
+Married
+
+2605(66.17)
+
+1615(62.00)
+
+990(38.00)
+
+Educational attainment
+
+< 0.001
+
+Illiteracy
+
+1255(31.88)
+
+945(75.30)
+
+310(24.70)
+
+Primary education
+
+1859(47.22)
+
+1145(61.59)
+
+714(38.41)
+
+Junior education
+
+514(13.06)
+
+271(52.72)
+
+243(47.28)
+
+Senior education or above
+
+309(7.85)
+
+130(42.07)
+
+179(57.93)
+
+Residence area
+
+< 0.001
+
+Rural area
+
+3022(76.76)
+
+2048(67.77)
+
+974(32.23)
+
+Urban area
+
+915(23.24)
+
+443(48.42)
+
+472(51.58)
+
+Living region
+
+< 0.001
+
+Western
+
+1350(34.29)
+
+920(68.15)
+
+430(31.85)
+
+Central
+
+1372(34.85)
+
+872(63.56)
+
+500(36.44)
+
+Eastern
+
+1215(30.86)
+
+699(57.53)
+
+516(42.47)
+
+Medical insurance coverage
+
+0.002
+
+No
+
+140(3.56)
+
+106(75.71)
+
+34(24.29)
+
+Yes
+
+3797(96.44)
+
+2385(62.81)
+
+1412(37.19)
+
+Page 8/22
+
+Characteristic
+
+Frequency (%)
+
+Multidimensional health poverty
+Poverty
+
+P-value
+
+Non-poverty
+
+Pension insurance coverage
+
+< 0.001
+
+No
+
+3273(83.13)
+
+2202(67.28)
+
+1071(32.72)
+
+Yes
+
+664(16.87)
+
+289(43.52)
+
+375(56.48)
+
+Household size
+
+0.106
+
+1
+
+733(18.62)
+
+458(62.48)
+
+275(37.52)
+
+2
+
+2039(51.79)
+
+1262(61.89)
+
+777(38.11)
+
+3
+
+476(12.09)
+
+316(66.39)
+
+160(33.61)
+
+4 or above
+
+689(17.50)
+
+455(66.04)
+
+234(33.96)
+
+Household annual income
+
+< 0.001
+
+Q1 (poorest)
+
+995(25.27)
+
+705(70.85)
+
+290(29.15)
+
+Q2
+
+974(24.74)
+
+681(69.92)
+
+293(30.08)
+
+Q3
+
+984(24.99)
+
+609(61.89)
+
+375(38.11)
+
+Q4 (richest)
+
+984(24.99)
+
+496(50.41)
+
+488(49.59)
+
+The index and incidence of multidimensional health poverty
+among older adults
+Figure 1 presents the multidimensional health poverty index and incidence at different thresholds. At a k
+value of 1/3, the index of multidimensional health poverty among the elderly was 0.365, and the
+multidimensional health poverty incidence was 0.633. With the increase of the k value, the index and
+incidence of multidimensional health poverty decreased, while the depth of multidimensional health
+poverty increased.
+Table 2 shows the incidence of single-indicator health poverty among older adults. The incidence of
+single health poverty of self-rated health status, chronic disease, the activities of daily living (ADL) and
+the instrumental activities of daily living (IADL) under the physiological health dimension was 39.09%,
+91.14%, 10.26%, and 29.74%, respectively. The incidence of single health poverty of depression, cognitive
+function, and life satisfaction under the mental health dimension was 46.20%, 46.56%, and 13.46%. The
+incidence of single health poverty of social participation under social health was 50.88%.
+
+Page 9/22
+
+Table 2
+The incidence of single-indicator health poverty among older adults in China, 2018
+Dimension
+
+Indicator
+
+Poverty (%)
+
+Non-poverty (%)
+
+Physical health poverty
+
+Self-rated health status
+
+1539(39.09)
+
+2398(60.91)
+
+Chronic disease
+
+3588(91.14)
+
+349(8.86)
+
+ADL
+
+404(10.26)
+
+3533(89.74)
+
+IADL
+
+1171(29.74)
+
+2766(70.26)
+
+Depression
+
+1819(46.20)
+
+2118(53.80)
+
+Cognitive function
+
+1833(46.56)
+
+2104(53.44)
+
+Life satisfaction
+
+530(13.46)
+
+3407(86.54)
+
+Social participation
+
+2003(50.88)
+
+1934(49.12)
+
+Mental health poverty
+
+Social health poverty
+
+The association between intergenerational financial support
+and multidimensional health poverty among older adults
+Table 3 presents the association between intergenerational financial support and multidimensional
+health poverty among older adults. Model 1 only included the logarithm of financial support from
+children, which showed that intergenerational financial support was significantly associated with
+multidimensional health poverty among older (OR = 0.827, P < 0.001). In model 2, after controlling for
+covariates, we found that intergenerational financial support was still associated with multidimensional
+health poverty among older s. Specifically, those older with high financial support from their children were
+less likely to fall into multidimensional health poverty (OR = 0.880, P < 0.001). Those older adults who had
+senior education or above (OR = 0.406, P < 0.001), who lived in the urban areas (OR = 0.763, P = 0.006),
+who lived in the east (OR = 0.688, P < 0.001), who had pension insurance (OR = 0.730, P = 0.008), who
+were from higher-income households (OR = 0.583, P < 0.001) were less likely to be in multidimensional
+health poverty. Those who were older (OR = 1.599, P = 0.001), and who had more household members
+(OR = 1.715, P < 0.001) were more likely to be in multidimensional health poverty.
+
+Page 10/22
+
+Table 3
+The relationship between intergenerational financial support and multidimensional health poverty among
+older adults in China, 2018
+Variables
+
+Log of financial support from
+children
+
+Model 1 (no covariates)
+
+Model 2 (covariates)
+
+P
+value
+
+OR
+
+OR 95% CI
+
+P
+value
+
+OR
+
+OR 95% CI
+
+<
+0.001
+
+0.827
+
+0.787–
+0.869
+
+<
+0.001
+
+0.880
+
+0.835–
+0.928
+
+Gender
+Female
+
+1.000
+
+Male
+
+0.026
+
+1.191
+
+1.021–
+1.389
+
+Age (years)
+Young age group (60–69)
+
+1.000
+
+Middle age group (70–79)
+
+0.046
+
+1.169
+
+1.003–
+1.364
+
+Older age group (80-)
+
+<
+0.001
+
+1.599
+
+1.250–
+2.047
+
+Marital status
+Single
+
+1.000
+
+Married
+
+0.151
+
+0.853
+
+0.686–
+1.060
+
+Educational attainment
+Illiteracy
+
+1.000
+
+Primary education
+
+<
+0.001
+
+0.565
+
+0.476–
+0.672
+
+Junior education
+
+<
+0.001
+
+0.496
+
+0.388–
+0.634
+
+Senior education or above
+
+<
+0.001
+
+0.406
+
+0.3000.549
+
+Residence area
+Rural area
+
+1.000
+
+Urban area
+
+0.006
+
+Living region
+Page 11/22
+
+0.763
+
+0.628–
+0.927
+
+Variables
+
+Model 1 (no covariates)
+
+Model 2 (covariates)
+
+P
+value
+
+P
+value
+
+OR
+
+OR 95% CI
+
+Western
+
+OR
+
+OR 95% CI
+
+1.000
+
+Central
+
+0.246
+
+0.906
+
+0.767–
+1.070
+
+Eastern
+
+<
+0.001
+
+0.688
+
+0.580–
+0.817
+
+Medical insurance coverage
+No
+
+1.000
+
+Yes
+
+0.208
+
+0.770
+
+0.513–
+1.156
+
+Pension insurance coverage
+No
+
+1.000
+
+Yes
+
+0.008
+
+0.730
+
+0.579–
+0.921
+
+Household size
+1
+
+1.000
+
+2
+
+0.006
+
+1.440
+
+1.110–
+1.868
+
+3
+
+0.001
+
+1.683
+
+1.234–
+2.296
+
+4 or above
+
+<
+0.001
+
+1.715
+
+1.281–
+2.297
+
+Household annual income
+Q1 (poorest)
+
+1.000
+
+Q2
+
+0.960
+
+1.005
+
+0.824–
+1.227
+
+Q3
+
+0.002
+
+0.732
+
+0.6000.894
+
+Q4 (richest)
+
+<
+0.001
+
+0.583
+
+0.463–
+0.735
+
+The effect of intergenerational financial support on the dimensions of multidimensional health poverty
+among older adults
+
+Page 12/22
+
+Table 4 presents the OLS regression results of the effect of intergenerational financial support on the
+dimensions of multidimensional health poverty among older adults. Model 1 showed that
+intergenerational financial support had a negative impact on the physical health poverty, after controlling
+for the basic characteristics of the elderly (Coef. = -0.002, P < 0.05). When controlling for covariates,
+intergenerational financial support had a significant negative impact on the mental health poverty (Coef.
+= -0.008, P < 0.01), as shown in model 2. Model 3 indicated that intergenerational financial support also
+had a significant negative impact on the social health poverty (Coef. = -0.009, P < 0.01).
+
+Page 13/22
+
+Table 4
+The effect of intergenerational financial support on the dimensions of multidimensional health poverty in
+China, 2018
+Variables
+
+Model 1
+
+Model 2
+
+Model 3
+
+(physical health
+poverty)
+
+(mental health
+poverty)
+
+(social health
+poverty)
+
+Log of financial support from
+children
+
+-0.002**
+
+-0.008***
+
+-0.009***
+
+(-2.460)
+
+(-7.310)
+
+(-4.781)
+
+Gender
+
+-0.009***
+
+-0.029***
+
+0.027***
+
+(-3.289)
+
+(-8.778)
+
+(4.666)
+
+0.010***
+
+0.005**
+
+0.014***
+
+(4.996)
+
+(2.314)
+
+(3.379)
+
+-0.004
+
+-0.012***
+
+0.009
+
+(-1.342)
+
+(-3.368)
+
+(1.420)
+
+-0.008***
+
+-0.005**
+
+-0.018***
+
+(-4.740)
+
+(-2.535)
+
+(-5.048)
+
+-0.012***
+
+-0.016***
+
+-0.009
+
+(-3.206)
+
+(-3.654)
+
+(-1.132)
+
+-0.010***
+
+-0.015***
+
+-0.006*
+
+(-5.943)
+
+(-8.153)
+
+(-1.694)
+
+0.004
+
+-0.021***
+
+-0.007
+
+(0.633)
+
+(-2.589)
+
+(-0.496)
+
+-0.001
+
+-0.031***
+
+-0.023**
+
+(-0.332)
+
+(-6.005)
+
+(-2.543)
+
+0.003**
+
+0.001
+
+0.010***
+
+(2.064)
+
+(0.338)
+
+(3.350)
+
+-0.003*
+
+-0.006***
+
+-0.014***
+
+(-1.928)
+
+(-3.835)
+
+(-5.121)
+
+0.177***
+
+0.262***
+
+0.264***
+
+(16.437)
+
+(20.943)
+
+(12.047)
+
+Age
+
+Marital status
+
+Educational attainment
+
+Residence area
+
+Living region
+
+Medical insurance coverage
+
+Pension insurance coverage
+
+Household size
+
+Household annual income
+
+Constant
+
+Note: ∗ 𝑝 < 0.1,∗∗ 𝑝 < 0.05,∗∗∗ 𝑝 < 0.01.
+Page 14/22
+
+Variables
+
+Model 1
+
+Model 2
+
+Model 3
+
+(physical health
+poverty)
+
+(mental health
+poverty)
+
+(social health
+poverty)
+
+Observations
+
+3937
+
+3937
+
+3937
+
+R-squared
+
+0.052
+
+0.137
+
+0.055
+
+Note: ∗ 𝑝 < 0.1,∗∗ 𝑝 < 0.05,∗∗∗ 𝑝 < 0.01.
+
+Discussion
+In a population-based study of Chinese older adults, we found that intergenerational financial support
+from children had a significant negative impact on multidimensional health poverty among older adults;
+the higher the financial support provided by children, the lower the probability of multidimensional health
+poverty among older adults. In addition, by disaggregating multidimensional health poverty, we found
+that intergenerational financial support from children had a mitigating effect on physical health poverty,
+mental health poverty, and social health poverty, respectively.
+In this study, we found that the incidence of multidimensional health poverty among older adults in China
+was 63.27% at the threshold of 1/3, which was consistent with the reported 63.0% among the middleaged and older adults (45 + years old) in a study based on the data from the 2018 China Health and
+Retirement Longitudinal Study (CHARLS) [33]. However, It was much higher than the 19.88% among the
+general Chinese households at the same threshold found in previous studies using the 2018 China
+Family Panel Studies (CFPS) [34]. The possible explanation for this finding is that this study sample
+included only the older population. Compared to the general population, older adults are at higher risk of
+adverse health effects due to physiological decline, loss of labor capacity, and changes in social status
+[9, 35], resulting in greater multidimensional health poverty among older adults. This finding suggests
+that the Chinese government should take more measures to control multidimensional health poverty
+among the elderly, such as preventive measures for those who have not yet been affected by
+multidimensional health poverty and health poverty management for those who have already been
+affected, to prevent or delay the elderly from falling into multidimensional health poverty.
+This study found a significant association between intergenerational financial support from children and
+multidimensional health poverty among older adults, those older adults who receive high financial
+support from their children were less likely to fall into multidimensional health poverty. A plausible
+explanation for this finding might be that financial support from children is the main source of income for
+older adults in China. Rural older adults, who comprise the majority of this study (76.76%), are particularly
+dependent on their children as the main financial provider due to the resource disadvantages and limited
+access to formal support systems (such as lack of regular income and poor retirement plans [36].
+Financial support from their children can create favorable conditions for parents' access to health
+resources and reduce their risk of health multidimensional poverty [37]. Also, this finding was inconsistent
+Page 15/22
+
+with the findings of Tan et al who found that intergenerational financial support from children was not
+significantly associated with multidimensional health poverty among older adults [38], which may be due
+to the differences regarding the indicators to measure multidimensional health poverty, with only selfrated health status indicators of older adults were included in the measurement of multidimensional
+health poverty in the study by Tan et al.
+We further found that intergenerational financial support was negatively associated with the likelihood of
+physical health poverty. This finding was consistent with the findings of a previous study demonstrated
+that intergenerational financial support can effectively improve parental physical health status, including
+self-rated health status, performance of activities of daily living (ADL), and instrumental activities of daily
+living (IADL) [39]. The possible interpretation of this finding might be that when children provide financial
+support to their parents, older adults have better psychological expectations and less financial stress
+once faced with illness, which can increase the utilization of healthcare services as a way of improving
+their physical health. A previous study in China also revealed that older adults who received financial
+support from their children increased the likelihood and frequency of utilizing outpatient services within a
+year [37].
+Furthermore, this study found that intergenerational financial support had a significant negative impact
+on mental health poverty as assessed by depression, cognitive function, and life satisfaction indicators.
+In terms of depression, this finding was consistent with previous studies that have shown that
+intergenerational financial support from children plays a very important role in alleviating depression in
+older adults, and have emphasized that intergenerational financial support can be effective in preventing
+depression in older adults [40, 41]. Regarding cognitive function, this study has shown that
+intergenerational financial support contributes to improved cognitive functioning in older adults [42]. A
+plausible explanation may be that more financial support from children can reduce the financial pressure
+on the elderly, so that the elderly have more energy and time to participate in social activities, which can
+lead to an increased sense of self-worth for the elderly, maintain a good state of mind, and delays
+cognitive function deterioration in old age. A previous study indicated that financial support from children
+created opportunities for parents to participate in social and cultural activities, which can improve
+cognitive function in older adults [43]. In the aspect of life satisfaction, this finding was consistent with a
+previous study, which demonstrated that increased financial support from adult children was associated
+with increased life satisfaction among low-income older adults in Korea [44].
+Consistent with previous studies [45], we found that intergenerational financial support also had a
+significant negative impact on social health poverty. A plausible explanation for this finding might be that
+economic status is an important prerequisite for older adults to participate in more forms and types of
+social activities, and is an important factor influencing social activism [46]. Higher financial support from
+children promotes social participation both by giving older adults sufficient resources to engage in social
+activities and by fostering a mindset that values social participation. This corresponds to Maslow's
+hierarchy of needs theory, in which financial support lays the foundation for older adults to fulfill their
+
+Page 16/22
+
+higher needs, and social participation is an effective way to provide older adults with platforms and
+opportunities to help them fulfill their social and spiritual needs [47].
+This study had some limitations. First, this study used cross-sectional data and was unable to determine
+the causal effect between intergenerational financial support from children and multidimensional health
+poverty among the elderly. Second, ADL, IADL, MMSE, and CES-D scales were self-reported, with the
+possibility of a recall bias. Finally, this study used fewer indicators to measure the social health poverty
+dimension of multidimensional health poverty among the elderly, which would be remedied in future
+study.
+
+Conclusions
+This study demonstrates that intergenerational financial support has a significant negative effect on
+multidimensional health poverty among older adults, those older adults who receive high financial
+support from their children were less likely to fall into multidimensional health poverty. Moreover,
+intergenerational financial support had a negative impact on physical health poverty, mental health
+poverty, and social health poverty, respectively. Policymakers should explore home-based interventions to
+reduce the incidence of multifaceted health poverty among older persons, particularly protect those with
+less financial support from their children from a higher risk of multidimensional health poverty.
+
+Declarations
+Acknowledgements
+We would like to thank all participants, researchers and staff of the China Health and Retirement
+Longitudinal Study for their contributions to this important study.
+Authors’ contributions
+YC conducted the literature search, performed the analysis and wrote the draft manuscript. YX
+participated in methodology. YY helped with data cleaning. ZJ and YX conceived, designed the study, and
+revised and reviewed the manuscript. All authors read and approved the final manuscript.
+Funding
+This work was supported by the National Natural Science Foundation of China (No. 72304151) and the
+Philosophy and Social Science Research Foundation for University of Jiangsu Province (No.
+2022SJYB0296).
+Availability of data and materials
+The datasets generated and analysed during the current study are available
+
+Page 17/22
+
+in the CHARLS repository (https://charls.pku.edu.cn).
+Ethics approval and consent to participate
+CHARLS was approved by the Biomedical Ethics Review Committee of Peking University, and the ethical
+approval number was IRBO0001052-11015. All procedures were in accordance with the ethical standards
+of the Helsinki Declaration. Participants provided informed consent before data collection.
+Consent for publication
+Not applicable.
+Competing interests
+The authors declare that they have no competing interests.
+
+References
+1. Liu MY, Feng XL, Wang SG, Qiu HG. China's poverty alleviation over the last 40 years: successes and
+challenges. Australian J Agricultural Resource Econ. 2020;64:209–28.
+2. Wang YP, Zhou XN. The year 2020, a milestone in breaking the vicious cycle of poverty and illness in
+China. Infect Dis Poverty. 2020;9:11.
+3. Xiang Q, Yan C, Ma Y, Liao H, Wang J. Classification and influencing factors of rural elderly's
+vulnerability to health-related poverty in central and western regions of China. Global Health Journal.
+2021;5:135–43.
+4. Luo RF, Liu CF, Gao JJ, Wang TY, Zhi HY, Shi PF, et al. Impacts of the COVID-19 pandemic on rural
+poverty and policy responses in China. J Integr Agric. 2020;19:2946–64.
+5. Clarke P, Erreygers G. Defining and measuring health poverty. Soc Sci Med. 2020;244:112633.
+6. Liu M, Feng X, Zhao Y, Qiu H. Impact of poverty alleviation through relocation: From the perspectives
+of income and multidimensional poverty. J Rural Stud. 2023;99:35–44.
+7. Chen K-M, Leu C-H, Wang T-M. Measurement and Determinants of Multidimensional Poverty:
+Evidence from Taiwan. Soc Indic Res. 2019;145:459–78.
+8. Lobanov-Rostovsky S, He Q, Chen Y, Liu Y, Wu Y, Liu Y, et al. Growing old in China in socioeconomic
+and epidemiological context: systematic review of social care policy for older people. BMC Public
+Health. 2023;23:1272.
+9. Preston J, Biddell B. The physiology of ageing and how these changes affect older people. Medicine.
+2021;49:1–5.
+10. Jing Z, Li J, Gao T, Wang Y, Chen Z, Zhou C. Identifying vulnerability to poverty and its determinants
+among older adults in empty-nest households: an empirical analysis from rural Shandong Province,
+China. Health Policy Plan. 2022;37:849–57.
+Page 18/22
+
+11. Feng Z, Wang WW, Jones K, Li Y. An exploratory multilevel analysis of income, income inequality and
+self-rated health of the elderly in China. Soc Sci Med. 2012;75:2481–92.
+12. Newman MG, Zainal NH. The value of maintaining social connections for mental health in older
+people. The Lancet Public Health. 2020;5:e12–3.
+13. Liu J. Filial piety, love or money? Foundation of old-age support in urban China. J Aging Stud.
+2023;64:101104.
+14. Yi Y, Sun M. A comparative study on the effects of intergenerational support on the multidimensional
+poverty among the elderly in urban and rural areas. Popul Soc. 2022;38:36–50.
+15. Zhai S, Ding Y, Disease, Shock. Intergenerational Interaction and Health Poverty: An Empirical Survey
+of Farmers in Nine Counties in Three Western Provinces. J Northwest University(Philosophy Social
+Sci Edition). 2021;51:62–75.
+16. Qian-qian Z. An empirical study on the influence of intergenerational support on spiritual poverty
+among the elderly in urban and rural areas. HUBEI AGRICULTURAL SCIENCES. 2021;60:205–10.
+17. Zhao Y, Hu Y, Smith JP, Strauss J, Yang G. Cohort Profile: The China Health and Retirement
+Longitudinal Study (CHARLS). Int J Epidemiol. 2012;43:61–8.
+18. Li HJ, Liu XL, Zheng QY, Zeng SY, Luo XF. Gender differences and determinants of late-life depression
+in China: A cross-sectional study based on CHARLS. J Affect Disord. 2022;309:178–85.
+19. Ma Y, Xiang Q, Yan C, Liao H, Wang J. Relationship between chronic diseases and depression: the
+mediating effect of pain. BMC Psychiatry. 2021;21:436.
+20. Wilckens H, König H-H, Hajek A. The role of migration status in the link between ADL/IADL and
+informal as well as formal care in Germany: Findings of the Survey of Health, Aging and Retirement
+in Europe. Arch Gerontol Geriatr. 2022;101:104669.
+21. Kiyoshige E, Kabayama M, Gondo Y, Masui Y, Inagaki H, Ogawa M, et al. Age group differences in
+association between IADL decline and depressive symptoms in community-dwelling elderly. BMC
+Geriatr. 2019;19:309.
+22. Liu H, Ma Y, Lin L, Sun Z, Li Z, Jiang X. Association between activities of daily living and depressive
+symptoms among older adults in China: evidence from the CHARLS. Front Public Health.
+2023;11:1249208.
+23. Chen HJ, Mui AC. Factorial validity of the Center for Epidemiologic Studies Depression Scale short
+form in older population in China. Int Psychogeriatr. 2014;26:49–57.
+24. Morgan LA. Intergenerational Financial Support: Retirement-Age Males, 1971–19751. Gerontologist.
+1983;23:160–6.
+25. Li Y, Guo M. Filial piety matters: A study of intergenerational supports and parental health. SSM
+Popul Health. 2022;18:101096.
+26. Tur-Sinai A, Lewin-Epstein N. Transitions in Giving and Receiving Intergenerational Financial Support
+in Middle and Old Age. Soc Indic Res. 2020:1–27.
+
+Page 19/22
+
+27. Jing ZY, Li J, Wang Y, Yuan YM, Zhao D, Hao WT, et al. Association of smoking status and healthrelated quality of life: difference among young, middle-aged, and older adults in Shandong, China.
+Qual Life Res. 2021;30:521–30.
+28. Alkire S, Foster J. Counting and multidimensional poverty measurement. J Public Econ.
+2011;95:476–87.
+29. Programme UND. 2023 Global Multidimensional Poverty Index (MPI): Unstacking global poverty:
+Data for high impact action. 2023. https://hdr.undp.org/content/2023-global-multidimensionalpoverty-index-mpi#/indicies/MPI. Accessed 11 Jul 2023.
+30. Díaz Y, Hessel P, Avendano M, Evans-Lacko S. Multidimensional poverty and adolescent mental
+health: Unpacking the relationship. Soc Sci Med. 2022;311:115324.
+31. Angulo R, Díaz Y, Pardo R. The Colombian Multidimensional Poverty Index: Measuring Poverty in a
+Public Policy Context. Soc Indic Res. 2016;127:1–38.
+32. Wu Y, Dong WY, Xu YJ, Fan XJ, Su M, Gao JM et al. Financial transfers from adult children and
+depressive symptoms among mid-aged and elderly residents in China - evidence from the China
+health and retirement longitudinal study. BMC Public Health. 2018;18.
+33. Yongqiang L, Ye L, Xinwei L, Qunhong W, Lijun G, Zheng K, et al. Measurement and urban-rural
+disparity of multidimensional health poverty among Chinese households: a CFPS data analysis. Chin
+J Public Health. 2023;39:702.
+34. Chi XX, Liu XH, Zhang ZZ. Measuring Multidimensional Health Poverty in China. Front Public Health.
+2021;9:786325.
+35. Dawson-Townsend K. Social participation patterns and their associations with health and well-being
+for older adults. SSM - Population Health. 2019;8:100424.
+36. Wang G, Shen X, Cheng Z, Kan Q, Tang S. The impact of informal social support on the health
+poverty vulnerability of the elderly in rural China: based on 2018 CHARLS data. BMC Health Serv Res.
+2022;22:1122.
+37. Li Y, Chi I. Correlates of physician visits among older adults in China: the effects of family support. J
+Aging Health. 2011;23:933–53.
+38. Tan H, Dong Z, Zhang H. The impact of intergenerational support on multidimensional poverty in old
+age: empirical analysis based on 2018 CLHLS data. Humanit Social Sci Commun. 2023;10:439.
+39. Li Y, Guo M. Filial piety matters: A study of intergenerational supports and parental health. SSM Population Health. 2022;18:101096.
+40. Sun Q, Wang Y, Lu N, Lyu S. Intergenerational support and depressive symptoms among older adults
+in rural China: the moderating roles of age, living alone, and chronic diseases. BMC Geriatr.
+2022;22:83.
+41. Wu Y, Dong K, Bai R, Dong W. The relationship between intergenerational financial support and
+depressive symptoms among older adults: Evidence from China Health and Retirement Longitudinal
+Study, 2011–2018. J Affect Disord. 2023;339:767–75.
+Page 20/22
+
+42. Sharifi S, Babaei Khorzoughi K, Khaledi-Paveh B, Rahmati M. Association of intergenerational
+relationship and supports with cognitive performance in older adults: A systematic review. Geriatr
+Nurs. 2023;52:146–51.
+43. Xia W, van Wijngaarden JDH, Huijsman R, Buljac-Samardžić M. Effect of Receiving Financial Support
+from Adult Children on Depression among Older Persons and the Mediating Role of Social
+Participation. Int J Environ Res Public Health. 2022;19.
+44. Chu L, Joly E, Moisan M-G. Child-to-parent intergenerational support and its association with
+subjective well-being among older adults: A cross-national comparison of American and Korean
+parents. Wellbeing Space and Society. 2023;5:100177.
+45. Wangliu Y. Does intergenerational support affect older people’s social participation? An empirical
+study of an older Chinese population. SSM - Population Health. 2023;22:101368.
+46. Wanchai A, Phrompayak D. A Systematic Review of Factors Influencing Social Participation of Older
+Adults. Pac Rim Int J Nurs Res. 2019;23:131–41.
+47. Chen JH, Lauderdale DS, Waite LJ. Social participation and older adults' sleep. Soc Sci Med.
+2016;149:164–73.
+
+Figures
+
+Figure 1
+Page 21/22
+
+The index and incidence of multidimensional health poverty among older adults in China, 2018
+
+Page 22/22
+
+

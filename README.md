@@ -47,7 +47,7 @@ critiques/
   <paper_id>/verdict.md   汇总：三条核心问题、可信度评级、引用建议、无法核实清单
   index.md                已完成批判的索引（含评级与结论）
   .state.json             断点状态（已完成 paper_id）
-  _texts/<paper_id>.txt   批判所用文本（全文或摘要，首行标注 SOURCE）
+  _texts/<paper_id>.txt   批判所用文本（首行 7 行元数据：SOURCE/PEER_REVIEWED/TITLE/JOURNAL/DOI/AFFILIATIONS/MATCHED）
   _batches/batch_NN.json  批次清单
 profile/
   profile.md              三级画像总览（单位 → 科室 → 教师）
@@ -97,10 +97,19 @@ python scrape/lit/report.py
 python scrape/lit/calibration_report.py
 python scrape/lit/profile.py                  # 三级画像骨架（含批判要点并入）
 python scrape/lit/representatives.py          # 代表作选取（每人 2–3 篇）
+python scrape/lit/build_texts.py --file pids.txt --batch batch12   # 文本供给：批量从 PDF 生成 _texts（批判前置步骤）
 python scrape/lit/critique_batch.py --size 30 --queue reps --strategy balanced   # 代表作批判批次
 python scrape/lit/critique_check.py           # 批次自检（齐全/重复度/标注/末尾）
 python scrape/lit/critique_index.py           # 汇总批判、更新 index 与状态
 ```
+
+## 文本供给（批判前置步骤）
+
+- 每一批批判开工前，先按候选 pid 清单跑一次 `scripts/build_texts.py`，把文本一次性备齐，避免逐篇卡住。
+- 正文一律来自已下载 PDF（`pdftotext`），保留分页符；PDF 缺失或提取不足 800 字符时写 `SOURCE: pdf-extract-failed` 并留空正文，**不得用题名或摘要臆测内容**。
+- 头部固定 7 行（SOURCE / PEER_REVIEWED / TITLE / JOURNAL / DOI / AFFILIATIONS / MATCHED），与既有 `_texts` 一致；入库前抹掉邮箱与手机号。
+- 每批输出 `reports/text_supply_<batch>.json` 清单，逐篇记录 source / 页数 / 字节数 / doc_type；`doc_type=correction`（勘误、Corrigendum）应替换出批判队列，不要当作研究论文批判。
+- `critique_batch.py` 已直接调用同一函数，缺文本时会自动补齐同类格式。
 
 ## 批判阶段口径
 
@@ -108,6 +117,19 @@ python scrape/lit/critique_index.py           # 汇总批判、更新 index 与�
 - 只有摘要的论文一律标注"非全文批判（仅摘要+元数据）"，不得冒充全文；文本未载明的内容标"无法核实"。
 - 所有批判文件末尾单独一行 `DeepSeek`。
 - 批判由模型生成，涉及具体数字的结论须回原文复核后再对外使用。
+
+## 不可核验教师清单
+
+入口：[reports/unverifiable_faculty.csv](reports/unverifiable_faculty.csv)、[reports/unverifiable_faculty.md](reports/unverifiable_faculty.md)。
+
+**这是可核验性状态记录，不是对人的指控。** 检索不到论文证据不等于当事人存在任何学术或品行问题，也不构成对其学术能力的判断；清单只用于提示人工复核，任何对外表述都不应把它当作负面评价。
+
+- 字段：`roster_id, school, department, name, reason_code, reason_detail, reasoning, inference_basis, inference_confidence, evidence, checked_sources, checked_date, match_confidence`
+- `reasoning` 四步推理链（查了什么 / 看到什么 / 排除了什么 / 结论），结合职称、导师身份、研究方向、单位类型与同科室对照
+- `inference_confidence`：high 有字段支撑的直接归因；medium 属合理推断；low 明确标注“证据不足，仅提示复核”
+- `reason_code` 固定枚举：`no_index_found / ambiguous_name / no_affiliation_match / roster_unverified / source_blocked / roster_parse_suspect`
+- `reasoning` 为 2–4 句推理链，含查询串、命中数、排除项与结论，可逐条复核
+- 生成脚本：`scripts/build_unverifiable.py`
 
 ## 明确声明
 

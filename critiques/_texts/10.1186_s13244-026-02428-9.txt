@@ -1,0 +1,1574 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42993453），MEDLINE 只收录期刊论文
+# TITLE: MRI-based deep-learning radiomics nomogram for differentiating FIGO 2023 stage I from stage II-IV endometrial cancer: a multicenter study.
+# JOURNAL: Insights into imaging (2026)
+# DOI: 10.1186/s13244-026-02428-9
+# AFFILIATIONS: Department of Radiology, The Affiliated Huaian No. 1 People's Hospital of Nanjing Medical University, Huaian, Jiangsu, China.
+# MATCHED: 柏根基(南京医科大学附属淮安第一医院（淮安市第一人民医院）/医学影像科,high)
+
+Chu et al. Insights into Imaging (2026)17:284
+https://doi.org/10.1186/s13244-026-02428-9
+
+ORIGINAL ARTICLE
+
+Open Access
+
+MRI-based deep-learning radiomics
+nomogram for differentiating FIGO 2023
+stage I from stage II–IV endometrial cancer:
+a multicenter study
+
+1234567890():,;
+1234567890():,;
+
+1234567890():,;
+1234567890():,;
+
+Xiao Chu1, Liting Gao1, Xinyi Wang1, Tao Quan2, Yuxin Ding3, Ying Chen1, Genji Bai3, Mingxiang Wei1* and
+Shuangqing Chen1*
+Abstract
+Objectives Preoperative identiﬁcation of FIGO 2023 stage I endometrial cancer (EC) is important for treatment
+planning. We aimed to develop and validate a deep-learning radiomics nomogram (DLRN) based on multiparametric
+MRI to distinguish stage I EC from stage II–IV disease.
+Materials and methods This study retrospectively enrolled patients from three centers. Patients from Centers 1 and 2
+were randomly split into a training set (n = 616), and an internal test set (n = 158), and Center 3 served as an external test
+set (n = 232). The DLRN integrated deep-learning features, intratumoral and peritumoral radiomics features, and clinical
+characteristics. The DLRN was compared with clinical, radiomics, and deep-learning models. Discrimination was evaluated
+using the area under the receiver operating characteristic curve (AUC), with AUCs compared using DeLong’s test.
+Results A total of 1006 patients (mean age, 56.5 ± 9.7 years) were analyzed. In the internal test set, the DLRN achieved an
+AUC of 0.852, higher than the clinical (0.673; p = 0.001), original radiomics (0.765; p = 0.030), and combined radiomics
+(0.793; p = 0.050) models. In the external test set, the DLRN remained robust (AUC = 0.829) and outperformed the clinical,
+original radiomics, and combined radiomics models (AUC = 0.680, 0.681, and 0.743; all p < 0.005). With DLRN assistance,
+radiologists showed improved diagnostic performance.
+Conclusion The MRI-based DLRN showed robust discrimination between FIGO 2023 stage I and stage II–IV EC across test
+sets, supporting its potential for preoperative risk stratiﬁcation and decision support.
+Key Points
+Question The introduction of the FIGO 2023 staging system has made the differentiation between stages more
+challenging, highlighting the need for better tools.
+Findings A new MRI-based deep-learning radiomics nomogram (DLRN) accurately identiﬁes high-risk patients,
+signiﬁcantly outperforming traditional and individual clinical prediction methods.
+Critical relevance statement This tool helps doctors make better preoperative treatment plans, potentially improving
+patient outcomes in endometrial cancer.
+
+Xiao Chu and Liting Gao contributed equally to this work.
+*Correspondence:
+Mingxiang Wei
+[email-redacted]
+Shuangqing Chen
+[email-redacted]
+Full list of author information is available at the end of the article
+© The Author(s) 2026. Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use,
+sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s)
+and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material
+in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not
+included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted
+use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/
+licenses/by/4.0/.
+
+Chu et al. Insights into Imaging (2026)17:284
+
+Page 2 of 12
+
+Keywords Magnetic resonance imaging, Radiomics, Deep learning, Nomogram, Endometrial cancer
+Graphical Abstract
+
+MRI-based deep learning radiomics nomogram
+for differentiating FIGO 2023 stage I from stage
+II–IV endometrial cancer: a multicenter study
+Model Construction
+
+Performance
+
+Dual-Region Radiomics
+
+DLRN
+(Fusion Model)
+FS-T2WI
+
+3D Deep Learning
+
+DWI
+
+Clinical Features
+
+ADC
+
+• Age
+• CA199
+• CA125
+
+Internal test set
+(n = 158)
+
+• CEA
+• AFP
+•…
+
+External test set
+(n = 232)
+
+The MRI-based DLRN, integrating deep learning, radiomics, and clinical
+features, improves preoperative risk stratification in endometrial cancer.
+Insights Imaging (2026) Chu X, Gao L, Wang X et al;
+DOI: 10.1186/s13244-026-02428-9
+
+Introduction
+Endometrial cancer (EC) is one of the most common
+malignancies in women, with both global incidence and
+EC-related mortality rising in recent years [1]. Notably, an
+increasing proportion of cases are diagnosed in younger
+women [2]. Because many of these patients have not yet
+completed childbearing [3], accurate pre-treatment risk
+stratiﬁcation is critical to support fertility-sparing options
+without compromising oncologic outcomes.
+The release of the International Federation of Gynecology and Obstetrics (FIGO) 2023 staging system has
+fundamentally redeﬁned the requirements for preoperative assessment, shifting toward a more granular
+risk-stratiﬁcation model [4]. The revised criteria place
+greater prognostic weight on speciﬁc histopathological
+and invasive markers—such as the depth of myometrial
+invasion, cervical stromal involvement, and lymphovascular space invasion [5]. In this context, reliably differentiating FIGO 2023 stage I from stage II–IV disease is
+essential: patients with stage I disease may be candidates
+for fertility-sparing or less radical surgical approaches,
+whereas stage II–IV disease typically warrants more
+comprehensive surgical staging and intensiﬁed adjuvant
+treatment [2, 6–8]. Therefore, highly accurate
+
+preoperative staging is needed to support tailored surgical
+planning and adjuvant management.
+MRI is a key modality for preoperative assessment of EC
+[9, 10], providing critical insights into tumor extension
+and lymph node status [11–13]. However, as FIGO 2023
+increasingly integrates pathological and molecular indicators [1], identifying subtle imaging correlates remains
+challenging. Such assessments often rely heavily on reader
+experience, which may compromise consistency and
+reproducibility. Therefore, developing an objective,
+reproducible, preoperative decision-support tool is clinically important [14].
+In recent years, the rapid development of radiomics and
+deep learning has opened new avenues for preoperative
+evaluation of EC [15–18]. Radiomics enables highthroughput extraction of quantitative features from MRI
+and other imaging modalities to characterize tumor heterogeneity [19, 20]. Few studies have integrated radiomics
+and deep learning to discriminate between FIGO
+2023 stage I and stage II–IV EC preoperatively. The
+peritumoral microenvironment is closely linked to invasion and dissemination, suggesting that combining intratumoral and peritumoral features may improve risk
+stratiﬁcation [21, 22].
+
+Chu et al. Insights into Imaging (2026)17:284
+
+Accordingly, we conducted a multicenter retrospective
+study to develop and validate an MRI-based deep-learning
+radiomics nomogram (DLRN) to preoperatively distinguish FIGO 2023 stage I from stage II–IV EC. We also
+explored whether combining deep-learning features with
+intratumoral and peritumoral features could provide
+additional diagnostic and risk-stratiﬁcation beneﬁts to
+support clinical decision-making.
+
+Materials and methods
+This retrospective study was approved by the Afﬁliated
+Suzhou Hospital of Nanjing Medical University, Suzhou
+Municipal Hospital (protocol number: K-2025-322-K01),
+and the requirement for written informed consent was
+waived. The study was conducted in accordance with the
+Declaration of Helsinki.
+Patients
+
+We retrospectively reviewed consecutive patients who
+underwent surgery for EC at three centers between 2013
+and 2023 and had preoperative pelvic MRI. Inclusion
+criteria were: (1) pathologically conﬁrmed EC; (2) availability of preoperative pelvic MRI with the required
+sequences; and (3) complete clinicopathological data.
+Exclusion criteria were: missing required MRI sequences
+(n = 21), poor MRI image quality (n = 22), prior pelvic
+anti-cancer treatment before MRI (n = 8), and lesions not
+visible or too small for reliable segmentation (n = 15). A
+total of 1072 patients were screened; 66 were excluded,
+leaving 1006 patients for analysis. Patients from Centers 1
+and 2 were pooled and randomly split into a training set
+(n = 616) and an internal test set (n = 158), while patients
+from Center 3 served as an independent external test set
+(n = 232) to evaluate the model’s generalizability. The
+patient selection process is summarized in Fig. 1. MRI,
+surgery, and relevant clinical/laboratory assessments were
+completed within 15 days.
+Baseline characteristics were available from the clinical
+record system, including age, menopausal status, abnormal uterine bleeding, abdominal symptoms, alphafetoprotein (AFP), serum cancer antigen 19-9 (CA19-9),
+cancer antigen 125 (CA125), carcinoembryonic antigen
+(CEA), human epididymal protein 4 (HE4), and histopathological subtype. All patients with EC underwent
+staging surgery and were classiﬁed according to the latest
+FIGO 2023 staging system (detailed in Supplementary
+Materials Section S1).
+Image acquisition and preprocessing
+
+An overview of the study workﬂow is shown in Fig. 2.
+Center information and MRI parameters are detailed in
+
+Page 3 of 12
+
+Supplementary Materials Section S2 and Table S1 and S2.
+Using fat-suppressed T2-weighted imaging (FS-T2WI) as
+the reference, diffusion-weighted imaging (DWI) and
+apparent diffusion coefﬁcient (ADC) images were registered to the FS-T2WI images. If a patient underwent
+multiple preoperative MRI examinations, the scan closest
+to surgery was selected for analysis. All images underwent
+N4 bias ﬁeld correction. Given voxel-spacing differences
+across scanners and imaging protocols, all sequences were
+resampled to isotropic voxels of 1 × 1 × 1 mm³ using
+B-spline interpolation, and image intensities were normalized to the range of 0–1.
+Image segmentation
+
+Tumors were manually segmented on each slice of the FST2WI images using ITK-SNAP (version 4.2.0; http://
+www.itksnap.org) to generate the original regions of
+interest (ROIs). Each original ROI encompassed the entire
+tumor volume.
+All ROIs were delineated by a radiologist (R1) with 10
+years of experience in pelvic MRI interpretation and were
+veriﬁed by a senior radiologist (R2) with more than 15
+years of experience. Any discrepancies were resolved by
+consensus. To assess interobserver reproducibility for
+radiomics analysis, another radiologist (R3) with 30 years
+of pelvic MRI experience independently delineated ROIs
+for 30 patients randomly selected from the training set.
+To evaluate intraobserver reproducibility, R1 repeated
+segmentation for these 30 cases after a 1-month washout
+period. Reproducibility between and within observers was
+quantiﬁed using the intraclass correlation coefﬁcient
+(ICC), with ICCs > 0.80 indicating good reproducibility.
+To minimize bias, all radiologists involved were trained in
+the use of segmentation software and were blinded to the
+patients’ histopathological results.
+Radiomics analysis
+
+In this study, we constructed a combined radiomics
+model using an intratumoral–peritumoral radiomics
+strategy. Intratumoral and peritumoral ROIs were automatically generated from corresponding original ROIs
+using the SimpleITK open-source package (version 2.4.0).
+Although a 3 mm peritumoral expansion is commonly
+used in prior studies [14, 22, 23], to better capture
+information at the tumor–myometrium interface and to
+reduce the impact of boundary uncertainty on feature
+extraction, we deﬁned a 3 mm “peritumoral/boundary
+ring” as an annular region obtained by taking the set
+difference between a 2 mm outward dilation and a 1 mm
+inward erosion of the original ROI (i.e., the region
+between dilate 2 mm and erode 1 mm). The intratumoral
+
+Chu et al. Insights into Imaging (2026)17:284
+
+Patients from Center I
+ͧn=301ͨ
+
+Page 4 of 12
+
+Patients from Center II
+ͧn=514ͨ
+
+Patients from Center III
+ͧn=257ͨ
+
+Total patients (n = 1072)
+
+Inclusion criteria
+
+Exclusion criteria
+Absence of required MRl sequences
+(n=21)
+
+Pathologically confirmed EC
+
+Poor MRI quality (n=22)
+
+Preoperative pelvic MRI available
+
+Prior pelvic anti-cancer treatment
+
+Complete clinicopathological data
+
+before MRl (n=8)
+Lesion not visible or too small for
+reliable segmentation (n=15)
+
+Included patients
+(n = 1006)
+
+Excluded patients
+(n = 66)
+
+Centers I–II
+Training set (n = 616)
+Internal test set (n = 158)
+
+Center III
+External test set
+(n = 232)
+
+Fig. 1 Flowchart of patient inclusion, exclusion, and set allocation. EC, endometrial cancer; MRI, magnetic resonance imaging
+
+ROI was generated by eroding the original ROI by 1 mm
+(Fig. 3).
+Radiomics features were extracted from intratumoral
+and peritumoral regions on FS-T2WI, DWI, and ADC
+sequences using PyRadiomics (version 3.1.0). A total of
+6,780 features were obtained from the three sequences
+and two ROIs. Feature selection was performed using
+Mann–Whitney U-tests, random forest ranking, Spearman correlation, and LASSO (Least Absolute Shrinkage
+and Selection Operator) with cross-validation. A support
+vector machine classiﬁer was trained using the selected
+features, and SMOTEENN was applied to address class
+imbalance. The model’s performance was evaluated using
+
+out-of-fold (OOF) predicted probabilities. Details of feature extraction, selection, and model development are
+provided in Supplementary Materials Section S3.
+Deep-learning analysis
+
+We developed a three-channel 3D deep-learning classiﬁcation model based on multiparametric MRI (FS-T2WI,
+DWI, and ADC). For each modality, a cubic patch centered on the lesion ROI was extracted and resampled to
+96 × 96 × 96 voxels. Unlike radiomics analysis, which can
+be performed on separately deﬁned ROIs, the CNN model
+needed a standardized input size. Therefore, we used
+lesion-centered cubic patches as the CNN input rather
+
+Chu et al. Insights into Imaging (2026)17:284
+
+Image acquisition & segmentation
+
+Page 5 of 12
+
+Radiomics feature
+extraction and fusion
+
+3D Deep learning model
+
+FST2WI
+crop
+
+DWI
+resize
+shape
+
+first-order
+
+3D inputs
+
+Tumor ROI
+ADC
+
+data
+augmentation
+
+LoG & Wavelet
+filters
+
+texture
+
+b
+
+a
+
+Univariable
+logistic regression
+
+Resnet18
+
+c
+
+Fusion Nomogram
+
+Points
+0
+
+Radiomics
+
+20
+
+40
+
+60
+
+80
+
+100
+
+Prob_rad
+0
+
+0.2
+
+0.4
+
+0.6
+
+0.8
+
+1
+
+Prob_dl
+0
+
+Deep
+learning
+
+Multivariable
+logistic regression
+
+0.2
+
+0.4
+No
+
+0.6
+
+Abdominal_pain
+
+0.8
+
+1
+
+Yes
+
+logHE4
+1.5
+
+2.5
+
+2
+
+3
+
+3.5
+
+4
+
+4.5
+
+220
+
+240
+
+5
+
+5.5
+
+6
+
+Total points
+
+120
+
+Clinical data
+
+Pr( Label )
+0.04
+
+140
+
+160
+
+180
+
+200
+
+0.08
+
+0.12
+
+0.2
+
+0.4
+
+260
+
+280
+
+0.6
+
+300
+
+320
+
+340
+
+0.8
+
+e
+
+d
+
+f
+
+Fig. 2 Schematic overview of the study workﬂow. a Image acquisition and intratumoral ROI segmentation on multiparametric MRI (FS-T2WI, DWI,
+and ADC). b Radiomics feature extraction from intratumoral and peritumoral ROIs and construction of the combined radiomics model.
+c Development of the 3D deep-learning model. d Development of the clinical model. e Construction of the ensemble model (DLRN) integrating
+radiomics, deep learning, and clinical characteristics. f Model validation and performance evaluation. ROI, region of interest; FS-T2WI, fat-suppressed
+T2-weighted imaging; DWI, diffusion-weighted imaging; ADC, apparent diffusion coefﬁcient; DLRN, deep-learning radiomics nomogram. AFP, CA125,
+CA19-9, CEA, and HE4 are serum biomarkers
+
+a
+2mm
+
+Peritumoral ROI
+
+1mm
+
+3mm
+
+Original ROI
+
+b
+
+Intratumoral ROI
+
+c
+
+d
+
+Fig. 3 Illustration of intratumoral and peritumoral ROI generation. a The original tumor ROI was processed by a 2 mm outward dilation and a 1 mm
+inward erosion; the peritumoral ROI was deﬁned as the annular boundary ring between these two masks, and the intratumoral ROI was obtained by a
+1 mm erosion of the original ROI. b Original ROI overlaid on the MR image. c Intratumoral ROI overlaid on the MR image. d Peritumoral (boundaryring) ROI overlaid on the MR image. ROI, region of interest
+
+Chu et al. Insights into Imaging (2026)17:284
+
+than separately training intratumoral or peritumoral CNN
+models. A comparison with enlarged peritumoral patches
+is provided in Supplementary Table S4. Data augmentation was applied to the training set to improve generalization. A 3D ResNet-18 backbone was used, as it has
+been commonly used in 3D medical imaging studies and
+offers a relatively lightweight architecture suitable for our
+dataset size. The model was optimized using AdamW
+with binary cross-entropy loss and positive class weight to
+address class imbalance. Early stopping was implemented,
+and out-of-fold (OOF) inference was used for evaluation.
+Model training was performed using PyTorch (version
+2.9.1) on an NVIDIA GeForce RTX 4090 GPU. Further
+details and comparisons with alternative deep-learning
+backbones are provided in Supplementary Materials
+Section S4 and Supplementary Table S5.
+
+Page 6 of 12
+
+to establish the ﬁnal fusion model. For clinical interpretability and practical use, the fusion model was further
+visualized as a nomogram.
+Model evaluation
+
+The discriminative performance of each model was
+assessed using the AUC; accuracy, sensitivity, and speciﬁcity were also calculated. Calibration was evaluated
+using the Brier score and calibration curves, and decision curve analysis (DCA) was performed to quantify net
+beneﬁt across a range of threshold probabilities. For
+interpretability, Shapley Additive exPlanations (SHAP)
+analysis was used to quantify the contribution of
+radiomics features, and Gradient-weighted Class Activation Mapping (Grad-CAM) was used to visualize
+image regions most inﬂuential to the deep-learning
+predictions.
+
+Model development and OOF inference
+
+To avoid information leakage, all feature selection and
+model tuning were performed within the training set only.
+OOF inference was performed using a single predeﬁned
+5-fold (K = 5) fold table. Speciﬁcally, in each fold, the
+model was trained on K − 1 folds and used to infer the
+held-out fold; predictions from all folds were concatenated to generate OOF probabilities for the entire
+training set. Final models were then retrained on the
+whole training set and used to generate predicted probabilities for the internal test and external test sets.
+Clinical model construction
+
+In the training set, we collected and analyzed clinical
+variables including age, menopausal status, abnormal
+uterine bleeding, abdominal pain, parity, and serum levels
+of CA19-9, CA125, HE4, CEA, and AFP to develop the
+clinical model. Given the markedly skewed distributions
+of CA19-9, CA125, and HE4, logarithmic transformation
+was applied. Univariate logistic regression was then performed for each candidate variable, with p < 0.10 used as
+the screening criterion to identify variables for inclusion
+in the multivariable logistic regression model [24]. In the
+multivariable analysis, variables with p < 0.05 were considered independent clinical characteristics and were used
+to construct the clinical model.
+DLRN construction
+
+In this study, we developed a DLRN to integrate multisource information and provide individualized predicted
+probabilities. Speciﬁcally, the predicted probabilities from
+the deep-learning model and the combined
+intratumoral–peritumoral radiomics model, along with
+the statistically selected independent clinical characteristics, were jointly entered into a binary logistic regression
+
+Statistical analysis
+
+All statistical analyses were conducted using R (version
+4.4.2) and Python (version 3.8.2, utilizing the scikit-learn
+and PyTorch packages). Continuous variables are presented as mean ± standard deviation or median (interquartile range, IQR), depending on their distribution.
+Categorical variables are expressed as counts (percentages). For between-group comparisons, continuous
+variables were analyzed using Student’s t-test or the
+Mann–Whitney U-test, as appropriate. In contrast, categorical variables were compared using the chi-square test
+or Fisher’s exact test, depending on the expected cell
+counts. Model discriminative performance was evaluated
+using AUC. The 95% conﬁdence intervals (CIs) of the
+AUCs were calculated via the DeLong method. Pairwise
+comparisons of AUCs between different models were
+performed using the paired DeLong test, conducted
+separately in the internal test set and the external test set.
+All statistical tests were two-sided, and p-values < 0.05
+were considered statistically signiﬁcant.
+
+Results
+Clinical characteristics
+
+A total of 1006 patients were enrolled, including 740
+patients with stage I EC (mean age, 55.3 ± 9.17 years) and
+266 patients with stage II–IV EC (mean age, 59.5 ± 10.1
+years). Among patients with stage II–IV EC, 172 (64.7%)
+were stage II, 82 (30.8%) were stage III, and 12 (4.5%) were
+stage IV. All patients were divided into a training set
+(n = 616; mean age, 56.42 ± 9.59 years), an internal test set
+(n = 158; mean age, 54.28 ± 9.39 years), and an external
+test set (n = 232; mean age, 56.22 ± 10.58 years). The
+demographic and clinical characteristics of the patients
+are summarized in Table 1.
+
+Chu et al. Insights into Imaging (2026)17:284
+
+Page 7 of 12
+
+Table 1 The demographic and clinical characteristics of the patients
+Characteristic
+
+Age (years)
+
+Training set
+
+Internal test set
+
+External test set
+
+I EC
+
+II-IV EC
+
+p-
+
+I EC
+
+II-IV EC
+
+p-
+
+I EC
+
+II-IV EC
+
+p-
+
+N = 453
+
+N = 163
+
+value
+
+N = 122
+
+N = 36
+
+value
+
+N = 165
+
+N = 67
+
+value
+
+55.3 ± 9.2
+
+59.5 ± 10.1
+
+< 0.001 53.6 ± 9.3
+
+56.6 ± 9.4
+
+0.102
+
+56.1 ± 10.6
+
+56.5 ± 10.5
+
+0.810
+
+Menopausal status
+
+0.001
+
+0.071
+
+0.804
+
+Premenopausal
+
+174 (38.7%)
+
+40 (24.7%)
+
+54 (44.6%)
+
+10 (27.8%)
+
+49 (29.7%)
+
+21 (31.3%)
+
+Postmenopausal
+
+276 (61.3%)
+
+122 (75.3%)
+
+67 (55.4%)
+
+26 (72.2%)
+
+116 (70.3%)
+
+46 (68.7%)
+
+Abnormal uterine
+
+0.774
+
+0.077
+
+0.063
+
+bleeding
+No
+
+41 (9.1%)
+
+16 (9.9%)
+
+7 (5.8%)
+
+6 (16.7%)
+
+10 (6.1%)
+
+9 (13.4%)
+
+Yes
+
+409 (90.9%)
+
+146 (90.1%)
+
+114 (94.2%)
+
+30 (83.3%)
+
+155 (93.9%)
+
+58 (86.6%)
+
+Abdominal pain
+
+0.007
+
+No
+
+414 (92.0%)
+
+137 (84.6%)
+
+Yes
+
+36 (8.0%)
+
+25 (15.4%)
+
+Parity
+
+0.188
+105 (86.8%)
+
+28 (77.8%)
+
+16 (13.2%)
+
+8 (22.2%)
+
+0.969
+
+0.002
+135 (81.8%)
+
+42 (62.7%)
+
+30 (18.2%)
+
+25 (37.3%)
+
+0.686
+
+0.494
+
+Nulliparous
+
+20 (4.5%)
+
+7 (4.4%)
+
+8 (6.8%)
+
+1 (2.8%)
+
+14 (8.6%)
+
+4 (6.0%)
+
+Multiparous
+
+424 (95.5%)
+
+151 (95.6%)
+
+109 (93.2%)
+
+35 (97.2%)
+
+148 (91.4%)
+
+63 (94.0%)
+
+CA19-9 (U/mL)
+
+14.0 (8.0, 25.6) 19.2 (8.2, 44.1)
+
+0.011 11.5 (6.6, 21.4) 17.3 (7.1, 39.1)
+
+0.057
+
+12.3 (5.9, 27.3) 11.3 (6.19,
+
+0.940
+
+28.4)
+CA125 (U/mL)
+
+17.8 (12.5,
+
+22.4 (13.2, 43.7) < 0.001 17.4 (12.8,
+
+28.6)
+
+25.2 (14.9, 42.3) 0.009
+
+25.7)
+
+HE4 (pmol/L)
+
+64.8 (50.4,
+89.7)
+
+88.3 (64.3,
+143.0)
+
+CEA (ng/mL)
+
+1.6 (1.1, 2.3)
+
+1.8 (1.2, 2.6)
+
+AFP (ng/mL)
+
+2.7 (2.0, 3.6)
+
+2.8 (2.1, 3.8)
+
+< 0.001 59.8 (48.4,
+86.5)
+
+18.6 (13.0,
+
+27.1 (16.7,
+
+28.5)
+
+59.6)
+
+< 0.001
+
+72.7 (55.2,
+126.0)
+
+0.046
+
+52.7 (38.9,
+66.2)
+
+62.1 (42.9,
+99.6)
+
+0.019
+
+0.064 1.5 (1.0, 2.5)
+
+1.8 (1.3, 2.7)
+
+0.107
+
+1.7 (1.2, 2.4)
+
+2.0 (1.5, 3.0)
+
+0.026
+
+0.094 2.7 (2.0, 3.2)
+
+2.9 (2.0, 3.6)
+
+0.309
+
+2.5 (2.0, 3.5)
+
+2.6 (2.0, 3.3)
+
+0.831
+
+Model construction
+
+After radiomics feature selection, 12 features from the
+original ROI were retained to construct the original
+radiomics model, whereas 11 features from the combined
+intratumoral and peritumoral feature set were retained to
+build the combined radiomics model. The SHAP summary plot illustrates the functional relationships between
+the selected radiomics features and the radiomics model
+output. logHE4 and abdominal pain were identiﬁed as
+independent clinical characteristics and were used to
+develop the clinical model. The DLRN integrated the
+output probabilities from the deep-learning model and
+the combined radiomics model, together with the independent clinical characteristics, as shown in Fig. 4.
+Model evaluation and comparison
+
+The performance of the DLRN and comparator models is
+presented in Fig. 5 and Table 2. Additional regional
+radiomics comparisons among intratumoral, peritumoral,
+
+and combined intratumoral–peritumoral models are
+provided in Supplementary Table S3. In the internal test
+set (n = 158), the DLRN achieved the highest AUC of
+0.852 (95% CI, 0.783–0.920), signiﬁcantly outperforming
+the clinical model (AUC = 0.673; p = 0.001) and the original radiomics model (AUC = 0.765; p = 0.030), with a
+borderline signiﬁcant difference compared with the
+combined radiomics model (AUC = 0.793, p = 0.050). In
+the external test set (n = 232), the DLRN remained the
+best-performing model, yielding an AUC of 0.829 (95%
+CI, 0.773–0.884) and signiﬁcantly outperforming the
+clinical model, the original radiomics model, and the
+combined radiomics model (AUC = 0.680/0.681/0.743;
+p < 0.001/ < 0.001/0.005, respectively). However, the
+DLRN did not signiﬁcantly outperform the deep-learning
+model in the external test set by the DeLong test
+(p = 0.183). Decision curve analysis showed that the
+DLRN provided higher net beneﬁt across most threshold
+probabilities. Calibration curves also showed better
+
+Chu et al. Insights into Imaging (2026)17:284
+
+Page 8 of 12
+
+Fusion Nomogram
+
+Points
+0
+
+20
+
+40
+
+60
+
+80
+
+100
+
+Prob_rad
+0
+
+0.2
+
+0.4
+
+0.6
+
+0.8
+
+1
+
+Prob_dl
+0
+
+0.2
+
+0.4
+No
+
+0.6
+
+Abdominal_pain
+
+0.8
+
+1
+
+Yes
+
+logHE4
+1.5
+
+2.5
+
+2
+
+3
+
+3.5
+
+4
+
+4.5
+
+220
+
+240
+
+5
+
+5.5
+
+6
+
+Total points
+
+120
+
+Pr( Label )
+0.04
+
+140
+
+160
+
+180
+
+200
+
+0.08
+
+0.12
+
+0.2
+
+260
+
+0.4
+
+280
+
+0.6
+
+300
+
+320
+
+340
+
+0.8
+
+Fig. 4 Deep-learning radiomics nomogram (DLRN) for preoperative differentiation between FIGO 2023 stage I and stage II–IV endometrial cancer.
+Prob_dl, deep-learning probability; Prob_rad, radiomics probability; HE4, human epididymis protein 4
+
+a
+
+c
+
+e
+
+b
+
+d
+
+f
+
+Fig. 5 a, b Receiver operating characteristic (ROC) curves of the ﬁve models in the internal test set (a) and external test set (b), with AUC values
+shown in the legend. c, d Calibration curves of the ﬁve models in the internal test set (c) and external test set (d), with the legend reporting Brier
+scores; the diagonal line indicates perfect calibration. e, f Decision curve analysis (DCA) of the ﬁve models in the internal test set (e) and external test
+set (f), showing net beneﬁt across threshold probabilities with “treat-all” and “treat-none” strategies for reference. AUC, area under the receiver
+operating characteristic curve; DLRN, deep-learning radiomics nomogram; DCA, decision curve analysis
+
+Chu et al. Insights into Imaging (2026)17:284
+
+Page 9 of 12
+
+Table 2 Performance of the DLRN and comparator models
+Models
+
+Internal test
+
+External test
+
+AUC (95% CI)
+
+Acc
+
+Sens
+
+Spec
+
+AUC (95% CI)
+
+Acc
+
+Sens
+
+Spec
+
+Clinical
+
+0.673 (0.570–0.776)
+
+0.734
+
+0.389
+
+0.836
+
+0.680 (0.602–0.758)
+
+0.711
+
+0.522
+
+0.788
+
+Original radiomics
+
+0.765 (0.681–0.848)
+
+0.709
+
+0.722
+
+0.705
+
+0.681 (0.605–0.757)
+
+0.647
+
+0.567
+
+0.679
+
+Combined radiomics
+
+0.793 (0.713–0.873)
+
+0.734
+
+0.722
+
+0.738
+
+0.743 (0.673–0.812)
+
+0.659
+
+0.687
+
+0.648
+
+Deep learning
+
+0.849 (0.785–0.914)
+
+0.747
+
+0.722
+
+0.754
+
+0.800 (0.734–0.866)
+
+0.746
+
+0.716
+
+0.758
+
+DLRN
+
+0.852 (0.783–0.920)
+
+0.741
+
+0.722
+
+0.746
+
+0.829 (0.773–0.884)
+
+0.741
+
+0.716
+
+0.752
+
+agreement, and the DLRN achieved the lowest Brier
+scores (internal test: 0.121; external test: 0.150). An
+example of the model interpretability analysis is shown in
+Fig. 6. In addition, DLRN assistance improved radiologists’ diagnostic performance in the external test set, as
+shown in Supplementary Fig. S1.
+
+Discussion
+In this multicenter study, we developed and validated an
+MRI-based DLRN to discriminate between FIGO 2023
+stage I and stage II–IV EC preoperatively. The integrated
+model outperformed single-modality models and maintained stable discrimination and calibration across internal
+and external sets, suggesting potential utility for preoperative risk stratiﬁcation and decision support. Notably,
+the model retained consistent performance in an external
+set, supporting its potential generalizability across centers.
+The advantage of the DLRN is likely attributable to its
+complementary, multi-regional feature representation.
+The updated FIGO 2023 staging system incorporates a
+broader spectrum of anatomic and biologic risk factors,
+increasing the complexity of preoperative staging based
+on imaging alone. In particular, subtle cervical stromal
+invasion, early invasive growth patterns, and lymphovascular space invasion—key staging determinants in the
+FIGO 2023 system—remain challenging to identify on
+routine MRI, even for experienced radiologists [25]. These
+ambiguities may partly explain why conventional MRI
+assessment and single-model approaches show limited
+performance in multicenter settings.
+Prior studies have often focused on individual stagingrelevant factors or a single modeling paradigm, and evidence for multicenter preoperative discrimination between
+FIGO 2023 stage I and stage II–IV disease remains limited
+[11, 26]. Several MRI-based radiomics nomograms have
+demonstrated only modest performance, as they lack
+multi-model integration and were primarily developed
+under earlier FIGO systems without explicit optimization
+for the updated FIGO 2023 framework. To address these
+gaps, our DLRN integrates intratumoral and peritumoral
+
+radiomics, deep learning-derived representations, and
+clinical characteristics within a multicenter design aligned
+with FIGO 2023. Intratumoral and peritumoral information is highly complementary: the intratumoral ROI reﬂects
+intrinsic structural and signal heterogeneity, whereas the
+peritumoral ROI may serve as an imaging proxy of the
+tumor–host interface, capturing cues related to invasive
+margins and microenvironmental remodeling [14, 21, 23].
+In the present study, a ﬁxed peritumoral margin was used
+to provide a reproducible and anatomically interpretable
+representation of the tumor–myometrium interface while
+limiting the inclusion of unrelated background tissue. By
+jointly modeling these multi-regional cues with hierarchical
+deep-learning features, the DLRN enables more robust
+characterization of tumor aggressiveness, which may
+explain its stable performance across internal and external
+sets, particularly in atypical or borderline cases [27, 28].
+Accurate preoperative differentiation between stage I
+and stage II–IV disease is clinically meaningful because it
+inﬂuences care pathways, surgical extent, nodal assessment strategies, and the anticipated intensity of adjuvant
+treatment and surveillance [29, 30]. Rather than replacing
+radiologist assessment, the DLRN is intended to function
+as a decision-support tool within the preoperative workﬂow, providing probabilistic evidence in cases with equivocal or discordant ﬁndings under the FIGO 2023
+framework. Such quantitative risk stratiﬁcation may assist
+multidisciplinary teams in reﬁning surgical staging strategies and tailoring postoperative management, thereby
+improving the consistency of preoperative decisionmaking in clinical practice.
+Interpretability is essential for clinical deployment of AI
+models. Although radiomics features are explicitly deﬁned
+mathematical descriptors, it can be difﬁcult to translate a
+change in feature value into an intuitive clinical explanation; therefore, we used SHAP to summarize how each
+selected radiomics feature contributed to the ﬁnal prediction at both the dataset and individual levels. For the deeplearning branch, Grad-CAM was used to generate attention
+maps, indicating which image regions most inﬂuenced the
+
+Chu et al. Insights into Imaging (2026)17:284
+
+a
+
+Page 10 of 12
+
+c
+
+b
+
+Fig. 6 Model interpretability and visualization. a, b SHAP summary (beeswarm) plots for the original radiomics model (a) and the combined
+radiomics model (b), where SHAP values quantify each feature’s contribution to the model output (positive values increase the predicted probability
+and negative values decrease it); features are ranked by mean absolute SHAP value, and colors indicate feature values from low (blue) to high (red).
+c Example Grad-CAM visualization for a 39-year-old patient with stage III EC, showing the lesion-centered patch and the corresponding attention
+heatmap (warmer colors indicate greater contribution to the prediction). SHAP, Shapley Additive exPlanations; Grad-CAM, Gradient-weighted Class
+Activation Mapping; EC, endometrial cancer
+
+model’s output and allowing clinicians to judge whether the
+network relied on anatomically and pathologically plausible
+cues rather than irrelevant patterns. In addition, the
+DLRN’s fusion step was built on logistic regression, which
+naturally supports transparent visualization via a nomogram. Together, these outputs provide transparent evidence that can be reviewed alongside clinical judgment.
+Several limitations should be acknowledged. First, as a
+retrospective study conducted across centers within the
+same region, selection bias may be present, and broader
+geographic validation is needed. Second, the dataset
+exhibited class imbalance, with an overrepresentation of
+stage I cases, which may have inﬂuenced model training.
+To mitigate this issue, we applied resampling strategies,
+such as SMOTEENN, during training; however, residual
+bias cannot be eliminated despite stable external
+
+performance. Third, for peritumoral radiomics, only a
+ﬁxed peritumoral margin was evaluated, and the model’s
+sensitivity to different expansion distances was not
+assessed. In addition, contrast-enhanced MRI was excluded because of inconsistent availability and protocol
+heterogeneity; its value should be evaluated in future
+studies. Finally, molecular subtyping was not incorporated
+because it was not consistently available across participating centers; future work may integrate imaging phenotypes with molecular pathology to establish a more
+comprehensive preoperative assessment framework [31].
+In conclusion, the DLRN—integrating deep learning,
+intratumoral and peritumoral radiomics features, and
+clinical characteristics—demonstrated good discriminative
+performance, improved calibration, and potential clinical
+beneﬁt. It may serve as an effective tool for distinguishing
+
+Chu et al. Insights into Imaging (2026)17:284
+
+stage I from stage II–IV EC within the updated FIGO framework and provide imaging-based evidence to support
+preoperative staging and management.
+Abbreviations
+ADC
+Apparent diffusion coefﬁcient
+AFP
+Alpha-fetoprotein
+AUC
+Area under the receiver operating characteristic curve
+CA125
+Cancer antigen 125
+CA19-9
+Cancer antigen 19–9
+CEA
+Carcinoembryonic antigen
+CI
+Conﬁdence interval
+DLRN
+Deep-learning radiomics nomogram
+DWI
+Diffusion-weighted imaging
+EC
+Endometrial cancer
+FIGO
+International Federation of Gynecology and Obstetrics
+FS-T2WI
+Fat-suppressed T2-weighted imaging
+Grad-CAM Gradient-weighted Class Activation Mapping
+HE4
+Human epididymal protein 4
+ICC
+Intraclass correlation coefﬁcient
+OOF
+Out-of-fold
+ROI
+Region of interest
+SHAP
+Shapley Additive exPlanations
+
+Supplementary information
+The online version contains supplementary material available at https://doi.
+org/10.1186/s13244-026-02428-9.
+ELECTRONIC SUPPLEMENTARY MATERIAL
+
+Acknowledgements
+The authors would like to thank the clinical and radiological staff at all
+participating medical centers for their invaluable support in data collection
+and patient coordination.
+Author contributions
+X.C. and L.G. contributed equally to this work. They conceived the study,
+designed the methodology, and performed the data analysis. X.W. assisted
+with data collection, preprocessed the imaging data and conducted the
+statistical analysis. T.Q. and Y.D. were involved in data collection and imaging
+data preparation. Y.C. and G.B. supervised the research methodology and
+performed data validation. S.C. acquired the funding for the study, provided
+resources, and supervised the overall research project. M.W. provided resources
+and critical revisions for the manuscript. S.C. and M.W. also contributed to
+manuscript writing, reviewing, and editing. All authors read and approved the
+ﬁnal manuscript.
+Funding
+This study has received funding from the Key Project for Strengthening
+Healthcare through Science and Education in Suzhou City (ZDXM2025011) and
+the Suzhou Application Basic Research (Medical and Healthcare) Scientiﬁc and
+Technological Innovation Project (SYW2024007).
+Data availability
+The datasets generated and/or analyzed during the current study are not
+publicly available due to institutional policy and patient privacy, but are
+available from the corresponding author on reasonable request.
+
+Declarations
+Ethics approval and consent to participate
+Institutional Review Board approval was obtained from the Afﬁliated Suzhou
+Hospital of Nanjing Medical University, Suzhou Municipal Hospital (protocol
+
+Page 11 of 12
+
+number: K-2025-322-K01). Written informed consent was waived by the
+Institutional Review Board due to the retrospective nature of the study.
+Consent for publication
+Not applicable.
+Competing interests
+The authors of this manuscript declare no relationships with any companies,
+whose products or services may be related to the subject matter of the article.
+Author details
+1
+Department of Radiology, The Afﬁliated Suzhou Hospital of Nanjing Medical
+University, Suzhou Municipal Hospital, Gusu School, Nanjing Medical
+University, Suzhou, Jiangsu, China. 2Department of Radiology, The First
+Afﬁliated Hospital of Soochow University, Suzhou, Jiangsu, China. 3Department
+of Radiology, The Afﬁliated Huaian No. 1 People’s Hospital of Nanjing Medical
+University, Huaian, Jiangsu, China.
+Received: 6 March 2026 Revised: 11 August 2026 Accepted: 13 September
+2026
+
+References
+1. Yue W, Han R, Wang H et al (2025) Development and validation of
+clinical-radiomics deep learning model based on MRI for endometrial
+cancer molecular subtypes classiﬁcation. Insights Imaging 16:107. https://
+doi.org/10.1186/s13244-025-01966-y
+2. Wang R, Wang J, Wu Y et al (2025) Prediction of a radiomics-based
+nomogram for complete remission in atypical endometrial hyperplasia
+and early endometrial cancer patients seeking fertility preservation.
+Comput Biol Med 187:109764. https://doi.org/10.1016/j.compbiomed.
+2025.109764
+3. Wang Y, Yang J (2018) Fertility-preserving treatment in women with early
+endometrial cancer: the Chinese experience. Cancer Manag Res
+10:6803–6813. https://doi.org/10.2147/CMAR.S188087
+4. Berek JS, Matias-Guiu X, Creutzberg C et al (2023) FIGO staging of
+endometrial cancer: 2023. J Gynecol Oncol 34:e85. https://doi.org/10.
+3802/jgo.2023.34.e85
+5. Han KH, Park N, Lee M et al (2024) The new 2023 FIGO staging system for
+endometrial cancer: What is different from the previous 2009 FIGO staging system? J Gynecol Oncol 35:e59. https://doi.org/10.3802/jgo.2024.35.
+e59
+6. Ferrari F, Gozzini E, Conforti J et al (2025) Impact of the FIGO 2023 staging
+system on the adjuvant treatment of endometrial cancer: a comparative
+analysis with FIGO 2009. Cancers (Basel) 17:934. https://doi.org/10.3390/
+cancers17060934
+7. Concin N, Matias-Guiu X, Cibula D et al (2025) ESGO–ESTRO–ESP guidelines for the management of patients with endometrial carcinoma:
+update 2025. Lancet Oncol 26:e423–e435. https://doi.org/10.1016/S14702045(25)00167-6
+8. Wang Y, Chen Z, Liu C et al (2023) Radiomics-based fertility-sparing
+treatment in endometrial carcinoma: a review. Insights Imaging 14:127.
+https://doi.org/10.1186/s13244-023-01473-y
+9. Menendez-Santos M, Gonzalez-Baerga C, Taher D et al (2024) Endometrial
+cancer: 2023 revised FIGO staging system and the role of imaging.
+Cancers (Basel) 16:1869. https://doi.org/10.3390/cancers16101869
+10. Kido A, Himoto Y, Kurata Y et al (2024) Preoperative imaging evaluation of
+endometrial cancer in FIGO 2023. J Magn Reson Imaging 60:1225–1242.
+https://doi.org/10.1002/jmri.29161
+11. Yang J, Liu Y, Liu X et al (2025) MRI-based intratumoral and peritumoral
+radiomics for assessing deep myometrial invasion in patients with earlystage endometrioid adenocarcinoma. Front Oncol 14:1474427. https://
+doi.org/10.3389/fonc.2024.1474427
+12. Wang X, Bi Q, Deng C et al (2024) Multiparametric MRI-based radiomics
+combined with 3D deep transfer learning to predict cervical stromal
+invasion in patients with endometrial carcinoma. Abdom Radiol (NY)
+50:1414–1425. https://doi.org/10.1007/s00261-024-04577-1
+
+Chu et al. Insights into Imaging (2026)17:284
+
+13.
+
+14.
+
+15.
+
+16.
+
+17.
+
+18.
+
+19.
+
+20.
+
+21.
+
+22.
+
+23.
+
+Ma W, Meng W, Yin J et al (2025) Predictive value of models based on MRI
+radiomics and clinical indicators for lymphovascular space invasion in
+endometrial cancer. BMC Cancer 25:796. https://doi.org/10.1186/s12885025-14217-6
+Yan B, Zhao T, Deng Y et al (2025) Intratumoral and peritumoral multiparametric MRI-based radiomics nomogram for preoperative risk stratiﬁcation in patients with endometrial cancer. Front Oncol 15:1572784.
+https://doi.org/10.3389/fonc.2025.1572784
+Donato VD, Kontopantelis E, Cuccu I et al (2023) Magnetic resonance
+imaging-radiomics in endometrial cancer: a systematic review and metaanalysis. Int J Gynecol Cancer 33:1070–1076. https://doi.org/10.1136/ijgc2023-004313
+Rockall AG, Chiu SM, Aboagye EO et al (2025) Artiﬁcial intelligence in
+women’s cancers: innovation and challenges in clinical translation. Lancet
+Digit Health 7:100940. https://doi.org/10.1016/j.landig.2025.100940
+Huang M-L, Ren J, Jin Z-Y et al (2024) Application of magnetic resonance
+imaging radiomics in endometrial cancer: a systematic review and metaanalysis. Radiol Med 129:439–456. https://doi.org/10.1007/s11547-02401765-3
+Mainenti PP, Stanzione A, Cuocolo R et al (2022) MRI radiomics: a
+machine learning approach for the risk stratiﬁcation of endometrial
+cancer patients. Eur J Radiol 149:110226. https://doi.org/10.1016/j.ejrad.
+2022.110226
+Hosny A, Parmar C, Quackenbush J et al (2018) Artiﬁcial intelligence in
+radiology. Nat Rev Cancer 18:500–510. https://doi.org/10.1038/s41568018-0016-5
+Lambin P, Leijenaar RTH, Deist TM et al (2017) Radiomics: the bridge
+between medical imaging and personalized medicine. Nat Rev Clin
+Oncol 14:749–762. https://doi.org/10.1038/nrclinonc.2017.141
+Li J, Ma D, Chen X et al (2025) Predicting recurrence risk in endometrial
+cancer: a multisequence MRI intratumoral and peritumoral radiomics
+nomogram approach. Front Oncol 15:1569729. https://doi.org/10.3389/
+fonc.2025.1569729
+Zhou J, Yu X, Cui Y et al (2025) Prediction of molecular subtypes of
+endometrial cancer patients on the basis of intratumoral and peritumoral
+radiomic features from multiparametric MR images. Eur J Radiol
+187:112110. https://doi.org/10.1016/j.ejrad.2025.112110
+Yan B, Zhao T, Deng Y, Zhang Y (2024) Preoperative prediction of lymph
+node metastasis in endometrial cancer patients via an intratumoral and
+
+Page 12 of 12
+
+24.
+
+25.
+
+26.
+
+27.
+
+28.
+
+29.
+
+30.
+
+31.
+
+peritumoral multiparameter MRI radiomics nomogram. Front Oncol
+14:1472892. https://doi.org/10.3389/fonc.2024.1472892
+Liang H, Yang S, Zou H et al (2022) Deep learning radiomics nomogram
+to predict lung metastasis in soft-tissue sarcoma: a multi-center study.
+Front Oncol 12:897676. https://doi.org/10.3389/fonc.2022.897676
+Jiang X, Song J, Zhang A et al (2023) Preoperative assessment of MRIinvisible early-stage endometrial cancer with MRI based radiomics analysis. J Magn Reson Imaging 58:247–255. https://doi.org/10.1002/jmri.
+28492
+Valletta R, Avesani G, Vingiani V et al (2025) A nomogram for preoperative
+prediction of tumor aggressiveness and lymphovascular space involvement in patients with endometrial cancer. J Clin Med 14:3914. https://doi.
+org/10.3390/jcm14113914
+Yang J, Cao Y, Zhou F et al (2023) Combined deep-learning MRI-based
+radiomic models for preoperative risk classiﬁcation of endometrial
+endometrioid adenocarcinoma. Front Oncol 13:1231497. https://doi.org/
+10.3389/fonc.2023.1231497
+Shen Y, Liu L, Ma S et al (2025) Multiparametric MRI-based radiomics and
+deep learning for differentiating uterine serous carcinoma from endometrioid carcinoma: a multicenter retrospective study. Front Oncol
+15:1655384. https://doi.org/10.3389/fonc.2025.1655384
+Bakshi N, Modi R, Arya V et al (2025) Molecular classiﬁcation-driven stage
+migration and prognostic risk stratiﬁcation in endometrial cancers: FIGO
+2023 vs FIGO 2009. Virchows Arch. https://doi.org/10.1007/s00428-02504366-1
+Lim JW-J, Dzyubak O, Moshkovich M et al (2025) Impact of FIGO
+2023 staging criteria on stage migration and survival outcomes in earlystage endometrial cancer: a retrospective cohort study. Gynecol Oncol
+202:93–101. https://doi.org/10.1016/j.ygyno.2025.09.015
+Anca-Stanciu M-B, Manu A, Olinca MV et al (2025) Comprehensive review
+of endometrial cancer: new molecular and FIGO classiﬁcation and recent
+treatment changes. J Clin Med 14:1385. https://doi.org/10.3390/
+jcm14041385
+
+Publisher’s Note
+Springer Nature remains neutral with regard to jurisdictional claims in
+published maps and institutional afﬁliations.
+
+

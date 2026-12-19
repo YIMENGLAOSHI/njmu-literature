@@ -2,7 +2,8 @@
 
 用法：python scripts/build_provenance.py
 """
-import csv, hashlib, json, os, re
+import csv
+import json, hashlib, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP_DIRS = {".git", ".work", "__pycache__"}
@@ -22,6 +23,10 @@ def main():
         r = json.loads(l)
         if r.get("pdf_path"):
             papers[os.path.normpath(r["pdf_path"])] = r
+    idx = {}
+    idxp = os.path.join(ROOT, ".work", "oa_nonpdf_index.json")
+    if os.path.exists(idxp):
+        idx = json.load(open(idxp, encoding="utf-8"))
     rows = []
     for dirpath, dirnames, filenames in os.walk(ROOT):
         dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
@@ -44,7 +49,13 @@ def main():
             else:
                 batch = "core-01"
             body = open(full, encoding="utf-8", errors="ignore").read() if kind in ("md", "jsonl", "csv", "json") else ""
-            red = "masked" if ("[email-redacted]" in body or "[phone-redacted]" in body) else "none"
+            if kind == "pdf":
+                # 全文原件按原文入库，不二次加工；脱敏只作用于我们生成的文本类产物
+                red = "source-pdf-unmodified"
+            elif fn.lower().endswith((".xml", ".html")):
+                red = "source-unmodified"
+            else:
+                red = "masked" if ("[email-redacted]" in body or "[phone-redacted]" in body) else "none"
             rows.append({
                 "path": rel,
                 "source_url": p.get("source_url", "") if p else "",
@@ -59,12 +70,22 @@ def main():
                 "redistributable": p.get("redistributable", ""),
                 "peer_reviewed": p.get("peer_reviewed", "") if p else "",
                 "batch": batch,
+                "content_type": (idx.get(os.path.splitext(fn)[0], {}) or {}).get("content_type", ""),
+                "http_status": str((idx.get(os.path.splitext(fn)[0], {}) or {}).get("http_status", "")),
+                "final_url": (idx.get(os.path.splitext(fn)[0], {}) or {}).get("final_url", ""),
             })
+    order = {}
+    if os.path.exists(os.path.join(ROOT, "PROVENANCE.csv")):
+        for i, line in enumerate(open(os.path.join(ROOT, "PROVENANCE.csv"), encoding="utf-8")):
+            if i and line.strip():
+                order[line.split(",")[0]] = i
+    rows.sort(key=lambda r: (order.get(r["path"], 10**9), r["path"]))
     out = os.path.join(ROOT, "PROVENANCE.csv")
     with open(out, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["path", "source_url", "source_repo", "license", "access",
                                           "redaction", "added_date", "kind", "sha256", "bytes",
-                                          "peer_reviewed", "redistributable", "batch"])
+                                          "peer_reviewed", "redistributable", "batch",
+                                          "content_type", "http_status", "final_url"])
         w.writeheader()
         w.writerows(rows)
     pdfs = [r for r in rows if r["kind"] == "pdf"]

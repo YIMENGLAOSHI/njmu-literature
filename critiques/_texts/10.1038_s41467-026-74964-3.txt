@@ -1,0 +1,2206 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42364979），MEDLINE 只收录期刊论文
+# TITLE: Development and validation of a multiancestry and multitrait polygenic risk score for lung cancer.
+# JOURNAL: Nature communications (2026)
+# DOI: 10.1038/s41467-026-74964-3
+# AFFILIATIONS: Department of Biostatistics, Center for Global Health, School of Public Health, Nanjing Medical University, Nanjing, China. | Key Laboratory of Biomedical Big Data of Nanjing Medical University, Nanjing, China. | Department of Biostatistics, Center for Global Health, School of Public Health, Nanjing Medical University, Nanjing, China. [email-redacted]. | Jiangsu Key Lab of Cancer Biomarkers, Prevention and Treatment, Jiangsu Collaborative Innovation Center for Cancer Personalized Medicine, Nanjing Medical University, Nanjing, China. [email-redacted]. | China International Cooperation Center of Envi | Department of Biostatistics, Center for Global Health, School of Public Health, Nanjing Medical University, Nanjing, China. [email-redacted]. | Jiangsu Key Lab of Cancer Biomarkers, Prevention and Treatment, Jiangsu Collaborative Innovation Center for Cancer Personalized Medicine, Nanjing Medical University, Nanjing, China. [email-redacted]. | Key Laboratory of Biomedical Big Data of Nanjing Med
+# MATCHED: 赵杨(公共卫生学院/生物统计学系,high); 陈峰(公共卫生学院/卫生统计学,high); 沈思鹏(公共卫生学院/,high)
+
+Article
+
+https://doi.org/10.1038/s41467-026-74964-3
+
+Development and validation of a
+multiancestry and multitrait polygenic risk
+score for lung cancer
+Received: 3 July 2025
+
+Check for updates
+
+1234567890():,;
+
+1234567890():,;
+
+Accepted: 17 June 2026
+
+Yixin Zhang1,2,7, Jinglan Dai1,3,7, Pan Gu1,7, Yang Zhao1,4, David C. Christiani
+Feng Chen1,2,3 & Sipeng Shen 1,2,4
+
+5,6
+
+,
+
+Polygenic risk scores (PRSs) quantify genetic susceptibilities, yet ancestry
+imbalance in genome-wide association studies (GWASs) limits the accuracy of
+monoracial PRSs in non-European populations. Here, we perform a multiancestry GWAS meta-analysis for lung cancer (76,953 cases and 1,886,372
+controls), identifying 87 conditionally independent genome-wide signiﬁcant
+loci, including two unreported cytobands. We use a PRS construction method,
+PRS-CSx, to develop a multiancestry PRS (PRSMA ) which outperforms 32
+published PRSs. To enhance predictive power, we construct a multitrait PRS
+(PRSMT ) using CatBoost, integrating 32 cross-trait PRSs across three ancestries.
+Combining PRSMA and PRSMT , we generate PRSMAMT and validate it in independent cohorts (OncoArray, TRICL and All of Us). PRSMAMT demonstrates
+superior discriminability in European, Asian, and African populations,
+improves risk stratiﬁcation, and identiﬁes approximately 10% additional lung
+cancer cases in the UK Biobank. Individuals with elevated PLCOm2012 scores
+and high genetic risk exhibit a 12.64-fold higher cumulative risk than those
+with low scores and low genetic risk, supporting precision prevention
+strategies.
+
+Lung cancer is the second most common malignancy and a leading
+cause of cancer-related deaths worldwide1,2. In 2022, there were ~2.5
+million new cases of lung cancer and more than 1.8 million deaths
+globally, with 80.5% of the incidence and 79.3% of the mortality originating from non-European populations3. Lung cancer has a heritable
+basis, and genome-wide association studies (GWASs) have identiﬁed
+susceptibility loci contributing to a percentage of this heritability4,5.
+Recent GWAS-based estimates suggest that the single-nucleotide
+polymorphism (SNP)-based heritability of lung cancer in the general
+population is ~5%5. Although genetic factors account for a portion of
+lung cancer risk and despite the wide range of treatment protocols, the
+
+overall prognosis of lung cancer remains poor, primarily because most
+patients are diagnosed at a late stage. Large-scale clinical trials have
+demonstrated that low-dose computed tomography (LDCT) screening
+can signiﬁcantly reduce lung cancer mortality by enabling earlier
+detection among high-risk individuals6–8. However, the current LDCT
+screening strategy is based on crude criteria, which may not identify a
+substantial number of genetically susceptible nonsmokers and lead to
+overdiagnosis in low-risk individuals9. The incorporation of genetic
+information into cancer risk assessment has been regarded as a promising strategy to complement existing LDCT screening to improve
+precision and individualization. Polygenic risk scores (PRSs) derived
+
+1
+
+Department of Biostatistics, Center for Global Health, School of Public Health, Nanjing Medical University, Nanjing, China. 2Jiangsu Key Lab of Cancer
+Biomarkers, Prevention and Treatment, Jiangsu Collaborative Innovation Center for Cancer Personalized Medicine, Nanjing Medical University, Nanjing, China.
+3
+China International Cooperation Center of Environment and Human Health, Nanjing Medical University, Nanjing, China. 4Key Laboratory of Biomedical Big
+Data of Nanjing Medical University, Nanjing, China. 5Department of Environmental Health, Harvard T.H. Chan School of Public Health, Harvard University,
+Boston, MA, USA. 6Pulmonary and Critical Care Division, Massachusetts General Hospital, Department of Medicine, Harvard Medical School, Boston, MA, USA.
+7
+These authors contributed equally: Yixin Zhang, Jinglan Dai, Pan Gu.
+e-mail: [email-redacted]; [email-redacted]
+
+Nature Communications |
+
+(2026) 17:8055
+
+1
+
+Article
+
+https://doi.org/10.1038/s41467-026-74964-3
+
+from GWASs can stratify individuals by their genetic susceptibility to
+complex traits or diseases10,11, enabling improved risk prediction for
+prevention and diagnosis. The integration of PRSs into clinical and
+screening frameworks may reﬁne risk stratiﬁcation and enhance LDCT
+screening efﬁciency.
+However, most lung cancer PRSs were developed based on only
+the genetic information of European participants. Among the 32
+published PRSs in the Polygenic Score (PGS) Catalog12, none are based
+on African populations, and only ﬁve include East Asian populations.
+This ancestry imbalance results in limited predictive performance in
+non-European populations, reducing the translational value of current
+PRS models. Therefore, developing a multiancestry PRS is essential for
+improving both the accuracy and fairness of genetic risk prediction
+across populations and for supporting more equitable implementation
+of precision screening.
+Lung cancer is a complex disease associated with multiple exposures, such as smoking and air pollution, as well as chronic diseases
+such as chronic obstructive pulmonary disease (COPD), including
+emphysema and chronic bronchitis, and various biological alterations.
+These lung cancer-related traits might contribute to risk prediction13.
+Muller et al. developed a model incorporating lung function and
+emphysema history that outperformed common models14. However,
+spirometry and biochemistry biomarkers are not feasible for regular
+lung cancer screening, and individual susceptibility to lung cancerrelated chronic diseases is generally unknown before diagnosis. In
+contrast, PRSs provide a feasible and scalable approach to quantify
+such genetic susceptibilities. Previous studies have indicated that
+multitrait analyses can substantially improve the predictive performance of polygenic scores15. With decreasing genotyping costs and
+increasing availability of imputation pipelines, the use of multitrait
+PRSs derived from lung cancer-related traits has emerged as a promising approach for enhancing risk prediction16.
+In this work, we perform, to our knowledge, the largest multiancestry GWAS meta-analysis to develop a multiancestry lung cancer
+PRS from 76,953 cases and 1,886,372 controls. We also develop an
+enhanced multitrait PRS using a machine learning approach and validate it separately in independent testing sets of European, Asian, and
+African populations. Our results demonstrate that the multiancestry
+and multitrait PRS (PRSMAMT ) for lung cancer maintains strong predictive performance across diverse populations, especially in underrepresented populations, such as Asian and African populations.
+PRSMAMT also has the potential to improve risk stratiﬁcation, thereby
+improving the efﬁciency of precision screening for lung cancer.
+
+Results
+Meta-analysis of multiancestry lung cancer GWASs
+The study workﬂow is shown in Fig. 1. We performed a multiancestry
+GWAS meta-analysis using a random effects model across nine cohorts
+(Fig. 1, Supplementary Table 1). The primary meta-analysis included
+5.89 million SNPs tested in 76,953 lung cancer cases and 1,886,372
+controls. Among the cases, 59,774 were of European descent (78%),
+11,773 were Asian (15%), 4782 were African (6%), and 624 were Hispanic/Latino American (1%).
+The multiancestry meta-analysis revealed 87 conditionally
+independent genome-wide signiﬁcant loci (P < 5 × 10−8 and P conditional
+< 5 × 10−8; Fig. 2A, Supplementary Data 1). The quantile–quantile (QQ) plot
+revealed no substantial genomic inﬂation (λ = 0.952) (Fig. 2B). Notably, 2
+of the 87 loci (rs705698 and rs2732687) were located in cytoband regions
+12q13.2 and 17q21.31 that have not previously been associated
+with lung cancer (Supplementary Data 1). We note that the GWAS summary statistics from this multiancestry meta-analysis were not used
+for the construction of the multiancestry lung cancer PRS. Instead,
+we used tailored GWAS summary statistics for each cohort (Supplementary Fig. 1).
+
+Nature Communications |
+
+(2026) 17:8055
+
+Development of a multiancestry lung cancer PRS
+We performed a ﬁxed-effect meta-analysis for each ancestry. We then
+integrated GWAS summary statistics from multiple ancestries using
+PRS-CSx with a shared continuous shrinkage (CS) prior, which
+improved multiancestry polygenic prediction (Supplementary Fig. 2).
+As the PRS-CSx contained approximately one million SNPs, we applied
+a hold-out validation strategy to avoid sample overlap and the possibility of overﬁtting. To this end, we customized the posterior SNP
+effect sizes for each cohort (Supplementary Fig. 3). The PRS was
+named the multiancestry PRS of lung cancer (PRSMA ) (Fig. 1).
+The demographic and clinical characteristics of the participants
+are presented in Supplementary Data 2. We evaluated the predictive
+performance of PRSMA for the risk of lung cancer using the area under
+the receiver operating characteristic curve (AUC) and odds ratio per
+standard deviation (OR/SD) for each ancestry (Supplementary Data 3).
+The distributions of PRSMA are shown in Supplementary Fig. 4.
+In the International Lung Cancer OncoArray Consortium
+(OncoArray) cohorts, PRSMA performed well across the three ancestry
+groups, with AUCs of 0.624, 0.578, and 0.596 in the European, Asian
+and African populations, respectively (Fig. 3A, Supplementary Data 3).
+In the Transdisciplinary Research Into Cancer of the Lung (TRICL)
+cohorts, PRSMA demonstrated consistent predictive performance
+across European and Asian populations (AUCs of 0.589 and 0.569,
+respectively), whereas a modest decrease was observed in the African
+group (AUC = 0.528) (Fig. 3B, Supplementary Data 3). Similar results to
+those in the TRICL cohorts were observed in the All of Us (AoU) cohort,
+with AUCs of 0.562, 0.623, and 0.556 in the European, Asian and
+African populations, respectively (Fig. 3C, Supplementary Data 3).
+Among the ancestry-speciﬁc testing sets, the performance of PRSMA
+exhibited notable ﬂuctuations. The AUCs in the Prostate, Lung, Colorectal and Ovarian (PLCO, European ancestry), the Female Lung
+Cancer Consortium in Asia (FLCCA, Asian ancestry), and the National
+Cancer Institute (NCI, African ancestry) were 0.633, 0.552, and 0.587,
+respectively (Fig. 3D, Supplementary Data 3).
+We compared PRSMA with 32 previously published PRSs in each
+population and calculated the average ranking for each PRS (Supplementary Data 3 and 4). The correlations between the 32 lung cancer
+PRSs are shown in Supplementary Fig. 5. PRSMA achieved the highest
+average AUC rank not only in the overall population (Fig. 4A) but also
+across ancestry-speciﬁc populations (Fig. 4B–4D). Speciﬁcally, PRSMA
+consistently ranked among the top performers across multiple
+cohorts: 1st in OncoArray (across three ancestry groups), 1st in NCI, 3rd
+in PLCO, and 3rd in FLCCA (Supplementary Data 5). The Wilcoxon
+signed-rank test was used to compare PRSMA with 32 existing models,
+excluding comparisons involving overlapping samples. The results
+indicated that PRSMA achieved signiﬁcant performance improvements
+in 29 of these comparisons (Supplementary Data 6). In TRICL and AoU,
+PRSMA maintained a high rank in European and Asian populations.
+Although the predictive performance of PRSMA was lower in African
+populations (ranking 22nd in TRICL and 12th in AoU) (Supplementary
+Data 5), the performance differences with the top-performing model
+were not statistically signiﬁcant (Z = 1.45, P = 0.146 when compared
+with PGS002270 in TRICL; Z = 1.03, P = 0.305 when compared with
+PGS000389 in AoU). The relatively lower performance in African
+populations might be attributable to small sample sizes in the TRICL
+(42 cases) and AoU (246 cases).
+When the strength of the association between PRSMA and lung
+cancer was evaluated using OR/SD, the PRSMA consistently exhibited
+stable effect sizes in European and Asian populations, with OR/SD
+values ranging from 1.24 to 1.58 and from 1.20 to 1.51, respectively. In
+contrast, the OR/SD values were relatively lower in African populations, with OR/SD ranging from 1.11 to 1.46 (Supplementary Fig. 6,
+Supplementary Data 3). The OR-based results were consistent with the
+AUC-based ﬁndings, with PRSMA maintaining the highest average
+
+2
+
+Article
+
+https://doi.org/10.1038/s41467-026-74964-3
+
+Fig. 1 | Study workﬂow. The GWAS summary statistics of the nine cohorts were
+used as the candidate datasets for the random-effects meta-analysis to generate a
+larger summary statistic of lung cancer. We used GWAS summary statistics from the
+meta-analysis to derive the SNP coefﬁcients for constructing multiancestry lung
+cancer PRSs (PRSMA ) using PRS-CSx in six cohorts involving 12 testing sets. Moreover, PRSs for 14 traits related to lung cancer and ancestry combinations were
+developed by existing models from PGS Catalog or UKB GWAS summary statistics.
+
+Nature Communications |
+
+(2026) 17:8055
+
+We integrated these PRSs to construct the multitrait lung cancer PRSs (PRSMT )
+using CatBoost. Finally, the multiancestry and multitrait lung cancer PRS (PRSMAMT )
+was developed by integrating PRSMA and PRSMT using logistic regression. PRS,
+polygenic risk score. CRP, C-reactive protein. FEV1, forced expiratory volume in 1 s.
+FVC, forced vital capacity. COPD, chronic obstructive pulmonary disease. IPF,
+idiopathic pulmonary ﬁbrosis. AoU, All of Us. Created in BioRender. Zhang, Y.
+(2026). https://BioRender.com/g69wxcf.
+
+3
+
+Article
+
+https://doi.org/10.1038/s41467-026-74964-3
+
+Fig. 2 | Plots of multiancestry GWAS meta-analysis. A Manhattan plots of the
+multiancestry meta-analysis. The x-axis represents the chromosomal location, and
+the y-axis represents the −log10(P) values. The red dashed line denotes the
+Bonferroni-corrected signiﬁcant two-sided P value of P = −log10(5 × 10−8). Cytoband
+regions (12q13.2 and 17q21.31) that have not been previously reported for lung
+
+PRSs
+
+A
+
+OncoArray
+
+PRSMA
+PGS004955
+PGS004884
+PGS004860
+0.854
+PGS004691
+PGS004512
+PGS004442
+PGS004325
+PGS004246
+PGS004165
+PGS004164
+PGS003393
+PGS003392
+PGS003391
+PGS002808
+PGS002270
+PGS000880
+PGS000789
+PGS000740
+PGS000721
+PGS000397
+PGS000396
+PGS000395
+PGS000394
+PGS000393
+PGS000392
+PGS000391
+PGS000390
+PGS000389
+PGS000388
+PGS000156
+PGS000078
+PGS000070
+0.3 0.4 0.5 0.6 0.7 0.8
+
+B
+
+TRICL
+
+C
+
+AoU
+
+D
+
+PLCO/FLCCA/NCI
+
+European
+Asian
+African
+Overlap
+
+0.3 0.4 0.5 0.6 0.7 0.8
+
+0.3 0.4 0.5 0.6 0.7 0.8
+
+0.3 0.4 0.5 0.6 0.7 0.8
+
+AUC
+
+AUC
+
+AUC
+
+AUC
+
+Fig. 3 | AUCs of multiple PRSs across validation datasets. A AUC and 95% conﬁdence interval (CI) plot of lung cancer PRS in OncoArray. Sample sizes were
+n = 29,095 for Europeans, n = 1974 for Asians and n = 532 for Africans. The x-axis
+represents the values of the AUC, and the y-axis represents PRSMA (red) and 32
+published PRS models (black). Yellow, green and blue points represent AUCs for
+PRSs for African, Asian and European ancestries, respectively. Grey points indicate
+the AUC when OncoArray overlaps with the PRS training samples. Error bars
+represent 95% CI of AUCs. The vertical dashed grey line indicates an AUC value of
+0.5. B AUC and 95% CI plot of the PRSs of lung cancer in TRICL. Sample sizes were
+n = 10,767 for Europeans, n = 721 for Asians and n = 85 for Africans. The x-axis
+represents the values of the AUC. Panel B shares the same y-axis as (A), and the
+y-axis labels are shown only in panel A. Yellow, green and blue points represent
+AUCs for PRSs for African, Asian and European ancestries, respectively. Grey points
+indicate the AUC when TRICL overlaps with the PRS training samples. Error bars
+represent 95% CI of AUCs. The vertical dashed grey line indicates an AUC value of
+
+Nature Communications |
+
+cancer are indicated in red. B Quantile–quantile (QQ) plot of the multiancestry
+meta-analysis. The x-axis represents the expected −log10(P) values, and the y-axis
+represents the observed −log10(P) values from the GWAS meta-analysis results. P
+values were obtained from two-sided Wald tests without adjustment for multiple
+comparisons. Source data are provided as a Source Data ﬁle.
+
+(2026) 17:8055
+
+0.5. C AUC and 95% CI plot of PRSs of lung cancer in AoU. Sample sizes were
+n = 130,813 for Europeans, n = 5623 for Asians and n = 55,815 for Africans. The x-axis
+represents the values of the AUC. Panel C shares the same y-axis as panel A, and the
+y-axis labels are shown only in panel A. Yellow, green and blue points represent
+AUCs for PRSs for African, Asian and European ancestries, respectively. Error bars
+represent 95% CI of AUCs. The vertical dashed grey line indicates an AUC value of
+0.5. AoU, All of Us. D AUC and 95% CI plot of PRSs of lung cancer in PLCO
+(n = 98,651; European), FLCCA (n = 8807; Asian) and NCI (n = 5578; African). The
+x-axis represents the values of the AUC. Panel D shares the same y-axis as panel
+A, and the y-axis labels are shown only in panel A. Yellow, green and blue points
+represent AUCs for PRSs for African, Asian and European ancestries, respectively.
+Grey points indicate the AUC when PLCO, FLCCA or NCI overlaps with the PRS
+training samples. Error bars represent 95% CI of AUCs. The vertical dashed grey line
+indicates an AUC value of 0.5. PRS, polygenic risk score. Source data are provided as
+a Source Data ﬁle.
+
+4
+
+Article
+
+https://doi.org/10.1038/s41467-026-74964-3
+Overall
+
+European
+
+B
+30
+
+25
+
+25
+Average rank
+
+30
+
+20
+15
+10
+
+20
+15
+10
+5
+
+0
+
+0
+
+PG P
+R
+PGS0 S
+0 M
+PGS0 469A
+04 1
+S
+PG 0 86
+0
+PG S0 0740
+0
+PGS0 0720
+04 1
+S
+PG 0 3 2
+0
+PGS0 0395
+0
+PGS0 3392
+00 3
+S
+PG 0 39
+0
+PGS0 0381
+0
+PGS0 0399
+0
+PGS0 0880
+0
+PGS0 2800
+0
+PGS0 0788
+0
+PGS0 488 9
+0
+PGS0 3394
+0
+PG S0 0071
+0
+PGS0 0070
+0
+PGS0 2278
+0
+PG S0 4 2 4 0
+0
+PGS0 4956
+0
+PGS0 0395
+0
+PGS0 3395
+0
+PGS0 4512
+0
+PGS0 0382
+0
+PGS0 0398
+0
+PGS0 0393
+0
+PGS0 0154
+0
+PGS0 416 6
+0
+PGS0 4445
+0
+PGS0 0392
+0
+S0 03 6
+04 97
+16
+4
+
+5
+
+PG P
+R
+PGS0 S
+0 M
+PGS0 039A
+02 2
+S
+PG 0 8 0
+0
+PGS0 0388
+0
+PGS0 0399
+0
+PGS0 0390
+0
+PGS0 0721
+0
+PGS0 4321
+0
+PGS0 4695
+0
+PGS0 0071
+0
+PGS0 2270
+0
+PGS0 3390
+0
+PGS0 0883
+0
+PGS0 0740
+0
+PGS0 0780
+0
+PGS0 4889
+0
+PGS0 0074
+0
+PGS0 4168
+0
+PGS0 4865
+0
+PGS0 4950
+0
+PG S 0 4 1 6 5
+0
+PGS0 4244
+0
+PGS0 0386
+0
+PGS0 0398
+0
+PGS0 3395
+0
+PGS0 0151
+0
+PG S0 3396
+0
+PGS0 4442
+04 2
+S
+PG 0 51
+0
+PGS0 0392
+0
+PGS0 0393
+S0003 4
+00 97
+39
+6
+
+Average rank
+
+A
+
+PRSs
+
+PRSs
+
+Asian
+
+African
+
+D
+30
+
+25
+
+25
+Average rank
+
+30
+
+20
+15
+10
+
+20
+15
+10
+5
+
+0
+
+0
+
+PRSs
+
+PG P
+R
+P G S0 S
+0 M
+PGS0 007A
+04 8
+S
+PG 0 69
+0
+PGS0 0381
+0
+PGS0 0399
+0
+S
+PG 0 0780
+0
+PGS0 2809
+0
+PGS0 0398
+0
+PGS0 0072
+0
+PGS0 0390
+0
+PGS0 0721
+0
+PGS0 0741
+0
+PGS0 4160
+0
+PGS0 4324
+0
+PGS0 3395
+0
+PGS0 4163
+0
+PGS0 4865
+0
+PGS0 2270
+0
+PGS0 4240
+0
+PGS0 4446
+0
+PGS0 4882
+0
+PGS0 0394
+0
+PGS0 3395
+0
+PGS0 4951
+0
+PGS0 3395
+0
+PGS0 0152
+0
+PGS0 0886
+0
+PGS0 0380
+0
+PGS0 0398
+0
+PGS0 0393
+0
+PGS0 4514
+S0003 2
+00 97
+39
+6
+
+5
+
+PG P
+R
+P G S0 S
+0 M
+PGS0 227A
+00 0
+S
+PG 0 39
+0
+PGS0 0882
+0
+PGS0 0070
+0
+PGS0 0390
+0
+PGS0 2801
+0
+PGS0 0388
+0
+P G S0 0 3 9 9
+0
+PGS0 3390
+0
+PGS0 4883
+0
+PGS0 0724
+0
+PGS0 4161
+0
+PGS0 4325
+0
+PGS0 4695
+0
+PGS0 4951
+0
+PGS0 4165
+0
+PGS0 0744
+0
+PGS0 0380
+0
+PGS0 0788
+0
+PGS0 0079
+0
+PGS0 0398
+0
+PGS0 0155
+0
+PGS0 4246
+0
+PGS0 0396
+0
+PGS0 0393
+0
+PGS0 0394
+0
+PGS0 4446
+0
+S
+PG 0 0392
+0
+PGS0 3397
+0
+PGS0 4512
+S0048 2
+03 60
+39
+1
+
+Average rank
+
+C
+
+PRSs
+
+Fig. 4 | Average AUC ranking of lung cancer PRSs across multiple ancestries.
+A Comparison of lung cancer PRSs across all ancestries (n = 348,461). The x-axis
+represents PRSMA and 32 published PRS models. The y-axis represents the average
+ranking that each PRS method ranked in terms of the AUC for lung cancer. Red bar
+denotes the average ranking of PRSMA and gradient blue bars denote the average
+ranking of previously published PRSs. B Comparison of lung cancer PRSs in individuals of European ancestries (n = 269,326). The x-axis represents PRSMA and 32
+published PRS models. The y-axis represents the average ranking that each PRS
+method ranked in terms of the AUC for lung cancer. Red bar denotes the average
+ranking of PRSMA and gradient blue bars denote the average ranking of previously
+published PRSs. C Comparison of lung cancer PRSs across Asian ancestries
+
+(n = 17,125). The x-axis represents PRSMA and 32 published PRS models. The y-axis
+represents the average ranking that each PRS method ranked in terms of the AUC
+for lung cancer. Red bar denotes the average ranking of PRSMA and gradient blue
+bars denote the average ranking of previously published PRSs. D Comparison of
+lung cancer PRSs across African ancestries (n = 62,010). The x-axis represents
+PRSMA and 32 published PRS models. The y-axis represents the average ranking that
+each PRS method ranked in terms of the AUC for lung cancer. Red bar denotes the
+average ranking of PRSMA and gradient blue bars denote the average ranking of
+previously published PRSs. PRS, polygenic risk score. Source data are provided as a
+Source Data ﬁle.
+
+ranking in the overall population and achieving the top performance in
+the European, African, and Asian populations (Supplementary Fig. 7).
+
+same category. For example, PRSs for forced vital capacity (FVC)
+constructed based on the three ancestries strongly correlated with the
+corresponding PRSs for forced expiratory volume in 1 second (FEV1)
+(average r values of 0.82 in European populations, 0.78 in Asian
+populations, and 0.81 in African populations) (Supplementary
+Fig. 8A–C). We also observed negative correlations between smoking
+initiation PRSs and age at initiation of smoking PRSs (average r values
+of −0.23 in European populations, −0.17 in Asian populations, and
+−0.34 in African populations), whereas COPD-derived PRSs were
+positively correlated with asthma-derived PRSs (average r values of
+0.41 in European populations, 0.29 in Asian populations, and 0.36 in
+African populations). These ﬁndings suggest that cross-trait PRSs may
+complement PRSMA by capturing additional trait-speciﬁc risks. Furthermore, we calculated the genetic correlations of these traits. In
+general, most of the results were consistent between the Pearson
+correlation coefﬁcients and genetic correlations. For example, the
+FVCs in three ancestries exhibited strong genetic correlations with the
+corresponding FEV1 values. Modest genetic correlations between most
+traits were observed, and some traits showed relatively high genetic
+correlations but were not statistically signiﬁcant (Supplementary Fig. 8D).
+To further explore the potential correlations between cross-trait
+PRSs and lung cancer, we constructed Bayesian networks (BNs) linking
+cross-trait PRSs and lung cancer for each ancestry. Trait-speciﬁc PRSs
+derived from three ancestral populations were integrated using
+logistic regression. For European ancestry, the BN included 15 nodes
+and 54 directed edges (Fig. 5E). PRSs of nine traits [tobacco disorder,
+smoking initiation, smoking cessation, cigarettes per day, age of
+smoking, emphysema, COPD, C-reactive protein (CRP) and FEV1/FVC]
+
+Association of cross-trait PRSs with lung cancer
+To improve the performance of PRSMA further, we investigated PRSs
+for 14 lung cancer-related traits. Thirty-two cross-trait PRSs were
+constructed for each population (Fig. 1, Supplementary Fig. 2). Among
+Europeans, the average AUCs of cross-trait PRSs trained from the
+European, Asian and African GWAS summary statistics were 0.528,
+0.510, and 0.509, respectively (Fig. 5A). In Asians, the corresponding
+AUCs of the cross-trait PRSs were 0.522, 0.521, and 0.514, respectively
+(Fig. 5B). For the African population, the average AUCs were 0.526,
+0.521, and 0.523, respectively (Fig. 5C). The PRSs trained on European
+statistics performed better, even in non-European populations. In the
+Asian population, the PRS of cigarettes per day trained on the European population (PRSCigarettes per day eur ) achieved greater predictive
+performance than the version trained on the Asian population did
+(PRSCigarettes per day eas ), with average AUCs of 0.540 and 0.533,
+respectively (Fig. 5D, Supplementary Data 7). Similarly, in Africans, the
+PRS of tobacco disorder trained on the European population
+(PRSTobacco disorder eur ) outperformed its African-trained counterpart
+(PRSTobacco disorder afr ), with average AUCs of 0.541 and 0.524, respectively (Fig. 5D, Supplementary Data 7). The OR/ SD values and the
+corresponding P values of the cross-trait PRSs in the testing sets are
+presented in Supplementary Data 8 and 9.
+We calculated the Pearson correlations between PRSMA and 32
+cross-trait PRSs across populations and generally observed low correlations with PRSMA . However, a relatively strong local association
+between cross-trait PRSs could be observed among traits within the
+
+Nature Communications |
+
+(2026) 17:8055
+
+5
+
+Article
+
+https://doi.org/10.1038/s41467-026-74964-3
+
+A
+
+B
+
+European
+
+C
+
+Asian
+
+0.55
+
+0.54
+
+0.54
+
+0.54
+
+0.53
+
+0.53
+
+0.53
+
+AUC
+0.52
+
+0.52
+
+0.52
+
+0.51
+
+0.51
+
+0.51
+
+0.50
+afr
+
+eas
+
+Age_of_smoking_afr
+Age_of_smoking_eas
+Age_of_smoking_eur
+Asthma_multi
+Cigarettes_per_day_afr
+Cigarettes_per_day_eas
+Cigarettes_per_day_eur
+COPD_multi
+CRP_afr
+CRP_eas
+CRP_eur
+Emphysema_eur
+Fev1_afr
+Fev1_eas
+Fev1_eur
+Fev1fvc_afr
+Fev1fvc_eas
+Fev1fvc_eur
+Fvc_afr
+Fvc_eas
+Fvc_eur
+IPF_multi
+Nicotine_dependence_eur
+Smoking_cessation_afr
+Smoking_cessation_eas
+Smoking_cessation_eur
+Smoking_initiation_afr
+Smoking_initiation_eas
+Smoking_initiation_eur
+Tobacco_disorder_afr
+Tobacco_disorder_eas
+Tobacco_disorder_eur
+
+AUC
+
+0.55
+
+AUC
+
+0.55
+
+0.50
+
+D
+
+African
+
+0.50
+
+eur
+
+afr
+
+Ancestry
+
+eas
+
+eur
+
+afr
+
+eas
+
+Ancestry
+
+E
+
+eur
+
+Ancestry
+
+F
+Smoking initiation
+
+Smoking cessation
+
+Tobacco disorder
+
+Smoking initiation
+
+Nicotine dependence
+
+Fev1fvc
+
+Age of smoking
+
+LC
+
+Nicotine dependence
+Cigarettes per day
+
+Cigarettes per day
+
+Fev1
+
+Smoking cessation
+
+Tobacco disorder
+
+Fev1
+
+Fev1fvc
+
+LC
+
+CRP
+
+IPF
+
+Fvc
+
+Emphysema
+Asthma
+
+CRP
+
+Emphysema
+
+COPD
+Asthma
+
+COPD
+
+European
+
+Asian
+H
+
+G
+Smoking initiation
+
+PRSMA_African
+PRSMT_African
+
+PRS_ancestry
+
+PRSMAMT_African
+PRSMA_Asian
+
+African
+
+Smoking cessation
+Nicotine dependence
+
+Tobacco disorder
+
+Cigarettes per day
+Fev1
+
+Fev1fvc
+
+OncoArray_European
+PLCO_European
+TRICL_European
+AoU_European
+OncoArray_Asian
+FLCCA_Asian
+TRICL_Asian
+AoU_Asian
+OncoArray_African
+NCI_African
+TRICL_African
+AoU_African
+
+Age of smoking
+IPF
+
+Fvc
+
+0.6
+0.58
+0.56
+0.54
+0.52
+0.5
+
+PRSMT_Asian
+PRSMAMT_Asian
+
+PRSMA_European
+PRSMT_European
+
+Asian
+
+PRSMAMT_European
+
+European
+
+0.75
+
+0.75
+
+0.70
+
+0.70
+
+0.65
+
+0.65
+
+0.60
+
+0.60
+
+0.55
+
+0.55
+
+0.50
+
+0.50
+
+0.45
+
+0.45
+
+Age of smoking
+IPF
+
+Fvc
+
+CRP
+
+Emphysema
+Asthma
+
+COPD
+
+AUC
+
+LC
+
+African
+0.40
+
+0.40
+U
+Ao
+
+A
+
+co
+
+On
+
+y
+rra
+
+TR
+
+L
+IC
+
+U
+Ao
+On
+
+co
+
+A
+
+y
+rra
+
+TR
+
+L
+IC
+
+U
+Ao
+
+co
+On
+
+ray
+Ar
+
+TR
+
+L
+IC
+
+Study
+
+Fig. 5 | Performance of lung cancer PRSs derived from multiple traits. A Mean
+AUC ± 1 standard deviation (SD) of cross-trait PRSs for Europeans (n = 269,326). The
+x-axis represents cross-trait PRSs trained on the African, Asian and European
+populations, and the y-axis represents the AUC values. Black points represent mean
+AUC values and error bars indicate ±1 SD. Yellow, green and blue jittered dots
+represent AUCs of cross-trait PRSs derived from African, Asian and European
+ancestries, respectively. afr, African. eas, East Asian. eur, European. B Mean AUC
+( ± 1 SD) of cross-trait PRSs for Asians (n = 17,125). The x-axis represents cross-trait
+PRSs trained on the African, Asian and European populations, and the y-axis
+represents the AUC values. Black points represent mean AUC values and error bars
+indicate ±1 SD. Yellow, green and blue jittered dots represent AUCs of cross-trait
+PRSs derived from African, Asian and European ancestries, respectively. afr, African. eas, East Asian. eur, European. C Mean AUC ( ± 1 SD) of cross-trait PRSs for
+Africans (n = 62,010). The x-axis represents cross-trait PRSs trained on the African,
+Asian and European populations, and the y-axis represents the AUC values. Black
+points represent mean AUC values and error bars indicate ±1 SD. Yellow, green and
+blue jittered dots represent AUCs of cross-trait PRSs derived from African, Asian
+and European ancestries, respectively. afr, African. eas, East Asian. eur, European.
+D Heatmap of the AUC. The x-axis represents 12 testing sets, and the y-axis
+represents 32 cross-trait PRSs. Gradient red colors indicate AUC values ranging
+
+Nature Communications |
+
+(2026) 17:8055
+
+from 0.5 to 0.6. afr, African. eas, East Asian. eur, European. E Bayesian network (BN)
+of cross-trait PRSs and lung cancer for Europeans. The node y denotes the observed
+incidence of lung cancer, and the remaining nodes denote integrated trait-speciﬁc
+PRSs. Red lines indicate the association between the cross-trait PRS and lung cancer. LC, lung cancer. F BN of cross-trait PRSs and lung cancer for Asians. Red lines
+indicate the association between the cross-trait PRS and lung cancer. LC, lung
+cancer. G BN of cross-trait PRSs and lung cancer for Africans. Red lines indicate the
+association between the cross-trait PRS and lung cancer. LC, lung cancer. H Bar plot
+for the comparison of the AUCs of the three PRSs (PRSMA , PRSMT and PRSMAMT ) in
+three ancestries. The x-axis represents the three validation datasets, and the y-axis
+represents the AUCs. Bars represent AUCs for PRSs in each study. Error bars
+represent 95% conﬁdence intervals (CI) of AUCs. Green bars denotes AUCs of Asian
+ancestry; sample sizes were n = 5623 for AoU, n = 1974 for OncoArray and n = 721 for
+TRICL. Yellow bars denotes AUCs of African ancestry; sample sizes were n = 55,815
+for AoU, n = 532 for OncoArray and n = 85 for TRICL. Blue bars denote AUCs of
+European ancestry; sample sizes were n = 130,813 for AoU, n = 29,095 for OncoArray and n = 10,767 for TRICL. The three bars of each ancestry, ranging from light to
+dark, correspond to PRSMA , PRSMT and PRSMAMT . PRS_ancestry represents the PRS
+used in this ancestry. For instance, PRSMA _African represents PRSMA used in African
+ancestries. PRS, polygenic risk score. Source data are provided as a Source Data ﬁle.
+
+6
+
+Article
+
+https://doi.org/10.1038/s41467-026-74964-3
+
+were directly connected to the lung cancer (LC) node, indicating
+potential contributions. Similar network topologies were observed in
+the Asian and African populations (Fig. 5F and 5G).
+
+Development of the enhanced lung cancer PRS
+We constructed the multitrait PRS of lung cancer (PRSMT ) based on 32
+cross-trait PRSs using categorical boosting (CatBoost). The parameters
+of the CatBoost model for each ancestry are presented in Supplementary Data 10. The ﬁnal multiancestry and multitrait lung cancer
+PRS (PRSMAMT ) was derived by integrating PRSMA and PRSMT (Fig. 1).
+In general, PRSMT performed worse than PRSMA across most
+ancestry groups, except in the African populations of the OncoArray
+and TRICL cohorts. PRSMAMT consistently had a higher AUC than PRSMT
+within each ancestry group, reﬂecting better performance in predicting lung cancer risk. Similarly, compared with PRSMA , PRSMAMT consistently improved the prediction accuracy across most testing sets.
+However, modest gains were observed in the Asian populations of the
+OncoArray cohort and the European populations of the AoU cohort.
+Speciﬁcally, for European populations, the AUCs of PRSMAMT were
+0.638 in OncoArray, 0.595 in TRICL, and 0.563 in AoU (Fig. 5H, Supplementary Data 11). For Asian populations, the greatest improvement
+in the AUC (from PRSMA to PRSMAMT ) was observed in AoU, where the
+AUC increased by 0.023 from 0.623 to 0.647 (Fig. 5H, Supplementary
+Data 12). Smaller gains for the AUC were observed in TRICL (from
+0.569 to 0.581) and OncoArray (from 0.578 to 0.578). Additionally,
+among African populations, OncoArray exhibited the greatest AUC
+improvement (from PRSMA to PRSMAMT , an increase of 0.078), followed
+by TRICL with an improvement of 0.058 (from 0.528 to 0.586) and AoU
+with an improvement of 0.009 (from 0.556 to 0.565) (Fig. 5H, Supplementary Data 13). Consistent trends were observed for OR/SD
+(Supplementary Fig. 9, Supplementary Data 11–13).
+To assess the explanatory power of PRSMAMT , a lung cancer basic
+risk model was compared with and without the PRSMAMT . The risk
+model included age, sex, and smoking status. Consequently, adding
+the PRSMAMT consistently improved model performance in each
+ancestry group. Among the three ancestry groups, the incremental
+Nagelkerke R2 ranged from 0.006 to 0.047 in Europeans, 0.022 to
+0.031 in Asians, and 0.005 to 0.116 in Africans (Supplementary
+Data 14).
+
+Improvement beyond the PLCOm2012 model in the UK Biobank
+To assess clinical utility, we evaluated the PRSMAMT in the UK Biobank
+(UKB). In addition, PGS004691, which ranked equally in terms of
+performance in the European population, was also reproduced for
+comparison. To compare the ability of PGS004691 and PRSMAMT to
+detect high-risk individuals, each PRS was divided into quintiles based
+on its own distribution, with the middle quintile (40–60%) serving as
+the reference group for hazard ratio (HR) estimation. For the top 20%
+of the population, PRSMAMT signiﬁcantly outperformed PGS004691,
+yielding an HR of 1.97 [95% conﬁdence interval (CI): 1.81–2.13] for
+PRSMAMT compared with 1.47 (95% CI: 1.36–1.60) for PGS004691(Z =
+−4.95, P = 7.4 × 10−7) (Fig. 6A).
+The PLCOm2012 model is a well-established lung cancer risk prediction tool derived from lung cancer incidence data among smokers
+who participate in the U.S. Prostate, Lung, Colorectal and Ovarian
+Cancer Screening Trial (PLCO)17. The PLCOm2012 model included
+demographic and clinical variables, such as age, body mass index
+(BMI), smoking status, education, and other relevant factors. The
+PLCOm2012 score was signiﬁcantly associated with the incidence of lung
+cancer among UKB ever-smokers, with an HR/SD = 1.46 (95% CI:
+1.45–1.47; P < 2 × 10−16). To assess the explanatory power of PRSMAMT ,
+PLCOm2012 was compared with and without PRSMAMT . Consequently,
+adding the PRSMAMT consistently improved the model performance
+(incremental Nagelkerke R2 = 0.015, P = 9.0 × 10−125) (Supplementary
+Data 14). The HR for the comparison of the top 20% of genetic risk with
+
+Nature Communications |
+
+(2026) 17:8055
+
+the middle quintile among ever-smokers differed signiﬁcantly between
+PLCOm2012 with and without PRSMAMT , yielding HRs of 7.91 (95% CI:
+7.07–8.84) and 6.72 (95% CI: 6.05–7.47), respectively (Z = −2.08,
+P = 0.037) (Fig. 6B). Moreover, when PLCOm2012 and PRSMA or PRSMT
+are integrated, genetic information from multiple ancestries and lung
+cancer-related traits can improve the ability of predictive models to
+identify high-risk individuals (Supplementary Fig. 10). Across a range
+of screening thresholds (1–30%) for the whole population, PRSMAMT
+maintained stable performance and could screen approximately 10%
+of additional lung cancer cases that were missed by PLCOm2012
+(Fig. 6C). Similarly, 20% of the controls were screened unnecessarily by
+PRSMAMT (Supplementary Fig. 11). Compared with PLCOm2012, the
+model integrating PLCOm2012 and PRSMAMT achieved an overall categorical net reclassiﬁcation improvement (NRI) of 0.549 (95% CI:
+0.532–0.567; P < 0.001). Speciﬁcally, 8.6% of the lung cancer cases
+were correctly reclassiﬁed to a higher predicted risk category, and
+46.3% of the controls were correctly assigned to a lower-risk category.
+According to the decision curve analysis, the net beneﬁt of the model
+integrating PLCOm2012 and PRSMAMT was better than that of the
+PLCOm2012 model across a range of threshold probabilities (1–15%)
+(Supplementary Fig. 12). Furthermore, we observed signiﬁcant risk
+stratiﬁcation effects for PLCOm2012 and PRSMAMT . Individuals with both
+high PLCOm2012 and high genetic risk (top 20%) had the highest lung
+cancer risk (HR = 12.64, 95% CI: 11.60–13.78; P < 2 × 10−16) compared
+with those with both low PLCOm2012 and low genetic risk. The risk of
+lung cancer for individuals with high PLCOm2012/low genetic risk
+(HR = 6.57, 95% CI: 6.09–7.10; P < 2 × 10−16) and those with low
+PLCOm2012/high genetic risk (HR = 1.82, 95% CI: 1.63–2.02; P = 5.6 × 1027
+) also remained higher than that for the same reference
+group (Fig. 6D).
+
+Discussion
+In this study, we developed a multiancestry and multitrait polygenic
+risk score (PRSMAMT ) for lung cancer that outperformed the published
+PRSs and helped reduce disparities across populations. Unlike conventional PRS studies, which typically focus on a single trait within a
+single population, our framework accounts for genetic correlations
+across traits and linkage disequilibrium (LD) patterns in diverse
+populations.
+Traditional PRSs are primarily constructed simply using genomewide signiﬁcant variants with reported coefﬁcients or the Pruning and
+Thresholding (P + T) method, which often yield suboptimal or inﬂated
+predictive performance due to sample overlap and overﬁtting18,19. In
+contrast, Bayesian approaches offer several advantages and have
+demonstrated improved accuracy in multiple studies18,20. For instance,
+Bayesian approaches enable joint modelling of genome-wide variants
+to effectively leverage available information while accounting for local
+LD structures and accommodating varying effect size distributions
+across complex traits and diseases21. Therefore, it is essential to
+develop PRSs using Bayesian methods in large, ancestrally diverse
+populations to increase the accuracy and generalizability of genetic
+risk prediction. Consequently, PRSMA surpassed most existing PRSs in
+various datasets, proving the superiority of Bayesian methods with
+large populations.
+Multitrait analysis was demonstrated to facilitate the identiﬁcation of potential pleiotropic loci and improve the accuracy of polygenic prediction15,22. The high genetic correlation and potential genetic
+mechanisms shared between the studied traits provided the basis for
+multitrait analysis23–25. Most multitrait analysis approaches rely on
+integrating GWAS summary statistics from multiple traits and then
+constructing trait-speciﬁc PRSs to improve the accuracy of disease risk
+prediction. However, their modelling assumptions are relatively simple and inﬂexible, which may lead to the problem of false positives26,27.
+Additionally, environmental confounding effects and sample overlap
+can further limit PRS performance23,26. Therefore, we tried to directly
+7
+
+Article
+
+https://doi.org/10.1038/s41467-026-74964-3
+
+A
+
+B
+P=0.021
+
+9
+
+P=7.4×10-7
+
+P=0.037
+
+8
+
+2.0
+
+1.5
+PRS
+PGS004691
+PRSMAMT
+
+1.0
+
+Hazard Ratio (HR)
+
+Hazard Ratio (HR)
+
+7
+6
+5
+
+score
+PLCOm2012
+PLCOm2012+PRSMAMT
+
+4
+3
+2
+
+0.5
+
+1
+0.0
+
+0
+<20%
+
+20−40%
+
+40−60%
+PRS Quantile
+
+60−80%
+
+80−100%
+
+<20%
+
+C
+
+D
+
+40−60%
+Quantile
+
+60−80%
+
+80−100%
+
+0.20
+Low PLCOm2012 at low genetic risk (reference)
+Low PLCOm2012 at high genetic risk (HR = 1.82)
++ High PLCOm2012 at low genetic risk (HR = 6.57)
++ High PLCOm2012 at high genetic risk (HR = 12.64)
++
+
+4500
+
++
+
+4000
+
+0.15
+
+3000
+2500
+PRSMAMT
+
+2000
+
+Both screened
+
+1500
+
+PLCOm2012
+
+Cumulative risk
+
+3500
+
+LC cases
+
+20−40%
+
+++++
+
+0.10
+
+++++
++++++++
++++++++
++++++++++++++++++++++
+++++++++++++++++++
+++++++++++++++
++
++
++
++
++
++
++
++
++
++
++
++
++
+++++
+
+1000
+
+0.05
+
+500
+
+++++
+
++++++++++++++++
++++++++++++++
++++++++
++++++++
+++++++++++
+++++++++++
++
++
++
++
++
++
++++++
+++++++++
++++++
+
+0
+1%
+
+5%
+
+10%
+
+15%
+20%
+25%
+Screening threshold
+
+30%
+
+Total
+
++++++
++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++ + +++++++
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+0.00
+0
+
+5
+
+10
+
+15
+
+Follow−up years
+
+Fig. 6 | Comparison of PRSMAMT and other predictive models in UKB.
+A Comparison of risk stratiﬁcation performance between the PRSMAMT and published PRS (PGS004691) in the UKB population (n = 486,626). The x-axis represents
+the ten groups categorized by the deciles of the score, and the y-axis represents the
+HR values. HRs were estimated using cox proportional hazards models. Differences
+between HRs were compared using a two-sided Z test (P = 7.4×10-7). No adjustment
+was made for multiple comparisons. Error bars represent 95% conﬁdence intervals
+(CI) of HRs. The red dashed horizontal line at HR = 1 indicates the reference group
+(PRS middle quintile, 40–60%) used for HR estimation. Blue circles represent the
+estimated HRs for each group based on PGS004691, and red triangles represent the
+estimated HRs for each group based on PRSMAMT . B Comparison of risk stratiﬁcation performance between PLCOm2012 and PLCOm2012 with PRSMAMT added to the
+UKB population (n = 218,951). The x-axis represents the ten groups categorized by
+the deciles of the score, and the y-axis represents the HR values. HRs were estimated using cox proportional hazards models. Differences between HRs were
+
+compared using a two-sided Z test (P = 0.037). No adjustment was made for multiple comparisons. Error bars represent 95% CI of HRs. The red dashed horizontal
+line at HR = 1 indicates the reference group (PRS middle quintile, 40–60%) used for
+HR estimation. Blue circles represent the estimated HRs for each group based on
+PLCOm2012, and red triangles represent the estimated HRs for each group based on
+PLCOm2012 with PRSMAMT . HR, hazard ratio. UKB, UK Biobank. C The x-axis represents different screening thresholds for the whole population, and the y-axis
+represents the number of detected lung cancer cases. Orange denotes lung cancer
+cases only screened by PRSMAMT , grey denotes lung cancer cases only screened by
+PLCOm2012, blue denotes lung cancer cases screened by both models and green
+denotes lung cancer cases screened in the whole population (n = 218,951). D The
+top 20% of the PLCOm2012 score is identiﬁed as high PLCOm2012, and the top 20% of
+PRSMAMT is identiﬁed as high genetic risk. The x-axis represents the follow-up time
+in years, and the y-axis represents the cumulative risk. PRS, polygenic risk score.
+Source data are provided as a Source Data ﬁle.
+
+construct univariate trait PRSs and then integrate them to form a
+composite multitrait PRS. Previous studies have reported signiﬁcant
+genetic overlap between asthma and COPD25. In our study, we
+observed a correlation between asthma PRS and COPD PRS, reﬂecting
+their shared genetic architecture. Moreover, our results showed that
+the PRSs trained based on European summary statistics had better
+discrimination ability in non-European populations, highlighting the
+necessity of leveraging genetic information from ancestries with larger
+sample sizes. Nevertheless, the predictive performance varied across
+the three testing datasets, which was potentially due to factors such as
+the sample size and case‒control imbalance of these datasets.
+Investigating associations across multicategorical traits and
+diverse populations can contribute to elucidating the global landscape
+of heritable multimorbidity risks28. Our Bayesian network analysis
+revealed that cross-trait PRSs inﬂuenced the susceptibility to lung
+cancer, with potential interdependencies among trait-speciﬁc PRSs.
+
+However, traditional linear weighted models (e.g., logistic model,
+elastic net model) often ignore the interactions and nonlinear relationships between traits. To address this, we applied a machine
+learning algorithm of gradient boosting on decision trees, CatBoost, to
+consider these complex interrelationships. After integration, compared with PRSMA alone, PRSMAMT could enhance the performance.
+Our results suggested that traits related to one disease could shed light
+on shared genetic information that enhanced the prediction power.
+This improvement likely stems from the inclusion of the extra genetic
+information of other related traits and other ancestries, which almost
+maximizes the utility of GWAS.
+The effectiveness of PRSs is often evaluated by determining whether they can help stratify populations into subgroups with distinct
+absolute degrees of risk for adjunct clinical decision-making29. Thus, we
+utilized a large-scale prospective population cohort to determine the
+practical value of PRSMAMT . As expected, it was superior to existing
+
+Nature Communications |
+
+(2026) 17:8055
+
+8
+
+Article
+
+https://doi.org/10.1038/s41467-026-74964-3
+
+PRSs. Although PRSMAMT showed only modest improvements in AUC
+values, it demonstrated better risk stratiﬁcation capability than the wellknown PLCOm2012 model did. However, 15% of men and 53% of women
+(25% of all cases worldwide) develop lung cancer without a smoking
+history30. Moreover, GWAS have identiﬁed lung cancer susceptibility
+loci in never-smokers31,32, further supporting the presence of genetic
+risk in this population. Although the PLCOm2012 model was developed
+primarily for ever-smokers, it may result in reduced sensitivity for
+never-smokers. The varying deﬁnitions or absence of traditional risk
+factors included in the PLCOm2012 model, such as smoking information
+and self-reported lung cancer-related traits, may also lead to information bias. Therefore, the PLCOm2012 model may fail to detect individuals
+with high genetic susceptibility who lack smoking-related risk factors.
+When different screening thresholds from 1% to 30% were applied,
+PRSMAMT detected approximately 10% of additional lung cancer cases.
+These ﬁndings support its potential for use in targeted lung cancer
+screening, enabling the identiﬁcation of high-risk subgroups for precision prevention or personalized interventions. At the same time, it
+should be noted that although a higher screening threshold improves
+case detection, it also leads to a substantial increase in unnecessarily
+screened controls, thereby diminishing economic efﬁciency (Fig. 6C,
+Supplementary Fig. 11). Thus, determining the optimal threshold
+requires a careful balance between detection beneﬁts and unnecessary
+resource utilization.
+This study has several advantages. First, we constructed PRSMAMT
+across diverse ancestries from the largest meta-analysis of lung cancer
+to date. Additionally, compared with published lung cancer scores,
+PRSMAMT demonstrated improved performance, particularly in Asian
+and African populations, thereby promoting the effective application
+of PRS in underrepresented groups and mitigating disparities in health
+treatment across populations of different genetic ancestries. Second,
+PRSMAMT integrated multiancestry GWAS summary statistics from lung
+cancer and 14 related traits, incorporating a rich and extensive spectrum of lung cancer-associated genetic information across diverse
+ancestries and multiple traits. All the genetic information could be
+inferred from the imputed SNP array, which was cost effective. This
+could account for the predictive value of hard-to-measure traits using
+the PRS approach. Finally, we leveraged the strengths of CatBoost to
+efﬁciently handle categorical features and capture complex nonlinear
+relationships within cross-trait PRSs. We also utilized the hold-out
+validation approach to reduce overﬁtting and enhance model
+generalization.
+However, this study has several limitations. First, as most PRSs
+have been constructed using data from European populations,
+ancestry-speciﬁc variants may be missed due to the limited sample size
+in non-European populations and low allele frequencies in European
+ancestries33,34. Additionally, ancestral imbalances may affect the construction and evaluation of PRSs using the hold-out strategy and across
+traits. Under the hold-out strategy, the sample size available for constructing the PRSMA depended inversely on the size of the validation
+cohort: PRSs constructed for smaller validation cohorts (e.g., NCI
+African ancestry) were trained on more samples, whereas PRSs for
+larger validation cohorts (e.g., PLCO European ancestry) were constructed with relatively fewer samples, which may contribute to performance heterogeneity across cohorts. Cross-trait PRSs derived from
+secondary traits with limited non-European GWAS sample sizes (e.g.,
+emphysema, nicotine dependence) may contribute little to the integration of PRSMT even if these traits are biologically or genetically
+relevant to lung cancer. Thus, expanding GWAS in underrepresented
+populations remains critical for mitigating ancestral imbalances in
+future studies. Moreover, our model focused on the inﬂuence of
+common variants in this study, whereas rare variants also contribute to
+disease risk35,36. Dornbos P et al. indicated that a PRS incorporating
+both common and rare variants was expected to identify nearly 1.5-fold
+more misdiagnosed T2D cases than the common variant PRS alone37.
+
+Nature Communications |
+
+(2026) 17:8055
+
+Therefore, further research is needed to explore the construction of a
+polygenic risk score for lung cancer using rare variants.
+In conclusion, we developed a PRSMAMT and demonstrated its
+superior predictive performance in multiple cohorts. PRSMAMT provides an opportunity to improve clinical risk stratiﬁcation and advance
+clinical decision-making, particularly for non-European populations,
+and to promote precision preventive healthcare and diagnosis. The
+development of PRSMAMT provided insights into shared genetic information across traits and ancestries and may be useful in the implementation of precision public health strategies for global lung
+cancer risk.
+
+Methods
+Study population of multiancestry GWAS meta-analysis
+Nine multiancestry lung cancer cohorts were included. Existing
+summary-level statistics were collected from INTEGRAL (Integrative
+Analysis of Lung Cancer Etiology and Risk)-ILCCO (International Lung
+Cancer Consortium) (30,799 cases and 58,113 controls)4, Million
+Veteran Program (MVP) (16,336 cases and 612,076 controls)38, FinnGen
+(9639 cases and 378,749 controls)39 China Kadoorie Biobank (CKB)
+(1552 cases and 74,800 controls)40 and Biobank Japan (BBJ) (4050
+cases and 208,403 controls)41. Additionally, we performed GWASs on
+individual data from the UKB (5349 cases and 450,423 controls)42,
+PLCO (2455 cases and 96,196 controls)43, NCI (1811 cases and 3767
+controls)44 and FLCCA (4962 cases and 3845 controls)45. The details of
+these cohorts are described in the Supplementary Methods.
+
+Study population for PRS development and validation
+Twelve cohorts were included in the PRS evaluation (Supplementary
+Data 2). Speciﬁcally, these included PLCO (European), FLCCA (Asian),
+NCI (African), and TRICL, OncoArray, and AoU, each of which contains
+European, Asian and African participants. We constructed PRSMA in all
+12 cohorts, tuned the CatBoost parameters in 3 cohorts (PLCO, FLCCA,
+and NCI), and evaluated the ﬁnal PRSs (PRSMAMT ) in the remaining 9
+cohorts (TRICL, OncoArray, and AoU). The individual-level data of
+TRICL and OncoArray were part of the INTEGRAL-ILCCO consortium.
+The AoU whole-genome sequencing data were used as an independent
+external replication46. We used the Allele Count/Allele Frequency
+(ACAF) threshold dataset in the AoU register-level dataset Version 747,
+retaining variants with population-speciﬁc allele frequency AF > 1% or
+population-speciﬁc allele count AC > 100 in any genetically inferred
+ancestry subpopulation.
+
+Quality control (QC) and imputation
+SNPs with low minor allele frequency (MAF < 0.01), violation of Hardy‒
+Weinberg equilibrium in the controls (P < 1 × 10−7) or cases
+(P < 1 × 10−12), and call rate ( < 95%) were removed. Samples with missing genotypes ( > 5%) or sex inconsistency were removed during the
+pre-imputation QC approach4,48. Principal component analysis was
+conducted using PLINK (v2.00a3LM) on the genotype array data.
+We used individual TRICL and ILCCO-OncoArray data, which were
+major parts of the INTEGRAL-ILCCO consortium. In addition, SNP array
+data from PLCO, FLCCA and NCI were imputed by the TOPMed
+Imputation server49. We used TOPMed-r3 as the reference panel for
+individuals of European, Asian and African ancestry, with default
+imputation parameters. The imputed data were ﬁltered based on an
+imputation Rsq ≥ 0.3 and an MAF ≥ 0.01.
+
+Genome-wide association studies and multiancestry metaanalysis
+GWASs were conducted on imputed SNP array data using REGENIE
+v3.350, adjusting for age, sex, smoking status and the ﬁrst ten principal
+components. Summary statistics of the nine cohorts were the candidate datasets for the random-effects meta-analysis to increase
+statistical power.
+9
+
+Article
+
+https://doi.org/10.1038/s41467-026-74964-3
+
+The ancestry-speciﬁc meta-analyses were performed using a
+ﬁxed-effects model as implemented in METAL (Willer et al.)51 (http://
+www.sph.umich.edu/csg/abecasis/metal/).
+
+Scores with Ors <1 in each cohort were considered anticorrelated
+and were thus inverted in all further analyses. All the lung cancer PRSs
+were normalized to a mean of 0 and a standard deviation of 1.
+
+Conditional analysis
+
+Development of cross-trait polygenic risk scores
+
+We performed a conditional analysis (GCTA-COJO52) to identify independent signals within signiﬁcant multiancestry meta-analysis loci.
+This approach can select independently associated SNPs using a
+stepwise model selection procedure. The LD reference dataset was
+created from 10,000 randomly selected individuals from the UKB
+cohort. Using GCTA –cojo-cond and –cojo-slct with the default settings, we conditioned on the SNPs identiﬁed in the previous analysis10
+and those reported in the GWAS Catalog, to obtain the conditionally
+independent SNPs.
+
+Using information on secondary phenotypes can increase prediction
+accuracy in large cohorts57. We extracted the weights of PRSs derived
+from the GWAS summary statistics of secondary traits to construct
+cross-trait PRSs for lung cancer. We considered 14 traits related to lung
+cancer as the secondary traits in the present study, including (1) four
+smoking-related traits (age at initiation of smoking, smoking initiation,
+cigarettes smoked per day, smoking cessation), (2) six chronic lung
+diseases [asthma, COPD, emphysema, idiopathic pulmonary ﬁbrosis
+(IPF), tobacco disorder (ICD10: F17) and nicotine dependence (ICD10:
+F17.2)], (3) three lung function traits (FEV1, FVC, and FEV1/FVC)
+and (4) CRP.
+For CRP, FEV1, FVC, FEV1/FVC, and tobacco disorder, PRS coefﬁcients were generated using GWAS summary statistics from three
+ancestries (European, African, and Asian) in the UK Biobank. The PRSs
+of emphysema and nicotine dependence were trained only in European populations due to the small number of cases (n < 100) in other
+ancestries. We estimated the allele effect sizes using PRS-CS21 and
+constructed PRSs using the ancestry-speciﬁc LD reference panel precalculated from UKB.
+The PRSs for the remaining traits, including smoking-related
+traits58, asthma, COPD, and IPF59, were collected from large-scale
+multiancestry studies, which were conducted based on GSCAN (GWAS
+& Sequencing Consortium of Alcohol and Nicotine use) and GBMI
+(Global Biobank Meta-analysis Initiative), respectively (details can be
+found in the Data Availability section).
+Therefore, among the 14 traits, 9 have GWAS summary statistics
+available from three ancestries (European, Asian, and African), 2 have
+summary statistics only for European ancestry, and 3 have multiancestry summary statistics (Mixed). In total, we developed 32 crosstrait PRSs for lung cancer using weights of PRSs derived from secondary traits (9*3 + 2*1 + 3*1 = 32).
+
+Development of multiancestry PRSs with hold-out validation
+PRS is a score that is calculated as the sum of risk alleles weighted by
+their corresponding effect sizes. Therefore, the ith individuals’ PRS
+values are deﬁned by the following formula:
+
+PRSi =
+
+XM
+m=1
+
+ωm g i, m
+
+ð1Þ
+
+where M denotes the total number of SNPs, g i, m is the ith individual of
+the mth SNP, g i, m 2 f0, 1, 2g, and ωm is the estimated effect size of the
+mth SNP.
+We constructed PRSs for lung cancer based on multiancestry
+GWAS meta-analysis results using PRS-CSx53,54, a Bayesian shrinkage
+method that improves cross-population polygenic prediction. PRSCSx can connect genetic effects across populations with a shared
+continuous shrinkage prior, which enhances effect size estimation by
+sharing information between summary statistics and leveraging LD
+diversity across discovery samples. We applied ancestry-speciﬁc LD
+reference panels from the UK Biobank and implemented the PRS-CSxauto model, which does not require a validation set for hyperparameter tuning. Population-speciﬁc posterior effect sizes were then
+estimated using an inverse-variance-weighted meta-analysis within the
+Gibbs sampler (parameter –meta). Additionally, we used PLINK 2.0
+(v2.00a3LM, parameter – score) to compute multiancestry PRSs of
+lung cancer. These PRSs were deﬁned as a multiancestry PRS of lung
+cancer (PRSMA ) and were normalized to have a mean of 0 and a standard deviation of 1.
+However, PRS-CSx typically includes approximately one million
+SNPs with valid coefﬁcients, which can easily lead to overﬁtting when
+the testing set overlaps with the GWAS summary statistics source
+population19. Therefore, we applied a hold-out validation strategy in
+the PRSMA development of 12 cohorts to avoid any sample overlap55.
+For example, when developing the PRS for PLCO, we used the multiancestry meta-analysis results of the remaining eight cohorts except
+for those of PLCO (Supplementary Fig. 1).
+
+Collection of existing published lung cancer PRSs
+The variant effect sizes of 32 PRSs for lung cancer were collected from
+the PGS Catalog on March 30, 202556 (Supplementary Data 4). Among
+these, six PRSs were developed using Bayesian methods (e.g., PRS-CS,
+Ldpred2, BayesR) with > 0.5 million SNPs and one was developed using
+LassoSum, which contained 46,920 SNPs. The remaining PRSs were
+developed using Pruning and Thresholding (P + T) or simple SNP
+weighting strategies and included between 6 and 133 variants. The
+correlations between the 32 lung cancer PRSs are shown in Supplementary Fig. 5.
+When comparing and ranking the discrimination performance of
+PRSs, we excluded those PRSs developed using Bayesian methods or
+those with overlap between training and evaluation data to avoid
+potential overﬁtting (Supplementary Data 4).
+
+Nature Communications |
+
+(2026) 17:8055
+
+Bayesian network construction for cross-trait PRSs and
+lung cancer
+To investigate the potential relationships between cross-trait PRSs
+and lung cancer risk, we utilized individual-level data on 32 PRSs
+derived from secondary traits (continuous) and lung cancer status
+(discrete) for each ancestry. We applied a hybrid structure learning
+algorithm, Max–Min Hill Climbing (MMHC), to infer the structure
+among these variables, generating directed acyclic graphs
+(DAGs)60,61, where nodes represent variables and edges represent
+directed effects. Based on the learned DAGs, we further constructed
+BNs, which extended the DAGs by quantifying the conditional
+dependencies between variables using probability distributions62.
+The parameters of the BNs were estimated using the maximum
+likelihood estimator for least squares regression models (mle-g). All
+network construction computations and visualizations are implemented in the bnlearn package.
+
+Development of a multitrait lung cancer PRS through gradient
+boosting tree
+CatBoost is a machine learning algorithm based on gradient boosting
+decision tree (GBDT), which is speciﬁcally designed to handle categorical features. It addresses the prediction shift issue in traditional
+gradient boosting algorithms through techniques such as ordered
+boosting and ordered target statistics, thereby improving both model
+accuracy and generalization ability63.
+To exclude irrelevant traits, we pre-screened the 14 traits using
+groupLASSO64. The penalized parameters were determined by the
+minimum cross-validation error in the 10-fold cross validation.
+10
+
+Article
+
+https://doi.org/10.1038/s41467-026-74964-3
+
+We used CatBoost to develop a multitrait PRS for lung cancer
+(PRSMT ) based on post-screened cross-trait PRSs. Speciﬁcally, the
+CatBoost algorithm was used with 10-fold cross-validation and a range
+of parameter values via the catboost package to ﬁnd the parameter
+combination that performed the best in the training set (PLCO, FLCCA
+and NCI). We performed hyperparameter tuning over a predeﬁned
+parameter grid. The grid includes a range of values for the number of
+iterations (100, 500, 1000, and 5000), learning rate (0.0001, 0.001,
+0.01, 0.05, 0.1, and 0.2), tree depth (3, 5, 8, and 10) and l2 regularization coefﬁcient (1,3, and 8). The loss function was ﬁxed to Logloss, and
+the evaluation metric was the AUC, as the lung cancer was a binary
+outcome.
+Three cohorts (PLCO, FLCCA and NCI) were used as training sets
+for European, Asian, African populations, respectively. The TRICL
+cohort was used as the validation set. OncoArray and AoU were used as
+independent testing sets. The PRSMT was then combined with PRSMA
+for the ﬁnal PRS using logistic regression in the training set and was
+deﬁned as multiancestry and multitrait lung cancer PRS (PRSMAMT ).
+
+Validation and evaluation of the lung cancer PRS
+Associations between PRSs and lung cancer were assessed using logistic
+regression. The discrimination performance of each PRS was assessed
+using a receiver operating characteristic curve. We performed 1,000
+bootstrap replicates of the individuals in the testing set and calculated
+the AUC via the pROC package in R. The mean AUC was then reported
+along with the 2.5% and 97.5% quantiles, which served as the 95% CI. The
+association strength between each PRS and lung cancer was reﬂected by
+the OR/SD. Delong’s test65 was used to compare two AUCs. The Wilcoxon signed-rank test, a nonparametric paired test, was used to
+compare the performance of PRSMA with that of each existing PRS. The
+explanatory power of PRSMAMT was assessed using incremental
+Nagelkerke R2, deﬁned as the increase in Nagelkerke R2 after PRSMAMT
+was added to the model while adjusting for covariates (age, sex, and
+smoking status). The statistical signiﬁcance of the incremental Nagelkerke R2 was evaluated using likelihood ratio tests. We calculated the NRI
+and performed decision curve analysis66 to assess improvements in the
+model’s ability to correctly identify which patients did and did not have
+lung cancer. We used popcorn to calculate the genetic correlation of
+lung cancer-related traits. Popcorn is a software program for estimating
+the genetic correlation of trait effect sizes across populations67. HRs
+were estimated using the Cox proportional hazards model. Differences
+between HRs were assessed using a two-sided Z test.
+
+Prospective cohort assessment based on the PLCOm2012 model
+We reproduced PRSMAMT and PLCOm2012 model17 in the UK Biobank.
+PLCOm2012 utilizes several demographic and clinical factors (age, race,
+education, BMI, history of COPD, previous malignancy, family history
+of lung cancer, and smoking information) and is a well-known and
+validated model for lung cancer risk prediction and stratiﬁcation68.
+With follow-up data on lung cancer incidence available in the UKB,
+we used Cox proportional hazards models to test the association
+between the genetic risk score or PLCOm2012 score and lung cancer
+incidence among 226,022 ever-smokers. We classiﬁed participants into
+ten groups by the deciles of risk scores and measured the difference in
+lung cancer risk among these groups by the HR.
+
+Statistics and reproducibility
+GWAS summary statistics in each cohort were used in GWAS metaanalysis. SNPs with P < 5 × 10−8 was considered statistically signiﬁcant.
+Individual-level genotype data in each cohort were used to calculate
+polygenic risk scores. Sample sizes were chosen based on previously
+published studies. Samples that have genotype and phenotypic data in
+each cohort were used to evaluate the performance of PRSs. No randomization and blinding was used. AUC, OR, incremental Nagelkerke
+R2 and HR were determined the performance of PRSs. A P-value < 0.05
+
+Nature Communications |
+
+(2026) 17:8055
+
+was considered statistically signiﬁcant. All statistical analyses and
+images of results were conducted with R (version 4.4.1).
+After training in each ancestry using a hold-out strategy for score
+validation, the analyses of polygenic risk score associations with lung
+cancer were replicated in the OncoArray (European, Asian, and African
+ancestry), TRICL (European, Asian, and African ancestry), and All of Us
+(European, Asian, and African ancestry) cohorts. All of Us cohort was
+used as an independent external validation. Moreover, we validated
+the ﬁnal lung cancer PRS (PRSMAMT ) in UKB (mixed ancestry) to explore
+the role of PRSMAMT in identifying high-risk populations and in targeted
+lung cancer screening.
+
+Ethics statement
+All study protocols received approval from local institutional review
+boards at each contributing site. MVP has ethics approval from the VA
+institutional review boards. FinnGen has ethics approval from the
+Coordinating Ethics Committee of the Hospital District of Helsinki and
+Uusimaa (HUS) (number HUS/990/2017). CKB has ethics approval
+from the Oxford Tropical Research Ethics Committee, the Ethical
+Review Committees of the Chinese Center for Disease Control and
+Prevention, Chinese Academy of Medical Sciences, and the Institutional Review Board (IRB) at Peking University. The ethics committees
+of the RIKEN Center for Integrative Medical Sciences and the Institute
+of Medical Sciences at The University of Tokyo approved the BBJ study
+protocol. The National Health Service North-West Centre Research
+Ethics Committee approved the UKB study protocol (Ref: 21/NW/
+0157). FLCCA has ethics approval from the National Cancer Center
+Institutional Review Board, Japan and the Aichi Cancer Center Ethics
+Committee, Japan. All participants provided written informed consent
+for the use of their data in genetic studies of lung cancer.
+
+Reporting summary
+Further information on research design is available in the Nature
+Portfolio Reporting Summary linked to this article.
+
+Data availability
+INTEGRAL-ILCCO data is available from: https://www.ncbi.nlm.nih.
+gov/projects/gap/cgi-bin/study.cgi?study_id=phs001273.v3.p2. MVP
+release data is available from: https://www.ncbi.nlm.nih.gov/projects/
+gap/cgi-bin/study.cgi?study_id=phs002453.v1.p1.FinnGen R12 release
+data is available from: https://www.ﬁnngen.ﬁ/.UK Biobank data is
+available from: https://www.ukbiobank.ac.uk/.PLCO data is available
+from: https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?
+study_id=phs001286.v2.p2.NCI data is available from: https://www.
+ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs001210.
+v1.p1.FLCCA data is available from: https://www.ncbi.nlm.nih.gov/
+projects/gap/cgi-bin/study.cgi?study_id=phs000716.v1.p1.CKB release
+data is available from: https://pheweb.ckbiobank.org/pheno/c34.BBJ
+release data is available from: https://pheweb.jp/pheno/LuC.TRICL
+data is available from: https://www.ncbi.nlm.nih.gov/projects/gap/cgibin/study.cgi?study_id=phs001681.v1.p1.All of Us data is available
+from: https://allofus.nih.gov/.SNP weights for part of cross-trait polygenic risk scores are available at the PGS Catalog (https://www.
+pgscatalog.org/) under the accession codes: age at initiation of
+smoking (European PGS003364; Asian PGS003363; African
+PGS003361); asthma (PGS001782); cigarettes smoked per day(European PGS003368; Asian PGS003367; African PGS003365); COPD
+(PGS001783); IPF (PGS001791); smoking cessation (European
+PGS003372; Asian PGS003371; African PGS003369); smoking initiation
+(European
+PGS003360;
+Asian
+PGS003359;
+African
+PGS003357).GWAS meta-analysis for lung cancer and SNP weights for
+the remaining cross-trait polygenic risk scores estimated by PRS-CS in
+this paper are available on GitHub (https://github.com/Iriszyx1005/
+PRSMAMT/tree/main). Source data are provided with this paper
+https://doi.org/10.5281/zenodo.19534071.
+11
+
+Article
+
+https://doi.org/10.1038/s41467-026-74964-3
+
+Code availability
+The codes that support our ﬁndings are available on GitHub (https://
+github.com/Iriszyx1005/PRSMAMT/tree/main/code) and on Zenodo
+https://doi.org/10.5281/zenodo.18961950.
+
+References
+1.
+
+Siegel, R. L., Kratzer, T. B., Giaquinto, A. N., Sung, H. & Jemal, A.
+Cancer statistics, 2025. CA Cancer J. Clin. 75, 10–45 (2025).
+2. Shen, S. et al. A large-scale exome-wide association study identiﬁes
+novel germline mutations in lung cancer. Am. J. Respir. Crit. Care
+Med 208, 280–289 (2023).
+3. Bray, F. et al. Global cancer statistics 2022: GLOBOCAN estimates
+of incidence and mortality worldwide for 36 cancers in 185 countries. Cancer J. Clin. 74, 229–263 (2024).
+4. McKay, J. D. et al. Large-scale association analysis identiﬁes new
+lung cancer susceptibility loci and heterogeneity in genetic susceptibility across histological subtypes. Nat. Genet. 49,
+1126–1132 (2017).
+5. Gorman, B. R. et al. Multi-ancestry GWAS meta-analyses of lung
+cancer reveal susceptibility loci and elucidate smokingindependent genetic risk. Nat. Commun. 15, 8629 (2024).
+6. Nam, B., Hamm, D., Katurakes, N. & Mulligan, C. Lung cancer
+screening: early detection decreases mortality. Dela J. Public Health
+10, 22–24 (2024).
+7. Lancaster, H. L., Heuvelmans, M. A. & Oudkerk, M. Low-dose computed tomography lung cancer screening: clinical evidence and
+implementation research. J. Intern. Med. 292, 68–80 (2022).
+8. Aberle, D. R., Adams, A. M., Berg, C. D., Black, W. C., Clapp, J. D.,
+Fagerstrom, R. M., Gareen, I. F., Gatsonis, C., Marcus, P. M. & Sicks,
+J. D. Reduced lung-cancer mortality with low-dose computed
+tomographic screening. N. Engl. J. Med. 365, 395–409 (2011).
+9. Vachani, A. & Nana-Sinkam, P. Expanding the reach of lung cancer
+screening: risk models for individuals who never smoked. Am. J.
+Respir. Crit. Care Med. 207, 13–15 (2023).
+10. Byun, J. et al. Cross-ancestry genome-wide meta-analysis of 61,047
+cases and 947,237 controls identiﬁes new susceptibility loci contributing to lung cancer. Nat. Genet. 54, 1167–1177 (2022).
+11. Hung, R. J. et al. Assessing lung cancer absolute risk trajectory
+based on a polygenic risk model. Cancer Res. 81, 1607–1615 (2021).
+12. Lambert, S. A. et al. The Polygenic Score Catalog as an open
+database for reproducibility and systematic evaluation. Nat. Genet.
+53, 420–425 (2021).
+13. Pan, Z. et al. OWL: an optimized and independently validated
+machine learning prediction model for lung cancer screening
+based on the UK Biobank, PLCO, and NLST populations. EbioMedicine 88, 104443 (2023).
+14. Muller, D. C., Johansson, M. & Brennan, P. Lung cancer risk prediction model incorporating lung function: development and validation in the UK Biobank Prospective Cohort Study. J. Clin. Oncol.
+Off. J. Am. Soc. Clin. Oncol. 35, 861–869 (2017).
+15. Turley, P. et al. Multi-trait analysis of genome-wide association
+summary statistics using MTAG. Nat. Genet 50, 229–237 (2018).
+16. Patel, A. P. et al. A multi-ancestry polygenic risk score improves risk
+prediction for coronary artery disease. Nat. Med. 29, 1793–1803
+(2023).
+17. Tammemägi, M. C. et al. Selection criteria for lung-cancer screening. N. Engl. J. Med. 368, 728–736 (2013).
+18. Fritsche, L. G. et al. Cancer PRSweb: an online repository with polygenic risk scores for major cancer traits and their evaluation in two
+independent biobanks. Am. J. Hum. Genet. 107, 815–836 (2020).
+19. Jeong, S. et al. Addressing overﬁtting bias due to sample overlap in
+polygenic risk scoring. Alzheimer’s. Dement. 21, e70109 (2025).
+20. Jermy, B. et al. A uniﬁed framework for estimating country-speciﬁc
+cumulative incidence for 18 diseases stratiﬁed by polygenic risk.
+Nat. Commun. 15, 5007 (2024).
+
+Nature Communications |
+
+(2026) 17:8055
+
+21. Ge, T., Chen, C. Y., Ni, Y., Feng, Y. A. & Smoller, J. W. Polygenic
+prediction via Bayesian regression and continuous shrinkage priors.
+Nat. Commun. 10, 1776 (2019).
+22. Watanabe, K. et al. A global overview of pleiotropy and genetic
+architecture in complex traits. Nat. Genet. 51, 1339–1348 (2019).
+23. Zhi, L. et al. Multi-trait genetic analysis of asthma and eosinophils
+uncovers pleiotropic loci in East Asians. Nat. Commun. 16,
+5081 (2025).
+24. Khunsriraksakul, C. et al. Multi-ancestry and multi-trait genomewide association meta-analyses inform clinical risk prediction for
+systemic lupus erythematosus. Nat. Commun. 14, 668 (2023).
+25. Dapas, M. et al. Revealing polygenic pleiotropy using genetic risk
+scores for asthma. HGG Adv. 4, 100233 (2023).
+26. Xu, C., Ganesh, S. K. & Zhou, X. mtPGS: Leverage multiple correlated traits for accurate polygenic score construction. Am. J. Hum.
+Genet. 110, 1673–1689 (2023).
+27. Cheng, Y. et al. Multi-trait genome-wide association analyses
+leveraging alcohol use disorder ﬁndings identify novel loci for
+smoking behaviors in the Million Veteran Program. Transl. Psychiatry 13, 148 (2023).
+28. Yamamoto, Y. et al. Dissecting cross-population polygenic heterogeneity across respiratory and cardiometabolic diseases. Nat.
+Commun. 16, 3765 (2025).
+29. Huntley, C. et al. Utility of polygenic risk scores in UK cancer
+screening: a modelling analysis. Lancet Oncol. 24, 658–668 (2023).
+30. Li, Y. et al. Genetic variants and risk of lung cancer in never smokers:
+a genome-wide association study. Lancet Oncol. 11, 321–330
+(2010).
+31. Hsiung, C. A. et al. The 5p15.33 locus is associated with risk of lung
+adenocarcinoma in never-smoking females in Asia. PloS Genet. 6,
+e1001051 (2010).
+32. Lan, Q. et al. Genome-wide association analysis identiﬁes new lung
+cancer susceptibility loci in never-smoking women in Asia. Nat.
+Genet. 44, 1330–1335 (2012).
+33. Chen, M. H. et al. Trans-ethnic and ancestry-speciﬁc blood-cell
+genetics in 746,667 individuals from 5 global populations. Cell 182,
+1198–1213.e1114 (2020).
+34. Shi, H. et al. Localizing components of shared transethnic genetic
+architecture of complex traits from GWAS summary data. Am. J.
+Hum. Genet. 106, 805–817 (2020).
+35. Fiziev, P. P. et al. Rare penetrant mutations confer severe risk of
+common diseases. Science 380, eabo1131 (2023).
+36. Zhao, J. & Shen, S. Discover novel biomarkers using populationscale whole-genome sequencing. Innov. Med. 3, 100168 (2025).
+37. Dornbos, P. et al. A combined polygenic score of 21,293 rare and 22
+common variants improves diabetes diagnosis based on hemoglobin A1C levels. Nat. Genet. 54, 1609–1614 (2022).
+38. Verma, A. et al. Diversity and scale: Genetic architecture of 2068
+traits in the VA Million Veteran Program. Science 385, eadj1182
+(2024).
+39. Kurki, M. I. et al. FinnGen provides genetic insights from a wellphenotyped isolated population. Nature 613, 508–518 (2023).
+40. Walters, R. G. et al. Genotyping and population characteristics of
+the China Kadoorie Biobank. Cell Genomics 3, 100361 (2023).
+41. Ishigaki, K. et al. Large-scale genome-wide association study in a
+Japanese population identiﬁes novel susceptibility loci across different diseases. Nat. Genet. 52, 669–679 (2020).
+42. Li, H. et al. Proteome-wide Mendelian randomization identiﬁes
+causal plasma proteins in lung cancer. iScience 27, 108985 (2024).
+43. Machiela, M. J. et al. GWAS Explorer: an open-source tool to
+explore, visualize, and access GWAS summary statistics in the
+PLCO Atlas. Sci. data 10, 25 (2023).
+44. Zanetti, K. A. et al. Genome-wide association study conﬁrms lung
+cancer susceptibility loci on chromosomes 5p15 and 15q25 in an
+African-American population. Lung Cancer 98, 33–42 (2016).
+12
+
+Article
+
+https://doi.org/10.1038/s41467-026-74964-3
+
+45. Shi, J. et al. Genome-wide association study of lung adenocarcinoma in East Asia and comparison with a European population. Nat.
+Commun. 14, 3043 (2023).
+46. Bianchi, D. W. et al. The All of Us Research Program is an opportunity
+to enhance the diversity of US biomedical research. Nat. Med. 30,
+330–333 (2024).
+47. Li, H. et al. Multi-ancestry sequencing-based genome-wide association study of C-reactive protein in 513,273 genomes. Nat. Commun. 16, 3892 (2025).
+48. Shen, S. et al. A multi-omics study links TNS3 and SEPT7 to long-term
+former smoking NSCLC survival. NPJ Precis. Oncol. 5, 39 (2021).
+49. Taliun, D. et al. Sequencing of 53,831 diverse genomes from the
+NHLBI TOPMed Program. Nature 590, 290–299 (2021).
+50. Mbatchou, J. et al. Computationally efﬁcient whole-genome
+regression for quantitative and binary traits. Nat. Genet. 53,
+1097–1103 (2021).
+51. Willer, C. J., Li, Y. & Abecasis, G. R. METAL: fast and efﬁcient metaanalysis of genomewide association scans. Bioinformatics 26,
+2190–2191 (2010).
+52. Yang, J., Lee, S. H., Goddard, M. E. & Visscher, P. M. GCTA: a tool for
+genome-wide complex trait analysis. Am. J. Hum. Genet. 88,
+76–82 (2011).
+53. Ge, T. et al. Development and validation of a trans-ancestry polygenic risk score for type 2 diabetes in diverse populations. Genome
+Med. 14, 70 (2022).
+54. Ruan, Y. et al. Improving polygenic prediction in ancestrally diverse
+populations. Nat. Genet. 54, 573–580 (2022).
+55. Zhao, Z. et al. Optimizing and benchmarking polygenic risk scores
+with GWAS summary statistics. Genome Biol. 25, 260 (2024).
+56. Lambert, S. A. et al. Enhancing the Polygenic Score Catalog with
+tools for score calculation and ancestry normalization. Nat. Genet.
+56, 1989–1994 (2024).
+57. Chung, W. et al. Efﬁcient cross-trait penalized regression increases
+prediction accuracy in large cohorts using secondary phenotypes.
+Nat. Commun. 10, 569 (2019).
+58. Saunders, G. R. B. et al. Genetic diversity fuels gene discovery for
+tobacco and alcohol use. Nature 612, 720–724 (2022).
+59. Wang, Y. et al. Global Biobank analyses provide lessons for developing polygenic risk scores across diverse cohorts. Cell Genomics
+3, 100241 (2023).
+60. Pearl, J. Causal diagrams for empirical research. Biometrika 82,
+669–688 (1995).
+61. VanderWeele, T. J. & Staudt, N. Causal diagrams for empirical legal
+research: a methodology for identifying causation, avoiding bias
+and interpreting results. Law Probab. Risk 10, 329–354 (2011).
+62. Scutari, M. Learning Bayesian Networks with the bnlearn R Package.
+J. Stat. Softw. 35, 1–22 (2010).
+63. Prokhorenkova, L., Gusev, G., Vorobev, A., Dorogush, A. V., Gulin, A.
+CatBoost: unbiased boosting with categorical features. Advances in
+Neural Information Processing Systems 31, (2018).
+64. Meier, L., Van De Geer, S. & Bühlmann, P. The group lasso for
+logistic regression. J. R. Stat. Soc. Ser. B: Stat. Methodol. 70,
+53–71 (2008).
+65. DeLong, E. R., DeLong, D. M. & Clarke-Pearson, D. L. Comparing the
+areas under two or more correlated receiver operating characteristic curves: a nonparametric approach. Biometrics 44,
+837–845 (1988).
+66. Vickers, A. J., van Calster, B. & Steyerberg, E. W. A simple, step-bystep guide to interpreting decision curve analysis. Diagn. Progn.
+Res. 3, 18 (2019).
+67. Brown, B. C., Ye, C. J., Price, A. L. & Zaitlen, N. Transethnic geneticcorrelation estimates from summary statistics. Am. J. Hum. Genet.
+99, 76–88 (2016).
+
+Nature Communications |
+
+(2026) 17:8055
+
+68. Wang, F. et al. Risk-stratiﬁed approach for never- and ever-smokers
+in lung cancer screening: a prospective cohort study in China. Am.
+J. Respir. Crit. Care Med 207, 77–88 (2023).
+
+Acknowledgements
+This work was supported by the National Natural Science Foundation of
+China (82220108002 to F.C., 82373685 to S.S., 82373690 to Y.Z.), and
+US NIH (NCI) grant #U01CA209414 to DCC, Open Research Fund Program of Changzhou Institute for Advanced Study of Public Health,
+Nanjing Medical University (No. CPHM202301 to S.S.), Open Research
+Fund Program of Jiangsu Health Development Research Center
+(JSHD2021046 to S.S.).We want to acknowledge the participants and
+investigators of UK Biobank, INTEGRAL-ILCCO consortium, MVP, CKB,
+NCI, FLCCA, PLCO, BBJ and FinnGen. We gratefully acknowledge All of
+Us participants for their contributions, without whom this research
+would not have been possible.Figure1 was created with BioRender.com
+under a full licence.
+
+Author contributions
+S.S. and F.C. contributed to the study design. S.S. and Yx.Z. contributed
+to data collection. Yx.Z. and P.G. performed statistical analyses and
+interpretations. Yx.Z. and J.D. drafted the manuscript. Yx.Z., J.D., P.G.,
+Y.Z. and D.C.C. revised the ﬁnal manuscript. All authors approved the
+ﬁnal version of the manuscript.
+
+Competing interests
+The authors declare no competing interests.
+
+Additional information
+Supplementary information The online version contains
+supplementary material available at
+https://doi.org/10.1038/s41467-026-74964-3.
+Correspondence and requests for materials should be addressed to
+Feng Chen or Sipeng Shen.
+Peer review information Nature Communications thanks Chikashi Terao
+and the other anonymous reviewer(s) for their contribution to the peer
+review of this work. A peer review ﬁle is available.
+Reprints and permissions information is available at
+http://www.nature.com/reprints
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional afﬁliations.
+Open Access This article is licensed under a Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License,
+which permits any non-commercial use, sharing, distribution and
+reproduction in any medium or format, as long as you give appropriate
+credit to the original author(s) and the source, provide a link to the
+Creative Commons licence, and indicate if you modiﬁed the licensed
+material. You do not have permission under this licence to share adapted
+material derived from this article or parts of it. The images or other third
+party material in this article are included in the article’s Creative
+Commons licence, unless indicated otherwise in a credit line to the
+material. If material is not included in the article’s Creative Commons
+licence and your intended use is not permitted by statutory regulation or
+exceeds the permitted use, you will need to obtain permission directly
+from the copyright holder. To view a copy of this licence, visit http://
+creativecommons.org/licenses/by-nc-nd/4.0/.
+© The Author(s) 2026
+
+13
+
+

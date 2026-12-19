@@ -1,0 +1,1431 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43065545），MEDLINE 只收录期刊论文
+# TITLE: Effects of sour stimulus concentrations on surface electromyographic signals of swallowing muscle in healthy young adults.
+# JOURNAL: Frontiers in integrative neuroscience (2026)
+# DOI: 10.3389/fnint.2026.1904681
+# AFFILIATIONS: Rehabilitation Center, The First Affiliated Hospital with Nanjing Medical University, Nanjing, Jiangsu, China.
+# MATCHED: 孟殿怀(康达学院/康复医学部/康复基础教研室,high)
+
+TYPE Original Research
+PUBLISHED 06 November 2026
+DOI 10.3389/fnint.2026.1904681
+
+OPEN ACCESS
+EDITED BY
+
+Masahiro Nakamori,
+Hiroshima University, Japan
+REVIEWED BY
+
+Müge Müzeyyen Ciyiltepe,
+Anadolu University, Türkiye
+Shahryar Zainaee,
+Bowling Green State University,
+United States
+*CORRESPONDENCE
+
+Dianhuai Meng
+[email-redacted]
+These authors have contributed equally
+to this work and share first authorship
+†
+
+RECEIVED 09 June 2026
+REVISED 30 September 2026
+ACCEPTED 29 October 2026
+PUBLISHED 06 November 2026
+CITATION
+
+Zhang H, Yuan X, Wang Z, Yang J and
+Meng D (2026) Effects of sour stimulus
+concentrations on surface
+electromyographic signals of swallowing
+muscle in healthy young adults.
+Front. Integr. Neurosci. 20:1904681.
+doi: 10.3389/fnint.2026.1904681
+COPYRIGHT
+
+© 2026 Zhang, Yuan, Wang, Yang and
+Meng. This is an open-access article
+distributed under the terms of the
+Creative Commons Attribution License
+(CC BY). The use, distribution or
+reproduction in other forums is
+permitted, provided the original
+author(s) and the copyright owner(s) are
+credited and that the original publication
+in this journal is cited, in accordance
+with accepted academic practice. No
+use, distribution or reproduction is
+permitted which does not comply with
+these terms.
+
+Effects of sour stimulus
+concentrations on surface
+electromyographic signals of
+swallowing muscle in healthy
+young adults
+Huiru Zhang 1†, Xinyi Yuan 1†, Ziwen Wang 1, Jiao Yang 2 and
+Dianhuai Meng 1*
+Rehabilitation Center, The First Affiliated Hospital with Nanjing Medical University, Nanjing, Jiangsu,
+China, 2Department of Rehabilitation Medicine, The First Affiliated Hospital of Wannan Medical
+University (Yijishan Hospital of Wannan Medical University), Wuhu, Anhui, China
+1
+
+Objective: This study aimed to analyze the alterations in swallowing muscle
+activity induced by sour stimulation of different concentrations. By collecting
+and processing surface electromyographic (sEMG) signals from the bilateral masseter (MAS), submental muscle group (SMC), and infrahyoid muscle group (IHM)
+in healthy individuals, we explored the modulatory effects of oral sour sensory
+stimulation on swallowing muscle activity.
+Methods: Twenty-six healthy young adults (13 men, 13 women) participated.
+Test liquids were administered in a fixed sequence: room-temperature water,
+low-, medium-, and high-concentration sour water. Before each trial, participants rinsed with room-temperature water for 15 s and rested for 3 min. A gauze
+pad soaked with the test liquid was placed on the central tongue. Participants
+kept their mouths closed, with the tongue maintained in light contact with the
+hard palate for 5 s. Bilateral sEMG signals of the target swallowing muscles were
+synchronously recorded, and the core indicators, including root mean square
+(RMS) and mean power frequency (MPF), were extracted for subsequent quantitative analysis.
+Results: RMS showed a significant main effect of concentration (F (3,
+1211.07) = 9.31, p < 0.001) and a significant concentration × muscle interaction (F
+(6, 1211.07) = 2.28, p = 0.034). Bonferroni-adjusted comparisons showed higher
+RMS under the high-concentration condition than under room-temperature
+water and the low-concentration condition in the MAS (p = 0.001; p < 0.001)
+and SMC (p = 0.012; p = 0.008). MPF showed neither a significant concentration
+effect (p = 0.927) nor a significant concentration × muscle interaction (p = 0.937).
+Conclusion: High-concentration sour stimulation was associated with higher
+sEMG RMS in the MAS and SMC in healthy young adults. Concentration-related
+RMS responses varied across muscle groups, whereas no concentration-related
+change in MPF was detected. The functional significance of these electrophysiological findings requires further investigation using objective swallowing
+assessments.
+KEYWORDS
+
+dysphagia, oral sensory training, sour concentration, sour stimulation, swallowing
+muscle
+
+Frontiers in Integrative Neuroscience
+
+01
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fnint.2026.1904681
+
+1 Introduction
+
+2002). In healthy populations, sour stimulation can increase submental EMG activity and shorten muscle activation time (Ding et
+al., 2003; Leow et al., 2007), elevate lingual-palatal pressure and
+swallowing-related EMG amplitudes (Pelletier and Steele, 2014),
+and optimize swallowing physiology parameters such as shorter
+pharyngeal transit time and reduced penetration-aspiration
+(Dietsch et al., 2014). Moreover, citric acid has been confirmed to
+significantly increase swallowing apnea duration (SAD) in both
+young and older healthy women compared with pure water stimulation (Plonk et al., 2011). Nevertheless, several contradictory
+findings exist in the current literature. Some studies reported that
+sour stimulation alone has no significant effect on motor-evoked
+potentials during swallowing movements (Abdul Wahab et al.,
+2010). Another study in healthy young adults further demonstrated that sour taste only increased subjective swallowing difficulty with no detectable changes in swallowing phase durations or
+suprahyoid muscle contraction strength (Miyaoka et al., 2006). In
+contrast, the facilitatory effects of sour stimulation were more evident in patients with dysphagia. In patients with PSD, vitamin C
+significantly reduced the water swallow test grade and improved
+VFSS scores. Improvements in nutritional and immune status
+were also observed (Wang et al., 2022). In neurogenic oropharyngeal dysphagia, a 2.7% citric acid solution significantly reduced
+aspiration and penetration and the frequency of spontaneous dry
+swallows (Pelletier and Lawless, 2003). Furthermore, pharyngeal
+high-resolution manometry confirmed that sour stimulation
+increased the pharyngeal contractile integral by 41.6% and prolonged upper esophageal sphincter relaxation time (Regan, 2020).
+Common sour stimulation adopted in existing studies
+includes vitamin C, citric acid, lemon juice, and hydrochloric acid.
+Notably, most relevant studies only adopted a single stimulation
+concentration, while a few have set gradient concentration interventions. In the animal experiments, citric acid was applied at 1,
+5, 10, and 30 mM, and a clear concentration-dependent facilitatory effect was demonstrated (Kajii et al., 2002). In healthy populations, limited gradient concentration designs have been
+attempted, including 25% and 100% lemon solution (Abdul
+Wahab et al., 2010), as well as 0.02 M and 0.1 M hydrochloric acid
+solution (Miyaoka et al., 2006). However, no significant improvement in swallowing motor parameters was observed in either of
+these healthy studies. The reasons for these negative findings can
+be explained by multiple factors. First, some trials adopted largevolume thickened food as the stimulation carrier, leading to widespread sour stimulation covering the entire upper digestive tract,
+and focused on the swallowing phase duration rather than motor
+response latency. Moreover, the swallowing motor program of
+healthy young adults was highly stable, resulting in insignificant
+changes in swallowing motor parameters after sour stimulation
+(Abdul Wahab et al., 2010). Another underlying mechanism is
+that isolated sour taste input is insufficient to activate the corticobulbar pathway comprehensively. Only when sour stimulation was
+combined with olfactory input to form a “flavor” was swallowing
+neural excitability enhanced, which may account for the inefficacy
+of single sour stimulation in healthy populations (Abdul Wahab
+et al., 2010). Despite the negative findings in partial human studies, a concentration-dependent facilitatory effect of sour stimulation on swallowing was clearly confirmed in the animal study
+(Kajii et al., 2002). To date, no study has systematically compared
+the effects of gradient concentrations of the same sour stimulus
+
+Dysphagia refers to impaired swallowing function characterized
+by difficulty transporting food and liquid from the oral cavity through
+the pharynx and oesophagus to the gastric entrance (Labeit et al.,
+2023). It affects individuals across all age groups, with a particularly
+high prevalence among older individuals and patients with neurological disorders (Mari et al., 2025). Globally, an estimated 13.7 million
+stroke cases occur annually, 60% of which affect individuals under
+70 years of age (Feigin et al., 2022). A recent meta-analysis revealed
+that the pooled prevalence of acute post-stroke dysphagia (PSD)
+reaches 42%, and the figure rises to 75% when adopting gold-standard
+diagnostic approaches (Banda et al., 2022). Although the median oral
+intake recovery time is 12 days after stroke, 30% of patients still fail to
+achieve adequate oral intake 30 days post-onset (Galovic et al., 2019),
+and PSD may persist chronically, making stroke a common cause of
+swallowing difficulty (Labeit et al., 2023).
+PSD severely impairs patients’ quality of life and causes serious
+complications. Large-sample clinical studies have validated a robust
+correlation between PSD and aspiration pneumonia, with an odds
+ratio (OR) ranging from 3.0 to 7.3 (Wu et al., 2022; Liang et al., 2022;
+Ouyang et al., 2020). As an independent adverse prognostic factor for
+stroke patients, PSD elevates in-hospital mortality with an OR value
+of 7.3, ranking second only to stroke severity as a critical mortality risk
+factor (Huang et al., 2021). Furthermore, PSD contributes to longterm dependency (Middleton et al., 2019; Pacheco-Castilho et al.,
+2022), tripled depressive symptom risk (Pritchard et al., 2020), longer
+hospitalisation, and higher costs (Muehlemann et al., 2019; Marin et
+al., 2021; Marin et al., 2020).
+Timely and standardized dysphagia management is important
+due to early complications (Bray et al., 2017). Stepwise diagnosis for
+dysphagia relies on clinical screening and instrumental assessments, with Flexible Endoscopic Evaluation of Swallowing (FEES)
+and Videofluoroscopic Swallowing Study (VFSS) as gold standards
+(Labeit et al., 2022). Conventional basic interventions aim to avoid
+complications, including oral health improvement, dietary texture
+modification, and nutritional monitoring. Emerging therapeutic
+approaches such as behavioural exercises, neurostimulation, and
+capsaicin have shown potential efficacy in improving swallowing
+function. However, high-quality studies on clinical outcomes such
+as pneumonia and mortality are lacking. Clinical dysphagia management is typically individualized according to disease stages. In
+the acute phase, protective swallowing measures and nasogastric
+tube enteral nutrition are prioritized due to the potential for spontaneous functional recovery. Comprehensive rehabilitation therapies are implemented in the post-acute and chronic stages, while
+percutaneous endoscopic gastrostomy (PEG) is reserved for
+patients with intractable chronic dysphagia. Dietary interventions
+are used cautiously in the chronic phase to avoid long-term adverse
+effects (Labeit et al., 2023).
+Sour sensory stimulation is a classic and widely adopted technique in oral sensory rehabilitation for dysphagia. Its modulatory
+effects on swallowing muscle activity and swallowing function
+have been validated in animal experiments, healthy individuals,
+and patients with dysphagia. In animal studies, sour solutions
+were found to concentration-dependently promote pharyngolaryngeal reflex swallowing. This effect was achieved through
+enhanced sensory input from the superior laryngeal nerve and the
+pharyngeal branch of the glossopharyngeal nerve (Kajii et al.,
+Frontiers in Integrative Neuroscience
+
+02
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fnint.2026.1904681
+
+on core swallowing physiological parameters (such as EMG activity), resulting in a lack of objective evidence for optimal concentration selection in clinical sour sensory training. Surface
+electromyography (sEMG) is a safe, non-invasive, and reproducible tool for quantifying swallowing muscle activity and has been
+widely utilized in dysphagia research (Gölaç et al., 2025).
+However, current studies investigating sour stimulation-mediated
+modulation of swallowing muscle activity via sEMG remain scarce
+(Ding et al., 2003; Leow et al., 2007), with limitations such as
+incomplete muscle group monitoring, unquantified sour stimulus
+concentration, and a single sour concentration intervention design.
+Our previous study confirmed that sour stimulation exerts a stronger activating effect on the masseter and submental muscles than cold
+sensory stimulation, and prolonged stimulation duration can further
+enhance this muscle activation effect (Yang et al., 2026). On this basis,
+the present study adopted a gradient sour concentration intervention
+design. We collected and analyzed sEMG signals from key swallowing
+muscles in healthy individuals under low-concentration, medium-concentration, and high-concentration sour stimulation, aiming to characterize differences in sEMG responses across graded sour concentration
+conditions. The findings of this study are expected to provide objective
+sEMG-based evidence and a theoretical basis for future investigations
+into standardized clinical application of oral sour sensory training in
+dysphagia rehabilitation.
+
+Ulceration, scars, bleeding, pain, or other disorders in the oral cavity and
+tongue; Pregnant or planning to become pregnant women.
+Withdrawal criteria were: Subjects withdrew voluntarily during
+the study; Poor compliance preventing completion of the study;
+Emergence of complications affecting participation (e.g., persistent
+hiccups).
+
+2.2 Demographic characteristics
+A total of 26 healthy participants were recruited in this study,
+including 13 males and 13 females, with an average age of
+24.50 ± 1.75 years and an age range of 21–29 years (see Table 1).
+
+3 Materials and methods
+3.1 Preparing sour stimulation substances
+This study used a within-subject, repeated-measures, quasi-experimental design. All participants completed all four experimental conditions. The conditions were administered in a fixed, non-randomized
+sequence for all participants: room-temperature water, low-concentration sour water, medium-concentration sour water, and high-concentration sour water. The order of the experimental conditions was neither
+randomized nor counterbalanced. Each stimulation condition was
+repeated twice for each participant. Before the experiment, four solutions were prepared for intervention, including room-temperature water
+(24–25 °C pure water) and three citric acid solutions with gradient sour
+concentrations. The low-concentration sour solution was prepared by
+dissolving 0.5 g citric acid in 100 mL of 24–25 °C purified water (pH:
+2.45–2.50); the medium-concentration solution consisted of 1.0 g citric
+acid per 100 mL purified water (24–25 °C, pH: 2.35–2.40); the highconcentration solution was formulated with 1.5 g citric acid per 100 mL
+purified water (24–25 °C, pH: 2.30–2.35).
+These three concentrations were determined through a pilot study.
+A 0–5 point rating scale was applied to quantify sour intensity, and the
+scores for the three concentrations were ensured to range from 2 to 3
+points, 3 to 4 points, and 4 to 5 points, which were defined as low-concentration acid, medium-concentration acid, and high-concentration
+acid, respectively. The sterile gauze, measuring 4.5 cm × 4.5 cm, was
+taken using sterile forceps and immersed in four different experimental
+solutions. The concentrations, pH values, and other characteristics of the
+experimental solutions are presented in Table 2. The complete experimental procedure is summarized in Figure 1.
+
+2 Clinical data
+This study was approved by the Ethics Committee of the First
+Affiliated Hospital of Nanjing Medical University (Approval No.:
+2023-SR-699) and registered with the Chinese Clinical Trial Registry
+(ChiCTR2400092170). All participants provided written informed
+consent.
+
+2.1 Participant selection criteria
+Eligible participants met the following inclusion criteria: Healthy
+individuals meeting World Health Organization (WHO) health standards; Grade 1 on the Kubota Water Swallowing Test (Li et al., 2025);
+Aged 18–30 years; Normal cognitive function (Mini-Mental State
+Examination, MMSE score >24) and ability to cooperate with the
+study; Signed informed consent.
+The exclusion criteria were as follows: History of swallowing, respiratory, speech, or neurological disorders; History of head and neck or
+intraoral/extraoral surgery; History of cervical spondylosis, temporomandibular disorders, or diseases causing pharyngeal pain; Soft tissue
+injury, large scars, skin grafts, or interfering factors such as tracheal intubation at the electromyography detection site; Active peptic ulcers;
+
+3.2 sEMG signal acquisition equipment
+A wireless SG-1600B sEMG system (Zhejiang DNO Medical
+Technology Co., Ltd., China) was used with the following parameters:
+
+TABLE 1 Basic participant information.
+
+Group
+
+N
+
+Age (years)
+
+Height (cm)
+
+Weight (kg)
+
+BMI (kg/m2)
+
+Male
+
+13
+
+25.00 ± 2.16
+
+176.69 ± 3.90
+
+77.46 ± 11.74
+
+24.82 ± 3.76
+
+Female
+
+13
+
+24.00 ± 1.08
+
+163.69 ± 6.37
+
+58.23 ± 9.08
+
+21.64 ± 2.57
+
+Total
+
+26
+
+24.50 ± 1.75
+
+170.19 ± 8.41
+
+67.85 ± 14.21
+
+23.23 ± 3.54
+
+BMI, Body Mass Index.
+
+Frontiers in Integrative Neuroscience
+
+03
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fnint.2026.1904681
+
+TABLE 2 Composition and characteristics of the experimental solutions.
+
+Condition
+
+Citric acid (g)/
+purified water (mL)
+
+Temperature (°C)
+
+pH range
+
+Pilot sourness
+rating*
+
+Room-temp
+
+0 g/100 mL
+
+24–25
+
+–
+
+–
+
+Low
+
+0.5 g/100 mL
+
+24–25
+
+2.45–2.50
+
+2–3
+
+Medium
+
+1.0 g/100 mL
+
+24–25
+
+2.35–2.40
+
+3–4
+
+High
+
+1.5 g/100 mL
+
+24–25
+
+2.30–2.35
+
+4–5
+
+*The sourness intensity of the three citric acid solutions was evaluated in a pilot study using a 0–5 rating scale. Scores of 2–3, 3–4, and 4–5 were used to define the low-, medium-, and highconcentration sour conditions, respectively.
+
+FIGURE 1
+
+Experimental procedure for sour stimulation and sEMG recording.
+
+bandwidth 6–500 Hz, full-wave rectification, sampling rate 2000 Hz,
+common-mode rejection ratio (CMRR) > 100 dB, gain 1,000, noise
+<1 μV, 24-bit analog-to-digital (A/D) conversion, and 16 channels, 6 of
+which were utilized in this study. Disposable, self-adhesive silver/silver
+chloride (Ag/AgCl) monopolar surface electrodes were used in the
+experiment. The electrodes measured approximately 63.5 × 37.0 mm,
+with an interelectrode distance of 20 mm.
+
+attachment. Following alcohol evaporation, surface electrodes were
+positioned over the bilateral masseter, submental, and infrahyoid
+muscles using anatomical landmarks and manual palpation. For the
+bilateral masseter (MAS), the electrode was placed over the most
+prominent portion of the muscle at the midpoint of the line connecting the zygomatic arch and the angle of the mandible. For the submental muscle group (SMC), the electrode was positioned over the
+superficial subcutaneous region 10 mm posterior and 10 mm inferior
+to the midpoint of the inferior border of the mandible. For the infrahyoid muscle group (IHM), the electrode was placed 15 mm lateral
+to the upper notch of the thyroid cartilage at the same horizontal
+level. The same anatomical landmarks were used bilaterally. Electrode
+adhesion was inspected before each trial, and any loose or detached
+electrode was reattached before recording. The channel configuration
+
+3.3 sEMG electrode placement
+A single trained technician performed all electrode placement.
+Before electrode placement, participants were instructed to remove
+hair from the recording area when necessary. The skin was cleaned
+with 75% alcohol and allowed to dry completely before electrode
+
+Frontiers in Integrative Neuroscience
+
+04
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fnint.2026.1904681
+
+was as follows: Channel 1 on the right MAS, Channel 2 on the left
+MAS, Channel 3 on the right SMC, Channel 4 on the left SMC,
+Channel 5 on the right IHM, and Channel 6 on the left IHM. The
+SG-1600B wireless sEMG system collected signals by receiving sEMG
+data from these channels, converting them to a digital format, and
+wirelessly transmitting the data to a computer.
+
+different acid concentrations and muscles. This approach was selected
+because it allows the simultaneous modelling of experimental fixed
+effects while accounting for the correlation among repeated observations obtained from the same participant.
+For RMS, inspection of the residual distribution from the initial
+model indicated right-skewness and heteroscedasticity. Therefore,
+RMS values were natural-log transformed before further modelling to
+improve residual normality and variance homogeneity. The following
+model was used: ln (RMS) ~ concentration × muscle + (1 | participant). For MPF, the model was specified as: MPF ~ concentration ×
+muscle + (1 | participant).
+Acid concentration and muscle were included as within-subject
+fixed factors, together with their interaction. Muscle was included primarily to permit formal testing of the concentration × muscle interaction and concentration contrasts within each muscle group. A random
+intercept for participant was included to account for inter-individual
+differences in baseline EMG activity and the non-independence of
+repeated measurements within participants.
+Model assumptions were evaluated by visual inspection of residual-versus-fitted plots and Q-Q plots of the model residuals. The distribution of model residuals was additionally assessed using the
+Shapiro–Wilk test. Model assumptions were considered adequately
+satisfied when no substantial systematic patterns were observed in the
+residual plots and the residual distribution showed acceptable approximation to normality and homoscedasticity.
+Overall fixed effects of acid concentration, muscle, and the concentration × muscle interaction were first evaluated. Where appropriate, post hoc pairwise comparisons based on estimated marginal
+means were subsequently performed, with Bonferroni adjustment for
+multiple comparisons. For RMS analyses performed on the logarithmic scale, pairwise contrasts and their 95% confidence intervals were
+exponentiated and expressed as geometric mean ratios (GMRs) to
+facilitate interpretation on the original scale. Percentage differences
+were calculated as (GMR − 1) × 100%. Inferential statistics were based
+on the log-transformed data, whereas descriptive values are reported
+on the original measurement scale for ease of interpretation.
+All statistical tests were two-sided, and statistical significance was
+set at p < 0.05.
+
+3.4 sEMG signal acquisition protocol
+Participants were seated upright with their back supported by the
+chair and were instructed to maintain a comfortable, self-selected neutral head and neck posture. No headrest, chin fixation, or visual target
+was used, and head or cervical flexion angles were not objectively
+measured. Participants were instructed to avoid unnecessary head,
+facial, and neck movements that might displace the electrodes or
+interfere with signal acquisition. The researcher monitored participants’ posture throughout testing and provided verbal reminders if an
+obvious change in head or neck position occurred. Before each trial,
+the real-time sEMG waveforms and baseline activity were visually
+inspected for excessive noise, motion artifacts, and signal loss. Trials
+with obvious signal abnormalities were repeated after electrode attachment and signal quality had been rechecked. Electrode-skin impedance was not quantitatively measured.
+Testing followed the sequence of room-temperature water, lowconcentration sour water, medium-concentration sour water, and
+high-concentration sour water, with each liquid tested two times.
+Before each experimental liquid trial, the participant rinsed their
+mouth with room-temperature water for 15 s, followed by a 3-min rest
+period to eliminate residual taste sensation and avoid cross-interference between different stimulation. Subsequently, a solution-soaked
+sterile gauze pad was gently placed on the central tongue surface.
+Participants were instructed to keep their mouth closed and maintain
+the tongue in contact with the hard palate for 5 s, with the gauze positioned between the tongue and hard palate, while sEMG signals were
+recorded simultaneously. The complete experimental session lasted
+approximately 37 min per participant, including approximately
+10 min for participant preparation and electrode placement and eight
+experimental trials.
+During the stimulation period, sEMG signals from bilateral masseter, submental, and infrahyoid muscles were recorded, with root
+mean square (RMS) and mean power frequency (MPF) as outcome
+measures. No participants reported obvious discomfort associated
+with the gauze. A small number of participants reported a very strong
+sour sensation during the high-concentration condition; however, this
+was tolerable and did not prevent completion of the experimental
+procedure.
+
+4 Results
+4.1 Effects of sour concentration gradients
+on swallowing muscle activity (parameter:
+RMS)
+The LMM revealed a significant main effect of acid concentration (F
+(3, 1211.07) = 9.31, p < 0.001) and a significant main effect of muscle (F
+
+3.5 Statistical analysis
+Statistical analyses were performed using SPSS 31.0. The distribution of continuous variables was assessed using the Shapiro–Wilk test
+and visual inspection of histograms and Q-Q plots. Demographic
+characteristics that were approximately normally distributed are presented as mean ± standard deviation (x ± SD ), whereas categorical
+variables are presented as number and percentage, where applicable.
+RMS and MPF outcomes showed skewed distributions and are therefore summarized using the median and interquartile range (IQR).
+Given the repeated-measures design, linear mixed-effects models
+(LMMs) were used to examine changes in EMG outcomes across
+Frontiers in Integrative Neuroscience
+
+TABLE 3 Type III tests of fixed effects for log-transformed RMS.
+
+Fixed effect
+
+df1
+
+df2
+
+Acid concentration
+
+3
+
+Muscle
+
+2
+6
+
+Acid concentration
+× Muscle
+
+F
+
+p
+
+1211.07
+
+9.31
+
+<0.001*
+
+1211.07
+
+35.91
+
+<0.001*
+
+1211.07
+
+2.28
+
+0.034*
+
+df₁, numerator degrees of freedom; df₂, denominator degrees of freedom estimated using the
+Satterthwaite approximation. *p < 0.05.
+
+05
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fnint.2026.1904681
+
+(2, 1211.07) = 35.91, p < 0.001). A significant concentration × muscle
+interaction was also observed (F (6, 1211.07) = 2.28, p = 0.034), indicating that the effect of sour concentration on RMS differed across the three
+muscle groups (Table 3). Because RMS amplitudes were not normalized
+to a muscle-specific reference, the muscle main effect was not interpreted
+as a direct physiological comparison of activation magnitude among
+muscles. Post hoc analyses therefore focused primarily on concentrationrelated effects and their variation across muscle groups.
+Concentration comparisons averaged across the three muscle groups
+are presented as an overall summary and should be interpreted alongside
+the significant concentration × muscle interaction. Bonferroni-adjusted
+pairwise comparisons of estimated marginal means showed that RMS
+was higher under the high-concentration condition than under roomtemperature water (GMR = 1.14, 95% CI [1.05, 1.24], p < 0.001) and the
+low-concentration condition (GMR = 1.17, 95% CI [1.07, 1.27],
+p < 0.001), corresponding to approximately 14% and 17% higher RMS
+values, respectively. RMS was also higher under the medium-concentration condition than under the low-concentration condition (GMR = 1.09,
+95% CI [1.00, 1.19], p = 0.035). The remaining comparisons were not
+significant (all adjusted p > 0.05; Table 4 and Figure 2).
+Descriptive RMS values on the original measurement scale across
+the four concentration conditions and three muscle groups are presented
+in Table 5. Simple-effect tests showed a significant effect of concentration
+on RMS in the MAS (F (3, 1211.07) = 8.20, p < 0.001) and SMC (F (3,
+1211.07) = 5.40, p = 0.001), but not in the IHM (F (3, 1211.07) = 0.28,
+p = 0.842). Bonferroni-adjusted pairwise comparisons based on the
+linear mixed-effects model showed that, in the MAS, RMS was higher
+under the high-concentration condition than under room-temperature
+water (GMR = 1.23, 95% CI [1.07, 1.43], p = 0.001) and the low-concentration condition (GMR = 1.29, 95% CI [1.11, 1.49], p < 0.001). In the
+SMC, RMS was higher under the high-concentration condition than
+under room-temperature water (GMR = 1.19, 95% CI [1.03, 1.38],
+p = 0.012) and the low-concentration condition (GMR = 1.19, 95% CI
+[1.03, 1.38], p = 0.008). No significant pairwise differences were detected
+in the IHM (all Bonferroni-adjusted p = 1.000; Table 6 and Figure 2).
+
+observed (F (2, 1187.08) = 741.24, p < 0.001). However, because
+frequency-domain characteristics of surface EMG obtained from
+anatomically distinct muscle groups may be influenced by differences in muscle architecture, tissue filtering, electrode configuration,
+and cross-talk, the muscle main effect was not interpreted as a direct
+physiological comparison among the MAS, SMC, and IHM. The
+concentration × muscle interaction was not significant (F (6,
+1187.08) = 0.30, p = 0.937), indicating that the pattern of MPF across
+acid concentrations did not differ significantly among the three
+muscle groups (Table 7). Descriptive MPF values across the four
+concentration conditions and three muscle groups are presented in
+Table 8.
+
+5 Discussion
+5.1 Principal findings and interpretation
+This study investigated the effects of different acid concentrations
+on the surface EMG activity of the MAS, SMC, and IHM in healthy
+adults. RMS showed a significant concentration × muscle interaction,
+indicating that the pattern of concentration-related changes differed
+across muscle groups. RMS was higher under the high-concentration
+condition than under room-temperature water and the low-concentration condition in the MAS and SMC, whereas no significant concentration effect was detected in the IHM. MPF showed neither a
+significant concentration effect nor a significant concentration ×
+muscle interaction. These findings suggest concentration-associated
+differences in recorded sEMG amplitude, with no detectable concentration-related change in MPF under the present experimental
+conditions.
+Muscle group was included as a fixed effect primarily to permit
+formal evaluation of the concentration × muscle interaction and
+concentration effects within each muscle group in a joint model.
+Although significant muscle main effects were observed for both
+RMS and MPF, these findings were not interpreted as direct evidence of physiological differences among muscles. In particular,
+unnormalized RMS amplitudes do not provide a common reference for comparing relative activation across anatomically distinct
+muscles (Besomi et al., 2020). Both the amplitude and spectral
+characteristics of sEMG may also be influenced by muscle geometry, subcutaneous tissue, and electrode configuration (Alcan and
+Zinnuroğlu, 2023). Interpretation therefore centered on
+
+4.2 Effects of sour concentration gradients
+on swallowing-related muscles (parameter:
+MPF)
+The linear mixed-effects model showed no significant main
+effect of acid concentration on MPF (F (3, 1187.08) = 0.15,
+p = 0.927), indicating no evidence of differences in MPF across
+stimulation conditions. A significant main effect of muscle was
+
+TABLE 4 Pairwise comparisons of acid concentrations for RMS.
+
+Concentration 1
+
+Concentration 2
+
+GMR
+
+95% CI
+
+p
+
+Low
+
+Room-temp
+
+0.98
+
+[0.90, 1.06]
+
+1.00
+
+Medium
+
+Room-temp
+
+1.07
+
+[0.98, 1.16]
+
+0.293
+
+High
+
+Room-temp
+
+1.14
+
+[1.05, 1.24]
+
+<0.001*
+
+Medium
+
+Low
+
+1.09
+
+[1.00, 1.19]
+
+0.035*
+
+High
+
+Low
+
+1.17
+
+[1.07, 1.27]
+
+<0.001*
+
+High
+
+Medium
+
+1.07
+
+[0.98, 1.16]
+
+0.237
+
+GMR represents the geometric mean ratio of Concentration 1 relative to Concentration 2. Pairwise comparisons were based on estimated marginal means from the linear mixed-effects model
+with Bonferroni adjustment. *p < 0.05.
+
+Frontiers in Integrative Neuroscience
+
+06
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fnint.2026.1904681
+
+FIGURE 2
+
+Surface electromyographic characteristics across acid concentrations and muscle groups. (A) Distribution of RMS across acid concentration conditions.
+(B) Distribution of RMS across acid concentrations within each muscle group. MAS, masseter; SMC, submental muscle group; IHM, infrahyoid muscle
+group; RMS, root mean square; MPF, mean power frequency.
+
+concentration contrasts within each muscle group and their variation across muscles, rather than on the magnitude of the muscle
+main effect.
+The higher RMS observed under the high-concentration condition relative to room-temperature water and the low-concentration
+condition within the MAS and SMC is broadly consistent with previous evidence suggesting that the magnitude of swallowingrelated responses may vary with sour stimulus intensity. In an
+animal study, Kajii et al. (2002) found that acetic acid and citric
+acid facilitated reflex swallowing, with the effectiveness of both
+acids increasing with increasing concentrations. In humans,
+Pelletier and Lawless found that 2.7% citric acid significantly
+reduced aspiration and penetration compared with water and
+Frontiers in Integrative Neuroscience
+
+increased spontaneous dry swallowing in individuals with neurogenic oropharyngeal dysphagia (Pelletier and Lawless, 2003). In
+healthy young adults, Miyaoka et al. (2006) found that sour stimulation increased subjective swallowing difficulty but did not significantly alter swallowing phase durations or suprahyoid muscle
+contraction strength. Abdul Wahab et al. (2010) similarly found no
+significant enhancement of swallowing-related motor-evoked
+potentials when gustatory stimulation was presented alone,
+although combined olfactory and gustatory stimulation increased
+motor-evoked potential amplitude. Taken together, these findings
+indicate that responses to sour stimulation may vary according to
+stimulus intensity, participant characteristics, stimulus delivery,
+and the outcome measures assessed.
+07
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fnint.2026.1904681
+
+TABLE 5 RMS values across acid concentrations and muscle groups [M (IQR), μ V].
+
+Muscle
+
+Room-temp
+
+Low
+
+Medium
+
+High
+
+MAS
+
+4.31 (2.91)
+
+3.80 (2.27)
+
+4.73 (3.92)
+
+5.03 (4.40)
+
+SMC
+
+4.57 (2.65)
+
+4.70 (2.47)
+
+4.82 (3.40)
+
+5.52 (2.90)
+
+IHM
+
+5.98 (3.88)
+
+5.54 (3.97)
+
+5.33 (3.91)
+
+5.98 (3.40)
+
+MAS, masseter; SMC, submental muscle group; IHM, infrahyoid muscle group; RMS, root mean square (units: μV). The unit of RMS is μV.
+
+TABLE 6 Pairwise comparisons of acid concentrations for RMS based on the linear mixed-effects model.
+
+Concentration 1
+
+Concentration 2
+
+MAS
+GMR
+
+Low
+
+Room-temp
+
+0.96
+
+Medium
+
+Room-temp
+
+1.10
+
+High
+
+Room-temp
+
+1.23*
+
+Medium
+
+Low
+
+1.15
+
+High
+
+Low
+
+1.29*
+
+High
+
+Medium
+
+1.12
+
+SMC
+
+95%
+CI
+
+p
+
+GMR
+
+1.000
+
+1.00
+
+0.543
+
+1.14
+
+0.001
+
+1.19*
+
+0.084
+
+1.15
+
+<0.001
+
+1.19*
+
+0.214
+
+1.04
+
+[0.83,
+1.11]
+[0.95,
+1.27]
+[1.07,
+1.43]
+[0.99,
+1.33]
+[1.11,
+1.49]
+[0.97,
+1.30]
+
+95%
+CI
+[0.86,
+1.15]
+[0.99,
+1.32]
+[1.03,
+1.38]
+[0.99,
+1.33]
+[1.03,
+1.38]
+[0.90,
+1.20]
+
+IHM
+p
+
+GMR
+
+1.000
+
+0.97
+
+0.100
+
+0.96
+
+0.012
+
+1.00
+
+0.077
+
+0.99
+
+0.008
+
+1.03
+
+1.000
+
+1.04
+
+95%
+CI
+[0.84,
+1.13]
+[0.83,
+1.12]
+[0.87,
+1.16]
+[0.86,
+1.15]
+[0.89,
+1.20]
+[0.90,
+
+p
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+1.000
+
+1.21]
+
+GMR, geometric mean ratio; CI, confidence interval; MAS, masseter; SMC, submental muscle group; IHM, infrahyoid muscle group. GMRs and 95% CIs were obtained by exponentiating the
+estimated contrasts and their confidence intervals from the log-transformed RMS model. GMR represents Concentration 1 relative to Concentration 2. p-values are Bonferroni-adjusted.
+*p < 0.05.
+
+Sensory-motor integration provides one possible explanation
+for the concentration-related RMS changes observed in the MAS
+and SMC; however, the present study did not directly assess the
+neural pathways underlying these changes. At higher acid concentrations, sour stimulation may involve not only gustatory input but
+also trigeminal-mediated chemesthetic input. Acid stimulation may
+engage acid-sensitive mechanisms involving TRPV1 (Rhyu et al.,
+2021). In addition, chemical sensory stimulation can engage swallowing-related afferent pathways, including purinergic signaling
+mechanisms, while acid stimulation has also been associated with
+increased cortical activation in swallowing-related regions
+(Seeholzer and Julius, 2024; Qi et al., 2025; Hossain et al., 2025;
+Gong et al., 2025). Gustatory information from the anterior and
+posterior tongue is conveyed mainly through the facial and glossopharyngeal nerves, respectively, whereas oral somatosensory
+input is largely transmitted through the trigeminal system (Maynard
+et al., 2020). The trigeminal nerve also provides motor innervation
+to the masseter and several suprahyoid muscles, while the suprahyoid muscle group plays an important role in hyoid elevation and
+swallowing-related movement (Maynard et al., 2020; Pearson et al.,
+2013). Stronger afferent input may consequently modify motor
+output within the oral–pharyngeal sensorimotor system.
+Nevertheless, because swallowing biomechanics and clinical outcomes were not assessed in the present study, the observed increase
+in RMS should be interpreted as a concentration-related electrophysiological response rather than evidence of improved swallowing function or an optimal therapeutic concentration.
+Frontiers in Integrative Neuroscience
+
+TABLE 7 Type III tests of fixed effects for MPF.
+
+Fixed effect
+
+df1
+
+df2
+
+F
+
+p
+
+Acid
+
+3
+
+1187.08
+
+0.154
+
+0.927
+
+2
+
+1187.08
+
+741.244
+
+<0.001*
+
+6
+
+1187.08
+
+0.299
+
+0.937
+
+concentration
+Muscle
+Acid
+concentration ×
+Muscle
+
+df₁, numerator degrees of freedom; df₂, denominator degrees of freedom estimated using the
+Satterthwaite approximation. *p < 0.05.
+
+TABLE 8 MPF values during 5-second sustained stimulation [M (IQR), Hz].
+
+Muscle
+MAS
+
+SMC
+
+IHM
+
+Roomtemp
+
+Low
+
+Medium
+
+High
+
+168.01
+
+172.76
+
+166.13 (61.25)
+
+167.40
+
+(60.54)
+
+(55.88)
+
+133.27
+
+137.26
+
+(57.42)
+
+(53.70)
+
+74.34
+
+72.12
+
+(40.61)
+
+(39.16)
+
+(54.44)
+129.74 (39.44)
+
+138.90
+(43.12)
+
+72.92 (44.18)
+
+77.49
+(42.14)
+
+MAS, masseter; SMC, submental muscle group; IHM, infrahyoid muscle group; MPF, mean
+power frequency. MPF is expressed in Hz.
+
+08
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fnint.2026.1904681
+
+In contrast to RMS, MPF showed neither a significant main
+effect of acid concentration nor a significant concentration × muscle
+interaction, suggesting that no consistent concentration-dependent
+change in the frequency-domain characteristics of the sEMG signal
+was detected across the three muscle groups. Previous studies have
+shown that swallowing-related EMG spectra can be modified by
+sensory stimulation, but these effects appear to depend on the type
+and duration of stimulation. Miura et al. (2009) reported that sour
+taste altered the power-frequency distribution of submental sEMG,
+with a tendency toward increased high-frequency power during
+sour stimulation. More recently, Yang et al. (2026) found that sour
+and cold-sour stimulation reduced MPF in the masseter muscles
+and, during sustained stimulation, also affected the submental muscles. The absence of a significant MPF effect in the present study
+may therefore partly reflect differences in experimental paradigm,
+particularly the use of graded concentrations of the same sour stimulus rather than different sensory stimulation modalities or sustained stimulation protocols. Frequency-domain measures are also
+sensitive to physiological and methodological factors, including
+muscle-fiber conduction velocity, contraction level, signal stationarity, epoch duration, and spectral analysis procedures (Muceli and
+Merletti, 2024). Therefore, the present findings should be interpreted as an absence of a detectable concentration-related spectral
+shift under the current experimental conditions, rather than as evidence that neuromuscular behavior was unchanged.
+
+muscle interaction for RMS was accompanied by detectable differences across conditions in the masseter and submental muscle
+groups, but not in the infrahyoid muscle group. MPF showed no
+significant concentration effect or concentration × muscle interaction. Because stimulus concentration was confounded with presentation order and swallowing function was not directly assessed,
+these findings cannot establish that increasing sour concentration
+caused the observed RMS changes or improved swallowing.
+Randomized or counterbalanced studies with functional swallowing outcomes are needed to determine the clinical relevance of
+these electrophysiological findings.
+
+Data availability statement
+The raw data supporting the conclusions of this article will be
+made available by the authors, without undue reservation.
+
+Ethics statement
+The studies involving humans were approved by the First Affiliated
+Hospital with Nanjing Medical University. The studies were conducted
+in accordance with the local legislation and institutional requirements.
+The participants provided their written informed consent to participate in this study.
+
+5.2 Limitations and future directions
+This study has several limitations. First, the relatively small
+sample size and inclusion of only healthy young adults limit the
+generalizability of the findings. Second, the fixed, non-randomized
+stimulation sequence may have introduced order-related effects
+such as carryover, habituation, sensitization, fatigue, or anticipation. Third, surface EMG provides only an indirect measure of
+muscle activation and cannot directly quantify motor unit recruitment or fully isolate individual swallowing muscles because of
+cross-talk and limited spatial selectivity. In addition, RMS amplitudes were not normalized to a muscle-specific reference, limiting
+direct comparison of relative activation across muscles. Including
+muscle in the LMM and log-transforming RMS do not eliminate the
+influence of anatomical differences, electrode–muscle relationships,
+or cross-talk on the recorded signals.
+Furthermore, the study assessed only short-term electrophysiological responses and did not include objective functional swallowing measures such as VFSS or FEES. The underlying neurophysiological
+mechanisms were also not directly assessed, and the brief 5-s stimulation
+may have limited detection of longer-term or time-dependent sEMG
+changes. Future studies should include larger and more diverse populations, randomized or counterbalanced stimulation sequences, functional
+swallowing assessments, and a wider range of stimulation intensities and
+durations.
+
+Author contributions
+HZ: Conceptualization, Data curation, Formal analysis,
+Methodology, Software, Visualization, Writing – original draft,
+Writing – review & editing. XY: Conceptualization, Data curation,
+Formal analysis, Methodology, Software, Visualization, Writing –
+original draft, Writing – review & editing. ZW: Data curation,
+Methodology, Software, Supervision, Visualization, Writing – original
+draft. JY: Conceptualization, Methodology, Project administration,
+Supervision, Writing – review & editing. DM: Conceptualization,
+Methodology, Project administration, Supervision, Writing – review
+& editing.
+
+Funding
+The author(s) declared that financial support was received for this
+work and/or its publication. This study was funded by the Key Project
+of Jiangsu Province’s Key Research and Development Program (No.
+BE2023023-2).
+
+6 Conclusion
+
+Acknowledgments
+
+In this study of healthy young adults, higher sour stimulation
+conditions were associated with greater sEMG RMS amplitude
+under a fixed-sequence protocol. The significant concentration ×
+
+Frontiers in Integrative Neuroscience
+
+The authors would like to express their gratitude to all the
+researchers who contributed to the writing of this paper.
+
+09
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fnint.2026.1904681
+
+Conflict of interest
+
+intelligence and reasonable efforts have been made to ensure accuracy,
+including review by the authors wherever possible. If you identify any
+issues, please contact us.
+
+The author(s) declared that this work was conducted in the
+absence of any commercial or financial relationships that could be
+construed as a potential conflict of interest.
+
+Publisher’s note
+
+Generative AI statement
+
+All claims expressed in this article are solely those of the
+authors and do not necessarily represent those of their affiliated
+organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that
+may be made by its manufacturer, is not guaranteed or endorsed
+by the publisher.
+
+The author(s) declared that Generative AI was not used in the
+creation of this manuscript.
+Any alternative text (alt text) provided alongside figures in this
+article has been generated by Frontiers with the support of artificial
+
+References
+Abdul Wahab, N., Jones, R. D., and Huckabee, M. L. (2010). Effects of olfactory and gustatory stimuli on neural excitability for swallowing. Physiol. Behav. 101, 568–575. doi:
+10.1016/j.physbeh.2010.09.008
+
+Leow, L. P., Huckabee, M. L., Sharma, S., and Tooley, T. P. (2007). The influence of taste
+on swallowing apnea, oral preparation time, and duration and amplitude of submental
+muscle contraction. Chem. Senses 32, 119–128. doi: 10.1093/chemse/bjl037
+
+Alcan, V., and Zinnuroğlu, M. (2023). Current developments in surface electromyography. Turk J Med Sci. 53, 1019–1031. doi: 10.55730/1300-0144.5667
+
+Li, J., Li, G., Wang, S., Li, L., Wang, F., Yang, C., et al. (2025). Early acupuncture intervention strongly associates with improved swallowing recovery in post-stroke dysphagia: a
+multicenter real-world cohort study. Front. Neurol. 16:1553947. doi: 10.3389/
+fneur.2025.1553947
+
+Banda, K. J., Chu, H., Kang, X. L., Liu, D., Pien, L. C., Jen, H. J., et al. (2022). Prevalence
+of dysphagia and risk of pneumonia and mortality in acute stroke patients: a meta-analysis. BMC Geriatr. 22:420. doi: 10.1186/s12877-022-02960-5
+
+Liang, J., Yin, Z., Li, Z., Gu, H., Yang, K., Xiong, Y., et al. (2022). Predictors of dysphagia
+screening and pneumonia among patients with acute ischaemic stroke in China: findings
+from the Chinese stroke Center Alliance (CSCA). Stroke Vasc. Neurol. 7, 294–301. doi:
+10.1136/svn-2020-000746
+
+Besomi, M., Hodges, P. W., Clancy, E. A., Van Dieën, J., Hug, F., Lowery, M., et al. (2020).
+Consensus for experimental design in electromyography (CEDE) project: amplitude normalization matrix. J. Electromyogr. Kinesiol. 53:102438. doi: 10.1016/j.
+jelekin.2020.102438
+
+Mari, A., Calabrese, F., Pasta, A., Lorenzon, G., Weusten, B., Keller, J., et al. (2025).
+Esophageal and oropharyngeal dysphagia: clinical recommendations from the united
+European gastroenterology and European society for neurogastroenterology and motility.
+United European Gastroenterol. J. 13, 855–901. doi: 10.1002/ueg2.70062
+
+Bray, B. D., Smith, C. J., Cloud, G. C., Enderby, P., James, M., Paley, L., et al. (2017). The
+association between delays in screening for and assessing dysphagia after acute stroke,
+and the risk of stroke-associated pneumonia. J. Neurol. Neurosurg. Psychiatry 88, 25–30.
+doi: 10.1136/jnnp-2016-313356
+
+Marin, S., Serra-Prat, M., Ortega, O., Audouard Fericgla, M., Valls, J., Palomera, E., et al.
+(2021). Healthcare costs of post-stroke oropharyngeal dysphagia and its complications:
+malnutrition and respiratory infections. Eur. J. Neurol. 28, 3670–3681. doi: 10.1111/
+ene.14998
+
+Dietsch, A. M., Solomon, N. P., Steele, C. M., and Pelletier, C. A. (2014). The effect of
+barium on perceptions of taste intensity and palatability. Dysphagia 29, 96–108. doi:
+10.1007/s00455-013-9487-4
+
+Marin, S., Serra-Prat, M., Ortega, O., and Clavé, P. (2020). Healthcare-related cost of
+oropharyngeal dysphagia and its complications pneumonia and malnutrition after stroke:
+a systematic review. BMJ Open 10:e031629. doi: 10.1136/bmjopen-2019-031629
+
+Ding, R., Logemann, J. A., Larson, C. R., and Rademaker, A. W. (2003). The effects of taste
+and consistency on swallow physiology in younger and older healthy individuals: a surface electromyographic study. J. Speech Lang. Hear. Res. 46, 977–989. doi:
+10.1044/1092-4388(2003/076)
+
+Maynard, T. M., Zohn, I. E., Moody, S. A., and LaMantia, A. S. (2020). Suckling, feeding,
+and swallowing: behaviours, circuits, and targets for neurodevelopmental pathology.
+Annu. Rev. Neurosci. 43, 315–336. doi: 10.1146/annurev-neuro-100419-100636
+
+Feigin, V. L., Brainin, M., Norrving, B., Martins, S., Sacco, R. L., Hacke, W., et al. (2022).
+World Stroke Organization (WSO): global stroke fact sheet 2022. Int. J. Stroke 17, 18–29.
+doi: 10.1177/17474930211065917
+
+Middleton, S., McElduff, P., Drury, P., D'Este, C., Cadilhac, D. A., Dale, S., et al. (2019).
+Vital sign monitoring following stroke associated with 90-day independence: a secondary
+analysis of the QASC cluster randomized trial. Int. J. Nurs. Stud. 89, 72–79. doi: 10.1016/j.
+ijnurstu.2018.09.014
+
+Galovic, M., Stauber, A. J., Leisi, N., Krammer, W., Brugger, F., Vehoff, J., et al. (2019).
+Development and validation of a prognostic model of swallowing recovery and enteral
+tube feeding after ischemic stroke. JAMA Neurol. 76, 561–570. doi: 10.1001/
+jamaneurol.2018.4858
+
+Miura, Y., Morita, Y., Koizumi, H., and Shingai, T. (2009). Effects of taste solutions, carbonation, and cold stimulus on the power frequency content of swallowing submental
+surface electromyography. Chem. Senses 34, 325–331. doi: 10.1093/chemse/bjp005
+
+Gölaç, H., Atalık, G., Gülaçtı, A., Cebeci, S., Şansal, E., Ceylan, B. T., et al. (2025). Surface
+electromyographic activities of submental and infrahyoid muscles: comparisons based
+on residue, penetration and aspiration. J. Oral Rehabil. 52, 616–623. doi: 10.1111/
+joor.13934
+
+Miyaoka, Y., Haishima, K., Takagi, M., Haishima, H., Asari, J., and Yamada, Y. (2006).
+Influences of thermal and gustatory characteristics on sensory and motor aspects of swallowing. Dysphagia 21, 38–48. doi: 10.1007/s00455-005-9003-6
+
+Gong, S., Sun, W., Wu, L., Kang, J., and Tang, M. (2025). Enhanced cortical activity of
+swallowing under acid stimulation in normal individuals: an fNIRS study. Front. Neurol.
+16:1542202. doi: 10.3389/fneur.2025.1542202
+
+Muceli, S., and Merletti, R. (2024). Tutorial. Frequency analysis of the surface EMG signal:
+best practices. J. Electromyogr. Kinesiol. 79:102937. doi: 10.1016/j.jelekin.2024.102937
+
+Hossain, M. Z., Ando, H., Roy, R. R., and Kitagawa, J. (2025). Topical ATP application in
+the peripheral swallowing-related regions facilitates triggering of the swallowing reflex
+involving P2X3 receptors. Function 6. doi: 10.1093/function/zqaf010
+
+Muehlemann, N., Jouaneton, B., de Léotoing, L., Chalé, J. J., Fernandes, J., Kägi, G., et al.
+(2019). Hospital costs impact of post ischemic stroke dysphagia: database analyses of
+hospital discharges in France and Switzerland. PLoS One 14:e0210313. doi: 10.1371/journal.pone.0210313
+
+Huang, Z. X., Gu, H. Q., Yang, X., Wang, C. J., Wang, Y. J., and Li, Z. X. (2021). Risk factors
+for in-hospital mortality among acute ischemic stroke patients in China: a nationwide prospective study. Neurol. Res. 43, 387–395. doi: 10.1080/01616412.2020.1866356
+
+Ouyang, M., Boaden, E., Arima, H., Lavados, P. M., Billot, L., Hackett, M. L., et al. (2020).
+Dysphagia screening and risks of pneumonia and adverse outcomes after acute stroke: an
+international multicenter study. Int. J. Stroke 15, 206–215. doi: 10.1177/1747493019858778
+
+Kajii, Y., Shingai, T., Kitagawa, J., Takahashi, Y., Taguchi, Y., Noda, T., et al. (2002). Sour
+taste stimulation facilitates reflex swallowing from the pharynx and larynx in the rat.
+Physiol. Behav. 77, 321–325. doi: 10.1016/s0031-9384(02)00854-5
+
+Pacheco-Castilho, A. C., Miranda, R. P. C., Norberto, A. M. Q., Favoretto, D. B.,
+Rimoli, B. P., Alves, L. B. M., et al. (2022). Dysphagia is a strong predictor of death and
+functional dependence at three months post-stroke. Arq. Neuropsiquiatr. 80, 462–468.
+doi: 10.1590/0004-282x-anp-2021-0127
+
+Labeit, B., Ahring, S., Boehmer, M., Sporns, P., Sauer, S., Claus, I., et al. (2022).
+Comparison of simultaneous swallowing endoscopy and videofluoroscopy in neurogenic
+dysphagia. J. Am. Med. Dir. Assoc. 23, 1360–1366. doi: 10.1016/j.jamda.2021.09.026
+
+Pearson, W. G. Jr., Hindson, D. F., Langmore, S. E., and Zumwalt, A. C. (2013). Evaluating
+swallowing muscles essential for hyolaryngeal elevation by using muscle functional magnetic resonance imaging. Int. J. Radiat. Oncol. Biol. Phys. 85, 735–740. doi: 10.1016/j.
+ijrobp.2012.07.2370
+
+Labeit, B., Michou, E., Hamdy, S., Trapl-Grundschober, M., Suntrup-Krueger, S.,
+Muhle, P., et al. (2023). The assessment of dysphagia after stroke: state of the art and future
+directions. Lancet Neurol. 22, 858–870. doi: 10.1016/s1474-4422(23)00153-9
+
+Frontiers in Integrative Neuroscience
+
+10
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fnint.2026.1904681
+
+Pelletier, C. A., and Lawless, H. T. (2003). Effect of citric acid and citric acid-sucrose
+mixtures on swallowing in neurogenic oropharyngeal dysphagia. Dysphagia 18, 231–241.
+doi: 10.1007/s00455-003-0013-y
+
+Regan, J. (2020). Impact of sensory stimulation on Pharyngo-esophageal swallowing biomechanics in adults with dysphagia: a high-resolution manometry study. Dysphagia 35,
+825–833. doi: 10.1007/s00455-019-10088-9
+
+Pelletier, C. A., and Steele, C. M. (2014). Influence of the perceived taste intensity of
+chemesthetic stimuli on swallowing parameters given age and genetic taste differences in
+healthy adult women. J. Speech Lang. Hear. Res. 57, 46–56. doi:
+10.1044/1092-4388(2013/13-0005)
+
+Rhyu, M. R., Kim, Y., and Lyall, V. (2021). Interactions between chemesthesis and taste:
+role of TRPA1 and TRPV1. Int. J. Mol. Sci. 22. doi: 10.3390/ijms22073360
+
+Plonk, D. P., Butler, S. G., Grace-Martin, K., and Pelletier, C. A. (2011). Effects of chemesthetic stimuli, age, and genetic taste groups on swallowing apnea duration. Otolaryngol.
+Head Neck Surg. 145, 618–622. doi: 10.1177/0194599811407280
+
+Wang, J., Chang, E., and Jiang, Y. (2022). Effects of vitamin C stimulation on rehabilitation
+of dysphagia after stroke: a randomized trial. Eur. J. Phys. Rehabil. Med. 58, 558–564. doi:
+10.23736/s1973-9087.22.07337-3
+
+Pritchard, K. T., Hreha, K. P., and Hong, I. (2020). Dysphagia associated with risk of
+depressive symptoms among stroke survivors after discharge from a cluster of inpatient
+rehabilitation facilities. Swallowing Rehabil. 3, 33–44. doi: 10.31115/sr.2020.3.1.33
+
+Wu, M. R., Chen, Y. T., Li, Z. X., Gu, H. Q., Yang, K. X., Xiong, Y. Y., et al. (2022).
+Dysphagia screening and pneumonia after subarachnoid hemorrhage: findings from the
+Chinese stroke center alliance. CNS Neurosci. Ther. 28, 913–921. doi: 10.1111/cns.13822
+
+Qi, J., Hossain, M. Z., Ando, H., Roy, R. R., and Kitagawa, J. (2025). Purinergic signaling
+in swallowing reflex initiation: mechanisms and therapeutic implications for oropharyngeal dysphagia-a narrative review. Cells 14. doi: 10.3390/cells14221795
+
+Yang, J., Li, S., Fang, Y., Pan, F., Jiang, X., and Meng, D. (2026). Effects of cold and sour
+stimulation on surface electromyographic signals of swallowing muscles in healthy young
+adults. Dysphagia 41, 910–918. doi: 10.1007/s00455-026-10940-9
+
+Frontiers in Integrative Neuroscience
+
+Seeholzer, L. F., and Julius, D. (2024). Neuroendocrine cells initiate protective upper
+airway reflexes. Science 384, 295–301. doi: 10.1126/science.adh5483
+
+11
+
+frontiersin.org
+
+

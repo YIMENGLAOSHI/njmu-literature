@@ -1,0 +1,1125 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42518678），MEDLINE 只收录期刊论文
+# TITLE: From synaptic transmission to neural circuits: multilevel effects of stress on the hippocampus, bed nucleus of the stria terminalis, and paraventricular hypothalamic nucleus.
+# JOURNAL: Frontiers in systems neuroscience (2026)
+# DOI: 10.3389/fnsys.2026.1829622
+# AFFILIATIONS: Department of Physiology, Nanjing Medical University, Nanjing, China.
+# MATCHED: 沙莎(基础医学院/生理学系,high)
+
+TYPE Review
+PUBLISHED 06 July 2026
+DOI 10.3389/fnsys.2026.1829622
+
+OPEN ACCESS
+EDITED BY
+
+Nikolaus Maier,
+Charité University Medicine Berlin,
+Germany
+REVIEWED BY
+
+Carley Miller,
+University of Colorado Anschutz Medical
+Campus, United States
+Flávia Alves Verza,
+Universidade de São Paulo, Brazil
+*CORRESPONDENCE
+
+Sha Sha
+[email-redacted]
+RECEIVED 13 March 2026
+REVISED 16 June 2026
+ACCEPTED 17 June 2026
+PUBLISHED 06 July 2026
+CITATION
+
+Zhou H, Wang X and Sha S (2026) From
+synaptic transmission to neural circuits:
+multilevel effects of stress on the
+hippocampus, bed nucleus of the stria
+terminalis, and paraventricular
+hypothalamic nucleus.
+Front. Syst. Neurosci. 20:1829622.
+doi: 10.3389/fnsys.2026.1829622
+COPYRIGHT
+
+© 2026 Zhou, Wang and Sha. This is an
+open-access article distributed under
+the terms of the Creative Commons
+Attribution License (CC BY). The use,
+distribution or reproduction in other
+forums is permitted, provided the
+original author(s) and the copyright
+owner(s) are credited and that the
+original publication in this journal is
+cited, in accordance with accepted
+academic practice. No use, distribution
+or reproduction is permitted which does
+not comply with these terms.
+
+From synaptic transmission to
+neural circuits: multilevel effects
+of stress on the hippocampus,
+bed nucleus of the stria
+terminalis, and paraventricular
+hypothalamic nucleus
+Hongye Zhou 1,2, Xinyi Wang 1,3 and Sha Sha 1*
+Department of Physiology, Nanjing Medical University, Nanjing, China, 2Department of Stomatology,
+Nanjing Medical University, Nanjing, China, 3The First Clinical Medical College, Nanjing Medical
+University, Nanjing, China
+1
+
+The stress response is a non-specific adaptive physiological reaction that occurs
+when the organism is exposed to internal or external environmental stimuli,
+serving to maintain homeostatic balance. Its regulation involves highly complex
+neural mechanisms. The hippocampus, the bed nucleus of the stria terminalis
+(BNST), and the paraventricular hypothalamic nucleus (PVN) are key brain regions
+that play crucial roles in stress regulation. Focusing on the functional connectivity
+of the hippocampus-BNST-PVN neural circuit, this article systematically elucidates the multilevel effects of stress on synaptic transmission, synaptic plasticity,
+neural network integration, and related molecular mechanisms from microcosmic neurotransmitters to macroscopic neural circuits. These insights provide an
+important perspective for advancing our understanding of the neurobiological
+basis of stress and for developing new intervention strategies.
+KEYWORDS
+
+bed nucleus of the stria terminalis, hippocampus, paraventricular hypothalamic
+nucleus, stress, synaptic function
+
+1 Introduction
+Stress represents a critical adaptive response essential for maintaining physiological
+homeostasis, yet chronic or excessive stress exposure represents a major risk factor for widespread neuropsychiatric disorders, including anxiety, depression, post-traumatic stress disorder, and cognitive impairment. Mounting evidence indicates that stress profoundly reshapes
+brain structure, synaptic function, and neural circuit activity, particularly within limbic-hypothalamic networks that govern emotional processing and neuroendocrine output. Within this
+broader network, the hippocampus, bed nucleus of the stria terminalis (BNST), and paraventricular hypothalamic nucleus (PVN) constitute a key interconnected circuit involved in the
+sensing, integration, and coordination of stress responses through their regulation of the hypothalamic–pituitary–adrenal (HPA) axis and autonomic nervous system.
+The hippocampus mediates contextual and cognitive modulation of stress and provides
+negative feedback control over the HPA axis. The BNST serves as a key integrative hub for
+sustained anxiety and autonomic arousal, relaying limbic signals to the PVN. As the final
+
+Frontiers in Systems Neuroscience
+
+01
+
+frontiersin.org
+
+Zhou et al.
+
+10.3389/fnsys.2026.1829622
+
+neuroendocrine output node, the PVN initiates stress hormone
+release and coordinates systemic adaptation. Despite extensive
+research on individual structures, a systematic synthesis of how stress
+acts across synaptic, cellular, and circuit levels within the hippocampus-BNST-PVN network remains incomplete.
+This review focuses on the functional architecture and plastic
+changes of the hippocampus-BNST-PVN circuit under stress. We
+summarize anatomical connectivity, cellular subtypes, and synaptic
+transmission patterns, then outline stress-induced structural and
+functional plasticity, including dendritic remodeling, altered excitatory/inhibitory balance, and receptor-mediated molecular mechanisms. By integrating findings from synaptic transmission to neural
+circuit dynamics, this review aims to advance understanding of the
+neurobiological basis of stress and provide a theoretical foundation for
+identifying novel therapeutic targets for stress-related disorders.
+
+adrenocorticotropic hormone (ACTH; Grammatopoulos and
+Chrousos, 2002). ACTH binds to the melanocortin 2 receptor (MC2R)
+on the surface of adrenal cells, stimulating the biosynthesis and secretion of glucocorticoids in the adrenal glands (Chida et al., 2007), regulating blood glucose levels, enhancing the sensitivity of the
+cardiovascular system to catecholamines, inhibiting inflammatory
+responses, thereby overcoming the interference of stressors on
+homeostasis.
+The stress-activated SAM and HPA systems coordinate rapid and
+long-term responses to stress. SAM activation mediates acute “fightor-flight” responses and induces persistent transcriptional changes in
+central and peripheral tissues, modulating adrenergic receptor expression, intracellular signaling, and gene networks involved in synaptic
+plasticity (Kvetnansky et al., 2009). The HPA axis is generally considered to have a slower onset but longer duration, which can maintain
+the stability of the internal environment of the human body and
+induce physiological responses to adapt to external stimuli (Rasiah et
+al., 2023). However, glucocorticoids and mineralocorticoids from the
+HPA axis exert classical genomic effects via intracellular steroid receptors, producing sustained changes in synaptic function, neurogenesis,
+and stress reactivity, while also triggering rapid non-genomic actions
+that modulate neuronal excitability, synaptic transmission, and feedback within minutes (Joëls et al., 2008; Tasker and Herman, 2011).
+Both systems converge on hippocampal, BNST, and PVN circuits,
+shaping behavioral and physiological outcomes, and chronic dysregulation contributes to anxiety, hyperarousal, cognitive impairment,
+cardiovascular strain, and metabolic disturbances.
+
+2 The impact of stress on the organism
+2.1 A general overview of stress
+From a physiological perspective, stress is a systemic reaction
+triggered by the neuroendocrine system when the body encounters various internal and external environmental stimuli.
+Traditionally, stress was described as a non-specific response, suggesting that different stressors elicit a stereotyped physiological
+reaction involving activation of the hypothalamic–pituitary–adrenal (HPA) axis, stimulation of the sympathetic nervous system,
+and associated changes such as adrenal hypertrophy, thymic atrophy, and gastric ulceration. Nevertheless, this traditional definition represents an early simplified conceptualization and fails to
+integrate contemporary advances in stress neuroendocrinology.
+Cumulative modern evidence has revised this classical view, demonstrating that stress-induced neuroendocrine responses are not
+entirely non-specific. Instead, distinct stressor types can evoke
+unique neurochemical signatures, discrete physiological outputs,
+and differential recruitment of neural and neuroendocrine pathways (Agorastos and Chrousos, 2022). Generally, stressors can be
+categorized by their nature into physical stress from external environmental hazards, physiological stress derived from internal
+metabolic and homeostatic imbalance, and psychological–social
+stress induced by emotional and social challenges. Stress is also
+classified temporally into acute and chronic forms, which further
+diverge in neural circuit activation and endocrine profiling
+(McEwen, 2007).
+The physiological mechanism of stress involves two systems: the
+sympathetic-adrenal medulla (SAM) system and the hypothalamic–
+pituitary–adrenal (HPA) axis. As an “emergency system,” the SAM
+system assists the body in achieving the “fight-or-flight” response
+when facing acute threats. Regulated by the autonomic nervous
+system (ANS), it secretes norepinephrine and adrenaline, and triggers
+a series of reactions in the cardiovascular, respiratory, renal, and endocrine systems.
+The core neuroendocrine pathway of the stress response is the
+HPA axis (Tsigos and Chrousos, 2002). The PVN synthesizes and
+releases corticotropin-releasing hormone (CRH), which acts on CRH
+receptor type 1 (CRH-R1) in the anterior pituitary through the
+hypophyseal portal circulation to stimulate the release of
+Frontiers in Systems Neuroscience
+
+2.2 Effects of stress on systemic
+physiological functions
+Stress exerts dual effects on the body: moderate stress promotes
+adaptation, whereas intense or prolonged stress disrupts physiological
+homeostasis (McEwen, 2007). Acute stress activates the HPA axis,
+releasing cortisol, which mobilizes energy, suppresses non-essential
+systems, modulates immune metabolism via itaconate (Auger et al.,
+2024), inhibits reproduction through RFRP-3-mediated GnRH suppression (Rasiah et al., 2023; Mamgain et al., 2021), and regulates cardiovascular and inflammatory responses while providing anti-allergic,
+anti-toxic, and anti-shock effects (Black and Garbutt, 2002).
+Stress-induced dysregulation of the SAM system and HPA axis
+can activate the renin-angiotensin-aldosterone system (RAAS), as
+catecholamines and ACTH stimulate RAAS, with ACTH also promoting aldosterone synthesis and synergizing with RAAS to regulate
+homeostasis. Chronic co-activation of these pathways may result in
+persistent hypertension, vascular remodeling, renal strain, and metabolic disturbances (Correa et al., 2022; Golbidi et al., 2015; Terock et
+al., 2019). Acute stress activates the sympathetic nervous system and
+HPA axis, increasing cardiovascular output, redistributing blood, and
+enhancing brain stress sensitivity (do Vale et al., 2020; Joyner and
+Casey, 2015; Kim and Kim, 2023), while adrenaline via β-adrenergic
+signaling and angiotensin II drive cardiac inflammation, hypertrophy,
+fibrosis, and mitochondrial dysfunction (Dang et al., 2020; Liu et al.,
+2022, 2023). Chronic stress sustains these pathways, promoting water
+and sodium retention, hypertension, remodeling, and heart failure
+(Golbidi et al., 2015).
+Acute stress transiently enhances immunity by promoting inflammatory factors, activating natural killer cells and macrophages, and
+02
+
+frontiersin.org
+
+Zhou et al.
+
+10.3389/fnsys.2026.1829622
+
+recruiting white blood cells via corticosterone and adrenaline (Alotiby,
+2004), whereas chronic stress impairs immune function, inhibits lymphocyte proliferation, disrupts cytokine balance, and, through prolonged glucocorticoid exposure, induces GR desensitization,
+hippocampal dendritic atrophy, and deficits in memory and emotional
+regulation (Dhabhar, 2014; Kim and Kim, 2023).
+In summary, acute stress activates the HPA axis and sympathetic
+nervous system, releasing cortisol, adrenaline, and norepinephrine to
+enhance cardiovascular output, glucose availability, respiration, and
+muscle perfusion, facilitating adaptive responses to immediate threats.
+Chronic stress, however, sustains these hormonal and sympathetic
+activations, leading to impairments in cardiovascular function, cognition, emotional regulation, and other systems, producing widespread
+negative effects.
+
+2.3 Effects of stress on the structure and
+function of the nervous system
+
+Beyond neurons, stress also induces glial-cell-mediated neuroinflammation. When peripheral inflammatory stimuli arise, circulating
+cytokines cross the blood–brain barrier or relay inflammatory signals
+to the CNS through vagal afferent pathways (Garcia-Dominguez,
+2026). This triggers microglial release of inflammation-related cytokines, which diffuse through cerebrospinal fluid or interstitial fluid in
+the brain, subsequently activating indoleamine 2,3-dioxygenase
+(IDO). IDO-dependent tryptophan metabolites act as NMDA receptor agonists, enhancing glutamatergic synaptic transmission and
+inducing depressive-like behaviors (Walker et al., 2014). Finally,
+chronic stress can produce long-lasting effects on brain function by
+altering gene expression through epigenetic modifications. Evidence
+from early-life adversity studies shows that early stress induces DNA
+methylation of exon 17 of the glucocorticoid receptor (GR) promoter
+region in rats, as well as the exon 1F variant of the human GR gene,
+leading to increased HPA axis sensitivity to stress (Turecki and
+Meaney, 2016).
+
+2.3.1 Effects of stress on the central nervous
+system
+
+2.3.2 Effects of stress on the peripheral nervous
+system and emotional regulation
+
+The response of the nervous system to stress depends on the interaction between the central nervous system (CNS) and the
+ANS. Correspondingly, both acute and chronic stress exert varying
+degrees of influence on the structure and function of the nervous
+system. Studies have shown that stress affects the CNS through multiple aspects, including neuronal plasticity, neuroendocrinology, neuroinflammation, and epigenetics (Yuan et al., 2023). Relevant hormones
+or neuroendocrine factors produced by stress act on the nervous
+system, leading to changes in the structure and density of neural networks, thereby affecting neural function and altering brain structure.
+Research indicates that steroids, glutamate, and brain-derived neurotrophic factor (BDNF) can all mediate changes in neuronal structure.
+For example, glutamate and NMDA receptors in the prefrontal cortex
+(PFC) are involved in the process of dendritic proliferation and atrophy
+induced by stress, and inhibiting NMDA receptors can block dendritic
+remodeling caused by chronic stress (McEwen et al., 2016).
+Studies investigating neural plasticity demonstrate that chronic
+stress triggers dendritic atrophy and suppressed neuronal activity
+within the hippocampus and prefrontal cortex (PFC), whereas it facilitates dendritic proliferation and heightened neuronal firing in the
+amygdala (McEwen et al., 2016; Roozendaal et al., 2009). As a core
+brain region governing affective processing, the amygdala primarily
+mediates fear and anxiety modulation. Acute stress transiently elevates
+amygdala activity to facilitate rapid emergency coping; nevertheless,
+persistent chronic stress drives pathological amygdalar overactivation,
+which further precipitates anxiety- and fear-related affective disorders
+(Zhang et al., 2021). In addition, the PFC is closely related to emotional regulation and self-control ability (van de Poll et al., 2023;
+Awasthi et al., 2020). Chronic stress-induced PFC atrophy impairs its
+top-down regulatory capacity over emotion and behavioral output,
+rendering individuals prone to impulsivity and affective lability under
+stressful challenges. On the other hand, the hippocampus is an essential component of the negative feedback loop of the HPA axis. Stress
+downregulates the function of the hippocampus, resulting in negative
+feedback inhibition of the HPA axis (Mika et al., 2012; Cole et al.,
+2022). Sustained activation of the HPA axis can disrupt the rhythm of
+cortisol secretion and even cause exhaustion of HPA axis function
+(Herman et al., 2016).
+
+Stress also exerts multiple effects on the peripheral nervous
+system. First, stress can cause autonomic imbalance, in which continuous activation of the sympathetic nervous system via the SAM
+axis and inhibition of the parasympathetic system (particularly the
+vagus nerve) result in elevated resting heart rate, reduced heart rate
+variability (HRV), and increased baseline blood pressure (Thayer and
+Lane, 2009; Bonaz et al., 2017). Second, stress negatively regulates the
+enteric nervous system and alters gut permeability and microbiota
+composition through the brain–gut axis, thereby affecting gastrointestinal function—providing the neural basis for stress-related digestive disturbances (Mayer et al., 2014). Finally, chronic stress can lower
+pain thresholds, amplify pain perception, and lead to chronic widespread pain (such as fibromyalgia). The mechanism is associated with
+central sensitization (e.g., increased excitability of dorsal horn neurons) and dysfunction in descending pain-modulation pathways
+(Jennings et al., 2014).
+Although stress can improve the brain’s sensitivity and attention
+to emotional stimuli, it can also impair emotional regulation ability,
+cause negative emotions such as anxiety and depression, and even
+lead to stress-related emotional disorders. Positive emotional regulation is often accompanied by activation of the prefrontal cortex and
+hippocampus and decreased activation of the amygdala. In contrast,
+stress-exposed subjects often show enhanced activation of the amygdala and weakened activation of the prefrontal cortex and hippocampus. On this basis, chronic stress (including early-life stress) often
+leads individuals to adopt negative regulation strategies such as suppression and avoidance in daily life, and these two strategies have a
+strong positive correlation with psychological disorders such as
+depression and anxiety (Conduah et al., 2025). Similarly, chronic
+variable stress (CVS), a classic preclinical rodent model featuring
+intermittent exposure to diverse unpredictable mild stressors, drives
+animals subjected to recurrent unavoidable physical, social and psychological challenges to develop robust depressive-like behavioral
+phenotypes (Rasiah et al., 2023).
+Studies indicate that the effects of stress on the nervous system
+and their underlying mechanisms are associated with abnormal glialcell function (Rana et al., 2021). Under chronic stress, dopaminergic
+projections from the ventral tegmental area (VTA) to the nucleus
+
+Frontiers in Systems Neuroscience
+
+03
+
+frontiersin.org
+
+Zhou et al.
+
+10.3389/fnsys.2026.1829622
+
+accumbens (NAc) are diminished in depressed individuals, reducing
+the experience and motivation related to reward, leading to anhedonia. Impairment of astrocytic function can cause abnormal glutamatergic signaling in the NAc. In the brains of patients with
+stress-induced depression, astrocytes show structural atrophy, reduced
+numbers, and functional dysregulation, weakening their support for
+neurons and leading to neuronal atrophy and loss, together with
+reduced release of ATP which result in purinergic-signaling imbalance. In addition, it has been found that reductions in glutamate transporter (GLT-1) levels among the patients impair glutamate clearance,
+increasing synaptic glutamate concentrations, which further contributes to PFC and hippocampal volume loss and ultimately produces
+depressive-like behaviors (Cao et al., 2013; Sanacora et al., 2012;
+Tynan et al., 2013). Microglia, the resident immune cells of the brain,
+release pro-inflammatory cytokines (such as IL-1β and TNF-α) upon
+stress activation. These cytokines suppress BDNF expression, disrupt
+monoamine metabolism, impair neuroplasticity, and directly induce
+sickness behaviors such as anhedonia and social withdrawal (Wohleb
+et al., 2016).
+
+moleculare (O-LM) interneurons, which mediate distinct inhibitory
+patterns in hippocampal microcircuits. Specifically, basket cells
+serve as perisomatic-targeting interneurons that regulate the overall
+firing of pyramidal neurons, while bistratified cells and O-LM cells
+are typical dendrite-targeting interneurons that modulate dendritic
+synaptic integration (Chauhan et al., 2021; Graves et al., 2012;
+Müller and Remy, 2014). Collectively, these various neuronal types
+form intricate microcircuits via compartment-specific inhibition:
+perisomatic and dendritic-targeted interneurons mediate feedforward and feedback inhibitory loops to tune pyramidal cell excitability, thereby regulating synaptic plasticity for memory formation
+and storage (Müller and Remy, 2014).
+
+3.2 BNST: subregions and neuronal
+characteristics
+The bed nucleus of the stria terminalis (BNST) is located in the
+basal forebrain and can be divided into multiple subregions according
+to cell structure, neurochemistry, and connection patterns. In rodents,
+the bed nucleus of the stria terminalis (BNST) is anatomically subdivided into dorsal and ventral regions. The dorsal part mainly includes
+the dorsal BNST (dBNST) and dorsolateral BNST (dlBNST), which
+are rich in CRH-expressing neurons. The ventral part mainly includes
+the ventral BNST (vBNST), ventrolateral BNST (vlBNST), and oval
+nucleus BNST (ovBNST), which are rich in neurons expressing neuropeptides such as Vasopressin and Orexin, and are closely related to
+reproductive behavior, social behavior, and reward systems (Dong and
+Swanson, 2001). Unlike in rodents, human BNST subdivisions are less
+clearly demarcated at the microscopic level due to limitations in imaging and histology. Based on postmortem and neuroimaging studies,
+the BNST in humans is commonly described as comprising anterolateral, anteromedial, and posterior divisions, each containing heterogeneous populations of neurons, including GABAergic and peptidergic
+cells. The human BNST is involved in stress and anxiety regulation,
+autonomic control, and integration of emotional and social information, paralleling to functions observed in rodent BNST subregions
+(Avery et al., 2016).
+Based on neurotransmitter synthesis, BNST neurons can be classified into glutamatergic neurons and GABAergic neurons, and the
+relative proportions of these neuron types vary across subregions. The
+majority of BNST neurons are GABAergic (∼97%) with a very small
+glutamatergic population (∼3%; Kudo et al., 2012), among these, the
+vBNST contains the highest number of glutamatergic neurons; in the
+vlBNST, approximately 80% of neurons are GABAergic projection
+neurons or local interneurons, while only about 20% are glutamatergic
+projection neurons (Ortiz-Juza et al., 2021). Additionally, neurons in
+different BNST subregions display considerable morphological diversity. A study in rats showed that in the juxtacapsular nucleus of the
+BNST, most neurons are small, spiny, and predominantly bipolar. In
+the ovBNST, 10 additional neuronal types have been identified,
+including oval-shaped, fusiform, and polygonal neurons, which may
+include both projection neurons and local interneurons. In the human
+BNST, various morphologies have also been observed, including fusiform, triangular, medium-sized, and small basket-like neurons.
+Compared with rodents, neurons in the anterolateral BNST of primate
+exhibit longer dendritic lengths and greater dendritic branching, suggesting that individual neurons receive a broader diversity of input
+signals (van de Poll et al., 2023).
+
+3 Structure and function of the
+hippocampus, BNST and PVN
+3.1 Hippocampus: anatomy and cellular
+components
+The hippocampus is part of the temporal lobe system and is
+located beneath the cerebral cortex, along the inferior horn and
+medial wall of the lateral ventricle. Its anterior end is enlarged and
+called the hippocampal foot, the upper part is prominent as the hippocampal digit, and the posterior end is deeply curled with the hippocampal fissure, and the lower wall of the hippocampal fissure forms
+the hippocampal gyrus (Schultz and Engelhardt, 2014).
+Anatomically, the human hippocampus is divided into four sectorial subregions—CA1, CA2, CA3, and CA4—based on cellular
+morphology and cortical development, with each subregion performing distinct cognitive functions. CA1 plays a critical role in
+memory processes; CA2 is involved in the storage and encoding of
+spatial information; and CA3 is responsible for associating stimulus–pattern matching with prior experiences (Cherubini and Miles,
+2015; Chauhan et al., 2021). Across humans and laboratory rodents,
+the hippocampal formation displays a highly conserved but subfield-specific laminar organization. Although the alveus, stratum
+oriens, stratum pyramidale, stratum radiatum, and stratum lacunosum-moleculare are common features across most hippocampal
+subfields, the stratum lucidum is largely confined to CA3, with a
+less prominent presence in CA2, and is absent from CA1 and the
+subiculum. At the cellular level across mammalian species, hippocampal neurons are grouped into two principal classes: glutamatergic principal pyramidal neurons and heterogeneous non-principal
+interneurons. Soma of nearly all pyramidal neurons resides within
+the stratum pyramidale. In contrast to the relatively well-defined
+principal excitatory neuron populations of the hippocampus,
+GABAergic interneurons display prominent subtype diversification,
+encompassing basket cells, bistratified cells, and oriens lacunosum
+
+Frontiers in Systems Neuroscience
+
+04
+
+frontiersin.org
+
+Zhou et al.
+
+10.3389/fnsys.2026.1829622
+
+3.3 PVN: organization and functional
+regulation
+
+hypothalamic regions, which in turn send projections to the PVN to
+regulate its function. On the one hand, the hippocampus, BNST, and
+PVN participate in mediating endocrine stress responses by regulating
+the function of the HPA axis (Myers et al., 2013). Downstream of the
+BNST, within the anterior BNST, corticotropin-releasing hormone
+(CRH) neurons in subregions such as the dorsomedial and fusiform
+nuclei project to the medial parvocellular region of the PVN
+(PVNmp). GABAergic neurons in the dorsomedial and magnocellular
+nuclei project to the PVN to inhibit the hypothalamic activity, while
+glutamatergic neuron populations in the anteroventral nucleus exert
+excitatory effects on the PVN (Maita et al., 2022). In the posterior
+BNST, GABAergic neuron populations in the principal nucleus also
+project to the PVNmp, participating in suppressing HPA axis
+responses to stress. Notably, rodents share highly conserved brain
+structural and functional neural connectivity with humans, especially
+in the above-mentioned limbic-BNST-hypothalamic-PVN circuit,
+which provides a solid anatomical foundation for applying rodent
+models to explore the neural regulatory mechanism of HPA axis activity (Xu et al., 2022).
+Upstream, the principal nucleus of the BNST receives extensive
+inputs from multiple limbic regions. For example, the medial amygdala excites the HPA axis through GABA-GABA disynaptic inhibition
+at the level of the PVN, whereas stimulation of the hippocampus (ventral subiculum) inhibits the principal nucleus, thereby suppressing
+PVN activity and inhibiting the HPA axis (Choi et al., 2007; Cole et
+al., 2022). On the other hand, the BNST also regulates physiological
+stress responses through its connection with the PVN. The BNST is
+associated with descending autonomic outputs and ascending visceral
+sensory inputs. The oval nucleus of the dorsal BNST is involved in
+pre-autonomic signal transmission, while the ventral BNST receives
+dense noradrenergic signals from the brainstem nuclei of the nucleus
+tractus solitarius and the ventrolateral medulla, and is primarily
+responsible for visceral sensory processing. This ventral BNST subnucleus (fu/av) mainly projects directly and densely to the PVN via
+CRH neurons, thereby modulating physiological responses to stress
+(Sibbach et al., 2023; Myers et al., 2013).
+
+The paraventricular nucleus of the hypothalamus (PVN), located
+dorsolateral to the third ventricle, is a central hub for neuroendocrine
+and autonomic regulation in both rodents and humans. In rodents,
+PVN neurons are classically divided into magnocellular and parvocellular populations. Magnocellular neurons synthesize oxytocin (OT)
+and vasopressin (VP), projecting to the posterior pituitary for systemic hormone release, while collateral projections reach extrahypothalamic targets, including the hippocampus, amygdala, nucleus
+accumbens, lateral septum, and locus coeruleus, influencing stress,
+reward, and social behaviors. Parvocellular neurons modulate autonomic output and anterior pituitary function via projections to the
+median eminence and brainstem. In humans, PVN neurons display a
+similar magnocellular/parvocellular organization, with magnocellular
+cells releasing OT and VP systemically and parvocellular cells regulating neuroendocrine and autonomic processes. However, direct extrahypothalamic projections are less well characterized in humans, and
+functional evidence largely derives from neuroimaging and postmortem studies. Despite these anatomical differences, the human PVN
+similarly contributes to stress regulation, autonomic homeostasis,
+fluid balance, and social–emotional processing (Harding et al., 1995;
+Goel et al., 2024).
+Parvocellular neurons are further divided into parvocellular neurosecretory cells (PNCs) and non-neurosecretory parvocellular preautonomic neurons (PANs). PNCs synthesize hypophysiotropic
+hormones—including corticotropin-releasing hormone (CRH), thyrotropin-releasing hormone (TRH), gonadotropin-releasing hormone
+(GnRH), and somatostatin—and project to the median eminence,
+where they release these hormones into the hypophyseal portal
+system. PANs, on the other hand, project primarily to autonomic centers in the brainstem and spinal cord to regulate sympathetic and
+parasympathetic output. These target regions include the nucleus tractus solitarii (NTS), the rostral ventrolateral medulla (RVLM), and the
+intermediolateral column (IML) of the spinal cord. In the rat brain,
+magnocellular neuron somata are located laterally within the PVN,
+while parvocellular neuron somata are located medially; in the mouse
+brain, this arrangement is reversed. The dendrites of these neuronal
+populations do not remain segregated but intermingle extensively,
+enabling multiple modes of intra-nuclear communication (Rasiah et
+al., 2023).
+
+4.1.2 Extra-limbic connections and brainstem
+inputs to the PVN
+In addition to the aforementioned neural circuits, there are extensive connections between the BNST and other brain regions. The ventral BNST innervates the ventral tegmental area (VTA), and
+stimulating GABAergic projections can inhibit VTA-GABAergic neurons, leading to anxiolytic-like behaviors, while stimulating glutamatergic projections results in anxiogenic behaviors in mice (Jennings et
+al., 2013). The input and output regions of the anterolateral BNST are
+similar. The primary outputs related to stress and anxiety functions
+include specific regions of the cerebral cortex, amygdala, hypothalamus and thalamus, basal ganglia, and midbrain/hindbrain autonomic
+centers, which include GABAergic and glutamatergic projections.
+Among the input sites, the basolateral amygdala (BLA), PFC, hippocampus, and PVN mainly provide glutamatergic inputs, while the
+central amygdala (CeA), medial amygdala (MeA), and NAc mainly
+provide GABAergic inputs (van de Poll et al., 2023).
+The relay sites for indirect projections from forebrain limbic
+regions to the PVN include not only the BNST but also the dorsomedial hypothalamus (DMH) and medial preoptic area (mPOA), both of
+which provide predominantly inhibitory inputs to the PVN (Myers et
+
+4 Effects of stress on the
+hippocampus-BNST-PVN neural circuit
+and the underlying mechanisms
+4.1 The hippocampus-BNST-PVN neural
+circuit
+4.1.1 Direct projections and regulatory logic of
+the core circuit
+Research on rodents has found that forebrain limbic regions such
+as the hippocampus, amygdala, and medial prefrontal cortex project
+nerve fibers to basal forebrain regions such as the BNST or internal
+Frontiers in Systems Neuroscience
+
+05
+
+frontiersin.org
+
+Zhou et al.
+
+10.3389/fnsys.2026.1829622
+
+al., 2013). In addition to these forebrain pathways, the PVN receives
+substantial catecholaminergic innervation from medullary cell groups,
+particularly those within the nucleus of the solitary tract (NTS) and
+ventrolateral medulla. The anatomically distinct parabrachial nucleus
+(PBN), which maintains reciprocal connections with the NTS, contributes primarily non-catecholaminergic signaling. Together with the
+DMH and BNST, the PBN represents an important component of the
+excitatory network regulating PVN CRH neuron activity and HPA
+axis responses to stress (Kaur et al., 2013; Ulrich-Lai and Herman,
+2009). In addition, the median raphe nucleus and dorsal raphe nucleus
+provide serotonergic projections to CRH neurons in the
+PVN. Activation of 5-HT2C receptors stimulates PVN CRH and
+increases ACTH release. Three circumventricular organs (CVOs), the
+subfornical organ (SFO), organum vasculosum of the lamina terminalis, and area postrema, detect chemical inputs in the systemic circulation and project to the PVN (Ulrich-Lai and Herman, 2009). The
+CRH neurons in the PVN mainly project to the median eminence to
+initiate neuroendocrine responses (Rasiah et al., 2023). Overall, the
+hippocampus-BNST-PVN circuit represents a highly interconnected
+network through which limbic and hypothalamic regions converge to
+modulate both neuronal excitability and endocrine output
+under stress.
+
+Acute and chronic stress can also inhibit hippocampal neurogenesis
+and reduce newborn cell survival via excessive HPA axis activation
+and elevated circulating glucocorticoids; these detrimental outcomes
+are partly mediated by functional changes in dentate granule neurons
+coupled with aberrant NMDA receptor signaling. In contrast, environmental and behavioral interventions including physical exercise
+and social enrichment effectively reverse stress-induced impairments
+by boosting the synthesis and secretion of neurotrophic factors (Parul
+et al., 2021; Schoenfeld and Gould, 2012). Functionally, stress impairs
+long-term potentiation (LTP) and enhances long-term depression
+(LTD), leading to deficits in synaptic plasticity, learning, and memory
+(Kim and Diamond, 2002). Together, these findings indicate that stress
+regulation is not uniform across the hippocampus but relies on specialized ventral subregional outputs, specific cell types, and dynamic
+structural and functional plasticity, forming a central node within the
+hippocampus–BNST–PVN stress circuitry.
+
+4.2.2 Stress-induced plasticity in the BNST and
+PVN
+In contrast to the hippocampus, chronic stress typically enhances
+dendritic spine proliferation and neuronal excitability in the
+BNST. Chronic restraint stress increases BNST volume and dendritic
+arborization, promoting avoidance behavior in male rats (McEwen,
+2007; Pêgo et al., 2008), and various chronic stress models upregulate
+glutamate, GABA, and NMDA receptors, altering postsynaptic
+responses and synaptic efficacy (Maita et al., 2022). The ovBNST, composed predominantly of CRF-positive GABAergic neurons, exhibits
+increased excitability under stress through modifications of LTP firing
+rates, postsynaptic currents, and resting membrane potentials via PKA
+and PACAP pathways, leading to persistent CRF expression and
+changes in CRFR expression. These adaptations enhance inhibitory
+projections to the anterodorsal BNST, disinhibiting the PVN and activating the HPA axis (Hu et al., 2020; Maita et al., 2022).
+The PVN itself exhibits both neuroendocrine and synaptic plasticity under stress. Acute stress increases VP mRNA expression, and VP
+acts as an ACTH secretagogue to activate the HPA axis and stimulate
+corticosterone release (Bartanusz et al., 1993). Corticosterone, in turn,
+exerts negative feedback by modulating PVN neuron excitability and
+CRH synthesis through alterations in membrane currents, endocannabinoid (eCB), and CB1R-mediated presynaptic inhibition (Kim et
+al., 2019). Stress dynamically modulates PVN synapses: acute stress
+induces short-term potentiation in glutamatergic synapses and LTP in
+GABAergic synapses, whereas elevated corticosterone promotes LTD
+through enkephalin-mediated μ-opioid receptor signaling (DosSantos et al., 2023; Grammatopoulos and Chrousos, 2002; Yamaguchi
+et al., 2024). Chronic stress increases glutamatergic input and weakens
+GABAergic inhibition in PVN CRH neurons, elevating excitatory
+drive and impairing HPA axis negative feedback (Bains et al., 2015;
+Rasiah et al., 2023). Early life stress further primes CRH neurons
+toward spontaneous activity, independent of excitatory input (Rasiah
+et al., 2023).
+
+4.2 Stress-induced plasticity and molecular
+mechanisms in the
+Hippocampus-BNST-PVN circuit
+4.2.1 Stress-induced structural and functional
+plasticity in the hippocampus
+The hippocampus-BNST-PVN circuit, a central pathway mediating stress responses, is largely driven by projections from the subiculum, the principal output region of the hippocampus. The ventral
+subiculum, in particular, serves as a major conduit for conveying hippocampal information to limbic and hypothalamic structures, including the BNST and hypothalamic nuclei that regulate HPA axis activity
+(O’Mara, 2006; Lee et al., 2019). Functionally, the hippocampus exhibits a pronounced dorsal–ventral specialization: the ventral hippocampus is primarily involved in emotional and stress-related processing,
+whereas dorsal regions contribute more to spatial and mnemonic
+functions (O’Mara, 2006; Kim et al., 2015). Within the ventral hippocampus, diverse pyramidal neuron subtypes—including burstspiking pyramidal cells—are differentially distributed along the
+proximal–distal axis from CA1 into the subiculum, contributing to
+output specificity (Kim and Spruston, 2012). Burst-firing neurons are
+more prevalent in the distal subiculum, supporting specialized encoding and transmission of stress-related signals to downstream limbic
+and reward circuits (Jarsky et al., 2008). Chronic stress paradigms,
+such as social defeat, selectively increase the proportion of strongly
+bursting neurons in the ventral subiculum, linking stress exposure to
+altered firing patterns in hippocampal outputs (Lee et al., 2019).
+In addition to these subregion- and cell-type-specific features, the
+hippocampus exhibits pronounced plasticity in response to stress.
+Chronic stress induces dendritic atrophy in CA3 and dentate gyrus
+neurons and spine loss in CA1 pyramidal cells, while restraint and
+multimodal stress reduce synapse numbers in CA3 (Christian et al.,
+2011; Magariños et al., 1997); multimodal stress alone significantly
+diminishes dorsal CA1 synapses and alters connectivity, weakening
+projections to the septum and thalamus while enhancing amygdala
+and BNST connections (Maras et al., 2014; McEwen et al., 2016).
+Frontiers in Systems Neuroscience
+
+4.2.3 Corticosteroid and neurotransmitter
+receptor-mediated mechanisms
+Hippocampal and hypothalamic corticosteroid receptors mediate
+both basal and stress-induced HPA axis activity. Mineralocorticoid
+receptors (MR) in the hippocampus stabilize CA1 excitability, while
+glucocorticoid receptors (GR) inhibit CA1 excitatory output during
+06
+
+frontiersin.org
+
+Zhou et al.
+
+10.3389/fnsys.2026.1829622
+
+acute stress and regulate HPA negative feedback in hypothalamic
+CRH neurons. Cortisol exerts its effects through both genomic and
+non-genomic GR signaling pathways. Rapid non-genomic GR activation can engage eCB signaling, which suppresses presynaptic glutamate release and contributes to stress-related synaptic modulation (Di
+et al., 2003). In contrast, chronic stress and HPA axis dysregulation
+have been associated with reduced GR expression and impaired glucocorticoid feedback sensitivity in PVN neurons (Herman et al., 2016;
+Rasiah et al., 2023).
+Glutamate and GABA receptors further shape synaptic plasticity.
+Ionotropic (NMDAR, AMPAR, KAR) and metabotropic (mGluRs)
+glutamate receptors mediate fast and slow excitatory signaling, respectively, and acute stress increases NMDAR/AMPAR ratios in PVN
+parvocellular neurons, enhancing synaptic sensitivity (Reiner and
+Levitz, 2018; Kuzmiski et al., 2010). Chronic stress upregulates NMDA
+receptors in the BNST, increases glutamatergic PVN inputs, and
+impairs eCB-mediated inhibition, leading to excessive HPA axis activation (Maita et al., 2022). GABAA and GABAB receptors mediate
+inhibitory tone; chronic stress alters GABAA receptor subunit composition and functional synapse distribution in the BNST and PVN,
+reducing inhibitory efficacy despite increased total synapse number
+(Gao et al., 2017; Hewitt et al., 2009; Maita et al., 2022).
+
+chronic stress, which may contribute to sex-specific behavioral outcomes such as anxiety, fear processing, and stress coping (Bangasser
+and Valentino, 2014; McCarthy et al., 2012). Moreover, the BNST
+shows marked sexual dimorphism in size, neuronal composition, and
+hormone receptor expression, which underlies its differential regulation of stress and autonomic circuits in males versus females (Crestani
+et al., 2013; Chung et al., 2002).
+
+5 Summary
+Accumulating evidence suggests that stress-induced alterations in
+hippocampal, BNST, and PVN circuits contribute to both neuropsychiatric and systemic consequences of chronic stress. Changes
+observed across these regions, including impaired hippocampal synaptic plasticity, altered BNST excitability, and dysregulated CRH signaling, are associated with disruptions in HPA-axis regulation. During
+acute stress, PVN neuronal activity is transiently enhanced and subsequently constrained by glucocorticoid-mediated negative feedback,
+whereas chronic stress is frequently associated with prolonged PVN
+activation and impaired feedback regulation, although the magnitude
+and persistence of these effects depend on the stress paradigm and
+experimental context. Available data support the view that such circuit-level adaptations contribute to stress-related phenotypes, including anxiety, depression, and PTSD (Figure 1) (Lebow and Chen, 2016;
+Zheng et al., 2026).
+Evidence from both clinical and preclinical studies further suggests that stress-related disorders are accompanied by distinct, but
+partially overlapping, alterations in HPA-axis function. In PTSD,
+altered cortisol dynamics and stress responsivity have been associated with changes in BNST activity and HPA-axis regulation,
+
+4.2.4 Sexually dimorphic effects of stress on the
+hippocampus-BNST circuit
+Importantly, stress exerts pronounced sexually dimorphic effects
+on the brain, particularly within the hippocampus–BNST circuit. Both
+regions exhibit sex-dependent differences in synaptic physiology, connectivity, and stress responsiveness. For instance, male and female
+rodents display divergent patterns of dendritic remodeling, spine density changes, and excitatory/inhibitory synaptic balance in response to
+
+FIGURE 1
+
+Differential effects of acute and chronic stress on the hippocampus-BNST-PVN circuit and HPA axis regulation. Schematic illustration of the neural and
+endocrine adaptations induced by acute and chronic stress. Under acute stress, transient alterations in hippocampal synaptic plasticity, moderate
+activation of the bed nucleus of the stria terminalis (BNST), and a temporary increase in paraventricular nucleus (PVN) excitability promote
+corticotropin-releasing hormone (CRH) release and transient activation of the hypothalamic–pituitary–adrenal (HPA) axis, resulting in increased
+adrenocorticotropic hormone (ACTH) and cortisol secretion. Intact negative-feedback regulation mediated by the hippocampus, BNST, and PVN
+subsequently restores HPA axis homeostasis. In contrast, chronic stress induces persistent hippocampal synaptic dysfunction, dendritic atrophy, and
+reduced neurogenesis, accompanied by increased BNST excitability, elevated CRH signaling, receptor upregulation, and sustained PVN hyperexcitability
+with feedback resistance. Reduced hippocampal glutamatergic output and impaired BNST-mediated GABAergic inhibition weaken negative-feedback
+control of the HPA axis, leading to prolonged CRH secretion, HPA axis dysregulation, and increased vulnerability to neuropsychiatric disorders.
+
+Frontiers in Systems Neuroscience
+
+07
+
+frontiersin.org
+
+Zhou et al.
+
+10.3389/fnsys.2026.1829622
+
+Funding
+
+although the direction and magnitude of these effects vary across
+studies (Awasthi et al., 2020; Lebow and Chen, 2016; Petranu et al.,
+2024). In major depressive disorder, hippocampal atrophy and
+impaired hippocampal regulation of stress-responsive circuits have
+been linked to enhanced HPA-axis activity in some patient populations and experimental models (Cole et al., 2022; Grace and
+Uliana, 2026). Chronic disturbances in glucocorticoid signaling are
+also associated with systemic consequences, including altered adipose tissue distribution, hair growth abnormalities, and reduced
+bone density (Choi et al., 2021; Epel et al., 2000; Weinstein et
+al., 1998).
+Importantly, pharmacological interventions targeting stressrelated neuroendocrine pathways, such as CRHR1 antagonists,
+have shown potential to alleviate affective symptoms in preclinical
+studies. In contrast, the beneficial effects of dapagliflozin may
+involve broader metabolic, inflammatory, and neuroendocrine
+mechanisms rather than direct normalization of CRH or glucocorticoid signaling (Wu and Zetter, 2022). Together, these findings
+are consistent with the view that stress-induced synaptic and circuit remodeling contributes to the pathophysiology of stressrelated disorders and may represent a target for therapeutic
+intervention.
+
+The author(s) declared that financial support was not received for
+this work and/or its publication.
+
+Conflict of interest
+The author(s) declared that this work was conducted in the
+absence of any commercial or financial relationships that could be
+construed as a potential conflict of interest.
+
+Generative AI statement
+The author(s) declared that Generative AI was not used in the
+creation of this manuscript.
+Any alternative text (alt text) provided alongside figures in this
+article has been generated by Frontiers with the support of artificial
+intelligence and reasonable efforts have been made to ensure accuracy,
+including review by the authors wherever possible. If you identify any
+issues, please contact us.
+
+Publisher’s note
+
+Author contributions
+
+All claims expressed in this article are solely those of the authors
+and do not necessarily represent those of their affiliated organizations,
+or those of the publisher, the editors and the reviewers. Any product
+that may be evaluated in this article, or claim that may be made by its
+manufacturer, is not guaranteed or endorsed by the publisher.
+
+HZ: Writing – review & editing, Conceptualization, Investigation.
+XW: Investigation, Software, Writing – review & editing. SS:
+Conceptualization, Writing – original draft, Writing – review &
+editing.
+
+References
+Agorastos, A., and Chrousos, G. P. (2022). The neuroendocrinology of stress: the stressrelated continuum of chronic disease development. Mol. Psychiatry 27, 502–513. doi:
+10.1038/s41380-021-01224-9
+
+Chauhan, P., Jethwa, K., Rathawa, A., Chauhan, G., and Mehra, S. (2021). “The Anatomy
+of the Hippocampus,” in Cerebral Ischemia, ed. R. Pluta (Brisbane: Exon
+Publications), 17–30.
+
+Alotiby, A. (2004). Immunology of stress: a review article. J. Clin. Med. 13:6394. doi:
+10.3390/jcm13216394
+
+Cherubini, E., and Miles, R. (2015). The Ca3 region of the hippocampus: how is it? What
+is it for? How does it do it? Front. Cell. Neurosci. 9:19. doi: 10.3389/fncel.2015.00019
+
+Auger, J. P., Zimmermann, M., Faas, M., Stifel, U., Chambers, D., Krishnacoumar, B., et al.
+(2024). Metabolic rewiring promotes anti-inflammatory effects of glucocorticoids. Nature
+629, 184–192. doi: 10.1038/s41586-024-07282-7
+
+Chida, D., Nakagawa, S., Nagai, S., Sagara, H., Katsumata, H., Imaki, T., et al. (2007).
+Melanocortin 2 receptor is required for adrenal gland development, steroidogenesis, and
+neonatal gluconeogenesis. Proc. Natl. Acad. Sci. USA 104, 18205–18210. doi: 10.1073/
+pnas.0706953104
+
+Avery, S. N., Clauss, J. A., and Blackford, J. U. (2016). The human BNST: functional role
+in anxiety and stress. Neuropsychopharmacology 39, 221–233. doi: 10.1038/npp.2015.185
+
+Choi, D. C., Furay, A. R., Evanson, N. K., Ostrander, M. M., Ulrich-Lai, Y. M., and
+Herman, J. P. (2007). Bed nucleus of the stria terminalis subregions differentially regulate
+hypothalamic-pituitary-adrenal axis activity: implications for the integration of limbic
+inputs. J. Neurosci. 27, 2025–2034. doi: 10.1523/JNEUROSCI.4301-06.2007
+
+Awasthi, S., Pan, H., Ledoux, J. E., Cloitre, M., Altemus, M., Mcewen, B., et al. (2020). The
+bed nucleus of the stria terminalis and functionally linked neurocircuitry modulate emotion processing and Hpa axis dysfunction in posttraumatic stress disorder. NeuroImage
+28:2442. doi: 10.1016/j.nicl.2020.102442
+
+Choi, S., Zhang, B., Ma, S., Gonzalez-Celeiro, M., Stein, D., Jin, X., et al. (2021).
+Corticosterone inhibits Gas6 to govern hair follicle stem cell quiescence. Nature 592,
+428–432. doi: 10.1038/s41586-021-03417-2
+
+Bains, J. S., Wamsteeker Cusulin, J. I., and Inoue, W. (2015). Stress-related synaptic plasticity in the hypothalamus. Nat. Rev. Neurosci. 16, 377–388. doi: 10.1038/nrn3881
+
+Christian, K. M., Miracle, A. D., Wellman, C. L., and Nakazawa, K. (2011). Chronic stressinduced hippocampal dendritic retraction requires Ca3 Nmda receptors. Neuroscience
+174, 26–36. doi: 10.1016/j.neuroscience.2010.11.033
+
+Bangasser, D. A., and Valentino, R. J. (2014). Sex differences in stress-related psychiatric
+disorders: neurobiological perspectives. Front. Neuroendocrinol. 35, 303–319. doi:
+10.1016/j.yfrne.2014.03.008
+
+Chung, W. C. J., De Vries, G. J., and Swaab, D. F. (2002). Sexual differentiation of the bed
+nucleus of the Stria terminalis in humans may extend into adulthood. J. Neurosci. 22,
+1027–1033. doi: 10.1523/JNEUROSCI.22-03-01027.2002
+
+Bartanusz, V., Aubry, J. M., Jezova, D., Baffi, J., and Kiss, J. Z. (1993). Up-regulation of
+vasopressin mrna in paraventricular hypophysiotrophic neurons after acute immobilization stress. Neuroendocrinology 58, 625–629. doi: 10.1159/000126602
+Black, P. H., and Garbutt, L. D. (2002). Stress, inflammation and cardiovascular disease.
+J. Psychosom. Res. 52, 1–23. doi: 10.1016/S0022-3999(01)00302-6
+
+Cole, A. B., Montgomery, K., Bale, T. L., and Thompson, S. M. (2022). What the hippocampus tells the Hpa axis: hippocampal output attenuates acute stress responses via disynaptic
+inhibition of Crf+ Pvn neurons. Neurobiol. Stress 20:100473. doi: 10.1016/j.ynstr.2022.100473
+
+Bonaz, B., Sinniger, V., and Pellissier, S. (2017). The Vagus nerve in the neuro-immune
+Axis: implications in the pathology of the gastrointestinal tract. Front. Immunol. 8:1452.
+doi: 10.3389/fimmu.2017.01452
+
+Conduah, A. K., Essiaw, M. N., and Ofoe, S. H. (2025). Coping with chronic illness: a
+systematic review of adaptive strategies across Cancer, Copd, diabetes and heart disease.
+Public Health Chall 4:e70129. doi: 10.1002/puh2.70129
+
+Cao, X., Li, L. P., Wang, Q., Wu, Q., Hu, H. H., Zhang, M., et al. (2013). Astrocyte-derived
+Atp modulates depressive-like behaviors. Nat. Med. 19, 773–777. doi: 10.1038/nm.3162
+
+Correa, B. H. M., Becari, L., Fontes, M. A. P., Simões-E-Silva, A. C., and Kangussu, L. M.
+(2022). Involvement of the renin-angiotensin system in stress: state of the art and research
+
+Frontiers in Systems Neuroscience
+
+08
+
+frontiersin.org
+
+Zhou et al.
+
+perspectives. Curr. Neuropharmacol.
+9X19666210719142300
+
+10.3389/fnsys.2026.1829622
+
+20,
+
+1212–1228.
+
+doi:
+
+10.2174/157015
+
+Kaur, S., Pedersen, N. P., Yokota, S., Hur, E. E., Fuller, P. M., Lazarus, M., et al.
+(2013). Glutamatergic signaling from the parabrachial nucleus plays a critical role
+in hypercapnic arousal. J. Neurosci. 33, 7627–7640. doi: 10.1523/
+JNEUROSCI.0173-13.2013
+
+Crestani, C. C., Alves, F. H. F., Gomes, F. V., Resstel, L. B. M., Correa, F. M. A., and
+Herman, J. P. (2013). Mechanisms in the bed nucleus of the stria terminalis involved in
+control of autonomic and neuroendocrine functions: a review. Curr. Neuropharmacol. 11,
+141–159. doi: 10.2174/1570159X11311020002
+
+Kim, J. J., and Diamond, D. M. (2002). The stressed hippocampus, synaptic plasticity and
+lost memories. Nat. Rev. Neurosci. 3, 453–462. doi: 10.1038/nrn849
+
+Dang, S., Zhang, Z. Y., Li, K. L., Zheng, J., Qian, L. L., Liu, X. Y., et al. (2020). Blockade of
+β-adrenergic signaling suppresses inflammasome and alleviates cardiac fibrosis. Ann
+Transl Med 8:127. doi: 10.21037/atm.2020.02.31
+
+Kim, J. S., Han, S. Y., and Iremonger, K. J. (2019). Stress experience and hormone feedback
+tune distinct components of hypothalamic Crh neuron activity. Nat. Commun. 10:5696.
+doi: 10.1038/s41467-019-13639-8
+
+Dhabhar, F. S. (2014). Effects of stress on immune function: the good, the bad, and the
+beautiful. Immunol. Res. 58, 193–210. doi: 10.1007/s12026-014-8517-0
+
+Kim, E. J., and Kim, J. J. (2023). Neurocognitive effects of stress: a metaparadigm perspective. Mol. Psychiatry 28, 2750–2763. doi: 10.1038/s41380-023-01986-4
+
+Di, S., Malcher-Lopes, R., Halmos, K. C., and Tasker, J. G. (2003). Nongenomic glucocorticoid inhibition via endocannabinoid release in the hypothalamus: a fast feedback
+mechanism. J. Neurosci. 23, 4850–4857. doi: 10.1523/JNEUROSCI.23-12-04850.2003
+
+Kim, E. J., Pellman, B., and Kim, J. J. (2015). Stress effects on the hippocampus: a critical
+review. Learn. Mem. 22, 411–416. doi: 10.1101/lm.037291.114
+Kim, Y., and Spruston, N. (2012). Target-specific output patterns are predicted by the
+distribution of regular-spiking and bursting pyramidal neurons in the subiculum.
+Hippocampus 22, 693–706. doi: 10.1002/hipo.20931
+
+Do Vale, G. T. D., Leoni, D., Sousa, A. H., Gonzaga, N. A., Uliana, D. L., La Gata, D. C.,
+et al. (2020). Acute restraint stress increases blood pressure and oxidative stress in the
+cardiorenal system of rats: a role for At1 receptors. Stress 23, 328–337. doi:
+10.1080/10253890.2019.1675627
+
+Kudo, T., Uchigashima, M., Miyazaki, T., Konno, K., Yamasaki, M., Yanagawa, Y., et al.
+(2012). Three types of neurochemical projection from the bed nucleus of the stria terminalis to the ventral tegmental area in adult mice. J. Neurosci. 32, 18035–18046. doi:
+10.1523/JNEUROSCI.4057-12.2012
+
+Dong, H. W., and Swanson, L. W. (2001). Organization of axonal projections from the
+anterolateral area of the bed nuclei of the stria terminalis. J. Comp. Neurol. 468, 277–298.
+doi: 10.1002/cne.10949
+
+Kuzmiski, J. B., Marty, V., Baimoukhametova, D. V., and Bains, J. S. (2010). Stress-induced
+priming of glutamate synapses unmasks associative short-term plasticity. Nat. Neurosci.
+13, 1257–1264. doi: 10.1038/nn.2629
+
+Dos-Santos, R. C., Sweeten, B. L. W., Stelly, C. E., and Tasker, J. G. (2023). The neuroendocrine impact of acute stress on synaptic plasticity. Endocrinology 164:bqad149. doi:
+10.1210/endocr/bqad149
+
+Kvetnansky, R., Sabban, E. L., and Palkovits, M. (2009). Catecholaminergic systems in
+stress: structural and molecular genetic approaches. Physiol. Rev. 89, 535–606. doi:
+10.1152/physrev.00042.2006
+
+Epel, E. S., Mcewen, B., Seeman, T., Matthews, K., Castellazzo, G., Brownell, K. D., et al.
+(2000). Stress and body shape: stress-induced cortisol secretion is consistently greater
+among women with central fat. Psychosom. Med. 62, 623–632. doi:
+10.1097/00006842-200009000-00005
+
+Lebow, M. A., and Chen, A. (2016). Overshadowed by the amygdala: the bed nucleus of
+the stria terminalis emerges as key to psychiatric disorders. Mol. Psychiatry 21, 450–463.
+doi: 10.1038/mp.2016.1
+
+Gao, Y., Zhou, J. J., Zhu, Y., Wang, L., Kosten, T. A., Zhang, X., et al. (2017).
+Neuroadaptations of presynaptic and postsynaptic Gaba(B) receptor function in the paraventricular nucleus in response to chronic unpredictable stress. Br. J. Pharmacol. 174,
+2929–2940. doi: 10.1111/bph.13924
+
+Lee, S., Lee, C., Woo, C., Kang, S. J., and Shin, K. S. (2019). Chronic social defeat stress
+increases burst firing of nucleus accumbens-projecting ventral subicular neurons in
+stress-susceptible mice. Biochem. Biophys. Res. Commun. 515, 468–473. doi: 10.1016/j.
+bbrc.2019.05.180
+
+Garcia-Dominguez, M. (2026). Glial cell dynamics in Neuroinflammation: mechanisms,
+interactions, and therapeutic implications. Biomedicine 14:115. doi: 10.3390/
+biomedicines14010115
+
+Liu, Y., Chen, J., Fontes, S. K., Bautista, E. N., and Cheng, Z. (2022). Physiological and
+pathological roles of protein kinase a in the heart. Cardiovasc. Res. 118, 386–398. doi:
+10.1093/cvr/cvab008
+
+Goel, M., Mittal, A., Jain, V. R., Bharadwaj, A., Modi, S., Ahuja, G., et al. (2024). Integrative
+functions of the hypothalamus: linking cognition, emotion and physiology for well-being
+and adaptability. Ann. Neurosci. 32, 128–142. doi: 10.1177/09727531241255492
+
+Liu, Z., Qiu, X., Yang, H., Wu, X., and Ye, W. (2023). Inhibitor of growth protein-2 silencing alleviates angiotensin II-induced cardiac remodeling in mice by reducing p53 acetylation. Nan Fang Yi Ke Da Xue Xue Bao 43, 1127–1135. doi: 10.12122/j.
+issn.1673-4254.2023.07.09
+
+Golbidi, S., Frisbee, J. C., and Laher, I. (2015). Chronic stress impacts the cardiovascular
+system: animal models and clinical outcomes. Am. J. Physiol. Heart Circ. Physiol. 308,
+H1476–H1498. doi: 10.1152/ajpheart.00859.2014
+
+Magariños, A. M., García Verdugo, J. M., and Mcewen, B. S. (1997). Chronic stress alters
+synaptic terminal structure in hippocampus. Proc. Natl. Acad. Sci. USA 94, 14002–14008.
+doi: 10.1073/pnas.94.25.14002
+
+Grace, A. A., and Uliana, D. L. (2026). The ventral/anterior hippocampus as a central hub
+for stress-related dopaminergic circuit dysfunction in psychiatric disorders. Mol.
+Psychiatry 31, 3811–3824.
+
+Maita, I., Roepke, T. A., and Samuels, B. A. (2022). Chronic stress-induced synaptic
+changes to corticotropin-releasing factor-signaling in the bed nucleus of the stria terminalis. Front. Behav. Neurosci. 16:782. doi: 10.3389/fnbeh.2022.903782
+
+Grammatopoulos, D. K., and Chrousos, G. P. (2002). Functional characteristics of Crh
+receptors and potential clinical applications of Crh-receptor antagonists. Trends
+Endocrinol. Metab. 13, 436–444. doi: 10.1016/S1043-2760(02)00670-7
+
+Mamgain, A., Sawyer, I. L., Timajo, D. A. M., Rizwan, M. Z., Evans, M. C., Ancel, C. M.,
+et al. (2021). Rfamide-related peptide neurons modulate reproductive function and stress
+responses. J. Neurosci. 41, 474–488. doi: 10.1523/JNEUROSCI.1062-20.2020
+
+Graves, A. R., Moore, S. J., Bloss, E. B., Mensh, B. D., Kath, W. L., and Spruston, N. (2012).
+Hippocampal pyramidal neurons comprise two distinct cell types that are countermodulated by metabotropic receptors. Neuron 76, 776–789. doi: 10.1016/j.neuron.2012.09.036
+
+Maras, P. M., Molet, J., Chen, Y., Rice, C., Ji, S., Solodkin, A., et al. (2014). Preferential loss
+of dorsal-hippocampus synapses underlies memory impairments provoked by short,
+multimodal stress. Mol. Psychiatry 19, 811–822. doi: 10.1038/mp.2014.12
+
+Harding, A. J., Ng, J. L., Halliday, G. M., and Oliver, J. (1995). Comparison of the number
+of vasopressin-producing hypothalamic neurons in rats and humans. J. Neuroendocrinol.
+7, 629–636. doi: 10.1111/j.1365-2826.1995.tb00801.x
+
+Mayer, E. A., Knight, R., Mazmanian, S. K., Cryan, J. F., and Tillisch, K. (2014). Gut
+microbes and the brain: paradigm shift in neuroscience. J. Neurosci. 34, 15490–15496.
+doi: 10.1523/JNEUROSCI.3299-14.2014
+
+Herman, J. P., Mcklveen, J. M., Ghosal, S., Kopp, B., Wulsin, A., Makinson, R., et al. (2016).
+Regulation of the hypothalamic-pituitary-adrenocortical stress response. Compr. Physiol.
+6, 603–621. doi: 10.1002/j.2040-4603.2016.tb00694.x
+
+Mccarthy, M. M., Arnold, A. P., Ball, G. F., Blaustein, J. D., and De Vries, G. J. (2012). Sex
+differences in the brain: the not so inconvenient truth. J. Neurosci. 32, 2241–2247. doi:
+10.1523/JNEUROSCI.5372-11.2012
+
+Hewitt, S. A., Wamsteeker, J. I., Kurz, E. U., and Bains, J. S. (2009). Altered chloride
+homeostasis removes synaptic inhibitory constraint of the stress axis. Nat. Neurosci. 12,
+438–443. doi: 10.1038/nn.2274
+
+McEwen, B. S. (2007). Physiology and neurobiology of stress and adaptation: central role
+of the brain. Physiol. Rev. 87, 873–904. doi: 10.1152/physrev.00041.2006
+
+Hu, P., Liu, J., Maita, I., Kwok, C., Gu, E., Gergues, M. M., et al. (2020). Chronic stress
+induces maladaptive behaviors by activating Corticotropin-releasing hormone signaling
+in the mouse oval bed nucleus of the Stria terminalis. J. Neurosci. 40, 2519–2537. doi:
+10.1523/JNEUROSCI.2410-19.2020
+
+Mcewen, B. S., Nasca, C., and Gray, J. D. (2016). Stress effects on neuronal structure:
+Hippocampus, amygdala, and prefrontal cortex. Neuropsychopharmacology 41, 3–23. doi:
+10.1038/npp.2015.171
+
+Jarsky, T., Mady, R., Kennedy, B., and Spruston, N. (2008). Distribution of bursting neurons in the Ca1 region and the subiculum of the rat hippocampus. J. Comp. Neurol. 506,
+535–547. doi: 10.1002/cne.21564
+
+Mika, A., Mazur, G. J., Hoffman, A. N., Talboom, J. S., Bimonte-Nelson, H. A., Sanabria, F.,
+et al. (2012). Chronic stress impairs prefrontal cortex-dependent response inhibition and
+spatial working memory. Behav. Neurosci. 126, 605–619. doi: 10.1037/a0029642
+
+Jennings, E. M., Okine, B. N., Roche, M., and Finn, D. P. (2014). Stress-induced hyperalgesia. Prog. Neurobiol. 121, 1–18. doi: 10.1016/j.pneurobio.2014.06.003
+
+Müller, C., and Remy, S. (2014). Dendritic inhibition mediated by O-lm and bistratified
+interneurons in the hippocampus. Front. Synaptic Neurosci. 6:23. doi: 10.3389/
+fnsyn.2014.00023
+
+Jennings, J. H., Sparta, D. R., Stamatakis, A. M., Ung, R. L., Pleil, K. E., Kash, T. L., et al.
+(2013). Distinct extended amygdala circuits for divergent motivational states. Nature 496,
+224–228. doi: 10.1038/nature12041
+Joëls, M., Karst, H., Derik, R., and De Kloet, E. R. (2008). The coming out of the brain
+mineralocorticoid receptor. Trends Neurosci. 31, 1–7. doi: 10.1016/j.tins.2007.10.005
+
+Myers, B., Mark Dolgas, C., Kasckow, J., Cullinan, W. E., and Herman, J. P. (2013). Central
+stress-integrative circuits: forebrain glutamatergic and Gabaergic projections to the dorsomedial hypothalamus, medial preoptic area, and bed nucleus of the stria terminalis.
+Brain Struct. Funct. 219, 1287–1303. doi: 10.1007/s00429-013-0566-y
+
+Joyner, M. J., and Casey, D. P. (2015). Regulation of increased blood flow (hyperemia) to
+muscles during exercise: a hierarchy of competing physiological needs. Physiol. Rev. 95,
+549–601. doi: 10.1152/physrev.00035.2013
+
+O’Mara, S. (2006). Controlling hippocampal output: the central role of subiculum in
+hippocampal information processing. Behav. Brain Res. 174, 304–312. doi: 10.1016/j.
+bbr.2006.08.018
+
+Frontiers in Systems Neuroscience
+
+09
+
+frontiersin.org
+
+Zhou et al.
+
+10.3389/fnsys.2026.1829622
+
+Ortiz-Juza, M. M., Alghorazi, R. A., and Rodriguez-Romaguera, J. (2021). Cell-type diversity in the bed nucleus of the stria terminalis to regulate motivated behaviors. Behav. Brain
+Res. 411:113401. doi: 10.1016/j.bbr.2021.113401
+
+Tsigos, C., and Chrousos, G. P. (2002). Hypothalamic–pituitary–adrenal axis, neuroendocrine factors and stress. J. Psychosom. Res. 53, 865–871. doi: 10.1016/
+s0022-3999(02)00429-4
+
+Parul, P., Mishra, A., Singh, S., Singh, S., Tiwari, V., Chaturvedi, S., et al. (2021). Chronic
+unpredictable stress negatively regulates hippocampal neurogenesis and promote anxious
+depression-like behavior via upregulating apoptosis and inflammatory signals in adult
+rats. Brain Res. Bull. 172, 164–179. doi: 10.1016/j.brainresbull.2021.04.017
+
+Turecki, G., and Meaney, M. J. (2016). Effects of the social environment and stress on
+glucocorticoid receptor gene methylation: a systematic review. Biol. Psychiatry 79, 87–96.
+doi: 10.1016/j.biopsych.2014.11.022
+Tynan, R. J., Beynon, S. B., Hinwood, M., Johnson, S. J., Nilsson, M., Woods, J. J., et al.
+(2013). Chronic stress-induced disruption of the astrocyte network is driven by structural
+atrophy and not loss of astrocytes. Acta Neuropathol. 126, 75–91. doi: 10.1007/
+s00401-013-1102-0
+
+Pêgo, J. M., Morgado, P., Pinto, L. G., Cerqueira, J. J., Almeida, O. F. X., and Sousa, N.
+(2008). Dissociation of the morphological correlates of stress-induced anxiety and fear.
+Eur. J. Neurosci. 27, 1503–1516. doi: 10.1111/j.1460-9568.2008.06112.x
+Petranu, K., Webb, E. K., Tomas, C. W., Harb, F., Torres, L., Deroon-Cassini, T. A., et al.
+(2024). Investigating the bed nucleus of the stria terminalis as a predictor of posttraumatic
+stress disorder in Black Americans and the moderating effects of racial discrimination.
+Transl. Psychiatry 14:337. doi: 10.1038/s41398-024-03050-3
+
+Ulrich-Lai, Y. M., and Herman, J. P. (2009). Neural regulation of endocrine and autonomic stress responses. Nat. Rev. Neurosci. 10, 397–409. doi: 10.1038/nrn2647
+Van De Poll, Y., Cras, Y., and Ellender, T. J. (2023). The neurophysiological basis of
+stress and anxiety - comparing neuronal diversity in the bed nucleus of the stria terminalis (Bnst) across species. Front. Cell. Neurosci. 17:1225758. doi: 10.3389/
+fncel.2023.1225758
+
+Rana, T., Behl, T., Mehta, V., Uddin, M. S., and Bungau, S. (2021). Molecular insights into
+the therapeutic promise of targeting Hmgb1 in depression. Pharmacol. Rep. 73, 31–42.
+doi: 10.1007/s43440-020-00163-6
+
+Walker, A. K., Kavelaars, A., Heijnen, C. J., and Dantzer, R. (2014). Neuroinflammation
+and comorbidity of pain and depression. Pharmacol. Rev. 66, 80–101. doi: 10.1124/
+pr.113.008144
+
+Rasiah, N. P., Loewen, S. P., and Bains, J. S. (2023). Windows into stress: a glimpse at emerging
+roles for Crhpvn neurons. Physiol. Rev. 103, 1667–1691. doi: 10.1152/physrev.00056.2021
+Reiner, A., and Levitz, J. (2018). Glutamatergic signaling in the central nervous system: ionotropic
+and metabotropic receptors in concert. Neuron 98, 1080–1098. doi: 10.1016/j.neuron.2018.05.018
+Roozendaal, B., Mcewen, B. S., and Chattarji, S. (2009). Stress, memory and the amygdala.
+Nat. Rev. Neurosci. 10, 423–433. doi: 10.1038/nrn2651
+
+Weinstein, R. S., Jilka, R. L., Parfitt, A. M., and Manolagas, S. C. (1998). Inhibition of
+osteoblastogenesis and promotion of apoptosis of osteoblasts and osteocytes by glucocorticoids. Potential mechanisms of their deleterious effects on bone. J. Clin. Invest. 102,
+274–282. doi: 10.1172/JCI2799
+
+Sanacora, G., Treccani, G., and Popoli, M. (2012). Towards a glutamate hypothesis of
+depression: an emerging frontier of neuropsychopharmacology for mood disorders.
+Neuropharmacology 62, 63–77. doi: 10.1016/j.neuropharm.2011.07.036
+
+Wohleb, E. S., Franklin, T., Iwata, M., and Duman, R. S. (2016). Integrating neuroimmune
+systems in the neurobiology of depression. Nat. Rev. Neurosci. 17, 497–511. doi: 10.1038/
+nrn.2016.69
+
+Schoenfeld, T. J., and Gould, E. (2012). Stress, stress hormones, and adult neurogenesis.
+Exp. Neurol. 233, 12–21. doi: 10.1016/j.expneurol.2011.01.008
+
+Wu, C., and Zetter, M. A. (2022). Role of the hypothalamic paraventricular nucleus in
+anxiety disorders. Stress and Brain 2, 53–65. doi: 10.26599/sab.2022.9060019
+
+Schultz, C., and Engelhardt, M. (2014). Anatomy of the hippocampal formation. Front.
+Neurol. Neurosci. 34, 6–17. doi: 10.1159/000360925
+
+Xu, N., Lagrow, T. J., Anumba, N., Lee, A., Zhang, X., Yousefi, B., et al. (2022). Functional
+connectivity of the brain across rodents and humans. Front. Neurosci. 16:816331. doi:
+10.3389/fnins.2022.816331
+
+Sibbach, B. M., Karim, H. T., Lo, D., Kasibhatla, N., Santini, T., Weber, J. C., et al. (2023). Manual
+segmentation of the paraventricular nucleus of the hypothalamus and the dorsal and ventral
+bed nucleus of stria terminalis using multimodal 7 tesla structural Mri: probabilistic atlases for
+a stress-control triad. Brain Struct. Funct. 229, 273–283. doi: 10.1007/s00429-023-02713-z
+
+Yamaguchi, J., Andrade, M. A., Truong, T. T., and Toney, G. M. (2024). Glutamate spillover dynamically strengthens Gabaergic synaptic inhibition of the hypothalamic paraventricular nucleus. J. Neurosci. 44:e1851222023. doi: 10.1523/JNEUROSCI.1851-22.2023
+Yuan, M., Yang, B., Rothschild, G., Mann, J. J., Sanford, L. D., Tang, X., et al. (2023).
+Epigenetic regulation in major depression and other stress-related disorders: molecular
+mechanisms, clinical relevance and therapeutic potential. Signal Transduct. Target. Ther.
+8:309. doi: 10.1038/s41392-023-01519-z
+
+Tasker, J. G., and Herman, J. P. (2011). Mechanisms of rapid glucocorticoid feedback
+inhibition of the hypothalamic-pituitary-adrenal axis. Stress 14, 398–406. doi:
+10.3109/10253890.2011.586446
+Terock, J., Hannemann, A., Janowitz, D., Van Der Auwera, S., Bahls, M., Völzke, H., et al.
+(2019). Differential activation of the renin-angiotensin-aldosterone-system in response
+to childhood and adulthood trauma. Psychoneuroendocrinology 107, 232–240. doi:
+10.1016/j.psyneuen.2019.05.026
+
+Zhang, W.-H., Zhang, J.-Y., Holmes, A., and Pan, B.-X. (2021). Amygdala circuit substrates for stress adaptation and adversity. Biol. Psychiatry 89, 847–856. doi: 10.1016/j.
+biopsych.2020.12.026
+Zheng, J. Y., Yue, N., Tian, Z. Z., Yu, J., and Li, B. (2026). Beyond the Hpa axis: synaptic
+circuits of Pvncrh neurons in stress-related psychiatric disorders. Pharmacol. Res.
+227:108179. doi: 10.1016/j.phrs.2026.108179
+
+Thayer, J. F., and Lane, R. D. (2009). Claude Bernard and the heart-brain connection:
+further elaboration of a model of neurovisceral integration. Neurosci. Biobehav. Rev. 33,
+81–88. doi: 10.1016/j.neubiorev.2008.08.004
+
+Frontiers in Systems Neuroscience
+
+10
+
+frontiersin.org
+
+
