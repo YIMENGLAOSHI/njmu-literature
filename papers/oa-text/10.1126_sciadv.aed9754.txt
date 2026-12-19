@@ -1,0 +1,1427 @@
+# SOURCE: xml
+# DOI: 10.1126/sciadv.aed9754
+# TITLE: Adaptive peritumoral inhibitory GABAergic circuitry restrains glioblastoma progression through tumor-cell GABA&lt;sub&gt;B&lt;/sub&gt;R signaling.
+# URL: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13850548/fullTextXML
+
+2850
+sciadv
+Science Advances
+Sci Adv
+American Association for the Advancement of Science
+PMC13850548
+13850548
+13850548
+43159486
+10.1126/sciadv.aed9754
+Adaptive peritumoral inhibitory GABAergic circuitry restrains glioblastoma progression through tumor-cell GABA
+B
+R signaling
+Fan
+Yixin
+Conceptualization, Data curation, Formal analysis, Funding acquisition, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing
+1
+2
+†
+Ni
+Ningjie
+Conceptualization, Data curation, Methodology, Validation
+1
+†
+Huang
+Hanyu
+Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing
+1
+3
+†
+Xia
+Tian
+Conceptualization, Data curation, Investigation, Software
+1
+4
+Wei
+Jingning
+Investigation, Methodology, Validation
+1
+5
+Cao
+Bowen
+Investigation
+6
+Zhang
+Jing
+Methodology, Project administration, Writing - review & editing
+1
+He
+Hongliang
+Formal analysis, Project administration, Resources, Validation
+2
+Wang
+Yongqing
+Methodology, Resources, Visualization
+7
+You
+Yongping
+Conceptualization, Data curation, Funding acquisition, Methodology, Project administration, Resources, Software, Supervision
+6
+Chen
+Dong-Ying
+Methodology, Resources
+8
+Shi
+Zhumei
+Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing
+6
+Qian
+Xu
+Resources
+6
+9
+Meng
+Fan
+Conceptualization, Data curation, Funding acquisition, Supervision, Visualization, Writing - original draft, Writing - review & editing
+10
+11
+*
+Wang
+Xiuxing
+Conceptualization, Methodology, Project administration, Resources, Supervision, Writing - review & editing
+6
+12
+*
+Zhang
+Junxia
+Conceptualization, Data curation, Formal analysis, Funding acquisition, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing
+6
+13
+*
+Zhou
+Qi-Gang
+Conceptualization, Data curation, Formal analysis, Funding acquisition, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft
+1
+2
+4
+6
+11
+14
+*
+1
+State Key Laboratory of Reproductive Medicine, School of Pharmacy, Nanjing Medical University, Nanjing, Jiangsu 211166, China.
+2
+Department of Pharmacy, Sir Run Run Hospital, Nanjing Medical University, Nanjing, Jiangsu 211166, China.
+3
+Department of Neurosurgery, Nanjing BenQ Medical Center, Affiliated BenQ Hospital of Nanjing Medical University, Nanjing, Jiangsu Province 210019, China.
+4
+Affiliated Huaian No.1 People’s Hospital of Nanjing Medical University, Northern Jiangsu Institute of Clinical Medicine, Nanjing Medical University, Huaian, Jiangsu 223300, China.
+5
+Nanjing Brain Hospital Affiliated to Nanjing Medical University, Nanjing, Jiangsu 210029, China.
+6
+Institute for Brain Tumors, Jiangsu Key Lab of Cancer Biomarkers, Prevention and Treatment, Collaborative Innovation Center for Cancer Personalized Medicine, Nanjing Medical University, Nanjing, Jiangsu 210029, China.
+7
+Department of Clinical Pharmacology, The First Affiliated Hospital of Nanjing Medical University, Nanjing Medical University, Nanjing, Jiangsu 210029, China.
+8
+Department of Medicinal Chemistry, School of Pharmacy, Nanjing Medical University, Nanjing, Jiangsu 211166, China.
+9
+Department of Nutrition and Food Hygiene, Center for Global Health, School of Public Health, Nanjing Medical University, Nanjing, Jiangsu 211166, China.
+10
+Department of Clinical Pharmacology, School of Pharmacy, Nanjing Medical University, Nanjing, Jiangsu 211166, China.
+11
+Jiangsu Province Innovation Center for Brain-Inspired Intelligence Technology, Nanjing, Jiangsu 211166, China.
+12
+Department of Cell Biology, National Health Commission Key Laboratory of Antibody Techniques, Jiangsu Provincial Key Laboratory of Human Functional Genomics, School of Basic Medical Sciences, Nanjing Medical University, Nanjing, Jiangsu 211166, China.
+13
+Department of Neurosurgery, The First Affiliated Hospital of Nanjing Medical University, Nanjing, Jiangsu 211166, China.
+14
+The Key Center of Gene Technology Drugs of Jiangsu Province, Nanjing Medical University, Nanjing, Jiangsu 211166, China.
+*
+Corresponding author. Email:
+mengfan199005@njmu.edu.cn
+(F.M.);
+*
+Corresponding author. Email:
+xiuxingwang@njmu.edu.cn
+(X.W.);
+*
+Corresponding author. Email:
+zjx232@njmu.edu.cn
+(J.Z.);
+*
+Corresponding author. Email:
+qigangzhou@njmu.edu.cn
+(Q.-G.Z.)
+†
+These authors contributed equally to this work.
+9
+12
+2026
+12
+50
+eaed9754
+eaed9754
+10
+12
+2026
+Copyright © 2026 The Authors, some rights reserved; exclusive licensee American Association for the Advancement of Science. No claim to original U.S. Government Works. Distributed under a Creative Commons Attribution NonCommercial License 4.0 (CC BY-NC).
+This is an open-access article distributed under the terms of the
+Creative Commons Attribution-NonCommercial license
+, which permits use, distribution, and reproduction in any medium, so long as the resultant use is
+not
+for commercial advantage and provided the original work is properly cited.
+Abstract
+Neuronal activity is increasingly recognized as a regulator of glioblastoma progression, but whether inhibitory GABAergic inputs can restrain tumor growth remains unclear. Here, we identify a peritumoral GABAergic neuron–tumor interaction that suppresses glioblastoma progression through tumor-cell γ-aminobutyric acid type B (GABA
+B
+) receptor (GABA
+B
+R) signaling. Single-cell and bulk transcriptomic analyses showed that GABAergic synaptic components are expressed in glioblastoma, and a LASSO-Cox–derived GABAergic synaptic risk score stratified survival and retained prognostic value in the Chinese Glioma Genome Atlas glioma cohort. Viral tracing, immunogold electron microscopy, and optogenetic whole-cell recordings provided structural and functional evidence that peritumoral GABAergic neurons communicate with glioblastoma cells. Chemogenetic activation of these neurons suppressed tumor growth, whereas GABA
+B
+R blockade or tumor-cell GABBR1 depletion substantially weakened this effect. Pharmacological activation of GABA
+B
+R with R-baclofen inhibited glioblastoma growth across patient-derived xenograft, glioma stem cells, molecular-subtype, and temozolomide-resistant models, without requiring astrocytic GABA
+B
+R signaling. Mechanistically, R-baclofen suppressed cyclic adenosine –monophosphate (cAMP)/cAMP-dependent protein kinase/cAMP response element–binding protein signaling, impaired G
+2
+-M progression, activated stress-associated apoptotic responses, and limited clonogenic recovery through caspase-dependent apoptosis. These findings reveal a tumor-restraining inhibitory circuit mechanism and highlight tumor-cell GABA
+B
+R signaling as a potential therapeutic target in glioblastoma.
+status
+released
+display-pdf
+yes
+is-olf
+no
+is-manuscript
+no
+is-preprint
+no
+is-journal-matter
+no
+is-scanned
+no
+is-retracted
+no
+Received 2025 Nov 18; Accepted 2026 Nov 9; Collection date 2026 Dec 11.
+INTRODUCTION
+Glioblastoma (GBM), the most aggressive primary brain tumor, develops within a densely interconnected and activity-dependent neural environment. Recent studies have shown that glioma cells are not merely passive occupants of the brain parenchyma but can integrate into neural circuits and receive neuronal activity–dependent inputs that support tumor progression (
+1
+,
+2
+). In particular, glutamatergic neuron-to-glioma synapses provide electrical and activity-dependent inputs that promote glioma cell proliferation, invasion, and network integration (
+1
+,
+3
+,
+4
+). Further studies have shown that neuronal activity can promote glioma growth through multiple mechanisms beyond glutamatergic synaptic input, including cholinergic signaling and activity-regulated paracrine factors such as NLGN3, insulin-like growth factor 1, and brain-derived neurotrophic factor (
+1
+,
+5
+–
+14
+). These findings have established neural activity as a critical component of the glioma microenvironment.
+Compared with excitatory neuron–glioma interactions, the role of inhibitory GABAergic signaling in GBM remains less well defined. GABAergic signaling in glioma appears to be context dependent. In diffuse midline gliomas, depolarizing γ-aminobutyric acid type A (GABA
+A
+) receptor (GABA
+A
+R)–mediated currents can promote tumor proliferation, whereas such depolarizing GABAergic effects are less evident in hemispheric GBMs (
+15
+). In addition, lineage-associated GABAergic neuronal programs have been linked to molecular vulnerabilities in H3G34-mutant gliomas (
+16
+). These observations suggest that GABAergic components may influence glioma biology in a tumor context– and receptor-dependent manner. However, whether peritumoral GABAergic neurons directly communicate with GBM cells, and whether such inhibitory input can restrain GBM progression, remains unresolved.
+Here, we investigated whether inhibitory GABAergic neurons at the tumor margin functionally communicate with GBM cells and regulate tumor progression. We identify a peritumoral GABAergic circuit that restrains GBM growth through tumor-cell GABAB receptor (GABA
+B
+R) signaling. By combining transcriptomic analyses, neural circuit tracing, electrophysiological recordings, genetic perturbation, and pharmacological activation, we show that tumor-cell GABA
+B
+R signaling is a key mediator of this inhibitory neuron–tumor interaction. We further show that pharmacological engagement of this pathway suppresses GBM growth across multiple models, including patient-derived and temozolomide (TMZ)–resistant tumors. Together, these findings broaden the current view of cancer neuroscience by showing that neuronal regulation of glioma is not uniformly tumor promoting but can also include inhibitory circuit mechanisms that restrain GBM progression, highlighting tumor-cell GABA
+B
+R signaling as a potential target in GBM.
+RESULTS
+GABAergic synaptic components are expressed in glioma and define a prognostic risk score
+To determine whether GABAergic signaling components are present in glioma, we analyzed single-cell RNA sequencing (RNA-seq) datasets from human glioma specimens (
+17
+). Genes encoding GABAergic synaptic scaffold, adhesion, and receptor components, including
+ARHGEF9
+,
+NLGN2
+,
+GPHN
+,
+GABRA1
+,
+GABBR1
+,
+and GABBR2
+, were detected across tumor-associated cellular compartments (
+Fig. 1, A and B
+). Bulk RNA-seq analysis further showed conserved expression of GABAergic synapse–related genes in human GBM cells, patient-derived xenograft (PDX)-derived GBM cells, glioma stem cells (GSCs), mouse GBM cells, and human glioma specimens (
+Fig. 1C
+). Consistently, immunoblotting confirmed protein-level expression of gephyrin, NLGN2, GABRA1, GABBR1, and GABBR2 across multiple GBM model systems and human tumor samples (
+Fig. 1D
+).
+Fig. 1.
+GABAergic synaptic components are expressed in glioma and define a prognostic risk score.
+(
+A
+) Uniform Manifold Approximation and Projection (UMAP) visualization of scRNA-seq data from Neftel
+et al.
+(
+17
+), showing major cell populations including tumor cells (red), myeloid cells (green), and T cells (blue). (
+B
+) Expression patterns of representative GABAergic synapse–related genes, including
+ARHGEF9
+,
+NLGN2
+,
+GPHN
+,
+GABRA1
+,
+GABBR1
+, and
+GABBR2
+, across defined cell clusters. (
+C
+) Heatmap showing expression of GABAergic synapse–associated genes across human GBM cells, PDX-derived GBM cells, GSCs, and mouse GBM cells. (
+D
+) Immunoblot analysis of gephyrin, NLGN2, GABRA1, GABBR1, and GABBR2 in multiple GBM sources and primary neurons (
+n
+= 6 per group). (
+E
+) Tenfold cross-validation of the LASSO-Cox regression model used to construct the GABAergic synaptic risk score in the CGGA glioma cohort. The vertical dotted lines indicate the λ values corresponding to the minimum cross-validated partial likelihood deviance and the largest λ within one SE of the minimum. (
+F
+) Distribution of GABAergic synaptic risk scores across clinicopathological subgroups defined by WHO grade, IDH mutation status, 1p/19q codeletion status, and MGMT promoter methylation status. **
+P
+< 0.01; ****
+P
+< 0.0001; ns, not significant. (
+G
+) Kaplan-Meier analysis of overall survival in the complete-case CGGA clinical cohort. Patients were stratified according to the median GABAergic synaptic risk score. (
+H
+) Integrated visualization of the GABAergic synaptic risk model, showing risk score distribution, survival status, gene-expression patterns, and clinicopathological annotations.
+We next examined whether expression patterns of GABAergic synapse–related genes were associated with clinical outcome in the Chinese Glioma Genome Atlas (CGGA) glioma cohort. A GABAergic synaptic risk score was constructed by least absolute shrinkage and selection operator (LASSO)–Cox regression using prognostically informative genes within this gene set (
+Fig. 1E
+). The risk score varied across clinicopathological subgroups defined by WHO grade, IDH mutation status, 1p/19q codeletion status, and MGMT promoter methylation status (
+Fig. 1F
+). Kaplan-Meier and integrated risk-model analyses showed that the score stratified overall survival and was associated with distinct gene-expression and clinicopathological patterns in the complete-case clinical cohort (
+Fig. 1, G and H
+).
+Univariable and multivariable Cox regression analyses were then performed to assess whether the GABAergic synaptic risk score retained prognostic value after adjustment for established clinical and molecular variables. The risk score was significantly associated with overall survival in univariable analysis [hazard ratio (HR) = 3.045, 95% confidence interval (CI), 2.534 to 3.660,
+P
+< 0.001] and remained significant after simultaneous adjustment for primary or recurrent disease status, histological category, age, radiotherapy, chemotherapy, IDH mutation status, and 1p/19q codeletion status (adjusted HR = 2.393, 95% CI, 1.872 to 3.059, P < 0.001; table S1). These analyses indicate that the prognostic association of the GABAergic synaptic risk score is not solely explained by established prognostic features.
+Single-gene survival analyses further showed that higher expression of the GABA
+B
+R subunit genes GABBR1 and GABBR2 was associated with longer overall survival in the CGGA cohort, whereas other GABA receptor genes showed gene-specific differences in the direction and magnitude of their survival associations (fig. S1, A to R). Together, these findings show that GABAergic synaptic components are expressed in glioma and that their weighted transcriptional pattern carries prognostic information in the CGGA cohort. We therefore next examined whether GABAergic neuron–tumor communication has a functional role in GBM progression.
+Peritumoral GABAergic input restrains GBM through GABA<sub>B</sub>R signaling
+To determine whether GABAergic neurons communicate with GBM cells, we established a three-dimensional (3D) coculture system in which medial ganglionic eminence (MGE)–derived GABAergic neurons preinfected with HSV1-129-G4 were cocultured with multiple GBM-derived cell models. Enhanced green fluorescent protein (EGFP)–positive signals were detected in patient-derived, GSC, PDX-derived, and TMZ-resistant cells but not in conditioned medium cultures, indicating anterograde transsynaptic transfer from GABAergic neurons to GBM cells in the 3D coculture system (fig. S2, A to J).
+In vivo, PRV-CAG-EGFP–labeled GBM xenografts in the striatum revealed retrograde labeling of cortical and brainstem GABAergic neurons, verified by GAD67 immunostaining (fig. S3, A to C, and movie S1). Monosynaptic rabies tracing further demonstrated that peritumoral GABAergic neurons projected directly onto GBM xenograft tumors (fig. S4, A to E). Confocal imaging showed colocalization of presynaptic synapsin puncta from GABAergic neurons with postsynaptic gephyrin clusters on GBM cells (fig. S4F). Electron microscopy combined with immunogold labeling for nestin in human GBM samples and GFP in PDX-derived GBM xenograft tumors revealed symmetric synapse-like contacts between neuronal terminals and GBM cells, supporting GABAergic neuron-to-GBM synaptic communication (fig. S4, G to L).
+To assess functional neuron-to-tumor communication, we optogenetically activated ChR2-EGFP–expressing GABAergic neurons while performing whole-cell voltage-clamp recordings from neighboring mCherry-labeled GBM cells. Light stimulation evoked delayed, slowly developing current deflections in GBM cells. These responses were markedly reduced by the GABA
+B
+R antagonist
+CGP52432
+and largely abolished by tetrodotoxin (TTX), supporting an activity-dependent GABA
+B
+R-associated electrophysiological response in GBM cells (fig. S5, A to D).
+Having established structural and functional evidence for GABAergic neuron–GBM communication, we next examined whether activation of peritumoral GABAergic neurons could restrain GBM growth in vivo. GBM-luc-mCherry cells were implanted into the striatum of nude mice, followed 7 days later by intratumoral infusion of AAV9-hVGAT-hM3Dq-EGFP (
+Fig. 2A
+). Chemogenetic activation of hM3Dq-expressing GABAergic neurons with CNO suppressed tumor growth (
+Fig. 2, B to D
+), reduced Ki67 expression (
+Fig. 2E
+), and prolonged survival (
+Fig. 2F
+). In vivo microdialysis coupled with liquid chromatography–tandem mass spectrometry (LC-MS/MS) further showed increased intratumoral GABA levels following neuronal activation (
+Fig. 2, G and H
+). Consistently, exogenous GABA treatment inhibited GBM cell proliferation in vitro (
+Fig. 2, I to K
+).
+Fig. 2.
+Peritumoral GABAergic input restrains GBM through GABA<sub>B</sub>R signaling.
+(
+A
+) Schematic showing chemogenetic activation of hM3Dq-expressing GABAergic neurons innervating GBM xenografts in the striatum. (
+B
+) Representative confocal images at day 35 after CNO or vehicle treatment (
+n
+= 6 per group). Red, tumor; green, AAV9-hVGAT-hM3Dq-EGFP infected GABAergic neurons. Scale bars, 1 mm. (
+C
+and
+D
+) In vivo bioluminescence imaging (C) and quantification (D) of tumor growth (
+n
+= 10 per group). d, days. (
+E
+) Ki67 immunohistochemistry (
+n
+= 6 per group). Scale bars, 50 μm. (
+F
+) Kaplan-Meier survival analysis (
+n
+= 10 per group). (
+G
+and
+H
+) In vivo microdialysis and LC-MS/MS showing increased intratumoral GABA after CNO administration (
+n
+= 4 per group). (
+I
+to
+K
+) CCK-8 assays (I), bright-field images (J), and EdU assays (K) demonstrating reduced GBM cell proliferation after exogenous GABA treatment (
+n
+= 6 per group). Scale bars, 50 μm. (
+L
+) TUNEL staining (
+n
+= 6 per group). Scale bars, 50 μm. (
+M
+and
+N
+) snRNA-seq analysis showing increased
+Gabbr1
+and
+Gabbr2
+expression in GBM tumor cells following GABAergic activation. (
+O
+) GABA receptor subunit expression in GBM from TCGA and CGGA datasets. (
+P
+) Representative confocal images of PDX-derived xenografts treated with CNO or CNO +
+CGP52432
+(
+n
+= 6 per group); AAV9-hVGAT-hM3Dq-EGFP virus was infused intratumorally on day 7. Scale bars, 1 mm. (
+Q
+and
+R
+) Bioluminescence imaging (Q) and quantification (R) showing that GABA
+B
+R blockade by
+CGP52432
+attenuates the tumor-suppressive effects of CNO (
+n
+= 10 per group). (
+S
+) Ki67 and TUNEL staining (
+n
+= 6 per group). Scale bars, 50 μm. (
+T
+) Kaplan-Meier survival analysis (
+n
+= 10 per group). (
+U
+and
+V
+) Bioluminescence imaging (U) and quantification (V) after
+CGP52432
+or vehicle treatment (
+n
+= 10 per group). (
+W
+) Kaplan-Meier survival analysis (
+n
+= 10 per group). Statistical significance is indicated by *
+P
+< 0.05, **
+P
+< 0.01, ***
+P
+< 0.001, and ****
+P
+< 0.0001 for comparisons with the corresponding vehicle control. In (R) and (T), #
+P
+< 0.05 and ####
+P
+< 0.0001 indicate comparisons between the CNO and CNO +
+CGP52432
+groups. Statistical details are provided in table S3. Artwork in (A) created in BioRender. Huang, H. (2026) https://BioRender.com/zws3wgs; and (G) created in BioRender. Huang, H. (2026)
+https://BioRender.com/9p79hrp
+.
+Live-cell imaging and flow cytometry demonstrated that chemogenetic activation of GABAergic neurons increased apoptosis of GBM cells in coculture (fig. S5, E to G), accompanied by elevated cleaved poly(adenosine diphosphate–ribose) polymerase (PARP) and cleaved caspase-3 levels (fig. S5, H and I). Consistently, terminal deoxynucleotidyl transferase–mediated deoxyuridine triphosphate nick end labeling (TUNEL)–positive cells were increased in GBM xenografts after GABAergic neuronal activation (
+Fig. 2L
+). To control for potential CNO-dependent off-target effects, we treated tumor-bearing mice with CNO in the absence of AAV9-hVGAT-hM3Dq-EGFP infection. CNO administration alone did not alter tumor growth in either PDX or TMZ-resistant GBM models (fig. S6, A to C). In vitro, CNO treatment alone did not affect GBM cell proliferation or viability under the tested culture conditions (fig. S5, J and K).
+To further test whether endogenous GABAergic neuronal activity regulates GBM progression, we established orthotopic GL261-luc-mCherry tumors in hM3Dq::Gad2-Cre or hM4Di::Gad2-Cre mice and locally administered CNO during tumor progression (fig. S7A). CNO-mediated activation of GABAergic neurons in hM3Dq::Gad2-Cre mice increased intratumoral GABA levels, suppressed tumor growth, reduced Ki67 expression, increased TUNEL-positive cells, and prolonged survival (fig. S7, B to H). Conversely, inhibition of GABAergic neurons in hM4Di::Gad2-Cre mice reduced intratumoral GABA levels and enhanced tumor progression (fig. S7, B to I). Together, these chemogenetic gain- and loss-of-function experiments support a functional role for endogenous peritumoral GABAergic neuronal activity in restraining GBM progression.
+Single-nucleus RNA-sea (snRNA-seq) revealed selective up-regulation of GABA
+B
+R subunits (
+Gabbr1
+and
+Gabbr2
+) in tumor cell populations following GABAergic activation (
+Fig. 2, M and N
+). Consistently, analysis of the TCGA and CGGA datasets demonstrated that GABA
+B
+R subunits were expressed in GBM tissues (
+Fig. 2O
+). Systemic administration of
+CGP52432
+substantially attenuated the tumor-suppressive effects induced by GABAergic activation (
+Fig. 2P
+and fig. S8, A and B), restoring tumor proliferation (
+Fig. 2, Q and R
+, and fig. S8, C, D, and F), reducing apoptosis (
+Fig. 2S
+and fig. S8F), and shortening survival in two independent PDX models (
+Fig. 2T
+and fig. S8E). Moreover, pharmacological blockade of GABA
+B
+R alone in patient-derived GBM xenografts markedly accelerated tumor growth (
+Fig. 2, U and V
+) and reduced survival (
+Fig. 2W
+). These observations support GABA
+B
+R signaling as a major mediator of the tumor-restraining effects of peritumoral GABAergic input.
+Pharmacological activation of GABA<sub>B</sub>R suppresses GBM growth through tumor-cell GABA<sub>B</sub>R signaling
+To test whether direct activation of GABA
+B
+R could recapitulate the tumor-suppressive effects of peritumoral GABAergic activation, we treated GBM cells with GABA
+B
+R-selective agonists R-baclofen, S-baclofen, and racemic (R, S)–baclofen. All three compounds reduced GBM cell proliferation and increased apoptosis in vitro, with R-baclofen showing the strongest effect (
+Fig. 3, A to C
+). In orthotopic xenograft models, systemic administration of R-baclofen suppressed tumor growth, reduced Ki67 expression, increased TUNEL-positive apoptotic cells, and prolonged survival (
+Fig. 3, D to G
+). By contrast, S-baclofen and racemic baclofen showed weaker antitumor effects under the same dosing conditions, consistent with the higher pharmacological potency of R-baclofen and its higher blood-brain barrier permeability (
+18
+–
+20
+).
+Fig. 3.
+Pharmacological activation of GABA<sub>B</sub>R suppresses GBM growth across multiple models.
+(
+A
+and
+B
+) CCK-8 assay (A) and EdU assay (B) showing reduced GBM cell proliferation after treatment with R-baclofen, S-baclofen, and racemic (R, S)–baclofen (10 μM;
+n
+= 6 per group). Scale bars, 50 μm. (
+C
+) Flow cytometry showing annexin V
++
+/PI
++
+apoptotic cells after baclofen treatment (10 μM,
+n
+= 4 per group). (
+D
+and
+E
+) In vivo bioluminescence imaging (D) and quantification of (E) intracranial GBM xenografts treated daily with R-baclofen, S-baclofen, or racemic (R, S)–baclofen (30 mg/kg, ip) or vehicle for 21 days (
+n
+= 9 per group). (
+F
+) Kaplan-Meier survival analysis of xenograft-bearing mice treated as in (D) (
+n
+= 10 per group). (
+G
+) Ki67 immunohistochemistry staining and TUNEL staining of xenografts treated as in (D) (
+n
+= 6 per group). Scale bars, 50 μm. (
+H
+) SOX9
++
+Ki67
++
+proliferative astrocytes in the peritumoral region after R-baclofen or vehicle treatment (
+n
+= 6 per group). Scale bars, 50 μm. (
+I
+and
+J
+) In vivo bioluminescence imaging (I) and quantification of orthotopic PDX tumors treated daily with R-baclofen (30 mg/kg, ip, daily) or vehicle for 28 days (
+n
+= 10 per group). (
+K
+) Kaplan-Meier survival analysis of PDX-bearing NCG mice treated as described in (I) (
+n
+= 10 per group). (
+L
+) H&E staining and tumor-volume quantification of PDX tumors treated as in (I) (
+n
+= 5 per group). Scale bar, 1 mm. (
+M
+) Ki67 immunohistochemistry and TUNEL staining of PDX tumors treated as in (I) (
+n
+= 6 per group). Scale bars, 50 μm. Statistical significance is indicated by *
+P
+< 0.05, ***
+P
+< 0.001, and ****
+P
+< 0.0001 for the indicated comparisons. Statistical details are provided in table S4.
+We next examined whether the antitumor effect of R-baclofen was conserved across different GBM models. R-baclofen reduced proliferation and induced apoptosis in differentiated GSCs (dGSCs) in vitro (fig. S8, G and H). Similar effects were observed in patient-derived GSC models representing proneural and mesenchymal transcriptional states, both in vitro and in vivo (fig. S8, I to O). R-baclofen also suppressed tumor progression in PDX and dGSC-derived orthotopic models, as shown by reduced bioluminescent tumor burden, prolonged survival, decreased tumor volume, reduced Ki67 expression, and increased TUNEL staining (
+Fig. 3, I to M
+, and fig. S8, P and Q). These results indicate that pharmacological activation of GABA
+B
+R suppresses GBM growth across multiple patient-derived and molecularly distinct models.
+To further examine whether the GABAergic neuron–GBM circuit and the response to R-baclofen were also present in female mice bearing orthotopic GBM xenografts, we performed monosynaptic rabies tracing and assessed the effects of R-baclofen. Tracing labeled presynaptic neurons at the tumor margin, including GAD67-positive GABAergic neurons (fig. S9, A and B). R-baclofen also reduced tumor bioluminescence in these mice, indicating that the tumor-restraining effect was not restricted to male mice (fig. S9, C and D).
+To assess potential systemic and behavioral toxicity after repeated R-baclofen dosing, non–tumor-bearing mice received daily vehicle or R-baclofen at 30 or 60 mg/kg for 28 days. R-baclofen did not cause body-weight loss or mortality (fig. S10, A and B). Behavioral testing further showed that repeated R-baclofen dosing did not reduce spontaneous locomotor activity or impair motor coordination and balance, as assessed by open-field and rotarod tests (fig. S10, C to F). Serum alanine aminotransferase (ALT), aspartate aminotransferase (AST), blood urea nitrogen (BUN), and creatinine levels were not significantly changed (fig. S10, G to J), and hematoxylin and eosin (H&E) staining did not reveal obvious histological abnormalities in the brain, liver, spleen, kidney, or heart (fig. S10K).
+To determine whether these effects depended on tumor-cell GABA
+B
+R signaling, we performed GABBR1 loss-of-function experiments in GBM cells. In vitro, GABBR1 knockdown attenuated R-baclofen–induced suppression of proliferation and reduced apoptosis (fig. S11, A to D). In orthotopic tumors generated from GABBR1-deficient GBM cells, the tumor-suppressive effect of systemic R-baclofen administration was substantially weakened (fig. S11E). GABBR1 knockdown in GBM cells also substantially weakened the antitumor effect induced by chemogenetic activation of peritumoral GABAergic neurons (fig. S11f).
+As GABA
+B
+R is also expressed by nontumor cells within the GBM microenvironment, we next examined whether microenvironmental GABA
+B
+R signaling contributes to the antitumor effect of R-baclofen. We first assessed whether R-baclofen produced overt changes in peritumoral glial populations. R-baclofen did not significantly alter SOX9-positive astrocyte abundance or SOX9
++
+Ki67
++
+proliferating astrocytes at the tumor margin (
+Fig. 3H
+). In Aldh1l1-CreER::Gabbr1
+flox/flox
+mice, astrocyte-specific Gabbr1 deletion failed to diminish the tumor-suppressive effect of R-baclofen in vivo (fig. S12, A to D). Marker-based analysis further showed no major changes in CD68-positive or CD206-positive microglia/macrophage populations after R-baclofen treatment (fig. S12, E to F). Together, these data support tumor-cell GABA
+B
+R signaling as a key downstream mediator of both peritumoral GABAergic input- and R-baclofen–induced GBM suppression, while suggesting that peritumoral glial GABA
+B
+R signaling is unlikely to be the primary mediator in these models.
+GABAergic signaling restrains TMZ-resistant GBM growth through GABA<sub>B</sub>R
+TMZ resistance remains a major clinical challenge in GBM. Having established a GABA
+B
+R-dependent tumor-restraining pathway in GBM, we next examined whether this signaling axis remains functional in TMZ-resistant GBM models.
+In orthotopic TMZ-resistant GBM xenografts, chemogenetic activation of hM3Dq-expressing peritumoral GABAergic neurons suppressed tumor progression, as shown by reduced bioluminescent tumor burden, decreased Ki67 expression, increased TUNEL-positive apoptotic cells, and prolonged survival (
+Fig. 4, A to E
+). Coadministration of
+CGP52432
+substantially attenuated these effects (
+Fig. 4, A to E
+), indicating that GABAergic suppression of TMZ-resistant GBM remains dependent on GABA
+B
+R signaling.
+Fig. 4.
+GABA<sub>B</sub>R-dependent signaling restrains TMZ-resistant GBM growth.
+(
+A
+) Representative confocal images of TMZ-resistant GBM xenografts treated with CNO (5 mg/kg, ip) or CNO +
+CGP52432
+(30 mg/kg, ip) on day 35 after tumor implantation. AAV9-hVGAT-hM3Dq-EGFP virus was stereotactically injected into tumor tissues via cannula on day 7 after transplantation (
+n
+= 6 per group). Scale bars, 1 mm. (
+B
+) In vivo bioluminescence imaging (B) and quantification of luciferase signal intensity (
+C
+) showing that GABA
+B
+R blockade by
+CGP52432
+attenuates the tumor-suppressive effects of CNO-mediated GABAergic neuronal activation (
+n
+= 8, 8, and 7 per group). (
+D
+) Kaplan-Meier survival analysis showing that GABA
+B
+R inhibition reduces the survival benefit induced by CNO in mice bearing TMZ-resistant GBM xenografts (
+n
+= 10 per group). (
+E
+) Immunohistochemical staining of Ki67 (top) and TUNEL (bottom) in TMZ-resistant GBM xenografts treated as described in (A) (
+n
+= 6 per group). Scale bars, 50 μm. (
+F
+and
+G
+). CCK-8 assay (F) and EdU incorporation assay (G) showing the effect of R-baclofen (100 μM) on TMZ-resistant GBM cell proliferation in vitro (
+n
+= 6 per group). Scale bars, 50 μm. (
+H
+) Flow cytometry analysis demonstrating increased annexin V
++
+/PI
++
+apoptotic cells upon R-baclofen exposure (100 μM,
+n
+= 4 per group). (
+I
+and
+J
+) In vivo bioluminescence imaging (I) and quantification of luciferase signal intensity (J) in TMZ-resistant GBM xenograft models treated with R-baclofen (60 mg/kg, ip, daily) or vehicle for 28 days (
+n
+= 10 per group). (
+K
+) Kaplan-Meier survival analysis of nude mice bearing TMZ-resistant GBM xenografts treated as described in (I) (
+n
+= 10 per group). (
+L
+and
+M
+) Immunohistochemical staining of Ki67 (L) and TUNEL (M) in TMZ-resistant GBM xenografts treated as described in (I) (
+n
+= 6 per group). Scale bars, 50 μm. Statistical significance is indicated by *
+P
+< 0.05 and ****
+P
+< 0.0001 for the comparisons shown. In (C) and (D), asterisks indicate comparisons between the vehicle and CNO groups, and number signs indicate comparisons between the CNO and CNO +
+CGP52432
+groups (#
+P
+< 0.05; ####
+P
+< 0.0001). Statistical details are provided in table S5.
+We next tested whether pharmacological GABA
+B
+R activation could produce a similar tumor-restraining effect. R-baclofen reduced TMZ-resistant GBM cell proliferation in vitro, as assessed by CCK-8 and EdU incorporation assays, and increased apoptosis as measured by flow cytometry (
+Fig. 4, F to H
+). In orthotopic TMZ-resistant GBM xenografts, systemic R-baclofen administration suppressed tumor growth, prolonged survival, reduced Ki67 expression, and increased TUNEL-positive apoptotic cells (
+Fig. 4, I to M
+). Together, these results show that both peritumoral GABAergic neuronal activation and pharmacological activation of GABA
+B
+R can restrain TMZ-resistant GBM progression, highlighting the therapeutic potential of targeting GABA
+B
+R signaling in drug-resistant GBM.
+R-baclofen suppresses cAMP/PKA/CREB signaling and limits clonogenic recovery through caspase-dependent apoptosis
+To define the tumor-cell-intrinsic signaling events downstream of GABA
+B
+R activation, we analyzed RNA-seq data from R-baclofen–treated GBM cells. R-baclofen induced broad transcriptional remodeling, with 986 genes up-regulated and 849 genes downregulated compared with vehicle-treated cells (
+Fig. 5A
+). Heatmap analysis showed reduced expression of E2F-family, MCM-family, DNA-replication, and mitotic-regulatory genes, including
+E2F1, E2F2, E2F3, PCNA, MCM2, MCM5, MCM6, TYMS, RRM2, FOXM1, BUB1, MAD2L1
+, and
+AURKB
+. In parallel, stress- and apoptosis-associated genes, including
+ATF3, DDIT3, GADD45A, PMAIP1, TNFRSF10B
+, and
+CDKN1A,
+were increased (
+Fig. 5B
+). KEGG and GSEA analyses further showed negative enrichment of cell-cycle, DNA-replication, and DNA-repair pathways, whereas tumor necrosis factor, nuclear factor κB, MAPK, necroptosis, and apoptosis pathways were positively enriched after R-baclofen treatment (
+Fig. 5, C to G
+). Together, these analyses pointed to coordinated suppression of replication/mitotic programs and activation of stress- and apoptosis-associated pathways in GBM cells.
+Fig. 5.
+R-baclofen suppresses cAMP/PKA/CREB signaling and limits clonogenic recovery through caspase-dependent apoptosis.
+(
+A
+) Volcano plot showing differentially expressed genes in GBM cells treated with R-baclofen versus vehicle. (
+B
+) Heatmap of representative replication-, mitotic-, and stress/apoptosis-associated genes. (
+C
+) KEGG pathway enrichment after R-baclofen treatment. (
+D
+to
+G
+) GSEA plots showing enrichment of cell-cycle, DNA-replication, tumor necrosis factor (TNF), and nuclear factor κB (NF-κB) signaling pathways. (
+H
+) Intracellular cAMP levels in GBM cells treated with vehicle, R-baclofen, R-baclofen plus
+CGP52432
+,
+CGP52432
+alone, or R-baclofen + forskolin (
+n
+= 6 per group). (
+I
+) Immunoblot and quantification of phospho-PKA substrate (
+n
+= 4 per group). (
+J
+and
+K
+) Immunoblot and quantification of phospho-CREB (Ser
+133
+) and total CREB (
+n
+= 4 per group). (
+L
+and
+M
+) Flow cytometric analysis and quantification of cell-cycle distribution (
+n
+= 6 per group). (
+N
+) Immunoblot analysis of FOXM1, CDK1, cyclin B1, and phospho-histone H3 (
+n
+= 4 per group). (
+O
+and
+P
+) annexin V/PI flow cytometry and quantification of apoptosis (
+n
+= 6 per group). (
+Q
+) Immunoblot analysis of ATF4, CHOP, GADD45A, cleaved caspase-3, and cleaved PARP (
+n
+= 4 per group). (
+R
+) Immunoblot analysis of cleaved caspase-3 and cleaved PARP after treatment with vehicle, R-baclofen, Z-DEVD-FMK, or R-baclofen + Z-DEVD-FMK (
+n
+= 4 per group). (
+S
+and
+T
+) Representative images and quantification of colony formation after drug washout (
+n
+= 6 per group). (
+U
+) Working model of GABABR–cAMP/PKA/CREB signaling, impaired mitotic progression, and caspase-dependent apoptosis induced by R-baclofen. Statistical significance is indicated by **
+P
+< 0.01, ***
+P
+< 0.001, and ****
+P
+< 0.0001 for comparisons with the vehicle group, and by #
+P
+< 0.05, ###
+P
+< 0.001, and ####
+P
+< 0.0001 for comparisons with R-baclofen alone. ns, not significant. Statistical details are provided in table S6. Artwork in (U) created in BioRender. Huang, H. (2026)
+https://BioRender.com/zgjyw2k
+.
+As GABA
+B
+R is a G
+i/o
+-coupled receptor, we next examined whether R-baclofen modulates cyclic adenosine monophosphate (cAMP)–dependent signaling. R-baclofen reduced intracellular cAMP levels, and this effect was reversed by
+CGP52432
+or by forskolin, an adenylyl cyclase activator (
+Fig. 5H
+). Consistently, immunoblotting showed that R-baclofen reduced phospho–cAMP-dependent protein kinase (PKA) substrate signals and cAMP response element–binding protein (CREB) phosphorylation at Ser
+133
+without reducing total CREB levels; these effects were also attenuated by
+CGP52432
+or forskolin (
+Fig. 5, I to K
+). These results indicate that R-baclofen suppresses cAMP/PKA/CREB signaling in a GABA
+B
+R-dependent manner.
+We further examined whether this signaling change was associated with impaired cell-cycle progression. Flow cytometric analysis showed that R-baclofen increased the G
+2
+-M–phase fraction, whereas
+CGP52432
+or forskolin attenuated this effect (
+Fig. 5, L and M
+). At the protein level, R-baclofen reduced FOXM1, CDK1, cyclin B1, and phospho-histone H3, consistent with impaired G
+2
+-M transition in GBM cells (
+Fig. 5N
+). These rescue effects suggest that GABA
+B
+R-dependent suppression of cAMP signaling impairs mitotic progression in GBM cells.
+In parallel, R-baclofen increased apoptosis, as shown by annexin V/propidium iodide (PI) staining, and this effect was reduced by
+CGP52432
+or forskolin (
+Fig. 5, O and P
+). R-baclofen also induced ATF4, CHOP, GADD45A, cleaved caspase-3, and cleaved PARP, whereas GABA
+B
+R blockade or forskolin treatment attenuated these responses (
+Fig. 5Q
+). To determine whether caspase-3 activation contributed functionally to the loss of proliferative recovery, GBM cells were treated with the caspase-3 inhibitor Z-DEVD-FMK. Z-DEVD-FMK reduced R-baclofen–induced cleavage of caspase-3 and PARP and partially restored colony formation after drug washout (
+Fig. 5, R to T
+). Collectively, these results delineate a tumor-cell GABA
+B
+R–cAMP/PKA/CREB signaling axis that suppresses FOXM1-associated mitotic progression and engages caspase-dependent apoptotic execution, thereby limiting clonogenic recovery of GBM cells (
+Fig. 5U
+).
+DISCUSSION
+Neuronal activity has emerged as an important regulator of glioma progression, with much of the field focused on tumor-promoting excitatory inputs. Glioma cells can integrate into neural circuits and exploit glutamatergic, cholinergic, and activity-regulated paracrine signaling to support tumor growth, invasion, and network integration (
+1
+,
+3
+,
+4
+,
+11
+,
+13
+,
+14
+). Here, we identify a tumor-restraining inhibitory neuron–tumor interaction in which peritumoral GABAergic neuronal activity limits GBM progression through tumor-cell GABA
+B
+R signaling. Tracing and ultrastructural analyses, together with optogenetic whole-cell recordings, support functional communication between GABAergic neurons and GBM cells, whereas chemogenetic activation in xenograft models and bidirectional manipulation in immunocompetent syngeneic tumors establish a functional role for endogenous GABAergic neuronal activity in regulating tumor growth. This finding broadens the current cancer neuroscience framework by showing that neuronal influences on glioma are not uniformly tumor promoting but depend on the type of neuronal input, the receptor engaged, the glioma subtype and anatomical setting, and the downstream response of tumor cells.
+This distinction is particularly relevant to GABAergic signaling. GABA
+A
+R-mediated responses are shaped by chloride homeostasis and may become depolarizing and tumor promoting in specific glioma contexts, including diffuse midline glioma (
+15
+). By contrast, the pathway described here is mediated by metabotropic GABA
+B
+R and restrains GBM growth across multiple xenograft models. Transcriptomic analyses provided clinical context for the relevance of GABAergic signaling in glioma, and the favorable survival associations of GABBR1 and GABBR2 supported further investigation of tumor-cell GABA
+B
+R signaling.
+Our genetic and pharmacological data support tumor-cell GABA
+B
+R as a key downstream mediator of this interaction. GABA
+B
+R blockade attenuated the effects of GABAergic neuronal activation, and GABBR1 depletion in GBM cells weakened the responses to both neuronal activation and R-baclofen. Mechanistically, R-baclofen reduced cAMP/PKA/CREB signaling in GBM cells, consistent with the canonical G
+i/o
+-coupled signaling mode of GABA
+B
+R and with prior evidence linking CREB-dependent cyclin expression to glioma cell proliferation (
+21
+–
+23
+). This suppression was accompanied by attenuation of the FOXM1-CDK1-cyclin B1 axis and reduced phospho-histone H3, consistent with impaired G
+2
+-M progression and reduced mitotic activity. Given that FOXM1-associated programs support glioma stem-cell proliferation and GBM tumorigenicity, these findings link GABA
+B
+R activation to suppression of a proliferative mitotic program (
+24
+,
+25
+). R-baclofen also induced an ATF4/CHOP/GADD45A-associated stress response together with increased cleaved caspase-3 and cleaved PARP. Together with the partial rescue by caspase-3 inhibition and the washout/clonogenic recovery assays, these data support a mechanism in which GABA
+B
+R activation not only attenuates GBM cell-cycle progression but also limits posttreatment proliferative recovery through caspase-dependent apoptosis.
+Because GABA
+B
+R is expressed by multiple cell types in the brain, the tumor microenvironment may also modulate the tumor-suppressive effects of peritumoral GABAergic neuronal activity and R-baclofen. Astrocytes are prominent components of the glioma microenvironment and regulate tumor-brain interactions through gap junction coupling, paracrine signaling, metabolic support, and modulation of local neural activity (
+26
+–
+29
+). They can also respond to and participate in GABAergic signaling, raising the possibility that astrocytic GABA
+B
+R signaling contributes to the response to systemic R-baclofen (
+29
+). In our models, however, astrocyte-specific deletion of Gabbr1 did not diminish the tumor-suppressive effect of R-baclofen, and R-baclofen treatment did not significantly alter SOX9-positive astrocyte abundance or SOX9
++
+Ki67
++
+proliferating astrocytes at the tumor margin. Marker-based analyses also did not show major R-baclofen–associated changes in the abundance of CD68-positive or CD206-positive microglia/macrophage populations. Together with the tumor-cell GABBR1 loss-of-function experiments, these findings support tumor-cell GABA
+B
+R signaling as a key downstream mediator of the observed antitumor effects and suggest that astrocytic GABA
+B
+R signaling is unlikely to be the primary mediator of the R-baclofen response in these models. However, higher-resolution profiling and cell type–specific perturbations will be needed to determine whether subtler glial, immune, or other microenvironmental contributions are involved.
+The tumor-restraining effect was also observed in an immunocompetent syngeneic model and in female tumor-bearing mice, indicating that the interaction was not confined to immunodeficient xenografts or male hosts. However, the present experiments were not designed to compare treatment effects directly between sexes, and more detailed evaluation of immune and sex-dependent influences will be needed. The retention of GABA
+B
+R-dependent suppression in TMZ-resistant models further indicates that this pathway remains functionally accessible in drug-resistant GBM, although the present study does not determine how individual DNA-repair, redox, or metabolic resistance mechanisms influence the response.
+R-baclofen, the pharmacologically active enantiomer of baclofen, suppressed tumor growth across patient-derived, molecularly distinct, and TMZ-resistant GBM models. Repeated administration was not associated with detectable systemic or behavioral toxicity under the tested conditions, supporting short-term tolerability in mice. Nevertheless, these findings do not establish clinical safety or directly translatable dosing. Pharmacokinetic and pharmacodynamic studies, measurements of brain and tumor exposure, dose-ranging analyses, and longer-term safety assessments will be required before clinical translation can be considered. In conclusion, this study identifies a tumor-restraining inhibitory neuron-tumor interaction in which peritumoral GABAergic input suppresses GBM progression through tumor-cell GABA
+B
+R signaling. By linking inhibitory neural circuitry to a tumor-cell metabotropic receptor pathway, these findings broaden the conceptual scope of cancer neuroscience and highlight GABA
+B
+R signaling as a key mediator of inhibitory neuronal regulation of GBM growth.
+MATERIALS AND METHODS
+Ethical declarations
+Human specimens were obtained from the Department of Neurosurgery at The First Affiliated Hospital of Nanjing Medical University. All patients provided written informed consent before tissue collection. The study protocol was approved by Nanjing Medical University (approval code: 2021-SR-076) and conducted in accordance with the ethical principles outlined in the Declaration of Helsinki. Animal studies were performed under protocols approved by the Institutional Animal Care and Use Committee (IACUC) of Nanjing Medical University (approval code: IACUC-2202017). All animal experiments complied with relevant ethical regulations and guidelines for the humane use of animals in research. To ensure unbiased results, researchers were blinded during data collection and analysis. Randomization was used to assign animals to experimental groups.
+Mice
+Male C57BL/6J (6 to 8 weeks), BALB/c nude (5 to 6 weeks), and NCG (5 to 6 weeks) mice were obtained from the Model Animal Research Center of Nanjing Medical University. Female BALB/c nude mice (5 to 6 weeks old) were used for sex-based validation experiments. Gad2-IRES-Cre mice were purchased from GENEANDPEACE Biotechnology Co. Ltd. Transgenic lines carrying hM3Dq (stock no. 026220), hM4Di (stock no. 026219), and
+Aldh1l1-CreER
+(stock no. 031008) were obtained from The Jackson Laboratory. Gabbr1
+flox
+mice (catalog no. NM-CKO-220173) were purchased from Shanghai Model Organisms Center Inc. To generate specific chemogenetic models, hM3Dq or hM4Di mice were subsequently crossed with Gad2-IRES-Cre mice to yield hM3Dq::Gad2-Cre and hM4Di::Gad2-Cre double-transgenic offspring. To generate astrocyte-specific Gabbr1 conditional knockout mice, Aldh1l1-CreER mice were crossed with Gabbr1
+flox/flox
+mice to yield Aldh1l1-CreER::Gabbr1
+flox/flox
+cKO offspring. All animals were maintained under specific pathogen–free conditions (21° ± 1°C, 50 ± 10% relative humidity, 12-hour light/dark cycle) with ad libitum access to food and water. All procedures were conducted in accordance with institutional IACUC guidelines. For intracranial tumor implantation experiments, mice were monitored daily, and neurological symptoms or >15% body weight loss were used as humane end points instead of maximum tumor size.
+Cell culture
+Patient-derived GBM cells (ZQ1001) and mouse GBM cells (ZQ0932) were purchased from Zhongqiao Xinzhou Biological Co. Ltd. (Shanghai, China). PDX-derived GBM cells were obtained from Beijing IDMO Co. Ltd. (Beijing, China). All adherent GBM cell lines were maintained in Dulbecco’s modified Eagle’s medium (DMEM) supplemented with 10% fetal bovine serum (FBS, Gibco) and 1% penicillin-streptomycin (Gibco, 15140122).
+GSCs were provided by X.W. and previously characterized (
+30
+–
+32
+). GSCs were maintained in Neurobasal medium supplemented with 2% B27 without vitamin A (Gibco, 17504044), 1× GlutaMax (Thermo Fisher Scientific, 35050061), 1× penicillin-streptomycin (Gibco, 15140122), 1% sodium pyruvate (Thermo Fisher Scientific, 11360070), basic fibroblast growth factor (20 ng/ml; PeproTech, AF-100-15), and epidermal growth factor (20 ng/ml, PeproTech, 100-18B). dGSCs were cultured in DMEM supplemented with 10% FBS and 1% penicillin-streptomycin. All cell lines were authenticated by short tandem repeat (STR) profiling and routinely tested negative for mycoplasma contamination using the Mycoplasma Detection Kit (Thermo Fisher Scientific). Cells were maintained at 37°C in a humidified atmosphere with 5% CO
+2
+and passaged every 3 to 4 days using 0.25% trypsin-EDTA solution.
+Generation of TMZ-resistant GBM cell lines
+TMZ-resistant GBM cells were generated through a stepwise dose-escalation protocol. Patient-derived GBM cells in the logarithmic growth phase were initially cultured in complete medium containing TMZ (0.125 μg/ml; Sigma-Aldrich, T2577; dissolved in 0.1% dimethyl sulfoxide). The medium was replaced every 48 hours to maintain constant drug concentration. Once cells reached approximately 80% confluence, the TMZ concentration was gradually increased to 0.25, 0.5, 1, 2, 4, 8, and 16 μg/ml, with each concentration maintained for ∼20 days. After 8 months of continuous exposure, stable TMZ-resistant GBM cells were established, exhibiting a five- to eightfold increase in TMZ tolerance compared with parental lines. Drug resistance was validated by MTT cytotoxicity assays, comparing the median inhibitory concentration values of TMZ-resistant versus parental GBM cells. The stability of resistance was confirmed by culturing cells in drug-free medium for 2 weeks, followed by reexposure to TMZ. All cells were maintained at 37°C in a humidified incubator with 5% CO
+2
+.
+Generation of stable fluorescently labeled GBM cells
+Stable mCherry or EGFP-expressing GBM cell lines were generated by lentiviral transduction. Patient-derived GBM cells, TMZ-resistant GBM cells, GSCs, and PDX-derived GBM cells were plated in six-well plates (1 × 10
+6
+cells per well) and transduced with LV-hU6-MCS-Ubiquitin-mCherry-IRES-puromycin or LV-hU6-MCS-Ubiquitin-EGFP-IRES-puromycin virus (2 μl per well, 6 × 10
+8
+TU/ml, GeneChem, Shanghai, China) for 72 hours. Cells were then selected with puromycin (2 μg/ml, 48 hours) to remove nontransduced populations. Transduction efficiency (>95%) was confirmed by flow cytometry, and transgene stability was verified after ≥10 passages. All manipulations involving lentivirus were performed in a certified BSL-2 facility following institutional biosafety guidelines.
+Generation of stable luciferase-expressing GBM cells
+Stable luciferase-expressing GBM cell lines were generated via lentiviral transduction. Patient-derived GBM cells, TMZ-resistant GBM cells, GSCs, PDX-derived GBM cells, and mouse GBM cells were seeded in six-well plates (1 × 10
+6
+cells per well) and transduced with LV-EF1a-Luciferase-P2A-mCherry-PGK-Puro-WPRE virus (2 μl per well, 1 × 10
+8
+TU/ml; GeneChem, Shanghai, China) in serum-free medium for 72 hours. Cells were then cultured in complete medium and selected with puromycin (2 μg/ml, 48 hours). Luciferase activity was quantified using the Bright-Glo Assay System (Promega, E2620) on a Varioskan LUX reader (Thermo Fisher Scientific). Cell lines exhibiting >100-fold luminescence over background were deemed stably transduced. All lentiviral manipulations were performed in a certified BSL-2 facility under institutional biosafety protocols. Transduced lines were verified by STR profiling and monthly mycoplasma testing.
+Generation of stable knockdown GBM cells
+To establish stable
+GABBR1
+-deficient GBM cell lines for both in vitro assays and in vivo orthotopic xenograft models, short hairpin RNAs (shRNAs) specifically targeting human
+GABBR1
+were used. Three independent 21-mer target sequences were designed as follows: GABBR1 shRNA 1 (5′-GCTGGGAATCTTCCTTGCTTA-3′), GABBR1 shRNA 2 (5′-CCAGACCATTACCGACCAAAT-3′), and GABBR1 shRNA 3 (5′-CGTCTGAGCATATTACGGCAA-3′). A nontargeting scrambled sequence (5′-CCTAAGGTTAAGTCGCCCTCG-3′) served as the negative control (scr shRNA).
+Recombinant lentiviruses expressing the respective shRNAs were packaged and subsequently used to transduce patient-derived GBM cells. After 48 hours, the infected cells were subjected to selection using puromycin (2 μg/ml) for at least 5 days to establish stably expressing cell lines. The knockdown efficacy was verified at the protein level via immunofluorescence and Western blotting. GABBR1 shRNA 2 exhibited the highest protein knockdown efficiency, so it was selected as the sequence for GBM cell infection and knockdown in the subsequent in vitro and in vivo experiments.
+3D coculture of GABAergic neuron and GBM cells
+Primary GABAergic neurons were isolated from E16 mouse MGE following a modified protocol (
+33
+) and cultured in Neurobasal medium (Gibco, 21103-049) supplemented with 2% B27 without vitamin A, 1% GlutaMax, and 1% penicillin-streptomycin.
+For 3D cocultures, a dual-layer collagen hydrogel system was established. The neuronal layer was prepared by mixing rat tail type I collagen (3 mg/ml, Gibco, A1048301) with 1 N NaOH, 10× phosphate-buffered saline (PBS, Thermo Fisher Scientific, AM9624), and neuron suspension (1 × 10
+7
+cells/ml) on ice, and then polymerized in eight-well μ-slides (ibidi, 80826) at 37°C, 5% CO
+2
+for 30 min. On day 7, neurons were transduced with HSV1-129-G4-GFP virus (100 nl per well, 2 × 10
+9
+plaque-forming units/ml). After 24 hours, hydrogels were gently washed three to five times with prewarmed PBS. A second collagen layer containing GBM cells was added around the neuronal hydrogel. Following gelation (30 min, 37°C), the construct was transferred to 35-mm glass-bottom dish (MatTek, P35G-1.5-14-C) and cultured for 48 hours. Confocal microscopy was used to visualize spatial interactions, with GBM cells coexpressing green and red fluorescence at the neuron-glioma interface, indicating neuron-glioma connectivity.
+Cell viability in 3D hydrogel containing GABAergic neuron, patient-derived GBM cells, TMZ-resistant GBM cells, GSCs, and PDX-derived GBM cells was assessed using the modified LIVE/DEAD assay (Thermo Fisher Scientific, L3224). Hydrogel-embedded cells were gently liberated using a customized enzymatic digestion protocol (37°C, 20 min) and stained following the manufacturer’s instructions. Live cells (calcein AM positive, green) and dead cells (ethidium homodimer-1 positive, red) were visualized using a Zeiss LSM900 confocal microscope [Airyscan, 40× water objective, numerical aperture (NA) 1.2], with Z-stacks acquired at 0.5-μm intervals over a 20-μm depth.
+In vitro live cell time-lapse imaging of neuron-tumor cocultures
+MGE-derived GABAergic neurons (2 × 10
+5
+cells per well) were plated on poly-
+l
+-lysine–coated glass-bottom 12-well plates and cultured for 5 days with half-medium exchange on day 5. Neurons were transduced with AAV9-hVGAT-hM3Dq-mCherry virus (Braincase, Shenzhen, China) for 48 hours, followed by addition of patient-derived GBM cells (2 × 10
+4
+cells per well) to establish cocultures. Where indicated, CNO (5 μM) was applied for chemogenetic activation. Time-lapse imaging was performed using a Zeiss Axio Observer 2 system equipped with environmental control (37°C, 5% CO
+2
+, 95% humidity). Images were acquired every 15 min for 50 hours using a 10× air objective (NA 0.3) with a fully open pinhole. Dual-channel fluorescence (GFP: 488/509 nm; mCherry: 587/610 nm) was collected with exposure settings optimized to minimize phototoxicity. Data were processed and analyzed using ZEN Blue 3.4 software. 3D image reconstructions were processed using IMARIS software.
+Optogenetic stimulation and whole-cell voltage-clamp recording
+MGE-derived GABAergic neurons expressing ChR2-EGFP were seeded on poly-
+d
+-lysine–coated coverslips and maintained for 7 days before mCherry-labeled GBM cells were added. Whole-cell voltage-clamp recordings were performed 48 hours after coculture from mCherry-labeled GBM cells located adjacent to ChR2-EGFP-positive GABAergic neurons. Recordings were performed at room temperature using a MultiClamp 700B amplifier, Digidata digitizer, and pClamp/Clampfit software. Cells were continuously perfused with extracellular recording solution containing 140 mM NaCl, 3 mM KCl, 10 mM Hepes, 10 mM glucose, 2 mM CaCl
+2
+, and 1 mM MgCl
+2
+, adjusted to pH 7.3 to 7.4 with NaOH and to 300 to 310 mosmol. Patch pipettes had a resistance of 4 to 6 MΩ and were filled with a K
++
+-based internal solution containing 130 mM K-gluconate, 5 mM KCl, 10 mM Hepes, 10 mM Na
+2
+-phosphocreatine, 4 mM Mg-ATP, 0.3 mM Na-GTP, and 0.5 mM EGTA, adjusted to pH 7.2 to 7.3 with KOH and to 285 to 295 mosmol.
+GBM cells were voltage clamped at −70 mV. Series resistance was monitored throughout each recording, and cells were excluded if series resistance exceeded 25 MΩ or changed by more than 20%. ChR2-expressing GABAergic neurons were stimulated with 473-nm blue light delivered through the microscope objective as 5-ms pulses at 20 Hz for 1 s. Consecutive sweeps were separated by at least 30 s. For pharmacological blockade,
+CGP52432
+(10 μM) was bath applied for at least 10 min before recording to block GABA
+B
+R, and TTX (1 μM) was bath applied for at least 5 min to inhibit action potential-dependent neuronal activity. Recordings were obtained under no-light, light-stimulation, light plus
+CGP52432
+, and light plus TTX conditions. Signals were low-pass filtered at 2 kHz and digitized at 10 kHz. Light-evoked slow current deflections were quantified as the maximal change from baseline holding current within the poststimulation recording window and analyzed offline using Clampfit.
+LASSO-Cox risk-score construction and survival analysis
+Whole-transcriptome RNA-seq data and corresponding clinical and molecular information for patients with glioma were obtained from the CGGA database. GABAergic synaptic-related genes were retrieved from the Molecular Signatures Database. Patients with available gene-expression data and overall survival information were included in construction of the GABAergic synaptic risk score. Analyses requiring adjustment for clinical and molecular variables were restricted to patients with complete information for all variables included in the model.
+The GABAergic synaptic risk score was constructed using LASSO-Cox regression implemented with the “glmnet” and “survival” R packages. The penalty parameter was selected by 10-fold cross-validation using the minimum partial likelihood deviance. Genes with nonzero coefficients at the selected penalty parameter were retained, and the risk score for each patient was calculated as
+Risk score
+=
+Σ
+(
+expression
+i
+×
+β
+i
+)
+where expression
+i
+represents the normalized expression level of gene i and β
+i
+represents its corresponding LASSO-Cox regression coefficient.
+For Kaplan-Meier analysis, patients in the complete-case clinical cohort were divided into high- and low-risk groups according to the median risk score within that cohort. Overall survival was compared using the log-rank test. Univariable Cox proportional hazards regression was used to evaluate the association between each variable and overall survival. Variables included in the multivariable model comprised the GABAergic synaptic risk score, primary or recurrent disease status, histological category, age, radiotherapy, chemotherapy, IDH mutation status, and 1p/19q codeletion status. HRs, 95% CIs, and
+P
+values were calculated using the survival R package.
+Flow cytometry analysis of apoptosis and cell cycle
+Apoptosis assay
+Apoptosis in neuron-GBM cocultures was quantified using multicolor flow cytometry. Briefly, MGE-derived GABAergic neurons (1 × 10
+6
+cells per well) were cultured in six-well plates for 5 days and transduction with AAV9-hVGAT-hM3Dq-mCherry for 48 hours. Glial fibrillary acidic protein (GFAP)–Alexa Fluor 647–labeled patient-derived GBM cells (5 × 10
+4
+cells per well) were added to establish cocultures, followed by CNO (5 μM) treatment where indicated. After 48 hours, cells were gently dissociated with Accutase (7 min, 37°C), washed twice with ice-cold PBS supplemented with 2% FBS, and resuspended in binding buffer [10 mM Hepes, 140 mM NaCl, and 2.5 mM CaCl2 (pH 7.4)]. Apoptosis was assessed using annexin V–fluorescein isothiocyanate/PI staining (5 μl each, 10 min, room temperature, dark) according to the manufacturer’s instructions. For pharmacological and genetic knockdown experiments, GABBR1-deficient GBM cells, TMZ-resistant GBM cells, and GSCs were treated with R-baclofen for 48 hours before annexin V/PI analysis. For caspase-dependence experiments, GBM cells were treated with caspase-3 inhibitor Z-DEVD-FMK (10 μM, MedChemExpress, HY-12466) for 1 hour before R-baclofen administration. Annexin V
++
+/PI
+−
+and annexin V
++
+/PI
++
+cells represented early and late apoptotic populations, respectively.
+Cell cycle assay
+GBM cells were treated with R-baclofen (10 μM) or vehicle for 24 hours. Cells were harvested, washed twice with ice-cold PBS, and fixed dropwise in ice-cold 70% ethanol overnight at −20°C. Following fixation, cells were washed with PBS to remove residual ethanol and permeabilized. For quantitative DNA staining, the cell pellets were gently and thoroughly resuspended in 0.5 ml of BeyoFC One-step Cell Cycle and Apoptosis Staining Solution (Beyotime Biotechnology, Shanghai, China). The cell suspensions were then incubated for 30 min at 37°C in the dark before flow cytometric analysis.
+Data acquisition and analysis
+All samples were acquired on a BD LSRFortessa X-20 flow cytometer. At least 20,000 events per sample were collected. Data were analyzed using FCS Express 7 software. For coculture apoptosis assays, specific gating was applied for neurons (mCherry
++
+) and GBM cells (Alexa Fluor 647
++
+). For cell cycle analysis, doublet discrimination was performed using PI width versus PI area plots, and the distribution of cells in G
+0
+-G
+1
+, S, and G
+2
+-M phases was subsequently modeled and quantified. All experiments were performed in six independent replicates.
+Clonogenic assay
+GBM cells (2 × 10
+2
+cells per well) were seeded in six-well plates and allowed to adhere overnight. For caspase-3 inhibition experiments, cells were pretreated with Z-DEVD-FMK (10 μM) for 1 hour before R-baclofen (10 μM) treatment. Cells were exposed to R-baclofen (10 μM) for 48 hour. Following treatment, cells were washed three times with PBS and cultured in fresh complete medium for 14 days to allow colony formation. Colonies were fixed with 4% paraformaldehyde for 15 min and stained with 0.5% crystal violet for 20 min at room temperature. Colonies containing more than 50 cells were quantified using ImageJ. Colony formation was normalized to the corresponding vehicle-treated control group.
+CCK-8 assays
+Cell viability was assessed using the CCK-8 assay as described previously (
+34
+). Patient-derived GBM cells and GSCs were seeded in 96-well plates (5 × 10
+3
+cells per well, 100 μl per well) and cultured overnight at 37°C, 5% CO
+2
+. Cells were then treated with R-baclofen, S-baclofen, or racemic (R, S)–baclofen (10 μM) or vehicle. TMZ-resistant GBM cells received R-baclofen (100 μM) or vehicle. After 48 hours, 10 μl of CCK-8 reagent (APExBIO, K2268) was added and incubated for 2 hours under standard conditions. Absorbance was measured at 450 nm with a 620-nm reference using a Spark Cyto multimode microplate reader (TECAN).
+Cell proliferation index was calculated as: [(
+A
+_treated −
+A
+_blank) / (
+A
+_control −
+A
+_blank)] × 100%, where
+A
+represents absorbance values. To account for potential drug-reagent interactions, cell-free wells containing media and treatments were used as blanks. All experiments were performed in six independent replicates.
+Immunohistochemistry
+For in vitro Immunofluorescence, synaptic puncta were assessed in cocultures of MGE-derived GABAergic neurons and patient-derived GBM cells. Neurons were preseeded on poly-
+d
+-lysine–coated 12-mm coverslips and maintained for 7 days before adding GBM cells (1 × 10
+4
+cells per well). After 48 hours, cultures were fixed with 4% PFA, permeabilized, blocked, and incubated with rabbit anti-gephyrin antibodies (1:300, Proteintech) and rabbit anti-synapsin-1 (Alexa Fluor 647, 1:300, CST), followed by Alexa Fluor 488 donkey anti-rabbit immunoglobulin G (IgG, 1:500, Jackson ImmunoResearch, 2 hours) secondary antibodies. Coverslips were mounted with antifade medium (Beyotime) and imaged using a Zeiss LSM900 confocal microscope (63× oil, NA 1.4).
+For immunohistochemistry, paraformaldehyde-fixed, paraffin-embedded mouse brain sections (4 μm) were used to evaluate histopathology, tumor-cell proliferation, and apoptosis by H&E, Ki67, and TUNEL staining, respectively. For assessment of systemic histopathological changes, paraformaldehyde-fixed, paraffin-embedded sections of major organs, including heart, liver, spleen, kidney, and brain, were also stained with H&E. Sections were subjected to antigen retrieval when required, blocked, and incubated with anti-Ki67 antibody (1:200, Abcam, ab16667) or processed using a TUNEL detection kit according to the manufacturer’s instructions. Signals were developed using horseradish peroxidase (HRP)–polymer detection and DAB chromogen, followed by hematoxylin counterstaining. Whole-slide imaging was performed using a Pannoramic MIDI scanner (3DHISTECH, Hungary) at 40× magnification.
+For in vivo immunofluorescence, mice were transcardially perfused with PBS followed by 4% PFA. Brains were postfixed for 12 hours at 4°C, cryoprotected in 30% sucrose, and coronally sectioned at 40 μm. Free-floating sections were blocked and incubated overnight at 4°C with the indicated primary antibodies. To validate the Aldh1l1-CreER::Gabbr1
+flox/flox
+cKO model, sections from tamoxifen-treated cKO mice and Gabbr1
+flox/flox
+littermate controls were stained for Gabbr1, Aldh1l1, and NeuN. For transsynaptic tracing, sections were stained for GAD67, CaMKIIα, nestin, and GFP. To evaluate peritumoral astrocytes and microglia/macrophages after systemic R-baclofen treatment, tumor-bearing brain sections were stained for SOX9 and Ki67, or stained with CD68 and CD206 antibodies. Primary antibodies were used at 1:300 unless otherwise indicated. Subsequently, sections were then incubated with species-specific Alexa Fluor–conjugated secondary antibodies (1:500) for 2 hours at room temperature and counterstained with 4′,6-diamidino-2-phenylindole. Images were acquired using a Zeiss LSM900 confocal microscope.
+EdU staining
+Patient-derived GBM cells (1 × 10
+5
+cells per well) were cultured on coverslips in DMEM with 10% FBS and 1% penicillin-streptomycin (Gibco) and treated with GABA (1 mM) or GABA
+B
+R agonists [racemic (R, S)-baclofen, R-baclofen, or S-baclofen, 10 μM] for 48 hours. To rigorously evaluate the requirement of tumor-intrinsic GABA
+B
+R signaling,
+GABBR1
+-deficient (GABBR1 shRNA) and control (Scr shRNA) GBM cells were generated and subsequently exposed to R-baclofen (10 μM) for 48 hours. In pharmacological blocking experiments, GSCs and TMZ-resistant GBM cells were pretreated with
+CGP52432
+(85 nM) before R-baclofen exposure. During the final 2 hours of incubation, EdU (10 μM) was added to the culture medium. Cells were then fixed, permeabilized, and processed using the Click-iT EdU Alexa Fluor 488 kit (Invitrogen) according to the manufacturer’s instructions, with Hoechst 33342 used for nuclear counterstaining. High-resolution images were acquired using a Zeiss LSM900 confocal microscope (20× objective; Z-stacks, 1 μm) from ≥10 randomly selected fields per coverslip.
+Construction of astrocyte-specific Gabbr1 knockout via tamoxifen
+Astrocyte-specific
+Gabbr1
+knockout was established by tamoxifen induction in 8-week-old Aldh1l1-CreER::Gabbr1
+flox/flox
+conditional knockout (cKO) mice. Tamoxifen was dissolved in a mixture of corn oil and absolute ethanol (9:1, v/v) and administered intraperitoneally at a dose of 50 μg/g body weight, once every 12 hours for five consecutive days. CreER recombinase is specifically expressed in astrocytes under the control of the Aldh1l1 promoter; upon binding to tamoxifen, CreER translocates into the nucleus and mediates the recombination of
+Gabbr1
+gene segments flanked by loxP sites, thereby realizing astrocyte-specific
+Gabbr1
+knockout. Littermate Gabbr1
+flox/flox
+mice injected with an equal volume of the abovementioned vehicle (corn oil–absolute ethanol, 9:1, v/v) were used as controls. One week after tamoxifen induction, the knockout efficiency was confirmed to guarantee efficient and specific
+Gabbr1
+gene ablation in astrocytes.
+Stereotaxic GBM cell transplantation and virus tracing
+Patient-derived GBM cells were dissociated with Accutase (Mp Biomedicals, 091000449) and resuspended in sterile PBS (5 × 10
+7
+cells/ml). Under isoflurane anesthesia, 10 μl of cell suspension (5 × 10
+5
+cells) was stereotactically injected into the striatum (AP +1.0 mm, ML −2.0 mm, and DV −3.0 mm) at 0.2 μl/min using a 26-gauge Hamilton syringe. The needle was held for 5 min before slow withdrawal (0.5 mm/min), and wounds were closed and treated with bacitracin. Mice recovered on a 37°C heating pad. All other xenografts were performed using similar stereotaxic techniques with modifications based on experimental requirements.
+For retrograde trans-multisynaptic tracing, patient-derived GBM cells were transfected with PRV-CAG-EGFP (2 × 10
+9
+TU/ml; BrainVTA) for 24 hours (100 nl per 1 × 10
+6
+cells), washed, and implanted into the striatum. The final eluate was used for injection at the same site to prevent virus leakage.
+For retrograde monosynaptic tracing, patient-derived GBM cells, GSCs, TMZ-resistant GBM cells, or PDX-derived GBM cells were first transduced with LV-pGFAP-nGFP-TVA- oG (7 × 10
+8
+TU/ml, GeneChem) for 48 hours, followed by infection with RV-CVS-EnvA-N2C(ΔG)-tdTomato (1 × 10
+8
+IFU/ml) for 3 days. The treated cells were then xenografted into the striatum of nude or NCG mice.
+PDX model
+Fresh tumor tissues from a patient with IDH–wild type, 1p/19q noncodeleted GBM were dissected into ∼9-mm
+3
+fragments under sterile conditions and subcutaneously implanted into the nonobese diabetic–Prkdc
+scid
+-I
+l
+2rg
+em1IDMO
+mice (Beijing IDMOCo. Ltd., Beijing, China). Informed consent was obtained from all patients. When the subcutaneous tumors reached ∼500 mm
+3
+, viable tumor tissues were collected, necrotic areas were removed, and the remaining tissue was minced into ∼1-mm
+3
+pieces. The fragments were enzymatically dissociated in digestion buffer at 37°C for 30 min, followed by quenching with 30% FBS-containing medium. The suspension was filtered through a 40-μm cell strainer and centrifuged at 1600 rpm for 3 min. The cell pellet was resuspended in 30% FBS medium and cultured at 37°C with 5% CO
+2
+. PDX-derived GBM cells or GSCs were stereotactically implanted into the striatum of NCG mice (strain no. T001475, GemPharmatech, Nanjing, China) to establish orthotopic PDX models.
+AAV-DREADD injection and CNO treatment
+For intracranial xenografts, patient-derived GBM, GSCs, TMZ-resistant GBM, or PDX-derived GBM cells (5 × 10
+5
+in 10 μl of PBS) were stereotactically implanted into the striatum of nude mice or NCG mice. Seven days later, AAV9-hVGAT-hM3Dq-EGFP (1 μl, 2.00 × 10
+12
+VG/ml) was infused through a guide cannula (4 nl/s). From day 14 postinjection, mice received intraperitoneal (ip) CNO (5 mg/kg, daily) or vehicle. For receptor blockade,
+CGP52432
+(30 mg/kg, ip) was administered 30 min before CNO (5 mg/kg, ip) administration. Body weight was recorded daily throughout treatment.
+For syngeneic models, GL261-luc-mCherry cells (5 × 10
+5
+cells in 10 μl of PBS) were implanted into the striatum of hM3Dq::Gad2-Cre or hM4Di::Gad2-Cre mice. Seven days later, CNO (0.1 mM, 0.5 μl) was stereotactically delivered into the peritumoral region of hM3Dq::Gad2-Cre mice or hM4Di::Gad2-Cre mice via the cannula daily until the experimental end point.
+GABA<sub>B</sub>R agonist or antagonist treatment
+Patient-derived GBM, GSCs, TMZ-resistant GBM, or PDX-derived GBM cells (5 × 10
+5
+cells in 10 μl of PBS) were stereotactically implanted into the striatum of nude or NCG mice (AP +0.5 mm, ML +2.0 mm, and DV -3.0 mm). For patient-derived GBM cell xenografts, nude mice were divided into four groups: R-baclofen (30 mg/kg, ip, MedChemExpress, HY-17354), S-baclofen (30 mg/kg, ip, provided by D. Chen, Nanjing Medical University), racemic (R, S)–baclofen (30 mg/kg, ip, MedChemExpress, HY-B0007), or vehicle. For GSCs, PDX-derived GBM, and TMZ-resistant GBM-luc-mCherry cells xenografts, mice received R-baclofen (30 mg/kg for GSCs or PDX-derived GBM models; 60 mg/kg for TMZ-resistant GBM models, intraperitoneally) or vehicle once daily. For female-mouse validation, female GBM-bearing nude mice received R-baclofen (30 mg/kg, ip) or vehicle once daily. For receptor blockade experiments,
+CGP52432
+(30 mg/kg, ip) was administered 30 min before CNO or R-baclofen administration. Body weight was monitored throughout treatment, and tumor progression was assessed by bioluminescence imaging and endpoint histological analyses.
+Genotyping
+Tail samples were collected from mice and incubated in NaOH solution at 95°C for 60 min for lysis. The lysate was then neutralized with tris-HCl solution and centrifuged at 12,000 rpm for 3 min to collect the DNA supernatant. The polymerase chain reaction (PCR) reaction mix was prepared in a final volume of 20 μl, consisting of 10 μl of Green Taq Mix (Vazyme, P131-01), 7 μl of ddH2O, primers, and 2 μl of DNA template. The PCR conditions were set according to the protocols specified by the Jackson Laboratory for each mouse strain. The resulting PCR products were analyzed using agarose gel electrophoresis and visualized under ultraviolet light. Genotypes were determined by comparing the bands to a DNA molecular weight marker. Primers used for genotyping the different mouse strains are listed in table S2.
+Single-nucleus RNA sequencing
+Orthotopic GL261 tumor tissues were collected from hM3Dq::Gad2-Cre mice treated with CNO or vehicle, immediately snap-frozen in liquid nitrogen, and processed for snRNA-seq by NovelBio Co. Ltd. (Shanghai, China). Frozen tissues were homogenized in nuclei lysis buffer containing 250 mM sucrose, 10 mM tris-HCl, 3 mM magnesium acetate, 0.1% Triton X-100, 0.1 mM EDTA, and ribonuclease inhibitor (0.2 U/μl). Nuclei were purified by sucrose-gradient centrifugation and resuspended at approximately 1000 nuclei/μl.
+Single-nucleus libraries were generated using the Chromium Single Cell 3′ Gene Expression v3.1 platform (10x Genomics). Following generation and reverse transcription of barcoded gel beads in emulsions, cDNA was amplified, fragmented, end-repaired, A-tailed, adapter-ligated, and indexed by PCR. Library concentration and quality were assessed using a Qubit fluorometer and an Agilent 2200 TapeStation. Libraries were sequenced on a DNBSEQ-T7 platform using 150–base pair (bp) paired-end reads.
+Raw sequencing data were processed using the NovelBrain Cloud Analysis Platform. Adapter sequences and low-quality reads were removed using fastp. Clean reads were aligned to the mouse reference genome mm10 with Ensembl release 100 annotations using Cell Ranger v7.1.0, with intronic reads included for single-nucleus quantification. Gene-expression matrices generated for individual samples were aggregated using the cellranger aggr pipeline, with normalization for differences in sequencing depth. Low-quality nuclei and predicted doublets were excluded before dimensionality reduction and clustering. Cell populations were visualized using Uniform Manifold Approximation and Projection and annotated according to established cell-type marker genes. Differential gene-expression analysis between the CNO- and vehicle-treated groups was performed within the tumor-cell population, with
+P
+values adjusted for multiple testing using the Benjamini-Hochberg method.
+Bulk RNA-seq
+GBM cells were treated with R-baclofen or vehicle, with three biologically independent samples included in each group. Total RNA was extracted using the RNeasy Mini Kit (Qiagen) according to the manufacturer’s instructions. Strand-specific mRNA library preparation and sequencing were performed by LC Bio Technology Co. Ltd. (Hangzhou, China). Polyadenylated RNA was enriched using oligo(dT) magnetic beads, fragmented, and reverse transcribed into cDNA. After end repair, adapter ligation, size selection, and PCR amplification, the libraries were subjected to 150-bp paired-end sequencing on an Illumina NovaSeq X Plus platform.
+Raw reads were quality assessed using FastQC v0.10.1 and processed with Cutadapt to remove adapters and low-quality sequences. Clean reads were aligned to the human reference genome from Ensembl release 112 using HISAT2 v2.2.1. Transcript assembly and gene-expression quantification were performed using StringTie v2.1.6. FPKM values were used for expression visualization, whereas raw read counts were used for differential-expression analysis.
+Differentially expressed genes between the R-baclofen and vehicle groups were identified using DESeq2 v1.22.2.
+P
+values were adjusted using the Benjamini-Hochberg method, and genes with |log
+2
+fold change| ≥1 and an adjusted
+P
+value (
+q
+value) <0.05 were considered differentially expressed. GO and KEGG pathway enrichment analyses were performed using a hypergeometric test with multiple-testing correction. Gene set enrichment analysis was performed using the ranked expression profiles of all detected genes.
+Bioluminescence imaging
+In vivo tumor growth was monitored using bioluminescence imaging with an IVIS Lumina system and Living Image data-acquisition software (Xenogen Corporation) (
+35
+). Mice orthotopically xenografted with luciferase-expressing GBM cells were anesthetized with isoflurane and injected subcutaneously with
+d
+-luciferin (450 mg/kg in 200 μl of PBS; Sigma-Aldrich). Bioluminescent images were acquired 12 min after
+d
+-luciferin administration. Peak luminescent signals were recorded at baseline, and mice were randomized into treatment groups to ensure comparable initial tumor burdens. Tumor growth was quantified by normalizing total flux values to baseline and expressed as fold change over time.
+Electron microscopy
+Human GBM specimens and patient-derived GBM xenograft tumor sections were cut using a semiautomatic vibratome and fixed in 2.5% glutaraldehyde for 2 hours at room temperature, followed by three washes in 0.1 M phosphate buffer. For DAB labeling, the sections were blocked with 10% donkey serum containing 0.3% Triton X-100 for 2 hours, incubated overnight at 4°C with rabbit anti-nestin (1:500, Proteintech, 19483-1-AP) and mouse anti-GFP (1:500, Santa Cruz Biotechnology, sc-9996) antibodies, then with biotinylated secondary antibodies and Vectastain ABC-kit (Linaris) for 1 hour. After washing, samples were developed in glucose-DAB solution (glucose: 2 mg/ml, DAB: 1.4 mg/ml, dissolved in PBS) for 10 min and further reacted with glucose-DAB-glucose oxidase solution (glucose oxidase: 0.1 mg/ml, Serva) for 1 hour to generate electron-dense precipitates. Sections were dehydrated in graded ethanol, cleared in acetone, embedded in epoxy resin, and polymerized at 60°C for 48 hours. Ultrathin sections (70 to 100 nm) were cut, mounted on copper grids, and coated with osmium. Images were acquired using a Thermo Fisher Scientific Talos L120C transmission electron microscope (TEM) at 120 kV. Synapses were identified by the presence of clustered synaptic vesicles, a distinct synaptic cleft, and clear postsynaptic densities within glioma cells.
+Immunoelectron microscopy
+Immunogold electron microscopy was performed as previously described (
+1
+,
+3
+,
+36
+,
+37
+). Human GBM specimens and patient-derived GBM xenograft tumor samples were collected and postfixed in 4% PFA for 4 hours. Tissues were then rinsed in 0.1 M phosphate buffer (PB) and sectioned into 100- to 200-μm-thick slices using a semiautomatic vibratome (Sigmann Elektronik). For immunogold labeling, grids with sections were floated on droplets of 0.1 M NaH2PO4 buffer containing 5% phosphate-buffered bovine serum albumin (PB-BSA) to block nonspecific binding. Human GBM specimens and patient-derived GBM xenograft tumor samples were incubated with respective primary antibodies: rabbit anti-nestin (Proteintech, 19483-1-AP) and mouse anti-GFP (Santa Cruz Biotechnology, sc-9996), both diluted 1:50 in PBS-BSA for 90 min. Negative controls were processed with nonimmune rabbit serum. After washing in PB-BSA, sections were incubated for 60 min with 10-nm gold-conjugated goat anti-rabbit or goat anti-mouse IgG secondary antibodies, rinsed in distilled water, and counterstained with 2% aqueous uranyl acetate. Samples were examined using a Thermo Fisher Scientific Talos L120C TEM at 120 kV, and images were acquired at 30,000 to 60,000× magnification using ORCA camera settings (1792 × 2 gain, Bin 1; gamma: 0.95).
+Survival studies
+For the survival analysis, the criteria for morbidity included a 15% reduction in initial body weight, signs of sickness behavior (such as difficulty breathing, abnormal gait or posture, and unkempt fur), or severe neurological motor deficits indicative of brainstem dysfunction (e.g., hemiplegia or continuous stereotyped circling behavior associated with ventral midbrain dysfunction). Kaplan-Meier survival curves were generated, and statistical significance was assessed using log-rank tests.
+Systemic toxicity and behavioral assessment
+After 28 days of vehicle or R-baclofen treatment, mice were anesthetized, and peripheral blood was collected via the retro-orbital sinus puncture. Blood samples were allowed to clot at room temperature for 30 min and then centrifuged at 3000 rpm for 10 min at 4°C. The commercial enzyme-linked immunosorbent assay (ELISA) kits from Nanjing Jiancheng Bioengineering Institute (Nanjing, China), including ALT (C009-2-1), AST (C010-2-1), BUN (C013-2-1), and creatinine (C011-2-1) were used to measure serum levels of ALT, AST, BUN, and creatinine according to the manufacturer’s instructions.
+Open-field and rotarod tests were performed after 28 days of vehicle or R-baclofen treatment. For the open-field test, mice were placed individually in the center of an open-field arena and allowed to explore freely for 5 min. Total distance traveled was recorded as a measure of spontaneous locomotor activity, and time spent in the center zone was recorded as an additional behavioral parameter. The arena was cleaned with 75% ethanol between trials. For the rotarod test, mice were placed on an accelerating rotarod apparatus, and latency to fall was recorded as a measure of motor coordination and balance. Each mouse underwent three trials with an intertrial interval of 15 min, and the average latency was used for analysis.
+Intracellular cAMP assay
+Intracellular cAMP levels were measured using a Direct cAMP ELISA Kit (Enzo Life Sciences, ADI-900-066) according to the manufacturer’s instructions. GBM cells were seeded in six-well plates and cultured overnight to reach approximately 70 to 80% confluence. Before drug treatment, cells were washed once with warm serum-free medium and preincubated with 3-isobutyl-1-methylxanthine (500 μM) for 15 min to inhibit phosphodiesterase activity. Cells were then treated with vehicle, R-baclofen, R-baclofen plus
+CGP52432
+,
+CGP52432
+alone, or R-baclofen plus forskolin. For antagonist experiments,
+CGP52432
+(10 μM) was added 30 min before R-baclofen treatment. For forskolin rescue experiments, forskolin (10 μM) was added together with R-baclofen. After 30 min of treatment, cells were rapidly washed with ice-cold PBS and lysed with 0.1 M HCl for 10 min at room temperature. Cell lysates were centrifuged at 600
+g
+for 10 min to remove cellular debris, and the supernatants were collected for cAMP measurement.
+Standards and samples were added to the ELISA plate according to the kit protocol. Absorbance was measured at 405 nm using a microplate reader. cAMP concentrations were calculated from a standard curve generated in parallel with the samples. To account for differences in cell number, cAMP levels were normalized to total protein concentration measured from parallel wells treated under the same conditions and expressed relative to the vehicle-treated control group.
+Western blot
+Cells and tumor tissue samples were collected and lysed in radioimmunoprecipitation assay buffer supplemented with protease and phosphatase inhibitor cocktails. Protein concentrations were determined using the BCA Protein Assay Kit (Thermo Fisher Scientific, 23227). For each sample, 40 μg of protein was loaded onto an SDS–polyacrylamide gel electrophoresis gel, separated by electrophoresis, and transferred to polyvinylidene fluoride (Millipore, ISEQ00010) membranes. Membranes were blocked with 5% BSA for 2 hours at room temperature and then incubated overnight at 4°C with primary antibodies. The primary antibodies used included rabbit anti-gephyrin (1:300, Proteintech, 12681-1-AP), rabbit anti-NLGN2 (1:1000, Thermo Fisher Scientific, PA5-72822), rabbit anti-GABBR2 (1:1000, Proteintech, 27567-1-AP), mouse anti-GABBR1 (1:1000, Abcam, ab55051), rabbit anti-GABRA1 (1:1000, Proteintech, 12410-1-AP), phospho-PKA substrate (1:1000, Cell Signaling Technology, #9624), rabbit anti-phospho-CREB (Ser
+133
+) (1:1000, Cell Signaling Technology, #9198), rabbit anti-CREB (1:1000, Cell Signaling Technology, #9197), rabbit anti-FOXM1 (1:1000, Cell Signaling Technology, #20459), rabbit anti-CDK1 (1:1000, Proteintech, 84271-1-RR), rabbit anti-cyclin B1 (1:1000, Cell Signaling Technology, #4138), rabbit anti–phospho-histone H3 (1:1000, Cell Signaling Technology, #9701), rabbit anti-ATF4 (1:1000, Cell Signaling Technology, #11815), mouse anti-CHOP (1:1000, Cell Signaling Technology, #2895), rabbit anti-GADD45A (1:1000, Proteintech, 13747-1-AP), rabbit anti-cleaved PARP (1:1000, Cell Signaling Technology, #9541), and rabbit anti-Cleaved Caspase-3 (1:1000, Cell Signaling Technology, #9661). After primary antibody incubation, membranes were washed and incubated with HRP-conjugated secondary antibodies. Glyceraldehyde-3-phosphate dehydrogenase (1:1000, Proteintech, 10494-1-AP) was used as a loading control. Protein bands were visualized using enhanced chemiluminescence (Tanon, 180-5001), and densitometric analysis was performed using ImageJ software.
+Fluorescent micro-optical sectioning tomography
+Patient-derived GBM cells transfected with PRV-CAG-EGFP virus were xenografted into the striatum of nude mice. After 7 days, the brains were harvested, fixed, dehydrated, and embedded in resin. High-resolution whole-brain imaging was performed using fluorescent micro-optical sectioning tomography (fMOST) (BioMapping 9000, Wuhan OE-Bio Co. Ltd.), achieving a voxel resolution of 0.3 μm by 0.3 μm by 1 μm. The multichannel imaging data were seamlessly stitched, registered across channels, illumination corrected, and denoised. This enabled whole-brain tracking and morphological reconstruction of labeled cells. Multiple datasets were coregistered with a standard brain atlas for further analysis and quantification, leading to 3D visualization of the fMOST imaging data.
+In vivo microdialysis
+Microdialysis methods for constructing catheters and probes have been previously described (
+37
+,
+38
+). Under isoflurane anesthesia, all animals underwent stereotaxic surgery to implant polysulfone recording chambers (Crist Instruments, Damascus, MD) into the striatum to guide the insertion of microdialysis probes. Seven days later, tumor cells were injected into the striatum via the cannula, and after 14 days, the microdialysis probes were placed in unsampled regions the day before the experiment. The probes were secured, and the recording chambers were covered overnight with protective caps. The following day, the caps were removed, and the inlet and outlet lines were connected to the probes for microdialysis. The probes were firmly secured and prevented from rotating using protruding parts. The probes were perfused at a rate of 1.0 μl/min with a solution containing (in millimolar): 2.4 KCl, 137 NaCl, 1.2 CaCl
+2
+, 1.2 MgCl
+2
+, and 0.9 NaH
+2
+PO4 (pH 7.4), with 0.2 ascorbate. The levels of GABA in the perfusate were then measured using LC-MS/MS. Using these procedures, dialysates were sampled from the target area every 10 min at baseline and posttreatment.
+Statistics
+Statistical analyses were performed using GraphPad Prism version 10.2.3. Data are presented as the means ± SEM, and
+n
+represents biologically independent samples or animals, as indicated in the figure legends. Comparisons between two independent groups were performed using two-tailed unpaired
+t
+tests with Welch’s correction. Comparisons among multiple groups were performed using one-way or two-way analysis of variance (ANOVA) followed by Šidák’s or Tukey’s multiple-comparisons test, as appropriate. Survival curves were compared using the two-sided log-rank test. Univariable and multivariable Cox proportional hazards regression analyses were used to estimate HRs and 95% CIs in the CGGA cohort. All statistical tests were two-sided, and
+P
+< 0.05 was considered statistically significant. Detailed statistical information is provided in the corresponding figure legends and tables S3 to S14.
+Acknowledgments
+This work is supported by grants from Brain Research Project of China (2022ZD0211700 to Q.-G.Z.), the National Natural Science Foundation of China (82325048 and 82071525 to Q.-G.Z., and 82371458 to F.M.), and Innovative Drug Research and Development-National Science and Technology Major Project (2025ZD1801600 to Q.-G.Z.), and Jiangsu Research Hospital Association for Precision Medication (JY202006, Y.X.F.). This study was also supported by the Collaborative Innovation Center for Cardiovascular Disease Translational Medicine for data collection, analysis, and interpretation.
+Author contributions:
+Conceptualization: Q.-G.Z., J.X.Z., F.M., X.-X.W., Y.X.F., N.-J.N., H.-Y.H., T.X., Y.P.Y., and Z.-M.S. Methodology: Y.X.F., N.-J.N., H.-Y.H., Q.-G.Z., X.-X.W., J.X.Z., Y.-Q.W., Z.-M.S., J.-N.W., J.Z., Y.P.Y., and D.-Y.C. Software: T.X., Y.X.F., Q.-G.Z., J.X.Z., Y.P.Y., and Z.-M.S. Formal analysis: H.-L.H., Y.X.F., H.-Y.H., Q.-G.Z., J.X.Z., and Z.-M.S. Investigation: T.X., Y.X.F., H.-Y.H., J.-N.W., B.-W.C., J.X.Z., Q.-G.Z., and Z.-M.S. Resources: X.Q., H.-Y.H., Q.-G.Z., X.-X.W., Y.X.F., H.-L.H., Z.-M.S., D.-Y.C., J.X.Z., Y.-Q.W., and Y.P.Y. Data curation: N.-J.N., T.X., Y.X.F., F.M., H.-Y.H., Q.-G.Z., J.X.Z., Y.P.Y., and Z.-M.S. Writing—original draft: Y.X.F., F.M., H.-Y.H., J.X.Z., Q.-G.Z., and Z.-M.S. Writing—review and editing: Y.X.F., H.-Y.H., F.M., J.Z., X.-X.W., J.X.Z., and Z.-M.S. Visualization: Y.X.F., F.M., Q.-G.Z., Y.-Q.W., H.-Y.H., J.X.Z., and Z.-M.S. Validation: N.-J.N., H.-L.H., Y.X.F., J.-N.W., Q.-G.Z., H.-Y.H., J.X.Z., and Z.-M.S. Supervision: Y.X.F., X.-X.W., F.M., Q.-G.Z., J.X.Z., Y.P.Y., H.-Y.H., and Z.-M.S. Project administration: Y.X.F., H.-L.H., J.Z., X.-X.W., H.-Y.H., Q.-G.Z., J.X.Z., and Y.P.Y. Funding acquisition: Y.X.F., F.M., Q.-G.Z., J.X.Z., and Y.P.Y.
+Competing interests:
+The authors declare that they have no competing interests.
+Data, code, and materials availability:
+All data and code needed to evaluate and reproduce the results in the paper are present in the paper and/or the Supplementary Materials. Sequencing datasets are available from the GEO repository (GSE339187). This study did not generate new materials.
+Supplementary Materials
+The PDF file includes:
+Figs. S1 to S12
+Tables S1 to S14
+Legend for movie S1
+Other Supplementary Material for this manuscript includes the following:
+Movie S1
+REFERENCES
+1.
+Venkatesh H. S., Morishita W., Geraghty A. C., Silverbush D., Gillespie S. M., Arzt M., Tam L. T., Espenel C., Ponnuswami A., Ni L., Woo P. J., Taylor K. R., Agarwal A., Regev A., Brang D., Vogel H., Hervey-Jumper S., Bergles D. E., Suva M. L., Malenka R. C., Monje M., 
+Electrical and synaptic integration of glioma into neural circuits. Nature
+573, 
+539–545 (2019).
+2.
+Venkataramani V., Yang Y., Schubert M. C., Reyhan E., Tetzlaff S. K., Wissmann N., Botz M., Soyka S. J., Beretta C. A., Pramatarov R. L., Fankhauser L., Garofano L., Freudenberg A., Wagner J., Tanev D. I., Ratliff M., Xie R., Kessler T., Hoffmann D. C., Hai L., Dorflinger Y., Hoppe S., Yabo Y. A., Golebiewska A., Niclou S. P., Sahm F., Lasorella A., Slowik M., Doring L., Iavarone A., Wick W., Kuner T., Winkler F., 
+Glioblastoma hijacks neuronal mechanisms for brain invasion. Cell
+185, 
+2899–2917.e31 (2022).
+3.
+Venkataramani V., Tanev D. I., Strahle C., Studier-Fischer A., Fankhauser L., Kessler T., Korber C., Kardorff M., Ratliff M., Xie R., Horstmann H., Messer M., Paik S. P., Knabbe J., Sahm F., Kurz F. T., Acikgoz A. A., Herrmannsdorfer F., Agarwal A., Bergles D. E., Chalmers A., Miletic H., Turcan S., Mawrin C., Hanggi D., Liu H. K., Wick W., Winkler F., Kuner T., 
+Glutamatergic synaptic input to glioma cells drives brain tumour progression. Nature
+573, 
+532–538 (2019).
+4.
+Zeng Q., Michael I. P., Zhang P., Saghafinia S., Knott G., Jiao W., McCabe B. D., Galvan J. A., Robinson H. P. C., Zlobec I., Ciriello G., Hanahan D., 
+Synaptic proximity enables NMDAR signalling to promote brain metastasis. Nature
+573, 
+526–531 (2019).
+5.
+Venkatesh H. S., Johung T. B., Caretti V., Noll A., Tang Y., Nagaraja S., Gibson E. M., Mount C. W., Polepalli J., Mitra S. S., Woo P. J., Malenka R. C., Vogel H., Bredel M., Mallick P., Monje M., 
+Neuronal activity promotes glioma growth through neuroligin-3 secretion. Cell
+161, 
+803–816 (2015).
+6.
+Venkatesh H. S., Tam L. T., Woo P. J., Lennon J., Nagaraja S., Gillespie S. M., Ni J., Duveau D. Y., Morris P. J., Zhao J. J., Thomas C. J., Monje M., 
+Targeting neuronal activity-regulated neuroligin-3 dependency in high-grade glioma. Nature
+549, 
+533–537 (2017).
+7.
+Chen P., Wang W., Liu R., Lyu J., Zhang L., Li B., Qiu B., Tian A., Jiang W., Ying H., Jing R., Wang Q., Zhu K., Bai R., Zeng L., Duan S., Liu C., 
+Olfactory sensory experience regulates gliomagenesis via neuronal IGF1. Nature
+606, 
+550–556 (2022).
+8.
+Huang-Hobbs E., Cheng Y. T., Ko Y., Luna-Figueroa E., Lozzi B., Taylor K. R., McDonald M., He P., Chen H. C., Yang Y., Maleki E., Lee Z. F., Murali S., Williamson M. R., Choi D., Curry R., Bayley J., Woo J., Jalali A., Monje M., Noebels J. L., Harmanci A. S., Rao G., Deneen B., 
+Remote neuronal activity drives glioma progression through SEMA4F. Nature
+619, 
+844–850 (2023).
+9.
+Taylor K. R., Barron T., Hui A., Spitzer A., Yalcin B., Ivec A. E., Geraghty A. C., Hartmann G. G., Arzt M., Gillespie S. M., Kim Y. S., Maleki Jahan S., Zhang H., Shamardani K., Su M., Ni L., Du P. P., Woo P. J., Silva-Torres A., Venkatesh H. S., Mancusi R., Ponnuswami A., Mulinyawe S., Keough M. B., Chau I., Aziz-Bose R., Tirosh I., Suva M. L., Monje M., 
+Glioma synapses recruit mechanisms of adaptive plasticity. Nature
+623, 
+366–374 (2023).
+10.
+Hsieh A. L., Ganesh S., Kula T., Irshad M., Ferenczi E. A., Wang W., Chen Y. C., Hu S. H., Li Z., Joshi S., Haigis M. C., Sabatini B. L., 
+Widespread neuroanatomical integration and distinct electrophysiological properties of glioma-innervating neurons. Proc. Natl. Acad. Sci. U.S.A.
+121, 
+e2417420121 (2024).
+11.
+Yang Y., Yang C., Chen X., Jiang Y., Lei X., Ma K., Quan Y., Li T., Guo C., Meng Y., Kang L., Zhang X., Jin L., Huang J., Mu N., Yan Z., Ma Q., Wang S., Wang Y., Shang Y. N., Chen C., Shi Y., Hu S., Yang L., Lan C., Hu R., Zhang Y., Li X., Li Y., Liu C., Wang Y. H., Li F., Feng H., Bian X. W., Chen T., 
+Long-range cholinergic input promotes glioblastoma progression. Cancer Cell
+43, 
+2089–2105.e10 (2025).
+12.
+Tetzlaff S. K., Reyhan E., Layer N., Bengtson C. P., Heuer A., Schroers J., Faymonville A. J., Langeroudi A. P., Drewa N., Keifert E., Wagner J., Soyka S. J., Schubert M. C., Sivapalan N., Pramatarov R. L., Buchert V., Wageringel T., Grabis E., Wissmann N., Alhalabi O. T., Botz M., Bojcevski J., Campos J., Boztepe B., Scheck J. G., Conic S. H., Puschhof M. C., Villa G., Drexler R., Zghaibeh Y., Hausmann F., Hanzelmann S., Karreman M. A., Kurz F. T., Schroter M., Thier M., Suwala A. K., Forsberg-Nilsson K., Acuna C., Saez-Rodriguez J., Abdollahi A., Sahm F., Breckwoldt M. O., Suchorska B., Ricklefs F. L., Heiland D. H., Venkataramani V., 
+Characterizing and targeting glioblastoma neuron-tumor networks with retrograde tracing. Cell
+188, 
+390–411.e36 (2025).
+13.
+Sun Y., Wang X., Zhang D. Y., Zhang Z., Bhattarai J. P., Wang Y., Park K. H., Dong W., Hung Y. F., Yang Q., Zhang F., Rajamani K., Mu S., Kennedy B. C., Hong Y., Galanaugh J., Sambangi A., Kim S. H., Wheeler G., Goncalves T., Wang Q., Geschwind D. H., Kawaguchi R., Viaene A. N., Helbig I., Kessler S. K., Hoke A., Wang H., Xu F., Binder Z. A., Isaac Chen H., Pai E. L., Stone S., Nasrallah M. P., Christian K. M., Fuccillo M., Toni N., Wu Z., Cheng H. J., O’Rourke D. M., Ma M., Ming G. L., Song H., 
+Brain-wide neuronal circuit connectome of human glioblastoma. Nature
+641, 
+222–231 (2025).
+14.
+Drexler R., Drinnenberg A., Gavish A., Yalcin B., Shamardani K., Rogers A. E., Mancusi R., Trivedi V., Taylor K. R., Kim Y. S., Woo P. J., Soni N., Su M., Ravel A., Tatlock E., Midler A., Wu S. H., Ramakrishnan C., Chen R., Ayala-Sarmiento A. E., Fernandez Pacheco D. R., Siverts L., Daigle T. L., Tasic B., Zeng H., Breunig J. J., Deisseroth K., Monje M., 
+Cholinergic neuronal activity promotes diffuse midline glioma growth through muscarinic signaling. Cell
+188, 
+4640–4657.e30 (2025).
+15.
+Barron T., Yalcin B., Su M., Byun Y. G., Gavish A., Shamardani K., Xu H., Ni L., Soni N., Mehta V., Maleki Jahan S., Kim Y. S., Taylor K. R., Keough M. B., Quezada M. A., Geraghty A. C., Mancusi R., Vo L. T., Castaneda E. H., Woo P. J., Petritsch C. K., Vogel H., Kaila K., Monje M., 
+GABAergic neuron-to-glioma synapses in diffuse midline gliomas. Nature
+639, 
+1060–1068 (2025).
+16.
+Liu I., Cruzeiro G. A. V., Bjerke L., Rogers R. F., Grabovska Y., Beck A., Mackay A., Barron T., Hack O. A., Quezada M. A., Molinari V., Shaw M. L., Perez-Somarriba M., Temelso S., Raynaud F., Ruddle R., Panditharatna E., Englinger B., Mire H. M., Jiang L., Nascimento A., LaBelle J., Haase R., Rozowsky J., Neyazi S., Baumgartner A. C., Castellani S., Hoffman S. E., Cameron A., Morrow M., Nguyen Q. D., Pericoli G., Madlener S., Mayr L., Dorfer C., Geyeregger R., Rota C., Ricken G., Ligon K. L., Alexandrescu S., Cartaxo R. T., Lau B., Uphadhyaya S., Koschmann C., Braun E., Danan-Gotthold M., Hu L., Siletti K., Sundstrom E., Hodge R., Lein E., Agnihotri S., Eisenstat D. D., Stapleton S., King A., Bleil C., Mastronuzzi A., Cole K. A., Waanders A. J., Carcaboso A. M., Schuller U., Hargrave D., Vinci M., Carceller F., Haberler C., Slavc I., Linnarsson S., Gojo J., Monje M., Jones C., Filbin M. G., 
+GABAergic neuronal lineage development determines clinically actionable targets in diffuse hemispheric glioma, H3G34-mutant. Cancer Cell
+42, 
+1528–1548.e17 (2024).
+17.
+Neftel C., Laffy J., Filbin M. G., Hara T., Shore M. E., Rahme G. J., Richman A. R., Silverbush D., Shaw M. L., Hebert C. M., Dewitt J., Gritsch S., Perez E. M., Gonzalez Castro L. N., Lan X., Druck N., Rodman C., Dionne D., Kaplan A., Bertalan M. S., Small J., Pelton K., Becker S., Bonal D., Nguyen Q. D., Servis R. L., Fung J. M., Mylvaganam R., Mayr L., Gojo J., Haberler C., Geyeregger R., Czech T., Slavc I., Nahed B. V., Curry W. T., Carter B. S., Wakimoto H., Brastianos P. K., Batchelor T. T., Stemmer-Rachamimov A., Martinez-Lage M., Frosch M. P., Stamenkovic I., Riggi N., Rheinbay E., Monje M., Rozenblatt-Rosen O., Cahill D. P., Patel A. P., Hunter T., Verma I. M., Ligon K. L., Louis D. N., Regev A., Bernstein B. E., Tirosh I., Suva M. L., 
+An integrative model of cellular states, plasticity, and genetics for glioblastoma. Cell
+178, 
+835–849.e21 (2019).
+18.
+van Bree J. B., Heijligers-Feijen C. D., de Boer A. G., Danhof M., Breimer D. D., 
+Stereoselective transport of baclofen across the blood-brain barrier in rats as determined by the unit impulse response methodology. Pharm. Res.
+8, 
+259–262 (1991).
+19.
+Batra S., Bhushan R., 
+Enantioresolution of (RS)-baclofen by liquid chromatography: A review. Biomed. Chromatogr.
+31, 
+e3833 (2017).
+20.
+Chen L., Li X., Tian T., Yang S., Wang H., 
+Enantioseparation and mechanism study on baclofen by capillary electrophoresis and molecular modeling. J. Pharm. Biomed. Anal.
+229, 
+115371 (2023).
+21.
+Terunuma M., 
+Diversity of structure and function of GABA(B) receptors: A complexity of GABA(B)-mediated signaling. Proc. Jpn. Acad. Ser. B Phys. Biol. Sci.
+94, 
+390–411 (2018).
+22.
+Padgett C. L., Slesinger P. A., 
+GABAB receptor coupling to G-proteins and ion channels. Adv. Pharmacol.
+58, 
+123–147 (2010).
+23.
+Daniel P., Filiz G., Brown D. V., Hollande F., Gonzales M., D’Abaco G., Papalexis N., Phillips W. A., Malaterre J., Ramsay R. G., Mantamadiotis T., 
+Selective CREB-dependent cyclin expression mediated by the PI3K and MAPK pathways supports glioma cell proliferation. Oncogene
+3, 
+e108 (2014).
+24.
+Joshi K., Banasavadi-Siddegowda Y., Mo X., Kim S. H., Mao P., Kig C., Nardini D., Sobol R. W., Chow L. M., Kornblum H. I., Waclaw R., Beullens M., Nakano I., 
+MELK-dependent FOXM1 phosphorylation is essential for proliferation of glioma stem cells. Stem Cells
+31, 
+1051–1063 (2013).
+25.
+Ma Q., Liu Y., Shang L., Yu J., Qu Q., 
+The FOXM1/BUB1B signaling pathway is essential for the tumorigenicity and radioresistance of glioblastoma. Oncol. Rep.
+38, 
+3367–3375 (2017).
+26.
+Brandao M., Simon T., Critchley G., Giamas G., 
+Astrocytes, the rising stars of the glioblastoma microenvironment. Glia
+67, 
+779–790 (2019).
+27.
+Lin Q., Liu Z., Ling F., Xu G., 
+Astrocytes protect glioma cells from chemotherapy and upregulate survival genes via gap junctional communication. Mol. Med. Rep.
+13, 
+1329–1335 (2016).
+28.
+Wu J., Li R., Wang J., Zhu H., Ma Y., You C., Shu K., 
+Reactive astrocytes in glioma: Emerging opportunities and challenges. Int. J. Mol. Sci.
+26, 
+2907 (2025).
+29.
+Liu J., Feng X., Wang Y., Xia X., Zheng J. C., 
+Astrocytes: GABAceptive and GABAergic cells in the brain. Front. Cell. Neurosci.
+16, 
+892497 (2022).
+30.
+Gao J., Gu D., Yang K., Zhang J., Lin Q., Yuan W., Zhu X., Dixit D., Gimple R. C., You H., Zhang Q., Shi Z., Fan X., Wu Q., Lu C., Cheng Z., Li D., Zhao L., Xue B., Zhu Z., Zhu Z., Yang H., Zhao N., Gao W., Lu Y., Shao J., Cheng C., Hao D., Yang S., Chen Y., Wang X., Kang C., Ji J., Man J., Agnihotri S., Wang Q., Lin F., Qian X., Mack S. C., Hu Z., Li C., Taylor M. D., Li Y., Zhang N., Rich J. N., You Y., Wang X., 
+Infiltrating plasma cells maintain glioblastoma stem cells through IgG-tumor binding. Cancer Cell
+43, 
+122–143.e8 (2025).
+31.
+Li D., Zhang Q., Li L., Chen K., Yang J., Dixit D., Gimple R. C., Ci S., Lu C., Hu L., Gao J., Shan D., Li Y., Zhang J., Shi Z., Gu D., Yuan W., Wu Q., Yang K., Zhao L., Qiu Z., Lv D., Gao W., Yang H., Lin F., Wang Q., Man J., Li C., Tao W., Agnihotri S., Qian X., Shi Y., You Y., Zhang N., Rich J. N., Wang X., 
+beta2-Microglobulin maintains glioblastoma stem cells and induces M2-like polarization of tumor-associated macrophages. Cancer Res.
+82, 
+3321–3334 (2022).
+32.
+Li D., Cui G., Yang K., Lu C., Jiang Y., Zhang L., Wu Q., Dixit D., Zhu Z., Gimple R. C., Gu D., Gao J., Lin Q., Yu H., Shi Z., Chen Y., Wang Q., Jin G., Lin F., Shao J., Zhou Q., Liu C., Li C., You Y., Zhang N., Zhang J., Qian X., Zhang Q., Rich J. N., Wang X., 
+Inhibiting macrophage-derived lactate transport restores cGAS-STING signalling and enhances antitumour immunity in glioblastoma. Nat. Cell Biol.
+28, 
+349–362 (2026).
+33.
+Franchi S. A., Macco R., Astro V., Tonoli D., Savino E., Valtorta F., Sala K., Botta M., de Curtis I., 
+A method to culture GABAergic interneurons derived from the medial ganglionic eminence. Front. Cell. Neurosci.
+11, 
+423 (2017).
+34.
+Wang L., Li S., Luo H., Lu Q., Yu S., 
+PCSK9 promotes the progression and metastasis of colon cancer cells through regulation of EMT and PI3K/AKT signaling in tumor cells and phenotypic polarization of macrophages. J. Exp. Clin. Cancer Res.
+41, 
+303 (2022).
+35.
+Yang W., Zheng Y., Xia Y., Ji H., Chen X., Guo F., Lyssiotis C. A., Aldape K., Cantley L. C., Lu Z., 
+ERK1/2-dependent phosphorylation and nuclear translocation of PKM2 promotes the Warburg effect. Nat. Cell Biol.
+14, 
+1295–1304 (2012).
+36.
+Li X., Qin L., Li Y., Yu H., Zhang Z., Tao C., Liu Y., Xue Y., Zhang X., Xu Z., Wang Y., Lou H., Tan Z., Saftig P., Chen Z., Xu T., Bi G., Duan S., Gao Z., 
+Presynaptic endosomal cathepsin D regulates the biogenesis of GABAergic synaptic vesicles. Cell Rep.
+28, 
+1015–1028.e5 (2019).
+37.
+Sun N., Qin Y. J., Xu C., Xia T., Du Z. W., Zheng L. P., Li A. A., Meng F., Zhang Y., Zhang J., Liu X., Li T. Y., Zhu D. Y., Zhou Q. G., 
+Design of fast-onset antidepressant by dissociating SERT from nNOS in the DRN. Science
+378, 
+390–398 (2022).
+38.
+Kennedy R. T., 
+Emerging trends in in vivo neurochemical monitoring by microdialysis. Curr. Opin. Chem. Biol.
+17, 
+860–867 (2013).
+Associated Data
+Supplementary Materials
+Figs. S1 to S12
+Tables S1 to S14
+Legend for movie S1
+Movie S1
+Data Availability Statement
+All data and code needed to evaluate and reproduce the results in the paper are present in the paper and/or the Supplementary Materials. Sequencing datasets are available from the GEO repository (GSE339187). This study did not generate new materials.

@@ -118,6 +118,17 @@ python scrape/lit/critique_index.py           # 汇总批判、更新 index 与�
 - 所有批判文件末尾单独一行 `DeepSeek`。
 - 批判由模型生成，涉及具体数字的结论须回原文复核后再对外使用。
 
+## 不可核验教师清单
+
+入口：[reports/unverifiable_faculty.csv](reports/unverifiable_faculty.csv)、[reports/unverifiable_faculty.md](reports/unverifiable_faculty.md)。
+
+**这是可核验性状态记录，不是对人的指控。** 检索不到论文证据不等于当事人存在任何学术或品行问题，也不构成对其学术能力的判断；清单只用于提示人工复核，任何对外表述都不应把它当作负面评价。
+
+- 字段：`roster_id, school, department, name, reason_code, reason_detail, reasoning, evidence, checked_sources, checked_date, match_confidence`
+- `reason_code` 固定枚举：`no_index_found / ambiguous_name / no_affiliation_match / roster_unverified / source_blocked / roster_parse_suspect`
+- `reasoning` 为 2–4 句推理链，含查询串、命中数、排除项与结论，可逐条复核
+- 生成脚本：`scripts/build_unverifiable.py`
+
 ## 明确声明
 
 - 名册本身不完整（第一附属医院等 5 家单位官网不可达），本产物的“论文归属”只覆盖名册中的人，不代表学校全部论文。
