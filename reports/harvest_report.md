@@ -112,3 +112,21 @@ python scrape/lit/download_oa.py --limit-files 200 --limit-mb 600   # 4. 分批�
 python scrape/lit/finalize.py          # 5. 合并 pdf_path/sha256、校验、Crossref 抽样
 python scrape/lit/calibration_report.py  # 6. 校准复核表与报告
 ```
+
+## 分工说明（2026-12-19 调整）
+
+自本日起，**论文批判由团队学术研究员承接**，采集侧（本仓维护者）不再产出任何 `critiques/<paper_id>/` 文件，避免两边重复批判同一篇。
+
+**采集侧负责**：名册、论文元数据、OA 全文下载与校验、三级画像、仓库登记与推送。
+
+**批判侧（学术研究员）负责**：三遍独立批判 + verdict、自检、批次执行与入库。批判侧直接读本仓以下文件，接口保持稳定：
+
+| 文件 | 用途 | 约定 |
+|---|---|---|
+| `metadata/representatives.jsonl` | 代表作队列（6,730 条，教师-论文-选取理由） | 字段名不变；追加不删改 |
+| `scripts/critique_check.py` | 批判自检（文件齐全、三遍相似度、末尾 `DeepSeek`、仅摘要标注） | 只读脚本，参数兼容 |
+| `critiques/_batches/batch_NN.json` | 批次清单（单位/科室均衡） | 采集侧只生成清单，不写批判正文 |
+| `critiques/_texts/<paper_id>.txt` | 批判输入文本（全文或摘要 + `PEER_REVIEWED` 头行） | 由采集侧提供 |
+| `metadata/papers.jsonl` | 题录、`peer_reviewed`、`pdf_path`、`sha256` | 批判侧只读 |
+
+已完成批判（280 篇）保留原状，不回填、不重写。后续 `critiques/` 目录的新增内容一律来自批判侧提交。
