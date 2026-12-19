@@ -44,7 +44,11 @@ def main():
             else:
                 batch = "core-01"
             body = open(full, encoding="utf-8", errors="ignore").read() if kind in ("md", "jsonl", "csv", "json") else ""
-            red = "masked" if ("[email-redacted]" in body or "[phone-redacted]" in body) else "none"
+            if kind == "pdf":
+                # 全文原件按原文入库，不二次加工；脱敏只作用于我们生成的文本类产物
+                red = "source-pdf-unmodified"
+            else:
+                red = "masked" if ("[email-redacted]" in body or "[phone-redacted]" in body) else "none"
             rows.append({
                 "path": rel,
                 "source_url": p.get("source_url", "") if p else "",
@@ -60,6 +64,7 @@ def main():
                 "peer_reviewed": p.get("peer_reviewed", "") if p else "",
                 "batch": batch,
             })
+    rows.sort(key=lambda r: r["path"])
     out = os.path.join(ROOT, "PROVENANCE.csv")
     with open(out, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["path", "source_url", "source_repo", "license", "access",
