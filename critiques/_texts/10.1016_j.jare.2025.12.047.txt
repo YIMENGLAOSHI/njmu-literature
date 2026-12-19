@@ -1,0 +1,1222 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 41468960），MEDLINE 只收录期刊论文
+# TITLE: Spatial radiomics-based interpretable multimodal machine learning model enhances outcomes prediction for minor stroke: A multicenter cohort study.
+# JOURNAL: Journal of advanced research (2026)
+# DOI: 10.1016/j.jare.2025.12.047
+# AFFILIATIONS: Departments of Radiology, Nanjing First Hospital, Nanjing Medical University, Nanjing, China. Electronic address: [email-redacted]. | General Clinical Research Center, Nanjing First Hospital, Nanjing Medical University, Nanjing, China; Postdoctoral Research Station, Nanjing Medical University, Nanjing, China. Electronic address: [email-redacted].
+# MATCHED: 殷信道(南京医科大学附属南京医院（南京市第一医院）/医学影像科,high); 殷信道(南京医科大学附属江宁医院（南京市江宁医院）/医学影像科,high); 王书奎(南京医科大学附属南京医院（南京市第一医院）/医学检验科,high)
+
+Journal of Advanced Research xxx (xxxx) xxx
+
+Contents lists available at ScienceDirect
+
+Journal of Advanced Research
+journal homepage: www.elsevier.com/locate/jare
+
+Spatial radiomics-based interpretable multimodal machine learning
+model enhances outcomes prediction for minor stroke: A multicenter
+cohort study
+Liang Jiang a,l,1, Yi Zhou b,1, Qiang Xu b, Hongjie Huang a, Changcheng Li a, Feng Shi c, Zehong Cao c,
+Dante Mantini d, Guangming Lu b, Wusheng Zhu e, Xiangming Fang f, Jing Ye g, Changjie Pan h, Zhen Jiang i,
+⁎
+⁎⁎
+⁎⁎⁎
+Caifeng Guo j, Xindao Yin a, , Shukui Wang k,l, , Zhiqiang Zhang b,l, , Multi-Center Cooperative Clinical
+Study Group for ‘‘Lesion-Phenotype Brain Mapping in Acute Stroke”
+a
+
+Departments of Radiology, Nanjing First Hospital, Nanjing Medical University, Nanjing, China
+Departments of Radiology, Affiliated Jinling Hospital, Medical School of Nanjing University, Nanjing, China
+c
+Shanghai United Imaging Healthcare Co., Ltd, Shanghai, China
+d
+Movement Control and Neuroplasticity Research Group, Biomedical Sciences, KU Leuven, Leuven 3001, Belgium
+e
+Departments of Neurology, Affiliated Jinling Hospital, Medical School of Nanjing University, Nanjing, China
+f
+Departments of Radiology, the Affiliated Wuxi People’s Hospital of Nanjing Medical University, Wuxi, China
+g
+Departments of Radiology, Northern Jiangsu People’s Hospital, Yangzhou, China
+h
+Departments of Radiology, Changzhou No. 2 People’ s Hospital Affiliated to Nanjing Medical University, Changzhou, China
+i
+Departments of Radiology, The Second Affiliated Hospital of Soochow University, Suzhou, China
+j
+Departments of Radiology, The Second Affiliated Hospital of Xuzhou Medical University, Xuzhou, China
+k
+General Clinical Research Center, Nanjing First Hospital, Nanjing Medical University, Nanjing, China
+l
+Postdoctoral Research Station, Nanjing Medical University, Nanjing, China
+b
+
+h i g h l i g h t s
+
+g r a p h i c a l a b s t r a c t
+
+• This study introduced a network
+
+framework that links spatial-omics
+with outcomes prediction.
+• We first developed a spatial
+radiomics model for predicting minor
+stroke outcomes.
+• The spatial radiomics model achieved
+an AUC of 0.95 in predicting minor
+stroke outcomes.
+• The mapping results revealed lesion
+disconnection as a key predictor of
+minor stroke.
+• SHAP analysis exhibited a strong
+correlation between lesion
+disconnection and outcomes.
+
+a r t i c l e
+
+i n f o
+
+Article history:
+Received 25 June 2025
+
+a b s t r a c t
+Introduction: Accurately identifying unfavorable outcomes is crucial for the clinical management of
+minor stroke. Conventional imaging prediction models, such as radiomics, rely on region-of-interest
+
+⁎ Corresponding author.
+⁎⁎ Corresponding author.
+⁎⁎⁎ Corresponding author at: Departments of Radiology, Affiliated Jinling Hospital, Medical School of Nanjing University, Nanjing, China.
+1
+
+E-mail addresses: [email-redacted] (X. Yin), [email-redacted] (S. Wang), [email-redacted] (Z. Zhang).
+L.J. and Y.Z. contributed equally to this work.
+
+https://doi.org/10.1016/j.jare.2025.12.047
+2090-1232/© 2025 Published by Elsevier B.V. on behalf of Cairo University.
+This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+Please cite this article as: L. Jiang, Y. Zhou, Q. Xu et al., Spatial radiomics-based interpretable multimodal machine learning model enhances outcomes prediction for minor stroke: A multicenter cohort study, Journal of Advanced Research, https://doi.org/10.1016/j.jare.2025.12.047
+
+L. Jiang, Y. Zhou, Q. Xu et al.
+Revised 26 September 2025
+Accepted 27 December 2025
+Available online xxxx
+Keywords:
+Minor stroke
+Diffusion weighted imaging
+Radiomics
+Machine learning
+Outcomes
+
+Journal of Advanced Research xxx (xxxx) xxx
+
+analyses that extract statistics parameter within the lesion. However, they often underestimate or omit
+the spatial properties of the lesion, which contain essential clinicopathological information in the context
+of the whole brain.
+Objective: By quantitatively extracting the spatial features of lesions at various topological levels, we
+developed and validated a novel spatial radiomics-based interpretable model using machine learning
+to better predict outcomes in minor stroke.
+Method: A cohort of 4,164 patients with minor stroke from seven centers was enrolled. Using voxelbased and normative connection lesion analyses, we comprehensively quantified the spatial features of
+infarct lesions, including location, structural disconnection, and functional disconnection. These spatial
+features, spanning various topological levels, were integrated with radiomics to create a hybrid spatial
+radiomics. Six classifiers and a stacked multimodal machine learning model were developed to predict
+outcomes in minor stroke. The SHapley Additive exPlanations (SHAP) method was employed to interpret
+and visualize the output of the optimal model.
+Results: The spatial radiomics model, combined with the eXtreme Gradient Boosting algorithm (AUC:
+0.95/0.88/0.87; accuracy: 0.88/0.74/0.75 in the training cohort/validation cohort 1/ validation cohort
+2), outperformed conventional radiomics models (net reclassification index/integrated discrimination
+improvement: 0.180/0.145; P < 0.01) in predicting outcomes of minor stroke. The mapping results and
+SHAP analysis consistently demonstrated that several specific spatial features − mainly lesion disconnection in the bilateral corticospinal tracts, left spinocerebellar tracts, and default mode regions − rather
+than location properties, were key factors associated with unfavorable outcomes in minor stroke.
+Conclusions: The spatial radiomics-based interpretable model significantly improved the accuracy of predicting unfavorable outcomes in minor stroke. Furthermore, integrating spatial radiomics enhanced conventional radiomics model and introduced a novel approach within the spatial-omics family.
+© 2025 Published by Elsevier B.V. on behalf of Cairo University. This is an open access article under the CC
+BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+Introduction
+
+lesion—are crucial factors in determining symptom presentation,
+clinical management strategies, and functional outcomes in stroke
+[7].
+Imaging studies addressing topological distribution patterns,
+i.e., the spatial features of lesions, often rely on semantic annotation through visual estimation [8]. While the Alberta Stroke Program Early CT Score framework effectively describes topological
+lesion patterns, it is limited by its relatively coarse resolution [9].
+In contrast, voxel-based analysis, a foundational framework in
+functional neuroimaging, is being increasingly applied to the study
+of pathological brains with overt lesions [10]. This approach
+involves aligning individual brain lesions to a common spatial system, such as the Montreal Neurological Institute (MNI) coordinates, using advanced normalization techniques. This method
+quantitatively depicts lesion locations through statistical parameter mapping [11]. At the population level, it enables the visualization of lesion distribution probabilities and facilitates statistical
+inferences between lesion locations and clinical variables [12]. This
+strategy is especially popular in clinical neurocognition research
+under the term ‘‘voxel-based lesion-symptom mapping” [12].
+Moreover, quantitative measurements of lesion location can be
+employed to construct diagnostic prediction models [13]. By integrating spatially normalized lesions with a knowledge-based parcellation atlas, the spatial features of lesions can be extracted to
+form a matrix, which can then be synthesized into a radiomics
+model. Hybrid radiomics models, which incorporate essential spatial information about lesions, have demonstrated superior accuracy, generalizability, and interpretability compared to
+conventional radiomics in predicting brain glioma diagnoses [14].
+Clinical evidence suggesting that ‘‘different locations cause the
+same symptom” aligns with the neurocognitive principle of brain
+functional integration, indicating that cognitive deficits are associated not only with lesion locations but also with disruptions in
+anatomically distributed brain networks [15]. Consequently, the
+human connectome, derived from normative resting-state functional MRI or diffusion-based tractography data, has been used to
+map functional (FDC) or structural (SDC) disconnections associated
+with lesions. FDC and SDC maps extend and enhance measures of
+
+Minor stroke refers to a cerebrovascular event characterized by
+relatively mild neurological deficits (National Institutes of Health
+Stroke Scale, NIHSS score of 5 or less at initial presentation). It is
+a relatively common condition, accounting for a nonnegligible proportion (1/2 ∼ 1/3) of hospital admissions for acute ischemic stroke
+globally [1]. However, minor stroke is not minor health event, and
+approximately 30 % of individuals face considerable risks of stroke
+relapse, cognitive impairment, and significant disability [2]. In
+addition, different from the more well-known major stroke, these
+cases are often quickly discharged home and tend to have high
+expectations for their immediate recovery, which may lead to
+missing of the appropriate in-hospital treatment. Therefore, effective tools for accurately predicting outcomes in the acute setting
+have significant clinical implications for guiding management
+and informing patients and their families to facilitate decisionmaking.
+A wide array of clinical variables and biomarkers has been
+explored for the prognosis of minor stroke [3,4]. Imaging techniques have demonstrated indispensable value due to their ability
+to provide abundant parameters and versatile analysis strategies
+for depicting regional profiles and topographic features of infarct
+lesions. Identifying prognostic characteristics by delineating the
+infarct lesion itself is the main focus of many imaging studies on
+stroke. A substantial body of literature has detailed the regional
+properties of lesions, mostly through region-of-interest (ROI)based analyses. For example, radiomics, a prevalent approach that
+involves the extraction of high-throughput data from images, has
+shown excellent performance in predicting stroke prognosis [5,6].
+Radiomics-based quantitative image analysis can better describe
+subtle abnormalities or heterogeneity in lesions, adding valuable
+information to conventional imaging markers. Previous studies
+have confirmed that diffusion-weighted imaging (DWI)-based
+radiomics results in a more robust predictive model for outcomes
+[6]. However, most ROI-based studies underestimate or omit spatial information about the lesion in the context of the whole brain.
+Topographic properties—such as the site and size of the infarct
+
+2
+
+Journal of Advanced Research xxx (xxxx) xxx
+
+L. Jiang, Y. Zhou, Q. Xu et al.
+
+lesion spatial features and are integral to constructing
+connectome-based lesion-symptom imaging pipelines, which
+associate lesion data with clinical symptoms [12].
+Unlike lesion-symptom mapping studies aimed at uncovering
+strategic infarct locations associated with neurocognitive deficits
+[12,16], in this study, FDC and SDC were employed alongside spatially normalized infarct lesion locations derived from DWI to form
+a matrix capturing lesion spatial features across various topological
+levels. We hypothesized that combining these comprehensive spatial features with radiomics would result in a novel spatial radiomics model with superior performance in disease outcome
+prediction. Additionally, this spatial radiomics model is expected
+to contribute a novel member to the spatial-omics family, which
+is being increasingly used in modern biomedical research [17].
+To test this hypothesis, we utilized an unprecedentedly large
+cohort of MRI data from 2,815 patients with minor stroke to train
+and validate a comprehensive spatial radiomics model for outcome
+prediction using machine learning. Furthermore, we compared its
+performance with that of conventional radiomics models and
+developed an interpretable SHapley Additive exPlanations (SHAP)
+model to elucidate the outputs of the spatial radiomics model.
+
+which are described in previous publications [6], are detailed in
+Supplemental 3.
+Lesion segmentation and spatial preprocessing
+All the images from different centers were standardized using
+ComBat [19] with the empirical Bayes methodology from the R
+package SVA. The infarct lesion was then automatically detected
+and segmented on DWI using a deep learning toolkit developed
+by Shanghai United Imaging Healthcare Co., Ltd. (Supplemental 4
+and Supplementary Fig. 1). The accuracy of the segmentation was
+subsequently verified by two senior neuroradiologists (X.Y. and
+X.F.), both of whom were blinded to all clinical data and
+histopathological information. All the images were normalized to
+the standard MNI coordinates using a cost-function masking
+approach with SPM 12 software (http://www.fl.ion.ucl.ac.uk/spm/
+) [20]. All registration results underwent visual quality assessment,
+and necessary adjustments were made.
+Imaging parameters for depicting spatial features of the infarct lesion
+Three imaging parameters were adopted to depict the topological features of the infarct lesion. First, the location (LOC) of the
+lesion was determined in the standard space system. The DWI
+images were normalized to standard MNI coordinates using the
+cost-function masking approach of SPM 12 software (https://
+www.fl.ion.ucl.ac.uk/spm/). Second, a lesion-associated SDC was
+calculated for each patient using an LQT toolkit based on normative
+analysis [21]. Briefly, data from 842 healthy controls in the Human
+Connectome Project 7 T DWI dataset (https://www.humanconnectome.org/study/hcp-young-adult/) were used to construct SDC
+maps. SDC maps were generated using DTI, with fibers tracked
+from the 842 diffusion images, at a resolution of 1-mm, from
+healthy controls. Each lesion image in the template space was used
+as a seed for tractography in Trackvis (https://trackvis.org/), generating 842 SDC indicator maps. Third, a lesion-associated FDC was
+calculated for each patient using functional MRI. We used 1,428
+functional images, at a resolution of 2-mm, from healthy controls
+in the Brain Genomics Superstructure Project [22] to calculate
+the Pearson correlation of the mean signal from lesion images in
+the template space as a seed region with the whole brain.
+
+Materials and methods
+Ethics statement
+This study was approved by the Institutional Ethics Review
+Boards of all the involved hospitals (NO: 2024DZKY-019–01), and
+the requirement for informed consent was waived by the ethics
+committee.
+Data acquisition and dataset description
+This study involved a retrospective analysis of prospectively
+collected data. A total of 4,164 patients in the acute stage of minor
+stroke from seven Chinese hospitals (Supplementary Table S1),
+enrolled between January 2020 and December 2024 as part of
+the Mapping Phenotypes of Brain Lesions (MPBL) stroke study,
+were registered with chictr.org.cn (ChiCTR2400092230) and ClinicalTrials.gov (NCT04775147). The first dataset (2,861 patients from
+1st and 2nd centers; training cohort) was used to construct model.
+The second dataset (545 patients from 3rd − 7th centers; validation cohort 1) served for independent validation. The third dataset
+(758 patients from 1st and 2nd centers; validation cohort 2)
+involved a real-world prospective study on minor stroke patients.
+Minor stroke was defined as an acute clinical vascular syndrome
+with evidence of cerebral infarction on DWI and NIHSS scores at
+admission ≤ 5, with ≤ 1 point on the NIHSS for single-item scores
+such as vision, language, neglect, or single-limb weakness, and a
+score of 0 in the consciousness item at the time of randomization
+[18]. The stability of the patient’s condition was confirmed during
+a 24-hour observation period. Patients who experienced neurological deterioration, defined as an increase in the NIHSS score of ≥ 2
+within this 24-hour timeframe, were excluded from the final analysis. Details of the inclusion/exclusion criteria are provided in Supplemental 1. The flowchart of the patient selection process is
+presented in Fig. 1.
+Clinical outcomes were assessed using a 3-month modified
+Rankin Scale (mRS) score. Favorable/unfavorable outcomes were
+defined as an mRS score of < 2/≥2 at 3 months [18]. DWI data were
+acquired on 14 3.0 T MR scanners from three vendors (Philips Medical Systems; Siemens Healthineer; GE Medical Systems). The DWI
+acquisition parameters are detailed in Supplemental 2. The definition of large vessel occlusion (LVO), infarct volume, and the Trial of
+ORG 10172 in Acute Stroke Treatment (TOAST) classification,
+
+Population-based probabilistic maps of lesions at various topological
+levels
+First, three population-based probabilistic maps were created
+by adding the images of LOC, SDC, and FDC images voxelwise,
+respectively. The probabilistic maps provided a visual and comprehensive overview of the distribution characteristics of topological
+properties within the population. Voxelwise chi-square tests were
+subsequently used to compare the three topological parameters
+between patients with favorable and unfavorable outcomes to
+observe the differences in lesion location and connectivity
+distribution.
+Spatiomics and radiomics feature extraction
+A total of 1,275 (425 × 3) topological features across the three
+topological levels were extracted to construct a spatiomics model,
+which we propose here. Spatial features with specific anatomical
+information were derived for each patient by measuring the volumes of the involved voxels using a knowledge-based 425parcellation atlas. The atlas was created by hybridizing the 189parcellation JHU templates (https://github.com/JLhos-fmri/ClinicalFrequencyAnalysisToolkit) [23] and a 32-parcellation cerebral
+artery territory atlas [24] (https://github.com/JLhos-fmri/Clinical3
+
+L. Jiang, Y. Zhou, Q. Xu et al.
+
+Journal of Advanced Research xxx (xxxx) xxx
+
+Fig. 1. Study flowchart. Flowchart showing the patient enrollment and analysis process.
+
+FrequencyAnalysisToolkit) (Supplemental 5). Each parcellation of
+the hybrid atlas contains two labels from both the JHU and cerebral
+artery territory atlases.
+Radiomics features were extracted from the lesion ROIs
+using PyRadiomics software (version 3.0.1, https://pyradiomics.readthedocs.io/en/latest/), which conforms to the
+Image Biomarker Standardization Initiative. Lesions with a volume of less than 1 cc were excluded from the radiomics analysis
+to ensure the robustness and reproducibility of the extracted
+radiomic features [25]. The radiomic features were categorized
+into four groups: shape-based (3D) features, first-order statistical features, texture features, intensity features, and wavelet
+features. A total of 1,143 features were extracted from the
+DWI images. The combined clinical, radiomics, and spatiomics
+features were referred to as spatial radiomics.
+
+all of which operate in parallel, independently predicting input features and subsequently aggregating these predictions. The aggregated results were then transferred to the meta module, which
+consisted of a meta-classifier (XGB) that further processed the
+aggregated results from the base module classifiers to derive the
+final unfavorable outcomes prediction. To address feature redundancy, we used the least absolute shrinkage and selection operator
+to select potential features associated with unfavorable outcomes.
+Five-fold cross-validation was employed to select optimal parameters and avoid overfitting.
+Statistical analysis for model estimation
+All the statistical analyses were conducted using R version 4.2.0.
+The intrarater consistency between the two VOI segmentations
+was calculated using the Dice coefficient. More than 35 % of the
+missing parameters were excluded from the analysis, and other
+missing data were handled through multiple imputations. We
+applied the SMOTE to address data imbalance (the number of
+patients with unfavorable outcomes in the training cohort was relatively small at 353, which doubled to 706 after oversampling).
+Among these, four distinct oversampling techniques (SMOTE,
+Adaptive Synthetic Sampling, Random Oversampling, and
+Borderline-SMOTE) were employed for model construction, with
+the dataset demonstrating the highest efficiency selected for subsequent analysis.
+
+Machine learning-based prediction model development
+The stacking ML method, an ensemble learning technique, was
+used for model development. This approach uses predicted probabilities from base classifiers as features for the meta-classifier. Consequently, a stacked multimodal ML architecture comprising
+interconnected base and meta modules was proposed. The base
+module comprises six base classifiers, XGB, logistic regression
+(LR), random forest (RF), adaptive boosting (ADB), gradient boosting classifier (GBC), and K-nearest neighbors (KNN) algorithms,
+4
+
+Journal of Advanced Research xxx (xxxx) xxx
+
+L. Jiang, Y. Zhou, Q. Xu et al.
+Table 1
+Baseline characteristics of the cohort.
+Characteristics
+
+Training cohort (n = 2088)
+
+Validation cohort 1 (n = 295)
+
+Validation cohort 2 (n = 432)
+
+Age (years)
+Male, (%)
+Hypertension, (%)
+Diabetes, (%)
+Hyperlipemia, (%)
+Smoking, (%)
+Drinking, (%)
+AF, (%)
+Systolic pressure on admission, mmHg
+Diastolic pressure on admission, mmHg
+Blood glucose, mmol/L
+Triglyceride, mmol/L
+HbA1c, %
+TOAST classification
+LAA, (%)
+CE, (%)
+SAO, (%)
+OC, (%)
+UND, (%)
+Large artery occlusion, (%)
+Infarct volume on DWI, mL
+Therapy
+Conservative, (%)
+IVT, (%)
+EVT, (%)
+Bridging, (%)
+mRS 0–1 score, (%)
+
+65.0 (56.8–73.0)
+1523 (72.9)
+1498 (71.7)
+1407 (67.4)
+139 (6.7)
+761 (36.4)
+497 (23.8)
+184 (8.8)
+144.0 (131.0–160.0)
+82.0 (78.0–93.0)
+5.8 (4.9–6.8)
+1.5 (1.1–1.9)
+6.3 (5.7–6.9)
+
+69.0 (58.0–76.0)
+197 (66.7)
+209 (70.8)
+81 (27.5)
+14 (4.7)
+83 (28.1)
+53 (18.0)
+25 (8.5)
+148.0 (137.0–164.0)
+85.0 (77.0–92.0)
+5.5 (4.8–6.9)
+1.4 (0.98–1.99)
+6.3 (5.6–7.4)
+
+68.0 (58.0–76.0)
+260 (60.2)
+331 (76.6)
+190 (44.0)
+22 (5.1)
+126 (29.2)
+95 (22.0)
+39 (9.0)
+149.0 (136.0–164.0)
+84.0 (77.0–90.0)
+5.6 (4.9–7.0)
+1.3 (0.96–1.93)
+6.2 (5.6–7.3)
+
+1193 (57.1)
+253 (12.1)
+552 (26.4)
+32 (1.5)
+58 (2.8)
+444 (21.3)
+4.4 (1.5–11.5)
+
+155 (52.5)
+25 (8.5)
+104 (35.3)
+5 (1.7)
+6 (2.0)
+43 (14.6)
+2.8 (1.3–8.7)
+
+233 (53.9)
+39 (9.0)
+129 (29.9)
+17 (3.9)
+14 (3.2)
+73 (16.9)
+3.6 (1.5–11.3)
+
+1650 (79.0)
+153 (7.3)
+265 (12.7)
+20 (1.0)
+1735 (83.1)
+
+218 (73.9)
+71 (24.1)
+3 (1.0)
+3 (1.0)
+273 (92.5)
+
+296 (68.5)
+67 (15.5)
+51 (11.8)
+18 (4.2)
+341 (78.9)
+
+Note: Values are presented as the n (%) or median (interquartile ranges), as appropriate. AF = atrial fibrillation. HbA1c = glycated hemoglobin. TOAST = The Trial of ORG 10172
+in Acute Stroke Treatment. LAA = large-artery atherosclerosis. SAO = small-artery occlusion. CE = cardioembolism. OC = stroke of other determined causes. UND = stroke of
+undetermined cause. DWI = diffusion weighted imaging. IVT = intravenous thrombolysis. EVT = endovascular treatment. Bridging = IVT + EVT. mRS = modified Rankin Scale.
+
+We estimated the performance of the prediction models across
+the −omics (LOC features, SDC features, FDC features, spatiomics,
+and radiomics) and machine learning algorithm levels by comparing the AUCs. The DeLong test was used to compare differences
+between various AUCs. The predictive performance of the machine
+learning models was evaluated using the sensitivity, specificity,
+negative predictive value (NPV), and positive predictive value
+(PPV).
+The optimal machine learning models, which were based on
+two traditional features (clinical and radiomics) and novel features
+(spatiomics and spatial radiomics), were used for further analysis.
+Net reclassification index (NRI) and integrated discrimination
+improvement (IDI) analyses were performed to compare the performance of the spatial radiomics models with that of the other
+models. Furthermore, the impact of recalibration was further
+assessed using decision curve analysis (DCA), which illustrates
+net benefits across various decision thresholds and helps assess
+the utility of decisions derived from the model.
+The SHAP method was used to interpret and visualize the
+importance of variables in machine learning models and to provide
+a metric for explaining the model’s risk prediction mechanisms.
+SHAP heatmaps clarified feature importance and their impact on
+model predictions and revealed potential feature relationships.
+The SHAP summary bar plot highlighted the most influential features on the model predictions, whereas the scatter plot showed
+the correlation between the variables and outcomes. The interaction summary plot showed variable interaction values, where
+higher values indicated a stronger impact on model predictions.
+Additionally, the method assessed how the raw values of each feature impacted the model output.
+
+Code availability
+All the code needed to replicate these results is available upon
+request from the corresponding author.
+Results
+Patient characteristics
+Among the 4,164 patients initially screened, 2,815 were
+included for analysis in the present study. The baseline characteristics of the training cohort (n = 2088), validation cohort 1 (n = 295)
+and validation cohort 2 (n = 432) are presented in Table 1. In the
+training cohort, 353 patients (16.91 %) experienced unfavorable
+outcomes, and the mortality rate was 1.20 % (mRS score of 6: 25
+patients). In validation cohort 1, 7.46 % (22 patients) had unfavorable outcomes with no deaths, while in validation cohort 2, 21.1 %
+(91 patients) had unfavorable outcomes with no deaths. Comparisons of the baseline characteristics between patients with favorable outcomes and those with unfavorable outcomes are
+presented in Supplementary Table S2. The Dice coefficient between
+the two researchers (X.Y. and X.F.) for the VOI segmentations was
+0.96.
+Spatial characteristics of infarct lesions shown with probability maps
+An overview of the LOC, SDC, and FDC maps for unfavorable and
+favorable outcomes is presented in Fig. 2. The LOC maps revealed
+that infarcts in the centrum semiovale and cerebellum were associated with unfavorable outcomes (P < 0.05). The corresponding
+SDC maps revealed more extensive damage, with involvement of
+the bilateral corticospinal tract and the left spinocerebellar tract
+being linked to a greater likelihood of unfavorable outcomes (P <
+0.05). The FDC maps revealed negative predictive weights in the
+motion regions (premotor and supplementary motor areas), per-
+
+Data availability
+The data generated in this study are available upon request
+from the corresponding author.
+5
+
+L. Jiang, Y. Zhou, Q. Xu et al.
+
+Journal of Advanced Research xxx (xxxx) xxx
+
+Fig. 2. Probability maps of lesions in spatial features of LOC, SDC and FDC. The first and second columns depict the probability maps of the LOC, SDC and FDC of patients
+with unfavorable outcomes (N = 1735) and favorable outcomes (N = 353). The last column shows the comparison maps (chi-square test, P < 0.05) between the two patient
+groups. A comparison map of location feature reveals scattered small clusters associated with unfavorable outcomes, mainly within the centrum semiovale and cerebellum.
+SDC map comparison reveals significant clusters in the bilateral corticospinal tracts, and the cerebellum of the left spinocerebellar tract (Q < 0.05). FDC map comparison
+reveals much larger and intensive clusters in the motion (premotor and supplementary motion area) and perception corteices (temporal and occipital lobes) regions bilateral
+temporal cortex, default function regions (medial prefrontal cortex, precuneus and bilateral angular gyris), and Broca’s posterior region (pars opercularis). LOC = location. SDC
+= structural disconnection. FDC = functional disconnection.
+
+Fig. 3. Top ten important features and weights of unfavorable outcomes in mild stroke. (A) The top 10 radiomics, LOC, SDC, FDC, and spatiomics features in their
+corresponding individual models. (B) The top 10 features from the spatial radiomics model. The spatial radiomics features exhibited a significant degree of overlap with the
+top 10 features in their corresponding individual models. LOC = location. SDC = structural disconnection. FDC = functional disconnection.
+
+Model performance and comparison
+
+ception cortices (temporal and occipital lobes), bilateral temporal
+cortex, default mode regions (medial prefrontal cortex, precuneus,
+and bilateral angular gyrus), and Broca’s posterior region (pars
+opercularis) (P < 0.05). Voxel-based lesion analysis revealed that
+spatial features, primarily associated with lesion disconnection
+rather than location properties, were key factors in the risk of unfavorable outcomes.
+
+The top 10 radiomics, LOC, SDC, FDC, and spatiomics features
+were separately screened for further analysis (Fig. 3). Among
+the models built from different feature sets, the spatiomics
+model demonstrated superior performance compared with the
+other three spatial models (LOC, SDC, and FDC) and the
+6
+
+Journal of Advanced Research xxx (xxxx) xxx
+
+L. Jiang, Y. Zhou, Q. Xu et al.
+
+Table 2
+AUCs (95 % CI) of the ML models based on radiomics and different spatial characteristics for predicting unfavorable outcomes in the training cohort (SMOTE, n = 2441).
+ML
+
+Radiomics
+
+LOC
+
+SDC
+
+FDC
+
+Spatiomics
+
+XGB
+LR
+RF
+ADB
+GBC
+KNN
+
+0.79 (0.75–0.81)
+0.71 (0.68–0.73)
+0.78 (0.76–0.80)
+0.70 (0.67–0.72)
+0.72 (0.70–0.74)
+0.73 (0.71–0.75)
+
+0.78 (0.76–0.80)
+0.68 (0.66–0.71)
+0.81 (0.79–0.83)
+0.67 (0.65–0.70)
+0.70 (0.68–0.72)
+0.74 (0.71–0.76)
+
+0.73 (0.71–0.75)
+0.70 (0.68–0.72)
+0.79 (0.77–0.81)
+0.63 (0.61–0.66)
+0.64 (0.62–0.67)
+0.73 (0.71–0.75)
+
+0.81 (0.79–0.83)
+0.70 (0.68–0.72)
+0.80 (0.78–0.83)
+0.66 (0.64–0.68)
+0.73 (0.70–0.75)
+0.74 (0.72–0.76)
+
+0.94 (0.93–0.95)
+0.85 (0.83–0.86)
+0.92 (0.91–0.93)
+0.79 (0.76–0.82)
+0.80 (0.78–0.85)
+0.84 (0.83–0.86)
+
+Note: ML = machine learning. AUC = area under the curve. SMOTE = synthetic minority oversampling technique. XGB = eXtreme Gradient Boosting. LR = logistic regression.
+RF = random forest. ADB = adaptive boosting. GBC = gradient boosting classifier. KNN = K-nearest neighbors. LOC = location. SDC = structural disconnection. FDC = functional
+disconnection. Spatiomics = LOC + SDC + FDC.
+
+Fig. 4. Performance of the XGB and stacking models in the training and validation cohorts. (A) Performance of clinical, radiomics, spatiomics, and spatial radiomics
+models. The AUC, accuracy, sensitivity, specificity, PPV, and NPV in the XGB model (outer pillar) and stacking model (inner pillar) are shown. (B, C and D) Prediction
+performance of the XGB and stacking machine learning models for unfavorable outcomes after minor stroke in the training cohort (B), validation cohort 1 (C) and validation
+cohort 2 (D). The spatial radiomics-based machine learning model had the highest AUC in the training and validation cohorts. (E) Net benefit of the XGB and stacking machine
+learning model according to decision curve analysis in predicting unfavorable outcomes after minor stroke in the training and validation cohorts. (F) Predicted unfavorable
+outcomes scores for 706 patients with unfavorable outcomes (after oversampling) using machine learning models based on four different feature sets in the training cohort.
+The XGB and stacking models showed the highest predicted score for spatial radiomics. XGB = eXtreme Gradient Boosting, RF = random forest, AUC = area under the curve,
+PPV = positive predictive value, NPV = negative predictive value.
+
+outcomes was 0.95 (95 % CI: 0.94–0.96) (Fig. 4A and B), and
+the accuracy had the highest net reclassification improvement
+over the radiomics models (NRI 0.180 and IDI 0.145, respectively, both P < 0.01). In the stacking models, the AUC of spatial radiomics model was 0.95 (95 % CI: 0.94–0.96), s lightly
+higher than that of the spatiomics model (AUC: 0.94 [95 %
+CI: 0.93–0.95]) (Fig. 4A and B). Accuracy showed net improvement over the radiomics model (NRI 0.290 and IDI 0.230,
+respectively, both P < 0.01). For additional details, see Tables
+3 a nd 4. There was no significant difference between the spatial radiomics-based XGB and stacking models (z = 0.460; P =
+0.645).
+
+radiomics model in the training cohort utilizing the s ynthetic
+minority oversampling technique (SMOTE) (Table 2). DeLong’s
+test showed statistical significance across all the tasks
+(P < 0.05). The areas under the curves (AUCs) of the six machine
+learning models based on spatiomics features ranged from 0.79
+to 0.94 in the training cohort, with the XGB model yielding the
+highest AUC (0.94 [95 % CI: 0.93–0.95]). The predictive performance of the models based on different feature sets utilizing
+Adaptive Synthetic Sampling, Random Oversampling, and
+Borderline-SMOTE is presented in Supplementary Table S3-S5.
+In the eXtreme Gradient Boosting (XGB) model, the AUC of
+the spatial radiomics mod el for predicting unfavorable
+7
+
+L. Jiang, Y. Zhou, Q. Xu et al.
+
+Journal of Advanced Research xxx (xxxx) xxx
+
+Table 3
+Performances of the XGB and stacking models for predicting unfavorable outcomes in minor stroke patients.
+ML
+Training cohort
+XGB
+
+Clinical
+Radiomics
+Spatiomics
+Spatial radiomics
+Stacking
+Clinical
+Radiomics
+Spatiomics
+Spatial radiomics
+Validation cohort 1
+XGB
+Clinical
+Radiomics
+Spatiomics
+Spatial radiomics
+Stacking
+Clinical
+Radiomics
+Spatiomics
+Spatial radiomics
+Validation cohort 2
+XGB
+Clinical
+Radiomics
+Spatiomics
+Spatial radiomics
+Stacking
+Clinical
+Radiomics
+Spatiomics
+Spatial radiomics
+
+AUC
+
+Accuracy
+
+Sensitivity
+
+Specificity
+
+PPV
+
+NPV
+
+0.77 (0.75–0.79)
+0.79 (0.75–0.81)
+0.94 (0.93–0.95)
+0.95 (0.94–0.96)
+0.77 (0.76–0.80)
+0.79 (0.77–0.81)
+0.94 (0.93–0.95)
+0.95 (0.94–0.96)
+
+0.76
+0.78
+0.88
+0.88
+0.74
+0.75
+0.87
+0.89
+
+0.31
+0.35
+0.84
+0.88
+0.65
+0.67
+0.82
+0.83
+
+0.94
+0.95
+0.91
+0.88
+0.77
+0.78
+0.91
+0.95
+
+0.68
+0.73
+0.91
+0.88
+0.54
+0.56
+0.90
+0.94
+
+0.77
+0.78
+0.85
+0.88
+0.84
+0.86
+0.84
+0.85
+
+0.71 (0.61–0.80)
+0.69 (0.54–0.85)
+0.82 (0.75–0.89)
+0.88 (0.84–0.93)
+0.78 (0.64–0.92)
+0.76 (0.63–0.89)
+0.84 (0.74–0.94)
+0.89 (0.83–0.96)
+
+0.56
+0.92
+0.72
+0.74
+0.74
+0.80
+0.96
+0.96
+
+0.82
+0.55
+0.86
+1.00
+0.55
+0.45
+0.82
+0.82
+
+0.54
+0.95
+0.71
+0.71
+0.74
+0.80
+0.99
+1.00
+
+0.13
+0.46
+0.19
+0.22
+0.2
+0.25
+0.86
+1.00
+
+0.97
+0.96
+0.98
+1.00
+0.96
+0.96
+0.98
+0.98
+
+0.76 (0.71–0.80)
+0.61 (0.55–0.67)
+0.80 (0.75–0.86)
+0.87 (0.83–0.91)
+0.73 (0.67–0.79)
+0.64 (0.57–0.71)
+0.80 (0.75–0.85)
+0.89 (0.85–0.93)
+
+0.73
+0.45
+0.78
+0.75
+0.79
+0.68
+0.74
+0.80
+
+0.71
+0.90
+0.69
+0.85
+0.47
+0.54
+0.78
+0.85
+
+0.73
+0.33
+0.80
+0.73
+0.88
+0.72
+0.72
+0.79
+
+0.41
+0.26
+0.48
+0.45
+0.51
+0.34
+0.43
+0.51
+
+0.91
+0.93
+0.91
+0.95
+0.86
+0.85
+0.93
+0.95
+
+Note: ML = machine learning. AUC = area under the curve. NPV = negative predictive value. PPV = positive predictive value. XGB = eXtreme Gradient Boosting. Spatiomics = LOC + SDC + FDC. Spatial radiomics=Clinical + Radiomics + Spatiomics.
+
+Table 4
+Predictive performance of different models based on different types of radiomics.
+Spatial radiomics (XGB model)
+Delta accuracy
+NRI
+Clinical
+Radiomics
+Spatiomics
+
+0.12
+0.10
+0
+
+0.370**
+0.180**
+0.026*
+
+IDI
+
+Spatial radiomics (Stacking model)
+Delta accuracy
+NRI
+
+0.373**
+0.145**
+0.042*
+
+0.15
+0.14
+0.02
+
+0.384**
+0.290**
+0.003*
+
+IDI
+0.423**
+0.230**
+0.056*
+
+Note: Spatiomics = LOC + SDC + FDC. Spatial radiomics=Clinical + Radiomics + Spatiomics. NRI = net reclassification index. IDI = integrated discrimination improvement. *
+represents P values < 0.05. ** represents P values < 0.01.
+
+External validation performance
+
+were the strongest predictors in the model. SHAP plots of the
+stacking model along with two examples for predicting the risk
+of unfavorable outcomes in minor stroke patients are shown in
+Supplementary Fig. 2.
+
+In the external validation cohort 1, the AUC of the spatial radiomics model was 0.88 (95 % CI: 0.84–0.93) for the XGB algorithm
+and 0.89 (95 % CI: 0.83–0.96) for the stacking algorithm; the corresponding accuracies were 0.74 and 0.96, respectively (Fig. 4C). In
+the external validation cohort 2, the AUC of the spatial radiomics
+model was 0.87 (95 % CI: 0.83–0.91) for the XGB algorithm and
+0.89 (95 % CI: 0.85–0.93) for the stacking algorithm; the corresponding accuracies were 0.75 and 0.80, respectively (Fig. 4D).
+The decision curves for spatial radiomics in the XGB- and
+stacking- based model, which performed well, are shown in
+Fig. 4E. The predicted unfavorable outcomes scores for 706 patients
+with unfavorable outcomes (after oversampling) obtained using
+XGB and stacking models based on four different feature sets in
+the training cohort are shown in Fig. 4F.
+
+Discussion
+By quantifying the spatial features of the infarct lesion at various
+topological levels, we comprehensively considered the essential role
+of lesion spatial properties in the neuropathophysiological mechanisms and clinical diagnosis of minor stroke. We then constructed
+and validated a newly proposed spatial radiomics-based interpretation model using large-scale (n = 2,815) multicenter DWI data. The
+spatial radiomics model outperformed conventional radiomics in predicting outcomes. Voxel-based lesion analysis and the SHAP model
+repeatedly revealed that several specific spatial features, primarily
+associated with lesion disconnection rather than location properties,
+were key factors in the risk of unfavorable outcomes in minor stroke.
+This study enrolled the largest cohort of MRI data for minor
+stroke to date, aiming to achieve accurate and reliable outcome
+predictions by proposing a novel spatial radiomics-based interpretable model. Functional outcome prediction is among the main
+diagnostic purposes for minor stroke and is critical for clinical therapy and management [2]. Imaging-based models have been
+regarded as essential tools for outcome prediction, but they are
+
+Interpretability of models
+SHAP plots of the XGB model along with two examples for predicting the risk of unfavorable outcomes in minor stroke patients
+are presented in Fig. 5. The results revealed that the top 5 predictors were the right superior corona radiata and left superior frontal
+gyrus from the FDC, wHHH_glcm_idn from the radiomics, and the
+left lateral ventricle body and left frontal lobe from the SDC, which
+8
+
+Journal of Advanced Research xxx (xxxx) xxx
+
+L. Jiang, Y. Zhou, Q. Xu et al.
+
+Fig. 5. Interpretation and visualization of the XGB model based on spatial radiomics, using SHAP analysis. (A) The SHAP heatmap shows the direction and intensity of
+influence for each feature across all cases in the model. (B) SHAP plot. The SHAP value reflects the impact of the features in each sample and their positive or negative effects.
+The contributing factors are ranked in descending order of importance in these plots. Each dot represents a sample; red dots indicate a higher feature value, and the right side
+of the vertical line (i.e., feature-specific SHAP values > 0) corresponds to a greater likelihood of unfavorable outcomes. (C) Feature importance ranking indicated by SHAP. (D)
+Interaction summary plot. Each point indicates the interaction value for a sample; higher values indicate a greater impact of feature interaction on the model prediction.
+Different colors represent the interaction effects with the main features. (E) Examples of the XGB model output for an individual patient, showing the determining feature
+values that influenced the classification decision for unfavorable outcomes and favorable outcomes. The contributing variables are arranged along the horizontal axis and are
+sorted by the absolute value of their impact. The output value represents the predicted risk of unfavorable outcomes. The base value represents the expected value of the
+model. XGB = eXtreme Gradient Boosting, SHAP = SHapley Additive exPlanations.
+
+often limited by overfitting due to high data dimensionality and
+small sample sizes. The large multicenter sample in our study
+allowed us to evaluate and externally validate the predictive value
+of most infarct locations across the brain. Our study provides an
+optimal, interpretable prediction model to assist in the clinical
+management of minor stroke.
+By quantitatively measuring the spatial characteristics of infarct
+lesions using voxel-based lesion analysis, we developed a novel spatial radiomics model by extracting spatial features of the lesion at
+various topological levels. These methods take full advantage of
+the spatial information of the lesion to synergize with conventional
+radiomics models for diagnosis. Our work differs from the large
+body of lesion-symptom mapping studies in stroke, which address
+clinical neurocognitive issues by linking lesion topological patterns
+with specific symptoms of cognitive deficits [26]. We utilized only
+the quantified and coordinated spatial information of the lesion
+and treated it as an imaging feature to create a diagnostic model
+aligned with radiomics. This work also advances prior study [14]
+and Payabvash et al. [13] by providing a more comprehensive and
+specific delineation of lesion spatial characteristics. We uniquely
+created a cerebral vascular-associated atlas to annotate the spatial
+features of infarct lesions, specifically extracting connectome features to depict brain function from the perspective of brain functional integration. As expected, the novel spatial radiomics
+approach significantly improved the prediction performance (AUC
+from 0.77 to 0.95), and the SHAP model further underscores the significance of spatial location information in predictive diagnosis.
+In addition, voxel-based analysis offers quantitative measures
+of the spatial characteristics of human anatomical structures and
+
+lesions, and has been widely utilized as a common framework in
+the spatial-omics domain [15]. In this respect, the proposed spatial
+radiomics model may contribute a novel approach to enrich the
+family of biomedical research tools.
+With the merit of voxel-based lesion analysis, this work also
+demonstrated the topological patterns of strategic infarct lesion
+locations and connections in minor stroke. Interestingly, the spatial
+features of lesions associated with stroke outcomes were primarily
+derived from the connection properties rather than the lesion location. This finding is markedly distinct from that observed in large
+artery stroke [27], where regions such as the insula, lentiform
+nuclei, and middle corona radiata tend to have larger volumes
+and worse outcomes. The spatial location of large artery strokes
+could be due to extensive ischemic infarcts in the MCA territory,
+which inevitably involve the central portion and are associated
+with increased ischemic vulnerability of the insular ribbon and
+adjacent lentiform nuclei [28]. Special attention should be given
+to posterior circulation ischemia, involving the brainstem and thalami, which tends to result in worse outcomes despite their smaller
+volumes of these structures [27], a finding that is partially consistent with our results for minor stroke.
+In our study, several specific spatial features, primarily associated with lesion disconnection rather than location properties,
+were key factors in the risk of unfavorable outcomes in minor
+stroke. Commonly, the mRS scale is dominated by motor recovery
+(e.g., ambulatory status), as opposed to other areas of stroke recovery such as language [29]. Previous studies have shown that the
+severity of hemiparesis poststroke can be reasonably predicted
+by the extent of damage to the corticospinal system (i.e., the motor
+9
+
+L. Jiang, Y. Zhou, Q. Xu et al.
+
+Journal of Advanced Research xxx (xxxx) xxx
+
+cortical and corticospinal areas) [30], and worsening motor performance has been linked primarily to the junction of the corona radiata and corticospinal tract [31]. Additionally, Broca’s posterior
+region (pars opercularis) is involved in articulatory phonological
+processing. The correlation between the bilateral corticospinal
+tract and left spinocerebellar tract in the SDC maps and the DMN
+in the FDC maps may partially explain the significant influence of
+motor disability in the dominant hemisphere on unfavorable outcomes. The subsequent SHAP analysis validated the essential role
+of these regions in the predictive diagnosis of minor stroke.
+Although our study yielded promising results, it is important to
+acknowledge its limitations. First, it is a retrospective study, but
+the data were prospectively collected. Despite the substantial data
+set, the proportion of unfavorable outcomes in minor stroke patients
+was relatively low, resulting in an imbalance between the two
+groups. To address this, we used SMOTE to balance the training data,
+enhancing model performance and stability. Although oversampling can risk overfitting, we mitigated this through thorough
+internal and independent external validations. The model consistently performed well across various external datasets, including
+real-world data, proving its robustness and generalization. Further
+augmentation of the sample size of patients with unfavorable outcomes is necessary to validate our findings. Second, the retrospective nature of the data collection from multiple centers led to
+missing data, a limitation that could be addressed through more rigorous inclusion and exclusion criteria and a larger sample size. However, prospective international multicenter studies are needed for
+further validation of the performance of the XGB model.
+
+Acknowledgments
+We acknowledge the following funding for approving the current study: (1) National Natural Science Foundation of China:
+82202128; (2) National Key Research and Development Program:
+2018YFA07101703; (3) National Science and Technology Innovation
+2030-Neuroscience
+and
+Brain
+like
+research:
+2022ZD0211800; (4) Jiangsu Provincial Medical Key Discipline Cultivation Unit: JSDW202239; (5) Xuzhou Medical University Affiliated Hospital Development Fund Project: XYKF202101.
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at
+https://doi.org/10.1016/j.jare.2025.12.047.
+References
+[1] Saber H, Saver JL. Distributional validity and prognostic power of the national
+institutes of health stroke scale in US administrative claims data. JAMA Neurol
+2020;77(5):606–12. doi: https://doi.org/10.1001/jamaneurol.2019.5061.
+[2] Sacco S, Turc G. Advances and challenges in the acute treatment of minor
+ischaemic stroke. Lancet 2024;403(10444):2566–8. doi: https://doi.org/
+10.1016/S0140-6736(24)00981-4.
+[3] Mitranun W, Mitarnun W, Peepathum P, Wandee A, Mitarnun W, Pangwong
+W, et al. Investigating the relationship between clinical characteristics, mental
+health, and vascular function in minor ischemic stroke or transient ischemic
+attack patients. Health Psychol Res 2024;12:118443. doi: https://doi.org/
+10.52965/001c.118443.
+[4] Seners P, Arquizan C, Fontaine L, Ben Hassen W, Heldner MR, Strambo D, et al.
+Perfusion imaging and clinical outcome in acute minor stroke with large vessel
+occlusion. Stroke 2022;53(11):3429–38. doi: https://doi.org/10.1161/
+STROKEAHA.122.039182.
+[5] Yang J, Cai H, Liu N, Huang J, Pan Y, Zhang B, et al. Application of radiomics in
+ischemic stroke. J Int Med Res 2024;52(4):3000605241238141. doi: https://
+doi.org/10.1177/03000605241238141.
+[6] Jiang L, Miao Z, Chen H, Geng W, Yong W, Chen YC, et al. Radiomics analysis of
+diffusion-weighted imaging and long-term unfavorable outcomes risk for
+acute stroke. Stroke 2023;54(2):488–98. doi: https://doi.org/10.1161/
+STROKEAHA.122.040418.
+[7] Salvalaggio A, De Filippo De Grazia M, Zorzi M, Thiebaut de Schotten M,
+Corbetta M. Post-stroke deficit prediction from lesion and indirect structural
+and functional disconnection. Brain. 2020;143(7):2173-88. Doi: 10.1093/
+brain/awaa156
+[8] Bonkhoff AK, Cohen AL, Drew W, Ferguson MA, Hussain A, Lin C, et al.
+Prediction of stroke severity: systematic evaluation of lesion representations.
+Ann Clin Transl Neurol 2024. doi: https://doi.org/10.1002/acn3.52215.
+[9] Seyedsaadat SM, Neuhaus AA, Pederson JM, Brinjikji W, Rabinstein AA, Kallmes
+DF. Location-specific ASPECTS paradigm in acute ischemic stroke: a systematic
+review and meta-analysis. AJNR Am J Neuroradiol 2020;41(11):2020–6. doi:
+https://doi.org/10.3174/ajnr.A6847.
+[10] Kaufmann BC, Cazzoli D, Pastore-Wapp M, Vanbellingen T, Pflugshaupt T,
+Bauer D, et al. Joint impact on attention, alertness and inhibition of lesions at a
+frontal white matter crossroad. Brain 2023;146(4):1467–82. doi: https://doi.
+org/10.1093/brain/awac359.
+[11] Bowren M, Bruss J, Manzel K, Edwards D, Liu C, Corbetta M, et al. Post-stroke
+outcomes predicted from multivariate lesion-behaviour and lesion network
+mapping. Brain 2022;145(4):1338–53. doi: https://doi.org/10.1093/brain/
+awac010.
+[12] Ding L, Liu H, Jing J, Jiang Y, Meng X, Chen Y, et al. Lesion network mapping for
+neurological deficit in acute ischemic stroke. Ann Neurol 2023;94(3):572–84.
+doi: https://doi.org/10.1002/ana.26721.
+[13] Payabvash S, Benson JC, Tyan AE, Taleb S, McKinney AM. Multivariate
+prognostic model of acute stroke combining admission infarct location and
+symptom severity: a proof-of-concept study. J Stroke Cerebrovasc Dis 2018;27
+(4):936–44. doi: https://doi.org/10.1016/j.jstrokecerebrovasdis.2017.10.034.
+[14] Liu X, Zhang Q, Li J, Xu Q, Zhuo Z, Li J, et al. Coordinatized lesion location
+analysis empowering ROI-based radiomics diagnosis on brain gliomas. Eur
+Radiol 2023;33(12):8776–87. doi: https://doi.org/10.1007/s00330-02309871-y.
+[15] Fox MD. Mapping symptoms to brain networks with the human connectome.
+N Engl J Med 2018;379(23):2237–45. doi: https://doi.org/10.1056/
+NEJMra1706158.
+[16] Moon HI, Jeong YJ, Suh JH. Voxel-based lesion symptom mapping analysis for
+dysphagia in stroke patients with isolated cerebellar lesions. J Neural Transm
+(Vienna) 2022;129(1):65–74. doi: https://doi.org/10.1007/s00702-02102438-5.
+[17] . Nature 2024;629(8010):174–83. doi: https://doi.org/10.1038/s41586-02306877-w.
+
+Conclusion
+In conclusion, the spatial features of lesions at various topological levels synergized with radiomics to create spatial radiomics,
+providing a better method for predicting outcomes in minor stroke
+patients. The spatial radiomics-based interpretable model, built on
+multicenter large-cohort data, offers a personalized, precise
+approach to predicting minor stroke outcomes and contributes a
+novel tool to the spatial-omics family.
+CREDIT author Statement
+L.J., Y.Z., S.K.W., and Z.Q.Z. guaranteed the integrity of entire
+study; All authors designed the study; L.J., Q.X., C.C.L., Y.Z. and M.
+C. carried out the statistical analysis; L.J., Y.Z., S.K.W., and Z.Q.Z
+wrote the main manuscript text; All authors reviewed the manuscript; All authors agreed to ensure any questions related to the
+work are appropriately resolved.
+Authors’ disclosures
+L.J. reports grants from the National Natural Science Foundation
+of China during the conduct of the study. Z.Q.Z reports grants from
+National Key Research and Development Program and National
+Science and Technology Innovation 2030-Neuroscience and Brain
+like research during the conduct of the study. S.K.W. reports grants
+from Jiangsu Provincial Medical Key Discipline Cultivation Unit
+during the conduct of the study. No disclosures were reported by
+the other authors.
+Declaration of competing interest
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared
+to influence the work reported in this paper.
+
+10
+
+Journal of Advanced Research xxx (xxxx) xxx
+
+L. Jiang, Y. Zhou, Q. Xu et al.
+
+[25] Kumar V, Gu Y, Basu S, Berglund A, Eschrich SA, Schabath MB, et al. Radiomics:
+the process and the challenges. Magn Reson Imaging 2012;30(9):1234–48.
+doi: https://doi.org/10.1016/j.mri.2012.06.010.
+[26] Zhao Y, Cox CR, Lambon Ralph MA, Halai AD. Using in vivo functional and
+structural connectivity to predict chronic stroke aphasia deficits. Brain
+2023;146(5):1950–62. doi: https://doi.org/10.1093/brain/awac388.
+[27] Payabvash S, Taleb S, Benson JC, McKinney AM. Acute ischemic stroke infarct
+topology: association with lesion volume and severity of symptoms at
+admission and discharge. AJNR Am J Neuroradiol 2017;38(1):58–63. doi:
+https://doi.org/10.3174/ajnr.A4970.
+[28] Payabvash S, Souza LC, Wang Y, Schaefer PW, Furie KL, Halpern EF, et al.
+Regional ischemic vulnerability of the brain to hypoperfusion: the need for
+location specific computed tomography perfusion thresholds in acute stroke
+patients.
+Stroke
+2011;42(5):1255–60.
+doi:
+https://doi.org/10.1161/
+STROKEAHA.110.600940.
+[29] Cramer SC, Koroshetz WJ, Finklestein SP. The case for modality-specific
+outcome measures in clinical trials of stroke recovery-promoting agents.
+Stroke
+2007;38(4):1393–5.
+doi:
+https://doi.org/10.1161/01.
+STR.0000260087.67462.80.
+[30] Wagner JM, Dromerick AW, Sahrmann SA, Lang CE. Upper extremity muscle
+activation during recovery of reaching in subjects with post-stroke
+hemiparesis. Clin Neurophysiol 2007;118(1):164–76. doi: https://doi.org/
+10.1016/j.clinph.2006.09.022.
+[31] Lo R, Gitelman D, Levy R, Hulvershorn J, Parrish T. Identification of critical
+areas for motor function recovery in chronic stroke subjects using voxel-based
+lesion symptom mapping. Neuroimage 2010;49(1):9–18. doi: https://doi.org/
+10.1016/j.neuroimage.2009.08.044.
+
+[18] Chen HS, Cui Y, Zhou ZH, Zhang H, Wang LX, Wang WZ, et al. Dual antiplatelet
+therapy vs alteplase for patients with minor nondisabling acute ischemic
+stroke: the ARAMIS randomized clinical trial. J Am Med Assoc 2023;329
+(24):2135–44. doi: https://doi.org/10.1001/jama.2023.7827.
+[19] Torbati ME, Minhas DS, Ahmad G, O’Connor EE, Muschelli J, Laymon CM, et al. A multiscanner neuroimaging data harmonization using RAVEL and ComBat. Neuroimage
+2021;245:118703. doi: https://doi.org/10.1016/j.neuroimage.2021.118703.
+[20] Mazziotta J, Toga A, Evans A, Fox P, Lancaster J, Zilles K, et al. A probabilistic
+atlas and reference system for the human brain: International Consortium for
+Brain Mapping (ICBM). Philos Trans R Soc Lond B Biol Sci 2001;356
+(1412):1293–322. doi: https://doi.org/10.1098/rstb.2001.0915.
+[21] Griffis JC, Metcalf NV, Corbetta M, Shulman GL. Lesion quantification toolkit: a
+MATLAB software tool for estimating grey matter damage and white matter
+disconnections in patients with focal brain lesions. Neuroimage Clin
+2021;30:102639. doi: https://doi.org/10.1016/j.nicl.2021.102639.
+[22] Holmes AJ, Hollinshead MO, O’Keefe TM, Petrov VI, Fariello GR, Wald LL, et al.
+Brain genomics superstruct project initial data release with structural,
+functional, and behavioral measures. Sci Data 2015;2:150031. doi: https://
+doi.org/10.1038/sdata.2015.31.
+[23] Faria AV, Zhang J, Oishi K, Li X, Jiang H, Akhter K, et al. Atlas-based analysis of
+neurodevelopment from infancy to adulthood using diffusion tensor imaging
+and applications for automated abnormality detection. Neuroimage 2010;52
+(2):415–28. doi: https://doi.org/10.1016/j.neuroimage.2010.04.238.
+[24] Kim DE, Jang J, Schellingerhout D, Ryu WS, Park JH, Lee SK, et al. Supratentorial
+cerebral arterial territories for computed tomograms: a mapping study in
+1160 large artery infarcts. Sci Rep 2019;9(1):11708. doi: https://doi.org/
+10.1038/s41598-019-48266-2.
+
+11
+
+

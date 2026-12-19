@@ -1,0 +1,1044 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 41997897），MEDLINE 只收录期刊论文
+# TITLE: Correlation between peripheral and central inflammatory and neuronal injury markers in mild cognitive impairment patients: the role of blood-brain barrier status.
+# JOURNAL: Translational psychiatry (2026)
+# DOI: 10.1038/s41398-026-04050-1
+# AFFILIATIONS: Department of Anesthesiology, The Second Affiliated Hospital of Nanjing Medical University, Nanjing, China. [email-redacted].
+# MATCHED: 纪木火(南京医科大学第二附属医院/麻醉科,high)
+
+Translational Psychiatry
+
+ARTICLE
+
+www.nature.com/tp
+
+OPEN
+
+Correlation between peripheral and central inﬂammatory and
+neuronal injury markers in mild cognitive impairment patients:
+the role of blood-brain barrier status
+Quan-fang Liu1, Cui-na Shi1, Xin-miao Wu1, Xiao-yi Hu1, Han-wen Gu2, Jian-jun Yang
+
+2
+
+, Mu-huo Ji1
+
+✉
+
+and Qing-ren Liu
+
+3✉
+
+1234567890();,:
+
+© The Author(s) 2026
+
+The relationship between peripheral and central biomarkers in mild cognitive impairment (MCI), and the potential role of
+blood–brain barrier (BBB) dysfunction in this process, remain unclear. MCI, an intermediate state between normal aging and
+dementia, is characterized by early neuroinﬂammation and neuronal injury, yet how systemic markers reﬂect central pathology is
+poorly understood. In this study, we enrolled 74 participants, including 37 MCI patients and 37 cognitively normal controls. Based
+on the CSF/serum albumin ratio, subjects were classiﬁed into four groups—NC (cognitively normal with intact BBB), NMCI (MCI with
+intact BBB), BC (cognitively normal with BBB disruption), and BMCI (MCI with BBB disruption)—and further grouped as BBB-intact or
+BBB-disrupted. Serum and cerebrospinal ﬂuid (CSF) levels of interleukin-4 (IL-4), interleukin-6 (IL-6), tumor necrosis factor-α (TNF-α),
+glial ﬁbrillary acidic protein (GFAP), and neuroﬁlament light (Nf-L) were measured using enzyme-linked immunosorbent assay.
+Spearman correlation analysis was applied to examine peripheral–central associations. No signiﬁcant correlations were observed in
+NC or NMCI groups. A moderate serum–CSF GFAP correlation was found in the BC group (r = 0.446, P = 0.033), which became
+markedly stronger in the BMCI group (r = 0.753, P < 0.001). In the BBB-disrupted group, signiﬁcant correlations were detected for
+GFAP (r = 0.652, P < 0.001), IL-4 (r = 0.412, P = 0.003), IL-6 (r = 0.296, P = 0.035), and TNF-α (r = 0.352, P = 0.011), with GFAP
+showing the strongest association. In contrast, within the BBB-intact group, only serum–CSF IL-6 correlation reached signiﬁcance
+(r = 0.469, P = 0.024). These ﬁndings suggest that BBB disruption markedly enhances peripheral–central biomarker associations,
+especially for GFAP, highlighting the regulatory role of BBB integrity in linking systemic inﬂammation, neuronal injury, and MCI
+pathophysiology.
+Translational Psychiatry (2026)16:290 ; https://doi.org/10.1038/s41398-026-04050-1
+
+INTRODUCTION
+Mild cognitive impairment (MCI) sits at the tipping point between
+the subtle cognitive slowing of normal ageing and the inexorable
+decline of dementia. Deﬁned as objective impairment—typically
+in memory, executive control, attention, language or visuospatial
+skills—that exceeds age- and education-adjusted norms yet
+preserves daily independence, MCI affects an estimated 10–20%
+of adults aged ≥ 65 years [1, 2]. Its clinical gravity lies in trajectory:
+roughly 10–15% of individuals progress to Alzheimer’s disease
+(AD) annually, making MCI the single strongest prodromal target
+for preventive therapy [3]. The neuropathology underpinning this
+transition is complex and multifactorial. Amyloid-β plaques, hyperphosphorylated tau tangles, synaptic loss, neuroinﬂammation, and
+microvascular dysfunction converge to erode neuronal integrity,
+particularly within the medial temporal lobe and frontoparietal
+executive networks [4]. These alterations are already detectable
+through advanced neuroimaging as regional atrophy, cortical
+thinning, and altered functional connectivity. Complementing
+structural data, mechanism-based ﬂuid biomarkers—amyloid, tau,
+neuroﬁlament light, and inﬂammatory mediators—now provide
+
+objective tools for early diagnosis, risk stratiﬁcation, and
+therapeutic monitoring of MCI and its progression to overt
+dementia [5].
+Neuroinﬂammation and neurodegeneration are now viewed as
+the earliest, intertwined drivers of MCI. In AD, activated microglia
+and astrocytes exacerbate amyloid-β deposition and tau hyperphosphorylation, ultimately driving synaptic failure and neuronal
+loss [6]. In Parkinson’s disease (PD), similar inﬂammatory cascades
+accelerate dopaminergic neuron death and promote Lewy body
+formation [7]. Thus, both neuroinﬂammatory and neurodegenerative pathways are indispensable elements of disease pathogenesis, and clarifying how best to measure them—especially through
+the interface of blood, blood–brain barrier (BBB) and cerebrospinal
+ﬂuid (CSF)—has become a critical frontier for biomarker research.
+yet the exact molecular choreography that links them remains
+only partly charted. Central to this gap is the challenge of
+accurately gauging intracerebral immune activity in living
+individuals. CSF, which directly bathes the brain and spinal cord,
+provides the most immediate window into these processes. Upon
+neuronal injury, proteins such as neuron-speciﬁc enolase,
+
+1
+Department of Anesthesiology, The Second Afﬁliated Hospital of Nanjing Medical University, Nanjing, China. 2Department of Anesthesiology, Pain and Perioperative Medicine,
+The First Afﬁliated Hospital of Zhengzhou University, Zhengzhou, China. 3Department of Anesthesiology, Xishan People’s Hospital of Wuxi City, Wuxi, People’s Republic of China.
+✉email: [email-redacted]; [email-redacted]
+
+Received: 24 September 2025 Revised: 26 March 2026 Accepted: 9 April 2026
+
+Q.-f. Liu et al.
+
+2
+
+neuroﬁlament light (Nf-L) and glial ﬁbrillary acidic protein (GFAP)
+are released into CSF; their rising concentrations correlate tightly
+with disease severity and progression across a spectrum of
+neurodegenerative disorders [8–10]. By contrast, peripheral blood
+is far more accessible and is therefore frequently interrogated for
+inﬂammatory mediators as surrogate markers of central nervous
+system (CNS) inﬂammation. Whether these peripheral signals
+faithfully reﬂect events behind the BBB, however, is contentious.
+The BBB can selectively amplify, attenuate, or even block systemic
+immune signals, so the degree to which blood-based levels mirror
+CSF ﬁndings remains unclear.
+To date, few studies have rigorously addressed both questions
+within the same MCI cohort. This knowledge gap undermines the
+clinical credibility of blood tests for early detection and longitudinal
+monitoring of MCI. We therefore hypothesize that serum levels of
+selected inﬂammatory and neurodegenerative markers will correlate
+with CSF levels, and that BBB dysfunction will signiﬁcantly modulate
+these correlations. This study will quantify matched serum and CSF
+samples for key inﬂammatory and neurodegenerative proteins in
+patients with MCI, integrate measures of BBB permeability, and
+model their interactions. The results will clarify when—and under
+what BBB conditions—blood-based biomarkers can serve as valid
+surrogates for CNS pathology in early cognitive decline.
+MATERIAL AND METHODS
+Patients’ recruitment
+Thirty-seven patients with MCI undergoing elective surgery under
+combined spinal–epidural anesthesia at the Second Afﬁliated Hospital of
+Nanjing Medical University between February and December 2024 were
+enrolled. An equal number of cognitively normal subjects, matched for age
+and sex, were recruited from the same hospital. The inclusion criteria were:
+(1) age 60–89 years; (2) scheduled for elective surgery under combined
+spinal–epidural anesthesia; and (3) American Society of Anesthesiologists
+physical status I–III. The exclusion criteria were: (1) refusal to participate; (2)
+severe dementia or language disorders precluding effective preoperative
+communication; and (3) history of schizophrenia, epilepsy, PD, or
+myasthenia gravis. This observational cross-sectional study was conducted
+in accordance with the STROBE guidelines. Ethical approval was obtained
+from the Ethics Committee of the Second Afﬁliated Hospital of Nanjing
+Medical University (2024-KY009-01), and the study was registered with the
+Chinese Clinical Trial Registry (ChiCTR2400807968). All participants
+provided written informed consent in line with the Declaration of Helsinki.
+
+Collection of baseline data
+One day before the surgery, researchers collected demographic data
+(gender, age, body mass index [BMI], education level, history of tobacco
+and alcohol use, hypertension, diabetes, cerebral infarction or lacunar
+infarction, history of surgery) through interviews patients or their families.
+Preoperative comorbidities and medical history were documented, and
+cognitive function was assessed using the Mini-mental state examination
+(MMSE). Information on cerebrovascular disease was obtained as part of
+the preoperative clinical evaluation. A history of cerebral infarction was
+determined based on a combination of self-reported medical history and
+documented clinical records. Lacunar infarction was identiﬁed using selfreported history in conjunction with available neuroimaging reports. These
+variables were included as covariates in adjusted analyses to account for
+potential confounding effects.
+
+Assessment of cognitive function, MCI and BBB status
+The MMSE is a validated and reliable instrument for assessing cognitive
+function in the Chinese population. Administered face-to-face by trained
+researchers, the MMSE is a widely used 30-point questionnaire that can be
+completed within 5–10 min in both clinical practice and research settings. It
+evaluates cognitive impairment across multiple domains, including orientation, memory, attention, language, comprehension, and basic motor skills.
+For the diagnosis of MCI, education-speciﬁc cutoff scores are applied: ≤ 19
+for illiterate individuals, ≤ 22 for those with primary education, and ≤ 26 for
+those with secondary education or above [11]. BBB dysfunction is considered
+pathological when the QALB value (CSF albumin/serum albumin × 10³)
+exceeds QlimAlb, which is calculated as QlimAlb = (age/15) + 4 [12].
+
+Sample collection and processing
+In this study, 5 mL of fasting arterial blood was collected preoperatively
+from each patient into EDTA anticoagulant tubes. The samples were
+centrifuged at 3000 rpm for 10 min at room temperature, after which the
+serum was separated and transferred into labeled and numbered EP tubes.
+Relevant sample collection information was recorded, and all serum
+samples were stored at -80 °C until analysis.
+During anesthesia, approximately 1.5 mL of CSF was obtained via
+combined spinal-epidural anesthesia and placed into sterile EP tubes using
+the same numbering system as the corresponding serum samples. CSF
+samples were immediately stored at -80 °C for subsequent analysis.
+Concentrations of interleukin-4 (IL-4), interleukin-6 (IL-6), tumor necrosis
+factor-α (TNF-α), GFAP, Nf-L, and albumin (ALB) in both serum and CSF
+were quantiﬁed using commercially available sandwich enzyme-linked
+immunosorbent assay (ELISA) kits purchased from ELK Biotechnology
+(GFAP: ELK7831; Nf-L: ELK3205; IL-4: ELK1152; IL-6: ELK1156; TNF-α:
+ELK1190; ALB: ELK1626), strictly following the manufacturers’
+instructions[13].
+CSF samples were analyzed without dilution, whereas serum samples
+were diluted at a ratio of 1:10 prior to analysis, in accordance with the
+recommended assay protocols. All samples were measured in single wells.
+Optical density (OD) values were measured at 450 nm using a fully
+automated microplate reader. Standard curves were generated by plotting
+standard concentrations on the x-axis against corresponding OD values on
+the y-axis, and biomarker concentrations were calculated by applying
+sample OD values to the standard curve equations. Assay performance
+characteristics, including detection range and sensitivity, were provided by
+the manufacturers and are detailed in the corresponding datasheets.
+
+Statistical analysis
+All statistical analyses were performed using R software (version 4.4.2).
+Categorical variables are presented as counts (percentages) and were
+compared using the χ² test or Fisher’s exact test, as appropriate. Continuous
+variables were assessed for normality using the Shapiro–Wilk test. Normally
+distributed data are reported as mean ± standard deviation (SD). For
+comparisons between two groups, independent-samples t tests were used.
+For comparisons across more than two groups, one-way analysis of variance
+(ANOVA) was applied after conﬁrming homogeneity of variance using
+Levene’s test. When the overall ANOVA result was signiﬁcant, post hoc
+pairwise comparisons were performed using Bonferroni-adjusted t tests to
+control for multiple comparisons. Non-normally distributed data are
+presented as medians with interquartile ranges (IQRs) and were analyzed
+using the Kruskal–Wallis H test or Mann–Whitney U test. Signiﬁcant
+Kruskal–Wallis results were followed by post hoc pairwise comparisons with
+Dunn’s test using Bonferroni adjustment for multiple testing.
+Correlation analyses between serum and CSF biomarkers were
+performed using Spearman’s rank correlation coefﬁcients due to the
+non-normal distribution of several biomarkers. To account for potential
+confounding factors, partial correlation analyses were conducted using the
+pcor.test function in the R ppcor package. Partial Spearman correlation
+coefﬁcients were calculated, and corresponding degrees of freedom were
+adjusted to derive r values, 95% conﬁdence intervals, and P values. For
+analyses stratiﬁed into four clinical groups (NC, NMCI, BC, and BMCI),
+baseline comparisons revealed imbalances in selected demographic and
+clinical variables among groups. Therefore, to reduce the inﬂuence of
+potential confounders, residual values were calculated for each biomarker
+by regressing serum and CSF concentrations on relevant covariates,
+including age and the presence of cerebral or lacunar infarction.
+Correlation analyses were subsequently performed using these adjusted
+residuals. In contrast, for analyses stratiﬁed solely by BBB status (BBB-intact
+vs. BBB-disrupted), baseline characteristics were comparable between
+groups. Accordingly, correlation analyses in this stratiﬁcation were
+performed using raw biomarker concentrations without residual adjustment to reﬂect overall peripheral–central associations according to BBB
+integrity. Outliers were visually inspected but were not excluded, as
+extreme values were considered biologically plausible and not attributable
+to technical error. All statistical tests were two-sided, and a P value < 0.05
+was considered statistically signiﬁcant.
+
+RESULTS
+Baseline characteristics
+Based on the Qalb and MMSE, 74 participants were classiﬁed into
+four groups: NC (cognitively normal with intact BBB), NMCI (MCI
+Translational Psychiatry (2026)16:290
+
+Q.-f. Liu et al.
+
+3
+Table 1.
+
+Demographic and clinical characteristics of the study.
+
+Variables
+
+NC group
+N = 12
+
+NMCI group
+N = 11
+
+BC group
+N = 25
+
+BMCI group
+N = 26
+
+Male
+
+6 (50)
+
+3 (27.3)
+
+10 (40)
+
+9 (34.6)
+
+Female
+
+17 (65.4)
+
+Gender (%)
+
+P
+0.696
+
+6 (50)
+
+8 (72.7)
+
+15 (60)
+
+Age (year)
+
+65.2 ± 6.0
+
+79.3 ± 7.2
+
+65.9 ± 8.5
+
+74.1 ± 9.3
+
+< 0.001
+
+BMI (kg/m2)
+
+24.5 ± 3.7
+
+23.5 ± 3.1
+
+23.7 ± 2.7
+
+24.5 ± 3.4
+
+0.733
+
+Illiteracy
+
+1 (8.3)
+
+3 (27.3)
+
+4 (16.0)
+
+4 (15.4)
+
+Primary
+
+3 (25.0)
+
+1 (9.1)
+
+3 (12.0)
+
+7 (26.9)
+
+Junior
+
+5 (41.7)
+
+0 (0.0)
+
+9 (36.0)
+
+5 (19.2)
+
+Senior (Technical)
+
+1 (8.3)
+
+5 (45.5)
+
+9 (36.0)
+
+7 (26.9)
+
+Junior college
+
+2 (16.7)
+
+1 (9.1)
+
+0 (0.0)
+
+2 (7.7)
+
+University
+
+0 (0.0)
+
+1 (9.1)
+
+0 (0.0)
+
+1 (3.8)
+
+28.0 (24.3, 29.0)
+
+22.0 (16.0, 26.0)
+
+28.0 (24.0, 29.0)
+
+22.0 (18.0, 24.3)
+
+Education (%)
+
+MMSE
+
+0.233
+
+History of tobacco use (%)
+Yes
+
+2 (16.7)
+
+0 (0.0)
+
+5 (20.0)
+
+5 (19.2)
+
+No
+
+10 (83.3)
+
+11 (100.0)
+
+20 (80)
+
+21 (80.8)
+
+Yes
+
+0 (0.0)
+
+1 (9.1)
+
+3 (12.0)
+
+3 (11.5)
+
+No
+
+12 (100)
+
+10 (90.9)
+
+22 (88.0)
+
+23 (88.5)
+
+Yes
+
+4 (33.3)
+
+8 (72.7)
+
+13 (52.0)
+
+18 (69.2)
+
+No
+
+8 (66.7)
+
+3 (27.3)
+
+12 (48.0)
+
+8 (30.8)
+
+History of alcohol use (%)
+
+0.665
+
+Hypertension (%)
+
+0.127
+
+Diabetes (%)
+
+0.475
+
+Yes
+
+1 (8.3)
+
+2 (18.2)
+
+6 (24.0)
+
+8 (30.8)
+
+No
+
+11 (91.7)
+
+9 (81.8)
+
+19 (76.0)
+
+18 (69.2)
+
+Yes
+
+2 (16.7)
+
+7 (63.6)
+
+7 (28.0)
+
+5 (19.2)
+
+No
+
+10 (83.3)
+
+4 (36.4)
+
+18 (72.0)
+
+21 (80.8)
+
+7 (58.3)
+
+7 (63.6)
+
+14 (56.0)
+
+20 (76.9)
+
+Cerebral infarction or lacunar infarction (%)
+
+0.035
+
+History of surgery (%)
+Yes
+No
+QALB
+
+< 0.001
+0.463
+
+0.431
+5 (41.7)
+
+4 (36.4)
+
+11 (44.0)
+
+6 (23.1)
+
+0.4 (0.0, 5.5)
+
+4.7 (1.4, 6.7)
+
+19.1 (13.4, 25.8)
+
+18.6 (14.1, 27.8)
+
+< 0.001
+
+Data are presented as mean ± SD, median (IQR), or number (percentage).
+BMI body mass index, IQR interquartile ranges, MMSE mini-mental state examination, SD standard deviation.
+
+with intact BBB), BC (cognitively normal with BBB disruption), and
+BMCI (MCI with BBB disruption). Baseline demographics and
+clinical characteristics are presented in Table 1. Signiﬁcant
+differences (P < 0.05) were observed across the groups in age,
+MMSE scores, and the prevalence of cerebral/cavernous infarction.
+Speciﬁcally, the NMCI and BMCI groups were older than the NC
+and BC groups (P < 0.001) and had lower cognitive function
+(P < 0.05). In addition, the NMCI group showed a higher
+prevalence of cerebral/cavernous infarction (P < 0.05). No signiﬁcant differences were found in sex, BMI, education level, or
+personal history (P > 0.05).
+Comparison of IL-4, IL-6, TNF-α, GFAP, and Nf-L levels in serum
+and CSF among the four groups
+No signiﬁcant differences in serum markers were observed among
+the four groups (P > 0.05, Supplementary Figure 1). In CSF, GFAP
+levels were higher in the NMCI group than in the BMCI group
+(P = 0.041), while IL-6 levels were higher in the BMCI group than in
+the NC group (P = 0.020, Supplementary Figure 2).
+
+Translational Psychiatry (2026)16:290
+
+Correlation analysis between serum and CSF biomarkers in
+the four groups
+Spearman partial correlation analysis, controlling for age and
+cerebral infarction, was performed to examine associations
+between serum and CSF biomarkers in each of the four groups.
+Statistical analyses were conducted using R’s ppcor package,
+with 95% conﬁdence intervals (CI) estimated via t-distribution
+and degrees of freedom adjusted for two covariates. In the NC
+group, no signiﬁcant correlations were observed between serum
+and CSF levels of any biomarker (P > 0.05, Fig. 1). Similarly, in the
+NMCI group, all biomarkers showed no signiﬁcant associations
+(P > 0.05, Fig. 2). In the BC group, GFAP demonstrated a
+signiﬁcant correlation (r = 0.446, 95% CI: 0.040–0.852,
+P = 0.033, Fig. 3B). However, other biomarkers remained nonsigniﬁcant (P > 0.05, Fig. 3). In the BMCI group, GFAP exhibited an
+even stronger correlation (r = 0.753, 95% CI: 0.462–1.044,
+P < 0.001, Fig. 4B) compared with the BC group, whereas other
+inﬂammatory markers showed no signiﬁcant associations
+(P > 0.05, Fig. 4).
+
+Q.-f. Liu et al.
+
+4
+
+Fig. 1 Correlation analysis between serum and CSF biomarkers in the NC group. Spearman’s rank correlations between serum and CSF
+levels of IL-4, IL-6, TNF-α, GFAP, and Nf-L in cognitively normal participants with intact BBB (NC). A serum albumin vs. CSF albumin; (B) serum
+GFAP vs. CSF GFAP; (C) serum IL-4 vs. CSF IL-4; (D) serum IL-6 vs. CSF IL-6; (E) serum Nf-L vs. CSF Nf-L; and (F) serum TNF-α vs. CSF TNF-α.
+Correlation analyses were performed using covariate-adjusted residuals to account for baseline imbalances. Each dot represents an individual
+participant. The solid line indicates the ﬁtted regression line for visualization, and the shaded area represents the 95% conﬁdence interval.
+GFAP, glial ﬁbrillary acidic protein; Nf-L, neuroﬁlament light chain; TNF-α, tumor necrosis factor alpha.
+
+Fig. 2 Correlation analysis between serum and CSF biomarkers in the NMCI group. Spearman’s rank correlations between serum and CSF
+levels of IL-4, IL-6, TNF-α, GFAP, and Nf-L in participants with mild cognitive impairment and intact BBB (NMCI). A serum albumin vs. CSF
+albumin; (B) serum GFAP vs. CSF GFAP; (C) serum IL-4 vs. CSF IL-4; (D) serum IL-6 vs. CSF IL-6; (E) serum Nf-L vs. CSF Nf-L; and (F) serum TNF-α
+vs. CSF TNF-α. Analyses were conducted using covariate-adjusted residuals. Each dot represents an individual participant. The solid line
+indicates the ﬁtted regression line for visualization, with the shaded area representing the 95% conﬁdence interval. GFAP, glial ﬁbrillary acidic
+protein; Nf-L, neuroﬁlament light chain; TNF-α, tumor necrosis factor alpha.
+
+Comparison of IL-4, IL-6, TNF-α, GFAP, and Nf-L levels in serum
+and CSF according to BBB status
+No signiﬁcant differences were observed in serum GFAP, IL-6,
+albumin, or Nf-L levels between the BBB-intact and BBB-disrupted
+groups (all P > 0.05; Supplementary Figure 3A–D). In contrast,
+serum TNF-α and IL-4 levels were signiﬁcantly higher in the BBB-
+
+intact group than in the BBB-disrupted group (P = 0.031 and
+P = 0.019, respectively; Supplementary Figure 3E, F). In CSF,
+albumin concentrations were signiﬁcantly higher in the BBBdisrupted group compared with the BBB-intact group (P < 0.001;
+Supplementary Figure 4C). Conversely, CSF GFAP levels were
+signiﬁcantly higher in the BBB-intact group (P = 0.002;
+Translational Psychiatry (2026)16:290
+
+Q.-f. Liu et al.
+
+5
+
+Fig. 3 Correlation analysis between serum and CSF biomarkers in the BC group. Spearman’s rank correlations between serum and CSF
+levels of IL-4, IL-6, TNF-α, GFAP, and Nf-L in cognitively normal participants with BBB disruption (BC). A serum albumin vs. CSF albumin; (B)
+serum GFAP vs. CSF GFAP; (C) serum IL-4 vs. CSF IL-4; (D) serum IL-6 vs. CSF IL-6; (E) serum Nf-L vs. CSF Nf-L; and (F) serum TNF-α vs. CSF TNF-α.
+Analyses were based on covariate-adjusted residuals. Each dot represents an individual participant. The solid line indicates the ﬁtted
+regression line for visualization, and the shaded area represents the 95% conﬁdence interval. GFAP, glial ﬁbrillary acidic protein; Nf-L,
+neuroﬁlament light chain; TNF-α, tumor necrosis factor alpha.
+
+Fig. 4 Correlation analysis between serum and CSF biomarkers in the BMCI group. Spearman’s rank correlations between serum and CSF
+levels of IL-4, IL-6, TNF-α, GFAP, and Nf-L in participants with mild cognitive impairment and BBB disruption (BMCI). A serum albumin vs. CSF
+albumin; (B) serum GFAP vs. CSF GFAP; (C) serum IL-4 vs. CSF IL-4; (D) serum IL-6 vs. CSF IL-6; (E) serum Nf-L vs. CSF Nf-L; and (F) serum TNF-α
+vs. CSF TNF-α. Analyses were conducted using covariate-adjusted residuals. Each dot represents an individual participant. The solid line
+indicates the ﬁtted regression line for visualization, and the shaded area represents the 95% conﬁdence interval. GFAP, glial ﬁbrillary acidic
+protein; Nf-L, neuroﬁlament light chain; TNF-α, tumor necrosis factor alpha.
+
+Supplementary Figure 4A). No signiﬁcant differences were
+detected in CSF Nf-L, TNF-α, or IL-4 levels between groups (all
+P > 0.05), while CSF IL-6 demonstrated a trend toward higher
+levels in the BBB-disrupted group that did not reach statistical
+signiﬁcance (P = 0.051; Supplementary Figure 4B).
+
+Translational Psychiatry (2026)16:290
+
+Correlation analysis of serum and CSF biomarkers between
+the BBB-disrupted and BBB-intact groups
+Based on the QAlb, 74 participants were classiﬁed into the BBBdisrupted and BBB-intact groups. No signiﬁcant differences in
+demographic or clinical characteristics were observed between
+
+Q.-f. Liu et al.
+
+6
+
+Fig. 5 Correlation analysis between serum and CSF biomarkers in the BBB disruption group. Spearman’s rank correlations between serum
+and CSF levels of IL-4, IL-6, TNF-α, GFAP, and Nf-L in participants with BBB disruption irrespective of cognitive status. A serum albumin vs. CSF
+albumin; (B) serum GFAP vs. CSF GFAP; (C) serum IL-4 vs. CSF IL-4; (D) serum IL-6 vs. CSF IL-6; (E) serum Nf-L vs. CSF Nf-L; and (F) serum TNF-α
+vs. CSF TNF-α. Raw biomarker concentrations were used, as baseline characteristics were comparable within this group. Each dot represents
+an individual participant. The solid line indicates the ﬁtted regression line for visualization, and the shaded area represents the 95%
+conﬁdence interval. GFAP, glial ﬁbrillary acidic protein; Nf-L, neuroﬁlament light chain; TNF-α, tumor necrosis factor alpha.
+
+Fig. 6 Correlation analysis between serum and CSF biomarkers in the BBB integrity group. Spearman’s rank correlations between serum
+and CSF levels of IL-4, IL-6, TNF-α, GFAP, and Nf-L in participants with intact BBB irrespective of cognitive status. A serum albumin vs. CSF
+albumin; (B) serum GFAP vs. CSF GFAP; (C) serum IL-4 vs. CSF IL-4; (D) serum IL-6 vs. CSF IL-6; (E) serum Nf-L vs. CSF Nf-L; and (F) serum TNF-α
+vs. CSF TNF-α. Analyses were conducted using raw biomarker concentrations. Each dot represents an individual participant. The solid line
+indicates the ﬁtted regression line for visualization, and the shaded area represents the 95% conﬁdence interval. GFAP, glial ﬁbrillary acidic
+protein; Nf-L, neuroﬁlament light chain; TNF-α, tumor necrosis factor alpha.
+
+the two groups (P > 0.05, Supplementary Table 1). Spearman
+correlation analysis revealed that in the BBB-disrupted group,
+GFAP (r = 0.652, 95% CI: 0.403–0.797, P < 0.001; Fig. 5B), IL-4
+(r = 0.412, 95% CI: 0.162–0.598, P = 0.003, Fig. 5C), IL-6 (r = 0.296,
+95% CI: 0.023–0.561, P = 0.035, Fig. 5D), and TNF-α (r = 0.352, 95%
+CI: 0.037–0.567, P = 0.011, Fig. 5F) showed signiﬁcant correlations
+between serum and CSF levels, with GFAP demonstrating the
+strongest association. Other biomarkers were not signiﬁcantly
+correlated (P > 0.05, Fig. 5). In contrast, in the BBB-intact group,
+only IL-6 (r = 0.469, 95% CI: 0.015–0.750, P = 0.024, Fig. 6D)
+exhibited a signiﬁcant correlation between serum and CSF levels,
+
+while all other biomarkers showed no signiﬁcant associations
+(P > 0.05, Fig. 6).
+DISSCUSSION
+This study explored the relationship between peripheral and
+central inﬂammatory and neuronal injury markers in patients with
+MCI, with particular attention to the modulatory role of BBB
+integrity. Under intact BBB conditions, no signiﬁcant correlations
+were observed between serum and CSF biomarker levels. In
+contrast, when the BBB was disrupted, GFAP exhibited a strong
+Translational Psychiatry (2026)16:290
+
+Q.-f. Liu et al.
+
+7
+serum–CSF correlation, especially in MCI patients, while IL-4, IL-6,
+and TNF-α also showed signiﬁcant associations. These ﬁndings
+support the hypothesis that BBB dysfunction modulates the
+linkage between peripheral and central biomarker levels in MCI.
+In this study, under intact BBB conditions, no signiﬁcant
+correlations were observed between serum and CSF inﬂammatory
+or neuronal injury markers. This suggests that intact BBB function
+prevents peripheral biomarkers from adequately reﬂecting CNS
+inﬂammation or neuronal injury. The BBB serves as a highly
+selective barrier, limiting the transfer of macromolecules and
+immune cells between the circulation and the CNS. Consistent
+with our ﬁndings, previous studies have reported weak or
+inconsistent associations between serum and CSF cytokines in
+disorders such as AD and multiple sclerosis, underscoring the
+limited value of peripheral markers as surrogates for central
+pathology when BBB integrity is preserved [14, 15].
+Among cognitively normal individuals with BBB disruption,
+GFAP showed a peripheral–central correlation. Moreover, in MCI
+patients with BBB disruption, this correlation was even stronger.
+These ﬁndings suggest that in both cognitively normal individuals
+and MCI patients, peripheral and central biomarkers correlate only
+when BBB integrity is compromised. To further examine this, we
+stratiﬁed participants by BBB status. In the BBB-disrupted group,
+GFAP exhibited a robust serum–CSF correlation, and IL-4, IL-6, and
+TNF-α also showed signiﬁcant associations. In contrast, in the BBBintact group, only IL-6 demonstrated a signiﬁcant correlation.
+These ﬁndings align with prior evidence showing that increased
+BBB permeability facilitates the passage of circulating cytokines
+and chemokines into the CSF, thereby amplifying central
+inﬂammation [16]. This mechanism provides a biological explanation for why peripheral markers may reﬂect CNS pathology only
+when barrier integrity is compromised.
+When the BBB is disrupted, GFAP shows a signiﬁcant correlation
+between peripheral and central levels, and this correlation
+strengthens with MCI progression. GFAP, a cytoskeletal protein
+of astrocytes, reﬂects astrocytic activation and gliosis. Its strong
+peripheral–central correlation in the setting of BBB disruption
+suggests that GFAP could serve as an integrative marker of both
+astrocytic reactivity and barrier dysfunction. This is consistent with
+prior studies demonstrating that GFAP levels are elevated in a
+wide spectrum of neurodegenerative disorders—including AD,
+PD, amyotrophic lateral sclerosis, and progressive multiple
+sclerosis—and correlate with disease severity and progression
+[17, 18]. Astrocytes play a dual role in neurodegeneration: they
+maintain BBB integrity under physiological conditions, but in
+disease states, reactive astrocytes can detach from the vasculature,
+release neurotoxic mediators such as ApoE and complement C3,
+and further disrupt barrier function [19, 20]. Thus, the strong
+correlation observed for GFAP supports its potential role as a
+biomarker bridging astrocytic pathology and BBB integrity in MCI.
+An unexpected observation in our subgroup analyses was that
+CSF GFAP levels appeared higher in the NMCI group compared
+with the BMCI group. Elevated CSF GFAP is conventionally
+interpreted as a marker of astrocytic activation or astrogliosis
+rather than a direct and speciﬁc indicator of BBB breakdown [21].
+Astrocytes respond to diverse CNS insults—including neuroinﬂammation, glial stress, and early neurodegenerative changes-by
+increasing GFAP expression, a phenomenon known as reactive
+astrogliosis. This reactive process has been reported across
+multiple conditions, including Alzheimer’s disease, multiple
+sclerosis, and other neuroinﬂammatory disorders, and is associated with elevated GFAP levels in both CSF and blood without
+necessarily reﬂecting overt BBB permeability changes [21–23].
+Moreover, reactive astrocyte signatures can be induced by early
+pathophysiological processes—such as amyloid accumulation,
+cytokine signaling, or microglial activation—that precede or occur
+independently of detectable QAlb-deﬁned BBB disruption. This
+suggests that CSF GFAP elevations may be driven by astrocytic
+Translational Psychiatry (2026)16:290
+
+reactivity to neuroinﬂammatory stimuli rather than by the degree
+of BBB leakiness per se. Although QAlb captures global BBB
+permeability to plasma proteins, it may not fully reﬂect the
+complexity of astrocytic responses and subtle regional changes in
+barrier function. Integrating multimodal markers of astrocyte
+activation and BBB function in future studies will help further
+clarify these dynamics. In contrast to GFAP, no signiﬁcant
+serum–CSF correlation was observed for Nf-L in the present study,
+even among participants with BBB disruption. Nf-L is a wellestablished marker of axonal injury and is elevated in both CSF
+and blood in individuals with MCI and Alzheimer’s disease,
+reﬂecting underlying neurodegenerative processes. However,
+cross-sectional associations between peripheral and central Nf-L
+levels have been inconsistent in the literature [24, 25]. Although
+elevated levels of Nf-L have been reported in both CSF and blood
+in MCI compared with cognitively normal individuals [26, 27],
+suggesting that it reﬂects neuronal injury early in the disease
+continuum, tight serum–CSF coupling may not always be
+detectable in small or biologically heterogeneous cohorts. In the
+early stages of MCI, neuronal damage may be relatively subtle or
+regionally restricted, potentially limiting the release and equilibration of Nf-L between the CSF and peripheral circulation despite
+BBB permeability changes. Furthermore, the peripheral–central
+dynamics of Nf-L are inﬂuenced not only by BBB permeability but
+also by distinct transport and clearance mechanisms, including
+glymphatic drainage and peripheral elimination. These processes
+may differ from those governing astrocyte-derived proteins such
+as GFAP, whose plasma levels have been shown to more closely
+reﬂect astroglial activation and BBB-related alterations in prodromal cognitive impairment [26]. Taken together, these biological
+factors may attenuate the strength of detectable serum–CSF
+correlations for Nf-L in cross-sectional settings, particularly in early
+cognitive impairment.
+For inﬂammatory cytokines, the associations observed in the
+BBB-disrupted group underscore their potential role in linking
+systemic and central immune responses. Previous studies have
+reported serum–CSF correlations for IL-6 and monocyte chemoattractant protein-1 in AD [28] and for CRP in major depression [29].
+By contrast, other investigations in infectious and neurodegenerative contexts have found no signiﬁcant concordance [15, 30]. A
+recent meta-analysis further conﬁrmed these inconsistencies,
+showing overall weak correlations between blood and CSF
+inﬂammatory markers [14]. Our ﬁndings suggest that BBB status
+may be a key determinant underlying these divergent results.
+In the present study, participants in the MCI groups, regardless
+of BBB status, were signiﬁcantly older and exhibited lower MMSE
+scores than cognitively normal controls. This distribution is
+consistent with the well-established association between
+advanced age and increased risk of MCI, as well as progressive
+cognitive decline during aging. Age is recognized as one of the
+strongest risk factors for MCI and dementia, reﬂecting cumulative
+neurodegenerative, inﬂammatory, and vascular changes that may
+also inﬂuence BBB integrity and biomarker dynamics [31]. An
+additional observation in our study was the higher prevalence of
+cerebral or lacunar infarcts in the NMCI group, accompanied by
+elevated CSF GFAP levels despite preserved BBB integrity as
+assessed by QAlb. This pattern may reﬂect astroglial activation
+associated with cerebral small vessel pathology rather than overt
+global BBB leakage. In patients with sporadic cerebral small vessel
+disease (CSVD), both serum and CSF GFAP levels have been shown
+to correlate with clinical severity and cognitive dysfunction, and
+increased densities of GFAP-positive astrocytic processes have
+been identiﬁed in regions affected by microvascular pathology
+[32]. Similarly, in ischemic stroke, elevated GFAP levels correlate
+with stroke severity and are thought to reﬂect astrocytic responses
+to vascular injury [33]. These ﬁndings suggest that vascular
+pathology and reactive astroglial responses may occur independently of global increases in albumin permeability captured by
+
+Q.-f. Liu et al.
+
+8
+QAlb. GFAP may therefore serve as a sensitive indicator of
+localized neurovascular unit disruption and astrocyte reactivity
+related to vascular injury, even in the absence of detectable global
+BBB leakage using the CSF/serum albumin ratio [34]. Accordingly,
+the higher GFAP levels observed in the NMCI group may reﬂect
+neurovascular unit dysfunction secondary to microvascular injury,
+rather than BBB disruption detectable by QAlb. Future studies
+integrating advanced imaging and compartment-speciﬁc markers
+of BBB function will be necessary to further delineate these
+relationships.
+Several limitations should be acknowledged. First, the relatively
+small subgroup sample sizes, particularly in the NC and NMCI
+groups, resulted in a smaller BBB-intact cohort compared with the
+BBB-disrupted cohort, which may have limited the precision of
+correlation estimates under intact BBB conditions. This imbalance
+increases the risk of type II error and may have contributed to the
+lack of statistically signiﬁcant serum–CSF associations observed in
+the BBB-intact condition. Second, the study cohort consisted
+exclusively of older adults undergoing elective surgery, which may
+limit generalizability to the broader MCI population. Baseline
+differences in age and cerebrovascular comorbidity across groups
+may introduce residual confounding despite statistical adjustment. Furthermore, other potentially relevant factors—such as
+medication use, metabolic comorbidities, and vascular risk proﬁles
+—were not comprehensively characterized and may have
+inﬂuenced inﬂammatory signaling, neuroaxonal injury markers,
+and BBB integrity. Third, cognitive status was assessed solely using
+the MMSE, which may have limited sensitivity for detecting subtle
+deﬁcits and distinguishing between MCI subtypes. The absence of
+comprehensive neuropsychological assessment and AD-speciﬁc
+biomarker data (e.g., CSF Aβ and tau) as well as APOE-ε4 genotype
+information may have introduced diagnostic imprecision, potentially attenuating the observed peripheral–central biomarker
+associations and limiting interpretation of whether the BBBrelated biomarker coupling observed in this study is associated
+with underlying AD pathology. Fourth, BBB integrity was
+evaluated using the QAlb ratio, which, despite its widespread
+use, provides only an indirect estimate of barrier permeability and
+may not capture spatial or functional heterogeneity in BBB
+disruption. In addition, the use of ELISA-based assays with singlewell measurements rather than ultra-sensitive platforms such as
+SIMOA may have limited the detection of subtle biomarker
+variations, potentially attenuating serum–CSF correlations in early
+disease stages. More direct approaches, including advanced
+neuroimaging and high-sensitivity molecular assays, may therefore yield greater precision in characterizing BBB function and
+peripheral–central biomarker relationships. Finally, given the
+cross-sectional design, it remains unclear whether BBB disruption
+precedes biomarker abnormalities or develops secondary to
+neuroinﬂammatory or neurodegenerative processes, limiting
+inference regarding temporal or mechanistic relationships.
+
+CONCLUSIONS
+Peripheral and central biomarkers exhibited limited correlations
+when BBB integrity was preserved. In contrast, BBB disruption
+revealed stronger associations, particularly for GFAP, with the
+most pronounced effects observed in patients with MCI. These
+ﬁndings underscore the modulatory role of BBB integrity in
+shaping peripheral–central relationships of neuroinﬂammatory
+and neuronal injury markers. Importantly, GFAP may represent a
+sensitive blood-based biomarker of BBB dysfunction and astrocytic pathology in the early stages of cognitive decline.
+
+DATA AVAILABILITY
+The datasets used during the current study are available from the corresponding
+author upon reasonable request.
+
+REFERENCES
+1. Venugopal A, Paplikar A, Varghese FA, Thanissery N, Ballal D, Hoskeri RM, et al.
+Protective effect of bilingualism on aging, MCI, and dementia: A communitybased study. Alzheimers Dement. 2024;20:2620–31.
+2. Jin S, Li C, Miao J, Sun J, Yang Z, Cao X, et al. Sociodemographic factors predict
+incident mild cognitive impairment: a brief review and empirical study. J Am Med
+Dir Assoc. 2023;24:1959–e7.
+3. Farias ST, Mungas D, Reed BR, Harvey D, DeCarli C. Progression of mild cognitive
+impairment to dementia in clinic- vs community-based cohorts. Arch Neurol.
+2009;66:1151–7.
+4. Mufson EJ, Binder L, Counts SE, DeKosky ST, de Toledo-Morrell L, Ginsberg SD,
+et al. Mild cognitive impairment: pathology and mechanisms. Acta Neuropathol.
+2012;123:13–30.
+5. Jeromin A, Bowser R. Biomarkers in neurodegenerative diseases. Adv Neurobiol.
+2017;15:491–528.
+6. Vontell RT, Gober R, Dallmeier J, Brzostowicki D, Barreda A, Blennow K, et al.
+Association of region-speciﬁc hippocampal reduction of neurogranin with
+inﬂammasome proteins in post mortem brains of Alzheimer’s disease. Alzheimers
+Dement (N Y). 2024;10:e12444.
+7. Eser P, Kocabicak E, Bekar A, Temel Y. The interplay between neuroinﬂammatory
+pathways and Parkinson’s disease. Exp Neurol. 2024;372:114644.
+8. DiProspero N, Sathishkumar M, Janecek J, Smith A, McMillan L, Petersen M, et al.
+Neuroﬁlament light chain concentration mediates the association between
+regional medial temporal lobe structure and memory in adults with Down syndrome. Alzheimers Dement (Amst). 2024;16:e12542.
+9. Frank A, Bendig J, Schnalke N, Klingelhoefer L, Reichmann H, Akgün K, et al.
+Serum neuroﬁlament indicates accelerated neurodegeneration and predicts
+mortality in late-stage Parkinson’s disease. NPJ Parkinsons Dis. 2024;10:14.
+10. Van Hulle C, Jonaitis EM, Betthauser TJ, Batrla R, Wild N, Kollmorgen G, et al. An
+examination of a novel multipanel of CSF biomarkers in the Alzheimer’s disease
+clinical and pathological continuum. Alzheimers Dement. 2021;17:431–45.
+11. Jia X, Wang Z, Huang F, Su C, Du W, Jiang H, et al. A comparison of the minimental state examination (MMSE) with the montreal cognitive assessment
+(MoCA) for mild cognitive impairment screening in Chinese middle-aged and
+older population: a cross-sectional study. BMC Psychiatry. 2021;21:485.
+12. Puthenparampil M, Marin A, Zanotelli G, Mauceri VA, De Napoli F, Gaggiola M,
+et al. Blood-brain barrier damage associates with glia-related cytokines in the
+cerebrospinal ﬂuid of patients with multiple sclerosis. Mult Scler Relat Disord.
+2024;82:105403.
+13. Jing X, Wang L, Song M, Geng H, Li W, Huo Y, et al. Serum neuroﬁlament light
+chain and inﬂammatory cytokines as biomarkers for early detection of mild
+cognitive impairment. Sci Rep. 2024;14:9072.
+14. Gigase FAJ, Smith E, Collins B, Moore K, Snijders GJLJ, Katz D, et al. The association between inﬂammatory markers in blood and cerebrospinal ﬂuid: a systematic review and meta-analysis. Mol Psychiatry. 2023;28:1502–15.
+15. Okafor EC, Hullsiek KH, Williams DA, Scriven JE, Rhein J, Nabeta HW, et al.
+Correlation between blood and CSF compartment cytokines and chemokines
+in
+subjects
+with
+cryptococcal
+meningitis.
+Mediators
+Inﬂamm.
+2020;2020:8818044.
+16. Varatharaj A, Galea I. The blood-brain barrier in systemic inﬂammation. Brain
+Behav Immun. 2017;60:1–12.
+17. Abdelhak A, Foschi M, Abu-Rumeileh S, Yue JK, D’Anna L, Huss A, et al. Blood
+GFAP as an emerging biomarker in brain and spinal cord disorders. Nat Rev
+Neurol. 2022;18:158–72.
+18. Barro C, Healy BC, Liu Y, Saxena S, Paul A, Polgar-Turcsanyi M, et al. Serum GFAP
+and NfL levels differentiate subsequent progression and disease activity in
+patients with progressive multiple sclerosis. Neurol Neuroimmunol Neuroinﬂamm. 2022;10:e200052.
+19. Liddelow SA, Barres BA. Reactive astrocytes: production, function, and therapeutic potential. Immunity. 2017;46:957–67.
+20. Lawrence JM, Schardien K, Wigdahl B, Nonnemacher MR. Roles of
+neuropathology-associated reactive astrocytes: a systematic review. Acta Neuropathol Commun. 2023;11:42.
+21. Shaygannejad A, Raﬁei N, Vaheb S, Yazdan Panah M, Shaygannejad V,
+Mirmosayyeb O. The role of glial ﬁbrillary acidic protein as a biomarker in multiple sclerosis and neuromyelitis optica spectrum disorder: a systematic review
+and meta-analysis. Medicina (Kaunas). 2024;60:1050.
+22. Azzolini F, Gilio L, Pavone L, Iezzi E, Dolcetti E, Bruno A, et al. Neuroinﬂammation
+is associated with GFAP and sTREM2 levels in multiple sclerosis. Biomolecules.
+2022;12:222.
+23. Ferrari-Souza JP, Ferreira PCL, Bellaver B, Tissot C, Wang YT, Leffa DT, et al.
+Astrocyte biomarker signatures of amyloid-β and tau pathologies in Alzheimer’s
+disease. Mol Psychiatry. 2022;27:4781–9.
+24. Olsson B, Portelius E, Cullen NC, Sandelius Å, Zetterberg H, Andreasson U, et al.
+Association of cerebrospinal ﬂuid neuroﬁlament light protein levels with
+
+Translational Psychiatry (2026)16:290
+
+Q.-f. Liu et al.
+
+9
+cognition in patients with dementia, motor neuron disease, and movement
+disorders. JAMA Neurol. 2019;76:318–25.
+25. Khalil M, Teunissen CE, Otto M, Piehl F, Sormani MP, Gattringer T, et al. Neuroﬁlaments as biomarkers in neurological disorders. Nat Rev Neurol.
+2018;14:577–89.
+26. Gaur A, Rivet L, Mah E, Bawa KK, Gallagher D, Herrmann N, et al. Novel ﬂuid
+biomarkers for mild cognitive impairment: A systematic review and metaanalysis. Ageing Res Rev. 2023;91:102046.
+27. Fan Z, Liu X, Liu J, Chen C, Zhou M. Neuroﬁlament light chain as a potential
+biomarker in plasma for Alzheimer’s disease and mild cognitive impairment: a
+systematic review and a meta-analysis. J Integr Neurosci. 2023;22:85.
+28. Sun YX, Minthon L, Wallmark A, Warkentin S, Blennow K, Janciauskiene S.
+Inﬂammatory markers in matched plasma and cerebrospinal ﬂuid from patients
+with Alzheimer’s disease. Dement Geriatr Cogn Disord. 2003;16:136–44.
+29. Felger JC, Haroon E, Patel TA, Goldsmith DR, Wommack EC, Woolwine BJ, et al.
+What does plasma CRP tell us about peripheral and central inﬂammation in
+depression?. Mol Psychiatry. 2020;25:1301–11.
+30. Lerche S, Zimmermann M, Wurster I, Roeben B, Fries FL, Deuschle C, et al. CSF and
+serum levels of inﬂammatory markers in PD: sparse correlation, sex differences
+and association with neurodegenerative biomarkers. Front Neurol.
+2022;13:834580.
+31. Petersen RC. Clinical practice. Mild cognitive impairment. N Engl J Med.
+2011;364:2227–34.
+32. Huss A, Abdelhak A, Mayer B, Tumani H, Müller HP, Althaus K, et al. Association of
+serum GFAP with functional and neurocognitive outcome in sporadic small
+vessel disease. Biomedicines. 2022;10:1869.
+33. Amalia L. Glial ﬁbrillary acidic protein (GFAP): neuroinﬂammation biomarker in
+acute ischemic stroke. J Inﬂamm Res. 2021;14:7501–6.
+34. Zheng X, Yang J, Hou Y, Shi X, Liu K. Prediction of clinical progression in nervous
+system diseases: plasma glial ﬁbrillary acidic protein (GFAP). Eur J Med Res.
+2024;29:51.
+
+ACKNOWLEDGEMENTS
+We thank the pharmacological laboratory of Nanjing Medical University for technical
+support.
+
+AUTHOR CONTRIBUTIONS
+Quan-fang Liu conceived and designed the research, signiﬁcantly contributed to the
+data acquisition, analyzed and interpreted the data, and drafted and revised the
+manuscript. Cui-na Shi and Xin - miao Wu participated in data acquisition. Xiao-yi Hu
+participated in data analysis and interpretation, as well as manuscript revision. Hanwen Gu, Jian-jun Yang, and Qing-ren Liu all signiﬁcantly contributed to the revision of
+the manuscript. Mu-huo Ji made signiﬁcant contributions to the research design and
+manuscript revision.
+
+Translational Psychiatry (2026)16:290
+
+FUNDING
+This work was supported by the grants from the National Natural Science Foundation
+of China (82172131, 82372182) and the Top Talent Support Program for young and
+middle-aged people of Wuxi Health Committee (HB2023114).
+
+COMPETING INTERESTS
+The authors declare no competing interests.
+
+ETHICS APPROVAL AND CONSENT TO PARTICIPATE
+This study was approved by the Ethics Committee of the Second Afﬁliated Hospital of
+Nanjing Medical University. All participants provided written informed consent in line
+with the Declaration of Helsinki.
+
+ADDITIONAL INFORMATION
+Supplementary information The online version contains supplementary material
+available at https://doi.org/10.1038/s41398-026-04050-1.
+Correspondence and requests for materials should be addressed to Mu-huo Ji or
+Qing-ren Liu.
+Reprints and permission information is available at http://www.nature.com/
+reprints
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims
+in published maps and institutional afﬁliations.
+
+Open Access This article is licensed under a Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License,
+which permits any non-commercial use, sharing, distribution and reproduction in any
+medium or format, as long as you give appropriate credit to the original author(s) and
+the source, provide a link to the Creative Commons licence, and indicate if you modiﬁed
+the licensed material. You do not have permission under this licence to share adapted
+material derived from this article or parts of it. The images or other third party material in
+this article are included in the article’s Creative Commons licence, unless indicated
+otherwise in a credit line to the material. If material is not included in the article’s
+Creative Commons licence and your intended use is not permitted by statutory
+regulation or exceeds the permitted use, you will need to obtain permission directly
+from the copyright holder. To view a copy of this licence, visit http://
+creativecommons.org/licenses/by-nc-nd/4.0/.
+
+© The Author(s) 2026
+
+

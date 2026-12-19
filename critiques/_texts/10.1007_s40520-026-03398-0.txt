@@ -1,0 +1,1028 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42001389），MEDLINE 只收录期刊论文
+# TITLE: Association of dynapenic abdominal obesity with prevalence and incidence of symptomatic knee osteoarthritis among the middle-aged and older Chinese.
+# JOURNAL: Aging clinical and experimental research (2026)
+# DOI: 10.1007/s40520-026-03398-0
+# AFFILIATIONS: Department of Orthopedic, The Affiliated Wuxi People's Hospital of Nanjing Medical University, Wuxi, 214000, China. [email-redacted].
+# MATCHED: 赵继军(南京医科大学附属无锡人民医院（无锡市人民医院）/骨科,high)
+
+Aging Clinical and Experimental Research
+(2026) 38:149
+https://doi.org/10.1007/s40520-026-03398-0
+
+RESEARCH
+
+Association of dynapenic abdominal obesity with prevalence and
+incidence of symptomatic knee osteoarthritis among the middle-aged
+and older Chinese
+Weipeng Wu1 · Chenfeng Fu1 · Yu Zhao1 · Jijun Zhao1
+Received: 6 November 2025 / Accepted: 6 April 2026
+© The Author(s) 2026
+
+Abstract
+Background Dynapenic abdominal obesity contributes to multiple detrimental health consequences, but its association with
+symptomatic knee osteoarthritis (KOA) remains undefined. This research sought to determine its cross-sectional and longitudinal relationships with the prevalence and incidence of KOA in middle-aged and elderly Chinese.
+Methods Cross-sectional analysis comprised 12,872 participants from the 2011 China Health and Retirement Longitudinal
+Study (CHARLS). The longitudinal analysis utilized a cohort of 11,098 participants without KOA in 2011 as the baseline
+cohort, with subsequent follow-up conducted until 2018. On the basis of the presence of dynapenia (handgrip strength < 26 kg
+for men, < 16 kg for women) and abdominal obesity (waist circumference ≥ 90 cm for men, ≥ 85 cm for women), participants
+were categorized into four distinct groups. To examine cross-sectional and longitudinal associations, we employed Logistic
+regression models and Cox proportional hazards models, respectively.
+Results In the fully adjusted cross-sectional analysis, all three dynapenic abdominal obesity groups exhibited significantly
+elevated odds of symptomatic KOA compared to the ND/NAO reference group: ND/AO (OR = 1.158, 95% CI: 1.031–
+1.301), D/NAO (OR = 1.957, 95% CI: 1.590–2.408), and D/AO (OR = 1.438, 95% CI: 1.068–1.934). In the longitudinal
+cohort (n = 11,098), 2,305 new cases of KOA (21.3%) were found during follow-up. In the same way, all three groups were
+linked to a higher rate of symptomatic KOA: ND/AO (HR = 1.155, 95% CI: 1.059–1.260), D/NAO (HR = 1.434, 95% CI:
+1.167–1.761), and D/AO (HR = 1.369, 95% CI: 1.050–1.785).
+Conclusion Our findings indicated that dynapenic abdominal obesity emerges as a potentially important risk indicator for
+symptomatic KOA in the Chinese middle-aged and elderly cohort.
+Keywords Dynapenia · Abdominal obesity · Knee osteoarthritis · CHARLS
+
+Abbreviations
+CHARLS China health and retirement longitudinal study
+KOA
+knee osteoarthritis
+OR
+Odds ratio
+CI
+Confidence intervals
+YLD
+Years Lived with Disability
+WC
+waist circumference
+HR
+hazard ratio
+ND/NAO	non-dynapenic/non-abdominal obesity
+
+D/NAO	dynapenic/non-abdominal obesity
+ND/AO	non-dynapenic/abdominal obesity
+D/AO	dynapenic/abdominal obesity
+TNF-α
+tumour necrosis factor-alpha
+IL-6
+interleukin-6
+LGI
+low-grade inflammation
+IL-15
+interleukin-15
+DEXA
+dual-energy X-ray absorptiometry
+CT
+computed tomography
+
+Jijun Zhao
+[email-redacted]
+1
+
+Department of Orthopedic, The Affiliated Wuxi People’s
+Hospital of Nanjing Medical University, Wuxi 214000, China
+
+13
+
+149
+
+Page 2 of 10
+
+Introduction
+As the most typical category of arthritis, osteoarthritis predominantly afflicts individuals over the age of 40. It is also
+a predominant factor in chronic pain and prolonged disability. Knee osteoarthritis (KOA) represents the predominant
+subtype of osteoarthritis and is clinically characterized by
+its cardinal manifestation of joint pain. This condition is
+marked by the gradual degradation of the articular cartilage,
+which subsequently involves the subchondral bone and adjacent synovial structures [1]. As a disease with a strong correlation to aging, KOA markedly impacts health outcomes
+of adults who are middle-aged or older. At its most severe
+manifestation, the condition may warrant knee arthroplasty as a definitive intervention [2, 3]. As reported by the
+Global Burden of Disease Study, the global prevalence of
+KOA reached 367 million cases in 2020, with a projected
+74.9% increase anticipated by 2025. Furthermore, KOA
+has been identified as an influential contributing variable to
+Years Lived with Disability (YLD), imposing a substantial
+global health burden [4]. China, the second most populous
+nation globally, confronts a substantial disease burden from
+KOA due to its growing population base, accelerating aging
+demographics, and regional disparities in population distribution. Consequently, urgent efforts are needed to identify
+modifiable risk variables for KOA as well as formulate specific tactics for its prevention and management [5, 6].
+Dynapenia denotes the gradual decline of skeletal
+muscle strength and power accompanying advanced age
+[7]. Although earlier research has established sarcopenia,
+defined by diminished muscle mass, as a risk associated with
+KOA [8, 9], mounting proof suggests that muscle strength is
+a more dependable measure of capacity for function in older
+adults [10]. In contrast to the quantitative loss of muscle
+tissue in sarcopenia, dynapenia refers to the deterioration of
+muscle strength [11]. This functional focus positions dynapenia as a potentially more sensitive indicator for assessing KOA risk and progression. With the decline in muscle
+strength and power, body fat levels increase due to factors
+such as aging and a reduced metabolic rate, particularly
+in the form of abdominal fat accumulation [12]. Notably,
+abdominal obesity is extensively implicated as an essential
+risk factor in the pathogenesis and onset of KOA [13].This
+accumulation of fat is driven by mechanisms such as systemic inflammation and insulin resistance, which further
+exacerbate the decline in muscle strength. The coexistence
+of dynapenia and abdominal obesity may inflict greater damage to the wellness of the elderly population [14]. Indeed,
+this complex clinical phenotype, termed dynapenic abdominal obesity, has surfaced as a significant predictor of risk for
+a spectrum of detrimental health consequences in the senior
+population. These consequences include falls, metabolic
+
+13
+
+Aging Clinical and Experimental Research
+
+(2026) 38:149
+
+abnormalities, functional decline, and premature mortality [15–18].Given that the mechanisms driving dynapenic
+abdominal obesity are also instrumental in the pathogenesis
+of knee osteoarthritis, it is plausible that the development of
+the former is intrinsically linked to the risk of the latter [19].
+Nevertheless, it remains incompletely elucidated whether
+dynapenic abdominal obesity correlates with both the prevalence and incidence of KOA. This lack of evidence makes
+it difficult to support the implementation of more effective
+early intervention strategies in clinical diagnosis and treatment to mitigate the negative impacts of KOA.
+Leveraging the data from the China Health and Retirement Longitudinal Study (CHARLS), this study employed
+a dual analytical approach. We investigated the correlation
+between dynapenic abdominal obesity and the prevalence
+of KOA in a cross-sectional analysis, alongside conducting
+a longitudinal analysis to identify the incidence of KOA.
+
+Methods
+Data and study population
+This analysis utilized data from the CHARLS, a nationally representative, biennial survey of community-dwelling
+adults aged ≥ 45 years in China, conducted by the China
+Center for Economic Research at Peking University. The
+baseline survey employed a multi-stage, probability-proportional-to-size sampling strategy, encompassing 150 counties
+across 28 provinces [20].
+This study carried out the inaugural wave of the CHARLS
+in 2011 as its baseline assessment. A prospective cohort of
+participants initially free of symptomatic KOA was followed biennially in 2013, 2015, and 2018. For the crosssectional analysis, we eliminated persons under 45 years
+of age or those with missing data on dynapenic abdominal
+obesity and symptomatic KOA. In the prospective analysis,
+we further excluded participants with a baseline diagnosis
+or missing follow-up data for symptomatic KOA. The procedure of selecting participants is detailed in Fig. 1. The
+CHARLS study protocol obtained ethical approval from
+the Ethical Review Committee of Peking University (IRB:
+00001052–11015), and all participants provided written
+informed consent prior to enrollment. Given this pre-existing approval, the present study was deemed exempt from
+additional ethical review.
+
+Assessment of symptomatic KOA
+In line with preceding studies utilizing the CHARLS dataset, symptomatic KOA was defined as the concomitant presence of physician-diagnosed arthritis and self-reported knee
+
+Aging Clinical and Experimental Research
+
+(2026) 38:149
+
+Page 3 of 10
+
+149
+
+Fig. 1 Flowchart for participant inclusion and follow-up in the study
+
+pain [21, 22]. If a participant responded “yes” to the first
+two of the following questions and mentioned “the knees”
+in response to the third question, then the diagnosis of
+symptomatic KOA was verified. (1) Have you received a
+diagnosis of arthritis or rheumatism from a physician? (2)
+Have you been experiencing bodily pain on a regular basis?
+If the subject answered “yes” to the second question, they
+were next presented with question (3) Which area of your
+body experiences pain? (Please enumerate all body pains).
+
+Assessment of dynapenic abdominal obesity
+We combined waist circumference (WC) and handgrip
+strength measurements to arrive at a definition of dynapenic
+
+abdominal obesity. In accordance with the Chinese national
+standards (WS/T 428–2013), abdominal obesity was
+assessed through WC measurements conducted by qualified investigators, with a threshold of ≥ 90 cm for males and
+≥ 85 cm for females [23]. Handgrip strength was assessed
+applying the hydraulic dynamometer, and the maximum
+value from two trials per hand was recorded. Dynapenia
+was defined according to cut-off values of < 26 kg for men
+and < 16 kg for women [24]. Participants were subsequently
+categorized into four groups: non-dynapenic/non-abdominal obesity (ND/NAO), dynapenic/non-abdominal obesity
+(D/NAO), non-dynapenic/abdominal obesity (ND/AO), and
+dynapenic/abdominal obesity (D/AO) [25].
+
+13
+
+149
+
+Page 4 of 10
+
+Covariates
+The present analysis considered multiple potential confounding variables measured during the baseline survey.
+To address this, a set of covariates were included based
+on their potential that might impact dynapenic abdominal
+obesity and symptomatic KOA. These comprised sociodemographic characteristics and health-related indicators.
+Specifically, the sociodemographic characteristics encompassed age, sex, educational attainment (categorized as
+illiterate, primary school, middle school, or high school
+and above), marital status (dichotomized into married or
+single), and area of residence (urban or rural). The healthrelated indicators considered in this study encompassed
+alcohol consumption, smoking status, total sleep duration
+per night, and physical activity level, which was quantified
+using a metabolic equivalent (MET) score. This score was
+calculated as a weighted sum of weekly activity frequencies based on intensity levels (the formula applied was 8.0 ×
+frequency of vigorous activity + 4.0 × frequency of moderate activity + 3.3 × frequency of light activity per week) [26,
+27]. Additional indicators comprised several comorbidities,
+including diabetes and hypertension, as determined by selfreported physician diagnoses [28, 29]. Notably, this study
+did not include body mass index (BMI) in the primary fully
+adjusted models to avoid potential overadjustment due to
+collinearity with waist circumference.
+
+Statistical analysis
+Table S1-2 (Additional file 1 Table S1-2) describes the
+extent of the missing data. To handle the missing covariates,
+we performed multiple imputations using chained equations
+with 5 imputations and 10 iterations. Estimates from the
+imputed datasets were combined using Rubin’s rules. The
+imputation model included all covariates. For continuous
+variables, descriptive statistics are reported as the mean plus
+the standard deviation, whereas for categorical variables, it
+is presented as the frequency expressed as a percentage. For
+both the cross-sectional and longitudinal cohorts, baseline
+characteristics of the participants were outlined generally
+and further differentiated by dynapenic abdominal obesity
+status.
+For the purpose of evaluating the cross-sectional correlation between dynapenic abdominal obesity and symptomatic KOA at baseline, we utilized logistic regression models.
+The findings were conveyed as odds ratios (ORs), along
+with the appropriate confidence intervals (CIs) for 95%.
+Accounting for the confounding factors, we constructed
+three sequentially adjusted multivariable models: Model
+1 was unadjusted; Model 2 was adjusted for demographic
+factors (age, sex, education, marital status, and residence);
+
+13
+
+Aging Clinical and Experimental Research
+
+(2026) 38:149
+
+and Model 3 was further adjusted for a comprehensive set
+of health behaviors and clinical conditions (smoking, alcohol use, physical activity, hypertension, diabetes, and sleep
+duration).
+The purpose of the longitudinal analysis was to measure
+the risk of symptomatic KOA incidence associated with
+baseline dynapenic abdominal obesity using cox regression
+models. The estimation of hazard ratios (HRs) with 95%
+CIs was consistent with the hierarchical modeling strategy
+(Models 1–3) employed in the cross-sectional analysis.
+Person-time refers to the period starting from 2011, during
+which symptomatic KOA was first reported during the follow-up survey, or until the end of the 2018 study. Based on
+the biennial data collection from the CHARLS database, the
+diagnosis time of symptomatic KOA is considered the event
+time when it was first reported. The lost follow-up population during the follow-up has been excluded during the
+inclusion and exclusion process. We tested the proportional
+hazards assumption with Schoenfeld residuals. As shown
+in Table S3 (Additional file 2 Table S3), the assumption is
+confirmed.
+To investigate whether the association between dynapenic
+abdominal obesity and symptomatic KOA differed among
+population subgroups, we applied stratified analyses and
+multiplicative interactions by including product terms
+(dynapenic abdominal obesity × each stratifying variable)
+in the fully adjusted models. Stratifying variables included
+gender, education level, marital status, residence, smoking,
+drinking, hypertension, and diabetes.
+Previous studies have shown that under plausible assumptions of missing at random, multiple imputation can reduce
+bias compared to complete case analysis, without compromising efficiency [30]. Thus, the analysis results after multiple imputations are presented as the main results. After
+excluding participants with any missing covariate data, we
+re-conducted the logistic regression and Cox regression
+analyses. Using the same model adjustments, we treated this
+complete case analysis as a sensitivity analysis to verify the
+robustness of the primary analysis findings.
+All statistical analyses were conducted utilizing R version 4.4.0 ( R Foundation for Statistical Computing ). A twosided P-value < 0.05 was deemed statistically significant.
+
+Results
+Participant characteristics in the cross-sectional and
+longitudinal studies
+Table 1 summarizes the details of the 12,872 participants
+according to the dynapenic abdominal obesity groups in
+the cross-sectional analysis. The total cohort exhibited a
+
+Aging Clinical and Experimental Research
+
+(2026) 38:149
+
+Page 5 of 10
+
+149
+
+Table 1 Baseline Characteristics of All Participants according to abdominal obesity and dynapenia status
+Variables
+Total
+D/AO
+D/NAO
+ND/AO
+ND/NAO
+P
+(n = 12872)
+(n = 329)
+(n = 652)
+(n = 4985)
+(n = 6906)
+Age, y
+59.20 ± 9.536
+68.34 ± 9.911
+68.35 ± 10.429
+58.48 ± 9.032
+58.42 ± 9.102
+< 0.001
+Sleep time, h
+6.35 ± 1.889
+5.98 ± 2.079
+5.82 ± 2.253
+6.46 ± 1.829
+6.34 ± 1.873
+< 0.001
+Physical activity,
+2,114.08 ± 3,803.310 1,138.82 ± 2,442.679 1,537.35 ± 3,445.028 1,961.97 ± 3,569.900 2,324.79 ± 4,027.947 < 0.001
+MET-minutes/week
+Gender, n(%)
+< 0.001
+  Female
+6,699 (52.04%)
+229 (69.60%)
+251 (38.50%)
+3,239 (64.97%)
+2,980 (43.15%)
+   Male
+6,173 (47.96%)
+100 (30.40%)
+401 (61.50%)
+1,746 (35.03%)
+3,926 (56.85%)
+Education Level,
+< 0.001
+n(%)
+   Illiterate
+3,659 (28.43%)
+170 (51.67%)
+304 (46.63%)
+1,397 (28.02%)
+1,788 (25.89%)
+   Primary school 5,214 (40.51%)
+115 (34.95%)
+271 (41.56%)
+1,902 (38.15%)
+2,926 (42.37%)
+   Middle school 2,611 (20.28%)
+20 (6.08%)
+53 (8.13%)
+1,090 (21.87%)
+1,448 (20.97%)
+   High school
+1,388 (10.78%)
+24 (7.29%)
+24 (3.68%)
+596 (11.96%)
+744 (10.77%)
+and above
+Marital, n(%)
+< 0.001
+   Married
+11,162 (86.72%)
+223 (67.78%)
+484 (74.23%)
+4,402 (88.30%)
+6,053 (87.65%)
+  Single
+1,710 (13.28%)
+106 (32.22%)
+168 (25.77%)
+583 (11.70%)
+853 (12.35%)
+Residence, n(%)
+< 0.001
+   Rural
+8,084 (62.80%)
+175 (53.19%)
+469 (71.93%)
+2,733 (54.82%)
+4,707 (68.16%)
+   Urban
+4,788 (37.20%)
+154 (46.81%)
+183 (28.07%)
+2,252 (45.18%)
+2,199 (31.84%)
+Smoking, n(%)
+< 0.001
+  No
+7,691 (59.75%)
+240 (72.95%)
+323 (49.54%)
+3,489 (69.99%)
+3,639 (52.69%)
+  Yes
+5,181 (40.25%)
+89 (27.05%)
+329 (50.46%)
+1,496 (30.01%)
+3,267 (47.31%)
+Drinking, n(%)
+< 0.001
+  No
+7,834 (60.86%)
+241 (73.25%)
+397 (60.89%)
+3,340 (67.00%)
+3,856 (55.84%)
+  Yes
+5,038 (39.14%)
+88 (26.75%)
+255 (39.11%)
+1,645 (33.00%)
+3,050 (44.16%)
+Hypertension, n(%)
+< 0.001
+  No
+9,315 (74.12%)
+162 (52.77%)
+463 (75.90%)
+3,103 (63.65%)
+5,587 (82.46%)
+  Yes
+3,252 (25.88%)
+145 (47.23%)
+147 (24.10%)
+1,772 (36.35%)
+1,188 (17.54%)
+Diabetes, n(%)
+< 0.001
+  No
+12,070 (93.77%)
+290 (88.15%)
+615 (94.33%)
+4,487 (90.01%)
+6,678 (96.70%)
+  Yes
+802 (6.23%)
+39 (11.85%)
+37 (5.67%)
+498 (9.99%)
+228 (3.30%)
+Symptomatic Koa
+< 0.001
+2011, n(%)
+   0
+11,098 (86.22%)
+265 (80.55%)
+498 (76.38%)
+4,269 (85.64%)
+6,066 (87.84%)
+  1
+1,774 (13.78%)
+64 (19.45%)
+154 (23.62%)
+716 (14.36%)
+840 (12.16%)
+Continuous variables are presented as the mean ± standard deviation, and categorical variables are expressed as numbers (percentages)
+Abbreviations: KOA, knee osteoarthritis; ND/NAO, non-dynapenic/non-abdominal obesity; ND/AO, non-dynapenic/abdominal obesity; D/
+NAO, dynapenic/non-abdominal obesity; D/AO, dynapenic/abdominal obesity
+
+mean ± SD age of 59.2 ± 9.5 years, comprising 6,173 males
+(47.96%). Participants with dynapenia (either D/AO or D/
+NAO) were significantly older than those without. Sociodemographically, the D/AO group had the highest proportions
+of females, illiteracy, and single status. Residence also varied, with the highest prevalence of rural residents observed
+in the D/NAO group. Regarding lifestyle, sleep duration
+was shortest in the dynapenic groups. Physical activity levels also differed significantly across groups, with the D/AO
+group exhibiting the lowest mean activity, followed by the
+D/NAO group. Metabolically, the D/AO group carried the
+highest burden of hypertension and diabetes. The prevalence
+
+of symptomatic KOA at baseline was highest in the D/NAO
+group (23.62%), followed by the D/AO group (19.45%).
+The prospective cohort, excluding individuals with baseline KOA, demonstrated a similar pattern of baseline characteristics in Table S4 (Additional file 3 Table S4). The D/
+AO group consistently exhibited the most adverse profile,
+including the lowest physical activity levels and the highest prevalence of hypertension and diabetes. Throughout the
+follow-up, the D/AO group exhibited the highest cumulative incidence of symptomatic KOA (24.29%), contrasted
+with the lowest incidence observed in the ND/NAO group
+(19.45%).
+
+13
+
+149
+
+Page 6 of 10
+
+Aging Clinical and Experimental Research
+
+(2026) 38:149
+
+Table 2 Prevalence of Symptomatic knee osteoarthritis according to baseline abdominal obesity and dynapenia status after multiple imputation,
+2011
+Variables
+Model1
+Model2
+Model3
+OR (95%CI)
+OR (95%CI)
+OR (95%CI)
+P
+P
+P
+Dynapenic Abdominal Obesity
+ND/NAO
+1.000 (Reference)
+1.000 (Reference)
+1.000 (Reference)
+D/NAO
+2.233 (1.838 ~ 2.713)
+< 0.001
+2.014 (1.642 ~ 2.471)
+< 0.001
+1.957 (1.590 ~ 2.408)
+< 0.001
+ND/AO
+1.211(1.088 ~ 1.348)
+< 0.001
+1.168 (1.045 ~ 1.307)
+0.006
+1.158 (1.031 ~ 1.301)
+0.013
+D/AO
+1.744 (1.315 ~ 2.313)
+< 0.001
+1.484 (1.107 ~ 1.989)
+0.008
+1.438 (1.068 ~ 1.934)
+0.017
+Abbreviation: OR, odds ratio,;CI, confidence interval; ND/NAO, non-dynapenic/non-abdominal obesity; ND/AO, non-dynapenic/abdominal
+obesity; D/NAO, dynapenic/non-abdominal obesity; D/AO, dynapenic/abdominal obesity
+Model1: Crude; Model2: adjusted for gender, education_level, marital, residence, age; Model3: adjusted for gender, education_level, marital,
+residence, age, smoking, drinking, Physical activity, Hypertension, Diabetes, Sleep time
+Table 3 Incidence of symptomatic knee osteoarthritis according to baseline abdominal obesity and dynapenia status after multiple imputation
+Variables
+Model1
+Model2
+Model3
+HR (95%CI)
+HR (95%CI)
+HR(95%CI)
+P
+P
+P
+Dynapenic Abdominal Obesity
+ND/NAO
+1.000 (Reference)
+1.000 (Reference)
+1.000 (Reference)
+D/NAO
+1.621 (1.325 ~ 1.983)
+< 0.001
+1.439 (1.172 ~ 1.768)
+< 0.001
+1.434 (1.167 ~ 1.761)
+< 0.001
+ND/AO
+1.198 (1.101 ~ 1.305)
+< 0.001
+1.224 (1.123 ~ 1.334)
+< 0.001
+1.155 (1.059 ~ 1.260)
+0.001
+D/AO
+1.634 (1.260 ~ 2.118)
+< 0.001
+1.466 (1.125 ~ 1.911)
+0.005
+1.369 (1.050 ~ 1.785)
+0.020
+Abbreviation: HR, hazard ratio; CI, confidence interval; ND/NAO, non-dynapenic/non-abdominal obesity; ND/AO, non-dynapenic/abdominal
+obesity; D/NAO, dynapenic/non-abdominal obesity; D/AO, dynapenic/abdominal obesity
+Model1: crude; Model2: adjusted for gender, education_level, marital, residence, age; Model3: adjusted for gender, education_level, marital,
+residence, age, smoking, drinking, Physical activity, Hypertension, Diabetes, Sleep_time
+
+Cross-sectional correlation of dynapenic abdominal
+obesity with symptomatic KOA
+
+Longitudinal correlation of baseline dynapenic
+abdominal obesity with symptomatic KOA
+
+Our analysis evaluated the cross-sectional correlation of
+dynapenic abdominal obesity status with symptomatic
+KOA prevalence using multivariable logistic regression,
+with results detailed in Table 2. All three exposure groups
+demonstrated significantly higher odds of symptomatic
+KOA compared against the ND/NAO reference group in the
+crude model (Model 1). The magnitude of this association
+was most pronounced for the D/NAO group (OR = 2.233,
+95% CI: 1.838–2.713, P < 0.001), followed by the D/AO
+group (OR = 1.744, 95% CI: 1.315–2.313, P < 0.001) and
+the ND/AO group, which showed a more modest increase
+in risk (OR = 1.211, 95% CI: 1.088–1.348, P < 0.001). Following the correction for demographic variables in Model 2,
+the associations for all groups were attenuated but remained
+statistically significant. Crucially, in the fully adjusted
+model (Model 3), which controlled for demographic, lifestyle, and clinical covariates, all three groups remained
+associated with higher odds of symptomatic KOA. The D/
+NAO group continued to show the strongest association
+(OR = 1.957, 95% CI: 1.590–2.408, P < 0.001). The ND/AO
+group (OR = 1.158, 95% CI: 1.031–1.301, P = 0.013) and the
+D/AO group (OR = 1.438, 95% CI: 1.068–1.934, P = 0.017)
+also demonstrated significant associations.
+
+We performed a longitudinal analysis to examine the correlation of baseline dynapenic abdominal obesity with symptomatic KOA applying Cox proportional hazards models.
+The findings of this study were encapsulated in Table 3. During the follow-up period, 2,305 incident KOA cases were
+identified. Compared with the ND/NAO reference group,
+all other groups had a significantly elevated risk of KOA
+in the crude model (Model 1). The D/AO group showed the
+highest risk (HR = 1.634, 95% CI: 1.260–2.118, P < 0.001),
+closely followed by the D/NAO group (HR = 1.621, 95% CI:
+1.325–1.983, P < 0.001), while the ND/AO group demonstrated a more moderate elevation in risk (HR = 1.198, 95%
+CI: 1.101–1.305, P < 0.001). In the fully adjusted Model 3,
+which controlled for demographic characteristics, lifestyle
+factors, physical activity, and comorbidities, all three groups
+remained associated with an increased risk of symptomatic
+KOA. The D/NAO group demonstrated the strongest association (HR = 1.434, 95% CI: 1.167–1.761, P < 0.001); the
+D/AO group (HR = 1.369, 95% CI: 1.050–1.785, P = 0.020)
+and the ND/AO group (HR = 1.155, 95% CI: 1.059–1.260,
+P = 0.001) also showed significant associations. The
+observed outcomes aligned with the results gathered from
+the cross-sectional analysis.
+
+13
+
+Aging Clinical and Experimental Research
+
+(2026) 38:149
+
+Subgroup analyses
+We additionally investigated whether the correlation
+between dynapenic abdominal obesity and symptomatic
+KOA varied among different population subgroups (Figures
+S1-2). In the cross-sectional analysis, a positive correlation
+between dynapenic abdominal obesity and symptomatic
+KOA was evident in the majority of subgroups. A notable
+interaction was identified for residence (P for interaction = 0.001), revealing stronger associations among rural
+residents in contrast to urban residents.
+In the longitudinal analysis, the relationship between
+dynapenic abdominal obesity and symptomatic KOA was
+generally consistent across subgroups. There were significant interactions for gender (P for interaction < 0.001) and
+smoking (P for interaction = 0.026), which means that the
+strength of the association may change based on these factors. The correlation was more pronounced in males within
+the D/AO group and in females within the D/NAO group,
+consistently exhibiting greater strength among non-smokers
+compared to smokers.
+
+Sensitivity analyses
+The results of the sensitivity analysis using the complete
+case analysis are included in Additional file 4–5 Table S56. In cross-sectional and longitudinal analyses, the results
+indicate that in the fully adjusted model, all three dynapenic
+abdominal obesity groups are significantly associated
+with the prevalence and incidence of symptomatic KOA.
+This consistency demonstrates the robustness of our main
+findings.
+
+Discussion
+This study utilized the nationally representative CHARLS
+database to conduct cross-sectional and longitudinal analyses, exploring the association between dynapenic abdominal obesity and symptomatic KOA. We found that the D/
+AO group has a positive association with the prevalence and
+incidence of symptomatic KOA in the study individuals,
+and this association was independent of demographic and
+health-related factors, including hypertension and diabetes.
+The potential mechanisms between dynapenic abdominal obesity and KOA are still unclear and may be explained
+by various biological pathways. From a biomechanical perspective, adequate muscle strength of the knee is essential
+for attenuating loads across the knee joint during daily activities and weight-bearing tasks, primarily through dynamic
+stabilization [31]. As demonstrated in preceding studies,
+there is a correlation between reduced lower limb muscle
+
+Page 7 of 10
+
+149
+
+strength and an elevated risk of unfavorable outcomes in
+symptomatic KOA [32]. Specifically, in the case of individuals diagnosed with dynapenia, weakened quadriceps
+and hamstring muscles disrupt the dynamic load-bearing
+equilibrium of the knee during movement. In individuals
+with abdominal obesity, the accumulation of abdominal
+fat imposes additional mechanical stress on the knee joint,
+similarly disturbing this equilibrium. This imbalance has
+been shown to accelerate knee cartilage softening and wear,
+ultimately contributing to the initiation or advancement of
+symptomatic KOA [33]. In essence, compromised muscle
+strength deprives the knee joint of its fundamental mechanical protection, while excess adiposity amplifies the mechanical burden it must withstand.
+From a biological mechanism perspective, the research
+team led by Bente K. Pedersen has proposed identifying
+skeletal muscle as a secretory organ [34]. The myokines
+secreted by this organ exert regulatory effects through
+the endocrine system. Research indicates that the aging
+process is accompanied by a chronic state characterized
+by mild elevations in plasma levels of pro-inflammatory
+mediators such as tumor necrosis factor-alpha (TNF-α) and
+interleukin-6 (IL-6), a condition termed low-grade inflammation (LGI) [35]. On one hand, individuals afflicted with
+dynapenia find themselves unable to counteract the body’s
+pro-inflammatory environment, a condition attributable to
+reduced secretion of protective muscle factors such as interleukin-15 (IL-15) [36]. On the other hand, the increase in
+fat, especially visceral fat, will elevate the levels of these
+pro-inflammatory cytokines [37]. These pro-inflammatory
+cytokines have been confirmed to play an important role in
+the progression of KOA [38]. This means that dynapenia and
+abdominal obesity are likely to exacerbate the symptoms of
+KOA. Consequently, it is recommended that both the assessment of muscle strength and waist circumference should be
+considered for integration into routine clinical practice for
+adult populations of advanced age. This approach facilitates
+the detection of high-risk populations for KOA and enables
+targeted interventions. In particular, in interventions targeting individuals presenting with early-stage KOA symptoms,
+there is a need to place emphasis on weight management
+and targeted functional muscle strength training to prevent
+the onset of disabling KOA [39].
+
+Strengths and limitations
+The present study utilized the CHARLS database, incorporating a nationally representative sample that lends robust
+statistical validity to its findings across broad applicability.
+Through the integration of cross-sectional and longitudinal
+analyses, complemented by rigorous statistical adjustment
+strategies, the study provides substantial evidence for the
+
+13
+
+149
+
+Page 8 of 10
+
+effect of dynapenic abdominal obesity. This conclusion is
+further validated by subsequent multiple sensitivity analyses, which consistently reiterate the robustness of these findings. Nevertheless, this study is not without its limitations:
+Firstly, objective methods of measuring abdominal obesity
+(such as dual-energy X-ray absorptiometry [DEXA] and
+computed tomography [CT]) were not employed. These
+costly methods require specialized equipment and technical personnel, which limits their implementation in largescale population studies. Secondly, symptomatic KOA was
+defined based on the presence of both self-reported knee
+pain and a physician’s diagnosis of arthritis. It is worth noting that this diagnosis is constrained by the design of the
+CHARLS datasets survey questionnaire. This definition has
+potential misclassification biases, and other forms of arthritis (such as rheumatoid arthritis and gout) may not be completely distinguishable from osteoarthritis. On one hand,
+underdiagnosis in regions with limited healthcare access
+could cause actual KOA cases to be misclassified as noncases, which could potentially bias our estimates toward
+the null. On the other hand, individuals with dynapenia are
+more susceptible to chronic pain and functional impairment,
+potentially elevating their likelihood of pursuing healthcare, obtaining an arthritis diagnosis, and reporting knee
+symptoms. Such differential misclassification may bias the
+observed results away from the null, leading to an overestimation of the real relationship between dynapenia and
+symptomatic KOA. Nevertheless, this definition represents
+the current best diagnostic approach and is consistent with
+multiple published CHARLS study findings [9, 21, 40, 41].
+Thirdly, uncontrolled confounding factors may still exert
+an influence on the results. For example, dietary patterns,
+occupational knee loading, and previous knee injury are
+relatively important potential confounders. Among them,
+occupational knee loading and previous knee injury are
+associated with a higher risk of KOA. Different dietary patterns can also cause different prediction biases. For instance,
+increased total fiber consumption can reduce the progression
+of symptomatic OA, while a diet with high inflammatory
+potential may increase the risk of new symptomatic osteoarthritis [42]. Since the CHARLS database does not include
+relevant data, the omission of these variables may affect
+our estimates. Finally, as an observational study, the present analysis cannot establish causality between dynapenic
+abdominal obesity and symptomatic KOA. Further research
+and trial validation are therefore required.
+
+13
+
+Aging Clinical and Experimental Research
+
+(2026) 38:149
+
+Conclusion
+The findings indicate that dynapenic abdominal obesity is
+positively associated with the prevalence and incidence of
+symptomatic KOA in the Chinese middle-aged and elderly
+population. This finding supports the integration of both
+muscular strength evaluation and waist circumference measurement into routine risk stratification for symptomatic
+KOA in clinical practice. The approach aims to facilitate
+early detection of high-risk individuals and guide the execution of focused preventive and treatment measures.
+Supplementary Information The
+online
+version
+contains
+supplementary material available at ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​0​7​​/​s​4​​0​5​2​0​-​0​
+2​6​-​0​3​3​9​8​-​0.
+Acknowledgements The author sincerely appreciate the CHARLS
+team of researchers for their dedicated efforts in executing this project and also acknowledges all respondents who participated in the
+CHARLS survey.
+Author contributions WWP and ZJJ jointly designed the study protocol. WWP completed data analysis and drafted the manuscript. FCF
+conducted data collection and organization. ZY interpreted the results
+and created figures. ZJJ reviewed and revised the manuscript. All authors have read and approved the final version for publication.
+Funding The research did not receive any funding.
+Data availability The data for this article comes from the China Health
+and Retirement Longitudinal Study. Available from ​h​t​t​p​s​:/​​/c​ ​h​a​r​l​s.​​p​k​u​
+.​e​d​u​.​c​n​/​e​n​/​.​​
+
+Declarations
+Ethics approval and consent to participate The CHARLS study protocol obtained ethical approval from the Ethical Review Committee of
+Peking University (IRB: 00001052–11015), and all participants provided written informed consent prior to enrollment.
+Consent for publication Not applicable.
+Competing interests The authors declare no competing interests.
+Open Access This article is licensed under a Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License,
+which permits any non-commercial use, sharing, distribution and
+reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the
+Creative Commons licence, and indicate if you modified the licensed
+material. You do not have permission under this licence to share
+adapted material derived from this article or parts of it. The images or
+other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to
+the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission
+directly from the copyright holder. To view a copy of this licence, visit​
+h​t​t​p​​:​/​/​​c​r​e​a​​t​i​​v​e​c​​o​m​m​o​​n​s​.​​o​r​g​​/​l​i​​c​e​n​​s​e​s​/​​b​y​​-​n​c​-​n​d​/​4​.​0​/.
+
+Aging Clinical and Experimental Research
+
+(2026) 38:149
+
+References
+1.
+
+2.
+
+3.
+4.
+
+5.
+
+6.
+
+7.
+8.
+
+9.
+
+10.
+
+11.
+12.
+
+13.
+
+14.
+15.
+
+16.
+
+Giorgino R, Albano D, Fusco S, Peretti GM, Mangiavini L, Messina C (2023) Knee Osteoarthritis: Epidemiology, Pathogenesis,
+and Mesenchymal Stem Cells: What Else Is New? An Update. Int
+J Mol Sci Mar 29(7). ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​3​​3​9​0​​/​i​j​​m​s​2​4​0​7​6​4​0​5
+Zhu S, Wang Z, Liang Q et al (Sep 2023) Chinese guidelines for
+the rehabilitation treatment of knee osteoarthritis: An CSPMR
+evidence-based practice guideline. J Evid Based Med 16(3):376–
+393. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​1​1​​/​j​e​​b​m​.​1​2​5​5​5
+Katz JN, Arant KR, Loeser RF (2021) Diagnosis and Treatment
+of Hip and Knee Osteoarthritis: A Review. JAMA Feb 9(6):568–
+578. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​0​1​​/​j​a​​m​a​.​2​0​2​0​.​2​2​1​7​1
+Global regional, national burden of osteoarthritis (2023) 1990–
+2020 and projections to 2050: a systematic analysis for the Global
+Burden of Disease Study 2021. Lancet Rheumatol Sep 5(9):e508–
+e522. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​s​2​​6​6​5​-​9​9​1​3​(​2​3​)​0​0​1​6​3​-​7
+Long H, Zeng X, Liu Q et al (2020) Burden of osteoarthritis in
+China, 1990–2017: findings from the Global Burden of Disease
+Study 2017. Lancet Rheumatol Mar 2(3):e164–e172. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​
+o​​r​g​/​​1​0​.​1​​0​1​6​​/​S​2​​6​6​5​-​9​9​1​3​(​1​9​)​3​0​1​4​5​-​6
+Liu Q, Wang S, Lin J, Zhang Y (2018) The burden for knee
+osteoarthritis among Chinese elderly: estimates from a nationally
+representative study. Osteoarthritis Cartilage Dec 26(12):1636–
+1642. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​j​o​c​a​.​2​0​1​8​.​0​7​.​0​1​9
+Clark BC, Manini TM (2012) What is dynapenia? Nutrition May
+28(5):495–503. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​n​u​t​.​2​0​1​1​.​1​2​.​0​0​2
+Misra D, Fielding RA, Felson DT et al (2019) Risk of Knee
+Osteoarthritis With Obesity, Sarcopenic Obesity, and Sarcopenia.
+Arthritis Rheumatol Feb 71(2):232–237. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​0​2​​/​
+a​r​​t​.​4​0​6​9​2
+Gao J, Yesihati M, Cheng H, Li T, Ding R, Wang W (2024) Association of sarcopenia and its prognostic value in symptomatic
+knee osteoarthritis among older people in China: the first longitudinal evidence from CHARLS. BMC Geriatr Nov 28(1):977. ​h​t​t​p​​
+s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​8​6​​/​s​1​​2​8​7​7​-​0​2​4​-​0​5​5​5​6​-​3
+Menant JC, Weber F, Lo J et al (2017) Strength measures are
+better than muscle mass measures in predicting health-related
+outcomes in older people: time to abandon the term sarcopenia?
+Osteoporos Int Jan 28(1):59–70. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​0​7​​/​s​0​​0​1​9​8​-​
+0​1​6​-​3​6​9​1​-​7
+Clark BC, Manini TM (2008) Sarcopenia =/= dynapenia. J
+Gerontol Biol Sci Med Sci Aug 63(8):829–834. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​
+.​1​​0​9​3​​/​g​e​​r​o​n​a​/​6​3​.​8​.​8​2​9
+Delmonico MJ, Harris TB, Visser M et al (2009) Longitudinal
+study of muscle strength, quality, and adipose tissue infiltration.
+Am J Clin Nutr Dec 90(6):1579–1585. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​3​​9​4​5​​/​a​j​​
+c​n​.​2​0​0​9​.​2​8​0​4​7
+Lyu L, Cai Y, Xiao M et al (2022) Causal Relationships of General and Abdominal Adiposity on Osteoarthritis: A Two-Sample
+Mendelian Randomization Study. J Clin Med Dec 31(1). ​h​t​t​p​​s​:​/​​/​d​
+o​i​​.​o​​r​g​/​​1​0​.​3​​3​9​0​​/​j​c​​m​1​2​0​1​0​3​2​0
+Axelrod CL, Dantas WS, Kirwan JP (2023) Sarcopenic obesity:
+emerging mechanisms and therapeutic potential. Metabolism Sep
+146:155639. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​m​e​t​​a​b​o​​l​.​2​0​​2​3​​.​1​5​5​6​3​9
+Veronese N, Koyanagi A, Soysal P et al (2023) Dynapenic
+abdominal obesity and susceptibility to fall: a prospective analysis of the Osteoarthritis Initiative. Front Nutr 10:1153399. ​h​t​t​p​​s​:​/​​
+/​d​o​i​​.​o​​r​g​/​​1​0​.​3​​3​8​9​​/​f​n​​u​t​.​2​0​2​3​.​1​1​5​3​3​9​9
+Qian S, Wen Q, Huang T, Chen J, Feng X (2024) Dynapenic
+abdominal obesity and incident functional disability: Results
+from a nationwide longitudinal study of middle-aged and older
+adults in China. Arch Gerontol Geriatr Aug 123:105434. ​h​t​t​p​​s​:​/​​/​d​
+o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​a​r​c​​h​g​e​​r​.​2​0​​2​4​​.​1​0​5​4​3​4
+
+Page 9 of 10
+
+149
+
+17. Ramirez PC, de Oliveira Maximo R, Capra de Oliveira D et al
+(2023) Dynapenic Abdominal Obesity as a Risk Factor for Metabolic Syndrome in Individual 50 Years of Age or Older: English
+Longitudinal Study of Ageing. J Nutr Health Aging 27(12):1188–
+1195. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​0​7​​/​s​1​​2​6​0​3​-​0​2​3​-​2​0​3​9​-​1
+18. Rossi AP, Bianchi L, Volpato S et al (2017) Dynapenic Abdominal Obesity as a Predictor of Worsening Disability, Hospitalization, and Mortality in Older Adults: Results From the InCHIANTI
+Study. J Gerontol Biol Sci Med Sci Aug 1(8):1098–1104. ​h​t​t​p​​s​:​/​​/​d​
+o​i​​.​o​​r​g​/​​1​0​.​1​​0​9​3​​/​g​e​​r​o​n​a​/​g​l​w​2​0​3
+19. Tripolino C, Ciaffi J, Pucino V et al (2021) Insulin Signaling in
+Arthritis. Front Immunol 12:672519. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​3​​3​8​9​​/​f​i​​m​
+m​u​.​2​0​2​1​.​6​7​2​5​1​9
+20. Zhao Y, Hu Y, Smith JP, Strauss J, Yang G (2014) Cohort profile:
+the China Health and Retirement Longitudinal Study (CHARLS).
+Int J Epidemiol Feb 43(1):61–68. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​9​3​​/​i​j​​e​/​d​y​s​
+2​0​3
+21. Ren Y, Hu J, Tan J et al (2020) Incidence and risk factors of symptomatic knee osteoarthritis among the Chinese population: analysis from a nationwide longitudinal study. BMC Public Health Oct
+1(1):1491. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​8​6​​/​s​1​​2​8​8​9​-​0​2​0​-​0​9​6​1​1​-​7
+22. Wang L, Lu H, Chen H, Jin S, Wang M, Shang S (2021) Development of a model for predicting the 4-year risk of symptomatic
+knee osteoarthritis in China: a longitudinal cohort study. Arthritis
+Res Ther Feb 26(1):65. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​8​6​​/​s​1​​3​0​7​5​-​0​2​1​-​0​2​4​4​
+7​-​5
+23. Zhang L, Wang Z, Wang X et al (2019) Prevalence of Abdominal Obesity in China: Results from a Cross-Sectional Study of
+Nearly Half a Million Participants. Obesity (Silver Spring) Nov
+27(11):1898–1905. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​0​2​​/​o​b​​y​.​2​2​6​2​0
+24. Alley DE, Shardell MD, Peters KW et al (2014) Grip strength
+cutpoints for the identification of clinically relevant weakness. J
+Gerontol Biol Sci Med Sci May 69(5):559–566. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​
+0​.​1​​0​9​3​​/​g​e​​r​o​n​a​/​g​l​u​0​1​1
+25. Alexandre TDS, Aubertin-Leheudre M, Carvalho LP et al (2018)
+Dynapenic obesity as an associated factor to lipid and glucose
+metabolism disorders and metabolic syndrome in older adults Findings from SABE Study. Clin Nutr Aug 37(4):1360–1366. ​h​t​t​
+p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​c​l​n​u​.​2​0​1​7​.​0​6​.​0​0​9
+26. Garrett SL, Pina-Thomas DM, Peterson KA, Benton MJ (2019)
+Tracking physical activity in baccalaureate nursing students in
+the United States prior to graduation: A longitudinal study. Nurse
+Educ Today Sep 80:28–33. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​n​e​d​t​.​2​0​1​9​.​0​
+5​.​0​3​8
+27. Bai A, Tao L, Huang J, Tao J, Liu J (2021) Effects of physical
+activity on cognitive function among patients with diabetes in
+China: a nationally longitudinal study. BMC Public Health Mar
+11(1):481. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​8​6​​/​s​1​​2​8​8​9​-​0​2​1​-​1​0​5​3​7​-​x
+28. Rehling T, Bjorkman AD, Andersen MB, Ekholm O, Molsted S
+(2019) Diabetes Is Associated with Musculoskeletal Pain, Osteoarthritis, Osteoporosis, and Rheumatoid Arthritis. J Diabetes Res
+2019:6324348. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​5​5​​/​2​0​​1​9​/​6​3​2​4​3​4​8
+29. Liang X, Chou OHI, Cheung CL, Cheung BMY (2022) Is hypertension associated with arthritis? The United States national
+health and nutrition examination survey 1999–2018. Ann Med
+Dec 54(1):1767–1775. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​8​0​​/​0​7​​8​5​3​​8​9​0​​.​2​0​2​​2​.​​2​
+0​8​9​9​1​1
+30. Madley-Dowd P, Hughes R, Tilling K, Heron J (2019) The proportion of missing data should not be used to guide decisions on
+multiple imputation. J Clin Epidemiol Jun 110:63–73. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​
+o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​j​c​l​​i​n​e​​p​i​.​2​​0​1​​9​.​0​2​.​0​1​6
+31. Ghazwan A, Wilson C, Holt CA, Whatling GM (2022) Knee
+osteoarthritis alters peri-articular knee muscle strategies during
+gait. PLoS ONE 17(1):e0262798. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​3​7​1​​/​j​o​​u​r​n​a​
+l​.​p​o​n​e​.​0​2​6​2​7​9​8
+
+13
+
+149
+
+Page 10 of 10
+
+32. Veronese N, Stefanac S, Koyanagi A et al (2021) Lower Limb
+Muscle Strength and Muscle Mass Are Associated With Incident
+Symptomatic Knee Osteoarthritis: A Longitudinal Cohort Study.
+Front Endocrinol (Lausanne) 12:804560. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​3​​3​8​9​​/​
+f​e​​n​d​o​.​2​0​2​1​.​8​0​4​5​6​0
+33. Patterson BE, Girdwood MA, West TJ et al (2023) Muscle
+strength and osteoarthritis of the knee: a systematic review
+and meta-analysis of longitudinal studies. Skeletal Radiol Nov
+52(11):2085–2097. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​0​7​​/​s​0​​0​2​5​6​-​0​2​2​-​0​4​2​6​6​-​4
+34. Pedersen BK, Febbraio MA (2012) Muscles, exercise and obesity: skeletal muscle as a secretory organ. Nat Rev Endocrinol
+Apr 3(8):457–465. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​3​8​​/​n​r​​e​n​d​o​.​2​0​1​2​.​4​9
+35. Dalle S, Rossmeislova L, Koppo K (2017) The Role of Inflammation in Age-Related Sarcopenia. Front Physiol 8:1045. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​
+o​​r​g​/​​1​0​.​3​​3​8​9​​/​f​p​​h​y​s​.​2​0​1​7​.​0​1​0​4​5
+36. Bian AL, Hu HY, Rong YD, Wang J, Wang JX, Zhou XZ (2017) A
+study on relationship between elderly sarcopenia and inflammatory factors IL-6 and TNF-alpha. Eur J Med Res Jul 12(1):25. ​h​t​t​
+p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​8​6​​/​s​4​​0​0​0​1​-​0​1​7​-​0​2​6​6​-​9
+37. Zamboni M, Mazzali G, Fantin F, Rossi A, Di Francesco V (2008)
+Sarcopenic obesity: a new category of obesity in the elderly. Nutr
+Metab Cardiovasc Dis Jun 18(5):388–395. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​
+6​​/​j​.​​n​u​m​e​c​d​.​2​0​0​7​.​1​0​.​0​0​2
+38. Wang T, He C (2018) Pro-inflammatory cytokines: The link
+between obesity and osteoarthritis. Cytokine Growth Factor Rev
+Dec 44:38–50. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​c​y​t​​o​g​f​​r​.​2​0​​1​8​​.​1​0​.​0​0​2
+
+13
+
+Aging Clinical and Experimental Research
+
+(2026) 38:149
+
+39. Vitaloni M, Botto-van Bemden A, Sciortino Contreras RM et al
+(2019) Global management of patients with knee osteoarthritis
+begins with quality of life assessment: a systematic review. BMC
+Musculoskelet Disord Oct 27(1):493. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​8​6​​/​s​1​​2​
+8​9​1​-​0​1​9​-​2​8​9​5​-​3
+40. Lv H, Wang Y, Zhang G et al (2024) Association between obesity measurement indexes and symptomatic knee osteoarthritis
+among the Chinese population: analysis from a nationwide longitudinal study. BMC Musculoskelet Disord Dec 2(1):986. ​h​t​t​p​​s​:​/​​/​d​
+o​i​​.​o​​r​g​/​​1​0​.​1​​1​8​6​​/​s​1​​2​8​9​1​-​0​2​4​-​0​8​0​0​9​-​5
+41. Jiang Z, Cai X, Yao X et al (2025) Body roundness index and the
+risk of knee osteoarthritis: evidence from the China Health and
+Retirement Longitudinal Study. Front Nutr 12:1533966. ​h​t​t​p​​s​:​/​​/​d​
+o​i​​.​o​​r​g​/​​1​0​.​3​​3​8​9​​/​f​n​​u​t​.​2​0​2​5​.​1​5​3​3​9​6​6
+42. Zeng J, Franklin DK, Das A, Hirani V (2023) The effects of
+dietary patterns and food groups on symptomatic osteoarthritis: A
+systematic review. Nutr Diet Feb 80(1):21–43. ​h​t​t​p​s​:​​​/​​/​d​o​​i​.​o​​r​​g​​/​​1​0​​.​
+1​1​​​1​1​/​​1​​7​4​7​-​0​​0​8​0​.​1​2​7​8​1
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+

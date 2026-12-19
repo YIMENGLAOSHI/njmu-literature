@@ -1,0 +1,902 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42129479），MEDLINE 只收录期刊论文
+# TITLE: Nitrous oxide controls the DCN to VTA dopamine circuit by enhancing AMPA receptor functions during rewarding behavior.
+# JOURNAL: Molecular psychiatry (2026)
+# DOI: 10.1038/s41380-026-03647-8
+# AFFILIATIONS: Department of Anesthesiology, Women's Hospital of Nanjing Medical University, Nanjing Women and Children's Healthcare Hospital, Nanjing, Jiangsu, China. [email-redacted]. | Medical Basic Research Innovation Center for Cardiovascular and Cerebrovascular Diseases, Ministry of Education, School of Pharmacy, Nanjing Medical University, Nanjing, Jiangsu, China. [email-redacted]. | The Key Laboratory of Modern Toxicology of Ministry of Education, Nanjing Medical University, Nanjing, China. [email-redacted]. | Key Laboratory of Immunoregulation and Intervention for Major Ch
+# MATCHED: 冯善武(南京医科大学附属妇产医院（南京市妇幼保健院）/麻醉科（手术室）,high); 马腾飞(药学院/干细胞与神经再生研究所,high)
+
+Molecular Psychiatry
+
+www.nature.com/mp
+
+ARTICLE
+
+OPEN
+
+Nitrous oxide controls the DCN to VTA dopamine circuit by
+enhancing AMPA receptor functions during rewarding behavior
+Fukang Zhang1,9, Shuyuan Fan1,9, Shiqi Li1,9, Yixin Xu1, Yuxu Ren1, Yujing Wang1, Xuan Liu1, Wei Ma1, Jianchen Zhang2, Feng Ding2,
+✉
+✉
+✉
+✉
+Fangyuan Yin1, Li Zhou 3 , Shanwu Feng4 , Jie Sun 5,6 and Tengfei Ma 1,7,8
+© The Author(s) 2026
+
+1234567890();,:
+
+Nitrous oxide (N2O) is a frequently used recreational drug with signiﬁcant addictive potential. The ventral tegmental area (VTA) is a
+key brain region associated with the rewarding effects of drugs of abuse. However, how N2O inﬂuences VTA functions to mediate
+reward-related behavior remains poorly understood. We reported that exposure to 60% N2O, but not 30%, effectively induced
+conditioned place preference (CPP) reward behavior and simultaneously increased the excitability and glutamatergic transmission
+of VTA dopamine neurons. Furthermore, we depicted upstream brain regions that send afferent inputs to the VTA and observed
+that N2O speciﬁcally elevated homocysteine levels in the deep cerebellar nuclei (DCN). Interestingly, pharmacological inhibition of
+homocysteine production did not signiﬁcantly reduce N2O-induced rewarding behavior or the glutamatergic transmission to VTA
+neurons. Instead, despite being an NMDA receptor antagonist, N2O directly enhanced the AMPA receptor-mediated glutamatergic
+transmission and functionally increased the activity of both DCN and VTA dopamine neurons. Both the optogenetic induction of
+long-term depression (LTD) in the DCN-VTA neural circuit and the chemogenetic inhibition of VTA dopamine neurons attenuated
+N2O-induced CPP. Taken together, our ﬁndings suggest that attenuating N2O-induced potentiation of the DCN-VTA circuit may
+provide a novel therapeutic strategy for treating N2O-related reward behavior.
+Molecular Psychiatry (2026) 31:5646–5657; https://doi.org/10.1038/s41380-026-03647-8
+
+INTRODUCTION
+Nitrous oxide (N2O), used for clinical anesthesia, has been gaining
+popularity as a recreational drug. Clinical evidence indicates that
+N2O has addictive potential with chronic repeated exposure,
+which is characterized by dose tolerance, withdrawal symptoms,
+and compulsive use tendencies [1, 2]. Although animal studies
+have demonstrated that N2O exerts rewarding effects by inducing
+the ventral tegmental area (VTA) and its downstream dopamine
+D1 receptor signaling in the nucleus accumbens (NAc) [3, 4], it
+remains unclear whether and how N2O affects upstream brain
+regions that regulate VTA functions in reward-related behavior.
+Dopamine neurons in the VTA play a pivotal role in reward
+processing [5–8]. The ﬁnding that N2O exposure signiﬁcantly
+increases dopamine release in vitro [9], suggests that it may
+inﬂuence the activity of VTA dopamine neurons. Additionally, topdown inputs from regions such as the anterior insular cortex and
+cerebellum can activate VTA dopamine neurons and inﬂuence
+reward-related behaviors [10, 11], indicating that upstream
+projections participate in regulating reward responses. Together,
+these ﬁndings raise the possibility that N2O may enhance the
+activity of dopamine neurons by driving such upstream brain
+regions. The region-dependent analgesic, anxiolytic, and
+
+antinociceptive effects of N2O likely stem from differential
+molecular targets and metabolic rates across brain areas
+[12, 13]. Mechanistically, N2O oxidizes vitamin B12, inhibiting
+methionine synthase and disrupting methionine metabolism
+[14–16]. This disruption leads to homocysteine accumulation
+[17, 18], a hallmark of N2O-induced neurochemical changes
+associated with altered nervous system function [19]. Therefore,
+brain regions exhibiting homocysteine accumulation may represent primary sites of N2O action. Since upstream regions
+projecting to the VTA modulate dopamine neuron activity and
+could themselves be sites of such accumulation, determining
+which of these inputs are preferentially activated by N2O is
+essential to elucidate its rewarding effects.
+Increasing evidence indicates that drug-induced modiﬁcations
+in synaptic plasticity, particularly long-term potentiation (LTP) and
+depression (LTD), are considered critical mechanisms underlying
+reward-related memory formation [20–23]. Acute or chronic
+exposure to homocysteine modulates the magnitude of LTP in a
+concentration-dependent manner [24, 25]. The elevated homocysteine levels induced by N2O may inﬂuence synaptic plasticity
+within neuronal circuits. Notably, addictive substances often
+selectively increase the AMPA receptor/NMDA receptor (AMPAR/
+
+1
+
+Medical Basic Research Innovation Center for Cardiovascular and Cerebrovascular Diseases, Ministry of Education, School of Pharmacy, Nanjing Medical University, Nanjing,
+Jiangsu, China. 2Shanghai Municipal Drug Rehabilitation Center, Shanghai, China. 3Department of Anesthesiology, Sir Run Run Hospital, Nanjing Medical University, Nanjing,
+Jiangsu, China. 4Department of Anesthesiology, Women’s Hospital of Nanjing Medical University, Nanjing Women and Children’s Healthcare Hospital, Nanjing, Jiangsu, China.
+5
+Department of Anesthesiology & Key Laboratory of Clinical Science and Research, Department of Anesthesiology, Zhongda Hospital, Medical School, Southeast University,
+Nanjing, China. 6Jiangsu Provincial Key Laboratory of Critical Care Medicine, Nanjing, Jiangsu 210009, China. 7The Key Laboratory of Modern Toxicology of Ministry of Education,
+Nanjing Medical University, Nanjing, China. 8Key Laboratory of Immunoregulation and Intervention for Major Chronic Diseases of Jiangsu Province, Nanjing, China. 9These
+authors contributed equally: Fukang Zhang, Shuyuan Fan, Shiqi Li. ✉email: [email-redacted]; [email-redacted]; [email-redacted]; [email-redacted]
+
+Received: 7 December 2025 Revised: 7 April 2026 Accepted: 30 April 2026
+Published online: 13 May 2026
+
+F. Zhang et al.
+
+5647
+NMDAR) ratio at glutamatergic synapses onto VTA dopamine
+neurons [26]. Given that N2O is a known NMDAR antagonist
+[27, 28], it may also directly affect glutamatergic transmission to
+these neurons. By engaging reward-related brain regions and
+modulating glutamatergic signaling within these circuits,
+N2O-induced synaptic plasticity may reshape neural connectivity
+and potentiate drug-associated reward effects. Therefore, investigating the speciﬁc neuronal circuits involved in N2O-induced
+rewarding behaviors is essential.
+In this study, we ﬁrst determined that a 60% concentration of
+N2O, but not 30%, induced rewarding behavior and functional
+changes in VTA dopamine neurons. We then depicted the
+upstream brain regions projecting to the VTA and measured
+homocysteine levels in these areas to identify the potential sites of
+N2O action. Based on the observed accumulation of homocysteine, we focused on the deep cerebellar nuclei (DCN)-to-VTA
+circuit to investigate its role in N2O-induced reward. Finally, we
+assessed the contribution of AMPA receptor-mediated glutamatergic transmission within this circuit following repeated N2O
+exposure.
+MATERIALS AND METHODS
+Detailed methods are presented in supplemental information.
+
+Animals
+A total of 209 adult male C57BL/6 mice (6–8 weeks old) were obtained
+from the Animal Core Facility of Nanjing Medical University and were
+randomly assigned to different experimental groups. All animals were
+maintained under controlled environmental conditions (temperature:
+23–25 °C and light/dark cycle: 12 h/12 h) with free access to food and
+water throughout the experimental period.
+
+Conditioned place preference (CPP)
+Mice were randomly divided into three groups based on the experimental
+design using a random number table. The random numbers were then
+sorted in ascending order, and based on the sorting results, the mice were
+sequentially assigned to different groups, ensuring a balanced sample size
+across groups. Group size was determined by prior knowledge and
+behavioral tests following the RRR principle. Sample size estimation was
+performed using PASS 13.0 software, based on preliminary experimental
+results. We then trained the mice using the custom-built N2O-CPP
+apparatus. Behavioral assessments were performed by an experimenter
+who was blinded to the animals’ experimental groups. Detailed methods
+are provided in the Supplemental Materials and Methods.
+
+Fiber photometry recording
+Fiber photometry recordings were obtained using a commercial threecolor, multichannel ﬁber photometry system (Nanjing Qian’ao Xingke
+Biotechnology Co., Ltd.). LEDs at 405 nm and 470 nm were alternated at a
+frequency of 40 Hz (Intensity 3 mW). Fluorescence signals that were
+collected through the optical ﬁber bundle were demodulated using a lockin ampliﬁer and transmitted to a computer for further processing. Three
+weeks after viral injection, cells expressing GCaMP6f or DA3m were
+stimulated with a 470 nm LED, and the ﬂuorescence signals were recorded.
+The dF/F value was calculated as follows: [470 nm signal − (ﬁtted 405 nm
+signal)]/(ﬁtted 405 nm signal). After connecting to the ﬁber photometry
+setup, each animal was allowed to freely explore the CPP apparatus for
+5 min before N2O was introduced, with ﬂuorescence signals continuously
+recorded throughout the session. Changes in ﬂuorescence signals were
+monitored and recorded continuously throughout the entire experiment.
+
+Immunoﬂuorescence
+Tissue sections incubated with primary and secondary antibodies were
+mounted with antifade mounting medium containing DAPI and stored at
+4 °C until analysis. Fluorescence images were acquired using a Nikon
+microscope, and quantitative analysis was performed with Image J
+software. All quantitative evaluation of immunoﬂuorescence was performed blind to the experimental groups.
+
+Molecular Psychiatry (2026) 31:5646 – 5657
+
+Western blotting
+Protein bands were visualized using ECL (Abbkine, BMU102) and imaged
+with a Tanon 4600 imaging system (Tanon, 4600, China). The band
+intensities were quantiﬁed using Image J software. Detailed methods are
+provided in the Supplemental Materials and Methods.
+
+Immunohistochemistry
+In accordance with the manufacturer’s protocols, immunohistochemical
+staining was performed using standard immunohistochemistry kits. Wholeslide images were captured using a digital scanner (3DHISTECH, Hungary)
+and analyzed with Image J software. Analysis of immunohistochemistry
+was performed blind to the experimental groups.
+
+In vivo LTD induction
+Four weeks after viral infusion, behavioral experiments were performed.
+Optogenetic stimulation to induce long-term depression (LTD) was
+performed 12 h before the posttest using an optogenetic stimulation
+system (Thinker Tech Nanjing Biotech, China). The speciﬁc optical
+stimulation parameters were set as follows: continuous delivery of 900
+pulses at 1 Hz using 590-nm light (pulse duration: 2 ms, and
+intensity: 3 mW).
+
+Electrophysiology
+The VTA dopamine neuros and DCN neurons were recorded using
+electrophysiology. Data were excluded if the series resistance exceeded
+25 MΩ. Detailed methods are provided in the Supplemental Materials and
+Methods.
+
+Statistical analysis
+All the data are presented as the means ± SEMs. For two-group
+comparisons, we employed either the unpaired (two-sided) or paired
+(one-sided) Student’s t-test for normally distributed data or the
+Mann–Whitney U test (non‑parametric) for data that were not normally
+distributed. For multi-group comparisons, the homogeneity of variances
+was ﬁrst assessed using Levene’s test. Data that met the parametric
+assumptions were analyzed using one-way ANOVA, one-way repeated
+measures (RM) ANOVA, or two-way RM ANOVA, as appropriate, followed by
+the Student-Newman-Keuls (SNK) post-hoc test. When the assumptions of
+normality or homogeneity of variances were violated, the Kruskal–Wallis
+test was employed, followed by Dunn’s post‑hoc test with Bonferroni
+correction. For all analyses, P < 0.05 was considered to indicate statistical
+signiﬁcance.
+
+RESULTS
+N2O at a concentration of 60%, but not 30%, induces CPP
+rewarding behavior and activates VTA neurons
+N2O is typically mixed with oxygen in clinical settings to prevent
+adverse effects. Therefore, we established a CPP apparatus in
+which the concentrations of N2O, oxygen and CO2 were
+continuously monitored to evaluate N2O-induced rewarding
+behavior (Fig. S1). C57BL/6 J mice were randomly assigned to three
+groups: Air, 30% N2O, and 60% N2O. Different from a previous
+report [29], after the pre-test phase (Day 1), mice underwent 6
+consecutive acquisition days (Days 2–7), during which N2O was
+paired in the morning and air in the afternoon. On Day 8, a posttest phase was conducted to measure CPP scores in the absence
+of N2O (Fig. 1A). Mice in the Air group underwent the same
+procedure and were paired with air in both the morning and
+afternoon. CPP scores in the 30% N2O group showed no
+signiﬁcant difference compared with those in the Air group
+(Fig. 1B), whereas CPP scores in the 60% N2O group showed a
+signiﬁcant increase compared to those in the Air group during the
+post-test phase (Fig. 1C). These results indicated that N2O at a
+concentration of 60%, but not 30%, induced CPP. The expression
+of c-Fos in neurons represents the activation of neurons in
+response to behaviors. We therefore tested the expression of c-Fos
+in the VTA area and found that compared with that in the Air
+group, the number of c-Fos-positive neurons in the 30% N2O
+
+F. Zhang et al.
+
+5648
+
+Fig. 1 N2O at a concentration of 60%, but not 30%, induces CPP rewarding behavior and activates VTA neurons. A Schematic illustration
+of the experimental procedure. B Left, representative CPP traces for the Air and 30% N2O groups. Right, quantiﬁcation of CPP scores. n = 12
+mice (Air) and n = 13 mice (30% N2O). t23 = −1.092, p = 0.286, unpaired t test. C Left, representative CPP traces for the Air and 60% N2O
+groups. Right, quantiﬁcation of CPP scores. n = 9 mice per group. t16 = −6.841, ***p < 0.001, unpaired t test. D Left, representative images of
+c-Fos expression in VTA neurons from the Air and 30% N2O groups. Right, quantiﬁcation of c-Fos-positive neurons. n = 15 slices, 5 mice per
+group. t28 = −0.924, p = 0.363, unpaired t test. Scale bar = 200 μm. E Representative traces of mEPSCs recorded from dopamine neurons in the
+Air group (left) and the 30% N2O group (right). F Quantiﬁcation of mEPSCs frequency (left) and amplitude (right). Frequency: 12 neurons,
+3 mice (Air) and 14 neurons, 3 mice (30% N2O), t24 = −0.414, p = 0.683, unpaired t test. Amplitude: 12 neurons, 3 mice (Air) and 14 neurons,
+3 mice (30% N2O), t24 = −1.252, p = 0.223, unpaired t test. G Left, representative images of c-Fos expression in the Air and 60% N2O groups.
+Right, quantiﬁcation of c-Fos-positive neurons. n = 15 slices, 5 mice per group. Mann-Whitney U Statistic = 31.000, ***p < 0.001, a MannWhitney Rank Sum test. Scale bar = 200 μm. H Sample traces of mEPSCs in the Air group (left) and the 60% N2O group (right). Quantiﬁcation
+of mEPSCs frequency (left) and amplitude (right). Frequency: 15 neurons, 3 mice (Air) and 14 neurons, 3 mice (60% N2O), t27 = −5.583,
+***p < 0.001. Amplitude: 15 neurons, 3 mice (Air) and 14 neurons, 3 mice (60% N2O), t27 = −4.496, ***p < 0.001, unpaired t test.
+
+group did not signiﬁcantly differ (Fig. 1D). To investigate
+functional changes in glutamatergic transmission onto VTA
+dopamine neurons, mEPSCs were recorded using the patchclamp technique. There were no signiﬁcant differences in the
+frequency or amplitude (Fig. 1E, F) of the mEPSCs in VTA neurons
+between the 30% N2O group and the Air group. However, both
+c-Fos expression (Fig. 1G) and the frequency and amplitude of the
+
+mEPSCs (Fig. 1H, I) were signiﬁcantly greater in the 60% N2O
+group than in the Air group. The frequency of mEPSCs reﬂects the
+probability of presynaptic vesicular release probability, whereas
+the amplitude reﬂects postsynaptic AMPA receptor sensitivity or
+density. Consistent with this, these results demonstrate that 60%
+N2O, but not 30%, induces CPP rewarding behavior and enhances
+activity in both VTA neurons and their upstream afferent inputs.
+Molecular Psychiatry (2026) 31:5646 – 5657
+
+F. Zhang et al.
+
+5649
+
+Fig. 2 N2O speciﬁcally induces homocysteine accumulation in the VTA and its upstream DCN. A Injection of CTB into the VTA.
+B Immunoﬂuorescence mapping of VTA-projecting regions. Representative images showing CTB labeling in the DCN, CLA, NAc, M1, and AIC.
+n = 3 mice. C Immunohistochemical staining and quantiﬁcation of homocysteine levels in the VTA in the Air and 60% N2O groups. n = 15
+slices, 5 mice per group. Mann-Whitney U Statistic= 17.500, ***p < 0.001, a Mann-Whitney Rank Sum test. D Homocysteine levels in the CLA in
+the Air and 60% N2O groups. n = 19 slices, 5 mice (Air) and n = 24 slices, 5 mice (60% N2O). t41 = 1.584, p = 0.121, unpaired t test.
+E Homocysteine levels in the DCN in the Air and 60% N2O groups. n = 15 slices, 5 mice per group. Mann-Whitney U Statistic= 24.000,
+***p < 0.001, a Mann-Whitney Rank Sum test. F Homocysteine levels in the NAc in the Air and 60%N2O groups. n = 23 slices, 5 mice (Air) and
+n = 28 slices, 5 mice (60% N2O). Mann-Whitney U Statistic= 256.500, p = 0.218, a Mann-Whitney Rank Sum test. G Homocysteine levels in the
+M1 in the Air and 60% N2O groups. n = 24 slices, 5 mice (Air) and n = 23 slices, 5 mice (60% N2O). Mann-Whitney U Statistic= 209.500,
+p = 0.160, a Mann-Whitney Rank Sum test. H Homocysteine levels in the AIC in the Air and 60% N2O groups. n = 15 slices, 5 mice (Air) and
+n = 23 slices, 5 mice (60% N2O). t36 = 1.271, p = 0.212, unpaired t test.
+
+60% N2O speciﬁcally induces homocysteine accumulation in
+the VTA and its upstream DCN
+Since 60% N2O altered presynaptic transmission to the VTA, we
+hypothesized that N2O may affect its upstream regions. To
+investigate this connection between the VTA and its upstream
+regions, the retrograde tracer cholera toxin subunit B (CTB)-555
+was injected into the VTA to trace the projections of the VTA in
+mice (Fig. 2A). Immunoﬂuorescence staining revealed ﬁve primary
+brain regions connected to the VTA, including the DCN, central
+lateral nucleus (CLA), NAc, primary motor cortex (M1), agranular
+insular cortex (AIC) (Fig. 2B), as well as other regions (Fig. S2).
+These results conﬁrm that these brain regions are connected with
+Molecular Psychiatry (2026) 31:5646 – 5657
+
+VTA neurons. However, a question has been raised concerning
+which brain area is mainly affected by N2O. Since homocysteine
+accumulation is a characteristic activity of N2O, we measured the
+homocysteine levels in the VTA and ﬁve upstream regions.
+Compared with the Air group, homocysteine levels in the VTA
+region in the 60% N2O group weresigniﬁcantly elevated (Fig. 2C).
+Furthermore, compared with the Air group, the homocysteine
+levels in the DCN area, but not in the CLA, NAc, M1, or AIC, were
+signiﬁcantly greater (Fig. 2D–H). To further conﬁrm that 60% N₂O,
+but not 30% N₂O, effectively modulates the VTA and DCN, we
+examined c-Fos expression and homocysteine levels in the 30%
+group. We found no signiﬁcant changes in either c-Fos or
+
+F. Zhang et al.
+
+5650
+
+Fig. 3 Intervention with a homocysteine inhibitor does not decrease N2O-induced rewarding behavior. A Schematic illustration of the
+experimental procedures. B Left, representative traces of CPP behavior in the Air, 60% N2O and BET-60% N2O groups. Right, quantiﬁcation of
+CPP scores in the three groups. n = 8 mice (Air), n = 8 mice (60% N2O) and n = 9 mice (BET-60% N2O). F2, 22 = 17.089, ***p < 0.001, one-way
+ANOVA. ***p < 0.001 for 60% N2O vs Air, ***p < 0.001 for BET-60% N2O vs Air, p = 0.216 for BET-60% N2O vs the 60% N2O group. C Left,
+representative images of homocysteine levels in the DCN across the three groups. Right, quantiﬁcation of homocysteine levels. n = 10 slices, 3
+mice (Air), n = 12 slices, 3 mice (60% N2O), n = 12 slices, 3 mice (BET-60% N2O). F2, 31 = 7.619, **p = 0.002, one-way ANOVA. **p = 0.002 for 60%
+N2O vs Air, *p = 0.031 for 60% N2O vs BET-60% N2O. D Left, representative images of homocysteine levels in the VTA. Right, quantiﬁcation of
+homocysteine levels. n = 14 slices, 3 mice (Air), n = 16 slices, 3 mice (60% N2O), n = 12 slices, 3 mice (BET-60% N2O). F2, 39 = 16.710,
+***p < 0.001, one-way ANOVA. ***p < 0.001 for 60% N2O vs Air, ***p < 0.001 for 60% N2O BET-60% vs N2O. E Sample traces of mEPSCs.
+F Quantiﬁcation of mEPSCs frequency in VTA neurons. n = 15 neurons, 3 mice (Air), 14 neurons, 3 mice (60% N2O), and 12 neurons, 3 mice
+(BET-60% N2O). F2, 38 = 17.756, ***p < 0.001, one-way ANOVA. ***p < 0.001 for 60% N2O vs Air, p = 0.847 for 60% N2O vs BET-60% N2O.
+G Quantiﬁcation of mEPSC amplitude in VTA neurons. n = 15 neurons, 3 mice (Air), 14 neurons, 3 mice (60% N2O), and 12 neurons, 3 mice
+(BET-60% N2O). F2, 38 = 7.808, ***p < 0.001, one-way ANOVA. **p = 0.003 for 60% N2O vs Air, p = 0.759 for 60% N2O vs BET-60% N2O.
+
+homocysteine levels following 30% N₂O exposure compared to
+the Air group (Fig. S3). Taken together, these ﬁndings suggest that
+60% N₂O promotes both homocysteine accumulation and
+neuronal activity in the VTA and its upstream DCN.
+Intervention with a homocysteine inhibitor does not reduce
+N2O-induced rewarding behavior
+Having shown that N2O induced homocysteine accumulation in
+the VTA and DCN, we investigated whether reducing homocysteine levels could prevent N2O-induced rewarding behavior.
+Betaine (BET) facilitates the metabolism of homocysteine, thereby
+reducing its levels. Mice were randomly assigned to three groups:
+
+the Air group, 60% N2O group, and BET-60% N2O group. Both the
+Air and 60% N2O groups received intraperitoneal injections of an
+equivalent volume of saline, whereas the BET-60% N2O group was
+administered a BET solution (100 mg/kg) 1 h before the acquisition
+phase test (Fig. 3A). BET itself did not change the CPP scores in
+the Air group of mice (Fig. S4). Furthermore, the CPP behavioral
+results showed that BET did not signiﬁcantly reduce the
+N2O-induced CPP scores compared with the 60% N2O group
+(Fig. 3B). Homocysteine levels in the DCN and VTA were then
+measured in the three groups. Compared with 60% N2O-exposed
+mice, homocysteine levels in the DCN and VTA were markedly
+lower in BET-treated mice (Fig. 3C, D), indicating that BET
+Molecular Psychiatry (2026) 31:5646 – 5657
+
+F. Zhang et al.
+
+5651
+
+effectively reduced homocysteine levels following N2O exposure.
+To further examine the effect of BET on excitatory synaptic
+transmission, mEPSCs were recorded in VTA neurons. Representative traces of mEPSCs for the Air group, 60% N2O group, and BET-
+
+Molecular Psychiatry (2026) 31:5646 – 5657
+
+60% N2O group are shown (Fig. 3E). We found that the frequency
+and amplitude of mEPSCs in VTA neurons from mice in the BET60% N2O group did not differ from those in the 60% N2O group
+(Fig. 3F, G), suggesting that BET does not affect glutamatergic
+
+F. Zhang et al.
+
+5652
+
+Fig. 4 N2O potentiates the DCN-VTA circuit by enhancing the AMPAR-mediated response in both DCN and VTA dopamine neurons.
+A NMDAR-EPSCs in DCN neurons after in vitro exposure to N2O. Sample traces (left) and statistical analysis (right). n = 7 neurons, 6 mice. F2, 12
+= 8.279, **p = 0.006, one-way RM ANOVA. **p = 0.004 for BL vs N2O. The blue arrow indicates electrical stimulus (100 μs). B AMPAR-EPSCs in
+DCN neurons. Sample traces (left) and statistical analysis (right). n = 7 neurons, 6 mice. F2, 12 = 7.537, **p = 0.008, one-way RM ANOVA.
+**p = 0.008 for N2O vs BL, *p = 0.014 for N2O vs Washout. C Western blot samples (left) and statistical analysis (right) of p-GluA2 in the Air and
+60% N2O groups. n = 6 repetitions, 5 mice per group. t10 = 3.020, *p = 0.013, unpaired t test. D Western blot samples (left) and statistical
+analysis (right) of the p-GluA1 levels in the two groups. n = 6 repetitions, 5 mice per group. t10 = −2.343, *p = 0.041, unpaired t test. E Calcium
+imaging of VGluT2⁺ neurons during N2O exposure. Left, Representative ΔF/F traces showing changes in VGluT2⁺ neuronal Ca²⁺ activity during
+the Air–N2O–Air recording period. The lower panel shows the corresponding heatmap of VGluT2⁺ neuronal activity. Middle, enlarged traces
+illustrating Ca²⁺ responses during N2O exposure, with red arrows indicating representative Ca²⁺ transients. The lower panel shows the
+corresponding heatmap. Right, quantiﬁcation of the area under the curve (AUC) of VGluT2⁺ neuronal Ca²⁺ signals during Air (before), N2O
+exposure, and Air (after). n = 3 mice. F2, 6 = 21.76, **p = 0.0018, one-way ANOVA. **p = 0.003 for Air (before) vs N2O, **p = 0.003 for Air (after)
+vs N2O. F Left, sample traces showing evoked ﬁring of DCN neurons during baseline (BL), N2O exposure, and after application of the AMPAR
+antagonist CNQX (10 μM). Right, quantiﬁcation of the frequency across the three conditions. n = 5 neurons, 4 mice. F2, 8 = 5.463, *p = 0.032,
+one-way RM ANOVA. *p = 0.030 for N2O vs BL. G Sample traces (left) and statistics (right) of spontaneous ﬁring in VTA dopamine neurons in
+the Air and 60% N2O groups. n = 19 neurons, 4 mice (Air) and n = 25 neurons, 4 mice (60% N2O). t42 = −4.243, ***p < 0.001, unpaired t test.
+H Sample traces (left) and statistics (right) of evoked ﬁring of VTA dopamine neurons. n = 17 neurons, 4 mice (Air) and n = 16 neurons, 4 mice
+(60% N2O). F1, 161 = 8.41, ##p = 0.007, two-way RM ANOVA. I Injection sites and optical ﬁber placements for DA3m viruses in the NAc. Scale bars
+= 200 μm. J Dopamine signaling during N2O exposure. Left: representative ΔF/F traces showing changes in dopamine signals across the
+recording period, including BL, Air, and N2O exposure (0–60%). Right: quantiﬁcation of the AUC of dopamine signals. n = 3 mice. t4 = −4.277,
+*p = 0.013, unpaired t test. K Sample traces (left) and statistics (right) of the evoked ﬁring during BL, N2O, and CNQX. n = 5 neurons, 4 mice.
+F2, 8 = 6.518, *p = 0.021, one-way RM ANOVA. *p = 0.029 for BL vs N2O, *p = 0.017 for CNQX vs N2O. L Sample images showing ChrimsonRtdTomato expression in DCN neurons and their terminals in the VTA. M Representative traces (left) and statistical analysis (right) of the pairedpulse ratio (PPR) of optogenetically evoked EPSCs. n = 14 neurons, 4 mice (Air), n = 19 neurons, 4 mice (60% N2O). t31 = 2.585, *p = 0.015,
+unpaired t test. N Representative traces (left) and statistical analysis (right) of AMPAR/NMDAR ratios in VTA neurons. n = 18 neurons, 4 mice
+(Air) and n = 14 neurons, 4 mice (60% N2O). t30 = −3.981, ***p < 0.001, unpaired t test.
+
+transmission in VTA dopamine neurons. Taken together, these
+ﬁndings suggest that reducing homocysteine levels does not
+reverse N2O-induced rewarding behavior.
+N2O potentiates the DCN-VTA circuit by enhancing AMPARmediated responses in both DCN and VTA dopamine neurons
+The homocysteine inhibitor did not attenuate reward behavior,
+likely because it failed to decrease glutamatergic transmission in
+the VTA [24, 25]. Therefore, we hypothesized that N2O may act
+directly on both AMPAR- and NMDAR-mediated glutamatergic
+transmission. Since N2O is a known NMDAR antagonist, we ﬁrst
+measured NMDAR-EPSCs in DCN neurons using in vitro brain
+slices. Compared with baseline, N2O signiﬁcantly decreased the
+amplitude of NMDAR-EPSCs (Fig. 4A), conﬁrming its inhibitory
+effect on NMDAR function. Next, we tested its effect on AMPAREPSCs. Interestingly, N2O signiﬁcantly increased the amplitude of
+AMPAR-EPSCs (Fig. 4B). Addiction-related processes are associated
+with synaptic plasticity changes, characterized by a rapid and
+relatively sustained increase in the phosphorylation of GluA1 at
+both synaptic and extrasynaptic sites under conditions of GluA2
+receptor deﬁciency [30, 31]. We therefore examined p-GluA2- and
+p-GluA1-AMPAR expression after in vivo N2O exposure. 60% N2O
+decreased the expression of p-GluA2-containing AMPARs (Fig. 4C),
+but increased the expression of p-GluA1-containing AMPARs
+(Fig. 4D), while total GluA1- and GluA2-AMPARs levels remained
+unchanged (Fig. S5), indicating that N2O directly affects the
+AMPAR-mediated glutamatergic transmission in DCN neurons. In
+vivo monitoring with glutamatergic probes revealed that after
+60% N2O exposure, DCN excitatory activity increased and was
+accompanied by motivated behavior (Fig. 4E and video 1).
+Consistent with these ﬁndings, in vitro slice recordings demonstrated that AMPAR-mediated transmission increased the ﬁring
+frequency of DCN neurons (Fig. 4F). Together, these results
+suggest that N2O potentiates the DCN-VTA circuit by enhancing
+AMPAR-mediated glutamatergic transmission, thereby increasing
+DCN neuronal activity.
+We further examined the ﬁring activity of VTA dopamine
+neurons in response to N2O both in vitro and in vivo. First, we
+employed the patch-clamp technique to measure the spontaneous and evoked ﬁring of VTA dopamine neurons after the
+behavioral experiments. Compared with the Air group, the 60%
+
+N2O group showed signiﬁcant increases in both spontaneous
+(Fig. 4G) and evoked ﬁring (Fig. 4H). Next, in vivo dopaminergic
+(DA3m) sensors were used to assess the effects of N2O on the
+activity of dopamine neurons (Fig. 4I). We found that compared
+with exposure to air, 60% N2O increased the dopamine release
+(Fig. 4J). Finally, to test whether this enhancement resulted from
+upstream glutamatergic transmission, we performed in vitro
+recordings of VTA dopamine neuron ﬁring during N2O application.
+N2O increased the ﬁring frequency of VTA dopamine neurons, an
+effect that was prevented by AMPAR antagonists (Fig. 4K). These
+data suggest that N2O enhances upstream AMPAR-mediated
+glutamatergic transmission, thereby increasing the excitability of
+VTA dopamine neurons.
+Having demonstrated that upstream brain regions may drive
+the activation of dopamine neurons during chronic N2O exposure,
+we next evaluated whether the DCN is critical for this response. To
+investigate the speciﬁc enhancing effects of the DCN on the
+activity of VTA dopamine neurons, we examined synaptic
+transmission within this circuit using optogenetic and patchclamp techniques in brain slices. We injected a ChrimsonRtdTomato virus into the DCN and conﬁrmed its expression in the
+VTA (Fig. 4L). After the behavioral test, we recorded the VTA
+dopamine neurons and stimulated DCN axon terminals in the VTA
+with 590-nm light. We found that the PPR values in VTA neurons in
+the 60% N2O group were signiﬁcantly lower than in the Air group
+(Fig. 4M), indicating an increased probability of glutamate release
+from DCN terminals after N2O exposure. Moreover, the AMPAR/
+NMDAR ratios in VTA neurons were signiﬁcantly higher in the 60%
+N2O group than in the Air group (Fig. 4N), suggesting
+strengthened glutamatergic transmission from the DCN to the
+VTA. These results suggest that N2O activates DCN neurons and
+enhances the activity of VTA dopamine neurons during rewarding
+behavior.
+Optogenetic LTD induction reduces glutamatergic
+transmission in the DCN-VTA neural circuit
+Based on the enhancement of AMPAR-mediated glutamatergic
+transmission by N2O, we used in vivo optogenetic LTD to reduce
+this transmission in the DCN-VTA circuit and evaluated its effect
+on N2O-induced CPP behavior (Fig. 5A). Mice from all three groups
+were injected with ChrimsonR-tdTomato into the DCN (Fig. 5B).
+
+Molecular Psychiatry (2026) 31:5646 – 5657
+
+F. Zhang et al.
+
+5653
+
+Fig. 5 Optogenetic LTD induction reduces glutamatergic synaptic transmission in the DCN-VTA neural circuit. A Schematic diagram
+showing optogenetic LTD induction during CPP procedures. B Virus injection in the DCN. C Application of the LTD protocol. D Left,
+representative traces in all three groups. Right, statistical analysis of the CPP scores. n = 8 mice per group. F2, 21 = 12.644, ***p < 0.001, one-way
+ANOVA. ***p < 0.001 for Air vs 60% N2O, **p = 0.007 for LTD vs 60% N2O. E Sample traces (left) and statistics (right) of PPR. n = 14 neurons, 4
+mice (Air), n = 19 neurons, 4 mice (60% N2O), n = 17 neurons, 4 mice (LTD). F2, 47 = 4.923, *p = 0.011, one-way ANOVA. *p = 0.022 for Air vs 60%
+N2O, *p = 0.014 for LTD vs 60% N2O. F Sample traces (left) and statistics (right) of the AMPAR/NMDAR ratios. n = 17 neurons, 4 mice (Air),
+n = 14 neurons, 4 mice (60% N2O), n = 10 neurons, 4 mice (LTD). F2, 38 = 8.775, ***p < 0.001, one-way ANOVA. ***p < 0.001 for Air vs 60% N2O,
+*p = 0.012 for LTD vs 60% N2O. G AMPAR-EPSCs curves for the three groups of mice. Left, sample traces; right, statistical analysis. n = 17
+neurons, 4 mice (Air), n = 17 neurons, 4 mice (60% N2O), n = 22 neurons, 4 mice (LTD). F2, 279 = 5.463, **p = 0.007, two-way RM ANOVA.
+**p = 0.006 for Air vs 60% N2O, #p = 0.025 for LTD vs 60% N2O. H Sample traces of mEPSCs in VTA neurons from each group. I Quantiﬁcation of
+mEPSCs frequency and amplitude. Frequency: 25 neurons, 4 mice (Air), 13 neurons, 4 mice (60% N2O), and 17 neurons, 4 mice (LTD).
+F2, 52 = 9.143, ***p < 0.001, one-way ANOVA. ***p < 0.001 for Air vs 60% N2O, *p = 0.016 for LTD vs 60% N2O. Amplitude: 25 neurons, 4 mice
+(Air), 13 neurons, 4 mice (60% N2O), and 17 neurons, 4 mice (LTD). F2,52 = 6.309, **p = 0.004, one-way ANOVA. **p = 0.002 for Air vs 60% N2O,
+*p = 0.028 for LTD vs 60% N2O.
+
+After viral expression, optical ﬁbers were implanted in the VTA,
+and an optogenetics-induced LTD protocol (Fig. 5C) was applied
+during the behavioral test. Previous studies have shown that the
+LTD protocol at 1 Hz and 900 repeated pulses successfully
+decreased glutamatergic transmission [32]. We found that the
+CPP scores in the LTD group were signiﬁcantly lower than those in
+the N2O group (Fig. 5D). The results from paired and unpaired LTD
+induction in the CPP chamber using Air control mice (Fig. S6)
+Molecular Psychiatry (2026) 31:5646 – 5657
+
+further conﬁrmed that LTD effectively altered conditioned
+learning behavior. In addition, we assessed the total distance
+traveled and movement speed of the three groups of mice within
+the open ﬁeld box. We found that, compared with the Air group,
+the 60% N2O and LTD groups did not signiﬁcantly differ in total
+distances traveled or movement speed (Fig. S7). Taken together,
+these ﬁndings suggest that the optogenetic induction of LTD in
+the DCN-VTA circuit decreases N2O-induced rewarding behavior.
+
+F. Zhang et al.
+
+5654
+
+Since optogenetic LTD induction prevented this behavior, speciﬁc
+changes in the DCN-VTA were evaluated. Following the behavioral
+experiments, the PPR scores, AMPAR/NMDAR ratios, AMPA
+receptor-mediated EPSCs, and mEPSCs of VTA neurons were
+recorded. PPR analysis revealed that the PPR scores in VTA
+
+neurons in the 60% N2O group were signiﬁcantly lower than in the
+Air group. Furthermore, PPR scores in the LTD group were
+signiﬁcantly greater than those in the 60% N2O group (Fig. 5E).
+The AMPAR/NMDAR ratio in the 60% N2O group showed a
+signiﬁcant increase, while the LTD group exhibited a decrease in
+
+Molecular Psychiatry (2026) 31:5646 – 5657
+
+F. Zhang et al.
+
+Fig. 6 Inhibiting the function of VTA dopamine neurons prevents N2O-induced rewarding behavior. A Schematic illustration of the
+experimental procedure for the CPP behavioral test and CNO treatment. B AAV-TH-cre mixed with AAV-DIO-hM4Di was injected into the VTA.
+C Sample images showing viral expressions in the VTA. D Statistical analysis showing the CPP scores of the mice. n = 8 mice per group.
+F2, 21 = 9.569, ***p = 0.001, one-way ANOVA. ***p = 0.001 for 60% N2O vs Air, **p = 0.008 for hM4Di vs 60% N2O. E Images showing the VTA
+dopamine neurons used for recording. F Sample traces (left) and statistical analysis (right) of the spontaneous ﬁring of VTA dopamine neurons
+in each group. n = 17 neurons, 3 mice (Air), n = 20 neurons, 4 mice (60% N2O), n = 22 neurons, 4 mice (hM4Di). F2, 56 = 4.948, *p = 0.011, oneway ANOVA. *p = 0.017 for Air vs 60% N2O, *p = 0.013 for hM4Di vs 60% N2O. G Sample traces (left) and statistical analysis (right) of evoked
+ﬁring in VTA dopamine neurons. n = 12 neurons, 3 mice (Air), n = 14 neurons, 4 mice (60% N2O), and n = 19 neurons, 4 mice (hM4Di).
+F2, 224 = 4.934, *p = 0.012, two-way RM ANOVA. *p = 0.025 for Air vs 60% N2O, ##p = 0.009 for hM4Di vs 60% N2O. H Sample traces showing
+mEPSCs in VTA neurons. I Statistical analysis of mEPSCs frequency in VTA neurons. n = 11 neurons, 3 mice (Air), n = 13 neurons, 4 mice (60%
+N2O), n = 13 neurons, 4 mice (hM4Di). F2, 34 = 4.264, *p = 0.022, one-way ANOVA. *p = 0.035 for Air vs 60% N2O, *p = 0.022 for hM4Di vs 60%
+N2O. J Statistical analysis of the mEPSCs amplitude in VTA neurons. n = 11 neurons, 3 mice (Air), n = 13 neurons, 4 mice (60% N2O), n = 13
+neurons, 4 mice (hM4Di). F2, 34 = 3.800, *p = 0.032, one-way ANOVA. *p = 0.041 for Air vs 60% N2O, *p = 0.038 for hM4Di vs 60% N2O.
+
+this ratio compared to the 60% N2O group (Fig. 5F). Additionally,
+the AMPAR-EPSCs curves of VTA neurons were recorded under
+optical stimulation at ﬁve different intensities. Compared with the
+N2O group, the LTD group showed markedly lower AMPAR-EPSCs
+amplitude (Fig. 5G). These ﬁndings suggest that optogenetic
+induction of LTD decreased both presynaptic and postsynaptic
+glutamatergic transmission between the DCN and VTA. Moreover,
+compared with those in the 60% N2O group, the frequency and
+amplitude of the mEPSCs in the LTD group signiﬁcantly decreased
+(Fig. 5H, I). Collectively, these ﬁndings indicate that optogenetic
+LTD induction reduces glutamatergic transmission in the DCN-VTA
+neural circuit.
+Inhibiting VTA dopamine neurons prevents N2O-induced
+rewarding behavior
+Given that N2O activates the DCN-VTA circuit in rewarding behavior,
+inhibiting VTA dopamine neurons may therefore prevent this behavior.
+A chemogenetic approach was employed to inhibit the excitability of
+VTA dopamine neurons, to examine its effects on N2O-induced CPP
+behavior (Fig. 6A). A mixture of TH-cre and DIO-hM4Di viruses was
+injected into the VTA region (Fig. 6B, C). This approach speciﬁcally
+inhibited dopamine neuron activity after CNO treatment before the
+post-test phase. Mice were divided into Air, 60% N2O, and hM4Di
+groups. We found that the CPP scores in the hM4Di group were
+signiﬁcantly lower than those in the 60% N2O group (Fig. 6D). After the
+behavioral test, we examined the excitability and glutamatergic
+transmission of VTA dopamine neurons. Analysis of spontaneous ﬁring
+revealed a signiﬁcant increase in dopamine neuron activity in the 60%
+N2O group compared with the Air group. Furthermore, compared
+with mice in the 60% N2O group, mice in the hM4Di group exhibited
+signiﬁcantly reduced spontaneous ﬁring of dopamine neurons
+(Fig. 6E, F). In addition, a series of step current injections was used to
+evoke ﬁring, which reﬂects neuronal excitability. We found that
+compared with that in the 60% N2O group, the number of ﬁring events
+in the hM4Di group signiﬁcantly decreased (Fig. 6G). Finally, the
+frequency and amplitude of mEPSCs in dopamine neurons were
+signiﬁcantly greater in the 60% N2O group than in the Air group.
+Conversely, compared with the 60% N2O group, the hM4Di group
+showed signiﬁcant decreases in the frequency and amplitude of
+mEPSCs (Fig. 6H–J). Together, these ﬁndings suggest that N2O induces
+rewarding behavior by activating VTA dopamine neurons.
+DISCUSSION
+In this study, we established a CPP paradigm to model the rewarding
+effects of N2O. Repeated N2O exposure induced functional changes in
+VTA dopamine neurons and resulted in rewarding behavior [9]. By
+mapping the upstream inputs to the VTA and measuring homocysteine
+levels, we identiﬁed a top-down circuit underlying this behavior.
+Speciﬁcally, N2O inhibited NMDAR-mediated response while enhancing the AMPAR-mediated glutamatergic transmission from the DCN
+neurons to VTA dopamine neurons. Optogenetically inducing LTD in
+
+Molecular Psychiatry (2026) 31:5646 – 5657
+
+this circuit attenuated rewarding behavior, suggesting a critical role for
+the DCN-VTA circuit in this process. These ﬁndings reveal that an
+upstream circuit reinforces N2O reward, providing a potential strategy
+for treating N2O abuse.
+Clinical studies have demonstrated that 60% N2O effectively
+produces satisfactory outcomes in pediatric dentistry, whereas
+concentrations less than 30% primarily induce sedation [33].
+Animal studies further have shown that N2O at both 20% and 60%
+concentrations can have rewarding effects. Since N2O is typically
+co-administered with oxygen in clinical settings to minimize
+adverse effects [34], we developed a new CPP apparatus that
+allows precise control over both oxygen and N2O concentrations
+within the chamber throughout the experiment. Using this
+system, we found that exposure to 60% N2O induced signiﬁcant
+CPP, consistent with previous reports of CPP in mice exposed to
+gaseous N2O [4]. In contrast, 30% N2O exposure over 6 days did
+not produce rewarding behavior, which differs from earlier
+ﬁndings [35]. We attribute this discrepancy to differences in the
+design of the CPP apparatus. Speciﬁcally, we constructed a wholebody dynamic N2O exposure CPP system tailored for mice. This
+system consists of ﬁve key components: a control system, an
+exposure device, a monitoring module, a vacuum pump, and an
+exhaust gas collection unit. It ensures stable oxygen and carbon
+dioxide levels, maintains precise N2O concentrations, minimizes
+environmental contamination, and safeguards personnel safety.
+Repeated exposure to addictive drugs typically enhances the
+activity of dopamine neurons [36]. Given that N2O induces
+rewarding behavior, it is crucial to understand its effect on the
+functions of VTA dopamine neurons. The involvement of
+dopaminergic pathways in N2O reward is supported by prior
+studies highlighting the role of the NAc, a key target of VTA
+dopaminergic projections, in this process [37]. Changes in both
+pre- and postsynaptic glutamatergic transmission of dopamine
+neurons further indicate that N2O may affect upstream afferent
+inputs to the VTA. Consistent with this, studies of other substances
+have demonstrated that repeated drug exposure potentiates
+glutamatergic transmission to VTA dopamine neurons [38, 39].
+These observations align with the concept that upstream brain
+regions modulate the activity of VTA dopamine neurons [40].
+Projection mapping to the VTA identiﬁed ﬁve brain regions with
+dense inputs: DCN, CLA, NAc, M1, and AIC, suggesting that these nuclei
+serve as upstream regions and may contribute to VTA neural
+integration via glutamatergic or GABAergic projections. A key question
+is which of these regions is most susceptible to modulation by N2O.
+Homocysteine accumulation is a characteristic change caused by N2O
+in certain brain regions [41]. The identiﬁcation of differential changes in
+homocysteine levels in both the DCN and VTA suggests that the
+DCN–VTA circuit is a major anatomical target of N2O actions. Previous
+studies have shown that acute and long-term homocysteine exposure
+enhances or reduces LTP depending on concentration [24, 25].
+Therefore, it is reasonable to question the role of homocysteine in
+N2O-induced reward-related behavior. We observed that although BET
+
+5655
+
+F. Zhang et al.
+
+5656
+effectively lowered homocysteine levels, it did not reduce N2O-induced
+CPP, suggesting that reducing homocysteine alone is insufﬁcient to
+attenuate reward-related behavior. It is possible that BET may improve
+depression or cognitive impairments caused by drug abuse [42], but it
+may not affect drug-induced rewarding behavior.
+The AMPAR/NMDAR ratio is commonly used as an indicator of
+glutamatergic transmission strength onto VTA dopamine neurons
+in the context of most addictive drugs [38]. Like ketamine, N2O
+acts as an NMDAR antagonist. This raises the question of how N2O
+reinforces dopamine neuron activity via projections from the DCN.
+To our knowledge, this is the ﬁrst report demonstrating that
+in vitro application of N2O potentiates AMPAR-mediated current.
+The observed increase in GluA2-lacking AMPARs suggests that
+N2O functionally enhances AMPAR-mediated transmission, consistent with the effects of other addictive drugs on glutamatergic
+signaling. Importantly, the speciﬁc potentiation of glutamatergic
+transmission from the DCN to the VTA increased the activity of
+VTA dopamine neurons [43], as evidenced by the effect of in vitro
+application of an AMPAR antagonist. This study thus demonstrated that AMPAR-mediated glutamatergic potentiation within
+the DCN–VTA circuit contributes to the overactivation of VTA
+dopaminergic neurons. Indeed, as the primary hub for cerebellar
+information output, DCN neurons play a pivotal role in modulating
+the VTA activity [44]. Together with the veriﬁcation of enhanced
+AMPAR-mediated glutamatergic transmission in the DCN-VTA
+circuit, these ﬁndings suggest that this circuit constitutes a critical
+neural mechanism underlying N2O-induced CPP formation in
+mice. Accordingly, in vivo optogenetic induction of LTD in the
+DCN-VTA circuit successfully attenuated N2O-induced rewarding
+behavior, consistent with previous reports showing speciﬁc
+depression of circuit reduces reward-related behavior [11, 45].
+The mechanism by which N2O selectively induces plasticity in this
+circuit may be attributed to the accumulation of homocysteine,
+the enhanced glutamatergic release and the robust activation of
+DCN neurons. Therefore, the DCN-VTA circuit emerges as a
+potential target for interventions aimed at modulating the
+rewarding properties of N2O. Given that DCN drives VTA function,
+it was essential to examine the role of VTA activity in rewarding
+behavior. Using TH-Cre and DIO-hM4Di viral expression systems,
+we achieved dopamine neuron-speciﬁc inhibition [46]. Behavioral
+results demonstrated that chemogenetic suppression of these
+neurons effectively reduced both N2O-induced CPP and the
+activity of VTA dopamine neurons. This ﬁnding is consistent with a
+concept that inhibition of VTA dopamine activity prevents
+addictive behaviors [47].
+CONCLUSIONS
+In summary, we evaluated the rewarding effects of two different N2O
+concentrations using the CPP paradigm. We further identiﬁed relevant
+upstream brain regions based on N2O-induced elevations in homocysteine levels. Notably, pharmacological inhibition of homocysteine
+did not prevent the behavioral effects of N2O exposure. Moreover, we
+demonstrated a critical role for the DCN-VTA circuit in N2O reward,
+which is mediated through the potentiation of AMPAR-mediated
+responses. Taken together, these ﬁndings clarify the mechanism by
+which an upstream circuit to the VTA contributes to N2O-induced
+behavior reinforcement, providing potential therapeutic targets for the
+prevention and treatment of N2O abuse.
+LIMITATIONS
+We have demonstrated that the DCN modulates VTA dopamine
+neurons through excitatory glutamatergic AMPAR-mediated transmission, contributing to the rewarding effects of N₂O. However, we
+cannot exclude the potential involvement of DCN inputs in regulating
+inhibitory neurons within the VTA, a possibility that warrants further
+investigation in future studies. This study highlights the critical
+
+involvement of the DCN-to-VTA circuit, and future research may
+explore physical intervention on this circuit as a potential intervention
+for N2O rewarding behavior.
+DATA AVAILABILITY
+All information would be provided upon reasonable request.
+
+REFERENCES
+1. Nugteren-Van Lonkhuyzen JJ, van der Ben L, van den Hengel-Koot IS, de Lange
+DW, van Riel A, Hondebrink L. High incidence of signs of neuropathy and selfreported substance use disorder for nitrous oxide in patients intoxicated with
+nitrous oxide. Eur Addict Res. 2023;29:202–12.
+2. Victorri-Vigneau C, Grall Bronnec M. Yes, nitrous oxide addiction undeniably
+exists! Addiction. 2024;119:625–6.
+3. Li WQ, Liu SN, Yang SC, Lin X, Zhang ZJ. Nitrous oxide exerts rewarding effect via
+regulating D1 receptor and BDNF pathway in ventral tegmental area-nucleus
+accumbens dopamine circuit. Transl Psychiatry. 2025;15:34.
+4. Yang T, Yue G, Ge Y, Zhang Y, Xu P, Wang Y, et al. SCH 23390 inhibits the
+acquisition of nitrous oxide-induced conditioned place preference and the
+changes in ERK phosphorylation expression in nucleus accumbens of mice.
+Neurosci Lett. 2022;781:136674.
+5. Keiﬂin R, Pribut HJ, Shah NB, Janak PH. Ventral tegmental dopamine neurons
+participate in reward identity predictions. Curr Biol. 2019;29:93–103.e103.
+6. Li M, Yang G. A mesocortical glutamatergic pathway modulates neuropathic pain
+independent of dopamine co-release. Nat Commun. 2024;15:643.
+7. Chen W. Neural circuits provide insights into reward and aversion. Front Neural
+Circuits. 2022;16:1002485.
+8. Zhu Y, Wang K, Ma T, Ji Y, Lou Y, Fu X, et al. Nucleus accumbens D1/D2
+circuits control opioid withdrawal symptoms in mice. J Clin Invest.
+2023;133:e163266.
+9. Sakamoto S, Nakao S, Masuzawa M, Inada T, Maze M, Franks NP, et al. The
+differential effects of nitrous oxide and xenon on extracellular dopamine levels in
+the rat nucleus accumbens: a microdialysis study. Anesth Analg.
+2006;103:1459–63.
+10. Hernández-Ortiz E, Luis-Islas J, Tecuapetla F, Gutierrez R, Bermúdez-Rattoni F.
+Top-down circuitry from the anterior insular cortex to VTA dopamine neurons
+modulates reward-related memory. Cell Rep. 2023;42:113365.
+11. Carta F, Chen CH, Schott AL, Dorizan S, Khodakhah K. Cerebellar modulation of
+the reward circuitry and social behavior. Science. 2019;363:eaav0581.
+12. Fujinaga M, Maze M. Neurobiology of nitrous oxide-induced antinociceptive
+effects. Mol Neurobiol. 2002;25:167–89.
+13. Emmanouil DE, Quock RM. Advances in understanding the actions of nitrous
+oxide. Anesth Prog. 2007;54:9–18.
+14. Zheng R, Wang Q, Li M, Liu F, Zhang Y, Zhao B, et al. Reversible neuropsychiatric
+disturbances caused by nitrous oxide toxicity: clinical, imaging and electrophysiological proﬁles of 21 patients with 6-12 months follow-up. Neuropsychiatr
+Dis Treat. 2020;16:2817–25.
+15. Gernez E, Lee GR, Niguet JP, Zerimech F, Bennis A, Grzych G. Nitrous oxide abuse:
+clinical outcomes, pharmacology, pharmacokinetics, toxicity and impact on
+metabolism. Toxics. 2023;11:962.
+16. Ménétrier T, Denimal D. Vitamin B12 status in recreational users of nitrous oxide:
+a systematic review focusing on the prevalence of laboratory abnormalities.
+Antioxidants (Basel). 2023;12:1191.
+17. Jakubowski H. Homocysteine modiﬁcation in protein structure/function and
+human disease. Physiol Rev. 2019;99:555–604.
+18. Zaric BL, Obradovic M, Bajic V, Haidara MA, Jovanovic M, Isenovic ER. Homocysteine and hyperhomocysteinaemia. Curr Med. Chem. 2019;26:2948–61.
+19. Li HT, Chu CC, Chang KH, Liao MF, Chang HS, Kuo HC, et al. Clinical and electrodiagnostic characteristics of nitrous oxide-induced neuropathy in Taiwan. Clin
+Neurophysiol. 2016;127:3288–93.
+20. Pignatelli M, Bonci A. Role of dopamine neurons in reward and aversion: a
+synaptic plasticity perspective. Neuron. 2015;86:1145–57.
+21. Lüscher C, Malenka RC. Drug-evoked synaptic plasticity in addiction: from
+molecular changes to circuit remodeling. Neuron. 2011;69:650–63.
+22. Gangal H, Xie X, Huang Z, Cheng YA-O, Wang X, Lu J, et al. Drug reinforcement
+impairs cognitive ﬂexibility by inhibiting striatal cholinergic neurons. Nat Commun. 2023;14:3886.
+23. Li J, Zhou Y, Yin F, Du Y, Xu J, Fan S, et al. The Orbitofrontal Cortex to Striatal
+Cholinergic Interneuron Circuit Controls Cognitive Flexibility Shaping AlcoholSeeking Behavior. Biol Psychiatry. 2025;97:614–26.
+24. Christie LA, Riedel G, Platt B. Bi-directional alterations of LTP after acute homocysteine exposure. Behav Brain Res. 2009;205:559–63.
+
+Molecular Psychiatry (2026) 31:5646 – 5657
+
+F. Zhang et al.
+
+5657
+25. Algaidi SA, Christie LA, Jenkinson AM, Whalley L, Riedel G, Platt B. Long-term
+homocysteine exposure induces alterations in spatial learning, hippocampal
+signalling and synaptic plasticity. Exp Neurol. 2006;197:8–21.
+26. Abdel-Hay N, Kabirova MA-O, Yaka RA-O. A discrete subpopulation of PFC-LHb
+neurons govern cocaine place preference. Transl Psychiatry. 2024;14:269.
+27. Kamboj SK, Zhao H, Troebinger L, Piazza G, Cawley E, Hennessy V, et al.
+Rewarding Subjective Effects of the NMDAR Antagonist Nitrous Oxide (Laughing
+Gas) are moderated by impulsivity and depressive symptoms in healthy volunteers. Int J Neuropsychopharmacol. 2021;24:551–61.
+28. Duma A, Helsten D, Brown F, Bottros MM, Nagele P. The effect of nitrous oxide
+anesthesia on early postoperative opioid consumption and pain. Reg Anesth Pain
+Med. 2014;39:31–6.
+29. Yang T, Chen Y, Wang MA-O, Ren R, Yan F, Xu P, et al. Multi-omics analysis reveals
+miR-7220-5p alleviates N2O addictive behaviors via NR2B/ERK/CREB signaling. J
+Neurosci. 2025;45:e1410242025.
+30. Briand LA, Deutschmann AU, Ellis AS, Fosnocht AQ. Disrupting GluA2 phosphorylation potentiates reinstatement of cocaine seeking. Neuropharmacology.
+2016;111:231–41.
+31. Xue B, Edwards MC, Mao L-M, Guo M-L, Jin D-Z, Fibuch EE, et al. Rapid and
+sustained GluA1 S845 phosphorylation in synaptic and extrasynaptic locations in
+the rat forebrain following amphetamine administration. Neurochem Int.
+2014;64:48–54.
+32. Nabavi S, Fox R, Proulx CD, Lin JY, Tsien RY, Malinow R. Engineering a memory
+with LTD and LTP. Nature. 2014;511:348–52.
+33. Kharouba J, Somri M, Hadjittoﬁ C, Hasan J, Blumer S. Effectiveness and safety of
+nitrous oxide as a sedative agent at 60% and 70% compared to 50% concentration in pediatric dentistry setting. J Clin Pediatr Dent. 2020;44:60–5.
+34. Gillman MA. Mini-Review: a brief history of nitrous oxide (N2O) use in neuropsychiatry. Curr Drug Res Rev. 2019;11:12–20.
+35. Ramsay DS, Watson CH, Leroux BG, Prall CW, Kaiyala KJ. Conditioned place
+aversion and self-administration of nitrous oxide in rats. Pharmacol Biochem
+Behav. 2003;74:623–33.
+36. Samaha AN, Khoo SYS, Ferrario CR, Robinson TE. Dopamine ‘ups and downs’ in
+addiction revisited. Trends Neurosci. 2021;44:516–26.
+37. Volkow ND, Morales M. The brain on drugs: from reward to addiction. Cell.
+2015;162:712–25.
+38. Bellone C, Loureiro M, Lüscher C. Drug-Evoked synaptic plasticity of excitatory
+transmission in the ventral tegmental area. Cold Spring Harb Perspect Med.
+2020;11:a039701.
+39. Mcgovern DJ, Polter AM, Ly A, Prevost ED, Mcnulty C, Root DH. Ventral Tegmental
+Area Glutamate Neurons establish a mu-opioid receptor gated circuit to mesolimbic dopamine neurons and regulate prescription opioid-seeking behavior.
+Neuropsychopharmacology. 2022;48:1889–900.
+40. Johnson SW, North RA. Opioids excite dopamine neurons by hyperpolarization of
+local interneurons. J Neurosci. 1992;12:483–8.
+41. Garakani A, Jaffe RJ, Savla D, Welch AK, Protin CA, Bryson EO, et al. Neurologic,
+psychiatric, and other medical manifestations of nitrous oxide abuse: A systematic review of the case literature. Am J Addict. 2016;25:358–69.
+42. Hui R, Xu J, Zhou M, Xie B, Zhou M, Zhang L, et al. Betaine improves METHinduced depressive-like behavior and cognitive impairment by alleviating neuroinﬂammation via NLRP3 inﬂammasome inhibition. Prog Neuropsychopharmacol Biol Psychiatry. 2024;135:111093.
+43. Conrad KL, Tseng KY, Uejima JL, Reimers JM, Heng L-J, Shaham Y, et al. Formation
+of accumbens GluR2-lacking AMPA receptors mediates incubation of cocaine
+craving. Nature. 2008;454:118–21.
+44. Yoshida J, Oñate M, Khatami L, Vera J, Nadim F, Khodakhah K. Cerebellar contributions to the basal ganglia inﬂuence motor coordination, reward processing,
+and movement vigor. J Neurosci. 2022;42:8406–15.
+45. Miquel M, Gil-Miravet I, Guarque-Chabrera J. The cerebellum on cocaine. Front
+Syst Neurosci. 2020;14:586574.
+46. Barbano MF, Wang HL, Zhang S, Miranda-Barrientos J, Estrin DJ, FigueroaGonzález A, et al. VTA glutamatergic neurons mediate innate defensive behaviors. Neuron. 2020;107:368–382.e368.
+47. Wise RA, Jordan CJ. Dopamine, behavior, and addiction. J Biomed Sci. 2021;28:83.
+
+AUTHOR CONTRIBUTIONS
+F.Z., S.F. (2th) and S.L. wrote the ﬁrst draft of the manuscript. F.Z., S.F. and S.L. designed
+and performed electrophysiology and ﬁber photometry experiments and analyzed the
+data. F.Z., Y.X., and Y.R. designed and performed the behavior experiments. Y.W., X.L.
+and W.M. analyzed the behavior data. F.Y. conducted histology experiments. T.M., J.S.,
+S.W.F. (13th), and L.Z. conceived, designed, and supervised all the experiments in the
+study. T.M., J.S., S.W.F., J.Z., F.D., and L.Z. revised the manuscript. All authors contributed
+to the article and approved the ﬁnal version of the manuscript.
+
+FUNDING
+T.M. discloses support for the research of this work from National Natural Science
+Foundation of China (Grant number 82471513). J.S. discloses support for the research of
+this work from National Natural Science Foundation of China (Grant number 82071196
+and 82271216) and Natural Science Foundation of Jiangsu Province (Grant number
+BK20221463). S.W.F. discloses support for the research of this work from Natural Science
+Foundation of Jiangsu Province (Grant number BK20241736) and Nanjing Medical Key
+Science and Technology Development Fund (Grant number ZKX24031). L.Z. discloses
+support for the research of this work from National Natural Science Foundation of China
+(Grant number 82571947) and Nanjing Health Science and Technology Development
+Special Fund (Grant number YKK24139). F.Y. discloses support for the research of this
+work from National Natural Science Foundation of China (Grant number 82401756). The
+others declared that they had no relevant funding.
+
+COMPETING INTERESTS
+The authors declare no competing interests.
+
+ETHICS APPROVAL
+All methods were performed in accordance with relevant guidelines and regulations.
+All procedures involving animals were reviewed and approved by the Institutional
+Animal Care and Use Committee of Nanjing Medical University (IACUC-2303041) and
+adhered to the Guiding Principles for the Care and Use of Laboratory Animals of the
+Chinese National Institute.
+
+ADDITIONAL INFORMATION
+Supplementary information The online version contains supplementary material
+available at https://doi.org/10.1038/s41380-026-03647-8.
+Correspondence and requests for materials should be addressed to Li Zhou,
+Shanwu Feng, Jie Sun or Tengfei Ma.
+Reprints and permission information is available at http://www.nature.com/
+reprints
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims
+in published maps and institutional afﬁliations.
+
+Open Access This article is licensed under a Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License,
+which permits any non-commercial use, sharing, distribution and reproduction in any
+medium or format, as long as you give appropriate credit to the original author(s) and
+the source, provide a link to the Creative Commons licence, and indicate if you modiﬁed
+the licensed material. You do not have permission under this licence to share adapted
+material derived from this article or parts of it. The images or other third party material in
+this article are included in the article’s Creative Commons licence, unless indicated
+otherwise in a credit line to the material. If material is not included in the article’s
+Creative Commons licence and your intended use is not permitted by statutory
+regulation or exceeds the permitted use, you will need to obtain permission directly
+from the copyright holder. To view a copy of this licence, visit http://
+creativecommons.org/licenses/by-nc-nd/4.0/.
+
+ACKNOWLEDGEMENTS
+The authors would like to thank Dr. Jun Wang from Nanjing Medical University for his
+helpful suggestions during the preparation of the manuscript.
+
+Molecular Psychiatry (2026) 31:5646 – 5657
+
+© The Author(s) 2026
+
+

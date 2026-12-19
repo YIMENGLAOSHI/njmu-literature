@@ -1,0 +1,1219 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 41083646），MEDLINE 只收录期刊论文
+# TITLE: Explainable machine learning models for early prediction of acute kidney injury after cardiac surgery.
+# JOURNAL: International urology and nephrology (2026)
+# DOI: 10.1007/s11255-025-04807-5
+# AFFILIATIONS: Department of Nephrology, Nanjing First Hospital, Nanjing Medical University, 68 Changle Road, Nanjing, 210006, Jiangsu, China. | Department of Pathophysiology, Nanjing Medical University, Nanjing, 211166, Jiangsu, China. [email-redacted].
+# MATCHED: 万辛(南京医科大学附属南京医院（南京市第一医院）/肾内科,high); 梁秀彬(基础医学院/病理生理学,high)
+
+International Urology and Nephrology (2026) 58:1499–1509
+https://doi.org/10.1007/s11255-025-04807-5
+
+NEPHROLOGY – ORIGINAL PAPER
+
+Explainable machine learning models for early prediction of acute
+kidney injury after cardiac surgery
+Qing Sun1,3 · Mengqing Ma2 · Xia Du1 · Xin Wan2 · Changchun Cao1,2 · Xiubin Liang3
+Received: 25 June 2025 / Accepted: 20 September 2025 / Published online: 13 October 2025
+© The Author(s) 2025
+
+Abstract
+Background This study aimed to develop a data-driven prediction model for cardiac surgery-associated acute kidney injury
+(CSA-AKI) at the end of surgery using machine learning (ML) algorithms.
+Methods We retrospectively collected clinical data from patients undergoing cardiac surgery at Nanjing First Hospital
+between June 2016 and January 2023. Feature selection was performed using Lasso regression to identify variables most
+strongly associated with CSA-AKI. Six ML algorithms-logistic regression (LR), random forest (RF), gradient boosting decision tree (GBDT), eXtreme Gradient Boosting Trees (XGBoost), support vector machine (SVM), and an ensemble model
+(ENS, integrating GBDT, XGBT, and RF)-were developed and evaluated. External validation was performed on 1,174
+patients from the MIMIC-IV database. Model interpretability was assessed via SHAP analysis.
+Results In this study of 2,277 cardiac surgery patients, the incidence of CSA-AKI was 22.6%. Patients were divided into
+training (n = 1,593) and internal validation (n = 684) sets, with comparable AKI rates (22.6% vs. 22.5%). An external validation cohort (n = 1,174) showed a higher AKI incidence (86.9%) and differing baseline characteristics. Feature selection via
+Lasso regression identified 11 key predictors, with intraoperative red blood cell (RBC) transfusion and cardiopulmonary
+bypass (CPB) time consistently ranking among the top contributors. Six ML models were developed, with the ensemble
+model achieving the highest AUC (0.856). External validation confirmed model robustness, with SVM performing best
+(AUC = 0.847). Confusion matrix analysis demonstrated high accuracy across models, and SHAP analysis reinforced the
+importance of transfusion and CPB time in AKI prediction.
+Conclusions ML models, particularly the ensemble approach, provide reliable prediction of CSA-AKI, with generalizability
+validated in an external cohort. These models facilitate early identification of high-risk patients, enabling timely perioperative interventions to improve clinical outcomes.
+Keywords Acute kidney injury · Cardiac surgery · Machine learning · Prediction model
+
+Introduction
+
+* Changchun Cao
+[email-redacted]
+* Xiubin Liang
+[email-redacted]
+1
+
+Department of Nephrology, Sir Run Run Hospital, Nanjing
+Medical University, 109 Longmian Aenue, Nanjing 211100,
+Jiangsu, China
+
+2
+
+Department of Nephrology, Nanjing First Hospital, Nanjing
+Medical University, 68 Changle Road, Nanjing 210006,
+Jiangsu, China
+
+3
+
+Department of Pathophysiology, Nanjing Medical University,
+Nanjing 211166, Jiangsu, China
+
+Acute kidney injury (AKI) is a common and serious complication following cardiac surgery. With the increasing volume
+of cardiac surgeries and the growing proportion of elderly
+patients, the incidence of AKI continues to rise. Recent
+meta-analyses report that the incidence of cardiac surgeryassociated acute kidney injury (CSA-AKI) ranges from
+26.0% to 28.5%. In the Chinese population, CSA-AKI has
+surpassed sepsis as the leading cause of hospital-acquired
+AKI [1, 2]. Postoperative AKI is associated with increased
+short- and long-term mortality, extended hospital stays, and
+higher healthcare costs [3]. Even minor elevations in serum
+creatinine post-cardiac surgery have been linked to increased
+mortality rates [4, 5].
+Vol.:(0123456789)
+
+1500
+
+Currently, effective treatments for AKI are limited,
+emphasizing the importance of early identification of highrisk patients to enhance postoperative outcomes. Accurate risk stratification allows timely implementation of
+preventive and therapeutic strategies. Traditional clinical
+scoring systems, such as the Cleveland Score, Simplified
+renal index (SRI) Score and AKI following cardiac surgery
+(AKICS) Score, although primarily validated in Western
+populations, have shown suboptimal predictive performance in Chinese cohorts. Furthermore, many existing
+models rely on logistic regression (LR), which assumes
+linear relationships and not adequately capture the complex interactions among clinical variables. Additionly, LR
+models are sensitive to multicollinearity, further limiting
+predictive accuracy.
+Advancements in artificial intelligence (AI) have led
+to the adoption of machine learning (ML) algorithms for
+disease prediction [6–9]. These algorithms do not require
+predefined assumptions about variable relationships and
+can effectively handle non-linearity and multicollinearity in
+large datasets, making them suitable for developing precise
+predictive models for CSA-AKI.
+The aim of this study was to develop a data-driven prediction model for CSA-AKI using ML algorithms while
+incorporating both preoperative and intraoperative clinical
+features. By leveraging advanced ML techniques, the study
+aims to improve risk stratification and enable early identification of high-risk patients, ultimately enhancing perioperative management and outcomes.
+
+Methods
+Study design and population
+This retrospective study included adult patients who underwent cardiac surgery at Nanjing First Hospital between June
+2016 and January 2023. Eligible procedures included elective coronary artery bypass grafting (CABG), valve surgery,
+or a combination of both. Patients were excluded if they had
+missing serum creatinine (Scr) data, received nephrotoxic
+agents (such as aminoglycoside antibiotics, contrast agents,
+or vancomycin), had advanced chronic kidney disease
+(defined as chronic dialysis, renal transplantation, or preoperative eGFR < 30 ml/min per 1.73 m
+­ 2), or preoperative
+AKI. Additionally, an external validation cohort of 1,174
+adult patients undergoing cardiac surgery was sourced from
+the MIMIC-IV (3.0) database. The study was conducted in
+accordance with the Declaration of Helsinki and approved
+by the Regional Human Research Ethics Committee of Nanjing First Hospital (KY20190404-03-KS-01). Informed consent was waived due to the retrospective nature of the study.
+
+International Urology and Nephrology (2026) 58:1499–1509
+
+Data collection and preprocessing of data
+Comprehensive clinical data, including demographic characteristics, comorbidities, medication use, laboratory results,
+and surgical information, were collected. Both preoperative and intraoperative variables were considered. Outliers,
+defined as values exceeding three standard deviations from
+the mean, were removed based on clinical judgement. Variables with more than 10% missing values were excluded,
+with remaining missing values imputed using the missForest
+algorithm.
+
+Clinical definitions
+CSA-AKI was defined as AKI occurring within 7 days
+after cardiac surgery, using KDIGO criteria. According to
+KDIGO criteria, AKI was diagnosed as an increase in serum
+creatinine (Scr) ≥ 0.3 mg/dL within 48 h or an increase
+of ≥ 50% within 7 days compared to the baseline [10].
+Baseline Scr was defined as the last value measured before
+surgery. Estimated glomerular filtration rate (eGFR) was
+calculated using the Chronic Kidney Disease Epidemiology
+Collaboration (CKD-EPI). The final Scr before surgery was
+used as the baseline level. Cardiac arrest was defined as an
+unexpected perioperative cardiac arrest event, rather than
+the arrested heart status during CPB.
+
+Model development and validation
+The prediction model is designed for the early prediction of
+AKI at the end of surgery, when key intraoperative variables,
+including CPB duration and RBC transfusion, are available
+for consideration. The dataset was randomly divided into a
+training set (70%) and an internal validation set (30%). An
+external validation cohort from the MIMIC-IV (3.0) database was also used for evaluation. The modeling process
+consisted of four stages: (1) feature selection, (2) model
+development, (3) model validation, and (4) model interpretation. Given the imbalance in AKI outcomes, we applied
+the Synthetic Minority Oversampling Technique (SMOTE)
+to the training set to achieve a 1:1 ratio between AKI and
+non-AKI cases [11]. Least Absolute Shrinkage and Selection Operator (Lasso) regression identified the most relevant
+features to enhance model accuracy. Clinically important
+variables excluded by LASSO were reviewed in sensitivity
+checks to ensure that their omission did not materially alter
+the predictive performance. Six machine learning algorithms
+were employed to construct prediction models, including
+logistic regression (LR), random forest (RF), gradient
+boosting decision tree (GBDT), eXtreme gradient boosting
+trees (XGBoost), support vector machine (SVM), and an
+
+International Urology and Nephrology (2026) 58:1499–1509
+
+1501
+
+ensemble model (ENS). The ENS was defined as an integrated model combining GBDT, XGBoost, and RF. Model
+performance was evaluated on the validation set based on
+discrimination, calibration, and clinical utility. Discrimination was assessed using the area under the receiver operating
+characteristic curve (AUC). Calibration was evaluated visually with calibration plots and clinical utility was assessed
+using decision curve analysis (DCA). SHapley Additive
+exPlanations (SHAP) were used to visualize and interpret
+the contribution of each feature to the model’s predictions.
+
+deviation (SD) or median (interquartile range, IQR) as
+appropriate. Categorical variables were analyzed using the
+Chi-square or Fisher’s exact test. All statistical analyses were
+conducted using Python (version 3.9.7, packages: scikitlearn, pandas, numpy, shap) and R (version 4.1.0, package:
+glmnet). A two-sided p-value < 0.05 was considered statistically significant.
+
+Statistical analysis
+
+Clinical characteristics
+
+Continuous variables were assessed using the student’s t test
+or Mann Whitney U test, and presented as mean ± standard
+
+A total of 2,277 patients underwent cardiac surgery, with
+a CSA-AKI incidence of 22.6% (Fig. 1). Patients were
+
+Fig. 1  Flowchart for patient selection. AKI, acute kidney injury
+
+Results
+
+1502
+
+International Urology and Nephrology (2026) 58:1499–1509
+
+divided into a training set (n = 1,593) and an internal validation set (n = 684) in a 7:3 ratio (Table 1). The incidence
+of AKI was comparable between these sets: 22.6% in the
+training set and 22.5% in the validation set. In comparison,
+an external validation cohort of 1,174 adult cardiac surgery patients exhibited a higher AKI incidence of 86.9%
+
+(Table 2), revealing notable differences in baseline characteristics (e.g., age, BMI, and serum creatinine).
+
+Feature selection
+Feature selection was performed using Lasso regression, which identified 11 key predictors of CSA-AKI:
+
+Table 1  The comparison of clinical features of AKI and non-AKI patients in the two sets
+Characteristic
+
+Demographics
+Male, n (%)
+Age (years)
+BMI (kg/m2)
+Medical History
+Hypertension, n (%)
+Diabetes mellitus, n (%)
+COPD, n (%)
+History of cardiac surgery, n (%)
+History of chronic kidney disease, n (%)
+Cerebrovascular disease (hemorrhage or
+ischemia), n (%)
+Emergency surgery, n (%)
+Repair and plasty surgery, n (%)
+Valve replacement surgery, n (%)
+Aortic aneurysm, n (%)
+Preoperative IABP, n (%)
+Cardiac arrest, n (%)
+Cardiopulmonary bypass time (min)
+Aortic cross-clamp time (min)
+CKD stage
+Stage 1, n (%)
+Stage 2, n (%)
+Stage 3, n (%)
+Stage 4, n (%)
+Stage 5, n (%)
+Intraoperative red blood cell transfusion
+(U)
+Medications
+Statins, n (%)
+Ulinastatin, n (%)
+Laboratory results
+Hematocrit (%)
+Mean arterial pressure (mmHg)
+Preoperative hemoglobin (g/L)
+Preoperative creatinine (μmol/L)
+eGFR (mL/min/1.73 m
+­ 2)
+EF (%)
+
+Training set (n = 1593)
+
+P value Internal validation set (n = 684)
+AKI (n = 154)
+
+P value
+
+AKI (n = 360)
+
+Non-AKI (n = 1233)
+
+241 (66.9)
+60 (50,70)
+25.0 (22.9,27.7)
+
+632 (51.3)
+57 (46,65)
+23.0 (20.8,25.2)
+
+< 0.001 103 (66.9)
+< 0.001 62 (53,71)
+< 0.001 25.0 (22.0,27.8)
+
+257 (48.5)
+58 (46,67)
+23.5 (21.0,25.7)
+
+< 0.001
+< 0.001
+< 0.001
+
+228 (63.3)
+65 (18.1)
+6 (1.7)
+14 (3.9)
+9 (2.5)
+20 (5.6)
+
+349 (28.3)
+145 (11.8)
+26 (2.1)
+40 (3.2)
+14 (1.1)
+58 (4.7)
+
+< 0.001 91 (59.1)
+0.002 24 (15.6)
+0.599 8 (5.2)
+0.552 10 (6.5)
+0.056 8 (5.2)
+0.510 15 (9.7)
+
+176 (33.2)
+51 (9.6)
+6 (1.1)
+24 (4.5)
+9 (1.7)
+20 (3.8)
+
+< 0.001
+0.037
+0.002
+0.323
+0.014
+0.003
+
+8 (2.2)
+229 (63.6)
+216 (60.0)
+37 (10.3)
+9 (2.5)
+347 (96.4)
+130 (86,176)
+90 (55,123)
+
+4 (0.3)
+876 (71.0)
+716 (58.1)
+12 (1.0)
+18 (1.5)
+1116 (90.5)
+93 (74,122)
+62 (46,86)
+
+4 (0.8)
+377 (71.3)
+302 (57.0)
+6 (1.1)
+10 (1.9)
+482 (90.9)
+99 (74,126)
+66 (47,88)
+
+144 (40.0)
+139 (38.6)
+72 (20.0)
+5 (1.4)
+0 (0)
+6 (4,11)
+
+724 (58.7)
+439 (35.6)
+66 (5.4)
+2 (0.2)
+2 (0.2)
+3 (2,5)
+
+< 0.001 2 (1.3)
+0.007 101 (65.6)
+0.513 90 (58.4)
+< 0.001 11 (7.1)
+0.179 11 (7.1)
+< 0.001 151 (98.1)
+< 0.001 126 (89,167)
+< 0.001 85 (58,118)
+< 0.001
+77 (50.0)
+40 (26.0)
+34 (22.1)
+2 (1.3)
+1 (0.6)
+< 0.001 6 (3,10)
+
+0.524
+0.176
+0.747
+< 0.001
+0.001
+0.003
+< 0.001
+< 0.001
+< 0.001
+
+111 (30.8)
+233 (74.4)
+
+308 (25.0)
+808 (82.5)
+
+0.027 50 (32.5)
+0.002 103 (74.1)
+
+133 (25.1)
+346 (81.0)
+
+23 (20,26)
+62 (58,67)
+129 (118,139)
+82.9 (67.0,101.9)
+82.7 (63.6,102.4)
+60 (51,63)
+
+23 (21,26)
+62 (60,66)
+133 (123,145)
+71.1 (60.4,82.3)
+95.0 (79.0,108.4)
+62 (58,65)
+
+0.845 23 (21,26)
+0.673 65 (60,67)
+< 0.001 128 (118,143)
+< 0.001 79.2 (64.9,100.1)
+< 0.001 90.0 (61.0,102.2)
+< 0.001 61 (55,63)
+
+Non-AKI (n = 530)
+
+303 (57.2)
+189 (35.7)
+37 (7.0)
+1 (0.2)
+0 (0)
+3 (2,5)
+
+23 (21,26)
+63 (60,67)
+135 (124,146)
+70.9 (60.3,83.2)
+94.9 (78.9,106.3)
+61 (57,64)
+
+< 0.001
+
+0.071
+0.080
+0.973
+0.640
+0.005
+< 0.001
+< 0.001
+0.045
+
+AKI acute kidney injury, BMI body mass index, COPD chronic obstructive pulmonary disease, IABP intra-aortic balloon pump, eGFR estimated
+glomerular filtration rate, CKD chronic kidney disease, eGFR estimated glomerular filtration rate, EF ejection fraction
+
+International Urology and Nephrology (2026) 58:1499–1509
+
+1503
+
+Table 2  The comparison of clinical features of AKI and non-AKI patients in the external validation set
+Characteristic
+
+Demographics
+Male, n (%)
+Age (years)
+BMI (kg/m2)
+Medical history
+Hypertension, n (%)
+Diabetes mellitus, n (%)
+COPD, n (%)
+History of chronic kidney disease, n (%)
+Cerebrovascular disease (hemorrhage or ischemia),
+n (%)
+Intraoperative red blood cell transfusion (U)
+Medications
+Statins, n (%)
+Laboratory results
+Hematocrit (%)
+Mean arterial pressure (mmHg)
+Preoperative creatinine (μmol/L)
+Preoperative hemoglobin (g/L)
+eGFR (mL/min/1.73 m
+­ 2)
+EF (%)
+
+t/z/x2
+
+External validation set (n = 1174)
+AKI (n = 1020)
+
+Non-AKI (n = 154)
+
+P value
+
+459 (45.0)
+74 (65,80)
+28.7 (25.4,32.7)
+
+71 (46.1)
+70 (63,79)
+24.0 (22.3,26.3)
+
+0.797
+0.011
+< 0.001
+
+0.066
+2.531
+11.862
+
+648 (63.5)
+367 (36.0)
+256 (25.1)
+187 (13.3)
+167 (16.4)
+
+86 (55.8)
+39 (25.3)
+30 (19.5)
+20 (13.0)
+12 (7.8)
+
+0.066
+0.010
+0.030
+0.015
+0.006
+
+3.373
+6.715
+2.291
+2.633
+7.623
+
+1.8 (1.8,2.0)
+
+1.8 (1.7,1.8)
+
+< 0.001
+
+4.359
+
+389 (38.1)
+
+54 (35.1)
+
+0.463
+
+0.538
+
+32 (27,37)
+77.144 ± 13.6442
+91.8407 ± 41.33220
+11.7513 ± 1.8077
+86.970 ± 2.1350
+52.604 ± 6.7548
+
+30 (25,37)
+76.471 ± 11.3397
+75.1974 ± 29.0344
+12.155 ± 1.514
+97.586 ± 1.2769
+54.006 ± 4.3046
+
+0.064
+0.560
+0.000
+0.008
+0.000
+0.001
+
+1.802
+0.668
+6.225
+9.480
+4.27
+3.452
+
+intraoperative red blood cell (RBC) transfusion, cardiopulmonary bypass (CPB) time, BMI, preoperative ejection
+fraction (EF), hypertension, male, cardiac arrest, chronic
+kidney disease (CKD), diabetes, ulinastatin adminstration,
+and hemoglobin level (Fig. 2).
+Across all six machine learning models, intraoperative
+RBC transfusion and CPB time consistently ranked among
+the top five most important features, indicating their strong
+association with AKI occurrence (Fig. 3).
+
+Training and internal validation set of model
+performance comparisons
+Six ML models were developed to predict CSA-AKI using
+the 11 selected features. The ensemble model integrated RF,
+GBDT and LR. As shown in Fig. 4a, the ensemble model
+achieved the highest AUC of 0.856, indicating superior discrimination. Among the single models, GBDT performed
+best with an AUC of 0.854, followed closely by XGBoost
+(AUC = 0.853), RF (AUC = 0.850), LR (AUC = 0.841) and
+SVM (AUC = 0.840). Calibration curves and decision curve
+analyses (DCA) demonstrated good calibration and clinical
+utility for all models (Fig. 4b and c). Detailed performance
+metrics for each model are presented in Table 3, with the
+ensemble model achieving the highest AUC and F1 score.
+
+External validation set of model performance
+comparisons
+An external validation cohort of 1,174 cardiac surgery
+patients meeting the inclusion criteria was identified from
+the MIMIC-IV (3.0) database, which likely reflects the fact
+that MIMIC-IV primarily includes Intensive care unit (ICU)
+patients, in whom the baseline risk of AKI is substantially
+higher than in the general cardiac surgery population. The
+robustness and generalizability of the models were confirmed in this independent dataset. Consistent with internal
+validation results, all models showed favorable AUCs in the
+external cohort (Fig. 5), with SVM achieving the highest
+AUC of 0.847. Detailed performance metrics of each model
+in the external validation cohort are listed in Table 4.
+
+Confusion matrix analysis
+Confusion matrix analysis (Fig. 6) illustrated the predictive performance of each model in the validation set. The
+overall accuracy was 87.3% for random forest, 83.7% for
+XGBoost, 83.7% for the ensemble model, 81.2% for logistic
+regression, 80.4% for gradient boosting decision tree, and
+78.2% for support vector machine. These results indicate that
+tree-based models, particularly random forest and XGBoost,
+achieved superior classification accuracy in this cohort.
+
+1504
+
+International Urology and Nephrology (2026) 58:1499–1509
+
+Fig. 2  Screening important features by Lasso regression. The left
+panel presents the LASSO coefficient path (coefficient profile) plot,
+demonstrating the shrinkage behavior.10-fold cross validation method
+
+to determine the number of important features (The second line corresponds to the number 11)
+
+SHAP analysis and visualization
+
+of intraoperative variables, particularly CPB duration and
+RBC transfusion, the model is most applicable at the end
+of cardiac surgery, when the necessary data are fully available for timely risk prediction and clinical decision-making. Application of this model can guide postoperative care
+by identifying patients at high risk of CSA-AKI who may
+benefit from intensified hemodynamic monitoring, careful fluid balance management, avoidance of nephrotoxic
+agents, and early involvement of the nephrology team. A
+large single-center cohort study found that incorporating
+intraoperative features into machine learning algorithms
+reclassified approximately 40% of patients from low to
+high risk of AKI, who were previously considered lowrisk based solely on preoperative models [14]. Consistent with other studies, we observed an increased risk of
+AKI associated with extracorporeal circulation time, likely
+related to the proinflammatory and hemolytic effects of
+extracorporeal circulation [15, 16]. This underscores the
+vital importance of intraoperative variables in accurately
+predicting CSA-AKI.
+Our study also found that increased intraoperative RBC
+transfusion was strongly associated with elevated CSA-AKI
+risk. This association may be due to oxidative stress and
+inflammatory response induced during RBC transfusion.
+Previous study has shown that transfusion of stored RBC
+may increase the risk of postoperative AKI, although no significant difference in AKI incidence was observed between
+
+SHAP analysis was employed to interpret the models by
+ranking feature importance and visualizing the positive or
+negative contribution to the prediction. The X-axis represented a single feature to the model, while the Y-axis represented the descending order of the importance of the absolute value of SHAP for 11 features. Higher SHAP values
+indicated a greater risk of AKI. This analysis confirmed the
+dominant roles of intraoperative RBC transfusion and CPB
+time in predicting CSA-AKI (Fig. 7).
+
+Discussion
+In this retrospective cohort study, we developed and validated machine learning models to predict CSA-AKI using
+both preoperative and intraoperative clinical data. Using
+Lasso regression, we identified 11 important features
+strongly associated with CSA-AKI. Among the six machine
+learning algorithms evaluated, the ensemble model demonstrated superior predictive performance with the highest
+AUC, while GBDT showed the best performance among
+single models.
+Cardiac surgery is a significant risk factor for AKI
+development, with intraoperative variables playing a crucial role in risk stratification [12, 13]. Given the inclusion
+
+International Urology and Nephrology (2026) 58:1499–1509
+
+1505
+
+Fig. 3  Ranking of the 11 important features in the machine learning models. a Random forest; b gradient boosting decision tree; c extreme gradient boosting trees; d support vector machine; e logistic regression; f ensemble model
+
+Fig. 4  a–c ROC curves (a), calibration curves (b), and DCA curves
+(c) of the machine learning models for predicting AKI after cardiac
+surgery in the validation set. AKI acute kidney injury, ROC receiver
+
+operating characteristic curve, DCA Decision curve analysis, AUC​
+area under receiver operating characteristic curve
+
+1506
+
+International Urology and Nephrology (2026) 58:1499–1509
+
+Table 3  Detailed prediction performance of 6 machine learning models in the two sets
+Models
+
+AUC (%)
+(95% CI)
+
+Training set
+LR
+90.67 (89.41–
+91.97)
+SVM
+90.65 (89.38–
+91.92)
+RF
+99.64 (99.47–
+99.78)
+GBDT
+96.01 (95.27–
+96.76)
+XGBoost 95.42 (94.63–
+96.21)
+ENS
+97.97 (97.51–
+98.42)
+Internal validation set
+LR
+84.11 (81.42–
+86.73)
+SVM
+83.97 (81.24–
+86.59)
+RF
+84.98 (82.37–
+87.32)
+GBDT
+85.42 (83.20–
+87.64)
+XGBoost 85.26 (82.95–
+87.55)
+ENS
+85.61 (83.30–
+87.81)
+
+Accuracy (%)
+(95% CI)
+
+Sensitivity (%)
+(95% CI)
+
+Specificity (%)
+(95% CI)
+
+PPV (%)
+(95% CI)
+
+NPV (%)
+(95% CI)
+
+F1-score (%)
+(95% CI)
+
+82.05 (80.41–
+83.55)
+82.67 (81.10–
+84.24)
+96.36 (95.54–
+97.11)
+87.70 (86.38–
+89.08)
+87.26 (85.88–
+88.64)
+90.71 (89.52–
+91.84)
+
+85.28 (82.12–
+88.31)
+83.61 (80.23–
+86.81)
+98.33 (97.14–
+99.43)
+90.83 (88.21–
+93.26)
+91.94 (89.39–
+94.29)
+95.83 (93.94–
+97.46)
+
+81.10 (79.26–
+82.98)
+82.40 (80.62–
+84.20)
+95.78 (94.81–
+96.71)
+86.78 (85.24–
+88.33)
+85.89 (84.27–
+87.48)
+89.21 (87.74–
+90.66)
+
+56.85 (53.31–
+60.19)
+58.11 (54.53–
+61.57)
+87.19 (84.25–
+89.87)
+66.73 (63.31–
+70.02)
+65.54 (62.04–
+68.71)
+72.18 (68.81–
+75.47)
+
+94.97 (93.86–
+96.07)
+94.51 (93.38–
+95.67)
+99.49 (99.14–
+99.83)
+97.01 (96.14–
+97.83)
+97.33 (96.50–
+98.13)
+98.65 (98.03–
+99.20)
+
+68.22 (65.12–
+71.01)
+68.56 (65.43–
+71.44)
+92.43 (90.62–
+94.01)
+76.94 (74.23–
+79.39)
+76.53 (73.85–
+78.95)
+82.34 (79.86–
+84.46)
+
+73.54 (70.76–
+76.17)
+74.27 (71.64–
+76.90)
+78.36 (75.73–
+80.70)
+77.05 (74.42–
+79.68)
+77.05 (74.42–
+79.68)
+77.49 (74.85–
+79.97)
+
+75.32 (70.00–
+80.81)
+73.38 (67.82–
+78.87)
+71.43 (65.28–
+77.18)
+73.38 (67.72–
+79.02)
+72.08 (66.01–
+77.93)
+74.68 (68.83–
+80.16)
+
+73.02 (69.75–
+76.05)
+74.53 (71.43–
+77.65)
+80.38 (77.52–
+82.98)
+78.11 (75.15–
+81.02)
+78.49 (75.61–
+81.55)
+78.30 (75.38–
+81.18)
+
+44.79 (39.85–
+49.81)
+45.56 (40.64–
+50.93)
+51.40 (45.64–
+57.00)
+49.34 (44.04–
+54.84)
+49.33 (44.08–
+54.93)
+50.00 (44.59–
+55.37)
+
+91.06 (88.84–
+93.28)
+90.60 (88.31–
+92.89)
+90.64 (88.45–
+92.80)
+90.99 (88.79–
+93.22)
+90.63 (88.46–
+92.81)
+91.41 (89.29–
+93.48)
+
+56.17 (51.34–
+60.89)
+56.22 (51.49–
+61.12)
+59.78 (54.64–
+64.45)
+59.01 (54.08–
+63.64)
+58.58 (53.72–
+63.30)
+59.90 (55.01–
+64.69)
+
+Fig. 5  d–f ROC curves (d), calibration curves (e), and DCA curves
+(f) of the machine learning models for predicting AKI after cardiac
+surgery in the external validation set. AKI acute kidney injury, ROC
+
+receiver operating characteristic curve, DCA Decision curve analysis,
+AUC​area under receiver operating characteristic curve
+
+restrictive transfusion strategies (Hb < 7.5 g/dL) and liberal
+approches (RR 0.99, 95% CI 0.90–1.09) [17].
+Cardiopulmonary bypass (CPB) and longer CPB time
+were closely linked to an increased risk of AKI following
+cardiac surgery, involving multifactorial interactions. CPB
+activates the complement system and pro-inflammatory
+cytokines (such as IL-6 and TNF-α), exacerbating the
+inflammation via the TLR4/NF-κB pathway. Meanwhile,
+
+free hemoglobin from stored red blood cells generates
+reactive oxygen species (ROS) through the Fenton reaction, directly damaging the renal tubules [18, 19]. Our
+results also identified prolonged CPB time as a significant risk factor for CSA-AKI, consistent with previous
+research. Our previous research has demonstrated that preoperative administration of ulinastatin is associated with a
+protective effect against CSA-AKI [20], possibly through
+
+International Urology and Nephrology (2026) 58:1499–1509
+
+1507
+
+Table 4  Detailed prediction performance of 6 machine learning models in the external validation set
+Models
+
+AUC (%)
+(95% CI)
+
+External validation set
+LR
+84.00 (81.64–
+86.32)
+SVM
+84.67 (82.40–
+91.92)
+RF
+81.32 (78.7–
+83.85)
+GBDT
+78.24 (75.64–
+80.85)
+XGBoost 83.30 (80.89–
+85.61)
+ENS
+81.16 (78.74–
+83.52)
+
+Accuracy (%)
+(95% CI)
+
+Sensitivity (%)
+(95% CI)
+
+Specificity (%)
+(95% CI)
+
+PPV (%)
+(95% CI)
+
+NPV (%)
+(95% CI)
+
+F1-score (%)
+(95% CI)
+
+89.69 (88.25–
+91.14)
+76.83 (74.70–
+78.88)
+86.88 (85.26–
+88.59)
+81.52 (79.64–
+83.39)
+85.35 (83.73–
+87.05)
+86.37 (84.75–
+87.99)
+
+100.00 (100.00–
+100.00)
+78.63 (76.49–
+80.71)
+95.59 (94.55–
+96.61)
+87.65 (85.90–
+89.32)
+93.73 (92.45–
+94.89)
+95.00 (93.82–
+96.08)
+
+21.43 (16.20–
+27.5)
+64.94 (58.85–
+71.34)
+29.22 (23.29–
+35.29)
+40.91 (34.59–
+47.22)
+29.87 (23.97–
+35.82)
+29.22 (23.29–
+35.29)
+
+89.40 (87.88–
+90.91)
+93.69 (92.29–
+95.11)
+89.94 (88.39–
+91.47)
+90.70 (89.27–
+92.22)
+89.85 (88.28–
+91.41)
+89.89 (88.32–
+91.44)
+
+100.00 (100.00–
+100.00)
+31.45 (27.33–
+35.76)
+50.00 (41.05–
+58.97)
+33.33 (27.78–
+39.13)
+41.82 (34.19–
+49.49)
+46.88 (38.14–
+55.29)
+
+94.40 (93.55–
+95.24)
+85.50 (83.98–
+86.96)
+92.68 (91.69–
+93.66)
+89.18 (87.95–
+90.35)
+91.75 (90.73–
+92.78)
+92.37 (91.38–
+93.35)
+
+AUC​area under the receiver operating characteristic curve, PPV positive predictive value, NPV negative predictive value, LR logistic regression,
+SVM support vector machine, RF random forest, GBDT gradient boosting decision tree, XGBT extreme gradient boosting trees, ENS ensemble
+algorithm
+
+Fig. 6  The confusion matrix illustrates the accuracy of each machine learning models in the validation set. a Random forest; b gradient boosting
+decision tree; c extreme gradient boosting trees; d support vector machine; e logistic regression; f ensemble model
+
+activation of IKKα and inhibition of pyroptosis in renal
+tubular epithelial cells, thereby providing renoprotection,
+however, Ulinastatin is not available in the MIMIC-IV
+database, and its use is not widely generalizable outside
+of China. Prior studies have suggested that high-dose ulinastatin (1,000,000 U) administered before cardiopulmonary bypass in CABG may modestly reduce inflammation,
+shorten ventilation duration, and exert cardioprotective
+effects [21]. However, its use remains region-specific,
+
+and further multicenter studies across different regions
+are needed to validate its efficacy.
+In addition, we confirmed several well-established
+high-risk factors for CSA-AKI, including hypertension,
+diabetes, CKD, BMI, and reduced ejection fraction (EF).
+In summary, the pathogenesis of CSA-AKI is complex,
+involving inflammation, oxidative stress, renal hypoperfusion, etc. Many of these factors are modifiable and
+can guide the optimization of perioperative prevention
+
+1508
+
+International Urology and Nephrology (2026) 58:1499–1509
+
+Fig. 7  SHAP interpretation and visualization of the ENS model. a
+The importance ranking of 11 features; b, c SHPA diagram showed
+the prediction process of a patient. The point estimate of the features
+on the model output. Each point represents a single patient in the
+
+data. A red dot represents the feature with a higher SHAP value and a
+blue dot represents the feature with a lower SHAP value. The higher
+the SHAP value, the higher the risk of AKI. SHAP Shapley additive
+feature interpretation method
+
+strategies, such as individualized blood glucose management, anemia correction and early pharmacological
+intervention.
+Our study has several notable strengths. First, unlike
+many previous models that incorporate all available variables, we used Lasso regression to select the most relevant
+predictors of CSA-AKI, resulting in a more streamlined,
+efficient, and clinically applicable model. Second, by
+integrating both preoperative and intraoperative features,
+we provided a more comprehensive representation of
+the pathophysiological processes underlying CSA-AKI,
+enhancing the model's predictive accuracy. Third, we
+applied SHAP analysis to uncover the "black box" nature
+of machine learning algorithms, enabling clinicians to
+visualize and understand the impact of each feature on
+the model’s prediction.
+Despite these strengths, several limitations should be
+acknowledged. The retrospective, single-center design introduces potential selection bias and limits generalizability. The
+study population was relatively homogeneous, and the model
+lacks external validation. Future research should focus on
+validating these findings in larger, multicenter cohorts with
+diverse patient populations.
+In conclusion, machine learning algorithms, particularly
+ensemble models, provide reliable and accurate tools for predicting CSA-AKI. The integration of both preoperative and
+intraoperative variables, combined with the interpretability
+afforded by SHAP analysis, enhances the clinical utility of
+these models. Early identification of high-risk patients can
+facilitate timely implementation of preventive strategies,
+such as individualized glycemic control, anemia correction,
+and pharmacological interventions, potentially improving
+outcomes after cardiac surgery.
+
+Acknowledgements We thank the surgeons and nursing staff of the
+Department of Cardiothoracic Surgery and ICU for providing consultation and useful information at Nanjing First Hospital.
+Author contributions QS, XL and CC designed the study. QS contributed to data collection, machine learning development and manuscript preparation. MM contributed to machine learning analyses and
+manuscript editing. XD and XW contributed to data collection. XL and
+CC contributed to the study protocol and manuscript editing. All the
+authors read and approved the final manuscript.
+Funding This work was supported by the National Natural Science
+Foundation of China [grant numbers. 82170698] and the Nanjing
+Health Science and Technology Development Project [grant numbers
+YKK222206, YKK19169].
+Data availability No datasets were generated or analysed during the
+current study.
+
+Declarations
+Conflict of interest The authors declare no competing interests.
+Open Access This article is licensed under a Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License,
+which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit
+to the original author(s) and the source, provide a link to the Creative
+Commons licence, and indicate if you modified the licensed material.
+You do not have permission under this licence to share adapted material
+derived from this article or parts of it. The images or other third party
+material in this article are included in the article’s Creative Commons
+licence, unless indicated otherwise in a credit line to the material. If
+material is not included in the article’s Creative Commons licence and
+your intended use is not permitted by statutory regulation or exceeds
+the permitted use, you will need to obtain permission directly from
+the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/.
+
+International Urology and Nephrology (2026) 58:1499–1509
+
+References
+1. Neugarten J, Sandilya S, Singh B, Golestaneh L (2016) Sex
+and the risk of AKI following cardio-thoracic surgery: a metaanalysis. Clin J Am Soc Nephrol 11:2113–2122
+2. Xu X, Nie S, Liu Z, Chen C, Xu G, Zha Y, Qian J, Liu B, Han
+S, Xu A, Xu X, Hou FF (2015) Epidemiology and clinical correlates of AKI in Chinese hospitalizedadults. Clin J Am Soc
+Nephrol 10:1510–1518
+3. Lau D, Pannu N, James MT, Hemmelgarn BR, Kieser TM,
+Meyer SR, Klarenbach S (2021) Costs and consequences of
+acute kidney injury after cardiac surgery: A cohort study. J
+Thorac Cardiovasc Surg 162:880–887
+4. Elmistekawy E, McDonald B, Hudson C, Ruel M, Mesana T,
+Chan V, Boodhwani M (2014) Clinical impact of mild acute kidney injury after cardiac surgery. Ann Thorac Surg 98(2):815–822
+5. Yang Y, Ma J (2020) Mild AKI is associated with mortality of
+patients who underwent cardiopulmonary bypass surgery. Exp
+Ther Med 20:2969–2974
+6. Jhee JH, Lee S, Park Y, Lee SE, Kim YA, Kang SW, Kwon JY,
+Park JT (2019) Prediction model development of late-onset
+preeclampsia using machine learning-based methods. PLoS ONE
+14:e0221202
+7. Dinh A, Miertschin S, Young A, Mohanty SD (2019) A datadriven approach to predicting diabetes and cardiovascular disease
+with machine learning. BMC Med Inform Decis Mak 19:211
+8. Makino M, Yoshimoto R, Ono M, Itoko T, Katsuki T, Koseki A,
+Kudo M, Haida K, Kuroda J, Yanagiya R, Saitoh E, Hoshinaga
+K, Yuzawa Y, Suzuki A (2019) Artificial intelligence predicts the
+progression of diabetic kidney disease using big data machine
+learning. Sci Rep 9:11862
+9. Lee YW, Choi JW, Shin EH (2021) Machine learning model for
+predicting malaria using clinical information. Comput Biol Med
+129:104151
+10. Kellum JA, Lameire N, Group KAGW (2013) Diagnosis, evaluation, and management of acute kidney injury: a KDIGO summary
+(Part 1). Crit Care 17:204
+11. Blagus R, Lusa L (2013) Smote for high-dimensional class-imbalanced data. BMC Bioinform 14:106
+12. Amini S, Najafi MN, Karrari SP, Mashhadi ME, Mirzaei S, Tashnizi MA, Moeinipour AA, Hoseinikhah H, Aazami MH, Jafari
+M (2019) Risk factors and outcome of acute kidney injury after
+isolated CABG surgery: a prospective cohort study. Braz J Cardiovasc Surg 34:70–75
+
+1509
+13. Hu P, Chen Y, Wu Y, Song L, Zhang L, Li Z, Fu L, Liu S, Ye Z,
+Shi W, Liang X (2021) Development and validation of a model
+for predicting acute kidney injury after cardiac surgery in patients
+of advanced age. J Card Surg 36:806–814
+14. Adhikari L, Ozrazgat-Baslanti T, Ruppert M, Madushani RWMA,
+Paliwal S, Hashemighouchani H, Zheng F, Tao M, Lopes JM,
+Li X, Rashidi P, Bihorac A (2019) Improved predictive models
+for acute kidney injury with IDEA: intraoperative data embedded
+analytics. PLoS ONE 14:e0214904
+15. Karim HM, Yunus M, Saikia MK, Kalita JP, Mandal M (2017)
+Incidence and progression of cardiac surgery-associated acute
+kidney injury and its relationship with bypass and cross clamp
+time. Ann Card Anaesth 20:22–27
+16. Omiya H, Takatori M, Yunoki K, Morimatsu H (2021) Factors
+for acute kidney injury following total arch replacement and association with temperature management during cardiopulmonary
+bypass: a single-center retrospective observational study. Acta
+Med Okayama 75:585–593
+17. Peng K, McIlroy DR, Bollen BA et al (2022) Society of Cardiovascular Anesthesiologists clinical practice update for management of acute kidney injury associated with cardiac surgery.
+Anesth Analg 135(4):744–756
+18. Kulthinee S, Warhoover M, Puis L, Navar LG, Gohar EY (2024)
+Cardiac surgery-associated acute kidney injury in cardiopulmonary bypass: a focus on sex differences and preventive strategies.
+Am J Physiol Renal Physiol 327(6):F994–F1004
+19. Beurton A, Fajardie A, Rubin S, Belnou P et al (2023) Impact
+of previous REnal TRansplantation on the mid-term renal Outcome after CARdiac surgery: the RETROCAR trial. Nephrol Dial
+Transplant 38(2):463–471
+20. Huang W, Zhang H, Wang L, Zhang F et al (2024) Ulinastatin
+attenuates renal ischemia-reperfusion injury by inhibiting NLRP3
+inflammasome-triggered pyroptosis. Int Immunopharmacol
+143(Pt 1):113306
+21. Oh S, Kim JC, Choi YS, Lee WK, Lee YK, Kwak YL(2010)
+Effects of ulinastatin treatment on myocardial and renal injury in
+patients undergoing aortic valve replacement with cardiopulmonary bypass. J Cardiothorac Vasc Anesth 24(3):422–429
+Publisher's Note Springer Nature remains neutral with regard to
+jurisdictional claims in published maps and institutional affiliations.
+
+

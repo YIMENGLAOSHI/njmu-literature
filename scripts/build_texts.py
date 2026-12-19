@@ -9,8 +9,13 @@
 用法：
   python scripts/build_texts.py --file pids.txt --batch batch12
   python scripts/build_texts.py 10.3389_fcvm.2026.1864916 ...
+  python scripts/build_texts.py --pending --limit 30 --batch pdf30
+
+DOI 回验：正文入库前从 PDF 首页/前两页取 DOI，与元数据 DOI 归一化比对，
+不符则不写文件、计入 doi_mismatch（与 scripts/audit_oa.py 同一口径）。
 """
 import argparse
+import glob
 import json
 import os
 import re
@@ -22,7 +27,28 @@ TXT = os.path.join(ROOT, "critiques", "_texts")
 REPORTS = os.path.join(ROOT, "reports")
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 PHONE = re.compile(r"(?<!\d)1[3-9]\d{9}(?!\d)")
+DOI_RE = re.compile(r"10\.\d{4,9}/[^\s\"<>;,)]+", re.I)
 MIN_CHARS = 800
+
+
+def norm_doi(d):
+    d = (d or "").strip().lower()
+    d = re.sub(r"^(https?://)?(dx\.)?doi\.org/", "", d)
+    return d.rstrip(".,;:)]}")
+
+
+def pdf_doi(path):
+    """PDF 内 DOI：先看前两页，取不到再扫全文；取不到返回空串。"""
+    for args in (["-f", "1", "-l", "2"], ["-f", "1"]):
+        try:
+            t = subprocess.run(["pdftotext", *args, path, "-"],
+                               capture_output=True, timeout=60).stdout.decode("utf-8", "ignore")
+        except Exception:
+            continue
+        mo = DOI_RE.search(t)
+        if mo:
+            return norm_doi(mo.group(0))
+    return ""
 
 
 def load_papers():
@@ -88,7 +114,13 @@ def doc_type(p):
 def write_one(p, pid):
     """生成单篇文本，返回 SOURCE 取值。已被调用方复用于批判批处理。"""
     pdf = os.path.join(ROOT, p.get("pdf_path") or "")
-    body = extract(pdf) if p.get("pdf_path") and os.path.exists(pdf) else ""
+    if not (p.get("pdf_path") and os.path.exists(pdf)):
+        return "pdf-missing"
+    want = norm_doi(p.get("doi"))
+    got = pdf_doi(pdf)
+    if not want or not got or got != want:
+        return "doi_mismatch"
+    body = extract(pdf)
     fn = os.path.join(TXT, f"{pid}.txt")
     os.makedirs(TXT, exist_ok=True)
     if len(body) < MIN_CHARS:
@@ -104,20 +136,42 @@ def write_one(p, pid):
     return "pdf"
 
 
+def pending_pids(papers, limit=0):
+    """仓内 PDF 中尚未批判、也没有文本的 pid，按文件名排序。"""
+    out = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "papers", "oa", "**", "*.pdf"), recursive=True)):
+        pid = os.path.basename(f)[:-4]
+        if os.path.isdir(os.path.join(ROOT, "critiques", pid)):
+            continue
+        if os.path.exists(os.path.join(TXT, pid + ".txt")):
+            continue
+        if pid2doi(pid).lower() not in papers:
+            continue
+        out.append(pid)
+        if limit and len(out) >= limit:
+            break
+    return out
+
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("pids", nargs="*")
     ap.add_argument("--file")
     ap.add_argument("--batch", default="adhoc")
+    ap.add_argument("--pending", action="store_true", help="自动挑选尚未批判、尚无文本的 PDF")
+    ap.add_argument("--limit", type=int, default=0, help="与 --pending 合用，限制篇数")
     args = ap.parse_args()
+    papers = load_papers()
     pids = list(args.pids)
     if args.file:
         pids += [x.strip() for x in open(args.file, encoding="utf-8")
                  if x.strip() and not x.startswith("#")]
+    if args.pending:
+        pids += pending_pids(papers, args.limit)
     if not pids:
         print("未给出 pid")
         return 1
-    papers = load_papers()
     os.makedirs(TXT, exist_ok=True)
     os.makedirs(REPORTS, exist_ok=True)
     manifest = []
@@ -127,23 +181,21 @@ def main():
             print(f"{pid:38} 元数据缺失，跳过")
             manifest.append({"pid": pid, "source": "no-metadata"})
             continue
-        pdf = os.path.join(ROOT, p.get("pdf_path") or "")
         src = write_one(p, pid)
-        body_len = 0
-        fn = os.path.join(TXT, f"{pid}.txt")
-        if src == "pdf":
-            body_len = os.path.getsize(fn)
-            pages = open(fn, encoding="utf-8").read().count("\f") + 1
         if src != "pdf":
-            print(f"{pid:38} pdf-extract-failed（pdf={'有' if os.path.exists(pdf) else '无'}）")
-            manifest.append({"pid": pid, "source": src,
-                             "pdf": p.get("pdf_path"), "doc_type": doc_type(p)})
+            print(f"{pid:38} {src}")
+            manifest.append({"pid": pid, "source": src, "pdf": p.get("pdf_path"),
+                             "doc_type": doc_type(p)})
             continue
+        fn = os.path.join(TXT, f"{pid}.txt")
+        body_len = os.path.getsize(fn)
+        pages = open(fn, encoding="utf-8").read().count("\f") + 1
         print(f"{pid:38} pdf ok  bytes={body_len:7} pages={pages}  {doc_type(p)}")
         manifest.append({"pid": pid, "source": src, "bytes": body_len,
                          "pages": pages, "pdf": p.get("pdf_path"),
                          "doc_type": doc_type(p),
                          "matched": len(p.get("matched_persons") or [])})
+
     mf = os.path.join(REPORTS, f"text_supply_{args.batch}.json")
     with open(mf, "w", encoding="utf-8") as f:
         json.dump({"batch": args.batch, "n": len(manifest),

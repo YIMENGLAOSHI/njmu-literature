@@ -1,0 +1,990 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 41881971），MEDLINE 只收录期刊论文
+# TITLE: TPTE, a testis-specific PTEN family member, drives spermatogenesis via PI(4,5)P&lt;sub&gt;2&lt;/sub&gt; synthesis.
+# JOURNAL: Cell death & disease (2026)
+# DOI: 10.1038/s41419-026-08614-3
+# AFFILIATIONS: Department of Histology and Embryology, School of Basic Medical Sciences, State Key Laboratory of Reproductive Medicine and Offspring Health, Nanjing Medical University, Nanjing, China. [email-redacted]. | Department of Histology and Embryology, School of Basic Medical Sciences, State Key Laboratory of Reproductive Medicine and Offspring Health, Nanjing Medical University, Nanjing, China. [email-redacted].
+# MATCHED: 郭雪江(基础医学院/人体解剖与组织胚胎学,high); 郭雪江(生殖医学与子代健康全国重点实验室/实验室领导班子 / 研究骨干,high); 祝辉(基础医学院/组织胚胎学系,high)
+
+www.nature.com/cddis
+
+ARTICLE
+
+OPEN
+
+TPTE, a testis-speciﬁc PTEN family member, drives
+spermatogenesis via PI(4,5)P2 synthesis
+Xu Chen1,2, Tianye Wang1, Haiqian Wu1, Xiangzheng Zhang 1, Hao Chen1, Longsheng Zhang1, Yan Zhu1, Xingyu Zhang1,
+✉
+✉
+✉
+Bing Wang1, Yueshuai Guo1, Chenghao Situ1, Ying Zheng 3, Yan Li 4 , Xuejiang Guo 1 and Hui Zhu 1
+
+1234567890();,:
+
+© The Author(s) 2026
+
+Phosphatidylinositol(4,5) bisphosphate (PI(4,5)P2) is the most abundant phosphoinositides species and plays regulatory roles in
+spermatogenesis. However, the role of the phosphatases that regulate the production of PI(4,5)P2 during spermatogenesis has not
+been well studied. Here, we found that transmembrane phosphatase with tensin homology (TPTE), a testis-speciﬁc phosphatase
+and tensin homolog (PTEN) family member that catalyzes the generation of PI(4,5)P2, is important for spermatogenesis. The
+expression of TPTE is abnormally down-regulated in the testes of patients with non-obstructive azoospermia (NOA). In mouse, TPTEdeﬁciency reduced sperm count and decreased sperm motility, due to abnormal DNA double-strand break (DSB) repair in
+spermatocytes and ﬂagellar defects in spermatids. TPTE catalyzes the generation of PI(4,5)P2, inhibiting the protein kinase B/
+mammalian target of rapamycin (AKT/mTOR) signaling pathway. During spermiogenesis, TPTE regulates AKT/mTOR-dependent
+translation of negative microtubule regulator PDZ and LIM domain 1 (PDLIM1) during the development of ﬂagella. In meiosis, TPTE
+regulates the protein expression of RAD50 double strand break repair protein (RAD50), and promotes homologous recombination
+initiation. Collectively, our ﬁndings establish the important role of TPTE during spermatogenesis, providing new insights into the
+regulation of PI(4,5)P2 generation in male reproduction.
+Cell Death and Disease (2026)17:378 ; https://doi.org/10.1038/s41419-026-08614-3
+
+INTRODUCTION
+The development of germ cells into sperm is a complex process
+called spermatogenesis, involving mitosis of spermatogonia,
+meiosis of spermatocytes and spermiogenesis of spermatids [1,
+2]. During meiosis, homologous chromosomes (HR) undergo
+recombination at DNA double-strand break (DSB) sites to generate
+new combinations of alleles on chromosomes. Single-stranded
+DNA binding proteins and recombinant enzymes are recruited to
+DSB sites to promote homologous recombination [3–5]. In
+spermiogenesis, the haploid round spermatids undergo dramatic
+morphological changes, such as nuclear condensation, ﬂagellar
+assembly, and acrosomal formation, to develop into tadpoleshaped sperm [6, 7]. Defects in meiosis and/or spermiogenesis
+may cause abnormalities in sperm including reduced sperm count,
+decreased motility and sperm malformation, ultimately affecting
+male fertility [8].
+Phosphoinositides (PIPs), which account for 1% of the total
+phospholipids, are a minor component of the lipid bilayer that
+makes up the plasma membrane [9]. Phosphoinositide kinases
+and phosphatases can produce localized pools of PIPs in different
+places in the cell [10]. PI(4,5)P2 is the most abundant among all
+seven PIPs species. As a critical second messenger, it plays
+regulatory roles in diverse cellular functions including cytoskeletal
+
+linkage, regulation of ion channels, and intracellular trafﬁcking
+[9–11]. The cellular PI(4,5)P2 can be synthesized by dephosphorylation of phosphatidylinositol(3,4,5)-trisphosphate (PI(3,4,5)
+P3) [12]. However, the phosphatase that generates PI(4,5)P2 has
+not yet been well studied in spermatogenesis.
+Phosphatase and tensin homolog (PTEN), which belongs to the
+PTEN family, is a well-known PI(3,4,5)P3 phosphatase to produce
+PI(4,5)P2, and is widely expressed in various tissues [13]. PTEN
+regulates activation of primordial follicles and its deﬁciency leads
+to premature ovarian failure in female mice [14, 15]. In male germ
+cells, PTEN regulates the maintenance of spermatogonial stem
+cells, but is dispensable for the subsequent processes of meiosis
+and spermiogenesis in mice [16], which might be regulated by the
+other members of the PTEN family, transmembrane phosphatase
+with tensin homology (TPTE) or transmembrane phosphoinositide
+3-phosphatase and tensin homolog 2 (TPTE2). TPTE2 exists in
+human but not mouse [17–19]. TPTE is conserved between human
+and mouse and is speciﬁcally expressed in the testes [20]. TPTE, a
+germ cell-speciﬁc protein, contains phosphatase and C2 domains
+similar to PTEN, and additional transmembrane domains [21, 22].
+Kawai et al. showed that deﬁciency of TPTE could affect the
+distribution of PI(4,5)P2 in the mouse sperm tail, and impair mouse
+sperm hyperactivation after capacitation [23]. However, the
+
+1
+Department of Histology and Embryology, School of Basic Medical Sciences, State Key Laboratory of Reproductive Medicine and Offspring Health, Nanjing Medical University,
+Nanjing, China. 2School of Rehabilitation Science and Physical, Nanjing Normal University of Special Education, Nanjing, China. 3Department of Histology and Embryology, School
+of Medicine, Yangzhou University, Yangzhou, China. 4Department of Clinical Laboratory, Sir Run Run Hospital, Nanjing Medical University, Nanjing, China.
+✉email: [email-redacted]; [email-redacted]; [email-redacted]
+Edited by Professor Nickolai Barlev
+
+Received: 25 September 2025 Revised: 15 February 2026 Accepted: 9 March 2026
+
+Official journal of CDDpress
+
+X. Chen et al.
+
+2
+enzyme activity and function of TPTE in spermatogenesis are still
+not known.
+In this study, we demonstrated that TPTE, as a germ cell-speciﬁc
+protein, can catalyze the production of PI(4,5)P2, and deﬁciency of
+TPTE led to male subfertility, with reduced sperm count and
+motility, and increased sperm tail malformations. TPTE suppressed
+the PI(4,5)P2-mediated protein kinase B/mammalian target of
+rapamycin (AKT/mTOR) signaling pathway to participate in
+spermatogenesis. TPTE regulates RAD50 double strand break
+repair protein (RAD50) expression to initiate homologous recombination during meiosis, and prevents overtranslation of PDZ and
+LIM domain 1 (PDLIM1) in spermatids and facilitates ﬂagellar
+formation.
+RESULTS
+TPTE is a germ cell-speciﬁc functional phosphatase and
+catalyzes PI(3,4,5)P3 to produce PI(4,5)P2
+PI(4,5)P2 is the most abundant form of PIPs, and its distribution in
+testis is not known. In order to clarify the distribution of PI(4,5)P2
+in spermatogenic cells, we performed immunoﬂuorescence
+analysis of PI(4,5)P2, and co-stained Cytochrome P450 family
+11 subfamily A member 1 (CYP11A1), Vimentin (VIM), DEAD box
+helicase 4 (DDX4) and Peanut Agglutinin (PNA) as markers for
+Leydig cells, Sertoli cells, germ cells and spermatids, respectively.
+Spermatocytes are the largest DDX4 positive germ cells with large
+nuclei, and can be easily distinguished from spermatogonia in
+size. The result showed that PI(4,5)P2 was localized in the
+cytoplasm and nucleus of various testicular cells, with enrichment
+in germ cells (spermatocytes and spermatids) relative to Leydig
+cells and Sertoli cells, and the highest level in round spermatids
+(Fig. 1A, B), suggesting that PI(4,5)P2 may play important roles in
+spermatogenesis. PTEN catalyzes the production of PI(4,5)P2
+[22, 24]. The PTEN family consists of PTEN, TPTE and TPTE2.
+Evolutionary analysis revealed that PTEN was highly conserved in
+many species, from silkworm to human. TPTE exists in human,
+mouse and ﬁsh, while TPTE2 exists only in primates (Fig. 1C). In
+human [25], PTEN is widely expressed in many tissues, while TPTE
+and TPTE2 are speciﬁcally expressed in testis (Fig. 1D). Interestingly, TPTE had highest expression in testis compared with PTEN
+and TPTE2 (Fig. 1D). We analyzed the expression of Tpte by reverse
+transcription polymerase chain reaction (RT-PCR), and found that
+Tpte was also a testis-speciﬁc gene (Fig. 1E). In mouse testicular
+cells, Tpte is expressed in germ cells including spermatocytes,
+round and elongated spermatids but not somatic cells (Fig. 1F).
+Tpte may regulate the developmental processes of spermatocytes
+and spermatids.
+As a conserved testis-speciﬁc gene, Tpte may play testis-speciﬁc
+functions and be involved in male infertility. Non-obstructive
+azoospermia (NOA) is the most severe type of male infertility. We
+analyzed the testis RNA-seq data of NOA published by Tang
+et al.[26], and found that the expression of PTEN, TPTE, and TPTE2
+were all reduced in patients with NOA, with TPTE decreased most
+signiﬁcantly (Fig. 1G). To further evaluate the roles of TPTE in male
+infertility, we analyzed the RNA-seq data of Klinefelter syndrome
+(KS), Sertoli cell-only syndrome (SCO) and testicular atrophy (TA)
+published by Willems et al[27]. (Fig. 1H), and found that TPTE was
+abnormally downregulated or absent in all those testis tissues.
+Willems et al.’s pathological examination showed existence of
+germ cells in 9-47% of the seminiferous tubules in the TA samples
+(sample 1–4) [27]. The absence and decreased TPTE expression in
+the testicular tissues is ascribed not only to the reduced number of
+germ cells in the testes, but also the diminished expression in
+germ cells. These results suggested that TPTE may play important
+functions in spermatogenesis and male fertility.
+Protein tyrosine phosphatases (PTPs) are deﬁned by the active
+site signature motif HC(X)5R called the P-loop [28]. Catalysis by
+PTPs is also regulated by a conserved loop, consisting of about a
+
+dozen residues called the WPD (Trp-Pro-Asp) loop [29, 30]. TPTE,
+TPTE2 and PTEN all have a phosphatase domain (Fig. 2A), but their
+phosphatase domains have different sequences of WPD loop and
+HC(X)5R, which might affect the catalytic functions (Fig. 2B). With
+the PTP domain, TPTE is expected to catalyze the conversion of
+PI(3,4,5)P3 to PI(4,5)P2 without the need of cofactors. HEK293T, a
+widely used cell line for biochemical studies [31–33], was used to
+evaluate the catalytic function of mouse TPTE to generate PI(4,5)
+P2. We overexpressed full-length TPTE, truncated TPTE (331-664aa)
+with C-terminal region containing the phosphatase and C2
+domains, and mutated TPTE (331-664aa) (TPTE-Mut) with the
+aspartate of WPD-loop converted to alanine, and the cysteine in
+the HC(X)5R motif to serine [34] (Fig. 2C). The results showed that
+full-length TPTE was not successfully overexpressed in
+HEK293T cells (Fig. 2D). With successful TPTE (331-664aa) overexpression (Fig. 2D), we found increased production of PI(4,5)P2 as
+measured by immunoﬂuorescence (Fig. 2E-F). Meanwhile, TPTE
+was immunoprecipitated for in vitro dephosphorylation assay to
+convert PI(3,4,5)P3 to produce PI(4,5)P2. The conversion of PI(3,4,5)
+P3 to PI(4,5)P2 releases a phosphate acid, which also indicates the
+catalytic activity of the phosphatase. Malachite green test was
+used to measure the level of phosphate acid (Fig. 2G). These
+results showed that compared with the TPTE (331-664aa) group,
+less phosphate acid could be measured in the TPTE-Mut group,
+supporting the important functions of WPD-loop and HC(X)5R
+motif in catalytic function of phosphatase domain in TPTE.
+Loss of TPTE impairs sperm quantity and quality and leads to
+subfertility in male mice
+To study the in vivo function of germ cell-speciﬁc TPTE, we
+generated Tpte knockout mice using clustered regularly interspaced short palindromic repeats (CRISPR)-CRISPR-associated
+protein 9 (Cas9) technology with two single-guide RNAs.
+Genotyping PCR and DNA sequencing of the mice showed that
+the knockout mice exhibited a 32-bp deletion (Fig. 3A, B), resulting
+in frameshift mutations (Appendix Figure S1A, B). Quantitative
+real-time PCR (qRT-PCR) analysis revealed signiﬁcantly lower
+mRNA expression in the testis of knockout mice (Appendix Figure
+S1C), presumably degraded via the nonsense mediated decay
+pathway. Western blot analysis showed absence of TPTE protein
+expression in the testis of the mutated mice (Fig. 3C), indicating
+successful generation of TPTE-deﬁcient mouse model (Tpte−/−
+mice). We tested the male fertility of adult TPTE-deﬁcient mice by
+mating them with fertile adult wild-type mice (Tpte+/+ mice) for
+up to 5 months. The results showed that the average litter size of
+Tpte−/− male mice was signiﬁcantly decreased (Fig. 3D), suggesting that TPTE is important for male fertility.
+In order to explore the reasons for the decreased fertility of
+Tpte−/− male mice, we analyzed the cauda epididymis of adult
+male mice. There was no abnormality in the epididymis size and
+epididymis/body weight between Tpte+/+and Tpte−/− mice
+(Appendix Figure S2). Hematoxylin and eosin (H&E) staining of
+the cauda epididymis showed a lower sperm density (Fig. 3E). We
+further evaluated sperm parameters in the caudal epididymis. The
+result showed a signiﬁcantly reduced sperm count in Tpte−/− mice
+compared to the control mice (Fig. 3F). Functional analysis of
+Tpte−/− sperm revealed lower motility and progressive motility
+(Fig. 3G, H). The morphological analysis showed that the Tpte−/−
+sperm exhibited apparent normal head shape, but abnormally
+curled and folded tail (Fig. 3I). Statistical results consistently
+indicated a higher rate of sperm tail deformity in Tpte−/− mice
+(Fig. 3J). Therefore, TPTE plays important roles in spermatogenesis,
+affecting sperm quantity and quality.
+TPTE suppresses the expression of RAD50 to affect DSB repair
+through AKT/mTOR signaling pathway
+TPTE deﬁciency reduced sperm counts. To identify the exact stage
+at which the number of germ cells starts to decrease, we further
+Cell Death and Disease (2026)17:378
+
+X. Chen et al.
+
+3
+
+Fig. 1 Expression of PI(4,5)P2 and TPTE in testis. A Immunoﬂuorescence co-staining of PI(4,5)P2 (magenta), and CYP11A1 (Leydig cell), VIM
+(Sertoli cell), DDX4 (germ cell) or PNA (acrosome) in testicular cells. DDX4 (red) and PNA (green) was used to distinguish PNA negative
+spermatocyte and PNA positive spermatid. Nuclei were stained with Hoechst (blue). Bar, 10 μm. B The average intensity of PI(4,5)P2 in germ
+cells and various types of somatic cells (n = 30 for Leydig, n = 26 for Sertoli, n = 40 for spermatocyte, n = 22 for round spermatid, n = 23 for
+elongated spermatid; one-way ANOVA with Dunnet´s test). Sp, Spermatocytes; Rst, Round spermatids; Est, Elongated spermatids.
+C Phylogenetic tree showing the evolutionary distance between PTEN family members among different animals. D mRNA expression levels of
+PTEN family members in multiple human tissues. Expression level of Tpte mRNA in multiple mouse tissues (E) and different types of testicular
+cells (F) by RT-PCR. 18S was used as a loading control. SC, Sertoli cells; IC, Interstitial cells; SSC, Spermatogonial stem cells; Sp, Spermatocytes;
+Rst, Round spermatids; Est, Elongated spermatids. G, H Expression of PTEN family members in testis of various infertile patients (G: n = 3 for
+OA, n = 3 for NOA; H: n = 5 for OA, n = 5 for KS, n = 5 for SCO, n = 5 for TA; one-way ANOVA with Dunnet´s test). OA, obstructive azoospermia;
+NOA, non-obstructive azoospermia; KS, Klinefelter syndrome; SCO, Sertoli cell-only syndrome; TA, testis atrophy. ns, not signiﬁcant; *P < 0.05,
+**P < 0.01, ***P < 0.001.
+
+analyzed the phenotype of testis. We found no change in testis
+size or testis/body weight ratio (Appendix Figure S3A, B). Periodic
+acid-Schiff (PAS) staining showed similar thickness (Appendix
+Figure S3C) and combinations of different stages of male germ
+cells (Appendix Figure S3D) in Tpte−/− testis compared with those
+of the control group. Quantitation of different stages of germ cells
+showed that the counts started to decrease from diplotene
+spermatocytes (Fig. 4A). Abnormalities in meiosis might lead to
+apoptosis. We performed terminal deoxynucleotidyl transferase
+dUTP Nick-End Labeling (TUNEL) staining of the Tpte−/− testis. The
+counting analysis revealed signiﬁcantly increased percentage of
+lumens with apoptotic metaphase I spermatocytes in XII stage,
+and increased average number of apoptotic metaphase I
+spermatocytes per lumen in XII stage (Fig. 4B–D).
+Cell counting showed important roles of TPTE for meiotic
+progression. During meiosis, homologous recombination is a
+complex process initiated by DSB formation followed by synapsis
+of homologous chromosomes and DSB repair, and crossing over
+[35]. We evaluated synapsis of homologous chromosomes, using
+synaptonemal complex protein 1 (SCP1) and synaptonemal
+complex protein 3 (SCP3), the marker proteins of the lateral and
+Cell Death and Disease (2026)17:378
+
+central elements of synaptonemal complex. Chromosome spread
+experiments showed that SCP1 was found to be absent and not
+fully co-located with SCP3 in Tpte−/− pachytene spermatocyte,
+suggesting abnormal formation of synaptonemal complex (Fig.
+4E). Meiotic DSBs are marked by γ-H2AX at leptotene stage, and
+are repaired on autosomes during pachytene stage [36]. We
+stained γ-H2AX, and found that in Tpte+/+ pachytene spermatocytes, γ-H2AX signals were restricted to the sex chromosomes,
+whereas in Tpte−/− pachytene spermatocytes, residual γ-H2AX
+signals were still observed on the autosomes (Fig. 4F), suggesting
+that DNA repair may be abnormal. During homologous recombination, the complex of Replication Protein A 2 (RPA2) binds to and
+protects the single-stranded DNA overhangs from nucleolytic
+degradation, and recruits DNA meiotic recombinase 1 (DMC1) to
+catalyze homology search [37, 38]. We detected RPA2 and DMC1,
+and the results showed that in the control spermatocytes, the
+RPA2 (Fig. 4G) and DMC1 (Fig. 4H) foci localize at DSB sites on
+chromosome axes from leptotene stage to pachytene stage. The
+average numbers of RPA2 (Fig. 4G, I) and DMC1 (Fig. 4H, J) foci in
+Tpte−/− spermatocytes were signiﬁcantly reduced, indicating
+disrupted homologous recombination. The absence of TPTE
+
+X. Chen et al.
+
+4
+
+Fig. 2 TPTE dephosphorylated PI(3,4,5)P3 to PI(4,5)P2. A Schematic representation of the domain structures of PTEN, TPTE and TPTE2. TM,
+transmembrane segments; PBM, photobiomodulation; PDZ, PSD-95/Dlg/ZO-1 (PDZ) binding motif. B Amino acid sequence alignment of
+phosphatase domains and C2 domains of human and mouse PTEN family members. C Schematic representation of FL-TPTE, C-TPTE and TPTEMut. FL-TPTE: full-length of TPTE; C-TPTE: C-terminal region of 331-664aa; TPTE-Mut: Mutate aspartate (D) to alanine (A) in WPD-loop domain
+and cysteine (C) to serine (S) in the HC(X)5R motif. D Flag-FL-TPTE, Flag-C-TPTE and Flag-TPTE-Mut overexpressed 293 T cells were detected by
+Western blot. (E) Immunoﬂuorescence staining of PI(4,5)P2 in Flag-FL-TPTE, Flag-C-TPTE and Flag-TPTE-Mut overexpressed 293 T cells. White,
+PI(4,5)P2; blue, Hoechst. Bar, 50 μm. F The average intensity of PI(4,5)P2 in overexpressed 293 T cells (n = 9 for cell cross sections per group;
+one-way ANOVA with Dunnet´s test). G Flag-C-TPTE and Flag-TPTE-Mut reacted with PI(3,4,5)P3, and the conversion ratio of PI(3,4,5)P3 was
+calculated based on released phosphate by malachite green (n = 3, two-tailed Student’s t-test). ns, not signiﬁcant; **P < 0.01, ***P < 0.001.
+
+affects DSB repair and formation of synaptonemal complex in
+meiosis, which leads to increased apoptosis of some spermatocytes and decreased the number of round and elongated
+spermatids. This cascade of defects constitutes a reason underlying the reduction in sperm count in TPTE-deﬁcient male mice.
+PI(4,5)P2, the product of TPTE, can phosphorylate and activate the
+downstream AKT/mTOR signaling pathway. We detected phosphorylation of AKT and mTOR in testis. The results showed signiﬁcantly
+increased phosphorylation level of AKT (S473) and mTOR (S2448) in
+Tpte−/− testes without the change at their protein expression level
+(Fig. 4K–M). Piscitello et al. found that AKT overaction inhibits the
+expression of RAD50 to suppress DNA repair [39]. RAD50 is a key
+protein reported to initiate DSB repair [40, 41]. We examined protein
+expression using Western blot, and validated that the expression of
+RAD50 was reduced in Tpte−/− testis (Fig. 4N, O). Overall, the TPTE
+deﬁciency leads to down-regulate the expression of RAD50,
+abnormal DSB repair and increased spermatocyte apoptosis,
+resulting in a decrease in spermatid counts.
+TPTE affects the ﬂagellar formation during spermatid
+differentiation
+TPTE deﬁciency led to increased abnormalities of sperm tails and
+reduced motility and progressive motility. In order to ﬁnd the
+reason for sperm motility decline, we performed ultrastructure
+analysis of sperm from cauda epididymis, and found that the
+
+Tpte+/+ sperm tail had normal and orderly structure, but the
+Tpte−/− sperm tails were abnormal, with multiple tail crosssections wrapped in one cell membrane, disordered or absent
+arrangement of “9 + 2” microtubules and/or peripheral dense
+ﬁbers (Fig. 5A). We also found that many high-density particles
+were encapsulated in cell membrane without a nucleus (Fig. 5A).
+Sperm are produced in the testis and transported to the
+epididymis for maturation and storage. We analyzed the
+morphology of sperm from caput, corpus, and cauda epididymis,
+respectively. Sperm in the caput epididymis and corpus epididymis showed the same tail deformity as sperm in the cauda
+epididymis (Fig. 5B, C), suggesting that sperm malformations in
+Tpte−/− male mice may be caused by abnormal sperm formation
+in the testis. Immunoﬂuorescence staining of acetylated alphatubulin (AC-Tubulin) and outer dense ﬁber of sperm tails 2 (ODF2)
+was performed on mature sperm and elongated spermatids, and
+the results showed reduced level and discontinuous distribution
+of AC-Tubulin and ODF2 in Tpte−/− sperm and elongated
+spermatids (Fig. 5D, E). We further performed TUNEL staining,
+and observed an increased number of apoptotic elongated
+spermatids in the Tpte−/− testis (Fig. 5F, G), suggesting that some
+abnormally differentiated spermatids undergo apoptosis and
+affect the number of sperm.
+TPTE plays an important role in the ﬂagella development of
+spermatids. The absence of TPTE protein leads to decreased sperm
+Cell Death and Disease (2026)17:378
+
+X. Chen et al.
+
+5
+
+Fig. 3 Loss of TPTE damages male fertility. A Schematic diagram of targeting strategy by CRISPR/Cas9. Sanger sequencing results show a 32bp deletion in exon 2. B Genotyping conﬁrmed deletion of exons 2 in Tpte−/− mice. C Western blot analysis of testicular TPTE expression.
+GAPDH was used as an internal control. D Tpte−/− and Tpte+/+ mice were tested for fertility (n = 5, one-way ANOVA with Dunnet´s test). (E)
+Histological structure of the cauda epididymis by H&E. Bars, 50 μm. F Analysis of sperm count (n = 5, two-tailed Student’s t test). Computerassisted sperm analysis (CASA) of sperm motility (G) and progressive motility (H) (n = 5, two-tailed Student’s t test). H&E stained sperm
+morphology (I) and the statistics of sperm tail malformation (J) (n = 5, two-tailed Student’s t test). Bar, 10 μm. *P < 0.05, **P < 0.01, ***P < 0.001.
+
+count and structural defects of sperm ﬂagella, which is the cause
+of decreased sperm motility.
+TPTE regulates PDLIM1 translation by PI(4,5)P2-mediated AKT/
+mTOR pathway in ﬂagellar formation
+TPTE catalyzes the conversion of PI(3,4,5)P3 to PI(4,5)P2. As
+PI(3,4,5)P3 cannot be directly detected by commercially available
+antibody, we evaluate the changes of PI(4,5)P2 levels. The results
+showed a lower level of PI(4,5)P2 with discontinuous distribution
+in the Tpte−/− sperm ﬂagellum (Fig. 6A). In testis, PI(4,5)P2 was
+signiﬁcantly reduced in Tpte−/− spermatids (Fig. 6B), indicating
+defect in dephosphorylation of PI(3,4,5)P3 to PI(4,5)P2 in the
+absence of TPTE.
+The TPTE deﬁciency caused sperm ﬂagellar abnormalities. To
+identify proteins affecting ﬂagellar formation, we isolated round
+spermatids from testis and performed quantitative proteomics
+analysis. This analysis identiﬁed 1454 upregulated and 180 downregulated proteins in Tpte−/− round spermatids (Fig. 6C, Appendix
+Table S2) with majority of the differentially regulated proteins
+upregulated. Gene Ontology analysis of the upregulated proteins
+showed enrichment in ribosome biogenesis, regulation of microtubule cytoskeleton organization and regulation of translation (Fig.
+6D, Appendix Table S3). AKT/mTOR signaling regulate the activity
+of ribosome and protein translation. We observed increased
+expression of ribosomal protein S3 (RPS3), ribosomal protein S25
+(RPS25) and ribosomal protein L37 (RPL37) in the quantitative
+proteome data of Tpte−/− round spermatids (Fig. 6E–H), which
+Cell Death and Disease (2026)17:378
+
+might further enhance protein translation. To evaluate the
+ribosome activity, we performed ribosome peak proﬁle analysis,
+and observed increase in the polysome peak, suggesting active
+polysome translation in Tpte−/− round spermatids (Fig. 6I). In the
+upregulated proteins in Tpte−/− round spermatids, we focused on
+negative regulators of cytoskeleton, and found that the protein
+level of the microtubule negative regulators PDLIM1 in Tpte−/−
+round spermatids was increased (Fig. 6J-K). Nevertheless, we found
+that the total mRNA level of Pdlim1 exhibited no change in Tpte−/−
+round spermatids (Fig. 6L), indicating activated translation. Further
+polysome proﬁling analysis revealed the Pdlim1 mRNA in the heavy
+polysome was upregulated, indicating increased translation
+efﬁciency of PDLIM1 in Tpte−/− round spermatids (Fig. 6M).
+Collectively, these results suggested that TPTE affected protein
+translation through PI(4,5)P2-mediated AKT/mTOR signaling pathway to regulate ﬂagellum development during spermiogenesis.
+DISCUSSION
+We found that TPTE, a germ cell-speciﬁc phosphatase, can
+dephosphorylate PI(3,4,5)P3 to produce PI(4,5)P2. TPTE deﬁciency
+resulted in male subfertility, characterized by decreased sperm
+count, decreased motility and increased tail deformity. In meiosis,
+TPTE regulates RAD50 expression via AKT/mTOR pathway to affect
+DSB repair. During spermiogenesis, TPTE participates in PI
+(4,5)P2/AKT/mTOR-mediated PDLIM1 translation and regulates
+ﬂagellar development in spermatids.
+
+X. Chen et al.
+
+6
+
+Fig. 4 TPTE is involved in DSB repair in meiosis. A The distribution of the number of spermatogenic cells per tubule (n = 4, two-tailed Student’s ttest). The number of germ cells in the lumen of Ⅶ-Ⅷ stage and XI stage was calculated in 5 sections of different parts of testis. Pl, Preleptotene; Z,
+Zygotene; P, Pachytene; D, Diplotene; Rst, Round spermatid; Est, Elongated spermatid. B TUNEL staining of testis. Red, apoptotic cell; blue, Hoechst.
+Bar, 20 μm. The percentage of apoptosis lumens (C) and average number of apoptotic MI spermatocytes (D) in Ⅻ stage of testis. (n = 3, two-tailed
+Student’s t test). (E) Double immunostaining for SCP1 (green) and SCP3 (red) identiﬁes synaptonemal complexes in pachytene spermatocytes (n = 3).
+White arrow, defective synaptonemal complexes. Bar, 10 μm. (F) Chromosome spreads of pachytene spermatocytes were stained for γ-H2AX (green)
+and SCP3 (red) (n = 3). White arrow, residual γ-H2AX signals at autosomal locations. Bar, 10 μm. G, J Co-immunostaining of SCP3 (red), and RPA2 (G) or
+DMC1 (H) (green) in spermatocytes (n = 3, two-tailed Student’s t test). The average number of foci of RPA2 (I) and DMC1 (J) in each spermatocyte. Bar,
+5 μm. (K) Western blot analysis of AKT, p-AKT (Ser473), mTOR, p-mTOR (Ser2448) in Tpte+/+ and Tpte−/− testes. The quantiﬁcation of phosphorylation
+levels of AKT (L) and mTOR (M) (n = 4, two-tailed Student’s t test). Western blot (N) and quantiﬁcation results (O) of RAD50 in Tpte+/+ and Tpte−/−
+testes (n = 4, two-tailed Student’s t test). ns, not signiﬁcant, *P < 0.05, **P < 0.01, ***P < 0.001.
+
+In meiosis, we found that TPTE deﬁciency activated phosphorylation of AKT Ser473, affected DSB repair and increased apoptosis
+of spermatocytes. In spermatocytes MRE11-RAD50-NBS1 (MRN)
+complex recognizes the DNA break site and initiates homologous
+recombination to promote DSB repair [40–43]. Excessive activation
+of AKT Ser473 phosphorylation was reported to inhibit the
+expression of the MRN complex in colon cancer cells [39,
+43, 44]. We found that TPTE deﬁciency led to decrease of RAD50
+during meiosis, which might cause reduced DSB formation,
+impaired DSB end resection and meiotic defects.
+Our analysis of PI(4,5)P2 showed that it exhibits higher level in
+round spermatids, and TPTE can catalyze the dephosphorylation of
+PI(3,4,5)P3 to produce PI(4,5)P2. In Tpte−/− mice, the sperm ﬂagella
+showed different degrees of curling and folding, and electron
+microscope results showed that sperm had multiple tail cross-sections
+wrapped in the one cell membrane caused deformity of peripheral
+
+dense ﬁbers and microtubules. Kawai et al. generated TPTE-deﬁcient
+mice model through knock-in technology and demonstrated that
+PI(4,5)P2 exhibited abnormal distribution pattern affecting sperm
+capacitation in TPTE-deﬁcient mice [23]. A growing body of evidence
+suggest that membrane PI(4,5)P2 can regulate actin-binding or
+microtubule organization proteins to control the cytoskeleton
+network [11], and it can regulate F-actin polymerization to affect
+sperm hyper-activated motility in sperm capacitation [45]. Additionally, PI(4,5)P2 deﬁciency can lead to abnormality in sperm motilityrelated structures and male fertility in Drosophila [46, 47]. In mice
+lacking TPTE, we found that PI(4,5)P2 was signiﬁcantly reduced in
+spermatids, and appeared at a reduced level with uneven distribution
+in mature sperm ﬂagella. TPTE can participate in sperm ﬂagellum
+development by directly regulating the content of PI(4,5)P2.
+Spermatid differentiation requires the orderly expression of
+proteins. Our experimental results found that the absence of TPTE
+
+Cell Death and Disease (2026)17:378
+
+X. Chen et al.
+
+7
+
+Fig. 5 Morphological analysis of sperm tail abnormalities in epididymis. A Ultrastructure of Tpte+/+ and Tpte−/− sperm by transmission
+electron microscope. Blue arrow, multiple cross sections of the tail wrapped in the same cell; red arrow, misaligned or absent “9 + 2”
+microtubules and peripheral dense ﬁber; yellow arrow, high-density particles in sperm. M, mitochondrial sheath; N, nucleus; AC, acrosome;
+ODF, outer dense ﬁbers; CP, central microtubules; PD, peripheral microtubule doublets; R, residual body. Bar, 500 nm. H&E staining (B) and the
+statistics of tail malformation (C) of spermatozoa in caput, corpus and cauda epididymis (n = 3, two-tailed Student’s t test). Red arrow, tail
+malformation. Bar, 50μm. Immunoﬂuorescence staining of AC-Tubulin (red), ODF2 (magenta), PNA (green) and Hoechst (blue) in sperm from
+cauda epididymis (D) and elongated spermatids from testis (E) (n = 3). White arrow, abnormal sperm and spermatids. Bar, 20 μm. (F) TUNEL
+staining of testis. Red, apoptotic cell; blue, Hoechst; white arrow, apoptotic spermatids. Bar, 20 μm. G The average number of apoptotic
+spermatids in testis. (n = 3, two-tailed Student’s t test). *P < 0.05.
+
+prevented the dephosphorylation of PI(3,4,5)P3, leading to
+hyperphosphorylation of downstream AKT/mTOR in round spermatids, thereby activating protein translation. The homeostasis of
+ribosome is important for successful spermiogenesis. Our previous
+studies reported the translation by spermatid-speciﬁc ribosome
+(RibosomeST) is essential for sperm protein translation and male
+fertility [48]. While block of autophagic degradation of intracellular
+ribosomes in ARMC3-deﬁcient spermatids can result in spermiogenesis defects [49]. We found that Tpte−/− round spermatids
+exhibited upregulation of ribosomal proteins and most of the
+differentially regulated proteins were upregulated. And Pdlim1, a
+negative regulator of microtubules, exhibited higher level of
+translation and expression and may contribute to the defects of
+sperm ﬂagella assembly and male fertility.
+This study has some limitations. As an important gene in
+spermatogenesis, it is not known whether there are any genetic
+mutations of TPTE in infertile men. It can be evaluated by analysis
+of peripheral blood from infertile patients by whole exome
+sequencing to identify potential disease-causing mutations of
+TPTE. For the functions of TPTE, further studies are needed to
+elucidate the mechanism by which TPTE regulates the expression
+of RAD50 in spermatocytes.
+In summary, we found that germ-cell speciﬁc TPTE is important
+for male fertility and abnormally down-regulated in testis of
+infertile patients. TPTE deﬁciency can lead to decreased sperm
+count and motility, and increased tail malformation. TPTE
+catalyzes the generation of PI(4,5)P2 to inhibit the AKT/mTOR
+signaling pathway. In meiosis, TPTE regulates the expression of
+RAD50 and DSB repair. During spermiogenesis, TPTE maintains
+ribosome homeostasis to regulate ﬂagellar development. Elucidation of its function and molecular mechanism in spermatogenesis
+has the potential to facilitate the development of targeted
+treatment strategies for male infertility.
+Cell Death and Disease (2026)17:378
+
+MATERIALS AND METHODS
+Animals
+All animal experiments were approved by the Animal Experimentation
+Ethics Committee of Nanjing Medical University. Tpte knockout mice were
+generated on the C57BL6 background via Cas9/RNA-mediated gene
+targeting and were bred at the animal center of Nanjing Medical University
+(Nanjing, China). All the mice were housed under speciﬁc pathogen free
+condition with unlimited access to food and water. The constant room was
+maintained at the temperature of 22–24 °C with a light:dark cycle of 12:12.
+Tpte knockout mice (Tpte−/−) were designed as the experimental group
+and littermate wild type (Tpte+/+) mice as the control group. The Tpte gene
+was identiﬁed via PCR using the forward primer 5′-AGAACCTATACCAGACCTAGGGC-3′ and the reverse primer 5′-ATGTCCCAGGCTAGGTGGTAC3′. The primers for Actin are forward primer 5′- AGATCAAGATCATTGCTCCTCCT-3′ and reverse primer 5′- ACGCAGCTCAGTAACAGTCC3′. The PCR products were subjected to Sanger sequencing.
+
+RNA sequencing analysis
+The RNA-seq data were obtained from the published studies by Tang et al.
+(GSE190752) [26] and Willems et al. (GSE200680) [27]. Tang et al.’s data
+included testicular samples from patients with secondary idiopathic NOA [26].
+Willems et al.’s data included samples from those with adult SCO, TA (samples
+with a normal karyotype showing testicular ﬁbrosis) and KS [27]. Samples from
+patients with OA were included as controls in both studies. And all testicular
+biopsy samples were evaluated by histological examination, and sequenced by
+Illumina platforms [26, 27]. The nf-core/RNAseq (v3.14.0) pipeline [50] was used
+for data processing. Brieﬂy, raw reads were ﬁrst assessed for quality using
+FastQC (v0.12.1) and then aligned to the human reference genome (GRCh37)
+with STAR (v2.6.1 d). Transcript-level expression was quantiﬁed using Salmon
+(v1.10.1). Gene-level counts were summarized and imported into DESeq2
+(v1.44.0) in R (v4.4.1) for normalization and differential expression analysis.
+Human RNA expression data of multiple tissues were derived from the
+Wang et al.‘s report [25]. Fragments per kilo base per million mapped reads
+(FPKM) were obtained and heatmaps were used to illustrate the relative
+expression levels of genes across tissues.
+
+X. Chen et al.
+
+8
+
+Fig. 6 TPTE dephosphorylates PI(3,4,5)P3 to regulate translation in spermiogenesis. Immunoﬂuorescence analysis of PI(4,5)P2 (red), PNA
+(green) and Hoechst (blue) in sperm from caudal epididymis (A) and spermatids from testis (B) (n = 3). Bar, 20 μm. C Volcano plot of differentially
+expressed proteins in round spermatids. D GO terms enriched in upregulated proteins in Tpte−/− round spermatids. Western blot (E), and
+quantiﬁcation of RPS3 (F), RPS25 (G) and RPL37 (H) in Tpte+/+ and Tpte−/− round spermatids (n = 4, two-tailed Student’s t test). (I) The absorbance of
+ribosome proﬁles in Tpte+/+ and Tpte−/− round spermatids. Western blot (J) and quantiﬁcation (K) of PDLIM1 expression in Tpte+/+ and Tpte−/− round
+spermatids (n = 4, two-tailed Student’s t test). (L) The level of total Pdlim1 mRNA in round spermatids (n = 3, two-tailed Student’s t test). M Polysome
+distribution of Pdlim1 mRNAs in different fractions of ribosome proﬁling of round spermatids. ns, not signiﬁcant, *P < 0.05, **P < 0.01.
+
+Phylogenetic analysis
+Orthologs of PTEN family were retrieved from the National Center for
+Biotechnology Information (NCBI) Orthologs. The sequence alignment was
+performed using the MEGA11 software with the MUSCLE method, and the
+p distance < 0.7. The phylogenetic tree of PTEN family proteins from
+various species was constructed using the neighbor-joining method with a
+bootstrap of 1000 by MEGA11 software [51, 52].
+
+RNA isolation, reverse transcription polymerase chain reaction
+(RT-PCR) and quantitative real-time PCR (qRT-PCR)
+Total RNA was extracted from samples by using Trizol reagent (Invitrogen,
+15596-026) according to the manufacturer’s instructions. mRNA was reversetranscribed to cDNA using HiScript II Q Select RT SuperMix for qRT-PCR
+(Vazyme, R223). RT-PCR of cDNA was carried out using 2 × Phanta Max Master
+Mix (Vazyme, P515-01). The primers used in RT-PCR: Tpte-F1: 5′-
+
+Cell Death and Disease (2026)17:378
+
+X. Chen et al.
+
+9
+AACTGGAGTGGACTCAGCTCC-3′; Tpte-R1: 5′-TGGATATGACAAACTGCTCCCG-3′;
+Tpte-R2: 5′-TCCATCCAGAGATACAAATGGCTCT-3′; Tpte-R3: 5′-CCATAGTGTTCCATCCATGGTATTGT-3′. qRT-PCR of cDNA was carried out using Taq Pro
+Universal SYBR qPCR Master Mix (Vazyme, Q712) with ABI Q5 real-time PCR
+System (Applied Biosystems, Thermo Fisher Scientiﬁc, MA, USA). The primers
+used in qRT-PCR: Tpte (forward primer 5′-TCGAGGGGTAGCTAAGCTGT-3′;
+reverse primer 5′-TTTGTGTCGTAGCCAGTGCT-3′), 18S (forward primer 5′CGCCGCTAGAGGTGAAATTCT-3′;
+reverse
+primer
+5′-CGAACCTCCGACTTTCGTTCT-3′), Pdlim1 (forward primer 5′- ATAGGAAGTGCCCACAACCG3′; reverse primer 5′- TTGTTGGGATCCCCTTTCCC-3′). The gene expression levels
+were calculated by 2(-ΔCT).
+
+Fertility tests
+
+8–12-week-old Tpte−/− and Tpte+/+ mice were mated with fertile wild-type
+mice for at least 5 months at a 2:1(female: male) ratio. Plugs were checked
+every morning, and the number of offspring born after pregnancy was
+recorded. Analysis of the average number of offspring was considered as a
+measure of fertility.
+
+4% paraformaldehyde for 1 h, then washed three times with PBS. The
+sperm samples were sequentially blocked with 5% bovine serum albumin
+(BSA) containing 0.1% triton X-100 for 2 h at room temperature, and
+incubated overnight at 4 °C with primary antibodies. Next day, the slides
+were incubated with secondary antibodies for 1 h at room temperature.
+After being counterstained with PNA (Merck, L7381) and Hoechst 33342
+(Thermo, H1399), the slides were visualized with an LSM800 confocal
+microscope (Zeiss, Germany).
+
+Chromosome spreads
+Seminiferous tubules were cut into pieces with scissors, and incubated in
+0.4% NaCl solution. Cell suspensions were ﬁxed with ﬁxative solution (1%
+paraformaldehyde, 0.15% Triton X-100 and 0.5 M sodium borate). Samples
+were blocked with 1 × ADB (1% normal donkey serum, 0.03% BSA, and
+0.05% Triton X-100) for 1 h at room temperature and incubated with
+primary antibodies at 37 °C for 12–16 h. The next day, the samples were
+blocked with 1x ADB for 2 h at room temperature and incubated with
+secondary antibodies at 37 °C for 1.5 h. The slides were viewed under an
+LSM800 confocal microscope (Zeiss, Germany).
+
+Computer-Assisted Sperm Analysis
+Sperm were squeezed out from the cauda epididymis and incubated in
+TYH (Toyoda, Yokoyama, Hoshi) Medium (Aibei, M2050) at 37°C for 5 min.
+Sperm count, motility and progressive motility of semen samples were
+assessed by computer-assisted semen analysis (CASA) using the IVOS II
+Sperm Analyzer (Hamilton Thorne, MA, USA).
+
+Histological analysis
+
+Testes and epididymis from adult mice were ﬁxed in modiﬁed Davidson’s
+ﬂuid (30% formaldehyde, 15% ethanol, 5% glacial acetic acid, and 50%
+distilled H2O). The tissues were dehydrated with a gradient alcohol and
+embedded in parafﬁn and cut into 5 µm sections. Periodic acid-Schiff (PAS)
+(Biochannel, BP-DL031) and hematoxylin-eosin (H&E) (Biochannel, BPDL001) staining were performed on sections according to the manufacturer’s protocol. Sperm from the caput epididymis, corpus epididymis, and
+cauda epididymis were transferred to slides and air-dried naturally. After
+ﬁxation with 4% paraformaldehyde, sperm morphology was observed by
+H&E staining. The morphological structure of the tissue was observed
+under a microscope (Nikon, Tokyo, Japan).
+
+Quantiﬁcation of spermatogenic cells
+
+To quantify spermatogenic cells, ﬁve sections were randomly selected from
+each testicular tissue sample and stained with PAS, and the stages of
+seminiferous tubules were determined according to the literature [53].
+Seminiferous tubules with a round lumen morphology at stages Ⅶ–Ⅷ and
+XI were selected for analysis. The pachytene spermatocytes, preleptotene
+spermatocytes, and round spermatids in stages VII–VIII were counted. The
+zygotene spermatocytes, diplotene spermatocytes, and elongated spermatids in stage XI were counted. Based on the statistical data, the average
+number of spermatogenic cells per seminiferous tubule was calculated.
+
+Electron microscopy
+
+Sperm samples isolated from cauda epididymis were ﬁxed in 2.5%
+glutaraldehyde overnight. Transmission electron microscopy was performed
+by the Electron Microscopy Laboratory of Nanjing Medical University. Brieﬂy,
+the sperm were post-ﬁxed with 2% OsO4 and embedded in acrylate resin.
+Samples were stained with uranyl acetate and lead citrate and observed under
+a JEM-1010 transmission electron microscope (JEOL, Tokyo, Japan).
+
+Terminal deoxynucleotidyl transferase dUTP Nick-End
+Labeling (TUNEL) assay
+For the analysis of apoptosis during spermatogenesis, TUNEL assay was
+performed on testicular parafﬁn sections from 8-week-old male mice using the
+TUNEL BrightRed Apoptosis Detection Kit (Vazyme, A113-01). The procedures
+were carried out according to the manufacturer’s instructions. Fluorescence
+was detected using an LSM800 confocal laser scanning microscope (Zeiss,
+Oberkochen, Germany). A minimum of 100 seminiferous tubules were counted
+per testis (5 sections/testis) and three animals were examined.
+
+Immunoﬂuorescence
+Elongated spermatids from the testis and sperm from the cauda
+epididymis were spread onto microscope slides to air-dried and ﬁxed in
+
+Cell Death and Disease (2026)17:378
+
+Protein extraction and Western blotting
+Proteins from cultured cells and testicular tissues were extracted using
+RIPA lysis buffer (Beyotime, P0013C) containing 1% protease and
+phosphatase inhibitors (NCM Biotech, P002). The protein samples were
+mixed with loading buffer and boiled for 5 min. The denatured proteins
+were separated by 10% or 12% SDS-polyacrylamide gels and transferred
+onto nitrocellulose membranes (Bio-Rad, 1620177). The membranes were
+blocked with 5% BSA (Beyotime, ST205) for 2 h at room temperature and
+then incubated overnight with the primary antibody at 4 °C. The next day,
+the membranes were washed and incubated for 1 h with horseradish
+peroxidase-conjugated secondary antibodies. The signals were detected
+by a Bio-Rad gel imaging system. The gray values of the bands were
+analyzed by ImageJ software. The antibodies used are listed in Appendix
+Table S1.
+
+Cell culture and plasmid transfection
+HEK293T cells were cultured in Dulbecco’s modiﬁed Eagle’s medium
+(DMEM) (Biochannel, BC-M-032) supplemented with 10% fetal bovine
+serum (FBS) (Biochannel, BC-SE-FBS01), 1% penicillin–streptomycin solution (Biochannel, BC-CE-007) at 37 °C in a humidiﬁed 5% CO2 incubator.
+The coding sequence of target protein was PCR-ampliﬁed from a mouse
+testis cDNA pool, and the PCR products were puriﬁed using the FastPure
+Gel DNA Extraction Mini Kit (Vazyme, DC301-01). The PCR products were
+cloned into the pcDNA3.1(+) plasmid with a Flag tag using ClonExpress II
+one-step cloning kit (Vazyme, C115-01). Point mutation plasmids were
+constructed using the Mut Express II Fast Mutagenesis Kit (Vazyme, C21401). For plasmids transfection, HEK293T cells were transfected with the
+plasmid using ExFect Transfection Reagent (T101-01) and cultured for 3648 h.
+
+Immunoﬂuorescence staining of PI(4,5)P2
+
+Cells were ﬁxed with 3% glutaraldehyde for 3 h on ice. All subsequent
+steps were performed either on ice or at 4 °C. After ﬁxation, the samples
+were rinsed thrice with 50 mM NH4Cl (Beyotime, ST2030-100g) in PBS and
+blocked for 4 h with 0.5% saponin (Beyotime, ST2618-5g), 5% normal goat
+serum (Sangon Biotech, E510009) and 50 mM NH4Cl in NaGB (20 mM
+PIPES-NaOH, 137 mM sodium glutamate, 2 mM MgCl2, 1 mg/mL BSA). This
+blocking solution was then removed and replaced with anti-PtdIns(4,5)P2
+antibody 2C11 (Echelon Biosciences, Z-P045) overnight at 4 °C. Next day,
+the slides were incubated with secondary antibodies for 1 h at room
+temperature, and visualized using an LSM800 confocal microscope (Zeiss,
+Germany). To measure the level of PI(4,5)P2 in HEK293T cells, the ﬁelds of
+view were randomly selected and photographed under identical conditions. The signal intensity was analyzed using Image J.
+
+Malachite Green Assay
+In vitro lipid and protein phosphatase assays were performed with a
+malachite green phosphatase assay kit (Echelon Biosciences, K-1500) to
+measure TPTE activity. Following the manufacturer’s instructions, C-TPTE or
+TPTE-Mut proteins were immunoprecipitated from the transfected cell
+lines with Anti-Flag Magnetic Beads (Beyotime, P2115) for overnight at
+4 °C. The protein-bound beads were washed three times with 1×TBS and
+
+X. Chen et al.
+
+10
+twice with reaction buffer (1 × TBS, 10 mM DTT). The beads were incubated
+with the respective 1 mM PI(3,4,5)P3 (Echelon Biosciences, P-3908) in a
+reaction buffer at a 25 μl scale for 1 h at 37°C. Malachite green solution was
+then added to terminate the enzyme reaction and incubated for 20 min at
+room temperature. The released phosphate was quantiﬁed by measuring
+absorption spectrum at 620 nm using a microplate reader (TD-20/20,
+Turner Designs, CA, USA) and the amount converted to free phosphate was
+calculated.
+
+Separation of mouse testicular cells
+Testes were decapsulated and digested with collagenase IV digestion
+solution (Gibco, 17104-019) in DMEM (Gibco, 11995073) for 15 min at 37 °C.
+The seminiferous tubules were obtained by leaving the sample on ice for
+5 min. Collect the supernatant, and then the interstitial cells will be
+obtained by centrifugation at 800 × g for 5 min. Digest the seminiferous
+tubules with 0.25% trypsin including 1 mg/mL DNase I (Gibco, 25200072)
+for 10 min. The digestion was terminated by adding DMEM with 10% FBS,
+and the single-cell suspensions were washed twice with DMEM solution.
+Single-cell suspension was cultured in DMEM/F12 (Thermo, A4192001)
+supplemented with 10% FBS (Biochannel, BC-SE-FBS01), 1%
+penicillin–streptomycin solution (Biochannel, BC-CE-007) at 37 °C in a
+humidiﬁed 5% CO2 incubator. Change the culture medium every 24 h, and
+Sertoli cells adhering to the bottom of the dish were collected.
+Spermatogonia were isolated from postnatal day 8 mouse testes through
+STA-PUT method [54]. Single-cell suspensions were further loaded into a cell
+separation apparatus (ProScience Inc. Toronto, Canada) and followed by
+2–4% BSA gradient. After the cells have settled for 2 h, the target cell fraction
+was collected. Spermatocytes, round spermatids and elongated spermatids
+were isolated from adult mouse testes and collected by using the JE-5.0
+elutriator systems (Beckman, CA, UAS) according to the manufacturer’s
+instruction [55]. In brief, the entire instrument was rinsed with EKRB buffer
+(120.1 mM NaCl, 4.8 mM KCl, 25.2 mM NaHCO3, 1.2 mM KH2PO4, 1.2 mM
+MgSO4, 1.3 mM CaCl2, 11 mM glucose), then the cell suspension was slowly
+injected into the pump to 13.5 mL/min and set the rotor at 2800 × g. After
+350 mL of liquid is collected to obtain elongated spermatids, speed up the
+ﬂow rate to 31.3 mL/min, and continue to collect 150 mL cell suspension to
+obtain round spermatids. Set the rotor at 2800 × g and the ﬂow rate to
+40 mL/min to collect the spermatocytes. Immunoﬂuorescence analyzed at
+least 200 cells and detected purity above 80%.
+
+High-pH reverse-phase fractionation
+For protein quantiﬁcation, TMT-labeled peptide mixture was fractionated
+using ACQUITY UPLC M-Class with XBridge BEH C18 column
+(300 μm × 150 mm, 1.7 μm; 130 Å, Waters). A 128 min gradient (3% buffer
+B for 14 min, 3–8%B for 1 min, 8–29%B for 71 min, 29–41% B for 12 min,
+41–100% B for 1 min, 100% buffer B for 8 min, 100–3% B for 1 min,
+followed by 20 min at 3% B) was employed with buffer A (20 mM
+ammonium formate, pH 10) and buffer B (100% ACN). 30 fractions were
+collected using nonadjacent pooling scheme and then dried with a
+SpeedVac concentrator (Labconco, MO, USA).
+
+Mass spectrometry analysis
+Testicular cells were extracted by protein extraction buffer (8 M urea,
+75 mM NaCl, 50 mM Tris, pH 8.2, 1% EDTA-free protease inhibitor, 1 mM
+NaF, 1 mM β-glycerophosphate, 1 mM sodium orthovanadate, 10 mM
+sodium pyrophosphate), followed by reduction, digestion, and desalting.
+Peptides were resuspended in 0.1% formic acid and analyzed with an LTQ
+Orbitrap Fusion Lumos mass spectrometer (Thermo Finnigan) coupled to
+the Easy-nLC 1200. A 95-min linear gradient (3% to 5% buffer B for 5 s, 5%
+to 15% buffer B for 40 min, 15% to 28% buffer B for 34.8 min, 28% to 38%
+buffer B for 12 min, 30% buffer to 100% buffer B for 5 s, and to 100% buffer
+B for 8 min) was applied at 300 nl/min. The Orbitrap Fusion Lumos was
+conﬁgured with a resolution of 60 K for MS1 and 15 K for MS/MS, and the
+data were acquired by Xcalibur 4.3.73.11 (Thermo Fisher Scientiﬁc).
+All raw ﬁles were searched with MaxQuant software (Version 2.2.0.0) using
+mouse protein sequences obtained from the Universal Protein Resource
+database (UniProt). Both the protein and peptide FDR cut-off was set to 0.01.
+The corrected TMT reporter intensities were used for TMT-based protein
+quantiﬁcation. Statistical signiﬁcance was determined using the unpaired
+two-tailed Student’s t test. A protein with P value < 0.05 and fold change > 2
+was considered signiﬁcantly differentially expressed. Then, signiﬁcantly
+upregulated proteins were run using the functional annotation tool of the
+Database for Annotation, Visualization, and Integrated Discovery (DAVID).
+
+Sucrose Density Gradient Centrifugation
+
+Round spermatids were washed with ice cold PBS and lysed with 300 μl of
+polysome lysis buffer (100 mM KCl, 2 mM MgCl2, 10% glycerol, 50 mM
+HEPES, 0.1% Triton X-100, 1 mM DTT, 20 U/mL RNase inhibitor (Promega,
+N2511), 1×cocktail (Thermo, 87785) and 100 mg/mL cycloheximide). After
+lysis of the cells by gently blowing, cell debris was removed by
+centrifugation (10,000 × g, 15 min, 4 °C). The supernatant was then layered
+onto a 13.2 mL linear sucrose gradient 15%–55% (w/v), supplemented with
+100 mM NaCl, 5 mM MgCl2, 10 mM Tris-HCl (pH 7.5) and 1 mM DTT and
+centrifuged (26 000 ×g, 2.5 h, 4 °C) using a Beckman SW41Ti rotor
+(Beckman). Approximately 30 fractions from each condition were collected
+using a gradient station (Biocomp, Canada) with continuous measurement
+of absorbance at 254 nm.
+
+Statistical analysis
+Statistical analysis were evaluated using Graphpad Prism 10. The data are
+presented as the mean ± standard deviation (SD) of at least three
+biological and technical triplicates tests. For multi-group comparison, such
+as gene expression data, intensity of PI(4,5)P2 and fertility analysis, one-way
+ANOVA followed by Dunnet’s multiple comparison test was used. For
+comparison between two groups, including spermatogenic cell counts,
+Western blot quantiﬁcation data, and sperm parameters by Computer
+Assisted Sperm Analysis, two-tailed Student’s t test was used. P < 0.05 was
+considered signiﬁcant.
+
+DATA AVAILABILITY
+All the raw data of proteomics are available in supplementary information.
+
+REFERENCES
+1. Kubota H, Brinster RL. Spermatogonial stem cells. Biol Reprod. 2018;99:52–74.
+2. Walker WH. Regulation of mammalian spermatogenesis by miRNAs. Semin Cell
+Dev Biol. 2022;121:24–31.
+3. Baudat F, Imai Y, de Massy B. Meiotic recombination in mammals: localization and
+regulation. Nat Rev Genet. 2013;14:794–806.
+4. Zainu A, Dupaigne P, Bouchouika S, Cau J, Clément JAJ, Auffret P, et al. FIGNL1FIRRM is essential for meiotic recombination and prevents DNA damageindependent RAD51 and DMC1 loading. Nat Commun. 2024;15:7015.
+5. Ishiguro KI. Mechanisms of meiosis initiation and meiotic prophase progression
+during spermatogenesis. Mol Aspects Med. 2024;97:101282.
+6. Dunleavy JEM, O’Bryan MK, Stanton P, O’Donnell L. The cytoskeleton in spermatogenesis. Reproduction. 2019;157:R53–R72.
+7. Varuzhanyan G, Chan DC. Mitochondrial dynamics during spermatogenesis. J Cell
+Sci. 2020;133:jcs23593.
+8. Piechka A, Sparanese S, Witherspoon L, Hach F, Flannigan R. Molecular
+mechanisms of cellular dysfunction in testes from men with non-obstructive
+azoospermia. Nat Rev Urol. 2024;21:67–90.
+9. Finkelstein S, Gospe SM 3rd, Schuhmann K, Shevchenko A, Arshavsky VY, Lobanova ES. Phosphoinositide proﬁle of the mouse retina. Cells. 2020;9:1417.
+10. Posor Y, Jang W, Haucke V. Phosphoinositides as membrane organizers. Nat Rev
+Mol Cell Biol. 2022;23:797–816.
+11. Huang CL. Complex roles of PIP2 in the regulation of ion channels and transporters. Am J Physiol Renal Physiol. 2007;293:F1761–F1765.
+12. Mandal K. Review of PIP2 in cellular signaling, functions and diseases. Int J Mol
+Sci. 2020;21:8342.
+13. Glaviano A, Foo ASC, Lam HY, Yap KCH, Jacot W, Jones RH, et al. PI3K/AKT/mTOR
+signaling transduction pathway and targeted therapies in cancer. Mol Cancer.
+2023;22:138.
+14. Reddy P, Liu L, Adhikari D, Jagarlamudi K, Rajareddy S, Shen Y, et al. Oocytespeciﬁc deletion of Pten causes premature activation of the primordial follicle
+pool. Science. 2008;319:611–3.
+15. Jagarlamudi K, Liu L, Adhikari D, Reddy P, Idahl A, Ottander U, et al. Oocytespeciﬁc deletion of Pten in mice reveals a stage-speciﬁc function of PTEN/PI3K
+signaling in oocytes in controlling follicular activation. PLoS One. 2009;4:e6186.
+16. Zhou W, Shao H, Zhang D, Dong J, Cheng W, Wang L, et al. PTEN signaling is
+required for the maintenance of spermatogonial stem cells in mouse, by regulating the expressions of PLZF and UTF1. Cell Biosci. 2015;5:42.
+17. Wu Y, Dowbenko D, Pisabarro MT, Dillard-Telm L, Koeppen H, Lasky LA. PTEN 2, a
+Golgi-associated testis-speciﬁc homologue of the PTEN tumor suppressor lipid
+phosphatase. J Biol Chem. 2001;276:21745–53.
+18. Guipponi M, Yaspo ML, Riesselman L, Chen H, De Sario A, Roizès G, et al. Genomic
+structure of a copy of the human TPTE gene which encompasses 87 kb on the
+short arm of chromosome 21. Hum Genet. 2000;107:127–31.
+
+Cell Death and Disease (2026)17:378
+
+X. Chen et al.
+
+11
+19. Guipponi M, Tapparel C, Jousson O, Scamuffa N, Mas C, Rossier C, et al. The murine
+orthologue of the Golgi-localized TPTE protein provides clues to the evolutionary
+history of the human TPTE gene family. Hum Genet. 2001;109:569–75.
+20. Tapparel C, Reymond A, Girardet C, Guillou L, Lyle R, Lamon C, et al. The TPTE
+gene family: cellular expression, subcellular localization and alternative splicing.
+Gene. 2003;323:189–99.
+21. Okamura Y, Kawanabe A, Kawai T. Voltage-sensing phosphatases: biophysics,
+physiology, and molecular engineering. Physiol Rev. 2018;98:2097–131.
+22. Masson GR, Williams RL. Structural mechanisms of PTEN regulation. Cold Spring
+Harb Perspect Med. 2020;10:a036152.
+23. Kawai T, Miyata H, Nakanishi H, Sakata S, Morioka S, Sasaki J, et al. Polarized
+PtdIns(4,5)P2 distribution mediated by a voltage-sensing phosphatase (VSP)
+regulates sperm motility. Proc Natl Acad Sci USA. 2019;116:26020–8.
+24. Ngeow J, Eng C. PTEN in hereditary and sporadic cancer. Cold Spring Harb
+Perspect Med. 2020;10:a036087.
+25. Wang D, Eraslan B, Wieland T, Hallström B, Hopf T, Zolg DP, et al. A deep proteome and transcriptome abundance atlas of 29 healthy human tissues. Mol Syst
+Biol. 2019;15:e8503.
+26. Tang D, Li K, Lv M, Xu C, Geng H, Wang C, et al. Altered mRNAs proﬁles in the
+testis of patients with “secondary idiopathic non-obstructive azoospermia. Front
+Cell Dev Biol. 2022;10:824596.
+27. Willems M, Olsen C, Caljon B, Vloeberghs V, De Schepper J, Tournaye H, et al.
+Transcriptomic differences between ﬁbrotic and non-ﬁbrotic testicular tissue
+reveal possible key players in Klinefelter syndrome-related testicular ﬁbrosis. Sci
+Rep. 2022;12:21518.
+28. Zinovjev K, Guénon P, Ramos-Guzmán CA, Ruiz-Pernía JJ, Laage D, Tuñón I.
+Activation and friction in enzymatic loop opening and closing dynamics. Nat
+Commun. 2024;15:2490.
+29. Shen R, Crean RM, Olsen KJ, Corbella M, Calixto AR, Richan T, et al. Insights into
+the importance of WPD-loop sequence for activity and structure in protein tyrosine phosphatases. Chem Sci. 2022;13:13524–40.
+30. Shen R, Crean RM, Johnson SJ, Kamerlin SCL, Hengge AC. Single residue on the
+WPD-Loop affects the pH dependency of catalysis in protein tyrosine phosphatases. JACS Au. 2021;1:646–59.
+31. Jha KN, Coleman AR, Wong L, Salicioni AM, Howcroft E, Johnson GR. Heat shock
+protein 90 functions to stabilize and activate the testis-speciﬁc serine/threonine
+kinases, a family of kinases essential for male fertility. J Biol Chem. 2013;288:16308–20.
+32. Wei BH, Zhao Z, Qi HY, Li ZF, Yang WX, Hao SL. PIWIs Regulate Spermatogonia
+Self-Renewal and Differentiation by Wnt/β-Catenin Signaling Pathway in Eriocheir sinensis. Biology. 2025;14:1440.
+33. Zeng Y, Shi J, Xu S, Shi R, Wu T, Li H, Xue X, Zhu Y, Chen B, Sang Q, Wang L. Biallelic mutations in MOS cause female infertility characterized by preimplantation
+embryonic arrest. Hum Reprod. 2022;37:612–20.
+34. Tiganis T, Bennett AM. Protein tyrosine phosphatase function: the substrate
+perspective. Biochem J. 2007;402:1–15.
+35. Payero L, Alani E. Crossover recombination between homologous chromosomes
+in meiosis: recent progress and remaining mysteries. Trends Genet.
+2025;41:47–59.
+36. Hamer G, Roepers-Gajadien HL, van Duyn-Goedhart A, Gademan IS, Kal HB, van
+Buul PP, et al. DNA double-strand breaks and gamma-H2AX signaling in the
+testis. Biol Reprod. 2003;68:628–34.
+37. Shi B, Xue J, Yin H, Guo R, Luo M, Ye L, et al. Dual functions for the ssDNA-binding
+protein RPA in meiotic recombination. PLoS Genet. 2019;15:e1007952.
+38. Slotman JA, Paul MW, Caroﬁglio F, de Gruiter HM, Vergroesen T, Koornneef L, et al.
+Super-resolution imaging of RAD51 and DMC1 in DNA repair foci reveals dynamic
+distribution patterns in meiotic prophase. PLoS Genet. 2020;16:e1008595.
+39. Piscitello D, Varshney D, Lilla S, Vizioli MG, Reid C, Gorbunova V, et al. AKT
+overactivation can suppress DNA repair via p70S6 kinase-dependent downregulation of MRE11. Oncogene. 2018;25:427–38.
+40. Tang Z, Liang Z, Zhang B, Xu X, Li P, Li L, et al. MRE11 is essential for the longterm viability of undifferentiated spermatogonia. Cell Prolif. 2024;57:e13685.
+41. Zhang B, Tang Z, Li L, Lu LY. NBS1 is required for SPO11-linked DNA doublestrand break repair in male meiosis. Cell Death Differ. 2020;27:2176–90.
+42. Shao B, Guo Y, Wang L, Zhou Q, Gao T, Zheng B, et al. Unraveling the proteomic
+proﬁle of mice testis during the initiation of meiosis. J Proteomics. 2015;120:35–43.
+43. Liu Y, Lin Z, Yan J, Zhang X, Tong MH. A Rad50-null mutation in mouse germ cells
+causes reduced DSB formation, abnormal DSB end resection and complete loss
+of germ cells. Development. 2024;151:dev202312.
+44. Qiu L, Li R, Wang Y, Lu Z, Tu Z, Liu H. PTEN inhibition enhances sensitivity of
+ovarian cancer cells to the poly (ADP-ribose) polymerase inhibitor by suppressing
+the MRE11-RAD50-NBN complex. Br J Cancer. 2024;131:577–88.
+45. Finkelstein M, Megnagi B, Ickowicz D, Breitbart H. Regulation of sperm motility by
+PIP2(4,5) and actin polymerization. Dev Biol. 2013;381:62–72.
+
+Cell Death and Disease (2026)17:378
+
+46. Fabian L, Wei HC, Rollins J, Noguchi T, Blankenship JT, Bellamkonda K, et al.
+Phosphatidylinositol 4,5-bisphosphate directs spermatid cell polarity and exocyst
+localization in Drosophila. Mol Biol Cell. 2010;21:1546–55.
+47. Brill JA, Yildirim S, Fabian L. Phosphoinositide signaling in sperm development.
+Semin Cell Dev Biol. 2016;59:2–9.
+48. Li H, Huo Y, He X, Yao L, Zhang H, Cui Y, et al. A male germ-cell-speciﬁc ribosome
+controls male fertility. Nature. 2022;612:725–31.
+49. Lei Y, Zhang X, Xu Q, Liu S, Li C, Jiang H, et al. Autophagic elimination of
+ribosomes during spermiogenesis provides energy for ﬂagellar motility. Dev Cell.
+2021;56:2313–2328.e7.
+50. Ewels PA, Peltzer A, Fillinger S, Patel H, Alneberg J, Wilm A, et al. The nf-core
+framework for community-curated bioinformatics pipelines. Nat Biotechnol.
+2020;38:276–8.
+51. Chen Y, Zhang X, Jiang J, Luo M, Tu H, Xu C, et al. Regulation of Miwi-mediated mRNA
+stabilization by Ck137956/Tssa is essential for male fertility. BMC Biol. 2023;21:89.
+52. Yang Z, Zhang C, Luo P, Ye M, Gong Q, Mei B. Genetic variability of E6 and E7
+genes of human papillomavirus type 58 in Jingzhou, Hubei Province of central
+China. Virol J. 2022;19:71.
+53. Ahmed EA, de Rooij DG. Staging of mouse seminiferous tubule cross-sections.
+Methods Mol Biol. 2009;558:263–77.
+54. Bryant JM, Meyer-Ficca ML, Dang VM, Berger SL, Meyer RG. Separation of spermatogenic cell types using STA-PUT velocity sedimentation. J Vis Exp. 2013;80:50648.
+55. Barchi M, Geremia R, Magliozzi R, Bianchi E. Isolation and analyses of enriched
+populations of male mouse germ cells by sedimentation velocity: the centrifugal
+elutriation. Methods Mol Biol. 2009;558:299–321.
+
+ACKNOWLEDGEMENTS
+This work was supported by grants from the National Natural Science Foundation of
+China (82530053, 82271636, 82221005, 82401871, 82371606, 82371623, 32300716).
+
+AUTHOR CONTRIBUTIONS
+YL, XG, and HZ conceived, designed and supervised the project; XC, WT, HW, XiangZ,
+HC, LZ, YZ, and YG performed experiments; XC, WT, HW, HC, LZ, and YZ collected
+data; XC, XiangZ, XinZ, BW, YG, CS, and YZ analyzed data; XC, WT, HW, HC, LZ, YL, XG,
+and HZ drafted and revised the manuscript. All authors read and approved the ﬁnal
+version of the manuscript.
+
+COMPETING INTERESTS
+The authors declare no competing interests.
+
+ADDITIONAL INFORMATION
+Supplementary information The online version contains supplementary material
+available at https://doi.org/10.1038/s41419-026-08614-3.
+Correspondence and requests for materials should be addressed to Yan Li,
+Xuejiang Guo or Hui Zhu.
+Reprints and permission information is available at http://www.nature.com/
+reprints
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims
+in published maps and institutional afﬁliations.
+
+Open Access This article is licensed under a Creative Commons
+Attribution 4.0 International License, which permits use, sharing,
+adaptation, distribution and reproduction in any medium or format, as long as you give
+appropriate credit to the original author(s) and the source, provide a link to the Creative
+Commons licence, and indicate if changes were made. The images or other third party
+material in this article are included in the article’s Creative Commons licence, unless
+indicated otherwise in a credit line to the material. If material is not included in the
+article’s Creative Commons licence and your intended use is not permitted by statutory
+regulation or exceeds the permitted use, you will need to obtain permission directly
+from the copyright holder. To view a copy of this licence, visit http://
+creativecommons.org/licenses/by/4.0/.
+
+© The Author(s) 2026
+
+

@@ -1,0 +1,2926 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 41936590），MEDLINE 只收录期刊论文
+# TITLE: OGT mediates O-GlcNAcylation of MEIS2 and affects palatal osteogenic development.
+# JOURNAL: International journal of oral science (2026)
+# DOI: 10.1038/s41368-026-00431-w
+# AFFILIATIONS: Department of Orthodontics, The Affiliated Stomatological Hospital of Nanjing Medical University, Nanjing, China. | State Key Laboratory Cultivation Base of Research, Prevention and Treatment for Oral Diseases, Nanjing Medical University, Nanjing, China. | Jiangsu Province Engineering Research Center of Stomatological Translational Medicine, Nanjing, China.
+# MATCHED: 夏阳(南京医科大学附属口腔医院（江苏省口腔医院）/口腔修复科,high)
+
+International Journal of Oral Science
+
+ARTICLE
+
+www.nature.com/ijos
+
+OPEN
+
+OGT mediates O-GlcNAcylation of MEIS2 and affects palatal
+osteogenic development
+Zhongyin Zhang1,2,3, Zerui Shan1,2,3, Xinyu Chen1,2,3, Yu Xia1,2,3, Li Meng4, Yuxin Zhang1,2,3, Caihong Wu1,2,3, Lichan Yuan1,2,3 ✉ and
+Junqing Ma1,2,3,5,6 ✉
+
+1234567890();,:
+
+Post-translational modiﬁcations (PTMs) have been gradually elucidated in congenital malformations such as cleft palate. Among
+them, O-GlcNAcylation as a dynamic PTM of proteins regulates various critical biological processes including transcription,
+translation, and cell fate determination. In this study, a substantial decline in O-linked β-D-N-acetylglucosamine (O-GlcNAc) levels
+was detected within the palatine plates of all-trans retinoic acid (atRA)-induced cleft palate mice. The role of O-GlcNAc transferase
+(OGT), the sole enzyme responsible for catalyzing O-GlcNAcylation, was investigated in the process of palatal development. In a
+zebraﬁsh model, the loss of O-GlcNAc resulted in an elevated prevalence of cleft palate and compromised palatal bone formation.
+Mechanistically, O-GlcNAcylation of myeloid ecotropic viral integration site 2 (MEIS2), which is mediated by OGT, was found to
+maintain osteogenic homeostasis by modulating its protein stability through inhibition of ubiquitination. Notably, the serine 237
+residue (Ser237) was identiﬁed as a critical site for MEIS2 O-GlcNAcylation. Together, the present study uncovers the important
+function of MEIS2 O-GlcNAcylation in palatal bone development and establishes a novel theoretical framework for understanding
+the regulatory network of palatal development. This ﬁnding may provide novel avenues for the future diagnosis and prevention of
+cleft palate.
+International Journal of Oral Science (2026)18:32
+
+INTRODUCTION
+As the most prevalent congenital deformity in the oral and
+maxillofacial region, cleft lip and palate (CLP) represents the most
+common craniofacial birth defect of human beings.1,2 Its incidence
+varies across different populations and is relatively higher in Asian
+and Indigenous American populations and lower in African
+populations.3 Congenital cleft palate can be classiﬁed into
+syndromic and non-syndromic types based on whether it is
+accompanied by other deformities.4 Non-syndromic cleft palate,
+which constitutes 80% of all congenital cleft palate cases,
+manifests as an isolated malformation. In line with the embryogenesis and etiology of syndromic cleft palate or non-syndromic
+cleft lip, those of non-syndromic cleft palate involve multiple
+stages and factors resulting from the interplay of genetic and
+environmental inﬂuences,5 such as hyperglycemia and Benzo[a]
+pyrene which serve as contributing factors to palatal developmental abnormalities. It is hypothesized that disruptions occurring
+due to the aforementioned factors during the early embryonic
+stage of development may result in palatal dysmorphogenesis.6,7
+Secondary palate development primarily occurs between 6 and
+12 weeks of gestation in humans but spans embryonic days (E)
+13.5–15.5 in mice. This process is about palatal shelf growth,
+elevation and fusion.8 Bilateral palatal shelves undergo vertical
+growth alongside the tongue initially and reorient horizontally
+
+; https://doi.org/10.1038/s41368-026-00431-w
+
+above it subsequently. The elevated shelves elongate toward the
+midline, come into contact with each other, and form the medial
+edge epithelium (MEE). Later, the MEE undergoes adhesion,
+disintegration and mesenchymal conﬂuence, which ultimately
+contributes to the formation of an intact palate. Any disruption in
+these steps, such as failed shelf elevation, impaired contact and
+post-fusion breakdown, may result in cleft palate.9–11 It has been
+demonstrated that the palatal epithelium and mesenchyme play
+critical roles, with the mesenchyme constituting the primary
+structural component essential for proper palatogenesis.12 The
+anterior hard palate derives from maxillary palatal processes, while
+the posterior portion originates from palatine bones. The primary
+palate comprises a tiny triangular bony segment that extends
+from anterior maxillary processes to the incisor alveolar region.8,13
+Palatal osteogenesis takes place via intramembranous ossiﬁcation,
+wherein condensed mesenchyme derived from the neural crest
+directly disintegrates into osteoblasts.14 The hard palate is actively
+ossiﬁed and vascularized from E14.5 to E16.5 in mice, with
+mesenchymal condensation, extracellular matrix (ECM) calciﬁcation, and the initiation of bone remodeling at E14.5, E15.5, and
+E16.5, respectively.13 Post-fusion defective osteogenesis may give
+rise to submucous cleft palate (SMCP). Despite its clinical
+prevalence, murine models of SMCP have only recently provided
+valuable insights into the formation of secondary palatal bones.15
+
+1
+
+Department of Orthodontics, The Afﬁliated Stomatological Hospital of Nanjing Medical University, Nanjing, China; 2State Key Laboratory Cultivation Base of Research, Prevention
+and Treatment for Oral Diseases, Nanjing Medical University, Nanjing, China; 3Jiangsu Province Engineering Research Center of Stomatological Translational Medicine, Nanjing,
+China; 4Department of Prosthodontics, Shanghai Ninth People’s Hospital, Shanghai Jiao Tong University School of Medicine, College of Stomatology, Shanghai Jiao Tong
+University, National Center for Stomatology, National Clinical Research Center for Oral Diseases, Shanghai Key Laboratory of Stomatology, Shanghai Engineering Research Center
+of Advanced Dental Technology and Materials, Shanghai, China; 5Savaid Stomatology School, Hangzhou Medical College, Hangzhou, China and 6Hangzhou Stomatological
+Hospital (Zijingang Campus), Hangzhou, China
+Correspondence: Lichan Yuan ([email-redacted]) or Junqing Ma ([email-redacted])
+
+Received: 2 May 2025 Revised: 22 January 2026 Accepted: 29 January 2026
+
+OGT mediates O-GlcNAcylation of MEIS2 and affects palatal. . .
+Zhang et al.
+
+2
+E15.5
+
+E16.5
+
+b
+
+E14.5
+
+E15.5
+
+E16.5
+
+d
+
+E15.5
+
+E16.5
+
+E14.5
+
+E15.5
+
+E16.5
+
+ppp
+
+ppmx-p
+
+ppmx-p
+
+ppmx-a
+
+ppp
+
+ppp
+
+ppp
+
+ppmx-p
+
+ppmx-p
+
+ppmx-a
+
+c
+
+E14.5
+
+ppmx-a
+
+E14.5
+
+ppmx-a
+
+a
+
+O-GlcNAc
+
+OGT
+
+Fig. 1 OGT and O-GlcNAcylation play critical roles in palatal development. a Von Kossa staining and (b) Masson’s trichrome staining on
+coronal sections from E14.5 to E16.5. The black dashed line indicates the palate bone area. c, d Representative Immunohistochemistry staining
+of OGT and global O-GlcNAcylation on coronal sections from E14.5 to E16.5. Scale bars: 100 μm
+
+Also called MRG1, myeloid ecotropic viral integration site 2
+(MEIS2) is a homeobox gene that is part of the three-amino-acidloop-extension (TALE) superclass. It harbors a conserved homeothorax (Hth) domain that mediates interactions with pre-B-cell
+leukemia homeobox proteins and facilitates deoxyribonucleic acid
+(DNA) binding.16 As an evolutionarily conserved transcription
+factor, MEIS2 is involved in a variety of developmental processes,
+including limb patterning, cardiogenesis, and neurogenesis. Prior
+studies have implicated MEIS2 in the pathogenesis of cleft palate
+potentially through haploinsufﬁciency or point mutations. Heterozygous loss-of-function variants in MEIS2 cause palatal defects,
+intellectual disability, and congenital heart disease.17 The neural
+crest-speciﬁc inactivation of MEIS2 results in cleft palate/SMCP and
+complete palatal bone loss. Mechanistically, Wang et al. demonstrated a functional interplay between short stature homeobox 2
+(SHOX2) and MEIS2 in regulating palatal osteogenesis via
+chromatin immunoprecipitation followed by sequencing (CHIPseq) assays.18 Nevertheless, the precise pathogenic mechanisms
+remain elusive.
+O-linked β-D-N-acetylglucosamine (O-GlcNAc) is a prevalent
+post-translational modiﬁcation (PTM) that targets serine (Ser or S)/
+threonine residues of nuclear, membranous, cytoplasmic, and
+mitochondrial proteins, including kinases, metabolic enzymes,
+transcription factors, signaling molecules, etc.19 The O-GlcNAc
+pathway functions as a cellular “nutrient sensor”, responds to
+metabolic status and modulates protein activity, energy metabolism, cell cycle progression, transcriptional regulation and protein
+stability. Unlike phosphorylation, O-GlcNAcylation is subjected to
+catalysis solely by O-GlcNAc transferase (OGT) or removal by
+O-GlcNAcase (OGA).20,21 As revealed by recent studies, OGT
+conditional knockout (cKO) mice exhibited no overt long bone
+defects but severe mineralization deﬁcits in ﬂat cranial bones,
+
+which indicated the role of OGT in intramembranous ossiﬁcation
+during the perinatal period. Additionally, OGT cKO mice demonstrated signiﬁcant dental anomalies, which underscored the
+importance of OGT in craniofacial development.22,23
+In the present study, the role played by O-GlcNAcylation in
+palatal osteogenesis and progression was partly explored.
+O-GlcNAcylation was found to exhibit a marked decrease in the
+palatal plate of all-trans retinoic acid (atRA)-induced cleft palate
+mice, and O-GlcNAcylation was observed to inhibit the ubiquitination of MEIS2 at the Ser237 locus to maintain the stability of the
+MEIS2 protein, which thereby affected palatal osteogenic differentiation. To conclude, this study is an important resource for
+understanding the molecular mechanisms of the palate that will
+exert an impact on future CLP therapy.
+RESULTS
+Down-regulation of O-GlcNAc in atRA-induced mice and its
+involvement in the regulation of palatal development
+Prior research has demonstrated that the hard palate derived from
+the secondary palate includes the palatal process of the maxilla
+(ppmx) and the palatal process of the palatine (ppp). The period of
+active palatal ossiﬁcation is concomitant with the developmental
+stages E14.5 to E16.5. We observed osteogenic patterns consistent
+with the above description through Von Kossa staining (Fig. 1a)
+and Masson’s trichrome staining (Fig. 1b), which highlighted the
+palate bone area and collagen deposition during these stages. IHC
+staining revealed that O-GlcNAc modiﬁcation (Fig. 1c) and OGT
+(Fig. 1d) were highly expressed in the palatal epithelium and
+mesenchyme during mouse palatal development, with increased
+expression patterns observed at the later stages of palatal fusion,
+speciﬁcally after E14.5 (Figure S1A, B). The atRA-induced mouse
+International Journal of Oral Science (2026)18:32
+
+OGT mediates O-GlcNAcylation of MEIS2 and affects palatal. . .
+Zhang et al.
+
+c
+
+A
+
+on
+C
+
+at
+
+a
+
+R
+
+tro
+
+l
+
+3
+kD
+
+ppmx
+
+Magnified
+
+ppp
+
+Magnified
+
+110
+
+OGT
+
+180
+110
+
+Control
+
+70
+
+200 μm
+
+50 μm
+
+200 μm
+
+50 μm
+
+200 μm
+
+50 μm
+
+200 μm
+
+50 μm
+
+O-GlacNAc
+
+atRA
+25
+
+O-GlcNAc
+GAPDH
+
+ppmx
+
+d
+
+37
+
+Magnified
+
+ppp
+
+Magnified
+
+2.5
+
+**
+
+2.0
+
+Control
+
+Control
+
+atRA
+
+**
+
+1.5
+
+200 μm
+
+50 μm
+
+200 μm
+
+50 μm
+
+200 μm
+
+50 μm
+
+200 μm
+
+50 μm
+
+1.0
+atRA
+
+0.5
+
+N
+Ac
+
+0.0
+-G
+lc
+
+OGT
+
+O
+
+O
+
+G
+
+T
+
+Relative protein expression
+
+b
+
+Fig. 2 Down-regulation of O-GlcNAcylation in atRA-induced mice and its involvement in the regulation of palatal development. a Western
+blot analysis of OGT and O-GlcNAc expression in palatal shelf tissues in control mice and atRA mice. b Semi-quantiﬁcation data for relative
+protein levels in (a). c Representative Immunohistochemistry staining of global O-GlcNAcylation on coronal sections at E15.5. d Representative
+Immunohistochemistry staining of OGT on coronal sections at E15.5. n = 3 biologically independent experiments. ppmx palatal process of the
+maxilla, ppp palatal process of the palatine
+
+model is a common tool for studying the mechanisms of cleft
+palate and defects in hard palate ossiﬁcation24. To investigate the
+molecular changes, Western Blot (WB) analyses were performed,
+which revealed that O-GlcNAc and OGT protein levels exhibited a
+signiﬁcant down-regulation in the palatal shelf tissues of atRAinduced mice compared to controls (Fig. 2a, b). Further
+immunohistochemical (IHC) analyses conﬁrmed these ﬁndings
+spatially. O-GlcNAc modiﬁcation was signiﬁcantly reduced in the
+atRA-induced mouse cleft palate model (Fig. 2c, Figure S1C, D).
+Collectively, OGT expression was also found to be down-regulated
+in the atRA group (Fig. 2d, Figure S1E, F). Overall, these results
+demonstrated the essential role of O-GlcNAc in palate
+development.
+Cleft palate and impaired parasphenoid bone formation caused by
+the loss of O-GlcNAcylation in zebraﬁsh
+Tg(sox10: egfp) zebraﬁsh was taken as an animal model to examine
+the effect of O-GlcNac on craniofacial and palatal development in
+vivo. ogt-knockdown zebraﬁsh were generated by injecting
+antisense Mos (morpholines) targeting ogt (ogt MO) and standard
+control MO (con MO) into zebraﬁsh embryos, and treated with
+OSMI-1 to pharmacologically inhibit O-GlcNAcylation in zebraﬁsh.
+After the efﬁciency of ogt-knockdown and OSMI-1 inhibition of
+O-GlcNAc via RT-qPCR was conﬁrmed (Figure S2A), the rate of
+palatal defects in zebraﬁsh treated with ogt MO and OSMI-1 was
+far above that in the control group (Fig. 3a). The Alcian blue
+staining of craniofacial cartilage revealed a signiﬁcantly higher rate
+of cleft palate in O-GlcNAc-inhibited zebraﬁsh at 120 hpf
+compared to that in the control group (Figure S2B, C). Additionally,
+the Alizarin Red staining of craniofacial bones showed that the
+area of parasphenoid bones (Fig. 3b) in O-GlcNAcylation-inhibited
+zebraﬁsh at 9 dpf was far below that in the control group
+(Figure S2D, E). Of note, co-injecting ogt mRNA with the ogt MO
+International Journal of Oral Science (2026)18:32
+
+target sequence was effective in rescuing ogt mRNA levels and
+craniofacial and palatal phenotypes. Overall, O-GlcNAcylation may
+play an indispensable role in embryonic craniofacial development,
+particularly palatal development.
+Negative impact of OGT knockdown in HEPM cells on in vitro
+osteogenic differentiation
+Given that OGT plays a potential role in palatal bone development, further in vitro studies were conducted. First, mineralization
+was induced in HEPM cells, and WB analysis showed that OGT
+protein levels gradually up-regulated during early induction and
+maintained thereafter (Fig. 4a, Figure S3A). Subsequently, a
+lentivirus expressing a short hairpin targeting OGT mRNA was
+used to knock down OGT in HEPM cells. Compared with the
+control group, OGT knockdown had no signiﬁcant effect on the
+proliferation of HEPM cells (Fig. 4b, Figure S3B) but inhibited
+osteogenic function, which was characterized by the downregulation of osteogenic marker genes transcription and reduced
+mineralization capacity (Fig. 4c–f, Figure S3C). The above results
+indicated the negative impact of OGT knockout on in vitro palatal
+osteogenic differentiation.
+MEIS2 essential for palatal osteogenesis
+Mounting evidence supports that MEIS2 is a candidate gene for
+cleft palate. However, the potential mechanisms underlying
+MEIS2-mediated palatal developmental defects, particularly
+abnormalities in palatine bone development are still unclear.
+Herein, the expression pattern of MEIS2 at critical time points
+during osteogenesis was ﬁrst examined. Similar to previous
+studies, the strong expression of MEIS2 in epithelial and
+mesenchymal tissues was observed, with widespread expression
+in the palatine bone region (Fig. 5a). WB analysis showed that
+MEIS2 protein levels gradually increased over the period of 7-day
+
+OGT mediates O-GlcNAcylation of MEIS2 and affects palatal. . .
+Zhang et al.
+
+4
+
+a
+
+72 hpf
+
+96 hpf
+
+b
+
+control
+
+hm
+
+e
+ogt MO
+
+OSMI-1
+
+m
+
+ch
+
+aa
+
+d
+
+en
+
+d
+
+en
+m
+
+o
+
+cb
+
+c
+
+br1
+br2
+
+b
+p
+
+n
+c
+
+br2
+
+aa
+
+br1
+
+ch
+e
+
+hm
+
+o
+
+cb
+
+c
+
+ogt MO
++
+ogt mRNA
+
+Fig. 3 Cleft palate and impaired parasphenoid bone formation caused by the loss of O-GlcNAcylation in zebraﬁsh. a Representative
+ﬂuorescence ventral views of Tg(sox10: eGFP) transgenic zebraﬁsh larvae. Palatal skeletons were dissected and ﬂat-mounted. The anterior part
+is facing upwards. The white solid line represents the ethmoid palate. Scale bars, 100 μm. b Schematic diagram of the ventral (up) view of
+bone structures of 9 dpf zebraﬁsh larvae. aa anguloarticular, br1 branchiostegal ray1, en ectopterygoid, m maxilla, n notochord, o opercle, p
+parasphenoid, br2 branchiostegal ray2, c cleithrum, cb ceratobranchial 5, ch ceratohyal, d dentary, hm hyomandibular, v vertebrae, bop
+basioccipital articulatory process
+
+mineralization induction (Fig. 5b, Figure S4A). Furthermore, a
+lentiviral vector expressing a short hairpin RNA targeting MEIS2
+mRNA was used to knock down MEIS2 in HEPM cells. The protein
+and mRNA levels of a few osteogenic genes in both groups were
+noted, such as COL1A1, RUNX2, OSX and OCN. MEIS2 knockdown
+in HEPM inhibited the protein and mRNA levels of osteogenic
+markers (Fig. 5c, Figure S4B, C). Additionally, compared to the
+control group, the shMEIS2 group exhibited reduced ALP activity
+on the 5th day of induction and fewer calcium nodules on the
+14th day of induction (Fig. 5d, e). These results conﬁrmed the role
+of MEIS2 in regulating palatal osteogenic development.
+O-GlcNAcylation of MEIS2 mediated by OGT on Ser237
+The Uniprot database indicates that MEIS2 may have potential
+O-GlcNAcylation sites.25 OGT is the sole enzyme responsible for
+catalyzing the O-GlcNAcylation of substrate proteins, so proteins
+that can be O-GlcNAcylated should interact with OGT. To conﬁrm
+the mediation of MEIS2 O-GlcNAcylation by OGT. First, Co-IP and
+immunoﬂuorescence staining were performed in HEPM cells,
+which veriﬁed the interaction between endogenous OGT and
+MEIS2 (Fig. 6a, b, Figure S5A). Furthermore, HA-tagged MEIS2
+plasmids were transfected into HEK293 cells to overexpress MEIS2
+(Figure S5B, C). IP assays showed that exogenous MEIS2 can also
+be O-GlcNAcated (Figure S5D). Regarding the succinylated wheat
+germ agglutinin (sWGA) afﬁnity assay, it is an extensively used
+method of detecting O-GlcNAcylated proteins. HEPM cells were
+treated with the OGA inhibitor Thiamet G (TMG), and the
+O-GlcNAcylation levels of MEIS2 rose with overall cellular
+O-GlcNAcylation levels. While this process in HEPM cells was
+inhibited by adding OGT inhibitor OSMI-1. To further conﬁrm the
+exogenous O-GlcNAcylation of MEIS2, we conducted similar
+experiments in HEK293 cells and observed that the
+O-GlcNAcylation of MEIS2 was enhanced or reduced upon
+treatment with TMG or OSMI-1, respectively (Fig. 6c, d). YinOYang
+(http://www.cbs.dtu.dk/services/YinOYang/), an online tool, was
+employed for predicting O-GlcNAc sites on MEIS2 using standard
+criteria, and Ser237 was identiﬁed as a high-scoring site.
+Interestingly, MEIS2 S237 is highly conserved across vertebrates,
+as Ser237 in Human and Mouse corresponds to Ser238 in Danio
+rerio (Fig. 6e). A MEIS2 mutant (MEIS2-S237A) was generated. The
+
+O-GlcNAcylation levels of the MEIS2 mutant in HEK293 and HEPM
+cells were validated. As shown by sWGA pull-down assays, the
+O-GlcNAcylation levels on MEIS2-S237A exhibited a marked
+decrease compared with those on MEIS2-WT. IP assays also
+showed signiﬁcantly reduced O-GlcNAcylation levels on S237A in
+comparison with WT (Fig. 6f, g). In summary, Ser237 is the major
+site for O-GlcNAcylation on MEIS2.
+Stabilization of MEIS2 by O-GlcNAcylation through the
+suppression of its ubiquitination
+To elucidate the speciﬁc mechanism through which OGT regulates
+MEIS2, it was found that the knockdown of OGT greatly reduced
+MEIS2 protein levels, but mRNA levels remained unchanged,
+which suggested that OGT may inﬂuence its PTM (Fig. 7a–c). Past
+research has demonstrated that the ubiquitin-proteasome degradation of MEIS2 affects cellular physiological functions.26 Adding
+MG132, a proteasome inhibitor, could restore the OSMI-1-induced
+reduced MEIS2 protein levels in HEPM cells, which indicated that
+MEIS2 O-GlcNAylation inﬂuences the MEIS2 degradation process
+via the proteasome (Fig. 7d). Therefore, further experiments were
+conducted. Cells were treated with DMSO, TMG, and OSMI-1.
+Moreover, HEPM cells were added with cycloheximide (CHX) and
+gathered at designated time points. TMG treatment up-regulated
+the O-GlcNAcylation levels of MEIS2 and prolonged the half-life of
+MEIS2 protein, whereas OSMI-1 treatment showed the opposite
+effect. Compared with MEIS2-WT, S237A also substantially reduced
+the half-life of MEIS2, which suggested that OGT enhances the
+stability of MEIS2 protein by up-regulating its O-GlcNAcylation
+(Fig. 7e–g, Figure S6A–C). The role of O-GlcNAcylation in MEIS2
+ubiquitination was further explored. TMG treatment reduced
+exogenous or endogenous MEIS2 ubiquitination, while OSMI-1
+treatment showed the opposite effect. Additionally, MEIS2-S237A
+with lower levels of O-GlcNAcylation demonstrated higher
+ubiquitination levels. TMG treatment failed to attenuate MEIS2S237A ubiquitination (Fig. 7h–j). These results indicated that
+O-GlcNAcylation stabilizes MEIS2 by inhibiting its ubiquitination.
+Regulation of SHOX2 expression by MEIS2 O-GlcNAcylation
+To determine whether O-GlcNAcylation can inﬂuence the
+subcellular localization of MEIS2, MEIS2 expression in the cell
+International Journal of Oral Science (2026)18:32
+
+OGT mediates O-GlcNAcylation of MEIS2 and affects palatal. . .
+Zhang et al.
+
+5
+
+a
+
+EdU
+
+b
+0
+
+3
+
+5
+
+7
+
+DAPI
+
+MERGE
+
+d
+
+OGT
+
+110
+
+GAPDH
+
+37
+
+shCTRL
+100 μm
+
+100 μm
+
+100 μm
+
+D 100 μm
+
+100 μm
+
+100 μm
+
+sh
+
+C
+
+shOGT
+kD
+110
+
+OGT
+
+135
+
+COL1A1
+
+e
+
+OSX
+
+47
+
+OCN
+
+11
+
+GAPDH
+
+37
+
+**
+1.0
+
+0.5
+
+TR
+L
+O
+G
+T
+
+0.0
+
+HEPM
+
+sh
+
+C
+
+100 μm
+
+shCTRL
+
+1.5
+
+shOGT
+
+**
+
+**
+
+**
+
+**
+
+**
+
+f
+
+shCTRL
+
+1.0
+
+0.5
+
+shOGT
+
+Absorbance (A562 nm)
+
+2.5
+
+**
+
+2.0
+1.5
+1.0
+0.5
+
+RUNX2
+
+OSX
+
+OCN
+
+C
+
+COL1A1
+
+sh
+
+OGT
+
+100 μm
+
+TR
+L
+O
+G
+T
+
+0.0
+0.0
+
+sh
+
+Expression of mRNA/GAPDH
+
+1.5
+
+shOGT
+
+57
+
+RUNX2
+
+d
+
+shCTRL
+
+Integrated density
+(fold change)
+
+c
+
+sh
+
+TR
+L
+sh
+O
+G
+T
+
+HEPM
+
+Fig. 4 Negative impact of OGT knockdown in HEPM cells on in vitro osteogenic differentiation. a WB analysis of OGT protein level during
+osteogenic differentiation. b Representative Edu staining images of in shCtrl and shOGT HEPM cells. shCtrl short hairpin control (control
+lentivirus), shOGT short hairpin OGT (OGT lentivirus). c Expression of osteogenic markers (COL1A1, RUNX2, OSX, and OCN) and the protein
+levels of HEPM cells treated as indicated and assessed by WB. d Expressions of osteogenic genes (COL1A1, RUNX2, OSX, and OCN) and the
+mRNA levels of HEPM cells treated as indicated and assessed by RT-qPCR. e, f ALP and ARS staining of HEPM cells treated as indicated. Data
+were indicated by mean ± SD. n = 3 biologically independent experiments. P-values were computed by two-tailed t-test or one-way ANOVA
+followed by Tukey’s multiple comparisons test, *P < 0.05, **P < 0.01
+
+nucleus was found to show a remarkable decrease after OGT
+knockdown. The overexpression of MEIS2 and S237A plasmids in
+HEPM cells rescued the reduced MEIS2 expression in the cell
+nucleus (Fig. 8a). Nevertheless, the groups were not signiﬁcantly
+different in subcellular localization (Fig. 8b). The inactivation of
+SHOX2 widely expressed in the hard palate causes palatal defects
+in the secondary palatal cleft. Conﬁrmed as a downstream MEIS2
+target, SHOX2 jointly regulates osteogenic development in the
+palate. To investigate whether MEIS2 O-GlcNAcylation can
+regulate SHOX2 transcription, the online bioinformatics tool
+JASPAR was used to identify underlying transcription factors likely
+binding to the SHOX2 promoter region. As shown in Fig. 8d, there
+is a MEIS2 binding site in the SHOX2 promoter region, which
+indicates that MEIS2 is a potential transcription factor for SHOX2.
+To validate the transcriptional regulation of SHOX2 by MEIS2, OGT
+was knocked down in HEPM cells, and a decrease was observed in
+both MEIS2 and SHOX2 protein levels. By comparison, the
+overexpression of MEIS2 in cells increased MEIS2 and SHOX2
+protein levels (Fig. 8c). The luciferase signal from the SHOX2
+promoter exhibited a noticeable increase when MEIS2 was
+expressed, but a signiﬁcant decrease when a mutation was
+introduced into the putative MEIS2 binding site of the SHOX2
+International Journal of Oral Science (2026)18:32
+
+promoter (Fig. 8d). Furthermore, SHOX2 promoter activity was
+reduced by OGT knockdown, while the overexpression of MEIS2
+rescued SHOX2 promoter activity. However, this rescue was not
+achieved by S237A (Fig. 8e). These results indicated that MEIS2
+O-GlcNAylation regulates SHOX2 expression.
+O-GlcNAcylation of MEIS2 promotes palatal osteogenic
+development in vitro and in vivo
+Considering the signiﬁcance of MEIS2 in palatal osteogenesis and
+the fact that OGT mediated MEIS2 O-GlcNAcylation enhances its
+protein stability, MEIS2 and S237A plasmids were overexpressed in
+OGT knockdown HEPM stable cell lines during induced mineralization. WB, ALP and ARS staining results revealed a marked
+reduction in the osteogenic capacity of OGT-knockdown cells.
+However, the re-expression of MEIS2-WT signiﬁcantly restored
+osteogenic capacity, while that of MEIS2-S237A failed to
+signiﬁcantly improve cellular osteogenic capacity (Fig. 9a–d). To
+further examine the inﬂuence of ogt on in vivo palatal
+osteogenesis, mRNA overexpressing meis2 and S238A (Ser237 in
+Human and Mouse corresponds to Ser238 in Danio rerio) were coinjected into zebraﬁsh injected with ogt MO. The palatal defect
+rate of ogt MO zebraﬁsh was signiﬁcantly higher than that of the
+
+OGT mediates O-GlcNAcylation of MEIS2 and affects palatal. . .
+Zhang et al.
+
+6
+
+a
+
+E14.5
+
+E15.5
+
+0
+
+b
+
+E16.5
+
+3
+
+5
+
+7
+
+d
+
+Anterior
+
+MEIS2
+
+55
+37
+
+GAPDH
+HEPM
+100 m
+
+100 m
+
+C
+TR
+sh L
+M
+EI
+S2
+
+100 m
+
+Middle
+
+100 m
+
+100 m
+
+MEIS2
+
+55
+
+COL1A1
+
+135
+
+RUNX2
+
+57
+
+OSX
+
+47
+
+OCN
+
+11
+
+Posterior
+
+100 m
+
+100 m
+
+100 m
+
+100 m
+
+kD
+
+sh
+
+c
+
+GAPDH
+
+37
+HEPM
+
+e
+
+1.5
+
+shCTRL
+
+**
+1.0
+
+0.5
+
+2.5
+
+***
+
+2.0
+1.5
+1.0
+0.5
+
+TR
+L
+EI
+S2
+M
+
+C
+
+100 m
+
+sh
+
+EI
+
+C
+
+M
+sh
+
+sh
+
+S2
+
+0.0
+TR
+L
+
+0.0
+100 m
+
+shMEIS2
+
+sh
+
+shMEIS2
+
+Absorbance (A562 nm)
+
+shCTRL
+
+Integrated density
+(fold change)
+
+d
+
+Fig. 5 MEIS2 essential for palatal osteogenesis. a Immunoﬂuorescence staining of MEIS2 on coronal sections from E14.5 to E16.5. b WB
+analysis of MEIS2 protein levels during osteogenic differentiation. c Expression of osteogenic markers (COL1A1, RUNX2, OSX, and OCN) and
+the protein levels of HEPM cells treated as indicated and assessed by WB. d, e ALP and ARS staining of HEPM cells treated as indicated. n = 3
+biologically independent experiments. Data were indicated by mean ± SD. P-values were computed by two-tailed t-test or one-way ANOVA
+followed by Tukey’s multiple comparisons test, *P < 0.05, **P < 0.01
+
+control group, and the mineralized area of parasphenoid bones
+was far below that in the control group. Nevertheless, embryos coinjected with ogt MO and meis2 mRNA rescued the phenotype of
+MO-injected embryos, but this rescue was not achieved by coinjecting S238A mRNA (Fig. 10a–d). To sum up, the
+O-GlcNAcylation of MEIS2 inﬂuences palatal bone osteogenesis
+both in vivo and in vitro.
+In conclusion, our study demonstrated that OGT-mediated OGlcNAcylation stabilizes MEIS2 by suppressing its ubiquitination,
+thereby regulating osteogenic differentiation during palatal
+development. Ser237 was identiﬁed as a critical O-GlcNAcylation
+site of MEIS2. These ﬁndings provide novel insights into the
+molecular diagnosis of cleft palate and propose the OGT–MEIS2
+axis as a potential therapeutic target (Scheme 1).
+DISCUSSION
+The hypothesis was initially corroborated about the diminishment
+of O-GlcNAc expression in the palatine plates of atRA-induced
+cleft palate mice, possibly through nuclear receptor-mediated
+transcriptional regulation, redox homeostasis modulation, and
+direct enzyme inhibition. Evidence linking this reduction to palatal
+development, particularly osteogenic processes, was then provided. An O-GlcNAc-deﬁcient zebraﬁsh model was generated to
+demonstrate that this deﬁciency increases the incidence of cleft
+palate and palatine bone formation defects. Subsequent analysis
+identiﬁed MEIS2 as a potential novel PTM of O-GlcNAcylation
+
+based on evidence demonstrating its interaction with OGT in
+HEPM cells. Further results indicated the importance of
+O-GlcNAcylation in maintaining the protein stability of MEIS2 by
+suppressing ubiquitination. Furthermore, O-GlcNAcylation at
+Ser237 of MEIS2 has been demonstrated to play a pivotal role.
+In recent years, a growing number of studies have indicated the
+crucial regulatory role of O-GlcNAc modiﬁcation in embryonic
+development.27–29 Additionally, OGT gene mutations are associated with X-linked intellectual disability, characterized by
+developmental delay and severe cognitive impairments, and
+accompanied by clinical phenotypes like craniofacial malformations.30,31 We therefore hypothesise that O-GlcNAc may also have
+a potential role in craniofacial development. It is reported that
+palatal developmental abnormalities can be mediated by
+O-GlcNAcylation and ubiquitination under the inﬂuence of genetic
+and environmental factors. Also, a previous study reported that
+injecting morpholine targeting ogt transcripts to reduce O-GlcNAc
+levels in zebraﬁsh embryos resulted in shortening of the
+embryonic axis, smaller heads and smaller or absent eyes. Similar
+shortened body axes and smaller heads were also observed in
+zebraﬁsh larvae in our study. In addition, the in situ hybridization
+results of this study showed strong expression of OGT in the
+cranial neural crest.32 Zebraﬁsh palatine bones formed 4 d postfertilization (dpf) and were composed of paired cartilaginous
+laminae, sieve plates and dermal paraglottic bones. Therefore, the
+palatal phenotype was also examined. Interestingly, reduced
+O-GlcNAc increased the incidence of cleft palate and caused the
+International Journal of Oral Science (2026)18:32
+
+OGT mediates O-GlcNAcylation of MEIS2 and affects palatal. . .
+Zhang et al.
+
+IP
+IgG OGT
+
+Input
+
+OGT
+
+OGT
+
+MEIS2
+
+MEIS2
+
+b
+
+OGT
+
+MEIS2
+
+IgG MEIS2
+
++
+–
+
+lc
+G
+
+d
+
+G
+
+OSMI-1 – – –
+Thiamet G – – +
+
+Thiamet G – –
+HA-MEIS2 + –
+
+kD
+
+– +
++ + kD
+
+sWGA pull down MEIS2
+
+55
+
+sWGA pull down HA
+
+55
+
+MEIS2
+
+55
+
+HA
+
+55
+180
+
+180
+100
+DAPI
+
+MERGE
+
+O-GlcNAc
+
+70
+55
+
+100
+Input
+
+Input
+
+c
+
+IP
+
+Input
+
+a
+
+lc
+
+N
+
+N
+
+Ac
+
+Ac
+
+7
+
+O-GlcNAc
+
+70
+55
+
+25
+GAPDH
+
+25
+GAPDH
+
+35
+HEPM
+
+HD
+
+C
+
+sWGA pull down HA
+HA
+
+55
+
+Ser
+S237
+
+Ig
+G
+Ve
+ct
+W or
+T
+S2
+37
+A
+
+g
+
+kD
+55
+
+IP:HA
+
+MHD-B
+
+G
+
+MHD-A
+
+lc
+
+f
+N
+
+N
+Ve Ac
+ct
+W or
+T
+S2
+37
+A
+
+e
+
+35
+HEK293
+
+O-GlcNAc
+
+kD
+55
+
+HA
+
+55
+
+HA
+
+55
+
+180
+
+180
+
+100
+O-GlcNAc
+
+100
+
+70
+55
+
+Input
+
+231 GTPGPS SGGHASQSGDNSSE 250
+231 GTPGPS SGGHASQSGDNSSE 250
+232 GTPGPS SGGHASQSGDNSSE 251
+231 GTPGPS SGGHASQSGDNSSE 250
+231 GTPGPS SGGHASQSGDNSSE 250
+231 GTPGPS SGGHASQSGDNSSE 250
+230 GTPGPS SGGHASQSGDNSSE 249
+
+Input
+
+Human
+Mouse
+Danio rerio
+Rat
+Bovine
+Rabbit
+Dog
+
+70
+O-GlcNAc
+
+55
+
+25
+GAPDH
+
+35
+HEK293
+
+25
+GAPDH
+
+35
+HEPM
+
+Fig. 6 O-GlcNAcylation of MEIS2 mediated by OGT on Ser237. a Co-IP conﬁrmed the interaction between OGT and MEIS2 in HEPM cells.
+b Representative immunoﬂuorescence staining was performed to determine subcellular OGT (green) and MEIS2 (red) localization in HEPM
+cells. Scale bar: 5 μm. c, d Exogenous MEIS2 in HEK293 cells and endogenesis MEIS2 in HEPM cells were observed by sWGA pull-down assays.
+Before harvesting, cells received 12 h treatment with 30 μΜ TMG or OSMI-1. e Cross-species protein sequence alignment of MEIS2. f sWGA
+pull-down assays were carried out in HEK293 cells. Plasmids encoding HA-MEIS2 (WT or S237A) transfected cells. g IB analyses of WCL and IP
+extracted from HA-WT or HA-S237A mutant-transfected HEK293 cells. Data were indicated by mean ± SD. n = 3 biologically independent
+experiments. P-values were computed by two-tailed t-tests, *P < 0.05, **P < 0.01
+
+abnormal ossiﬁcation of parasphenoid bones. Increasing evidence
+suggests that the palatal bone development patterns in mammals
+are similar to those in zebraﬁsh, which exhibits high evolutionary
+conservation.33 Both zebraﬁsh and mammals rely on cranial neural
+crest cells (CNCCs) and regulators like Sox9 and Runx2 to form
+palatal structures. Zebraﬁsh retains ancestral chondrogenic
+mechanisms, while mammals evolved novel epithelialmesenchymal transition (EMT) -based fusion for terrestrial feeding.
+Zebraﬁsh develops pharyngeal cartilages via endochondral
+ossiﬁcation rather than epithelial. While palatal shelves of
+mammals elevate horizontally and fuse via medial edge epithelium (MEE) apoptosis and ossify intramembranously.
+The palatine bone and other craniofacial bones of zebraﬁsh and
+mammals share a common embryological origin, arising from
+CNCCs and developing through intramembranous ossiﬁcation.34
+Thus, the lentiviral knockdown of Human Embryonic Palatal
+Mesenchymal (HEPM) cells was used to conﬁrm the crucial role of
+OGT in palatal osteogenesis during development in our study. The
+role of O-GlcNAc in craniofacial osteogenesis has also garnered
+increasing attention recently. The speciﬁc knockout of OGT in
+osteoblasts resulted in severe defects in craniofacial bone
+mineralization and tooth development in mice, which revealed
+the inﬂuence of OGT on intramembranous osteogenesis during
+the perinatal stage.22 Another study declared that OGT-mediated
+HDAC5 O-GlcNAcylation regulates the balance between nuclear
+entry and cytoplasmic proteolysis, and hence inﬂuences DNA
+epigenetic modiﬁcations and the Notch signaling pathway, and
+International Journal of Oral Science (2026)18:32
+
+subsequently plays a part in osteogenesis.35 The molecular
+mechanisms underlying the regulation of skeletal signaling events
+by O-GlcNAcylation in the future require further investigation.
+MEIS2, an essential member of the TALE family of homing box
+transcription factors, has received extensive attention because of
+its signiﬁcance in embryonic development, organ formation and
+disease pathogenesis.36,37 Heterozygous missense mutations of
+MEIS2 or 15q14 microdeletions at MEIS2 gene loci feature cleft
+palate, intellectual disability and atrial or ventricular septal heart
+defects, referred to as MEIS2 syndrome.38 In humans, substantial
+evidence supports MEIS2 as a candidate gene for cleft palate.39,40
+MEIS2 interacts with these osteogenic factors in a complex
+regulatory network during maxillary development.18 Recent
+research has suggested that MEIS2 functional activity is ﬁnely
+modulated by various PTMs, among which the ubiquitinproteasome system is of importance in regulating
+MEIS2 stability.26 In the current study, HEPM cells were used to
+conﬁrm the role of MEIS2 in palatal osteogenesis, and its
+molecular mechanisms were further explored. How O-GlcNAc
+inﬂuences MEIS2 ubiquitination and thereby MEIS2 stability was
+investigated for the ﬁrst time. Previous studies have identiﬁed
+SHOX2 as a downstream target of MEIS2.18 SHOX2 is a core gene
+for palatal development, which can regulate osteogenic gene
+expression and the hard palate by interacting with distal cis
+regulatory elements.41 In line with previous studies, MEIS2 acts as
+a transcription factor that binds to the SHOX2 promoter to
+regulate its expression. Furthermore, our results conﬁrm that
+
+OGT mediates O-GlcNAcylation of MEIS2 and affects palatal. . .
+Zhang et al.
+
+8
+
+37
+
+sh
+
+G
+
++
+
++
+
+–
+
+O
+SM
+I-1
+
+Th
+ia
+m
+et
+
+SO
+M
+D
+
+–
+
+MG132
+
+–
+
++
+
+MEIS2
+
+kD
+55
+
+GAPDH
+
+37
+
+0.5
+
+0.0
+
+HEPM
+
+T
+O
+G
+sh
+
+C
+
+TR
+L
+
+HEPM
+
+0.0
+
+1.0
+
+O
+G
+T
+
+GAPDH
+
+0.5
+
+ns
+
+TR
+L
+
+55
+
+1.0
+
+1.5
+
+sh
+
+MEIS2
+
+**
+
+C
+
+110
+
+1.5
+
+d
+
+sh
+
+C
+TR
+sh L
+O
+G
+T
+
+sh
+
+kD
+
+OGT
+
+c
+Expression of mRNA/GAPDH
+
+b
+Relative protein expression
+
+a
+
+g
+e
+
+HA-S237A
+
+f
+–
+
+–
+
+CHX(h)
+
+0
+
+1
+
+–
+
+–
+2
+
+3
+
++
+
++
+
+0
+
+1
+
++
+
+Thiamet G
+
+–
+
+–
+
+– –
+
++
+
++
+
++
+
++
+
+kD
+55
+
+CHX(h)
+
+0
+
+1
+
+2
+
+0
+
+1
+
+2
+
+3
+
+MEIS2
+
+kD
+55
+
+55
+
+β-Tubulin
+
+55
+
++
+2
+
+3
+
+MEIS2
+β-Tubulin
+
+i
+Thiamet G
+
+–
+
+–
+MG132 IgG +
+
+Flag-Ub
+
+–
++
++
++
+
+MEIS2
+
++
++
+
+kD
+55
+
+55
+
+–
+
+2
+
+3 kD
+
++ +
+2
+
+55
+
+β-Tubulin
+
+55
+HEK293
+
+j
+
+Thiamet G
+
+–
+
+–
+
++
+
+–
+
++
+
+Thiamet G
+
+–
+
+–
+
++
+
+–
+
+Flag-Ub
+
++
+
++
+
++
+
++
+
++
+
+Flag-Ub
+
++
+
++
+
++
+
++
+
+HA-WT
+
+–
+
++
+
++
+
+–
+
+–
+
+HA-MEIS2
+
++
+
++
+
++
+
++
+
+MG132 IgG +
+
++
+
++
+
++ kD
+55
+
+HA-S237A
+
+–
+
+–
+
+–
+
++
+
++
+
+MG132
+
+IgG +
+
++
+
++
+
++
+
++
+
+HA
+
+150
+IP:HA
+
+IP:MEIS2
+
+sWGA:MEIS2
+
+–
+
++
+1
+
++
+
+Ub
+
+100
+
+70
+
+55
+
+–
+1
+
++
+0
+
+–
+
+Ub
+
+100
+
+70
+
+55
+Input:HA
+
+55
+
+sWGA:HA
+
+55
+
+HEPM
+
+HEK293
+
+kD
+55
+
+150
+
+70
+
+55
+Input:MEIS2
+
+–
+
+3 0
+
+HA-WT
+
+–
+
+150
+
+100
+
++
+
++
+
+–
+
+HA
+
+Ub
+
++
+
+– –
+
+OSMI-1
+
++
+–
+
++
+
+–
+
+CHX(h)
+
+HEPM
+
+h
+–
+
+–
+
+HA
+
+HEPM
+
+OSMI-1
+
+3
+
+IP:HA
+
+OSMI
+
+55
+Input:HA
+
+55
+
+sWGA:HA
+
+55
+HEK293
+
+Fig. 7 Stabilization of MEIS2 by O-GlcNAcylation through the suppression of its ubiquitination. a, b WB and semi-quantitative analysis of
+MEIS2 protein levels in shCtrl and shOGT HEPM cells. shOGT is short for short hairpin OGT (OGT lentivirus). c qRT-PCR results of MEIS2 mRNA
+levels in shCtrl and shOGT HEPM cells. d HEPM cells received 8 h treatment with 10 μmol/L MG132 after 12 h treatment with DMSO, 30 μmol/L
+Thiamet G or 30 μmol/L OSMI-1. MEIS2 expression were observed by WB. e, f Half-life analysis of MEIS2 in HEPM cells. After an indicated period
+of treatment with 250 μmol/L CHX, MEIS2 levels in cells were observed by IB. Cells were treated with DMSO, 30 μmol/L OSMI-1 or 30 μmol/L
+Thiamet G. g Half-life analysis of HA-MEIS2 in HEK293 cells. After an indicated period of treatment with 250 μmol/L CHX, HA-MEIS2 levels in
+HEK293 cells were observed by IB. HA-MEIS2 (WT or S237A) plasmids transfected cells. h, i Cells received treatment with DMSO, 30 μmol/L
+Thiamet G or 30 μmol/L OSMI-1–12 h, endogenesis (h) or exogenous (i) MEIS2 ubiquitination was observed by anti-MEIS2 or anti-HA antibodies
+immunoprecipitated. j Cells were subjected to transfection with HA-WT or HA-S237A plasmids and treatment with 30 μmol/L Thiamet G 12 h
+before harvesting. MEIS2 ubiquitination levels were detected by IP assays. n = 3 biologically independent experiments. Data were indicated by
+mean ± SD. P-values were computed by one-way ANOVA followed by Tukey’s multiple comparisons test, *P < 0.05 and **P < 0.01
+
+MEIS2 O-GlcNAylation regulates SHOX2 expression. These results
+expand our understanding of the post-translational modiﬁcation
+mechanisms of the MEIS2 protein.
+The functional mechanisms of O-GlcNAc modiﬁcation remain
+controversial. Studies have shown that O-GlcNAcylation can suppress
+protein ubiquitination through competition with phosphorylation or
+other unheard mechanisms, which thereby stabilizes various nonhistone proteins and prolongs their half-lives.42,43 This modiﬁcation is
+particularly evident in the ﬁne-tuning of protein activity. In our study,
+
+the role of Ser237 of MEIS2 phosphorylation and its crosstalk
+relationship with O-GlcNAcylation were not explored.
+Post-translational modiﬁcations (PTMs), a core regulatory layer
+in palatal development, integrate signal transduction, transcriptional regulation and ECM dynamics to ensure the precision of
+growth factor responses and epigenetic programming.44 It has
+been proven that disruptions in PTM networks are strongly linked
+to the etiology of cleft palate. Such as serine and threonine
+residues are required for O-GlcNAcylation and phosphorylation,
+International Journal of Oral Science (2026)18:32
+
+OGT mediates O-GlcNAcylation of MEIS2 and affects palatal. . .
+Zhang et al.
+
+9
+
+a
+
+shCTRL
+
+shOGT
+
+b
+
+shOGT+
+MEIS2-S237A
+
+shOGT+MEIS2
+
+ns
+
+ns
+
+1.0
+
+50 μm
+
+50 μm
+
+Nucleus/cytoplasm
+ratio of MEIS2
+
+MEIS2
+50 μm
+
+50 μm
+
+DAPI
+50 μm
+
+50 μm
+
+50 μm
+
+50 μm
+
+ns
+
+0.8
+0.6
+0.4
+0.2
+
+sh
+
+C
+sh
+
+50 μm
+
+50 μm
+
+50 μm
+
+sh
+
+50 μm
+
+sh
+O
+G
+O
+T
+G
+O
+T
+G
++
+T+
+M
+EI
+M
+S2
+EI
+S2
+-S
+23
+7A
+
+TR
+L
+
+0.0
+MERGE
+
+d
+
+e
+
+Luciferase
+
+3’
+SHOX2 promoter
+
+Mut ……AGAGACTAGTACTA……
+
+3
+
+*
+2
+ns
+
+0.8
+0.6
+0.4
+0.2
+0.0
+
+ut
+M
+ro
+
+ro
+
+-p
+
+-p
+
+SH
+
+O
+
+X2
+
+X2
+O
+SH
+
+pG
+L1
+_
+
+ba
+
+W
+
+si
+
+T
+
+c
+
+0
+
+sh
+
+1
+
+sh
+
+HEPM
+
+4
+
+**
+
+TR
+L
+
+GAPDH
+
+37
+
+**
+
+*
+**
+
+C
+
+40
+
+Relative luciferase activity
+
+SHOX2
+
+Vector
+OE-MEIS2
+
+3’
+
+sh
+sh
+O
+O
+G
+G
+T
+O
+T+
+G
+T+
+M
+E
+M
+IS
+EI
+2
+S2
+-S
+23
+7A
+
+5
+
+55
+
+**
+
+1.0
+
+kD
+
+MEIS2
+
+Luciferase
+
+5’
+
+WT ……AGATCTGTCAGCTA……
+
+Relative luciferase activity
+
+sh
+
+SHOX2 promoter
+
+5’
+
+C
+TR
+sh L
+O
+G
+sh T
+O
+G
+T+
+sh
+O ME
+G
+T+ IS2
+M
+EI
+S2
+-S
+
+23
+7A
+
+c
+
+Fig. 8 Regulation of SHOX2 expression by MEIS2 O-GlcNAcylation. HEPM cells were subjected to transfection with OGT shRNA lentiviral vectors
+for inducing endogenous OGT knockdown and then infected with expressing MEIS2 (WT or S237A) plasmids. a Representative
+Immunoﬂuorescence staining of MEIS2 in HEPM cells treated as described above. b Nuclear and cytosolic fractions underwent IB with antiMEIS2, and the ratio of the nucleus to the cytoplasm in MEIS2 was quantiﬁed. n = 3 biologically independent experiments. c WB analysis of
+SHOX2 and MEIS2 protein levels in HEPM cells treated as described above. d Dual-luciferase reporter assays showed the effects of MEIS2
+overexpression on relative SHOX2-promoter activity in HEPM cells. n = 3 biologically independent experiments. e The activity of SHOX2
+promoter luciferase reporter constructs was measured by dual luciferase reporter assays. n = 3 biologically independent experiments. Data were
+indicated by mean ± SD. P-values were computed by one-way ANOVA followed by Tukey’s multiple comparisons test, *P < 0.05 and **P < 0.01
+
+the extent of competition between PTMs depends on the cellular
+signaling regulatory network. Future studies should focus on
+expounding the crosstalk mechanisms between PTMs and
+systematically mapping the PTM interaction landscape in human
+palatal development using multi-omics approaches. Thus, new
+therapeutic targets for disease intervention can be identiﬁed.
+MATERIALS AND METHODS
+Ethics
+The Ethics Committees of Nanjing Medical University (NMU)
+examined and approved animal studies (IACUC-2503069 and
+IACUC-2303019) for zebraﬁsh and mice, respectively). The handling of experimental animals followed the guidelines and
+protocols that gained the approval of the Animal Care Committee
+of NMU. Zebraﬁsh and mice were euthanatized as per the
+American Veterinary Medical Association (AVMA) Guidelines for
+the Euthanasia of Animals.
+International Journal of Oral Science (2026)18:32
+
+Animals
+Tg(sox10: egfp) zebraﬁsh embryos were subjected to culturing on a
+14 h:10 h light and dark cycle at the temperature of 28.5 °C in
+Jiangsu Key Laboratory of Oral Diseases, NMU. Euthanasia was
+performed on Zebraﬁsh by fast chilling (2–4 °C). Wild-type (WT)
+C57BL/6 J mice aged eight weeks were supplied by the Animal
+Experiment Center of NMU and raised in the Animal Facility of
+NMU with a 12 h:12 h light-dark cycle at the temperature of 22 °C
+under a relative humidity of 40% to 60%. Water and food were
+freely available to mice. Female and male mice (at the age of
+8–12 weeks; with a weight of 20–25 g) copulated at a ratio of 3:1
+overnight. Embryonic day 0.5 (E0.5) of gestation was designated at
+8 a.m. of the following day when a vaginal plug was found. For the
+animal model system, pregnant mice at E10.5 were randomly
+divided into groups treated with atRA and control groups. They
+were gavaged with atRA (100 mg/kg in corn oil; Macklin, 1349705-7) or an equivalent amount of corn oil (Aladdin, 8001-30-7),
+respectively. An excessive amount of carbon dioxide (CO2) was
+
+OGT mediates O-GlcNAcylation of MEIS2 and affects palatal. . .
+Zhang et al.
+
+C
+TR
+sh L
+O
+sh GT
+O
+G
+sh T+M
+O
+G EIS
+T+
+2
+M
+EI
+S2
+-S
+
+23
+7A
+
+10
+
+b 2.5
+Relative protein expression
+
+kD
+
+COL1A1
+
+135
+
+RUNX2
+
+57
+
+OSX
+
+47
+
+OCN
+
+11
+37
+
+GAPDH
+
+shOGT
+2.0
+
+**
+
+**
+
+**
+
+**
+*
+
+1.5
+
+*
+
+**
+**
+**
+
+*
+
+shOGT+MEIS2-S237A
+
+*
+
+*
+
+1.0
+
+shOGT+MEIS2
+
+0.5
+0.0
+COL1A1
+
+HEPM
+
+c shCTRL
+
+shCTRL
+
+shOGT
+
+RUNX2
+
+d
+
+OSX
+
+shCTRL
+
+OCN
+shOGT
+
+1.5
+
+100 m
+
+shOGT+MEIS2
+
+0.5
+
+0.0
+
+0.5
+
+TR
+L
+sh
+O
+sh
+O
+G
+G
+O
+T
+T+
+G
+T+
+M
+M
+EI
+EI
+S2
+S2
+-S
+23
+7A
+
+C
+
+TR
+L
+O
+sh
+O
+G
+O
+G
+T
+G
+T + T+M
+M
+E
+I
+EI
+S2 S2
+-S
+23
+7A
+sh
+
+sh
+
+C
+100 m
+
+1.0
+
+0.0
+sh
+
+100 m
+
+shOGT+
+MEIS2-S237A
+
+**
+
+1.5
+
+sh
+
+shOGT+
+MEIS2-S237A
+
+*
+
+1.0
+
+Absorbance (A562 nm)
+
+shOGT+MEIS2
+
+Integrated density
+(fold change)
+
+100 m
+
+*
+
+**
+
+2.0
+
+**
+
+**
+
+sh
+
+sh
+
+a
+
+Fig. 9 O-GlcNAcylation of MEIS2 promotes palatal osteogenic development in vitro. HEPM cells were subjected to transfection with OGT
+shRNA lentiviral vector for inducing endogenous OGT knockdown and later infected with expressing MEIS2 (WT or S237A) plasmids. a, b WB
+and semi-quantitative analysis were performed to notice the expression of osteogenic differentiation marker proteins treated as described
+above in HEPM cells. c, d ALP and ARS staining of HEPM cells treated as indicated. n = 3 biologically independent experiments. Data were
+indicated as mean ± SD. P-values were computed by one-way ANOVA followed by Tukey’s multiple comparisons test, *P < 0.05 and **P < 0.01
+
+used to euthanize and sacriﬁce pregnant mice at E14.5, E15.5 and
+E16.5, and collect palatal shelf samples and fetal mouse heads. An
+overdose of CO2 was used to euthanize all mice.
+Antibodies
+Primary antibodies utilized for immunoblotting (IB) were speciﬁc
+for anti-OGT (Proteintech, 11576-2-AP, 1: 1 000), anti-O-GlcNac
+(Abcam, ab2739, 1:1 000), anti-MEIS2 (HUABIO, ET7107-04,
+1:1 000), anti-collagen, type I, alpha 1 (COLA1) (HUABIO, ET160968, 1:1 000), anti-Runt-related transcription factor 2 (RUNX2)
+(HUABIO, ET1612-47, 1:1 000), anti-Osterix (OSX) (UpingBio, YP-Ab05206, 1:1 000), anti-osteocalcin (OCN) (Afﬁnity, DF12303, 1:1 000),
+anti-HA (Abbkine, ABT2040, 1:1 000) and anti-SHOX2 (Immunoway,
+YT6364, 1:1 000). Primary antibodies utilized for immunoﬂuorescence and immunohistochemical (IHC) staining were speciﬁc for
+anti-O-GlcNac (Abcam, ab2739, 1:50), anti-OGT (Proteintech, 115762-AP, 1:50) and anti-MEIS2 (Santa Cruz, sc-515470, 1:50).
+Immunoﬂuorescence and IHC staining
+Immunoﬂuorescence and IHC staining were employed for
+detecting the differences in phenotypes and the expression of
+related molecules, respectively. The palatal shelf samples of
+embryonic mice were gathered at E14.5, E15.5, and E16.5 under a
+stereomicroscope. Next, samples were ﬁxed in 4% Paraformaldehyde Fix Solution (PFA) for no less than 24 h, followed by their
+
+dehydration, parafﬁn-embedding, sectioning at 4.5 μm and
+mounting on glass slides following standard histological
+procedures. Slice samples were hydrated again, and citrate
+buffer was applied to retrieve antigens in a pressure cooker.
+Then, slides were subjected to goat serum (Boster Biological
+Technology, AR0009) blocking and incubation with primary
+antibodies. On a subsequent day, slices were incubated with
+IHC secondary or ﬂuorescence-conjugated secondary antibodies
+as appropriate and counterstained using either Diaminobenzidine (DAB) (MXB, DAB-0031) or 4’,6-diamidino-2-phenylindole
+(DAPI) (Beyotime, C1005). The process was replicated in
+consecutive staining rounds till the labeling of all antibodies.
+Finally, DAPI was adopted to stain the sections, and a
+ﬂuorescence microscope (Leica Microsystems, Wetzlar, Germany)
+was used to capture images.
+Masson’s trichrome staining
+Masson’s trichrome staining was utilized for measuring ﬁbrosis
+with the Masson kit (Leagene, DC0033). In brief, the abovementioned parafﬁn-embedded sample slices underwent 10 min
+incubation with Ponceau-Magenta. After 2-min treatment with
+phosphomolybdic acid, the slices were subjected to 1 min staining
+with aniline blue. Every step was carried out at room temperature
+(RT). A light microscope (Leica Microsystems) was used to obtain
+images.
+International Journal of Oral Science (2026)18:32
+
+OGT mediates O-GlcNAcylation of MEIS2 and affects palatal. . .
+Zhang et al.
+
+11
+Norm
+control
+
+ogt MO
+
+ogt MO+meis2-S238A
+
+ogt MO+meis2
+
+120 dpt
+
+200 m
+
+200 m
+
+200 m
+
+200 m
+
+**
+
+b
+
+100
+
+Percentage of
+embryos/%
+
+a
+
+Cleft
+
+*
+*
+
+50
+
+og
+
+co
+
+nt
+ro
+og l
+tM tM tM
+O
+O
+O
++m + m
+ei
+ei
+s
+s2
+-S 2
+23
+8A
+
+0
+
+200 m
+
+200 m
+
+c
+
+og
+
+200 m
+
+200 m
+
+ogt MO
+
+ogt MO+meis2
+
+ogt MO+meis2-S238A
+
+9 dpt
+
+200 m
+
+200 m
+
+200 m
+
+2 000
+
+*
+
+**
+
+1 500
+
+*
+
+1 000
+500
+0
+co
+
+nt
+ro
+og l
+og
+og
+tM tM tM
+O
+O
+O
++ m +m
+ei
+ei
+s
+s2
+2
+-S
+23
+8A
+
+200 m
+
+Mineralization IOD of
+parasphenoid
+
+d
+control
+
+Fig. 10 O-GlcNAcylation of MEIS2 promotes palatal osteogenic development in vivo. a Images of 120 hpf zebraﬁsh larvae stained with Alcian blue.
+The black dashed line represents the ethmoid palate. b Cleft palate rates in zebraﬁsh embryos were quantiﬁed. n = 3 biologically independent
+experiments. c ARS staining images of 9 dpf zebraﬁsh larvae. d Semi-quantitative analysis of parasphenoid mineralization IOD of (c). n = 10. Data
+were indicated as mean ± SD. P-values were computed by one-way ANOVA followed by Tukey’s multiple comparisons test, *P < 0.05 and **P < 0.01
+
+Embryonic palatal mesenchymal stell cells
+
+G
+
+O-GlcNAcylation
+
+Osteogenic
+differentiation
+
+OSMI-1
+
+Ub Ubiquitination
+OGT
+Wild type
+Ser237
+
+MEIS2
+
+MEIS2
+Ub
+
+Ub
+
+MEIS2
+
+G
+
+G
+stable
+
+unstable
+Ub
+
+Proteasome
+
+G
+G MEIS2
+MEIS2
+
+Cleft Palate
+Degradation
+
+MEIS2
+
+G
+
+SHOX2
+
+MEIS2
+
+SHOX2 promoter
+
+Scheme 1 Schematic model depicting the regulation of palatal osteogenesis by OGT-mediated MEIS2 O-GlcNAcylation. In embryonic palatal
+mesenchymal stem cells, OGT catalyzes the O-GlcNAcylation of MEIS2 at Ser237. This modiﬁcation stabilizes MEIS2 by inhibiting ubiquitinproteasome-mediated degradation. Stabilized MEIS2 binds to the SHOX2 promoter to activate transcription, thereby promoting osteogenic
+differentiation and ensuring normal palatal fusion
+
+Von Kossa staining
+Mineral deposits were assessed by Von Kossa staining using the
+Von Kossa Kit (Leagene, DS0003). Slices from the palatal shelves of
+mice underwent 20 min incubation in 1% silver nitrate under
+International Journal of Oral Science (2026)18:32
+
+ultraviolet light. The removal of excess silver was realized by a
+5 min incubation in 5% thiosulfate sodium, followed by hematoxylin and eosin staining (Nanjing Jiancheng, D006-1-1). A light
+microscope (Leica Microsystems) was used to examine the slices.
+
+OGT mediates O-GlcNAcylation of MEIS2 and affects palatal. . .
+Zhang et al.
+
+12
+Morpholinos and messenger ribonucleic acid microinjection
+A micromanipulator (Nikon NARISHIGE, NT88-V3) was leveraged to
+inject 2 ng/μL morpholinos (MOs) into one-cell stage zebraﬁsh
+embryos. MOs were provided by Gene Tools (Philomath, the
+United States of America (USA)): A standard control MO: 5’CTAAAAGCA-GCAGGAGGCGATTCAT-3’, was utilized. A translationblocking MO targeting zebraﬁsh ogt with the sequence 5′CCACGTTCCCCACCGAGCTTGCCAT-3′ was utilized for ogt knockdown. The sequences of zebraﬁsh ogt and meis2 were offered by
+the National Center for Biotechnology Information Gene Database.
+After the cloning and ligation of ogt, meis2 and meis2-S238A
+complementary DNA (cDNA) into the pXT7 plasmid, the mMESSAGE mMACHINE T7 kit (Ambion, #AM1344) was used to linearize
+the plasmids with BamHI and transcribe them. One-cell stage
+zebraﬁsh embryos were injected with the capped messenger
+ribonucleic acids (mRNAs) at 50 pg/embryo. Embryos were
+previously treated with 16 μmol/L (R)-N-(furan-2-ylmethyl)-2-(2methoxyphenyl)-2-(2-oxo-1,2-dihydroquinoline-6-sulfonamido)-N(thiophen-2-ylmethyl)acetamide 1 (OSMI-1) (MCE, HY-119738)
+until the experimental procedure was performed.
+Alcian blue and Alizarin Red staining
+Zebraﬁsh embryos at 120 h post-fertilization (hpf) were collected at
+random and ﬁxed in 4% PFA at 4 °C overnight before cartilage
+staining with Alcian Blue Kit (Muruibio, MR209-03). The samples
+were rinsed with a 60:40 glycerol/1% potassium hydroxide (KOH)
+solution till their full translucence and then kept in 100% glycerol.
+Bone mineralization levels were evaluated by staining 120 hpf
+zebraﬁsh larvae with Alizarin Red Kit (Muruibio, MR210-03) as
+described previously.45 Then, the larvae were rinsed and stored in a
+glycerol/KOH solution at 4 °C. Morphological craniofacial changes
+were observed using a Nikon microscope, and quantitative analysis
+was performed using ImageJ software. The cleft palate was judged
+through the revealing of a cleft in the ethmoid palate, in which a
+population of cells was absent in the median part.
+Cell culture
+Cells obtained from American Type Culture Collection (ATCC)
+included human embryonic kidney 293 (ATCC, CRL-11268) and
+human embryonic palatal mesenchyme (HEPM) (ATCC, CRL-1486).
+All cell lines were cultured in alpha-minimum essential medium
+(Gibco, C12440500BT) added with 10% fetal bovine serum
+(Vivacell, C04001-500) and 1% penicillin-streptomycin (Beyotime,
+C0222) at 5% CO2 and 37 °C in a humidiﬁed incubator. The culture
+medium was replaced every third day. Short tandem repeat
+proﬁling was used to identify every cell line, and no mycoplasma
+contamination was found.
+Plasmid constructs
+The entire cDNA of Human OGT (NM_181672.2) and MEIS2
+(NM_170675) was subjected to ampliﬁcation by polymerase chain
+reaction (PCR) and subcloning into pcDNA3.1-HA or pcDNA3.13xFlag. MEIS2-S237A was constructed by overlapping PCR. Supplementary Table 1 provides all speciﬁc primers. The extraction of
+plasmids was performed by transforming DH5α (TIANGEN, CB101)
+with corresponding plasmids and utilizing FastPure Plasmid Mini Kit
+(Vazyme, DC201) as per the protocol of the manufacturer.
+Construction of stable cell lines
+Short hairpin RNA (shRNA) expression vectors were constructed
+for knocking down the expression of OGT and MEIS2. Supplementary Table 2 lists shRNA-targeted sequences. Cells expressing
+the constructs stably were chosen with puromycin (2 mg/mL) for
+seven days.
+5-Ethynyl-2-deoxyuridine incorporation assay
+In total, 5 × 103 cells were subjected to seeding in plates with 96
+wells and transfected at an appropriate conﬂuence before the
+
+experiment. A Cell-Light EdU Apollo 567 Stain Kit (RiboBio,
+C10371-1) was used to assay the proliferative ability of cells.
+Additionally, 5 Ethynyl 2 deoxyuridine (EdU) was incorporated,
+and an EVOS® FL automated imaging system was used to image
+cells. Finally, ImageJ software was used to analyze the proliferative
+ability of cells.
+Immunoﬂuorescence staining
+HEPM cells were seeded in plates with 24 wells and transfected at
+an appropriate conﬂuence 24 h before the experiment. After being
+washed with phosphate buffer saline (PBS), HEPM cells were
+subjected to 20-min ﬁxing with 4% PFA at RT and 20-min
+incubation in 0.5% Triton X-100 (Biosharp, BS084) for permeabilization. Cells were blocked with goat serum (Boster Biological
+Technology, AR0009) at 37 °C for 1 h and incubated with primary
+antibodies at 4 °C overnight. Goat anti-mouse Alexa Fluor 488 and
+goat anti-rabbit Cy3 (1:50, Beyotime, China) were selected as
+secondary antibodies for the combination of primary antibodies at
+37 °C in the dark for 1 h. Finally, DAPI (Beyotime, C1005, China) was
+used to dye the nuclei blue, and a ﬂuorescence microscope (Leica
+Microsystems, Wetzlar, Germany) was applied to capture ﬂuorescent images.
+Quantitative real-time PCR
+An RNA extraction kit (Agbio, AG21024) was used to separate total
+RNA. Evo M-MLV RT Kit (Agbio, AG11705) was used for the reversetranscription of RNA into cDNA. Subsequently, real-time PCR (RTPCR) was conducted employing SYBR Green Premix Pro Taq HS
+qPCR Kit (Agbio, AG11701) on the ABI-7200 Real-Time PCR System
+(Applied Biosystems, CA, USA). The 2−ΔΔCT method was adopted
+to calculate the data. Supplementary Table 3 shows quantitative
+PCR (qPCR) primers.
+Alkaline phosphatase and Alizarin Red S staining
+In this step, 5-Bromo-4-chloro-3-indolyl phosphate p-toluidine salt
+(BCIP)/nitroblue tetrazolium chloride (NBT) ALP Color Development Kit (Beyotime, C3206) was used to evaluate the activity of
+alkaline phosphatase (ALP). After 7-days incubation with conditional medium, HEPM cells were subjected to 15 min ﬁxing with
+75% ethanol at 4 °C and 15 min staining with the as-prepared
+BCIP/NBT solution without light. After being washed with PBS
+gently, images were captured by the use of an inverted
+microscope (Leica, Germany, DFC2900) and a scanner (EPSON,
+USA, A3 Transparency Unit).
+HEPM cells were incubated with osteogenic inductive medium (100
+mmol/L l-ascorbic acid (Sigma, USA), 1.8 mmol/L potassium phosphate monobasic (Sigma, USA), 100 mmol/L β-glycerophosphate
+(Sigma, USA) and 10 nmol/L dexamethasone (Sigma, USA) for 14 days.
+Then, they were subjected to 15-min ﬁxing with 75% ethanol and 20min incubation with 1% Alizarin Red S (ARS) solution (Leagene,
+DS0072). Eventually, superﬂuous dye was washed away via the
+addition of PBS, and the mineralized nodules were examined using a
+microscope and a scanner.
+Western blot
+Total protein was reﬁned from cells and tissues and radio immuno
+precipitation assay buffer (Beyotime, P0013B) with 1 mmol/L
+protease inhibitor phenylmethylsulfonyl ﬂuoride (Beyotime,
+ST505) was used for the 30-min culturing of cells on ice. The
+supernatants were collected after centrifugation (10 010 × g for
+15 min). Speciﬁcally, immunocomplexes underwent 5 min boiling
+with 5 × sodium dodecyl sulfate (SDS) sample buffer (Beyotime,
+P0015) before western blot (WB) analysis. For WB, equivalent
+amounts of protein samples were isolated by SDS-polyacrylamide
+gel electrophoresis (Vazyme, E303-01) and moved onto polyvinylidene diﬂuoride (PVDF) membranes (Millipore, ISEQ00010).
+After 3 h blocking in 5% milk in PBS at RT, membranes underwent
+at least 4 h incubation with antibodies at 4 °C. The next day, after
+International Journal of Oral Science (2026)18:32
+
+OGT mediates O-GlcNAcylation of MEIS2 and affects palatal. . .
+Zhang et al.
+
+13
+washing with phosphate buffered saline with Tween-20 (PBST) three
+times, with 10 min for each, membranes underwent 1 h incubation
+with second antibodies. Enhanced chemiluminescence (ECL)
+reagents (Tanon) were used to develop speciﬁc bands, which were
+then visualized by Tanon-5200 Multi Chemiluminescent System.
+Succinylated wheat germ agglutinin pull-down assays
+For succinylated wheat germ agglutinin (sWGA) pull down assays,
+each lysate underwent denaturing in glycoprotein denaturing
+buffer and digestion with Peptide N-Glycosidase (New England
+Biolabs, P0704S) for the removal of N-linked glycoproteins. After
+being centrifuged, the supernatants underwent 2-h incubation
+with sWGA bound agarose beads (Vector Laboratories, AL-1023S)
+at 4 °C. Precipitates were then rinsed and immunoblotted with
+antibodies.
+Immunoprecipitation and co-immunoprecipitation
+For immunoprecipitation (IP) and co-IP, every cell lysate was added
+with Protein A/G magnetic beads (Vazyme, PB101-01) and rotated
+at 4 °C for one night after incubation with 2 μg antibody diluted in
+500 μL of PBST. After the removal of the supernatant with a
+magnetic separator and washing with PBST, immunomagnetic
+beads conjugated with antibodies were prepared. After harvesting,
+500 μL protein sample supernatants were lightly blended with
+antibody-conjugated immunomagnetic beads and underwent
+overnight rotation at 4 °C to create an immunomagnetic beadsantibody-antigen complex. The washing of beads with PBST three
+times was followed by the re-suspension of the complex in 60 μL of
+PBST and its use for detecting endogenous interactions between
+the targeted antibody and other proteins through WB.
+Dual luciferase reporter assays
+HEPM cells were cultured in plates with 24 wells (6.0 × 104 cells per
+well). When growing to 70%, cells were co-transfected with
+pGL1Promoter luciferase reporter vectors covering the 5′-UTR
+fragment of SHOX2 or mutations, renilla vectors (pRluc-TK) and
+plasmids overexpressing MEIS2 or MEIS2-S237A using Lipofectamine
+2000. After 48 h transfection, luciferase assays were conducted using
+a dual luciferase reporter assay system (Beyotime, RG088S).
+Prediction of MEIS2 O-GlcNAcylation sites
+MEIS2 O-GlcNAcylation sites were forecast on the YinOYang-1.2
+website (https://services.healthtech.dtu.dk/services/YinOYang-1.2/).
+MEIS2 protein stability assays
+The stability of endogenous MEIS2 protein was detected by
+treating HEPM cells with 250 μmol/L cycloheximide (CHX) (Cayman Chemical,14126) and collecting them at 0, 1, 2 and 3 h. To
+detect the protein stability of exogenous Flag-MEIS2, HEK293 cells
+were subjected to re-expression with HA-WT or HA-S237A
+mutants, respectively, followed by the collection of cells at 0, 1,
+2 and 3 h after 250 μmol/L CHX treatment. MEIS2 levels were
+analyzed by WB, and relative half-life was calculated.
+Statistics
+Every experiment was conducted no less than three times.
+GraphPad Prism 9 software or Excel was used to perform statistical
+analysis. Data were indicated by mean ± standard error of the
+mean (SEM). The signiﬁcance of between-group differences was
+evaluated using two-tailed Student’s t-tests and one-way analysis
+of variance (ANOVA) followed by Dunnett’s multiple comparisons
+test or Turkey’s multiple comparisons test. *P < 0.05 and **P < 0.01.
+ACKNOWLEDGEMENTS
+This work was supported by the National Natural Science Foundation of China
+(82201002, 82501088), China Postdoctoral Science Foundation (2024M751493) and
+Seeking Truth Talent Project of Hangzhou Medical College.
+
+International Journal of Oral Science (2026)18:32
+
+AUTHOR CONTRIBUTIONS
+Z.Z. performed experiments, analyzed data, and wrote the manuscript. Z.S., X.C., and
+Y.X. assisted with animal studies and histological experiments. L.M., Y.Z., and C.W.
+helped conceive the study. J.M. and L.Y. designed experiments and revised the
+manuscript. All authors read and approved the ﬁnal manuscript.
+
+ADDITIONAL INFORMATION
+Supplementary information The online version contains supplementary material
+available at https://doi.org/10.1038/s41368-026-00431-w.
+Competing interests: The authors declare no competing interests.
+
+REFERENCES
+1. Ji, Y. et al. Cellular and developmental basis of orofacial clefts. Birth Defects Res.
+112, 1558–1587 (2020).
+2. Nasreddine, G., El Hajj, J. & Ghassibe-Sabbagh, M. Orofacial clefts embryology,
+classiﬁcation, epidemiology, and genetics. Mutat. Res./Rev. Mutat. Res. 787,
+108373 (2021).
+3. Mitchell, L. E. Familial Recurrence-Pattern Analysis of Nonsyndromic Isolated Cleft
+Palate-A Danish Registry Study. Am. J. Hum. Genet. 58, 182–190 (1996).
+4. Mossey, P. A., Little, J., Munger, R. G., Dixon, M. J. & Shaw, W. C. Cleft lip and
+palate. Lancet 374, 1773–1785 (2009).
+5. Wu, C. et al. Unveiling dysregulated lncRNAs and networks in non-syndromic cleft
+lip with or without cleft palate pathogenesis. Sci. Rep. 14, 1047 (2024).
+6. Bezerra, J. et al. Genetic and non-genetic factors that increase the risk of nonsyndromic cleft lip and/or palate development. Oral. Dis. 21, 393–399 (2015).
+7. Mehrotra, D. Genomic expression in non syndromic cleft lip and palate patients:
+A review. J. Oral. Biol. Craniofacial Res. 5, 86–91 (2015).
+8. Bush, J. O. & Jiang, R. Palatogenesis: morphogenetic and molecular mechanisms
+of secondary palate development. Development 139, 828–828 (2012).
+9. Li, C., Lan, Y. & Jiang, R. Molecular and Cellular Mechanisms of Palate Development.
+10. Gritli-Linde, A. Molecular control of secondary palate development. Developmental Biol. 301, 309–326 (2007).
+11. Won, H.J., Kim, J.W., Won, H.S. & Shin, J.O. Gene Regulatory Networks and Signaling Pathways in Palatogenesis and Cleft Palate: A Comprehensive Review. Cells
+12, 1954 (2023).
+12. Shi, L. et al. Mouse embryonic palatal mesenchymal cells maintain stemness through
+the PTEN-Akt-mTOR autophagic pathway. Stem Cell Res Ther. 10, 217 (2019).
+13. Liao, C. et al. Osteogenic and angiogenic proﬁles of the palatal process of the
+maxilla and the palatal process of the palatine bone. J. Anat. 240, 385–397 (2022).
+14. Piña, J. O. et al. Multimodal spatiotemporal transcriptomic resolution of
+embryonic palate osteogenesis. Nat. Commun. 14, 5687 (2023).
+15. Baek, J.-A. et al. Bmpr1a signaling plays critical roles in palatal shelf growth and
+palatal bone formation. Developmental Biol. 350, 520–531 (2011).
+16. Hyman-Walsh, C., Bjerke, G. A. & Wotton, D. An autoinhibitory effect of the
+homothorax domain of Meis2. FEBS J. 277, 2584–2597 (2010).
+17. Machon, O., Masek, J., Machonova, O., Krauss, S. & Kozmik, Z. Meis2 is essential for
+cranial and cardiac neural crest development. BMC Dev. Biol. 15, 40 (2015).
+18. Wang, L. et al. The transcriptional regulator MEIS2 sets up the ground state for
+palatal osteogenesis in mice. J. Biol. Chem. 295, 5449–5460 (2020).
+19. Chatham, J. C., Zhang, J. & Wende, A. R. Role of O -linked N -acetylglucosamine
+protein modiﬁcation in cellular (patho)physiology. Physiological Rev. 101,
+427–493 (2021).
+20. Ma, Z. & Vosseller, K. O-GlcNAc in cancer biology. Amino Acids 45, 719–733 (2013).
+21. Zhu, Y. & Hart, G. W. Targeting O-GlcNAcylation to develop novel therapeutics.
+Mol. Asp. Med. 79, 100885 (2021).
+22. Zhang, Z. et al. O-GlcNAc glycosylation orchestrates fate decision and niche
+function of bone marrow stromal progenitors. eLife 12, e85464 (2023).
+23. Elina, P. et al. The role of O-GlcNAcylation mediated by OGT during tooth
+development. J. Cell. Physiol. 238, 1520–1529 (2023).
+24. Wang, B. et al. Single-cell Transcriptomics Reveals Activation of Macrophages in
+All-trans Retinoic Acid (atRA)-induced Cleft Palate. J. Craniofacial Surg. 35,
+177–184 (2023).
+25. Levine, Z. G. et al. O-GlcNAc transferase recognizes protein substrates using an
+asparagine ladder in the TPR superhelix. J. Am. Chem. Soc. 140, 3510–3513 (2018).
+26. Fischer, E. S. et al. Structure of the DDB1–CRBN E3 ubiquitin ligase in complex
+with thalidomide. Nature 512, 49–53 (2014).
+27. Miura, T. & Nishihara, S. The Functions of O-GlcNAc in Pluripotent Stem Cells.
+Trends Glycosci. Glycotechnol. 31, E69–E75 (2019).
+28. Jang, H. et al. O-GlcNAc Regulates Pluripotency and Reprogramming by Directly
+Acting on Core Components of the Pluripotency Network. Cell. Stem Cell. 11,
+62–74 (2012).
+
+OGT mediates O-GlcNAcylation of MEIS2 and affects palatal. . .
+Zhang et al.
+
+14
+29. Liu, Q. et al. O-GlcNAcase regulates pluripotency states of human embryonic
+stem cells. Stem Cell Rep. 19, 993–1009 (2024).
+30. Formichetti, S. et al. Genetic gradual reduction of OGT activity unveils the
+essential role of O-GlcNAc in the mouse embryo. PLoS Genet. 21, e1011507
+(2025).
+31. Pravata, V. M. et al. Catalytic deﬁciency of O-GlcNAc transferase leads to X-linked
+intellectual disability. Proc. Natl. Acad. Sci. Usa. 116, 14961–14970 (2019).
+32. Webster, D. M. et al. O-GlcNAc modiﬁcations regulate cell survival and epiboly
+during zebraﬁsh development. BMC Dev. Biol. 9, 28 (2009).
+33. Kague, E. et al. Skeletogenic Fate of Zebraﬁsh Cranial and Trunk Neural Crest.
+PLoS One. 7, e47394 (2012).
+34. Shirai, Y. et al. Runx2 function in cells of neural crest origin during intramembranous ossiﬁcation. Biochem. Biophys. Res. Commun. 509, 1028–1033
+(2019).
+35. Du, Y. et al. OGT mediated HDAC5 O-GlcNAcylation promotes osteogenesis by
+regulating the homeostasis of epigenetic modiﬁcations and proteolysis. J. Orthop.
+Transl. 50, 14–29 (2025).
+36. Schulte, D. & Geerts, D. MEIS transcription factors in development and disease.
+Development 146, dev174706 (2019).
+37. Mukherjee, K. & Bürglin, T. R. Comprehensive Analysis of Animal TALE Homeobox
+Genes: New Conserved Motifs and Cases of Accelerated Evolution. J. Mol. Evol. 65,
+137–153 (2007).
+38. Louw, J. J. et al. MEIS2 involvement in cardiac development, cleft palate, and
+intellectual disability. Am. J. Med. Genet. 167, 1142–1146 (2015).
+39. DDD study et al. Heterozygous loss-of-function variants of MEIS2 cause a triad of
+palatal defects, congenital heart defects, and intellectual disability. Eur. J. Hum.
+Genet. 27, 278–290 (2019).
+40. Gangfuß, A. et al. Intellectual disability associated with craniofacial dysmorphism, cleft palate, and congenital heart defect due to a de novo MEIS2
+mutation: A clinical longitudinal study. Am. J. Med. Genet. 185, 1216–1221
+(2021).
+
+41. Xu, J. et al. Shox2 regulates osteogenic differentiation and pattern formation
+during hard palate development in mice. J. Biol. Chem. 294, 18294–18305 (2019).
+42. Zhao, Q., Zhou, S., Lou, W., Qian, H. & Xu, Z. Crosstalk between O-GlcNAcylation
+and phosphorylation in metabolism: regulation and mechanism. Cell Death Differ.
+https://doi.org/10.1038/s41418-025-01473-z (2025).
+43. Hart, G. W., Slawson, C., Ramirez-Correa, G. & Lagerlof, O. Cross Talk Between
+O-GlcNAcylation and Phosphorylation: Roles in Signaling, Transcription, and
+Chronic Disease. Annu. Rev. Biochem. 80, 825–858 (2011).
+44. Im, H. et al. Molecular Regulation of Palatogenesis and Clefting: An Integrative
+Analysis of Genetic, Epigenetic Networks, and Environmental Interactions. Int. J.
+Mol. Sci. 26, 1382 (2025).
+45. Meng, L. et al. PRMT1-methylated MSX1 phase separates to control palate
+development. Nat. Commun. 16, 949 (2025).
+
+Open Access This article is licensed under a Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License,
+which permits any non-commercial use, sharing, distribution and reproduction in any
+medium or format, as long as you give appropriate credit to the original author(s) and
+the source, provide a link to the Creative Commons licence, and indicate if you modiﬁed
+the licensed material. You do not have permission under this licence to share adapted
+material derived from this article or parts of it. The images or other third party material in
+this article are included in the article’s Creative Commons licence, unless indicated
+otherwise in a credit line to the material. If material is not included in the article’s
+Creative Commons licence and your intended use is not permitted by statutory
+regulation or exceeds the permitted use, you will need to obtain permission directly
+from the copyright holder. To view a copy of this licence, visit http://
+creativecommons.org/licenses/by-nc-nd/4.0/.
+
+© The Author(s) 2026
+
+International Journal of Oral Science (2026)18:32
+
+
