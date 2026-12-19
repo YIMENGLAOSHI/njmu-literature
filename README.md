@@ -124,7 +124,9 @@ python scrape/lit/critique_index.py           # 汇总批判、更新 index 与�
 
 **这是可核验性状态记录，不是对人的指控。** 检索不到论文证据不等于当事人存在任何学术或品行问题，也不构成对其学术能力的判断；清单只用于提示人工复核，任何对外表述都不应把它当作负面评价。
 
-- 字段：`roster_id, school, department, name, reason_code, reason_detail, reasoning, evidence, checked_sources, checked_date, match_confidence`
+- 字段：`roster_id, school, department, name, reason_code, reason_detail, reasoning, inference_basis, inference_confidence, evidence, checked_sources, checked_date, match_confidence`
+- `reasoning` 四步推理链（查了什么 / 看到什么 / 排除了什么 / 结论），结合职称、导师身份、研究方向、单位类型与同科室对照
+- `inference_confidence`：high 有字段支撑的直接归因；medium 属合理推断；low 明确标注“证据不足，仅提示复核”
 - `reason_code` 固定枚举：`no_index_found / ambiguous_name / no_affiliation_match / roster_unverified / source_blocked / roster_parse_suspect`
 - `reasoning` 为 2–4 句推理链，含查询串、命中数、排除项与结论，可逐条复核
 - 生成脚本：`scripts/build_unverifiable.py`
