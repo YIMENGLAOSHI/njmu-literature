@@ -1,0 +1,1713 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43201374），MEDLINE 只收录期刊论文
+# TITLE: Integrated single-cell and machine-learning analyses identify a metastasis-associated stemness program and a candidate BHLHE40-SNAI1 regulatory connection in pancreatic ductal adenocarcinoma.
+# JOURNAL: Frontiers in cell and developmental biology (2026)
+# DOI: 10.3389/fcell.2026.1995688
+# AFFILIATIONS: Department of Cardiothoracic Surgery, The Affiliated Huai'an No.1 People's Hospital of Nanjing Medical University, Huai'an, Jiangsu, China. | Department of Hepatobiliary and Pancreatic Surgery, The Affiliated Huai'an No.1 People's Hospital of Nanjing Medical University, Huai'an, China. | Department of Urology, Huaian Clinical College of Xuzhou Medical University, Huai'an, China. | Department of Urology, The Affiliated Huai'an No.1 People's Hospital of Nanjing Medical University, Huai'an, Jiangsu, China.
+# MATCHED: 李成林(南京医科大学附属淮安第一医院（淮安市第一人民医院）/心胸外科,high); 杜也牧(南京医科大学附属淮安第一医院（淮安市第一人民医院）/肝胆胰外科,high); 茆飞(南京医科大学附属淮安第一医院（淮安市第一人民医院）/泌尿外科,high)
+
+TYPE Original Research
+PUBLISHED 02 December 2026
+DOI 10.3389/fcell.2026.1995688
+
+OPEN ACCESS
+EDITED BY
+
+Songyun Zhao,
+First Affiliated Hospital of Wenzhou
+Medical University, China
+REVIEWED BY
+
+Chao Wang,
+Cancer Hospital of Dalian University of
+Technology (Liaoning Cancer Institute
+and Hospital), China
+Hua Yang,
+University of Hawaii at Manoa,
+United States
+*CORRESPONDENCE
+
+Chenglin Li,
+redsdu@126.com
+Yemu Du,
+duyemu1980@163.com
+Fei Mao,
+maofeidoctor@njmu.edu.cn
+RECEIVED 11 September 2026
+REVISED 17 October 2026
+ACCEPTED 20 October 2026
+PUBLISHED 02 December 2026
+CITATION
+
+Zhang J, Shi T, Li C, Du Y and Mao F (2026)
+Integrated single-cell and machinelearning analyses identify a metastasisassociated stemness program and a
+candidate BHLHE40–SNAI1 regulatory
+connection in pancreatic
+ductal adenocarcinoma.
+Front. Cell Dev. Biol. 14:1995688.
+doi: 10.3389/fcell.2026.1995688
+COPYRIGHT
+
+© 2026 Zhang, Shi, Li, Du and Mao. This is
+an open-access article distributed under
+the terms of the Creative Commons
+Attribution License (CC BY). The use,
+distribution or reproduction in other
+forums is permitted, provided the original
+author(s) and the copyright owner(s) are
+credited and that the original publication
+in this journal is cited, in accordance with
+accepted academic practice. No use,
+distribution or reproduction is permitted
+which does not comply with these terms.
+
+Frontiers in Cell and Developmental Biology
+
+Integrated single-cell and
+machine-learning analyses
+identify a metastasis-associated
+stemness program and a
+candidate BHLHE40–SNAI1
+regulatory connection in
+pancreatic ductal
+adenocarcinoma
+Jialing Zhang 1, Ting Shi 2, Chenglin Li 3*, Yemu Du 2* and
+Fei Mao 4,5*
+1
+
+Department of Gastroenterology, The Affiliated Huai’an No.1 People’s Hospital of Nanjing Medical
+University, Huai’an, Jiangsu, China, 2Department of Hepatobiliary and Pancreatic Surgery, The Affiliated
+Huai’an No.1 People’s Hospital of Nanjing Medical University, Huai’an, China, 3Department of
+Cardiothoracic Surgery, The Affiliated Huai’an No.1 People’s Hospital of Nanjing Medical University,
+Huai’an, Jiangsu, China, 4Department of Urology, Huaian Clinical College of Xuzhou Medical University,
+Huai’an, China, 5Department of Urology, The Affiliated Huai’an No.1 People’s Hospital of Nanjing Medical
+University, Huai’an, Jiangsu, China
+
+Background: Stem-like tumor-cell states are associated with metastatic
+progression in pancreatic ductal adenocarcinoma (PDAC), but their
+heterogeneity, prognostic relevance, and transcriptional regulation in liver
+metastases remain incompletely defined.
+Methods: Single-cell RNA sequencing data from 18 primary PDAC and nine liver
+metastasis samples were analysed using copy-number inference, stemness
+scoring and pathway analysis. A machine learning-derived stemness signature
+(MLSS) was developed in The Cancer Genome Atlas pancreatic adenocarcinoma
+cohort and evaluated retrospectively in four Gene Expression Omnibus datasets.
+BHLHE40 function was investigated using cell-based assays and an experimental
+hepatic colonization model. SNAI1 regulation and functional mediation were
+examined using RNA sequencing, chromatin immunoprecipitation–PCR,
+promoter-reporter assays with binding-site mutations, and reciprocal loss-offunction and rescue experiments.
+Results: Malignant epithelial cluster 2 constituted a larger fraction of pooled
+tumour cells in liver metastases than in primary tumours (20.3% versus 15.0%) and
+exhibited higher stemness- and epithelial–mesenchymal transition-associated
+scores. High MLSS was associated with poorer survival and differences in
+immune-related expression and metabolic programs. BHLHE40 positively
+regulated stemness-associated marker expression and promoted invasion and
+migration without detectably affecting proliferation. BHLHE40 knockdown
+reduced hepatic metastatic burden in vivo. Mechanistically, BHLHE40 activated
+SNAI1 transcription through two promoter regulatory elements. SNAI1 depletion
+abolished BHLHE40-induced increases in invasion and migration, whereas
+SNAI1 re-expression restored these phenotypes in BHLHE40-depleted cells.
+
+01
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+Conclusion: This study links a liver-metastasis-associated stemness transcriptional
+state to an exploratory prognostic signature and supports a BHLHE40–
+SNAI1 transcriptional axis that promotes PDAC cell invasion and migration.
+KEYWORDS
+
+BHLHE40, cancer stemness, liver metastasis, machine learning, pancreatic ductal
+adenocarcinoma, single-cell RNA sequencing, SNAI1
+
+Introduction
+
+algorithm combinations now allow the selection of models
+optimised for cross-cohort generalisability rather than for
+training-set performance alone (Liu et al., 2022a). However, three
+limitations recur in this literature: signatures are frequently derived
+from bulk data without single-cell anchoring; they are validated in
+few or non-independent cohorts; and their constituent genes are
+seldom examined functionally. Predictions that remain
+computational are of limited mechanistic value.
+Basic helix-loop-helix family member E40 (BHLHE40), also
+known as DEC1 or SHARP2, is a transcription factor implicated
+in immune regulation and cancer progression (Liu et al., 2023; Cook
+et al., 2020). In PDAC, previous work associated BHLHE40 with
+unfavorable prognosis and stemness-related features and reported
+changes in EMT-associated proteins after BHLHE40 perturbation
+(Liu et al., 2023). A separate study demonstrated that
+BHLHE40 promotes pancreatic cancer progression, including
+experimental liver metastasis, through sterol regulatory element
+binding transcription factor 1 (SREBF1)-dependent lipid
+metabolism and ferroptosis resistance (Cao et al., 2024).
+BHLHE40 has also been implicated in EMT and liver metastasis
+in colorectal cancer (Yang et al., 2024). These findings establish a
+rationale for studying its relationship to stem-like PDAC states.
+However, how this relationship connects to snail family
+transcriptional repressor 1 (SNAI1), a regulator of EMT and
+immune evasion, requires further investigation (Tang et al., 2021).
+This study aimed to characterize stem-like tumor-cell states
+associated with PDAC liver metastasis and examine their prognostic
+and regulatory relevance. We combined single-cell RNA sequencing
+(scRNA-seq) analysis of primary and liver-metastatic tumors with copynumber inference, stemness scoring, and pathway characterization, and
+used state-associated genes to develop a machine learning-derived
+stemness signature (MLSS) for evaluation in bulk transcriptomic
+datasets. We further investigated BHLHE40-associated invasive and
+metastatic phenotypes and examined its transcriptional regulation of
+SNAI1. By connecting cell-state analysis, prognostic modeling, and
+targeted experiments, this approach addresses how metastasisassociated transcriptional programs may inform biologically
+grounded risk assessment and mechanistic hypotheses.
+
+Pancreatic ductal adenocarcinoma (PDAC) remains one of the
+most lethal solid malignancies, with a five-year relative survival that
+continues to lag far behind most other common cancers despite
+incremental gains in systemic therapy (Siegel et al., 2024; Yuan et al.,
+2026). The dominant determinant of this outcome is distant
+dissemination: the majority of patients present with, or
+subsequently develop, hepatic metastases, and the liver is the
+single most frequent site of metastatic relapse after curativeintent resection (Halbrook et al., 2023; Groot et al., 2018).
+Consequently, understanding why a subset of PDAC cells
+acquires the capacity to colonise the liver—and identifying the
+transcriptional programs that sustain this capacity—is central to
+improving risk stratification and to defining actionable targets.
+Metastatic competence involves both genetic alterations and
+plastic tumor-cell states. Cancer stemness encompasses self-renewal
+and differentiation potential and can vary with microenvironmental
+conditions rather than being confined to a fixed cellular hierarchy
+(Batlle and Clevers, 2017; Hanahan, 2022). In PDAC,
+microenvironmental signals can shift malignant cells between
+transcriptional states and alter drug responses (Raghavan et al.,
+2021). Studies in breast cancer also distinguish the contributions of
+partial and full epithelial–mesenchymal transition (EMT) to tumor
+progression (Lüönd et al., 2021). These observations motivate
+investigation of stemness-associated and EMT-associated states in
+PDAC metastasis. Bulk transcriptomic profiles average signals
+across malignant, stromal, and immune cells and can obscure the
+cellular origin of these programs.
+Single-cell and spatial technologies have substantially refined this
+picture. Single-cell atlases of PDAC have delineated malignant,
+fibroblast, endothelial and immune compartments and revealed
+extensive intratumoral heterogeneity within the epithelial
+compartment (Peng et al., 2019; Steele et al., 2020). Analyses of
+primary tumors and metastatic lesions further indicate that the liver
+metastatic niche is immunologically distinct, characterized by
+remodelled myeloid and lymphocyte compartments and attenuated
+effector engagement rather than by a simple loss of lymphocyte
+abundance (Werba et al., 2023; Zhang et al., 2023). Mechanistically,
+hepatic colonization is facilitated by pre-metastatic niche conditioning
+and by macrophage-dependent processes that establish a permissive
+microenvironment (Bellomo et al., 2022; Astuti et al., 2024). Linking
+these cell states to clinical outcomes and experimentally testable
+regulatory mechanisms remains an important objective.
+Artificial intelligence and machine learning offer a route to
+bridge this gap (Deng et al., 2026; Huang et al., 2026). Machine
+learning-derived stemness indices have been shown to capture
+dedifferentiation states across tumor types and to associate with
+adverse outcomes (Malta et al., 2018), and integrative frameworks
+that systematically benchmark large numbers of survival-learning
+
+Frontiers in Cell and Developmental Biology
+
+Methods
+Single-cell transcriptomic data acquisition
+and quality control
+Processed scRNA-seq count matrices and sample annotations
+were obtained from Gene Expression Omnibus (GEO) accession
+GSE205013
+(https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=
+GSE205013), reported by Werba et al. (2023). The dataset
+contained 27 samples: 18 primary PDAC and nine liver metastases.
+
+02
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+Analysis used Seurat (Hao et al., 2024). Cells were retained if they had >
+200 and < 6,000 detected genes, < 30,000 RNA counts, < 20%
+mitochondrial counts, < 10% hemoglobin-associated counts,
+and <50% ribosomal counts. Expression was normalized using
+LogNormalize with a scale factor of 10,000, and 2,000 variable
+genes were selected using the variance-stabilizing transformation
+(vst) method. The script and installed software versions used to
+audit the analysis are documented in Supplementary Table S3.
+
+5720013d8de1c0b32ea97f9bda9fb55778a51ec7) (Cabrejas et al.,
+2026). After upstream quality control, epithelial cells and T cells
+were analyzed together, with T cells designated as the reference
+(referenceVar = “cell_type”; referenceLabel = “T cells”). RNA assay
+layers were joined using JoinLayers before running fastCNV. The
+saved CNV object contained 78,536 epithelial cells and
+23,189 T cells. The original invocation specified sampleName =
+“cnv1” and printPlot = TRUE; all remaining arguments used
+package defaults, which were recovered from the installed source.
+These included the 7,000 most highly expressed eligible genes
+(topNGenes = 7000), gene-based smoothing windows
+(windowSize = 150; windowStep = 10), cached Ensembl release
+113
+annotations,
+reference-based
+centering,
+and
+thresholdPercentile = 0.01. For each window, scores within the
+reference-cell 1st–99th percentile interval were set to zero. This
+reference percentile rule is a noise threshold, not a hypothesis-test P
+value. With 101,725 input cells, prepareCounts = “default” selected
+the non-aggregation branch; aggregFactor = 15,000 was
+therefore inactive.
+CNV clustering used getCNVClusters = TRUE with k_clusters
+and h_clusters unspecified; profile merging used mergeCNV =
+TRUE and mergeThreshold = 0.98. The resulting CNV clusters
+were labeled 1–3. The per-cell CNV fraction (cnv_fraction) was
+the proportion of scored genomic windows remaining nonzero
+after reference-based thresholding. Epithelial cells in CNV
+clusters 2 and 3 were retained as putative malignant cells
+because of their elevated inferred CNV fractions, yielding
+14,014 candidate cells. The script then restricted these cells to
+pre-existing Seurat clusters 0–5, leaving 12,409 cells for tumorstate analysis. CNV fractions were calculated from the joint
+epithelial/T-cell object; the site comparison therefore includes
+variation in cell-type composition. Expression-derived CNV was
+used as supporting evidence of malignancy and was not validated
+against matched DNA copy-number profiles. Full parameter
+definitions, the exact invocation, and provenance are provided
+in Supplementary Table S3.
+
+Data integration, dimensionality reduction
+and clustering
+Principal component analysis (PCA) was performed with
+50 components. Harmony integration used sample identity
+(orig.ident) and principal components 1–30 (Korsunsky et al.,
+2019). The first 20 Harmony dimensions were used for shared
+nearest-neighbor graph construction and uniform manifold
+approximation and projection (UMAP). FindClusters was run at
+a resolution of 0.5. The analysis script retained initial clusters 0–
+24 for cell-type annotation. Integration was inspected using sample
+distributions in the low-dimensional embedding.
+
+Cell type annotation
+Differentially expressed genes for each cluster were identified
+with the FindAllMarkers function using the Wilcoxon rank-sum
+test, retaining genes expressed in at least 25% of cells with a log fold
+change greater than 0.25. Cell types were annotated manually on the
+basis of canonical lineage marker expression patterns, with reference
+to published single-cell atlases of the pancreatic tumor
+microenvironment. The markers used were as follows: epithelial
+cells (EPCAM, KRT19, KRT18), fibroblasts (COL1A1, DCN, LUM),
+endothelial cells (PECAM1, VWF, CDH5), myeloid cells (LYZ,
+CD68, CD14), T cells (CD3D, CD3E, CD2), natural killer cells
+(NKG7, GNLY, KLRD1), B cells and plasma cells (CD79A, MS4A1,
+MZB1), and mast cells (TPSAB1, CPA3). Lymphocyte subsets were
+further distinguished using naïve- and mature/effector-associated
+genes (TCF7, SELL, CCR7 and GZMK, GZMB, PRF1, respectively).
+
+Identification of tumor cell subpopulations
+and functional enrichment analysis
+
+Cellular composition and ecological
+association analysis
+
+The 12,409 retained putative malignant epithelial cells were
+normalized with LogNormalize (scale factor 10,000), and
+3,000 variable genes were selected using vst. Cell-cycle genes
+and genes with MT-, RPL, or RPS prefixes were excluded from
+the variable-feature set. S-phase and G2/M-phase scores,
+mitochondrial percentage, and RNA counts were regressed
+during ScaleData. PCA used 50 components; Harmony used
+orig. ident and components 1–50. UMAP, t-distributed
+stochastic neighbor embedding (t-SNE), and neighbor-graph
+construction used Harmony dimensions 1–20; clustering at
+resolution 0.5 yielded seven states (clusters 0–6). For the
+cluster-level pathway analysis, average normalized RNA
+expression was calculated within each cluster and analyzed by
+gene set variation analysis (GSVA) using human Hallmark sets
+retrieved through msigdbr (Hänzelmann et al., 2013; Liberzon
+et al., 2015). The 30 pathways with the greatest between-cluster
+score variation were displayed after row standardization, with
+displayed values limited to ±2. This cluster-level GSVA analysis is
+
+The proportion of each cell type relative to the total number of
+cells was calculated for every sample, and compositional differences
+between primary tumors and liver metastases were compared. To
+assess community-level associations between tumor and immune
+cells, samples were grouped by anatomical site into primary and liver
+metastatic groups. Within each group, Spearman correlation
+coefficients between the proportions of cell types were calculated
+using individual samples as observational units, and the results were
+visualized as correlation heatmaps. This analysis was conducted
+independently within each group in order to avoid confounding of
+the correlation structure by site-related differences.
+
+Copy-number variation inference
+Expression-derived copy-number variation (CNV) was inferred
+with
+fastCNV
+version
+1.1.10
+(Git
+commit
+
+Frontiers in Cell and Developmental Biology
+
+03
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+distinct from the sample-level single-sample gene set enrichment
+analysis used for the bulk-cohort analyses.
+
+integrated, including least absolute shrinkage and selection operator
+(LASSO) regression, ridge regression, elastic net, stepwise Cox
+regression, CoxBoost, partial least squares Cox regression, supervised
+principal component analysis, survival support vector machine, random
+survival forest and generalized boosted regression modelling, which
+were combined pairwise to generate multiple modelling strategies. All
+models were fitted in TCGA-PAAD and evaluated in the four GEO
+datasets. Discriminative performance was quantified by the concordance
+index (C-index), and the mean C-index across validation cohorts was
+used for model selection, with the highest-scoring combination retained
+as the final model. The selected model combined random survival forest
+(RSF) feature selection with partial least squares Cox regression
+(plsRcox). Survival plots used a cohort-specific optimal cutoff
+selected by surv_cutpoint (survminer). Exported risk-group files,
+including those used for immune-related expression and pathway
+comparisons, instead used the within-cohort median risk score
+(scores at or above the median assigned to the high group). These
+outcome-optimized survival cutoffs and median-based biological
+comparisons were treated separately.
+
+Single-cell stemness scoring
+Stemness-associated transcription was scored using Seurat
+AddModuleScore with 50 expression-matched control genes per
+target feature (ctrl = 50). The predefined set comprised
+CD44 molecule (CD44), aldehyde dehydrogenase 1 family
+member A1 (ALDH1A1), prominin 1 (PROM1), SRY-box
+transcription factor 2 (SOX2), POU class 5 homeobox 1
+(POU5F1), Nanog homeobox (NANOG), KLF transcription
+factor 4 (KLF4), MYC proto-oncogene (MYC), epithelial cell
+adhesion molecule (EPCAM), integrin subunit alpha 6 (ITGA6),
+nestin (NES), BMI1 proto-oncogene (BMI1), leucine rich repeat
+containing G protein-coupled receptor 5 (LGR5), keratin 19
+(KRT19), and CD24 molecule (CD24). The mean control-gene
+expression was subtracted from mean target-gene expression.
+Cell-level Wilcoxon rank-sum tests compared cluster 2 with
+other clusters and with all remaining tumor cells combined.
+These tests describe cell-level distributions and do not account
+for nesting within patients. Module scores and marker expression
+indicate a stemness-associated transcriptional state and do not
+establish functional self-renewal or tumor-initiating capacity.
+
+Survival analysis and model evaluation
+Survival curves were generated using the Kaplan-Meier method
+and compared between groups with the log-rank test. Hazard ratios
+(HRs) and their 95% confidence intervals (CIs) were estimated using
+univariable Cox proportional hazards regression. Time-dependent
+receiver operating characteristic (ROC) curves were computed with
+the timeROC package to assess the ability of the MLSS to
+discriminate survival outcomes at multiple time points, and the
+corresponding areas under the curve were calculated. Principal
+component analysis was additionally performed on samples in
+the high- and low-MLSS groups to assess the extent of separation
+in the model-associated expression profiles.
+
+Bulk transcriptomic cohorts and batch
+correction
+Bulk expression and survival information were obtained from
+The Cancer Genome Atlas pancreatic adenocarcinoma (TCGAPAAD) cohort (Cancer Genome Atlas Research Network, 2017)
+and GEO datasets GSE28735 (Zhang et al., 2012), GSE21501
+(Stratford et al., 2010), GSE57495 (Chen et al., 2015), and
+GSE62452 (Yang et al., 2016). GSE71729 was used for tumorversus-normal expression comparisons (Moffitt et al., 2015). Each
+GEO accession resolves at https://www.ncbi.nlm.nih.gov/geo/query/
+acc.cgi?acc= followed by its accession number. TCGA-PAAD was
+used for model fitting, and the four survival-annotated GEO datasets
+were used for model evaluation and selection. GSE28735 and
+GSE62452
+are
+not
+independent
+collections:
+the
+GSE62452 repository record states that its first 90 samples were
+previously deposited as GSE28735.
+The preprocessing script removed incomplete records, selected
+cluster-2-associated candidate genes together with BHLHE40,
+standardized expression within each cohort, and retained shared
+genes. The five datasets were then jointly adjusted using ComBat
+(sva; par. prior = TRUE), with cohort as the batch variable. PCA was
+used to inspect the adjusted expression matrices. Because evaluation
+datasets contributed to joint preprocessing and model selection, the
+reported performance represents retrospective cross-dataset
+evaluation rather than a fully held-out external validation.
+
+Analysis of immune-related genes and
+pathway differences
+For the immune-related expression and pathway analyses, the
+TCGA-PAAD risk file classified 178 samples into high- and lowMLSS groups by the median score (89 samples each). For
+62 prespecified immune-related genes, expression was log2transformed after adding 1 and standardized to a z score for each
+gene. The heatmap displays group means and high-minus-low
+differences. Two-sided Wilcoxon rank-sum tests supplied the
+nominal P values shown by the original figure annotations;
+Benjamini–Hochberg false discovery rates (FDRs) across the
+62 genes were additionally calculated for the revised report
+(Supplementary Table S2).
+For the bulk-cohort Hallmark pathway analysis, sample-level
+scores were calculated using single-sample gene set enrichment
+analysis (ssGSEA), implemented through the legacy GSVA interface
+with method = “ssgsea”, kcdf = “Gaussian”, abs. ranking = TRUE, and
+parallel. sz = 3 (Hänzelmann et al., 2013). The supplied gene sets were
+Hallmark h. all.v7.5.1. symbols.gmt (Liberzon et al., 2015). The
+recorded Gaussian and abs. ranking arguments were retained for
+traceability; they are not equivalent to choosing the GSVA
+algorithm. Linear models were fitted with limma using a highminus-low contrast and empirical Bayes moderation (Ritchie et al.,
+
+Machine learning-based prognostic model
+construction
+Differentially expressed signature genes of cluster 2 were used as
+candidate variables to construct a machine learning-derived stemness
+signature (MLSS). Ten classes of survival learning algorithms were
+
+Frontiers in Cell and Developmental Biology
+
+04
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+2015). FDR was controlled across 50 Hallmark sets using the
+Benjamini–Hochberg method. Group means, score differences,
+moderated t statistics, nominal P values, and FDRs are reported in
+Supplementary Table S1. Figure colors use the original descriptive
+cutoffs t > 3 and t < −3; these cutoffs are not FDR thresholds. All
+comparisons reflect bulk tissue expression rather than cell-type-specific
+activity.
+
+by reverse transcription quantitative polymerase chain reaction
+(RT–qPCR) and immunoblotting.
+
+Transwell invasion assay
+Transwell chambers with 8-μm pores were used, with the upper
+membrane surface pre-coated with Matrigel and allowed to solidify
+at 37 °C. Cells in the logarithmic growth phase were resuspended in
+serum-free medium and seeded into the upper chamber, while
+medium containing 20% fetal bovine serum was added to the
+lower chamber as a chemoattractant. After incubation for 24–
+36 h, chambers were removed, non-migrated cells were gently
+wiped from the upper surface with a cotton swab, and the
+remaining cells were fixed in methanol and stained with crystal
+violet. Five randomly selected fields per membrane were
+photographed under a microscope and invading cells were
+counted. Experiments were performed in triplicate.
+
+Analysis of BHLHE40 expression and
+clinicopathological associations
+Spearman correlation coefficients were calculated between the
+MLSS score and the expression of each constituent gene of the model
+in order to identify the gene most strongly associated with the MLSS.
+Differential expression of BHLHE40 between tumor and adjacent
+normal pancreatic tissue was assessed separately in the GSE28735,
+GSE62452, GSE71729 and TCGA-PAAD cohorts using the
+Wilcoxon rank-sum test. Using the clinical annotations of the
+TCGA-PAAD cohort, associations between BHLHE40 expression
+and pathological stage, histological grade, residual tumor status, T
+stage, M stage and a history of chronic pancreatitis were further
+examined; two-group comparisons were performed with the
+Wilcoxon rank-sum test and multi-group comparisons with the
+Kruskal–Wallis test.
+
+Wound-healing assay
+Cells were seeded in six-well plates and cultured to confluence. A
+vertical scratch was made across the bottom of each well with a
+sterile pipette tip, detached cells were removed by gentle washing
+with phosphate-buffered saline, and the medium was replaced with
+low-serum medium to minimize the contribution of proliferation.
+Images were captured at identical positions at 0 h and 36 h after
+scratching, and wound areas were measured with ImageJ software.
+The wound closure rate was calculated as (initial area − final area)/
+initial area. Experiments were performed in triplicate.
+
+Cell culture
+The human pancreatic cancer cell lines BxPC-3 and
+SW1990 were obtained from the Cell Bank of the Chinese
+Academy of Sciences. BxPC-3 cells were maintained in Roswell
+Park Memorial Institute (RPMI)-1640 medium and SW1990 cells in
+Dulbecco’s modified Eagle medium (DMEM), both supplemented
+with 10% fetal bovine serum, 100 U/mL penicillin and 100 μg/mL
+streptomycin, at 37 °C in a humidified incubator containing 5% CO2.
+Cell lines were authenticated by short tandem repeat profiling and
+routinely tested to confirm the absence of mycoplasma
+contamination.
+
+Reverse transcription quantitative
+polymerase chain reaction
+Total RNA was extracted from cells with TRIzol reagent, and
+concentration and purity were assessed spectrophotometrically.
+Complementary DNA was synthesized from an appropriate
+amount of RNA using a reverse transcription kit. RT–qPCR was
+performed using SYBR Green chemistry on a real-time PCR system.
+Glyceraldehyde-3-phosphate dehydrogenase (GAPDH) served as
+the internal reference gene, and relative expression of target
+genes was calculated using the 2−ΔΔCT method. Three technical
+replicates were included for each sample, and experiments were
+performed in triplicate.
+
+Lentiviral infection and generation of stable
+cell lines
+BHLHE40 overexpression was performed in BxPC-3 cells,
+which show relatively low baseline expression; the full-length
+BHLHE40 coding sequence was cloned into a lentiviral
+expression vector, with the empty vector used as control
+(Vector). BHLHE40 knockdown was performed in SW1990 cells,
+which show relatively high baseline expression; short hairpin RNA
+sequences targeting BHLHE40 were designed and cloned into a
+lentiviral vector, with a non-targeting short hairpin RNA used as
+control (Scramble). Lentiviral particles were produced by cotransfection of 293T cells with packaging plasmids; supernatants
+were collected, concentrated and used to infect target cells at an
+appropriate multiplicity of infection. Forty-eight hours after
+infection, puromycin was added for continuous selection to
+obtain stable cell lines. SW1990 cells used for in vivo experiments
+were additionally transduced with a luciferase reporter gene. The
+efficiency of BHLHE40 overexpression and knockdown was verified
+
+Frontiers in Cell and Developmental Biology
+
+Immunoblotting
+Cells were lysed in radioimmunoprecipitation assay (RIPA)
+buffer containing protease and phosphatase inhibitors, and
+lysates were centrifuged to collect the supernatant. Protein
+concentration was determined by the bicinchoninic acid (BCA)
+method. Equal amounts of protein were separated by sodium
+dodecyl sulfate–polyacrylamide gel electrophoresis and
+transferred to polyvinylidene difluoride membranes. Membranes
+were incubated overnight at 4 °C with primary antibodies against
+BHLHE40, SNAIL, CD44, SOX9, OCT4 and β-actin, followed by the
+corresponding horseradish peroxidase-conjugated secondary
+antibodies.
+
+05
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+Transcriptome sequencing and differential
+expression analysis
+
+transfected with the empty expression vector. Experiments were
+performed using three independent biological replicates, with three
+technical replicate wells per condition.
+
+Total RNA was extracted from BHLHE40-overexpressing and
+control cells, and sequencing libraries were constructed after quality
+assessment and subjected to paired-end sequencing on a highthroughput platform. Raw reads were quality-controlled to remove
+low-quality sequences and adapters, aligned to the human reference
+genome, and gene-level counts were obtained with featureCounts.
+Differential expression analysis was performed with the
+DESeq2 package, using an absolute log2 fold change greater than
+2 and P < 0.05 as selection criteria. To increase the clinical relevance of
+candidate genes, these differentially expressed genes were intersected
+with results of differential expression analysis between tumor and
+normal tissue in the TCGA pancreatic cancer cohort, and genes
+upregulated concordantly in both analyses were retained as
+candidate targets for subsequent validation.
+
+Experimental liver metastasis model
+Male BALB/c nude mice aged 6–8 weeks were housed under
+specific pathogen-free conditions with free access to food and water
+and were acclimatized for 1 week before experiments. Mice were
+randomly assigned to a control group or a BHLHE40-knockdown
+group, with 10 animals per group. Following intraperitoneal
+anaesthesia, a small incision was made in the left upper abdomen
+to expose the spleen, and suspensions of luciferase-labeled
+SW1990 scramble control or shBHLHE40 cells were slowly injected
+into the splenic vein; haemostasis was achieved by compression and the
+abdomen was closed in layers. Bioluminescence imaging was
+performed at regular intervals after intraperitoneal injection of
+luciferin substrate to monitor hepatic signal intensity as a measure
+of metastatic burden. Mice were euthanized on day 27, livers were
+excised for ex vivo imaging, and the occurrence of liver and peritoneal
+metastases as well as the number of metastatic foci on the liver surface
+were recorded macroscopically. All animal procedures were reviewed
+and approved by the institutional animal ethics committee and
+conducted in accordance with relevant regulations for the care and
+use of laboratory animals.
+
+Promoter binding site prediction and
+chromatin immunoprecipitation
+Putative BHLHE40 binding sites were predicted using the
+BHLHE40 position weight matrix from the JASPAR database
+(matrix MA0464.2), scanning the promoter region 2 kb upstream
+of the human SNAI1 transcription start site, with a relative score
+threshold applied to retain high-confidence sites. For chromatin
+immunoprecipitation followed by polymerase chain reaction
+(ChIP–PCR), cells were cross-linked with 1% formaldehyde at
+room temperature and the reaction was quenched with glycine.
+Cells were harvested, lysed, and chromatin was fragmented by
+sonication to 200–1,000 bp. A portion of the lysate was reserved as
+input control, and the remainder was incubated overnight at 4 °C with
+an anti-BHLHE40 antibody or an isotype-matched immunoglobulin G
+(IgG) control antibody together with magnetic beads. Beads were
+washed with buffers of graded salt concentration, and bound
+complexes were eluted, reverse cross-linked at high temperature
+and digested with proteinase K before DNA purification. Specific
+primers were designed for the regions containing the predicted sites
+BS1, BS2 and BS3, and polymerase chain reaction products were
+analyzed by agarose gel electrophoresis.
+
+Statistical analysis
+All statistical analyses were performed in R and GraphPad Prism
+(version 9.0). Continuous variables were compared between two
+groups using the independent-samples t-test or the Wilcoxon ranksum test according to data distribution, and among multiple groups
+using one-way analysis of variance or the Kruskal–Wallis test.
+Categorical variables were compared using the chi-square test or
+Fisher’s exact test. Correlations were assessed with the Spearman
+method. Survival analyses used the Kaplan-Meier method with the
+log-rank test, and hazard ratios were estimated with Cox
+proportional hazards models. For the bulk-cohort Hallmark
+pathway analysis, Benjamini–Hochberg correction was applied
+across 50 gene sets; the revision additionally reports correction
+across 62 immune genes. The stars in the immune-gene heatmap
+denote nominal P values. Cell-level single-cell tests are descriptive
+and do not establish patient-level significance. In vitro data are
+presented as the mean ± standard deviation of three independent
+experiments. Unless a multiple-testing correction is specified,
+reported P values are nominal and two-sided. Values below
+0.05 were used as the nominal significance threshold. Software
+provenance and limitations of reconstructing the historical
+environment are described in Supplementary Table S3.
+
+Dual-luciferase reporter assay
+The wild-type human SNAI1 promoter and corresponding
+binding-site-mutant fragments were cloned upstream of the
+firefly luciferase gene in the pGL3-Basic vector (Promega). BxPC3 cells were seeded in 24-well plates and co-transfected with 200 ng
+of promoter reporter, 200 ng of BHLHE40 expression vector or the
+corresponding empty vector, and 20 ng of pRL-TK Renilla luciferase
+control plasmid (Promega) using Lipofectamine 3000 (Invitrogen,
+Thermo Fisher Scientific), according to the manufacturer’s
+instructions. Total plasmid DNA was kept constant across groups
+using the corresponding empty vector. At 48 h after transfection,
+cells were lysed using Passive Lysis Buffer, and firefly and Renilla
+luciferase activities were measured sequentially using the DualLuciferase Reporter Assay System (Promega; E1910). Firefly
+luciferase activity was normalized to Renilla luciferase activity
+and expressed relative to the wild-type promoter reporter co-
+
+Frontiers in Cell and Developmental Biology
+
+Results
+Single-cell landscape of primary and
+metastatic PDAC
+To systematically characterize the cellular composition and
+ecological
+relationships
+of
+primary
+pancreatic
+ductal
+
+06
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+FIGURE 1
+
+Single-cell transcriptomic landscape of primary and metastatic PDAC (A) UMAP visualization of the integrated GSE205013 dataset comprising
+18 primary PDAC and 9 PDAC liver metastasis samples, colored by patient of origin. (B) Expression patterns of canonical lineage markers across the
+annotated cell populations. (C) UMAP visualization colored by annotated cell type, showing the distribution of tumor/epithelial, stromal, and immune-cell
+populations. (D) Comparison of the relative proportions of major cell types between primary PDAC and liver metastases. (E,F) Sample-level
+correlation analyses of cell-type proportions in primary PDAC (E) and liver metastases (F), illustrating the ecological associations between epithelial cells
+and distinct immune-cell populations. PDAC, pancreatic ductal adenocarcinoma; UMAP, uniform manifold approximation and projection; NK,
+natural killer.
+
+Frontiers in Cell and Developmental Biology
+
+07
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+adenocarcinoma (PDAC) and liver metastases, we integrated singlecell transcriptomic data from 27 samples in the GSE205013 cohort,
+comprising 18 primary PDAC and 9 PDAC liver metastasis samples.
+Following data integration, cells from different patients were broadly
+intermingled in the low-dimensional space while retaining
+transcriptional heterogeneity primarily defined by cellular identity.
+This provided a unified framework for comparing the cellular
+ecosystems of primary and metastatic lesions (Figure 1A). Based on
+canonical lineage-marker expression, we identified epithelial cells,
+fibroblasts, endothelial cells, myeloid populations, and multiple
+lymphocyte subsets representing distinct functional states. Each
+population exhibited the expected lineage-specific marker profile,
+supporting the robustness of the cell-type annotations (Figure 1B).
+The annotated UMAP further revealed a complex PDAC ecosystem
+composed of tumor/epithelial, stromal, and diverse immune-cell
+populations, with each lineage occupying a relatively distinct
+transcriptional space (Figure 1C). Comparison of cellular
+composition showed a higher proportion of epithelial cells in liver
+metastases than in primary tumors, indicating greater tumor-cell
+enrichment at metastatic sites. Notably, this shift was not
+accompanied by an overall increase in T/NK-cell abundance,
+suggesting that differences in the metastatic immune ecosystem
+could not be explained solely by changes in lymphocyte quantity
+(Figure 1D). To determine whether anatomical site was associated
+with altered community-level relationships between tumor and
+immune cells, we separately examined sample-level correlations
+in cell-type proportions within primary and metastatic lesions. In
+primary PDAC, epithelial-cell abundance predominantly
+covaried with mature T-cell and NK-cell subsets, indicating
+covariation among the annotated cell-type proportions
+(Figure 1E). By contrast, liver metastases showed weaker
+associations between epithelial cells and mature T/NK-cell
+populations, together with a more prominent covariation with
+naïve T cells (Figure 1F). These site-associated proportional
+correlations are descriptive. They do not demonstrate changes
+in lymphocyte function, cellular interactions, or transitions
+between immune states.
+
+transcriptional features motivated examination of its
+stemness-associated profile; pathway enrichment alone does
+not demonstrate invasive capacity.
+
+Cluster 2 exhibits liver metastasis
+enrichment and stemness-associated
+transcriptional features
+We first compared the distribution of the seven tumor-cell states
+between anatomical sites. Cluster 2 accounted for 499 of
+3,328 primary-tumor cells (15.0%) and 1,847 of 9,081 livermetastatic cells (20.3%) in the retained tumor-cell object
+(Figure 3A). Conversely, 78.7% of the 2,346 cluster-2 cells
+originated from liver metastases (Figure 3B). Figure 3A therefore
+describes cluster proportions within each site, whereas Figure 3B
+describes site composition within each cluster. These pooled-cell
+proportions indicate relative enrichment and are not patient-level
+estimates of prevalence.
+Cluster 2 showed higher stemness-module scores in the
+ridgeline density and cluster-wise violin plots (Figures 3C,D).
+Comparison with all other tumor cells combined confirmed a
+shift toward higher scores (cell-level Wilcoxon test, P < 2.22 ×
+10−16; Figure 3E). CD44, NES, and ITGA6 expression was also
+elevated in cluster 2 (Figure 3F), while the broader dot plot
+showed heterogeneity across the stemness-associated gene set
+(Figure 3G). Together with the pathway profile in Figure 3G,
+these findings support describing cluster 2 as a metastasisassociated stem-like transcriptional state. They do not establish a
+discrete cancer stem-cell lineage or demonstrate functional selfrenewal.
+
+A machine learning-derived stemness
+signature predicts adverse survival across
+multiple PDAC cohorts
+To further characterize the clinical relevance of the
+stemness-associated cluster 2 phenotype, we developed a
+prognostic stemness signature using an integrative machine
+learning framework. Multiple combinations of survivallearning algorithms were systematically evaluated using
+TCGA-PAAD as the training cohort and four GEO datasets
+for evaluation and model selection. Model performance was
+assessed by the concordance index (C-index) across cohorts, and
+the model with the highest overall validation performance was
+selected as the optimal model. This model, hereafter termed the
+machine learning-derived stemness signature (MLSS), showed
+prognostic discrimination across the four GEO evaluation
+datasets (Figure 4A). Before model construction, batch effects
+among the five transcriptomic cohorts were adjusted using the
+sva package. Dimensionality-reduction analysis after correction
+showed substantial overlap among samples from different
+cohorts, showing the effect of joint preprocessing (Figure 4B).
+Patients were subsequently stratified into MLSS-high and MLSSlow groups according to the cohort-specific optimal cutoff
+values. In the TCGA-PAAD training cohort, patients with
+high MLSS scores had markedly poorer overall survival than
+those with low scores (log-rank P < 0.0001; HR = 21.51, 95% CI:
+2.98–155.44; Figure 4C). The adverse prognostic association of a
+
+Copy-number variation analysis reveals
+transcriptional heterogeneity of PDAC
+tumor cells
+fastCNV analysis of epithelial cells and reference T cells
+identified three inferred CNV clusters (Figure 2A). Clusters
+2 and 3 had higher CNV fractions than cluster 1 (Figure 2B),
+and epithelial cells in these clusters were considered putatively
+malignant. The joint epithelial/T-cell object also showed higher
+CNV fractions in liver-metastatic than primary samples
+(Figure 2C). Because this comparison pooled both cell types,
+it should not be interpreted as an epithelial-cell-specific
+difference in genomic instability. After the scripted filtering
+and tumor-cell reclustering, 12,409 cells formed seven
+transcriptional clusters (0–6), represented in the primary and
+metastatic embeddings (Figures 2D,E). Distinct marker profiles
+supported heterogeneity within this compartment (Figure 2F).
+Cluster-average GSVA scores showed relatively high EMT,
+transforming growth factor beta (TGF-β), Hedgehog, and
+apical-junction programs in cluster 2 (Figure 2G). These
+
+Frontiers in Cell and Developmental Biology
+
+08
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+FIGURE 2
+
+Copy-number variation analysis reveals transcriptional heterogeneity among malignant epithelial cells in PDAC (A) fastCNV-inferred genomic
+profiles in the joint epithelial-cell and reference T-cell object. Cells are grouped by the inferred CNV clusters. (B) Per-cell CNV fractions across inferred
+CNV clusters 1–3. CNV fraction denotes the proportion of scored genomic windows remaining nonzero after reference-based thresholding. (C) CNV
+fractions by anatomical site in the joint epithelial/T-cell object. The comparison includes differences in cell-type composition and does not represent
+an epithelial-only analysis. (D) UMAP of retained tumor cells from primary PDAC, colored by the seven transcriptional clusters (0–6). (E) Corresponding
+UMAP of retained tumor cells from liver metastases. (F) Expression patterns of representative marker genes across the tumor-cell subpopulations. (G)
+GSVA heatmap based on the Hallmark gene sets showing distinct pathway activities across the seven tumor-cell subpopulations. Cluster 2 exhibited
+increased activity of epithelial–mesenchymal transition, TGF-β signaling, Hedgehog signaling, and apical junction-related programs. CNV, copy-number
+variation; PDAC, pancreatic ductal adenocarcinoma; UMAP, uniform manifold approximation and projection; GSVA, gene set variation analysis.
+
+Frontiers in Cell and Developmental Biology
+
+09
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+FIGURE 3
+
+Cluster 2 is enriched in liver metastases and exhibits stemness-associated transcriptional features (A) Proportions of the seven tumor-cell clusters
+within each anatomical site; denominators are all retained primary-tumor cells (n = 3,328) or liver-metastatic cells (n = 9,081). (B) Anatomical-site
+composition within each tumor-cell cluster; each cluster is the denominator. Cluster 2 comprises 499 primary-tumor and 1,847 liver-metastatic cells. (C)
+Ridge plots showing the distribution of stemness scores across tumor cell clusters. (D) Violin plots comparing stemness scores among clusters.
+Statistical comparisons were performed using Wilcoxon rank-sum tests with cluster 2 as the reference. These are cell-level comparisons and do not
+account for patient-level nesting. (E) Comparison of stemness scores between cluster 2 and all other tumor cell clusters using a Wilcoxon rank-sum test.
+(F) Heatmap showing the scaled expression of selected stemness-associated markers across tumor cell clusters. (G) Dot plot showing the expression
+(Continued )
+
+Frontiers in Cell and Developmental Biology
+
+10
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+FIGURE 3 (Continued)
+
+patterns of stemness-associated genes across clusters. Dot size represents the percentage of expressing cells, and color indicates scaled average
+expression.
+
+FIGURE 4
+
+A machine learning-derived stemness signature predicts adverse survival in PDAC (A) Heatmap showing the C-index values of prognostic models
+constructed using different combinations of machine learning algorithms, fitted in TCGA-PAAD and evaluated in four GEO datasets. The optimal model
+was selected according to its overall performance across the validation cohorts and was designated the machine learning-derived stemness signature
+(MLSS). (B) Dimensionality-reduction analysis of the five transcriptomic cohorts after batch-effect correction using the sva package. Colors indicate
+cohort origin. (C–G) Kaplan–Meier overall survival curves stratified by MLSS score in the TCGA-PAAD training cohort (C) and the GSE28735 (D),
+GSE21501 (E), GSE57495 (F), and GSE62452 (G) validation cohorts. Patients were classified into MLSS-high and MLSS-low groups according to the optimal
+cutoff value in each cohort. Differences were evaluated using the log-rank test. Hazard ratios and 95% confidence intervals were derived from Cox
+proportional hazards regression models. Risk tables show the numbers of patients at risk at the indicated time points.
+
+Frontiers in Cell and Developmental Biology
+
+11
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+(differences 0.0474 and 0.0404; P = 9.83 × 10−5 and 1.39 × 10−4;
+FDR = 3.28 × 10−4 and 4.35 × 10−4, respectively). The p53 pathway,
+mechanistic target of rapamycin complex 1 (mTORC1) signaling, and
+G2/M checkpoint sets were likewise higher (FDR = 4.21 × 10−8, 7.10 ×
+10−8, and 1.32 × 10−6). Conversely, bile acid metabolism and pancreatic
+beta-cell sets were lower in the high-MLSS group
+(differences −0.0170 and −0.0802; P = 1.23 × 10−5 and 3.93 × 10−4;
+FDR = 5.12 × 10−5 and 0.00109; Figure 6B). The complete 50-pathway
+results are provided in Supplementary Table S1. This pattern is
+compatible with differences in metabolic, proliferative, and
+inflammatory transcriptional programs; it does not by itself
+establish pathway activation in malignant cells or effective
+antitumor immunity.
+
+high MLSS score was consistently reproduced in the GSE28735
+(HR = 4.16, 95% CI: 1.44–12.01; P = 0.0042; Figure 4D),
+GSE21501 (HR = 2.83, 95% CI: 1.22–6.58; P = 0.012;
+Figure 4E), GSE57495 (HR = 4.65, 95% CI: 2.29–9.46; P <
+0.0001; Figure 4F), and GSE62452 cohorts (HR = 2.44, 95%
+CI: 1.31–4.55; P = 0.0041; Figure 4G). Within this retrospective
+evaluation, these findings indicate that the MLSS consistently
+stratifies patients with PDAC into groups with distinct survival
+outcomes across the analyzed datasets. A high MLSS score is
+associated with unfavorable prognosis, supporting the clinical
+relevance of the stemness-related transcriptional program
+represented by cluster 2.
+
+Cross-dataset prognostic assessment of
+the MLSS
+
+BHLHE40 is associated with the MLSS and
+aggressive clinicopathological features
+in PDAC
+
+Time-dependent receiver operating characteristic (ROC)
+curves showed variation in MLSS discrimination across
+TCGA-PAAD and the four GEO datasets, with stronger
+performance in the training cohort and more modest
+performance in some evaluation datasets (Figures 5A–E).
+PCA of model-associated expression profiles showed partial
+separation between median-defined MLSS groups, with
+overlap in several datasets (Figures 5F–J). These observations
+support a cross-dataset prognostic association but do not
+constitute independent validation: the GEO datasets informed
+model selection, and two GEO series contain overlapping
+samples.
+
+Correlation analyses between the MLSS score and its constituent
+genes showed that BHLHE40 exhibited the strongest positive
+correlation with the MLSS (Supplementary Figures 1A–F).
+Kaplan-Meier analysis further demonstrated that patients with
+high BHLHE40 expression had significantly poorer overall
+survival than those with low expression (Supplementary
+Figure 1G), supporting an adverse prognostic association.
+Because BHLHE40 is itself an MLSS component, its correlation
+with the score is not an independent validation of its biological role.
+We subsequently evaluated BHLHE40 expression across multiple
+PDAC cohorts. BHLHE40 expression was elevated in tumor tissues
+compared with normal pancreatic tissues in the GSE28735,
+GSE62452, and GSE71729 cohorts, whereas a similar but
+statistically nonsignificant trend was observed in the TCGAPAAD cohort (Figures 7A–D). Further clinicopathological
+analyses revealed significant associations of BHLHE40 expression
+with pathological stage, histological grade, and residual tumor status
+(Figures 7E,G,I). Higher expression also tended to occur in patients
+with distant metastasis, a history of chronic pancreatitis, and
+advanced pathological T stage, although these associations did
+not reach statistical significance (Figures 7F,H,J). Collectively,
+these findings indicate that BHLHE40 is closely associated with
+the MLSS, unfavorable survival, and several aggressive
+clinicopathological characteristics, supporting its potential role in
+PDAC progression.
+
+MLSS Is Associated With Distinct Immune
+Features and Cancer-Related
+Pathways in PDAC
+In TCGA-PAAD, immune-related expression differences
+between the median-defined MLSS groups were gene-specific
+(89 samples per group; Figure 6A; Supplementary Table S2).
+TAP2, encoding transporter 2, ATP binding cassette subfamily B
+member, was higher in the high-MLSS group (mean z score
+0.289 versus −0.289; P = 9.31 × 10−4; FDR = 0.0112). The classical
+class I human leukocyte antigen genes HLA-A, HLA-B, and
+HLA-C were not significantly different (all nominal P > 0.05).
+HLA-DPB1 was lower in the high-MLSS group (−0.110 versus
+0.110; P = 0.00551; FDR = 0.0335), as were B and T lymphocyte
+associated (BTLA), lymphocyte activating 3 (LAG3), and
+programmed cell death 1 (PDCD1), with FDRs of 0.00840,
+0.0335, and 0.0497, respectively. By contrast, CD58 and
+CD70 expression was higher in the high-MLSS group (FDR =
+6.93 × 10−6 and 0.00840). Thus, the data do not support a
+uniform increase in major histocompatibility complex (MHC)
+class I expression or a uniform change across all immune
+regulators.
+Sample-level ssGSEA identified higher scores in the high-MLSS
+group for glycolysis (0.4433 versus 0.4152; difference 0.0281; P = 7.75 ×
+10−11; FDR = 3.88 × 10−9), TGF-β signaling (0.6190 versus 0.5871;
+difference 0.0319; P = 2.32 × 10−7; FDR = 1.94 × 10−6), and hypoxia
+(0.4666 versus 0.4402; difference 0.0263; P = 3.41 × 10−6; FDR = 1.71 ×
+10−5). Interferon-alpha response and tumor necrosis factor alpha
+signaling via nuclear factor kappa B also had higher scores
+
+Frontiers in Cell and Developmental Biology
+
+BHLHE40 enhances pancreatic cancer cell
+invasion, migration in vitro and liver
+metastasis in vivo
+To investigate BHLHE40 function in PDAC, we generated
+BHLHE40-overexpressing (OE) BxPC-3 cells and BHLHE40knockdown (Sh) SW1990 cells with their matched controls.
+BHLHE40 OE increased the expression of canonical stemnessassociated markers, whereas shBHLHE40 reduced their
+expression (Supplementary Figure 2A). However, neither
+manipulation
+detectably
+affected
+cell
+proliferation
+(Supplementary Figure 2B). We next evaluated the effects of
+BHLHE40 on invasion and migration. Transwell invasion assays
+showed that BHLHE40 OE significantly increased the number of
+
+12
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+FIGURE 5
+
+Prognostic performance and transcriptomic stratification of the MLSS across multiple PDAC cohorts (A–E) Time-dependent receiver operating
+characteristic (ROC) analyses evaluating the prognostic performance of the MLSS at different time points in the TCGA-PAAD training cohort and four GEO
+validation cohorts. (F–J) Principal component analysis (PCA) showing the distribution of patients with high and low MLSS scores in each cohort. AUC, area
+under the curve; MLSS, machine learning-derived stemness signature; PDAC, pancreatic ductal adenocarcinoma; ROC, receiver operating
+characteristic.
+
+invading cells, whereas shBHLHE40 markedly reduced this number
+(Figures 8A,B). Consistently, wound-healing assays showed that
+BHLHE40
+OE
+enhanced
+cell
+migration,
+whereas
+shBHLHE40 impaired it, as evidenced by increased and
+
+Frontiers in Cell and Developmental Biology
+
+decreased wound closure at 36 h, respectively (Figures 8C,D). We
+next examined whether BHLHE40 contributes to hepatic
+colonization in vivo. Luciferase-labeled SW1990 cells expressing
+shBHLHE40 or scrambled control shRNA (Scramble) were
+
+13
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+FIGURE 6
+
+Immune-related expression and Hallmark pathway scores in median-defined MLSS groups in TCGA-PAAD. (A) Group mean z scores for 62 immunerelated genes after log2 (expression + 1) transformation and geneCwise standardization (high MLSS, n = 89; low MLSS, n = 89). Delta denotes high minus
+low. Stars represent the original nominal two-sided Wilcoxon rank-sum P values: ns, not significant, *P < 0.05, **P < 0.01, ***P < 0.001 and ****P < 0.0001.
+Benjamini–Hochberg-adjusted values across all 62 genes are supplied in Supplementary Table S2. (B) Moderated t statistics from limma comparing
+ssGSEA scores for Hallmark v7.5.1 gene sets between the same groups (high minus low). The original panel label “GSVA” refers to the software package; the
+scoring algorithm was ssGSEA. Red indicates t > 3, green indicates t < −3, and gray indicates intermediate values; these are display thresholds rather than
+FDR thresholds. All 50 pathway scores, group differences, P values, and FDRs are provided in Supplementary Table S1.
+
+injected into the splenic vein of BALB/c nude mice, and hepatic
+tumor burden was monitored by serial bioluminescence imaging
+(Figure 8E). Compared with the Scramble group, mice in the
+shBHLHE40 group exhibited a slower increase in hepatic
+bioluminescence signals and significantly lower signal intensity at
+the experimental endpoint (Figures 8F,G). Consistently, ex vivo
+imaging of harvested livers revealed lower bioluminescence signals
+in the shBHLHE40 group (Figure 8F). At necropsy on day 27, liver
+metastases were detected in 7 of 10 mice in the Scramble group and
+4 of 10 mice in the shBHLHE40 group. Peritoneal metastases were
+observed in 4 of 10 and 2 of 10 mice, respectively (Figure 8H).
+Analysis of all 10 mice per group, those in the shBHLHE40 group
+
+Frontiers in Cell and Developmental Biology
+
+had significantly fewer hepatic metastatic foci than those in the
+Scramble group (Figure 8H). Together, these findings demonstrate
+that BHLHE40 promotes PDAC cell invasion and migration in vitro
+and contributes to hepatic colonization and metastatic tumor
+burden in vivo.
+
+BHLHE40 promotes PDAC cell invasion and
+migration through transcriptional activation
+of SNAI1
+To investigate the molecular basis, we performed bulk RNA
+sequencing of BHLHE40 OE and VE control PDAC cells.
+
+14
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+FIGURE 7
+
+BHLHE40 expression in PDAC and its association with clinicopathological characteristics (A–D) Comparison of BHLHE40 expression between
+normal and tumor tissues in the GSE28735, GSE62452, GSE71729, and TCGA-PAAD cohorts. (E–J) Associations between BHLHE40 expression and
+pathological stage, pathological M stage, histological grade, history of chronic pancreatitis, residual tumor status, and pathological T stage in the TCGAPAAD cohort. The statistical tests and corresponding P values are indicated in each panel.
+
+Differentially expressed genes identified using thresholds of log2 fold
+change > 2 and P < 0.05 were intersected with differential expression
+results from the TCGA–PAAD cohort, yielding six concordantly
+upregulated genes (Figure 9A). SNAI1, which encodes the EMTassociated transcription factor SNAIL, was selected for subsequent
+validation. RT–qPCR showed that BHLHE40 OE significantly
+
+Frontiers in Cell and Developmental Biology
+
+increased SNAI1 mRNA expression in BxPC-3 cells, whereas
+shBHLHE40 significantly reduced its expression in SW1990 cells
+(Figure 9B). Western blot confirmed the corresponding changes in
+BHLHE40 protein and demonstrated increased SNAI1 protein
+abundance following overexpression and decreased abundance
+following knockdown (Figure 9C). We next performed reciprocal
+
+15
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+FIGURE 8
+
+BHLHE40 promotes pancreatic cancer cell migration, invasion and experimental metastasis. (A) Representative images of Transwell invasion assays
+in BHLHE40-overexpressing (OE) BxPC-3 cells and BHLHE40-knockdown (Sh) SW1990 cells, together with their corresponding vector (VE) and scramble
+shRNA (SC) controls. Scale bars, 100 µm. (B) Quantification of invading cells per field in the indicated groups. (C) Representative wound-healing images of
+the indicated BxPC-3 and SW1990 cells groups at 0 and 36 h. Yellow dashed lines indicate the wound boundaries. Scale bars, 100 µm. (D)
+Quantification of wound closure at 36 h relative to the initial wound width. (E) Schematic illustration of the experimental metastasis model. Luciferaselabelled SW1990-SC or BHLHE40-Sh cells were injected into the splenic vein of BALB/c nude mice (1.5 × 106 cells per mouse; n = 10 mice per group).
+Metastatic tumour burden was monitored by bioluminescence imaging at the indicated time points, and mice were euthanised on day 27 for endpoint
+assessment. (F) Representative in vivo bioluminescence images on days 7 and 27, together with ex vivo bioluminescence images of livers harvested on day
+27. (G) Longitudinal quantification of bioluminescence signals in the hepatic region. (H) Incidence of liver and peritoneal metastases, expressed as the
+number of affected mice relative to the total number of mice in each group (upper; n = 10 per group). The lower panel shows the number of hepatic
+metastatic foci among all 10 mice. Each dot in the lower panel represents one mouse. Quantitative data are presented as mean ± SD. Data in (B) and (D)
+were obtained from three biological replicates. Comparisons in (B), (D) and (H, lower) were analysed using unpaired, two-tailed Student’s t-tests.
+Longitudinal data in (G) were analysed using two-way ANOVA. ns not significant, *P < 0.05, **P < 0.01, ***P < 0.001 and ****P < 0.0001.
+
+loss-of-function and rescue experiments to determine whether
+SNAI1 mediates BHLHE40-induced invasion and migration.
+SNAI1 depletion abolished the increases in invasion and migration
+induced by BHLHE40 OE in BxPC-3 cells (Figures 9D–H).
+Conversely, SNAI1 re-expression restored invasion and migration
+in shBHLHE40 SW1990 cells (Supplementary Figures 2C–G).
+
+Frontiers in Cell and Developmental Biology
+
+Together, these findings identify SNAI1 as a key downstream
+mediator of BHLHE40-induced invasion and migration.
+To examine the transcriptional basis of this regulation, we scanned
+the 2-kb region upstream of the human SNAI1 transcription start site
+using the JASPAR BHLHE40 matrix MA0464.2 (Figure 9I). Three
+putative binding sites, designated BS1–BS3, were identified
+
+16
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+FIGURE 9
+
+BHLHE40 promotes pancreatic cancer metastasis by transcriptionally regulating SNAI1. (A) Venn diagram showing the overlap between differentially
+expressed genes identified by RNA sequencing of BHLHE40-overexpressing versus control pancreatic cancer cells and those identified from the TCGA
+PAAD cohort. Differentially expressed genes were selected using |log2 fold change| > 2 and P < 0.05. Six concordantly upregulated genes and
+14 concordantly downregulated genes were identified, with SNAI1 highlighted in red. (B) RT-qPCR analysis of SNAI1 mRNA expression in BHLHE40OE BxPC-3 cells and shBHLHE40 SW1990 cells, normalised to their corresponding controls. (C) Representative western blots showing BHLHE40 and
+SNAI1 protein expression in the indicated cell groups. (D) Representative western blots showing the knockdown efficiency of SNAI1 in VE control and
+BHLHE40-OE BxPC-3 cells. (E) Representative images of transwell invasion assays in BxPC-3 cells with VE or BHLHE40 OE, in combination with SC or
+SNAI1-knockdown (ShSNAI1). Scale bars, 100 µm. (F) Quantification of invading cells per field in the indicated groups. (G) Representative wound-healing
+images of the indicated BxPC-3 cells groups at 0 and 36 h. Yellow dashed lines indicate the wound boundaries. Scale bars, 100 µm. (H) Quantification of
+wound closure at 36 h relative to the initial wound width. (I) Sequence logo of the BHLHE40 DNA-binding motif obtained from JASPAR (matrix ID:
+MA0464.2). (J) Schematic representation of three putative BHLHE40-binding elements within the human SNAI1 promoter, identified using a relative motif
+score threshold of 85%. EBS1, EBS2 and EBS3 are located at −1476 to −1467 bp, −1366 to −1357 bp and −1183 to −1174 bp relative to the transcription start
+site, respectively. The predicted binding sequences and corresponding relative motif scores are shown. (K) Representative ChIP-PCR analysis of
+BHLHE40 occupancy at the three predicted regions of the SNAI1 promoter in SW1990 cells. PCR products from chromatin immunoprecipitated with an
+anti-BHLHE40 antibody are shown alongside input DNA and IgG controls. BS1-BS3 correspond to EBS1-EBS3 in (J). (L) Dual-luciferase reporter assay
+showing the effect of BHLHE40-OE and binding site mutations on SNAI1 promoter activity in BxPC-3 cells. EV, empty vector; BS, binding site. Data in (B, F,
+H, L) are presented as mean ± SD from three biological replicates. Comparisons between each experimental group and its corresponding control were
+analysed using unpaired, two-tailed Student’s t-tests. ns not significant, *P < 0.05, **P < 0.01, ***P < 0.001 and ****P < 0.0001.
+
+Frontiers in Cell and Developmental Biology
+
+17
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+at −1476 to −1467 bp, −1366 to −1357 bp, and −1183 to −1174 bp,
+respectively (Figure 9J). ChIP–PCR detected amplification of the BS2and
+BS3-containing
+promoter
+regions
+in
+chromatin
+immunoprecipitated with an anti-BHLHE40 antibody, whereas no
+clear amplification product was detected for BS1. All three regions were
+amplified from input DNA, and no clear corresponding products were
+detected in the IgG control (Figure 9K). These results support
+BHLHE40 occupancy at SNAI1 promoter regions encompassing
+BS2 and BS3. Dual-luciferase reporter assays were subsequently
+performed to assess the functional contribution of the two
+candidate
+regulatory
+elements.
+BHLHE40
+increased
+SNAI1 promoter-driven reporter activity, and mutational analysis
+of BS2 and BS3 showed that both sites contributed to the
+BHLHE40-dependent transcriptional response (Figure 9L). These
+results support a joint contribution of BS2 and BS3 to
+SNAI1 promoter activation. Together, these findings suggest that
+BHLHE40 promotes PDAC cell invasion and migration by
+activating SNAI1 transcription through two promoter regulatory
+elements.
+
+TGF-β and Hedgehog program activity together with increased
+expression of stemness-associated markers including CD44, NES
+and ITGA6. Recent work has increasingly favoured interpreting
+such phenotypes as intermediate states along an epithelial–
+mesenchymal plasticity continuum rather than as stable, discrete
+lineages; partial EMT states frequently combine appreciable
+dissemination and colonization capacity and share transcriptional
+regulatory networks with stemness programs (Lüönd et al., 2021;
+Brabletz et al., 2021). In pancreatic cancer, associations between
+stemness-related states and therapeutic resistance or recurrence
+have also been documented (Valle et al., 2018). Accordingly, cluster
+2 is perhaps better described as a plastic state relatively enriched in liver
+metastases; whether it represents metastasis-initiating cells remains to
+be tested by lineage tracing or functional tumor-initiation assays. The
+cross-sectional data and module-scoring approach employed here do
+not permit determination of differentiation directionality or ancestral
+relationships.
+MLSS showed directionally concordant survival associations in
+the analyzed datasets, supporting the feasibility of linking single-cell
+states to bulk prognostic modeling (Liu et al., 2022a; Liu et al.,
+2022b). However, the GEO datasets informed model selection, all
+five expression datasets were jointly batch-corrected, and
+GSE28735 overlaps with GSE62452. These factors prevent
+interpreting the evaluation as four independent external
+validations and may make performance optimistic. Cohortspecific outcome-optimized cutoffs add further optimism. The
+wide TCGA hazard-ratio confidence interval, modest ROC
+performance in some datasets, and overlap in PCA space also
+argue against claiming clinical readiness. Evaluation in nonoverlapping cohorts with a frozen model, preprocessing
+procedure, and cutoff, followed by multivariable and prospective
+assessment, is needed.
+The immune findings require gene-level interpretation.
+Increased TAP2 alongside unchanged HLA-A, HLA-B, and HLAC does not demonstrate globally enhanced class I antigen
+presentation. Similarly, lower HLA-DPB1 and several inhibitoryreceptor transcripts can reflect differences in immune-cell
+composition rather than tumor-cell-intrinsic regulation. Although
+MHC class I and class II expression can influence tumor–immune
+interactions (Dhatchinamoorthy et al., 2021; Axelrod et al., 2019),
+bulk RNA profiles do not measure antigen presentation or T-cell
+function. Higher glycolysis, hypoxia, mTORC1, and cell-cycle scores
+are compatible with metabolic and proliferative programs described
+in PDAC (Tao et al., 2021). Higher interferon-alpha and
+inflammatory-response scores can coexist with unfavorable
+outcome and should not be equated with productive antitumor
+immunity. Enrichment of the p53 set does not establish intact wildtype p53 activity, and the pancreatic beta-cell and bile acid
+metabolism sets do not demonstrate lineage conversion or
+specific metabolic fluxes. Differences in malignant-cell fraction,
+stromal composition, and tissue sampling may contribute to all
+of these associations.
+Previous studies have established a role for BHLHE40 in aggressive
+PDAC phenotypes. Liu et al. linked BHLHE40 to stemness indices and
+changes in stemness- and EMT-associated protein expression (Liu et
+al., 2023). Cao et al. demonstrated that BHLHE40 promotes lipid
+metabolism, ferroptosis resistance and experimental liver metastasis
+through SREBF1 (Cao et al., 2024). Our study extends these findings by
+
+Discussion
+Beginning from a single-cell atlas of primary and livermetastatic PDAC, this study progressively converged on a
+malignant epithelial subpopulation that was relatively enriched in
+liver metastases and displayed stemness- and mesenchymalassociated features, from which a cross-cohort machine learningderived stemness signature (MLSS) was constructed, and finally
+examined the BHLHE40–SNAI1 axis as an experimentally tractable
+node within this program. Taken together, the findings suggest that
+PDAC liver metastasis may not be driven simply by an increase in
+tumor-cell numbers, but rather may be associated concurrently with
+remodelling of tumor-cell states and with alterations in the
+surrounding immune ecosystem.
+At the ecological level, liver metastases showed a higher
+proportion of epithelial cells without a corresponding increase in
+overall T/NK-cell abundance, and the covariation between epithelial
+cells and mature effector lymphocytes appeared attenuated relative
+to primary lesions, shifting instead toward a naïve T-cell-associated
+pattern. This pattern is directionally consistent with the established
+view of the liver as a tolerogenic organ: liver metastases have been
+reported to weaken systemic antitumor immunity through local
+elimination of activated CD8+ T cells, an effect associated with poor
+responses to immune checkpoint blockade (Yu et al., 2021); in
+PDAC liver metastasis, reprogramming of myeloid and stromal
+compartments has likewise been reported to generate a
+microenvironment more suppressive than that of primary lesions
+(Werba et al., 2023; Zhang et al., 2023). It should be emphasised that
+the present analysis rests on sample-level proportional correlations,
+which can reflect only population-level covariation trends and are
+insufficient either to infer causality or to distinguish reduced effector
+T-cell recruitment from local exhaustion or impaired in situ
+differentiation. This portion of the findings should therefore be
+regarded as hypothesis-generating rather than mechanismestablishing.
+Further resolution of the malignant epithelial compartment
+identified cluster 2, which simultaneously exhibited elevated EMT,
+
+Frontiers in Cell and Developmental Biology
+
+18
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+Data availability statement
+
+integrating single-cell characterization of stemness-associated states
+with mechanistic evidence that BHLHE40 transcriptionally activates
+SNAI1 to promote invasion and migration. The reciprocal functional
+experiments further establish the biological relevance of this regulatory
+relationship. However, because BHLHE40 is itself a component of
+MLSS, its correlation with the score is partly expected and should not
+be interpreted as independent validation of its biological role.
+Studies in other cancers illustrate context-dependent regulatory
+mechanisms. In breast cancer, Sethuraman et al. linked hypoxiaassociated BHLHE40 to heparin-binding EGF-like growth factor
+(HBEGF) expression and secretion, involving reduced recruitment
+of histone deacetylases 1 and 2 to the HBEGF promoter
+(Sethuraman et al., 2018). This provides a precedent for positive
+expression changes through relief of repression, without establishing
+that the same mechanism operates at SNAI1. In colorectal cancer,
+single-cell and spatial analyses identified BHLHE40 as an EMTassociated regulator of liver metastasis, consistent with the EMTassociated phenotype observed here (Yang et al., 2024). More
+recently, gastric cancer experiments implicated BHLHE40mediated upregulation of regulator of G protein signaling 16
+(RGS16) in ferroptosis suppression (Guo et al., 2025), whereas a
+2026 triple-negative breast cancer study identified nuclear factor
+erythroid 2 like 3 (NFE2L3) as an upstream transcriptional regulator
+of BHLHE40 (Modi et al., 2026). These studies show that
+BHLHE40 participates in several regulatory circuits; the PDAC
+SNAI1 connection should be evaluated within this context rather
+than treated as a universal mechanism.
+Our findings place BHLHE40 upstream of SNAI1, an established
+regulator of EMT-associated phenotypes (Cook et al., 2020), providing
+a transcriptional mechanism for BHLHE40-driven invasion and
+migration in PDAC. The functional requirement for SNAI1 gives
+biological significance to this regulatory relationship and supports its
+role as a key effector of the invasive phenotype. This connection offers a
+molecular explanation for how BHLHE40, identified within a
+stemness-associated transcriptional framework, can influence
+tumour-cell behaviour relevant to metastatic progression.
+Several limitations affect interpretation. The single-cell analysis
+uses one public dataset containing treated and untreated tumors;
+site, treatment, sampling procedure, and patient effects may be
+confounded. Cluster proportions were calculated from pooled
+cells, and cell-level tests do not account for within-patient
+dependence. The additional restriction to pre-existing clusters 0–
+5 may also affect tumor-state representation. Functional selfrenewal and tumor-initiation assays were not performed, so
+“stem-like” denotes a transcriptional phenotype. Expressionderived CNV lacks matched DNA validation. MLSS requires
+evaluation in non-overlapping, fully held-out cohorts, as
+discussed above. In addition, whether SNAI1 also mediates
+BHLHE40-dependent regulation of stemness-associated marker
+expression remains to be established. Our biological findings
+warrant further validation in more physiologically relevant
+models, such as immunocompetent genetically engineered KPC
+mice, to assess their relevance to spontaneous metastatic
+progression and tumour–immune interactions.
+
+Frontiers in Cell and Developmental Biology
+
+The original contributions presented in the study are included in
+the article/Supplementary Material, further inquiries can be directed
+to the corresponding authors.
+
+Ethics statement
+Ethical approval was not required for the studies on humans
+in accordance with the local legislation and institutional
+requirements because only commercially available established
+cell lines were used. All animal experiments were reviewed and
+approved by the Institutional Animal Care and Use Committee of
+The Affiliated Huai’an No. 1 People’s Hospital of Nanjing Medical
+University (approval number: YX-Z-2024-033-01). The study was
+conducted in accordance with the local legislation and
+institutional requirements.
+
+Author contributions
+JZ: Methodology, Writing – original draft, Supervision. TS:
+Writing – original draft, Investigation, Software. CL:
+Investigation, Methodology, Project administration, Writing –
+original draft, Writing – review and editing. YD: Investigation,
+Methodology, Project administration, Validation, Writing –
+original draft, Writing – review and editing. FM:
+Conceptualization,
+Methodology,
+Project
+administration,
+Writing – original draft, Writing – review and editing.
+
+Funding
+The author(s) declared that financial support was not received
+for this work and/or its publication.
+
+Conflict of interest
+The author(s) declared that this work was conducted in the
+absence of any commercial or financial relationships that could be
+construed as a potential conflict of interest.
+
+Generative AI statement
+The author(s) declared that generative AI was not used in the
+creation of this manuscript.
+Any alternative text (alt text) provided alongside figures in this
+article has been generated by Frontiers with the support of artificial
+intelligence and reasonable efforts have been made to ensure
+accuracy, including review by the authors wherever possible. If
+you identify any issues, please contact us.
+
+19
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+Publisher’s note
+
+displayed in the panels. Because these genes contribute to the model, the
+correlations do not constitute independent validation of their biological
+roles. (G) Kaplan–Meier overall survival curves for groups defined by median
+BHLHE40 expression (89 samples per group). HR = 1.84 (95% CI, 1.21–2.78);
+log-rank P = 0.0037. The number-at-risk table is shown below the plot.
+
+All claims expressed in this article are solely those of the authors
+and do not necessarily represent those of their affiliated
+organizations, or those of the publisher, the editors and the
+reviewers. Any product that may be evaluated in this article, or
+claim that may be made by its manufacturer, is not guaranteed or
+endorsed by the publisher.
+
+SUPPLEMENTARY FIGURE 2
+BHLHE40 regulates stemness-associated marker expression and
+promotes SNAI1-dependent invasion and migration without affecting
+PDAC cell proliferation. (A) Representative western blots showing the
+effects of BHLHE40-OE and Sh on the expression of canonical stemnessassociated markers: CD44, SOX9 and OCT4. (B) Effects of BHLHE40 OE
+and ShBHLHE40 on proliferation of PDAC cells. (C) Representative
+western blots showing the overexpression efficiency of SNAI1 in SC
+control and shBHLHE40 SW1990 cells. (D) Representative images of
+transwell invasion assays in SW1990 cells with SC or shBHLHE40, in
+combination with VE or SNAI1-overexpression (SNAI1-OE). Scale bars,
+100 μm. (E) Quantification of invading cells per field in the indicated
+groups. (F) Representative wound-healing images of the indicated
+SW1990 cells groups at 0 and 36 h. Yellow dashed lines indicate the wound
+boundaries. Scale bars, 100 μm. (G) Quantification of wound closure at
+36 h relative to the initial wound width. Data in (E, G) are presented as
+mean ± SD from three biological replicates. Comparisons between each
+experimental group and its corresponding control were analysed using
+unpaired, two-tailed Student’ s t-tests. ns not significant, *P < 0.05, **P <
+0.01, ***P < 0.001 and ****P < 0.0001.
+
+Supplementary material
+The Supplementary Material for this article can be found online
+at: https://www.frontiersin.org/articles/10.3389/fcell.2026.1995688/
+full#supplementary-material
+SUPPLEMENTARY FIGURE 1
+Correlations of MLSS with its constituent genes and the association of
+BHLHE40 expression with overall survival in TCGA-PAAD. (A–F) Correlations
+between MLSS and NT5E, COG1, BHLHE40, PSMD11, IGF2BP3, and
+KRT7 expression, respectively. Correlation coefficients and P values are
+
+References
+Astuti, Y., Raymant, M., Quaranta, V., Clarke, K., Abudula, M., Smith, O., et al. (2024).
+Efferocytosis reprograms the tumor microenvironment to promote pancreatic cancer
+liver metastasis. Nat. Cancer 5, 774–790. doi: 10.1038/s43018-024-00731-2
+
+Halbrook, C. J., Lyssiotis, C. A., Pasca di Magliano, M., and Maitra, A. (2023). Pancreatic
+cancer: advances and challenges. Cell 186, 1729–1754. doi: 10.1016/j.cell.2023.02.014
+Hanahan, D. (2022). Hallmarks of cancer: new dimensions. Cancer Discovery 12, 31–46.
+doi: 10.1158/2159-8290.CD-21-1059
+
+Axelrod, M. L., Cook, R. S., Johnson, D. B., and Balko, J. M. (2019). Biological
+consequences of MHC-II expression by tumor cells in cancer. Clin. Cancer Research
+An Official Journal Am. Assoc. Cancer Res. 25, 2392–2402. doi: 10.1158/1078-0432.CCR18-3200
+
+Hänzelmann, S., Castelo, R., and Guinney, J. (2013). GSVA: gene set variation analysis
+for microarray and RNA-seq data. BMC Bioinformatics 14, 7. doi: 10.1186/1471-210514-7
+
+Batlle, E., and Clevers, H. (2017). Cancer stem cells revisited. Nat. Medicine 23,
+1124–1134. doi: 10.1038/nm.4409
+
+Hao, Y., Stuart, T., Kowalski, M. H., Choudhary, S., Hoffman, P., Hartman, A., et al.
+(2024). Dictionary learning for integrative, multimodal and scalable single-cell analysis.
+Nat. Biotechnology 42, 293–304. doi: 10.1038/s41587-023-01767-y
+
+Bellomo, G., Rainer, C., Quaranta, V., Astuti, Y., Raymant, M., Boyd, E., et al. (2022).
+Chemotherapy-induced infiltration of neutrophils promotes pancreatic cancer
+metastasis via Gas6/AXL signalling axis. Gut 71, 2284–2299. doi: 10.1136/gutjnl2021-325272
+
+Huang, A., Yuan, Q., Chen, J., Wang, L., Yu, Y., Zhang, Y., et al. (2026). Deep chemical
+structure graph learning deciphers the lipotoxicity code of hypertriglyceridemic
+pancreatitis. NPJ Digit. Med. 9, 642. doi: 10.1038/s41746-026-02792-2
+
+Brabletz, S., Schuhwerk, H., Brabletz, T., and Stemmler, M. P. (2021). Dynamic EMT: a
+multi-tool for tumor progression. EMBO Journal 40, e108647. doi: 10.15252/embj.
+2021108647
+
+Korsunsky, I., Millard, N., Fan, J., Slowikowski, K., Zhang, F., Zhang, F., et al. (2019).
+Fast, sensitive and accurate integration of single-cell data with harmony. Nat. Methods
+16, 1289–1296. doi: 10.1038/s41592-019-0619-0
+
+Cabrejas, G., Sroussi, M., Croizer, H., Cazelles, A., Salaün, N., Jerman, L., et al. (2026).
+FastCNV: fast and accurate copy number variation prediction from high-definition
+spatial transcriptomics and scRNA-seq data. Genome Med. doi: 10.1186/s13073-02601731-w
+
+Liberzon, A., Birger, C., Thorvaldsdóttir, H., Ghandi, M., Mesirov, J. P., and Tamayo, P.
+(2015). The molecular signatures database (MSigDB) hallmark gene set collection. Cell
+Systems 1, 417–425. doi: 10.1016/j.cels.2015.12.004
+
+Cancer Genome Atlas Research Network (2017). Integrated genomic characterization of
+pancreatic ductal adenocarcinoma. Cancer Cell 32, 185–203.e13. doi: 10.1016/j.ccell.
+2017.07.007
+
+Liu, Z., Liu, L., Weng, S., Guo, C., Dang, Q., Xu, H., et al. (2022a). Machine learningbased integration develops an immune-derived lncRNA signature for improving
+outcomes in colorectal cancer. Nat. Communications 13, 816. doi: 10.1038/s41467022-28421-6
+
+Cao, Y., Wang, X., Liu, Y., Liu, P., Qin, J., Zhu, Y., et al. (2024). BHLHE40 inhibits
+ferroptosis in pancreatic cancer cells via upregulating SREBF1. Adv. Science (Weinheim,
+Baden-Wurttemberg, Ger.) 11, e2306298. doi: 10.1002/advs.202306298
+
+Liu, Z., Guo, C., Dang, Q., Wang, L., Liu, L., Weng, S., et al. (2022b). Integrative analysis
+from multi-center studies identities a consensus machine learning-derived lncRNA
+signature for stage II/III colorectal cancer. EBioMedicine 75, 103750. doi: 10.1016/j.
+ebiom.2021.103750
+
+Chen, D.-T., Davis-Yadley, A. H., Huang, P.-Y., Husain, K., Centeno, B. A., PermuthWey, J., et al. (2015). Prognostic fifteen-gene signature for early stage pancreatic ductal
+adenocarcinoma. PloS One 10, e0133562. doi: 10.1371/journal.pone.0133562
+
+Liu, C., Du, J., Zheng, J., Zhang, R., Zhu, J., Xing, B., et al. (2023). The role of BHLHE40 in
+clinical features and prognosis value of PDAC by comprehensive analysis and in vitro
+validation. Front. Oncology 13, 1151321. doi: 10.3389/fonc.2023.1151321
+
+Cook, M. E., Jarjour, N. N., Lin, C.-C., and Edelson, B. T. (2020). Transcription factor
+Bhlhe40 in immunity and autoimmunity. Trends Immunology 41, 1023–1036. doi: 10.
+1016/j.it.2020.09.002
+
+Lüönd, F., Sugiyama, N., Bill, R., Bornes, L., Hager, C., Tang, F., et al. (2021). Distinct
+contributions of partial and full EMT to breast cancer malignancy. Dev. Cell 56,
+3203–3221.e11. doi: 10.1016/j.devcel.2021.11.006
+
+Deng, D., Yuan, Q., Pan, C., Chen, J., Liu, J., Wei, S., et al. (2026). Non-invasive liquid
+biopsy based on metabolomic profiling improves diagnosis and early warning of severe
+acute pancreatitis. NPJ Digit. Med. 9, 116. doi: 10.1038/s41746-025-02294-7
+
+Malta, T. M., Sokolov, A., Gentles, A. J., Burzykowski, T., Poisson, L., Weinstein,
+J. N., et al. (2018). Machine learning identifies stemness features associated with
+oncogenic dedifferentiation. Cell 173, 338–354.e15. doi: 10.1016/j.cell.2018.
+03.034
+
+Dhatchinamoorthy, K., Colbert, J. D., and Rock, K. L. (2021). Cancer immune evasion
+through loss of MHC class I antigen presentation. Front. Immunology 12, 636568. doi:
+10.3389/fimmu.2021.636568
+
+Modi, S. R., Andey, T., and Acquaah-Mensah, G. (2026). BHLHE40 is a transcriptional
+regulatory target of NFE2L3 in triple-negative breast cancer. Oncol. Research 34, 14. doi:
+10.32604/or.2025.070793
+
+Groot, V. P., Rezaee, N., Wu, W., Cameron, J. L., Fishman, E. K., Hruban, R. H., et al. (2018).
+Patterns, timing, and predictors of recurrence following pancreatectomy for pancreatic
+ductal adenocarcinoma. Ann. Surgery 267, 936–945. doi: 10.1097/SLA.0000000000002234
+
+Moffitt, R. A., Marayati, R., Flate, E. L., Volmar, K. E., Loeza, S. G. H., Hoadley, K. A.,
+et al. (2015). Virtual microdissection identifies distinct tumor- and stroma-specific
+subtypes of pancreatic ductal adenocarcinoma. Nat. Genetics 47, 1168–1178. doi: 10.
+1038/ng.3398
+
+Guo, C., Tang, H., Ren, M., and Zhang, Y. (2025). BHLHE40-mediated
+RGS16 upregulation: a driver propelling gastric cancer progression via ferroptosis
+suppression. Hereditas 162, 87. doi: 10.1186/s41065-025-00447-y
+
+Frontiers in Cell and Developmental Biology
+
+20
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fcell.2026.1995688
+
+Peng, J., Sun, B.-F., Chen, C.-Y., Zhou, J.-Y., Chen, Y.-S., Chen, H., et al. (2019). Single-cell
+RNA-seq highlights intra-tumoral heterogeneity and malignant progression in pancreatic
+ductal adenocarcinoma. Cell Research 29, 725–738. doi: 10.1038/s41422-019-0195-y
+
+Valle, S., Martin-Hijano, L., Alcalá, S., Alonso-Nocelo, M., and Sainz, B. (2018). The
+ever-evolving concept of the cancer stem cell in pancreatic cancer. Cancers 10, E33. doi:
+10.3390/cancers10020033
+
+Raghavan, S., Winter, P. S., Navia, A. W., Williams, H. L., DenAdel, A., Lowder, K. E.,
+et al. (2021). Microenvironment drives cell state, plasticity, and drug response in
+pancreatic cancer. Cell 184, 6119–6137.e26. doi: 10.1016/j.cell.2021.11.017
+
+Werba, G., Weissinger, D., Kawaler, E. A., Zhao, E., Kalfakakou, D., Dhara, S., et al.
+(2023). Single-cell RNA sequencing reveals the effects of chemotherapy on human
+pancreatic adenocarcinoma and its tumor microenvironment. Nat. Communications 14,
+797. doi: 10.1038/s41467-023-36296-4
+
+Ritchie, M. E., Phipson, B., Wu, D., Hu, Y., Law, C. W., Shi, W., et al. (2015). Limma
+powers differential expression analyses for RNA-sequencing and microarray studies.
+Nucleic Acids Research 43, e47. doi: 10.1093/nar/gkv007
+
+Yang, S., He, P., Wang, J., Schetter, A., Tang, W., Funamizu, N., et al. (2016). A novel
+MIF signaling pathway drives the malignant character of pancreatic cancer by targeting
+NR3C2. Cancer Research 76, 3838–3850. doi: 10.1158/0008-5472.CAN-15-2841
+
+Sethuraman, A., Brown, M., Krutilina, R., Wu, Z.-H., Seagroves, T. N., Pfeffer, L. M.,
+et al. (2018). BHLHE40 confers a pro-survival and pro-metastatic phenotype to breast
+cancer cells by modulating HBEGF secretion. Breast Cancer Research BCR 20, 117. doi:
+10.1186/s13058-018-1046-3
+
+Yang, S., Zhang, D., Sun, Q., Nie, H., Zhang, Y., Wang, X., et al. (2024). Single-cell and
+spatial transcriptome profiling identifies the transcription factor BHLHE40 as a driver of
+EMT in metastatic colorectal cancer. Cancer Research 84, 2202–2217. doi: 10.1158/00085472.CAN-23-3264
+
+Siegel, R. L., Giaquinto, A. N., and Jemal, A. (2024). Cancer statistics, 2024. CA A Cancer
+Journal Clinicians 74, 12–49. doi: 10.3322/caac.21820
+
+Yu, J., Green, M. D., Li, S., Sun, Y., Journey, S. N., Choi, J. E., et al. (2021). Liver
+metastasis restrains immunotherapy efficacy via macrophage-mediated T cell
+elimination. Nat. Medicine 27, 152–164. doi: 10.1038/s41591-020-1131-x
+
+Steele, N. G., Carpenter, E. S., Kemp, S. B., Sirihorachai, V. R., The, S., Delrosario, L.,
+et al. (2020). Multimodal mapping of the tumor and peripheral blood immune landscape
+in human pancreatic cancer. Nat. Cancer 1, 1097–1112. doi: 10.1038/s43018-02000121-4
+
+Yuan, Q., Chen, J., Luo, P., Liu, K., Guo, F., Xu, Y., et al. (2026). Klf4-Tymp axis
+promotes inflammation-driven early tumorigenesis by enhancing kras mutationinduced acinar-to-ductal metaplasia through Pi3k/Akt and mek/erk pathways.
+J. Exp. Clin. Cancer Res. 45, 177. doi: 10.1186/s13046-026-03712-8
+
+Stratford, J. K., Bentrem, D. J., Anderson, J. M., Fan, C., Volmar, K. A., Marron, J. S.,
+et al. (2010). A six-gene signature predicts survival of patients with localized
+pancreatic ductal adenocarcinoma. PLoS Medicine 7, e1000307. doi: 10.1371/
+journal.pmed.1000307
+
+Zhang, G., Schetter, A., He, P., Funamizu, N., Gaedcke, J., Ghadimi, B. M., et al. (2012).
+DPEP1 inhibits tumor cell invasiveness, enhances chemosensitivity and predicts clinical
+outcome in pancreatic ductal adenocarcinoma. PloS One 7, e31507. doi: 10.1371/journal.
+pone.0031507
+
+Tang, X., Sui, X., Weng, L., and Liu, Y. (2021). SNAIL1: linking tumor metastasis to
+immune evasion. Front. Immunology 12, 724200. doi: 10.3389/fimmu.2021.724200
+
+Zhang, Z., Zhu, X.-Q., Yang, F., Lai, N.-N., Zhu, L., Cole, K., et al. (2023). Single-cell
+mapping reveals several immune subsets associated with liver metastasis of pancreatic
+ductal adenocarcinoma. Med. (New York, NY) 4, 728–743.e7. doi: 10.1016/j.medj.2023.
+07.010
+
+Tao, J., Yang, G., Zhou, W., Qiu, J., Chen, G., Luo, W., et al. (2021). Targeting hypoxic
+tumor microenvironment in pancreatic cancer. J. Hematology and Oncology 14, 14. doi:
+10.1186/s13045-020-01030-w
+
+Frontiers in Cell and Developmental Biology
+
+21
+
+frontiersin.org
+
+
