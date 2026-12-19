@@ -1,0 +1,3144 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 41540015），MEDLINE 只收录期刊论文
+# TITLE: Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits progression of oral squamous cell carcinoma through ABCA1-regulated cholesterol efflux.
+# JOURNAL: International journal of oral science (2026)
+# DOI: 10.1038/s41368-025-00402-7
+# AFFILIATIONS: Jiangsu Key Laboratory of Oral Diseases, Nanjing Medical University, Nanjing, China. [email-redacted]. | Department of Oral and Maxillofacial Surgery, Affiliated Hospital of Stomatology, Nanjing Medical University, Nanjing, China. [email-redacted]. | Jiangsu Province Engineering Research Center of Stomatological Translational Medicine, Nanjing, China. [email-redacted]. | Jiangsu Key Lab o
+# MATCHED: 袁华(南京医科大学附属口腔医院（江苏省口腔医院）/口腔颌面外科,high)
+
+International Journal of Oral Science
+
+ARTICLE
+
+www.nature.com/ijos
+
+OPEN
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing
+axis inhibits progression of oral squamous cell carcinoma
+through ABCA1-regulated cholesterol efﬂux
+Nan Ni1,2, Moxu Wang1,2, Zhiran Yuan1,3, Leqi Zhang1,2, Jilin Cai1,2, Qingqing Du1,2, Pengcheng Li1,2, Chang Gao1,2, Hanwen Zhang1,2,
+Yuancheng Li4 and Hua Yuan 1,2,5,6 ✉
+
+1234567890();,:
+
+Splice quantitative trait loci (sQTL) serve as another critical link between genetic variations and human diseases, besides expression
+quantitative trait loci (eQTL). Their role in oral squamous cell carcinoma (OSCC) development remains unexplored. We collected
+surgically resected cancer and adjacent normal epithelial tissue samples from 67 OSCC cases, and extracted RNA for sequencing
+after quality control. A genome-wide sQTL analysis was performed using the RNA sequencing data from 67 normal oral epithelial
+tissue samples. We included peripheral blood DNA samples from 1044 patients with OSCC and 3199 healthy controls to conduct a
+genome-wide association study. Systematic screening of sQTLs associated with OSCC risk identiﬁed a sQTL variant—the rs737540-T
+allele—independent of eQTLs, signiﬁcantly associated with an increased risk of OSCC (OR = 1.2, P = 6.84 × 10−4). The rs737540-T
+allele reduced skipping of EGFR alternative exon 4 by enhancing TAR DNA binding protein (TARDBP) binding to the RNA sequence,
+leading to increased expression of the longer isoform (EGFR-001) and reduced expression of the truncated isoform (EGFR-004).
+Compared with EGFR-004, EGFR-001 promoted OSCC cell proliferation by reducing ATP-binding cassette subfamily A member 1
+(ABCA1) ubiquitination through lower EGFR phosphorylation. ABCA1 was demonstrated to increase the cholesterol content of the
+plasma membrane via cholesterol efﬂux, thus affecting membrane ﬂuidity and vimentin-mediated epithelial–mesenchymal
+transition. An antisense oligonucleotide targeting rs737540 signiﬁcantly inhibited OSCC proliferation and reversed membrane
+cholesterol-induced resistance. This study provides novel insights into how genetic variants regulating alternative splicing
+contribute to OSCC risk and identiﬁes potential therapeutic targets.
+International Journal of Oral Science (2026)18:10
+
+INTRODUCTION
+Oral squamous cell carcinoma (OSCC) is an epithelium-derived
+malignant tumor that occurs in the tongue, gums, cheeks, palate,
+and ﬂoor of the mouth. Its prognosis remains unsatisfactory
+despite recent treatment advances and improved survival rates.1 It
+is crucial to deepen our understanding of the pathogenesis of
+OSCC to develop personalized treatment strategies for high-risk
+individuals.
+Precursor messenger RNA (pre-mRNA) can generate multiple
+transcripts of a single gene through splicing. This is an important
+post-transcriptional regulatory mechanism to maintain gene and
+protein diversity in the body, present in over 90% of genes in the
+human genome.2,3 Tumors exhibit higher alternative splicing
+events than adjacent normal tissues, which can promote
+proliferation, metastasis, chemotherapy resistance, and immune
+evasion.4,5 Splicing quantitative trait locus (sQTL) analysis has
+emerged as an identiﬁcation method for genetic variants
+associated with alternative splicing. Thus, integrating sQTL with
+
+; https://doi.org/10.1038/s41368-025-00402-7
+
+genome-wide association studies (GWAS) can help identify more
+actual disease-causing genetic variants. The Genotype-Tissue
+Expression (GTEx) project reported that 37% of sQTLs were
+disease- or trait-related loci according to GWAS.6 Moreover, sQTL
+studies regarding colorectal cancer and lung cancer have linked
+splicing-related variants to tumor risk.7,8 However, sQTLs exhibit
+tissue speciﬁcity, and their effect on the risk of OSCC remains
+largely unexplored.6 Considering this, there is a need to systematically identify OSCC-associated splicing variants and elucidate
+their biological mechanisms in regulating speciﬁc target genes
+and tumorigenesis. This should help deepen our understanding of
+the etiology of OSCC, and the new susceptibility loci discovered
+will help guide the screening of high-risk populations.
+Herein, we identiﬁed EGFR as a target gene whose splicing
+isoforms are regulated by rs737540 variant. EGFR is overexpressed
+in over 90% of head and neck squamous cell carcinomas.9 Wildtype EGFR signal transduction contributes to apoptosis evasion,
+proliferation, angiogenesis, and metastasis.10 Cetuximab, an FDA-
+
+1
+
+Jiangsu Key Laboratory of Oral Diseases, Nanjing Medical University, Nanjing, China; 2Department of Oral and Maxillofacial Surgery, Afﬁliated Hospital of Stomatology, Nanjing
+Medical University, Nanjing, China; 3Department of Oral and Dental Implantology, Afﬁliated Hospital of Stomatology, Nanjing Medical University, Nanjing, China; 4Central
+Research Laboratory, Jiangsu Key Laboratory of Molecular Biology for Skin Diseases and STIs, Institute of Dermatology, Chinese Academy of Medicine Sciences and Peking Union
+Medical College, Nanjing, China; 5Jiangsu Province Engineering Research Center of Stomatological Translational Medicine, Nanjing, China and 6Jiangsu Key Lab of Cancer
+Biomarkers, Prevention and Treatment, Collaborative Innovation Center for Cancer Personalized Medicine, Nanjing Medical University, Nanjing, China
+Correspondence: Hua Yuan ([email-redacted])
+These authors contributed equally: Nan Ni, Moxu Wang
+
+Received: 22 April 2025 Revised: 27 August 2025 Accepted: 1 September 2025
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits. . .
+Ni et al.
+
+approved EGFR-targeted therapy for advanced OSCC,11 is associated with limitations due to resistance to it developing via
+alternative pathway activation.12 Additionally, mutations originating from alternative splicing of EGFR have been demonstrated to
+affect patient responsiveness to drug therapy. For example, EGFR
+exon 19 deletion alters patient sensitivity to tyrosine kinase
+inhibitors (TKIs).13
+Abnormal alternative splicing also presents a therapeutic
+target. For example, tepotinib is used for non-small cell lung
+cancer with a MET exon 14 skipping mutation.14 Thus, targeting
+EGFR splicing elements to suppress aggressive and resistant
+isoforms is a promising strategy. Antisense oligonucleotides
+(ASOs), which bind speciﬁc RNA-target sequences and block
+splicing factors binding sterically to the pre-mRNA, offer a
+speciﬁc option to modulate target RNA sequences.15 For
+example, ASO-mediated exon 6 skipping was reported to
+decrease the abundance of MDM4 and inhibit melanoma
+growth.16 Therefore, identifying OSCC-associated sQTLs and
+designing corresponding ASOs holds substantial potential for
+precision medicine in high-risk populations.
+
+a
+
+RESULTS
+Identiﬁcation of sQTLs associated with OSCC risk
+RNA-seq analysis revealed 19 649 differentially expressed transcripts corresponding to 10 027 genes, satisfying the criteria of |
+log2FC|≥1 and false discovery rate (FDR) of <0.05 (Fig. 1a).
+Furthermore, we identiﬁed cis-sQTLs (single nucleotide polymorphism, SNPs within ±1 kb of genes) for these 10 027 genes
+(Fig. 1b), yielding 1 372 sQTLs, corresponding to 244 genes (genelevel FDR < 0.1). Notably, most sQTLs were located within intronic
+regions (Fig. 1c). eQTL analysis of sQTL-associated variants and
+their target genes revealed that only 25.05% lacked a signiﬁcant
+eQTL effect (Fig. 1d). sQTLs were signiﬁcantly enriched in histone
+modiﬁcation regions (excluding H3K27me3) compared with nonsQTLs (Fig. 1e). Moreover, analysis of RNA-binding protein binding
+sites on sQTL sequences indicated potential roles for these
+proteins in regulating alternative splicing (Fig. 1f).
+Following the removal of linkage disequilibrium (LD; r2 > 0.8),
+only four sQTLs were signiﬁcantly associated with OSCC risk
+(P < 0.01) (Table 1). Notably, rs737540, located on chromosome
+13q32.2, emerged as the most signiﬁcant risk locus for OSCC in
+
+b
+8
+6
+−Log10(P)
+
+−Log10(P.adj)
+
+90
+Change
+DOWN
+STABLE
+UP
+
+60
+
+30
+
+4
+2
+0
+
+0
+-20 -10
+
+0
+
+10
+
+1
+
+20
+
+2
+
+3
+
+4
+
+Log2(fold change)
+
+c
+
+d
+
+sQTLs
+
+1.0
+0.5
+H3k9me3
+
+H3K36me3
+
+H3K27me3
+
+0.0
+H3K27ac
+
+7 8 9
+Chromosome
+
+11
+
+13
+
+16
+
+20
+
+74.95% eQTL
+25.05% non-eQTL
+
+f
+P < 0.000 1
+
+P < 0.000 1
+H3K4me3
+
+P < 0.000 1
+
+P < 0.000 1
+
+1.5
+
+H3K4me1
+
+2.0
+
+P = 0.09
+
+2.5
+
+P < 0.000 1
+
+e
+
+5
+
+sQTLs
+
+72.96% Intron
+10.86% Upstream_gene
+8.16% Downstream_gene
+2.77% Intergenic
+0.22% Exon
+0.75% 5_prime_UTR
+4.27% 3_prime_UTR
+
+OR
+
+2
+
+sQTLs
+41.93% HNRNPC
+8.92% AGO2
+8.84% ELAVL1
+7.52% CELF2
+6.56% U2AF2
+4.50% UPF1
+4.35% PTBP1
+3.39% U2AF65
+3.10% HNRNPA1
+2.51% CSTF2T
+8.40% other
+
+Fig. 1 Identiﬁcation of sQTLs associated with OSCC risk in normal oral epithelial tissue. a Differentially expressed transcripts between 81 pairs
+of OSCC and adjacent normal oral epithelial tissues. b Manhattan map of sQTLs in normal oral epithelial tissue. c Genome distribution of
+sQTLs. d The proportion of sQTLs with eQTL effects. e Comparison of different histone modiﬁcations on sequences of sQTL and non-sQTL loci.
+f The top 10 potential binding RBPs on the sequence of sQTLs
+International Journal of Oral Science (2026)18:10
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits. . .
+Ni et al.
+
+3
+Table 1.
+
+Results of association between sQTLs and risk of OSCC
+
+Region
+
+SNP
+
+A1/A2
+
+Gene
+
+PsQTL
+
+7p11.2
+
+rs737540
+
+T/C
+
+EGFR
+
+4.53 × 10−4
+
+Beta
+
+95%CI
+
+PGWAS
+
+OR
+
+95%CI
+
+0.59
+
+0.40–0.79
+
+6.84 × 10−4
+
+1.2
+
+1.08–1.33
+
+19q13.32
+
+rs78961563
+
+T/C
+
+AC006262.5
+
+1.63 × 10
+
+0.69
+
+0.39–0.98
+
+1.14 × 10−3
+
+1.28
+
+1.09–1.46
+
+1q25.3
+
+rs116876471
+
+C/T
+
+EDEM3
+
+5.25 × 10−3
+
+0.9
+
+0.33–1.47
+
+4.64 × 10−3
+
+1.41
+
+1.07–1.74
+
+2q36.3
+
+rs12694743
+
+G/A
+
+SLC19A3
+
+1.63 × 10−3
+
+0.78
+
+0.40–1.16
+
+5.23 × 10−3
+
+0.82
+
+0.70–0.93
+
+Control
+
+rs737540-C
+
+EGFR-004
+
+Control
+
+rs737540-C
+
+rs737540-T
+
+EGFR-001
+
+Control
+
+rs737540-C
+
+0
+
+Control
+
+1
+
+EGFR-004
+rs737540-T
+
+EGFR-001
+
+2
+
+rs737540-T
+
+EGFR expression (TPM)
+
+CAL27
+
+HN6
+
+P = 0.177
+
+rs737540-T
+
+d
+
+rs737540 genotype
+3
+
+rs737540-C
+
+a
+
+−3
+
+-1
+-2
+
+GAPDH
+
+-3
+CC(N = 29) CT(N = 32) TT(N = 6)
+
+e 0.15
+
+rs737540-T
+
+rs737540-C
+
+40
+
+-C
+
+CAL27
+EGFR-004
+Control
+
+rs737540-C
+
+Transcription
+splicing
+
+EGFR-001
+rs737540-T
+
+E5
+
+rs737540-C
+
+rs737540-T
+
+rs737540 C/T
+
+EGFR-004
+
+rs737540-C
+
+HN6
+EGFR-001
+
+rs737540-T
+
+g
+E4
+
+Input
+
+36 kD
+
+75
+
+40
+
+c
+E3
+
+rs737540-T
+
+GAPDH
+73
+
+75
+
+CC(N = 29) CT(N = 32) TT(N = 6)
+
+43 kD
+
+rs
+
+rs
+
+73
+
+-10
+
+TARDBP
+
+-T
+
+0.00
+
+-5
+
+rs737540-C
+
+Input
+
+0.05
+
+Control
+
+0
+
+0.10
+
+rs737540-C
+
+5
+
+**
+
+rs737540-T
+
+P = 1.4×10-4
+E = 2.40
+
+EGFR minigene
+
+CAL27
+
+HN6
+EGFR RNA retrieved
+
+EGFR-001 expression (TPM)
+
+10
+
+f
+
+Control
+
+rs737540 genotype
+15
+
+Control
+
+b
+
+Control
+EGFR-001
+
+E3
+
+E4
+
+E5
+siTARDBP
+
+EGFR-004
+
+E3
+
+E5
+GAPDH
+
+Fig. 2 TARDBP preferentially binds to the rs737540-T allele and promotes oncogenic EGFR alternative splicing. a The expression of EGFR in
+patients with different rs737540 genotypes. b The expression of EGFR-001 in patients with different rs737540 genotypes. c Differences in the
+sequence between EGFR-001 and EGFR-004. d Minigene assays in HN6 and CAL27 cells were conducted to conﬁrm the effects of the sQTL
+variant rs737540 on both EGFR-001 and EGFR-004 expression levels. e RIP analysis showed that TARDBP preferentially binds to the rs737540-T
+allele. f Western blotting demonstrated that EGFR binds to RNA probes via incubation of biotinylated rs737540-C or rs737540-T with protein
+extracts from HN6 and CAL27 cells. g Minigene assays in HN6 and CAL27 cells were conducted after rs737540-C or rs737540-T overexpression
+under TARDBP knockdown to conﬁrm the effects of TARDBP on both EGFR-001 and EGFR-004 expression levels. Data are presented as the
+mean ± SD from three independent experiment. Statistical signiﬁcance was assessed with Student’s t-test. **P < 0.01
+
+our association study (OR = 1.2, P = 6.84 × 10−4), suggesting a
+molecular mechanism underlying the GWAS signals.
+rs737540-T allele decreases EGFR exon 4 skipping mediated by
+TARDBP in OSCC
+rs737540 is a prominent OSCC risk locus located on chromosome
+7 near EGFR (Supplementary Fig. 1). Association analysis revealed
+no eQTL effect of rs737540 on EGFR expression (PeQTL = 0.177);
+however, a signiﬁcant independent sQTL effect was observed
+International Journal of Oral Science (2026)18:10
+
+(Fig. 2a). eQTL analysis of EGFR transcripts revealed that the
+rs737540-T allele signiﬁcantly upregulated EGFR-001 expression
+compared with rs737540-C allele (Fig. 2b). rs737540 is an intron
+variant situated between EGFR exons 4 and 5. Through analysis of
+the Ensembl database (GRCh37), we observed that EGFR-004 lacks
+exon 4 compared with EGFR-001 (Fig. 2c). This led us to
+hypothesize that rs737540 modulates exon 4 skipping, thus
+regulating EGFR alternative splicing and inﬂuencing splicing
+subtype expression.
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits. . .
+Ni et al.
+
+4
++
+
+ASO
+Control-ASO
+
+c
+
+Input
++
+
++
+
+–
+
+–
+
++
+
+–
+
++
+
+–
+
++
+
+rs737540-T
+
++
+
++
+
+–
+
+–
+
++
+
+ASO/(PL/mol)
+
+–
+
++
+
+–
+
+TARDBP
+
+TARDBP
+
+43 kD
+
+GAPDH
+
+36 kD
+
+0
+
+10
+
+Input
+
+Input
+
+rs737540-T
+
+Input
+
+a
+
+20 40 80
+
+0
+
+10
+
+20 40
+
+80
+43 kD
+36 kD
+
+GAPDH
+
+HN6
+
+HN6
+
+CAL27
+
+CAL27
+
+b
+
+DAPI
+
+Cy5
+
+Merge
+
+HN6
+
+CAL27
+
+d
+rs737540-T
++
+
+Underarm
+injection
+
+BALB/c nude
+
+Divide into
+4 groups
+
+Euthanasia/
+surgical resection
+
+Day
+CAL27 cells
++
+
+0
+
+10
+
+20
+
+40
+
+30
+Drug treatment
+ASO +/or cetuximab
+or control treatment
+
+Matrigel
+
+ASO
+
+Cetuximab+ASO
+
+ux
+
+tro
+
+et
+
+on
+C
+
+Cetuximab
+
+C
+
+Control
+
+im
+AS
+ab
+O
+C
+et
+ux
+im
+ab
++
+
+AS
+
+O
+
+f
+l
+
+e
+
+E-cadherin
+
+120 kD
+
+N-cadherin
+
+140 kD
+
+Vimentin
+
+57 kD
+
+Snail
+
+29 kD
+
+GAPDH
+
+36 kD
+
+Fig. 3 Therapeutic effects of cetuximab and/or antisense oligonucleotides in vitro and in vivo. a Western blotting analysis demonstrated that
+the ASO inhibited TARDBP binding to RNA. b The subcellular localization of Cy5-labeled ASO in OSCC cells was analyzed co-staining with
+DAPI. c RNA pull-down results proved the combination of rs737540-T and TARDBP at different concentrations of ASO. d A procedure of
+underarm implantation of CAL27 cells in BALB/c mice, and treated with ASO (3.375 mg/kg) and/or cetuximab (20 mg/kg) at a speciﬁed time
+point. e General images of rs737540-T overexpression of subcutaneous tumor in BALB/c mice treated with cetuximab and/or ASO. f Western
+blot assay to detect the expression levels of EMT markers in each group
+
+Minigene and RT-qPCR assays conﬁrmed that rs737540-T
+decreased EGFR exon 4 skipping compared with rs737540-C,
+resulting in lower EGFR-004 levels and higher EGFR-001 levels (Fig.
+2d, Supplementary Fig. 2a). Moreover, POSTAR3 database analysis
+indicated stronger TARDBP binding afﬁnity for the rs737540-T allele
+(Supplementary Table S1). RNA immunoprecipitation and RNA pulldown assays conﬁrmed preferential binding of TARDBP to the
+rs737540-T sequence over rs737540-C (Fig. 2e, f). Knockdown of
+TARDBP signiﬁcantly reduced EGFR exon 4 splicing signals in the
+
+minigene system and reversed the expression levels of EGFR-001
+and EGFR-004 in OSCC cells (Fig. 2g, Supplementary Fig. 2b).
+ASO-mediated inhibition of TARDBP binding reduces
+OSCC growth
+To investigate rs737540 as a drug target, we designed an ASO
+overlapping with its location. RNA pull-down revealed that this
+ASO inhibited TARDBP binding to rs737540-T (Fig. 3a). The ASO
+localized primarily to the nucleus in OSCC cells (Fig. 3b). To
+International Journal of Oral Science (2026)18:10
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits. . .
+Ni et al.
+
+5
+determine the optimal ASO concentration, HN6 and CAL27 cells
+were treated with ﬁve different ASO concentrations. After 24 h,
+20 µL/mol ASO maximally inhibited OSCC cell growth, whereas
+cetuximab exhibited a dose-dependent inhibitory effect (Supplementary Fig. 3a). Cetuximab combined with ASO was superior to
+either agent alone at all of the tested concentrations (Supplementary Fig. 3b). The tested combinations of ﬁve cetuximab and
+ﬁve ASO concentrations revealed maximal inhibition at 20 µL/mol
+ASO with any concentration of cetuximab (Supplementary Fig. 3c).
+Furthermore, RNA pull-down showed the weakest TARDBP
+binding at an ASO concentration of 20 µL/mol (Fig. 3c). We
+injected rs737540-T -overexpressing CAL27 cells subcutaneously
+into the axilla of nude mice and treated them with cetuximab and/
+or the ASO (Fig. 3d). Combination therapy most effectively
+inhibited tumor growth (Fig. 3e, Supplementary Fig. 4a–c) and
+epithelial–mesenchymal transition (EMT) (Fig. 3f, Supplementary
+Fig. 5a, b).
+Differential effects of EGFR isoforms on OSCC cells
+Distinct EGFR-001 and EGFR-004 expression patterns were
+observed in 81 paired OSCC and adjacent tissues (Fig. 4a). The
+levels of both transcripts were signiﬁcantly higher in OSCC cells
+(HN6, CAL27) than in immortalized human oral keratinocytes
+(HOKs) (Supplementary Fig. 6). In vitro, CCK-8 assays revealed
+that EGFR-001 overexpression signiﬁcantly enhanced OSCC cell
+proliferation compared with EGFR-004 overexpression (Supplementary Fig. 7a). Colony formation assays further conﬁrmed the
+superior proliferative capacity of EGFR-001-overexpressing cells
+(Supplementary Fig. 7b). Additionally, wound healing and
+Transwell assays revealed that EGFR-001 signiﬁcantly increased
+the migration and invasiveness of OSCC cells compared with
+EGFR-004 (Supplementary Fig. 7c, d). Meanwhile, EGFR-001overexpressing cells exhibited greater resistance to varying
+concentrations of cetuximab than EGFR-004-overexpressing cells
+did (Fig. 4b), consistent with the results of calcein/PI viability
+assays (Fig. 4c).
+In vivo tumorigenesis of nude mice revealed that EGFR-001
+overexpression signiﬁcantly increased tumor volume and
+weight compared with EGFR-004 overexpression (Fig. 4d,
+Supplementary Fig. 7e, f). In addition, EGFR and Ki67 staining
+revealed higher expression levels in OSCC with EGFR-001
+overexpression (Fig. 4e). We also compared the status of
+rs737540 tumor cells with different genotypes. The overexpression of rs737540-T signiﬁcantly enhanced OSCC cell proliferation (Supplementary Fig. 8a), colony formation, migration, and
+invasion compared with the overexpression of rs737540-C
+(Supplementary Fig. 8b–d), aligning with the ﬁndings of
+population studies and indicating that rs737540-T elevates
+EGFR-001 levels and OSCC risk.
+ABCA1, a downstream signaling molecule, is differentially
+regulated by EGFR isoforms
+EGFR-004 overexpression signiﬁcantly promoted EGFR phosphorylation in HN6 and CAL27 cells compared with the levels
+associated with EGFR-001 overexpression (Fig. 5a), a pattern also
+observed in the tumor tissues of nude mice (Fig. 5b). As EGFR
+phosphorylation promotes ubiquitin-mediated ABCA1 degradation in germ cells,17 we hypothesized that distinct EGFR isoforms
+may exert differential effects on ABCA1. Moreover, ABCA1 protein
+levels were higher in EGFR-001-overexpressing nude mouse
+tumors and cells (Fig. 5c, d). Co-immunoprecipitation (Co-IP)
+conﬁrmed interaction between EGFR and ABCA1, with EGFR-004
+overexpression resulting in less co-precipitated ABCA1 compared
+with EGFR-001 (Fig. 5e).
+Silencing ABCA1 in HN6 and CAL27 cells inhibited differential
+proliferation (Supplementary Fig. 9a), colony formation, migration, and invasion caused by EGFR isoforms (Supplementary
+Fig. 9b–d).
+International Journal of Oral Science (2026)18:10
+
+EGFR isoforms affect ABCA1 protein ubiquitination and
+proteasome degradation
+To further elucidate of how EGFR-001 and EGFR-004 regulate
+ABCA1 expression post-translationally, we analyzed ABCA1 protein
+levels in cells overexpressing these isoforms at various time points
+following treatment with cycloheximide. ABCA1 degradation
+occurred more slowly in EGFR-001-overexpressing cells than in
+EGFR-004-overexpressing ones, indicating a longer half-life and
+enhanced stability (Fig. 6a, Supplementary Fig. 10). Treating cells
+with the proteasome inhibitor MG132 rescued the low ABCA1
+expression caused by EGFR-004 and control transfection, whereas
+ABCA1 levels in EGFR-001-overexpressing cells remained stable
+(Fig. 6b), suggesting that EGFR-001 inhibits the proteasomal
+degradation of ABCA1. Ubiquitination of proteins plays an
+important role in proteasomal degradation. Furthermore, antiubiquitination western blotting after immunoprecipitation of
+ABCA1 showed that the ubiquitination level of ABCA1 was
+signiﬁcantly reduced in EGFR-001-overexpressing cells (Fig. 6c).
+These results demonstrate that EGFR-001 inhibits ABCA1 ubiquitination and proteasomal degradation by reducing EGFR phosphorylation, thereby increasing ABCA1 expression in OSCC cells.
+ABCA1 affects membrane ﬂuidity and vimentin-mediated EMT in
+OSCC cells via cholesterol efﬂux pathway
+Total cholesterol levels were higher in OSCC tissues than in
+adjacent normal tissues (Supplementary Fig. 11a). The membrane cholesterol levels in EGFR-001-overexpressing OSCC cells
+were higher than those in EGFR-004-overexpressing ones
+(Fig. 7a). This suggested the positive correlation of membrane
+cholesterol levels with the malignancy of OSCC. Next, we
+assessed total cholesterol levels following ABCA1 knockdown
+and found that this knockdown led to signiﬁcant cholesterol
+accumulation, as conﬁrmed by Filipin staining (Fig. 7b, c). This
+contradicted the ﬁndings that both high ABCA1 expression and
+high cholesterol are tumor-promoting factors. However, when
+we measured the membrane cholesterol levels, we observed a
+signiﬁcant decrease in cholesterol levels after ABCA1 knockdown (Fig. 7d). It has been reported that lower membrane levels
+of cholesterol can decrease membrane ﬂuidity.18 Indeed,
+ﬂuorescence-based pyrene probe assays conﬁrmed that ABCA1
+depletion reduced membrane ﬂuidity (Supplementary Fig. 11b).
+These results suggest that ABCA1 inﬂuences the mobility of the
+plasma membrane in OSCC cells by regulating the plasma
+membrane levels of cholesterol.
+Immunoprecipitation coupled with mass spectrometry identiﬁed vimentin as a potential ABCA1 interactor (Supplementary Fig.
+11c, Supplementary Table S2). Vimentin is an important EMT
+marker; thus, we conﬁrmed EMT protein expression after ABCA1
+knockdown and found that ABCA1 deletion signiﬁcantly reduced
+EMT (Supplementary Fig. 11d). Depleting plasma membrane
+cholesterol using methyl-β-cyclodextrin (MβCD) decreased vimentin expression, and cholesterol supplementation reversed the
+ABCA1 depletion-induced reduction in vimentin expression (Fig.
+7e). Based on these results, we hypothesized that ABCA1 regulates
+vimentin through a cholesterol-dependent mechanism. To test
+this hypothesis, we supplemented cholesterol while simultaneously knocking down ABCA1 (Fig. 7f). Results revealed that
+cholesterol accumulation effectively reversed the reduction in
+vimentin expression induced by ABCA1 depletion.
+ASO reverses cholesterol-induced resistance in OSCCresistant cells
+To create cetuximab-resistant HN6-R and CAL27-R cell lines,
+parental HN6 and CAL27 cells were exposed to increasing
+concentrations of cetuximab, starting at 1 μg/mL, until they were
+able to proliferate freely in 50 μg/mL cetuximab (Fig. 8a). CCK-8
+assays conﬁrmed that these cells had successfully developed
+resistance to cetuximab (Fig. 8b).
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits. . .
+Ni et al.
+
+6
+
+a
+
+EGFR-001
+
+****
+
+18
+
+HN6
+EGFR-001
+
+100
+Cell viability/%
+
+16
+log2 (count+1)
+
+b
+
+14
+12
+
+EGFR-004
+
+75
+
+Control
+50
+
+** ***
+**
+
+25
+
+10
+P = 2.82×10
+
+-10
+
+0
+
+8
+Tumor
+
+0
+
+Normal
+
+0.1
+
+1
+
+10
+
+100
+
+Cetuximab concentration/(μg/mL)
+CAL27
+
+EGFR-004
+
+****
+
+15
+
+EGFR-001
+
+100
+Cell viability/%
+
+log2 (count+1)
+
+EGFR-004
+10
+
+5
+P = 2.25×10-6
+
+*
+***
+**
+
+25
+
+0
+Tumor
+
+EGFR-001
+
+Control
+50
+
+0
+
+0
+
+c
+
+75
+
+0.1
+
+Normal
+
+EGFR-004
+
+1
+
+10
+
+100
+
+Cetuximab concentration/(μg/mL)
+Control
+
+d
+EGFR-001
+
+Calcein
+
+EGFR-004
+PI
+Control
+Merge
+
+HN6
+EGFR-001
+
+EGFR-004
+
+Control
+
+e
+
+EGFR
+
+Calcein
+
+EGFR-001
+
+PI
+
+EGFR-004
+
+Merge
+
+Control
+CAL27
+
+x100
+
+Ki67
+
+x400
+
+x400
+
+Fig. 4 The differential effects of EGFR isoforms on tumor cells. a RNA-seq expression levels of EGFR-001 and EGFR-004 in OSCC tissues and
+adjacent normal tissues. b Viability of EGFR-001-overexpressing and EGFR-004-overexpressing cells treated with different concentrations of
+cetuximab. c Calcein/PI cell viability assays revealed the cell death rate of HN6 and CAL27 cells overexpressing EGFR-001 and EGFR-004. Scale
+bars, 100 μm. d General images of subcutaneous tumors of EGFR-001 and EGFR-004 overexpressing CAL27 cells from a xenograft nude mouse
+model. e Immunohistochemistry (IHC) staining of EGFR and Ki67. Scale bars, 100 μm (left), 25 μm (right). Statistical signiﬁcance was assessed
+with Student’s t-test. *P < 0.05, **P < 0.01, ***P < 0.001, **** P < 0.000 1
+
+Resistant HN6-R and CAL27-R cells contained more membrane
+cholesterol than their parental cells (Fig. 9a). Next, we investigated
+the sites at which cholesterol accumulated in resistant cells. After
+adding cholesterol and MβCD, we observed that the change in
+
+membrane cholesterol levels was greater than that in intracellular
+cholesterol levels (Fig. 9b). Treating resistant cells with 50 µg/mL
+cetuximab and 10 µM cholesterol increased resistance, whereas
+MβCD reduced resistance (Fig. 9c). Subsequently, we explored the
+International Journal of Oral Science (2026)18:10
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits. . .
+Ni et al.
+
+7
+pEGFR
+
+EGFR-004
+
+Control
+
+EGFR-001
+
+CAL27
+
+EGFR-004
+
+EGFR-001
+
+HN6
+
+b
+Control
+
+a
+
+EGFR-001
+
+pEGFR
+
+175 kD
+
+EGFR
+
+134 kD
+
+GAPDH
+
+36 kD
+
+Control
+Control
+
+EGFR-001
+
+CAL27
+
+Control
+
+EGFR-001
+
+EGFR-004
+
+HN6
+
+EGFR-004
+
+d
+
+EGFR-004
+
+x100
+
+ABCA1
+
+254 kD
+
+GAPDH
+
+36 kD
+
+c
+
+x400
+
+ABCA1
+
+EGFR-001
+
+e
+
+ABCA1 IP
+
+Control
+
+EGFR-004
+
+EGFR-001
+
+Control
+
+EGFR-004
+
+EGFR-001
+
+ABCA1
+
+EGFR-004
+
+EGFR
+
+134 kD
+
+ABCA1
+
+254 kD
+
+GAPDH
+
+36 kD
+HN6
+
+ABCA1
+
+Control
+
+CAL27
+x100
+
+x400
+
+Fig. 5 EGFR isoforms differentially inhibit cell proliferation by facilitating ABCA1 activation. a Western blotting analysis of the effect of EGFR
+isoform overexpression on the phosphorylation of EGFR. b, c Immunohistochemistry (IHC) staining of pEGFR and ABCA1. Scale bars, 100 μm
+(left), 25 μm (right). d The protein expression of ABCA1 in HN6 and CAL27 cells overexpressing EGFR-001 or EGFR-004 was detected by western
+blotting. e Co-immunoprecipitation analysis of the interaction between ABCA1 and EGFR in HN6 and CAL27 cells transfected with control,
+EGFR-001, or EGFR-004 plasmids
+
+effect of the interaction between ASO and cholesterol in HN6-R
+and CAL27-R cells overexpressing rs737540-T. When ASO was
+applied to cholesterol-accumulating resistant cells, it signiﬁcantly
+reduced their viability (Fig. 9d), demonstrating that ASO reverses
+cholesterol-induced drug resistance.
+DISCUSSION
+For over a decade, extensive studies have been performed on the
+inﬂuence of genetic variations on mRNA abundance. This work has
+revealed that nearly all genes harbor variations linked to
+expression.19,20 Only a fraction of GWAS signals can be attributed
+to eQTLs, due to various factors, such as spatiotemporal eQTL
+effects speciﬁc to tissues or cell types at distinct developmental
+stages as well as mechanisms that transcend the control of
+genetic variations on mRNA abundance.21,22 Alternative splicing
+regulation by genetic variants represents another crucial mechanism, albeit one that has been scarcely studied. Importantly, sQTLs
+
+International Journal of Oral Science (2026)18:10
+
+are partially independent of eQTLs and contribute signiﬁcantly to
+genetic risks for various diseases.23,24
+A critical consideration in mapping sQTLs relevant to cancer is
+the avoidance of confounding by tumor-speciﬁc somatic alterations. To directly address this and identify germline variants
+inﬂuencing splicing under conditions approximating normal
+physiology, we systematically identiﬁed sQTLs in normal oral
+epithelial adjacent to OSCC. This strategy is consistent with a
+previous cancer sQTL study, which demonstrated that 59.2% of its
+sSNPs can be calculated from GTEx lung tissues.8 The remaining
+40.8% of sSNPs were not captured in GTEx lung tissues. The author
+considered that this discrepancy may arise from differences in
+alternative splicing patterns and allele frequencies between
+populations. Given these ﬁndings, we propose that the normal
+oral epithelial adjacent to OSCC and healthy oral epithelial tissues
+share the vast majority of sQTLs. We further assessed the
+association of sQTLs with OSCC risk. Prioritizing the most
+signiﬁcant risk locus (rs737540), we described how the T allele
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits. . .
+Ni et al.
+
+8
+
+a
+
+EGFR-001
+CHX
+
+0h
+
+6h
+
+EGFR-004
+
+12 h 18 h
+
+0h
+
+6h
+
+Control
+
+12 h 18 h
+
+0h
+
+6h
+
+12 h 18 h
+
+ABCA1
+
+254 kD
+
+GAPDH
+
+36 kD
+HN6
+EGFR-001
+0h
+
+CHX
+
+6h
+
+EGFR-004
+
+12 h 18 h
+
+0h
+
+6h
+
+Control
+
+12 h 18 h
+
+0h
+
+6h
+
+12 h 18 h
+
+ABCA1
+
+254 kD
+
+GAPDH
+
+36 kD
+CAL27
+
+b
+EGFR-001
+
++
+
+DMSO
+_
+_
+
++
+
+MG132
+_
+_
+
+EGFR-001
+
++
+
+DMSO
+_
+
+_
+
++
+
+MG132
+_
+_
+
+EGFR-004
+
+_
+
++
+
+_
+
+_
+
++
+
+_
+
+EGFR-004
+
+_
+
++
+
+_
+
+_
+
++
+
+_
+
+Control
+
+_
+
+_
+
++
+
+_
+
+_
+
++
+
+Control
+
+_
+
+_
+
++
+
+_
+
+_
+
++
+
+ABCA1
+
+254 kD
+
+ABCA1
+
+254 kD
+
+GAPDH
+
+36 kD
+
+GAPDH
+
+36 kD
+
+HN6
+
+c
+
+IP:FLAG
+MG132
+EGFR-001
+EGFR-004
+Control
+
++
++
+_
+_
+
+CAL27
+IP:FLAG
+
+IP:IgG
+
++
+_
+
++
+_
+
++
+_
+
+_
++
+
++
++
+_
+_
+
++
+_
+
++
+_
+
++
+_
+
+_
+
+MG132
+EGFR-001
+EGFR-004
+Control
+
++
+
+IP:IgG
+
++
++
+
++
+–
+
++
+–
+
++
++
+
++
+–
+
++
+–
+
+–
+–
+
++
+–
+
+–
++
+
+–
+–
+
++
+–
+
+–
++
+
+254 kD
+
+254 kD
+
+Ub
+
+Ub
+100 kD
+
+100 kD
+
+254 kD
+
+FLAG-ABCA1
+
+254 kD
+
+ABCA1
+
+254 kD
+
+ABCA1
+
+254 kD
+
+GAPDH
+
+36 kD
+
+GAPDH
+
+36 kD
+
+Input
+
+Input
+
+FLAG-ABCA1
+
+HN6
+
+CAL27
+
+Fig. 6 Ubiquitination levels of different EGFR isoforms. a Western blotting showing the ABCA1 protein in CAL27 and HN6 cells transfected
+with control, EGFR-001, or EGFR-004 plasmids and treated with CHX (20 μg/mL) for the indicated times. b Western blotting of ABCA1 in HN6
+and CAL27 cells transfected with EGFR-001, EGFR-004 or control vectors, followed by treatment with 20 μmol/L MG132 for 6 h. c Ubiquitination
+level of ABCA1 protein in HN6 and CAL27 cells treated with MG132 and overexpressed with EGFR-001, EGFR-004 were detected by western
+blotting
+
+reduces EGFR exon 4 skipping by enhancing TARDBP binding,
+increasing the EGFR-001 isoform. Moreover, EGFR-001, compared
+with EGFR-004, reduced EGFR phosphorylation, leading to
+decreased ABCA1 ubiquitination and proteasomal degradation.
+Increased ABCA1 promoted the accumulation of cholesterol in the
+plasma membrane, affecting membrane ﬂuidity and vimentinmediated EMT (Fig. 10). Furthermore, we exploited this mechanism therapeutically using an ASO targeting the rs737540 RNA
+
+sequence to inhibit the downstream cholesterol efﬂux pathway
+and overcome resistance.
+It has been reported that cholesterol efﬂux and esteriﬁcation
+affect the formation of tumor cells.25 For example, cholesteryl
+ester accumulation induced by PTEN loss and PI3K/AKT activation
+underlies human prostate cancer aggressiveness.26 Even plasma
+cholesterol may serve as a biomarker to distinguish cancerous
+from precancerous stages. A study has indicated that patients with
+
+International Journal of Oral Science (2026)18:10
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits. . .
+Ni et al.
+
+9
+HN6
+
+CAL27
+
+**
+**
+
+100
+
+50
+
+100
+
+50
+
+Control
+
+C
+
+on
+
+tro
+
+l
+
+04
+
+01
+
+EG
+FR
+-0
+
+C
+
+on
+
+EG
+FR
+-0
+
+tro
+
+l
+
+CAL27
+0.6
+
+0.2
+
+0.2
+
+MECD
+
+e
+0.4
+
+Control
+
+0.4
+
+*
+Cholesterol
+
+Total cholesterol
+(Pmol per 106cells)
+
+*
+
+MECD
+
+01
+EG
+FR
+-0
+04
+
+EG
+FR
+-0
+
+HN6
+
+Total cholesterol
+6
+(Pmol per 10 cells)
+
+siABCA1
+
+0
+
+0.6
+
+CAL27
+
+***
+
+**
+
+*
+
+0
+
+c
+
+HN6
+
+Control
+
+*
+
+150
+Relative membrane
+cholesterol level/%
+
+Relative membrane
+cholesterol level/%
+
+150
+
+b
+
+Cholesterol
+
+a
+
+57 kD
+
+Vimentin
+GAPDH
+
+HN6
+
+150
+
+Relative membrane
+cholesterol level/%
+
+**
+100
+
+50
+
+0
+
+tro
+on
+C
+
+f
+
+CAL27
+
+150
+
+CAL27
+
+l
+
+A1
+C
+AB
+si
+
+si
+
+C
+
+AB
+
+on
+
+C
+
+tro
+
+l
+
+A1
+
+HN6
+
+d
+**
+100
+
+50
+
+Cholesterol
+
++
+
++
+
+–
+
+–
+
++
+
++
+
+–
+
+–
+
+Chol-Control
+
+–
+
+–
+
++
+
++
+
+–
+
+–
+
++
+
++
+
+siABCA1
+
++
+
+–
+
++
+
+–
+
++
+
+–
+
++
+
+–
+
+siControl
+
+–
+
++
+
+–
+
++
+
+–
+
++
+
+–
+
++
+
+Vimentin
+
+57 kD
+
+GAPDH
+
+36 kD
+
+tro
+
+CAL27
+
+on
+
+HN6
+
+C
+
+C
+AB
+
+l
+
+A1
+
+l
+tro
+on
+C
+
+si
+
+AB
+
+C
+
+A1
+
+0
+
+si
+
+Relative membrane
+cholesterol level/%
+
+36 kD
+
+0.0
+
+0.0
+
+Fig. 7 ABCA1 modulates membrane ﬂuidity and Vimentin-mediated EMT in OSCC cells via cholesterol efﬂux. a Relative membrane cholesterol
+levels after overexpression of different EGFR isoforms. b Filipin staining was performed after ABCA1 was knocked down. c Total cholesterol
+contents after ABCA1 knockdown. d Membrane cholesterol levels were measured after ABCA1 knockdown. e Protein expression of Vimentin
+in HN6 and CAL27 cells treated with cholesterol and MβCD. f Effects of siABCA1 and cholesterol on the expression of Vimentin protein in HN6
+and CAL27 cells. Statistical signiﬁcance was assessed with Student’s t-test. *P < 0.05, **P < 0.01, ***P < 0.00 1
+
+gastric cancer have signiﬁcantly elevated plasma cholesterol levels
+compared to those with chronic superﬁcial gastritis.27 And like
+fatty acids, cholesterol not only modulates cellular functions by
+altering membrane ﬂuidity and rigidity but also affects cellular
+resistance to ferroptosis.28 In addition, long-term exposure to
+EGFR-TKIs in non-small cell lung cancer was shown to induce
+resistance characterized by the accumulation of cholesterol in the
+plasma membrane.29 Another research analyzing thirteen EGFRexpressing breast cancer cell lines for their response to EGFR-TKIs
+found that pharmacological depletion of cholesterol from lipid
+rafts decreases resistance to EGFR-TKI-induced growth inhibition.
+In our study, we observed that cetuximab-resistant OSCC cells
+accumulated cholesterol in the plasma membrane and were resensitized to EGFR-TKIs by membrane cholesterol inhibitors.
+Therefore, the targeting of cholesterol metabolism could potentially be a viable approach in cancer therapy, including targeting
+cholesterol synthesis, transport, or metabolites.30,31
+By comparing EGFR isoforms, we identiﬁed a pathway by which
+resistance to EGFR-TKIs develops in OSCC, namely, ABCA1mediated cholesterol efﬂux, elevating plasma membrane
+International Journal of Oral Science (2026)18:10
+
+cholesterol. To address the challenges associated with EGFR-TKI
+resistance, we developed an ASO that reduces membrane
+cholesterol, inhibits invasion and resistance, and acts synergistically with cetuximab to achieve superior tumor inhibition. This
+demonstrates the feasibility of targeting sQTLs in order to treat
+OSCC, offering signiﬁcant value for precision medicine in high-risk
+populations. However, similar to all drugs, oligonucleotide
+therapeutics carry the risk of causing unintended toxicities, which
+can be subdivided into hybridization-independent and
+hybridization-dependent effects, with the former group comprising the majority for ASOs. These toxicities stem either from the
+oligonucleotide chemistry itself, which impacts innate immunity,
+or from components of the delivery system, resulting in toxicities
+such as nephrotoxicity and hepatotoxicity.32 This is more evident
+in the so-called “ﬁrst-generation” ASOs (i.e., containing fully
+phosphorothioated backbones). Subsequent “second-generation”
+modiﬁcations, such as the incorporation of 2′-O-methoxyethyl
+groups, enhanced potency and in vivo stability relative to those of
+ﬁrst-generation ASOs, resulting in partial mitigation of certain
+toxicities associated with the phosphorothioate ASO class.33
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits. . .
+Ni et al.
+
+10
+Cetuximab/(μg/mL)
+
+a
+1
+
+0
+
+5
+
+10
+
+10
+
+20
+
+20
+
+50
+
+35
+
+50
+
+70
+HN6-R/CAL27-R
+
+Time/d
+
+HN6/CAL27
+
+b
+
+80
+
+80
+
+60
+40
+20
+
+60
+40
+20
+
+0
+
+0
+0
+
+10
+
+20
+
+30
+
+40
+
+50
+
+0
+
+100
+
+200
+
+300
+
+400
+
+Concentration of cetuximab/(μg/mL)
+
+Concentration of cetuximab/(μg/mL)
+
+CAL27
+
+CAL27-R
+
+100
+
+100
+
+80
+
+80
+
+Inhibition rate/%
+
+Inhibition rate/%
+
+IC50
+(Concentration of cetuximab/(μg/mL))
+
+100
+
+60
+40
+20
+
+10
+
+20
+
+30
+
+40
+
+Concentration of cetuximab/(μg/mL)
+
+50
+
+60
+40
+
+0
+
+100
+
+200
+
+300
+
+5
+
+HN6-R
+
+****
+
+0
+0
+
+70
+10
+
+HN6
+
+20
+
+0
+
+80
+
+0
+
+500
+
+400
+
+Concentration of cetuximab/(μg/mL)
+
+500
+
+IC50
+(Concentration of cetuximab/(μg/mL))
+
+100
+
+***
+
+90
+
+HN6-R
+
+Inhibition rate/%
+
+Inhibition rate/%
+
+HN6
+
+80
+
+70
+
+60
+10
+
+5
+
+0
+CAL27
+
+CAL27-R
+
+Fig. 8 Construction of cetuximab-resistant OSCC cell lines. a HN6 and CAL27 cells were exposed to cetuximab to construct cetuximabresistant HN6-R and CAL27-R cells. b The cell viability of HN6-R and CAL27-R cells was measured by CCK-8. Statistical signiﬁcance was assessed
+with Student’s t-test. ***P < 0.001, ****P < 0.0001
+
+Hybridization-dependent toxicities represent another major class
+of adverse effects, which include off-target effects arising from
+hybridization-mediated interactions with partially or fully complementary unintended RNA transcripts. Considering that the offtarget effects during splicing cannot currently be accurately
+predicted, some research efforts have shifted toward seeking
+strategies to reduce the off-target activity.34 When alpplying ASOs,
+the use of appropriate in silico methods for design, using shorter
+ASOs, mixed-chemistry ASOs, ASO combinations, or targeted
+mismatches can minimize off-target effects. Regarding the
+delivery methods, ASOs are more speciﬁc toward on-target
+splice-switching when delivered via free uptake and in vivo, in
+contrast to in vitro delivery.34,35
+There are certain limitations of this study, which are worth
+noting. First, the relatively small sample size reduced the
+statistical power of the sQLT and GWAS analysis, and the low
+frequency of the rs737540-T allele in European and American
+populations makes it difﬁcult to validate the ﬁndings for it in
+large independent public databases such as GTEx. It is thus
+essential to establish a genotype-alternative splicing database
+for normal oral epithelium tissues with a larger sample size in
+order to ﬁnd additional sQTLs and to conduct internal validation.
+Second, genetic variation exerts cell-type-speciﬁc regulation on
+gene transcription. However, our sQTL analysis used bulk oral
+epithelial tissue RNA-seq, preventing cell type-speciﬁc sQTL
+identiﬁcation. Future studies should use cell-type-resolved RNA-
+
+seq data for sQTL mapping. Third, the development of ASOs is
+not the primary focus of the study described here. Accordingly,
+the investigation was restricted to the use of computational
+simulation and NCBI BLAST analysis to assess the transcriptomewide speciﬁcity of candidate ASOs, in accordance with
+consensus recommendations.36 Thus, future research is needed
+to experimentally address the potential for ASOs to induce
+confounding effects.
+MATERIALS AND METHODS
+Patients and specimens
+The study has been approved by the Ethics Committee of Nanjing
+Medical University (Approval No. [2024]144). Written informed
+consent was obtained from all participating individuals. A total of
+1 044 patients diagnosed with OSCC were recruited from four
+hospitals in Jiangsu Province, including Jiangsu Provincial People’s
+Hospital, Nanjing Drum Tower Hospital, Jiangsu Provincial
+Stomatology Hospital, and Jiangsu Provincial Cancer Hospital.
+Concurrently, 3 199 cancer-free patients who participated in the
+region’s chronic disease screening program for routine physical
+examination during the same period were also recruited as
+controls. Blood samples were collected from the morning fasting
+venous blood of OSCC patients and controls. Tissue samples,
+speciﬁcally from individuals with newly diagnosed malignant
+tumors, were obtained during surgery. Both the tumor and
+International Journal of Oral Science (2026)18:10
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits. . .
+Ni et al.
+
+11
+
+***
+
+150
+Relative membrane
+cholesterol level/%
+
+100
+
+50
+
+*
+
+100
+
+50
+
+0
+
+0
+HN6
+
+b
+
+HN6-R
+
+CAL27 CAL27-R
+
+HN6-R
+
+***
+**
+
+**
+*
+
+150
+
+Control
+Cholesterol
+MECD
+
+100
+50
+0
+
+Relative cholesterol level/%
+
+Intracellular Plasma membrane
+
+c
+
+200
+150
+
+ns
+
+***
+***
+
+*
+
+MECD
+
+50
+0
+Intracellular Plasma membrane
+CAL27-R
+ns
+
+***
+
+**
+***
+*** ****
+
+150
+
+***
+
+150
+
+Cell viability/%
+
+*
+100
+50
+
+***
+100
+
+50
+
+st
+
+on
+
+er
+
+tro
+
+l
+
+D
+
+D
+
+C
+
+d
+
+HN6-R
+
+CAL27-R
+
+**
+
+**
+
+***
+***
+**** ****
+
+***
+
+***
+*** ****
+
+150
+
+**
+
+100
+
+50
+
+0
+
+Cell viability/%
+
+150
+
+**
+
+100
+
+50
+
+SO
+
+O
+ol
+
++A
+
+ol
+
+le
+
+st
+
+er
+
+tro
+on
+C
+
+er
+
+ho
+
+st
+
+er
+C
+
+ho
+
+le
+
+st
+
+C
+
+C
+
+SO
+
+O
+ol
+
++A
+
+ol
+
+ho
+
+C
+
+le
+
+st
+
+er
+
+tro
+on
+
+AS
+
+l
+
+l
+
+0
+AS
+
+Cell viability/%
+
+C
+
+C
+
+ho
+
+ho
+
+le
+
+le
+
+st
+
+st
+
+C
+
+er
+
+ol
+
+ho
+
+M
+EC
+
++M
+EC
+
+l
+
+ol
+er
+
+tro
+
+st
+
+on
+
+le
+
+C
+
+ho
+C
+
+ol
+M
+E
+er
+C
+D
+ol
++M
+EC
+D
+
+0
+
+0
+
+le
+
+Cell viability/%
+
+***
+
+**
+
+Cholesterol
+
+100
+
+HN6-R
+ns
+200
+
+Control
+
+le
+
+Relative cholesterol level/%
+
+200
+
+CAL27-R
+
+ho
+
+Relative membrane
+cholesterol level/%
+
+150
+
+C
+
+a
+
+Fig. 9 ASO counteracts cholesterol-induced cetuximab resistance. a Relative membrane cholesterol level in HN6, CAL27, HN6-R and CAL27-R
+cells. b Relative intracellular and plasma membrane levels of cholesterol in HN6-R and CAL27-R cells treated with 2.5 mmol/L MβCD or
+10 µmol/L cholesterol. c After 50 µg/mL cetuximab was added, cells were treated with 2.5 mmol/L MβCD, 10 µmol/L cholesterol or 2.5 mmol/L
+MβCD + 10 µmol/L cholesterol for 12 h, cell viability was measured by CCK-8. d After 50 µg/mL cetuximab was added, cells were treated with
+20 µLpermol ASO, 10 µmol/L cholesterol or 20 µLpermol ASO + 10 µmol/L cholesterol for 12 h, cell viability was measured by CCK-8. Statistical
+signiﬁcance was assessed with Student’s t-test. “ns” P > 0.05, *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.000 1
+
+International Journal of Oral Science (2026)18:10
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits. . .
+Ni et al.
+
+12
+OSCC cell
+E5
+
+TARDBP
+
+P
+RD
+TA
+
+BP
+
+Mut
+
+P
+
+DB
+
+Degradation
+
+R
+TA
+
+rs737540-C
+
+rs737540-T
+
+Truncated isoform
+
+Full-length isoform
+
+E3 E5
+
+E3 E4 E5
+
+Binding
+
+EG
+FR
+-0 0
+1
+
+40
+DB
+
+[C
+
+Wild
+
+R
+TA
+
+]
+
+rs737540
+
+[T
+]
+
+Exon6
+
+75
+
+Exon5
+
+73
+
+Exon4
+
+E4
+
+Exon3
+
+rs
+
+Exon2
+
+Binding
+
+P
+ABCA1
+ABC Phosphorylation
+A1
+ABC
+A1
+ub
+Ubiquitination
+
+Degradation
+
+A1
+
+ub
+
+C
+
+ABCA1 ub
+Ubiquitination
+ub
+
+AB
+
+Membrane
+cholesterol
+
+Binding
+
+EGFR-004
+
+P
+
+EGFR-001
+P
+
+P
+
+Efflux
+
+Phosphorylation
+
+EGFR-004
+Vimentin
+EMT
+Drug
+combination
+Low
+
+EMT
+Drug resistance
+
+High
+OSCC risk
+
+Cetuximab ASO(rs737540-T)
+
+Fig. 10 Schematic illustration of the function and mechanism of the rs737540 in OSCC risk (By Figdraw). Compared with the rs737540-C allele,
+the risk rs737540-T allele promotes the inclusion of exon 4 of EGFR mediated by TARDBP to increase the expression of the full-length EGFR
+isoform (EGFR-001) and decrease the expression level of the truncated EGFR isoform (EGFR-004). Compared with the EGFR-004 subtype without
+exon 4, EGFR-001 was more able to inhibit ABCA1 ubiquitination and degradation by inhibiting EGFR phosphorylation, thus promoting OSCC
+cell proliferation, which provided functional evidence supporting our ﬁndings in a large population that rs737540-T contributes to increased
+OSCC risk. Meanwhile, ABCA1 can affect membrane ﬂuidity by regulating membrane cholesterol levels. In addition, ASO targeting rs737540-T
+showed a signiﬁcant tumor suppressor effect. The combination of ASO and Cetuximab shows broad prospects
+
+adjacent normal tissues were subjected to rigorous pathological
+examination by two independent pathologists to ensure that each
+tumor sample contained >70% tumor cells and that the adjacent
+normal tissue was devoid of tumor cells.
+Genotype data and RNA-seq data processing
+DNA Genotyping of peripheral blood samples was conducted
+using the Illumina Global Screening Array (GSA). Genotyped and
+imputed SNP data were ﬁltered with standard quality control
+criteria using PLINK (v1.9): genotyping rate >0.95, Hardy‒Weinberg
+equilibrium P-value > 1 × 10−6, and minor allele frequency (MAF) >
+0.05. Our analysis focused speciﬁcally on autosomal chromosomal
+variants.
+RNA-seq and its quality control procedures have been described
+in a prior publication.37 In summary, total RNA was extracted from
+samples following rigorous quality and quantity assessments.
+Transcriptome sequencing was carried out on the Illumina HiSeq
+1500 platform. The resulting RNA-seq FASTQ data were cleansed
+using FASTQC and then aligned to the GENCODE (v.19) genome
+assembly with STAR (v.2.5.3a). Quantiﬁcation was performed using
+RSEM (v.1.3.0), expressing transcripts as transcripts per million
+(TPM). Following stringent quality control, RNA-seq data from 81
+individuals were selected for analysis of differentially expressed
+genes. For further sQTL analysis, DNA genotyping and RNA-seq
+data from 67 individuals of Chinese ancestry were included. The
+baseline characteristics of the 67 participants are summarized in
+Supplementary Table S3.
+
+sQTL mapping and association analysis between sQTLs and OSCC
+The identiﬁcation of sQTLs was achieved through the utilization of
+THISTLE, a transcript-level mapping method. Standard quality
+control measures were implemented on TPM (transcripts per
+million) values across all transcripts, adhering to the requirements
+of THISTLE.38 Subsequently, we adjusted the isoform-level
+transcriptional abundance for factors identiﬁed by VariancePartition and PEER (probabilistic estimation of expression residuals)
+factors.39,40 As outlined in the GTEx study, the number of PEER
+factors used for adjustment was determined based on the sample
+size of the dataset, with 15 factors applied for datasets with
+n < 150 samples.6
+Our analysis focused on genes with multiple isoforms,
+speciﬁcally those with at least one isoform exhibiting differential
+expression in OSCC tissue compared with adjacent normal tissue (|
+log2FC|> 1, FDR < 0.05). The search for cis-sQTLs was restricted to
+SNPs located within 1 Kb of each gene on either side. Linear
+regression analysis was employed to detect isoform-eQTLs,
+adjusting for age, sex, and the ﬁrst ﬁve principal components
+(PCs) of genetic ancestry.
+The permute 1000 command in THISTLE was used to calculate
+the empirical P-value of each gene. To account for multiple
+testing, we applied the Benjamini‒Hochberg method to calculate
+gene-level false discovery rates (FDRs) using the empirical P-values
+of each gene. An FDR threshold of <0.1 was set to identify
+signiﬁcant sQTL genes (sGenes). For variant–gene pair identiﬁcation, we utilized the empirical P-value closest to the 0.1 FDR
+International Journal of Oral Science (2026)18:10
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits. . .
+Ni et al.
+
+13
+threshold to establish a nominal P-value threshold for each gene
+based on beta distribution parameters derived from permutations.
+Speciﬁcally, the nominal P-value threshold was calculated as
+F−1(pt), where F−1 represents the inverse cumulative distribution
+function.41 Variant-intron pairs with P-values below this threshold
+were considered signiﬁcant for each gene.
+To gain insights into the functional signiﬁcance of sQTLs, we
+annotated the cis-sQTL SNPs utilizing annotated data from diverse
+biological databases, including SnpEff,42 the Roadmap Epigenomics Mapping Consortium (REMC),43 and POSTAR3.44
+To investigate the potential link between sQTL SNPs and OSCC
+risk, we conducted a case‒control study. Using PLINK (1.9), we
+performed a logistic regression analysis, adjusting for variables
+such as age, sex, and the ﬁrst ﬁve principal components (PCs).
+Subsequently, we selected the most signiﬁcant risk locus within
+linkage disequilibrium (LD) blocks (r2 ≥ 0.8) for further validation in
+both population-based and experimental settings.
+Cell lines
+Human OSCC cell lines (CAL27, HN6 and HN4) and human oral
+mucosal keratinocytes (HOKs) were obtained from the cell library
+of the Shanghai Institutes for Biological Sciences, Chinese
+Academy of Sciences. The cell lines were cultured in DMEM
+supplemented with 10% fetal bovine serum (FBS) and 1%
+antibiotics (penicillin/streptomycin) at 37 °C with 5% CO2. All cell
+lines tested negative for mycoplasma contamination.
+Reverse transcription-quantitative polymerase chain reaction (RT‒
+qPCR)
+Total RNA was extracted from OSCC cell lines with TRIzol reagent
+(Sigma, USA). The RNA was reverse transcribed with a PrimeScript
+RT reagent kit (TaKaRa, Japan). A SYBR Premix Ex Taq Kit (Takara,
+Japan) was used to conduct real-time PCR experiments on an ABI
+QuantStudio7 quantitative PCR instrument (ABI, USA). The means
+of relative quantiﬁcation (2−ΔΔCt method) were used to calculate
+the fold change. Primer sequences are listed in Supplementary
+Table S4.
+Minigene splicing assay
+CAL27 and HN6 cells were transfected with allele-speciﬁc EGFR
+minigene plasmids. Total RNA was isolated with TRIzol reagent
+and reverse transcribed. To detect splicing alterations, minigenespeciﬁc cDNA was ampliﬁed by PCR and separated on 2% agarose
+gel electrophoresis. The ampliﬁed minigene-speciﬁc cDNA was
+quantitatively detected by RT‒qPCR.
+Construction of plasmids and siRNAs
+EGFR minigenes containing exon 3 to exon 5 fragments with
+rs737540-C or -T alleles were subcloned into pcDNA3.1(-)
+(Genechem, Shanghai).
+The cDNAs of the EGFR-001 (ENST00000275493) and EGFR-004
+(ENST00000455089) were subcloned into the pcDNA3.1(-) vector
+(GeneChem, Shanghai).
+Small interfering RNAs (siRNAs) targeting TARDBP and ABCA1
+and a nontargeting siRNA control were purchased from RiboBio
+(China). For transient transfections, jetPRIME® DNA & siRNA
+Transfection Reagent (Polyplus, France) was used following the
+manufacturer’s instructions. The siRNA sequences are listed in
+Supplementary Table S4.
+RNA immunoprecipitation (RIP) assay
+Transfected cells were washed twice with ice-cold PBS and then
+lysed in ice-cold wash buffer. Cell lysis was performed in cold wash
+buffer (1× PBS, 0.5% SDS, 0.5% NP-40 and 0.5% sodium
+deoxycholate) supplemented with a 400 U/mL RNase inhibitor
+(Takara, Japan) and protease inhibitor cocktail (Bimake, China) and
+incubated on ice for 30 min. RQ1 RNase-Free DNase (Promega,
+USA) was added to a ﬁnal concentration of 0.1 U/μL, and
+International Journal of Oral Science (2026)18:10
+
+incubated in a heat block for 30 min at 37 °C. Then, the mixture
+was vibrated vigorously and centrifuged (13 000 × g at 4 °C,
+15 min) to remove cell debris.
+For immunoprecipitation, the supernatant was incubated overnight at 4 °C with 6 μg TARDBP antibody (Proteintech, China) or
+control IgG antibody (ABclonal, China). After incubation, the beads
+were washed twice with RIP wash buffer. The RNA was puriﬁed
+using phenol:chloroform:isopentyl alcohol (25:24:1, pH<5). Coprecipitated RNAs were detected by qPCR (ABI QuantStudio 5) using
+probes targeting TARDBP at rs737540.
+RNA pull-down assay
+RNA pull-down assay was performed using a PureBinding™ RNA‒
+Protein pull-down Kit (GENESEED, China). A biotinylated fragment
+containing 1 001 bp at the rs737540 site was commercially
+synthesized. Then, biotinylated RNA (50 pmol) was incubated with
+cellular protein extracts from CAL27 and HN6 cells and 50 μL of
+streptavidin magnetic beads. The beads bound to the proteins
+were washed three times with the wash buffer. Furthermore, 50 µL
+of capture buffer and loading buffer were added, and the reaction
+was performed at 100 °C for 10 min for protein capture. The
+samples were stored at −80 °C until use for western blotting.
+Western blotting
+Radioimmunoprecipitation assay (RIPA) lysis buffer (Beyotime,
+China) was used for total protein extraction. Proteins of varying
+molecular weights were separated using SDS–PAGE gels ranging
+from 8% to 12% and transferred to PVDF membranes (Merck
+Millipore, Germany). Membranes were immersed in 10% skim milk
+for 2 h, followed by an incubated with primary antibodies
+overnight at 4 °C, as indicated in Supplementary Table S5. After
+incubation with a secondary antibody at room temperature for
+1 h, signals were visualized using the High-sig ECL Western
+Blotting Substrate (Tanon, Shanghai, China).
+Construction of ASO
+Synthesized by QianMoBio Co., Ltd (Nanjing, China), the secondgeneration ASO targeting rs737540 was designed as a 20-mer
+centered on the SNP locus (±10-nt ﬂanking sequence). Its
+phosphorothioate backbone and gapmer architecture (2’-MOEmodiﬁed wings with central DNA gap) confer enhanced stability
+and speciﬁcity, with unique target validation conﬁrmed by
+comprehensive BLAST analysis (NCBI) against the reference
+genome. The ASO sequence is provided in Supplementary Table
+S4.
+Calcein/PI cell viability assay
+Transfected cells were inoculated into 96-well plates at appropriate densities. After 24 h of culture, 100 μL of 1% cetuximab was
+added to each well. Subsequently, after 24 to 72 h of further
+culture, 100 μL of calcein AM/PI detection solution was added to
+each well, and the plates were incubated in a dark environment at
+37 °C for 30 min. The resulting staining effect was then observed
+under a ﬂuorescence microscope.
+Animal Experiment
+All experimental procedures were approved by the Animal Ethics
+and Welfare Committee of Nanjing Medical University. BALB/c
+nude mice (4–6 weeks old, female) were purchased and raised at
+the Animal Core Facility of Nanjing Medical University. The mice in
+each cage were randomly assigned to control or treatment
+groups. All animal experiments are conducted in accordance with
+appropriate ethical standards and national guidelines. EGFR-001,
+EGFR-004, or Control cells were suspended in sterile PBS and
+injected subcutaneously into the armpits of ﬁve mice. After four
+weeks, all mice were euthanized and tumor volume was
+measured, tumor volume (mm3) = width (mm2) × length (mm)/
+2. Tumors were collected for IHC staining.
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits. . .
+Ni et al.
+
+14
+Immunohistochemistry (IHC)
+The sections were ﬁxed with 4% paraformaldehyde at room
+temperature for 24 h, then dehydrated in a gradient ethanol
+series and embedded in parafﬁn. After dewaxing and hydration,
+antigen repair was performed by heating citrate buffer at 95 °C
+(pH 6.0) for 20 min. Then 3% hydrogen peroxide was added for
+25 min to remove endogenous peroxidase. The tissue was
+incubated with goat serum at room temperature for 30 min,
+and then mixed with anti-ABCA1 (DF8233, Afﬁnity Biosciences),
+anti-Ki67 (27309-1-AP, Proteintech), anti-EGFR (AF6043, Afﬁnity
+Biosciences), and anti-pEGFR (AF3048, Afﬁnity Biosciences)
+antibodies were incubated at 4°C overnight. After rinsing with
+PBS, the slices were incubated with biotin secondary antibody at
+room temperature for 30 min and then incubated with avidinbiotin complex (ABC) reagent for another 30 min. The antigenantibody complex was colored using DAB substrate and was
+restained with hematoxylin. Finally, the slices are dehydrated,
+transparent, and sealed, then viewed and photographed under
+an optical microscope.
+In vitro cell proliferation assays
+Colony formation and CCK-8 assays were performed to detect the
+proliferative ability of the cells. For the colony formation assay, the
+transfected cells were cultured in 6-well cell culture plates at a
+density of 1 000 cellsperwell and incubated in complete medium
+at 37 °C. After 7-10 days, the cells were washed with PBS three
+times, ﬁxed with 100% methanol and stained with crystal violet
+(Solarbio, China) at room temperature for 30 min. The number of
+colonies in each well was counted. Finally, the average value of
+three repeated data points was calculated.
+For the CCK-8 assay, the transfected cells were cultured in 96well plates at a density of approximately 3 000 cells per well for 12,
+24, and 36 h. At each time point, CCK-8 solution (GLPBIO, USA) was
+added to each well, and the absorbance at 450 nm was measured
+by a microplate reader. Finally, the average value of three
+repeated data points was calculated.
+In vitro cell migration and invasion assays
+For the migration assay, a wound healing assay was performed.
+The transfected cells were cultured in a six-well plate until the
+density reached 90%–100%. A sterile 200 µL yellow pipette tip was
+gently scratched vertically through the center of the well. Images
+were taken with the same microscope at 0 and 24 days
+postwounding. The wound healing rate was analyzed by ImageJ.
+For the invasion assay, the transfected cells were resuspended
+adequately in serum-free DMEM. Transwell chambers (Corning,
+USA) with 100 μL of Matrigel at the bottom surface were placed on
+a 24-well plate for the invasion assay. The Matrigel was composed
+of Matrigel Basement Membrane Matrix (Corning) and DMEM at a
+ratio of 1:9. DMEM containing 15% fetal bovine serum was added
+to the lower chamber, and a transfected cell suspension (density
+of 1 × 105) was inoculated into the upper chamber. After
+incubation for 24–48 h, the cells on the bottom membrane were
+ﬁxed with paraformaldehyde and then stained with 0.1% crystal
+violet for 20 min. Images of the visual ﬁelds were randomly taken
+for further analysis.
+Co-immunoprecipitation (Co-IP) assay
+The Co-IP procedure was performed following the manufacturer’s
+instructions using an IP/Co-IP Kit (Elabscience, China). Initially,
+1 mL of cell lysate was used to lyse approximately 1 × 107 OSCC
+cells. Afterward, 500 μL of IP antibody diluent was bound to
+Protein A/G magnetic beads at 37 °C for 30 min. Subsequently, the
+antigen/antibody complex was incubated with 1 mL of proteinrich cellular lysates at 4 °C for 2 h. The magnetic beads were then
+thoroughly washed 4 times with PBST buffer, and the immunoprecipitated complexes were separated from the beads for further
+analysis via western blotting.
+
+Ubiquitination Assay
+Cultured cells were treated with 20 μmol/L MG132 (HY-13259,
+MCE, USA) for 6 h, followed by lysis in IP lysis buffer supplemented
+with protease and phosphatase inhibitors on ice for 30 min. The
+lysates were then incubated overnight at 4 °C with either an antiABCA1 antibody (DF8233, Afﬁnity Biosciences) or IgG (30000-0-AP,
+Proteintech) with constant rotation. Protein A/G magnetic beads
+were subsequently added to the mixture and incubated at 4 °C for
+2 h. The beads were then boiled in SDS loading buffer and
+subjected to western blotting analysis. An anti-ubiquitin antibody
+(#3936, Cell Signaling Technology) was used to detect the
+ubiquitination of ABCA1.
+Quantiﬁcation of plasma membrane cholesterol
+The total cholesterol in the cells was extracted using a methanol/
+chloroform mixture (1:2, v/v) under ultrasonic treatment. Following extraction, cholesterol levels were quantiﬁed using the Amplex
+Red Cholesterol Detection Kit. Intracellular cholesterol levels were
+assessed after treatment with cholesterol oxidase. The cholesterol
+level in the cell membrane was calculated by subtracting the
+intracellular cholesterol level from the total cellular
+cholesterol level.
+Cell membrane ﬂuidity quantiﬁcation
+According to the manufacturer’s protocol (Membrane Fluidity Kit,
+Abcam), membrane ﬂuidity was measured by ﬂow cytometry
+using a ﬂuorescent labeling method. HN6 and CAL27 cells were
+incubated with 2 µmol/L PDA and 0.08% Pluronic F-127 for 1 h.
+PDA ﬂuorescence was assessed by exciting the samples at 350 nm
+and collecting emission readings at 400 nm (for monomer) and
+470 nm (for excimer). The relative membrane ﬂuidity was
+determined as the ratio of excimer ﬂuorescence to monomer
+ﬂuorescence.
+Filipin Staining
+According to the manufacturer’s protocol (Filipin III, MedChem
+Express), the cells were ﬁxed for 10 min, washed with TBST, and
+incubated with Filipin III (50 μg/mL in TBS) at room temperature
+for 1 h away from light. After washing with TBST, the cover glass
+was separated and installed in an aqueous sealer. Images were
+acquired using ﬂuorescence microscopy.
+Statistical analysis
+Data are presented as mean ± SD. Differences between two
+groups and among three or more groups were assessed using
+two-tailed Student’s t-tests and analysis of variance (ANOVA),
+respectively. For analysis involving multiple comparisons, we used
+the Benjamini-Hochberg method to adjust the P-values to control
+the false discovery rate. Signiﬁcance levels: ns for no signiﬁcant
+difference, * for P < 0.05, ** for P < 0.01, *** for P < 0.001, **** for
+P < 0.000 1). All statistical analysis were performed using R (version
+4.1.0). P < 0.05 was considered to indicate statistical signiﬁcance.
+
+DATA AVAILABILITY
+The datasets used during the current study are available from the corresponding
+author on reasonable request.
+
+ACKNOWLEDGEMENTS
+We thank Yuzhuo Wang and Erbao Zhang for their expertise and insightful advice.
+We are grateful for their support, which has enabled us to conduct this research. We
+are profoundly grateful to all those who contributed to this work and helped us
+achieve our research goals.
+
+International Journal of Oral Science (2026)18:10
+
+Antisense oligonucleotide targeting TARDBP-EGFR splicing axis inhibits. . .
+Ni et al.
+
+15
+AUTHOR CONTRIBUTIONS
+N.N. conceived the experiments and drafted the manuscript. M.W. conducted the
+experiments and drafted the manuscript. Z.Y., L.Z., and J.C. analyzed the data and
+helped write the manuscript. Q.D., P.L. and C.G. collected the specimens. H.Z. and Y.L.
+helped review the work. HY designed the study and supervised the project.
+
+FUNDING
+The work was supported by funding from the National Natural Science Foundation of
+China (81672678), the Key Project of Health Commission of Jiangsu Province
+(ZDB202001), the Project of Health Commission of Jiangsu Province (H2019034), and
+the Priority Academic Program Development of Jiangsu Higher Education Institutions
+(PAPD, 2018–87).
+
+ADDITIONAL INFORMATION
+Supplementary information The online version contains supplementary material
+available at https://doi.org/10.1038/s41368-025-00402-7.
+Competing interests: The authors declare no competing interests.
+
+REFERENCES
+1. Tan, Y. et al. Oral squamous cell carcinomas: state of the ﬁeld and emerging
+directions. Int J. Oral. Sci. 15, 44 (2023).
+2. Abou Faycal, C., Gazzeri, S. & Eymin, B. RNA splicing, cell signaling, and response
+to therapies. Curr. Opin. Oncol. 28, 58–64 (2016).
+3. Wright, C. J., Smith, C. W. J. & Jiggins, C. D. Alternative splicing as a source of
+phenotypic diversity. Nat. Rev. Genet. 23, 697–710 (2022).
+4. Kahles, A. et al. Comprehensive analysis of alternative splicing across tumors from
+8,705 patients. Cancer Cell 34, 211–224.e216 (2018).
+5. Bradley, R. K. & Anczukow, O. RNA splicing dysregulation and the hallmarks of
+cancer. Nat. Rev. Cancer 23, 135–155 (2023).
+6. Consortium, G. T. The GTEx Consortium atlas of genetic regulatory effects across
+human tissues. Science 369, 1318–1330 (2020).
+7. Zhang, M. et al. Genetic control of alternative splicing and its distinct role in
+colorectal cancer mechanisms. Gastroenterology 165, 1151–1167 (2023).
+8. Wang, Y. et al. Integrative splicing-quantitative-trait-locus analysis reveals risk loci
+for non-small-cell lung cancer. Am. J. Hum. Genet 110, 1574–1589 (2023).
+9. Byeon, H. K., Ku, M. & Yang, J. Beyond EGFR inhibition: multilateral combat strategies
+to stop the progression of head and neck cancer. Exp. Mol. Med. 51, 1–14 (2019).
+10. Ciardiello, F. & Tortora, G. EGFR antagonists in cancer treatment. N. Engl. J. Med.
+358, 1160–1174 (2008).
+11. Johnson, D. E. et al. Head and neck squamous cell carcinoma. Nat. Rev. Dis. Prim.
+6, 92 (2020).
+12. Rampias, T. et al. RAS/PI3K crosstalk and cetuximab resistance in head and neck
+squamous cell carcinoma. Clin. Cancer Res. 20, 2933–2946 (2014).
+13. Maemondo, M. et al. Geﬁtinib or chemotherapy for non-small-cell lung cancer
+with mutated EGFR. N. Engl. J. Med. 362, 2380–2388 (2010).
+14. Paik, P. K. et al. Tepotinib in non-small-cell lung cancer with MET Exon 14 skipping mutations. N. Engl. J. Med. 383, 931–943 (2020).
+15. Nomakuchi, T. T., Rigo, F., Aznarez, I. & Krainer, A. R. Antisense oligonucleotidedirected inhibition of nonsense-mediated mRNA decay. Nat. Biotechnol. 34,
+164–166 (2016).
+16. Dewaele, M. et al. Antisense oligonucleotide-mediated MDM4 exon 6 skipping
+impairs tumor growth. J. Clin. Invest 126, 68–84 (2016).
+17. Dong, Y. S. et al. Unexpected requirement for a binding partner of the syntaxin
+family in phagocytosis by murine testicular Sertoli cells. Cell Death Differ. 23,
+787–800 (2016).
+18. Lei, K. et al. Cancer-cell stiffening via cholesterol depletion enhances adoptive
+T-cell immunotherapy. Nat. Biomed. Eng. 5, 1411–1425 (2021).
+19. Consortium, G. T. et al. Genetic effects on gene expression across human tissues.
+Nature 550, 204–213 (2017).
+20. Morley, M. et al. Genetic analysis of genome-wide variation in human gene
+expression. Nature 430, 743–747 (2004).
+21. Yao, D. W., O’Connor, L. J., Price, A. L. & Gusev, A. Quantifying genetic effects on
+disease mediated by assayed gene expression levels. Nat. Genet 52, 626–633 (2020).
+22. Pavlides, J. M. et al. Predicting gene targets from integrative analyses of summary data
+from GWAS and eQTL studies for 28 human complex traits. Genome Med. 8, 84 (2016).
+
+International Journal of Oral Science (2026)18:10
+
+23. Walker, R. L. et al. Genetic control of expression and splicing in developing
+human brain informs disease mechanisms. Cell 181, 745 (2020).
+24. Li, Y. I. et al. RNA splicing is a primary link between genetic variation and disease.
+Science 352, 600–604 (2016).
+25. Xiao, M. et al. Functional signiﬁcance of cholesterol metabolism in cancer: from
+threat to treatment. Exp. Mol. Med 55, 1982–1995 (2023).
+26. Yue, S. et al. Cholesteryl ester accumulation induced by PTEN loss and PI3K/AKT
+activation underlies human prostate cancer aggressiveness. Cell Metab. 19,
+393–406 (2014).
+27. Du, L. et al. Metabolomic proﬁling of plasma reveals potential biomarkers for
+screening and early diagnosis of gastric cancer and precancerous stages. MedComm – Oncol. 2, e32 (2023).
+28. Du, A. et al. Fatty acids in cancer: Metabolic functions and potential treatment.
+MedComm – Oncol. 2, e25 (2023).
+29. Pan, Z. et al. Cholesterol promotes EGFR-TKIs resistance in NSCLC by inducing
+EGFR/Src/Erk/SP1 signaling-mediated ERRalpha re-expression. Mol. Cancer 21, 77
+(2022).
+30. Kuzu, O. F., Noory, M. A. & Robertson, G. P. The role of cholesterol in cancer.
+Cancer Res 76, 2063–2070 (2016).
+31. Liu, X., Lv, M., Zhang, W. & Zhan, Q. Dysregulation of cholesterol metabolism in
+cancer progression. Oncogene 42, 3289–3302 (2023).
+32. Lindow, M. et al. Assessing unintended hybridization-induced biological effects
+of oligonucleotides. Nat. Biotechnol. 30, 920–923 (2012).
+33. Kamola, P. J. et al. In silico and in vitro evaluation of exonic and intronic off-target
+effects form a critical element of therapeutic ASO gapmer optimization. Nucleic
+Acids Res. 43, 8638–8650 (2015).
+34. Scharner, J. et al. Hybridization-mediated off-target effects of splice-switching
+antisense oligonucleotides. Nucleic Acids Res 48, 802–816 (2020).
+35. Crooke, S. T., Wang, S., Vickers, T. A., Shen, W. & Liang, X. H. Cellular uptake and
+trafﬁcking of antisense oligonucleotides. Nat. Biotechnol. 35, 230–237 (2017).
+36. Gagnon, K. T. & Corey, D. R. Guidelines for experiments using antisense Oligonucleotides and double-stranded RNAs. Nucleic Acid Ther. 29, 116–122
+(2019).
+37. Li, Y. et al. Comprehensive analysis of circRNA expression pattern and circRNAmiRNA-mRNA network in oral squamous cell carcinoma. Oral. Oncol. 121, 105437
+(2021).
+38. Qi, T. et al. Genetic control of RNA splicing and its distinct role in complex trait
+variation. Nat. Genet. 54, 1355–1363 (2022).
+39. Hoffman, G. E. & Schadt, E. E. variancePartition: interpreting drivers of variation in
+complex gene expression studies. BMC Bioinforma. 17, 483 (2016).
+40. Stegle, O., Parts, L., Piipari, M., Winn, J. & Durbin, R. Using probabilistic estimation
+of expression residuals (PEER) to obtain increased power and interpretability of
+gene expression analyses. Nat. Protoc. 7, 500–507 (2012).
+41. Ongen, H., Buil, A., Brown, A. A., Dermitzakis, E. T. & Delaneau, O. Fast and efﬁcient
+QTL mapper for thousands of molecular phenotypes. Bioinformatics 32,
+1479–1485 (2016).
+42. Cingolani, P. et al. A program for annotating and predicting the effects of single
+nucleotide polymorphisms, SnpEff: SNPs in the genome of Drosophila melanogaster strain w1118; iso-2; iso-3. Fly 6, 80–92 (2012).
+43. Bernstein, B. E. et al. The NIH Roadmap Epigenomics Mapping Consortium. Nat.
+Biotechnol. 28, 1045–1048 (2010).
+44. Zhao, W. et al. POSTAR3: an updated platform for exploring post-transcriptional
+regulation coordinated by RNA-binding proteins. Nucleic Acids Res. 50,
+D287–D294 (2022).
+
+Open Access This article is licensed under a Creative Commons
+Attribution 4.0 International License, which permits use, sharing,
+adaptation, distribution and reproduction in any medium or format, as long as you give
+appropriate credit to the original author(s) and the source, provide a link to the Creative
+Commons licence, and indicate if changes were made. The images or other third party
+material in this article are included in the article’s Creative Commons licence, unless
+indicated otherwise in a credit line to the material. If material is not included in the
+article’s Creative Commons licence and your intended use is not permitted by statutory
+regulation or exceeds the permitted use, you will need to obtain permission directly
+from the copyright holder. To view a copy of this licence, visit http://
+creativecommons.org/licenses/by/4.0/.
+
+© The Author(s) 2026, modiﬁed publication 2026
+
+

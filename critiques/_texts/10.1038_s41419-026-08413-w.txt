@@ -1,0 +1,1503 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 41617683），MEDLINE 只收录期刊论文
+# TITLE: Cancer-associated fibroblasts (CAFs) derived from MFAP2 promote CRC proliferation and metastasis while suppressing CD8&lt;sup&gt;+&lt;/sup&gt; T cell-mediated antitumor immunity.
+# JOURNAL: Cell death & disease (2026)
+# DOI: 10.1038/s41419-026-08413-w
+# AFFILIATIONS: General Clinical Research Center, Nanjing First Hospital, Nanjing Medical University, Nanjing, 210006, P.R. China. | General Clinical Research Center, Nanjing First Hospital, Nanjing Medical University, Nanjing, 210006, P.R. China. [email-redacted]. | School of Basic Medicine and Clinical Pharmacy, China Pharmaceutical University, Nanjing, 211198, P.R. China. [email-redacted]. | Department of Pharmacy, Nanjing First Hospital, Nanjing Medical University, Nanjing, 210006, P.R. China. [email-redacted]. | School of Basic Medicine and Clinical Pharmacy, China Pharmaceutical University, Nanjing, 211198, P.R. China. [email-redacted].
+# MATCHED: 李涛(南京医科大学附属南京医院（南京市第一医院）/中心实验室,high); 杜前明(南京医科大学附属南京医院（南京市第一医院）/中心实验室,high); 刘超(南京医科大学附属南京医院（南京市第一医院）/药学部,high)
+
+www.nature.com/cddis
+
+ARTICLE
+
+OPEN
+
+Cancer-associated ﬁbroblasts (CAFs) derived from MFAP2
+promote CRC proliferation and metastasis while suppressing
+CD8+ T cell-mediated antitumor immunity
+✉
+✉
+Xu Zhang1,8, Yuxiang Fei2,8 , Chunqi Xie3,8, Tao Li4, Ben Niu3, Zihao Yang3, Mengwei Song3, Fanjun Meng5, Hongting Diao6 ,
+7✉
+4,5 ✉
+2,5 ✉
+Jing Ji , Qianming Du
+and Chao Liu
+© The Author(s) 2026
+
+1234567890();,:
+
+Colorectal cancer (CRC) ranks among the most prevalent malignancies of the digestive system, with the intricate tumor immune
+microenvironment (TIME) emerging as a key determinant of poor prognosis. Cancer-associated ﬁbroblasts (CAFs), a central
+constituent of the tumor microenvironment, critically inﬂuence tumorigenesis and progression by orchestrating
+immunosuppression through cytokine secretion and other mechanisms. This study investigates the multifaceted interplay between
+CAFs and the immune system to identify novel therapeutic targets and improve prognostic outcomes for CRC patients. Through
+comprehensive analyses of clinical samples and public database data, we identiﬁed elevated MFAP2 expression in both CRC tissues
+and ﬁbroblasts. Mechanistically, we established that CAFs-derived MFAP2 interacts with integrin β8 (ITGB8) on cancer cell surfaces,
+activating the integrin-FAK-ERK1/2 signaling cascade to drive CRC progression. Furthermore, ERK1/2 phosphorylates and activates
+the transcription factor ETS2, which upregulates the expression of CYP27A1, an enzyme that modulates lipid metabolism and
+suppresses CD8+ T cell function via liver X receptor beta (LXRβ) signaling. These ﬁndings elucidate a novel MFAP2-ITGB8-FAK-ERK1/
+2-ETS2-CYP27A1-LXRβ signaling axis, signiﬁcantly activated by CAFs-derived MFAP2 in both in vitro and in vivo models,
+contributing to immune exhaustion and tumor progression. This axis offers signiﬁcant therapeutic and prognostic potential for CRC,
+providing critical insights into CAF-mediated immune modulation and paving the way for targeted immunotherapeutic strategies.
+Cell Death and Disease (2026)17:159 ; https://doi.org/10.1038/s41419-026-08413-w
+
+INTRODUCTION
+Colorectal cancer (CRC) is the third most commonly diagnosed
+cancer worldwide and the second leading cause of cancer-related
+mortality [1]. The development of CRC is primarily associated with
+lifestyle factors such as smoking, unhealthy diet, excessive alcohol
+consumption, obesity, and physical inactivity [2]. Data suggest that
+by 2040, the global incidence of CRC will increase by 3.2 million new
+cases, and mortality will rise by 1.6 million deaths, signiﬁcantly
+contributing to the growing healthcare burden worldwide [3].
+Despite signiﬁcant advancements in surgical treatment, immunotherapy, radiation therapy, and pharmacotherapy, the improvement in the 5-year relative survival rate for CRC patients has been
+limited in recent decades [4]. Approximately 20% of CRC patients
+present with distant metastasis at the time of diagnosis, with the
+liver being the most common site of metastatic spread [5, 6].
+Curative surgical resection and chemotherapy are the standard
+treatment approaches for patients with CRC liver metastasis
+(CRLM) [7]. However, due to factors such as tumor location and
+
+size, presence of other comorbidities, and inoperability, surgical
+treatment is only applicable in 10–20% of cases, with a 5-year
+survival rate as low as 30% [8, 9].
+Therefore, there is an urgent clinical need for effective biomarkers
+and novel therapeutic targets to improve the diagnosis and
+treatment of CRC and CRLM. A deeper understanding of the
+molecular mechanisms underlying the progression of CRC and liver
+metastasis will contribute to enhancing the success rate of CRC
+treatments and improving overall patient survival.
+Cancer is not merely a genetic disease, but a complex
+ecosystem in which progression is not an isolated event, but
+involves multiple genetic mutations and alterations in cellular
+proliferation [10]. The tumor microenvironment (TME) includes
+surrounding cells such as epithelial cells, cancer-associated
+ﬁbroblasts (CAFs), endothelial cells (ECs), pericytes, and immune
+cells. These cells secrete various types of cytokines, which play a
+crucial role in the mechanisms of cancer initiation and metastasis
+[11]. The cellular signaling regulation mediated by the crosstalk
+
+1
+
+Department of Pharmacy, Chengdu Integrated TCM & Western Medicine Hospital, Chengdu University of TCM, 18# Wanxiang East Road, Chengdu 610041, P.R. China.
+Department of Pharmacy, Nanjing First Hospital, Nanjing Medical University, Nanjing 210006, P.R. China. 3Jiangsu Key Laboratory of Marine Pharmaceutical Compound
+Screening, College of Pharmacy, Jiangsu Ocean University, Lianyungang 222001, P.R. China. 4General Clinical Research Center, Nanjing First Hospital, Nanjing Medical University,
+Nanjing 210006, P.R. China. 5School of Basic Medicine and Clinical Pharmacy, China Pharmaceutical University, Nanjing 211198, P.R. China. 6School of Nursing, Nanjing Medical
+University, Nanjing 211168, P.R. China. 7College of Pharmacy, Taizhou University, Taizhou 225300, P.R. China. 8These authors contributed equally: Xu Zhang, Yuxiang Fei,
+Chunqi Xie. ✉email: [email-redacted]; [email-redacted]; [email-redacted]; [email-redacted]; [email-redacted]
+Edited by Professor Alessandro Ruﬁni
+2
+
+Received: 16 January 2025 Revised: 2 December 2025 Accepted: 21 January 2026
+
+Official journal of CDDpress
+
+X. Zhang et al.
+
+2
+between tumor cells and their microenvironment further promotes cancer progression [12].
+CAFs are key components of TME, contributing to connective
+tissue proliferation, immune modulation, and the secretion of
+growth factors that can inﬂuence tumor progression. While CAFs
+often promote tumor growth, their role is complex, as certain
+subsets may also exert tumor-suppressive effects, highlighting the
+need for further investigation into their diverse functions. [13, 14].
+CAFs are a heterogeneous cell population, including inﬂammatory
+CAFs (iCAFs) and myoﬁbroblastic CAFs (myCAFs) [15]. These studies
+suggest that different CAF subtypes have distinct functions in the
+TME, and further research is needed to elucidate the crosstalk and
+regulatory mechanisms between tumor cells and CAFs [16, 17].
+Numerous studies have shown that the number of tumorinﬁltrating lymphocytes (TILs) in the TME, particularly CD8+ T cells,
+is highly correlated with the survival rate of patients with
+advanced CRC [18]. CD8+ T cells are powerful effector cells in
+anti-tumor immune responses, capable of speciﬁcally recognizing
+and killing cancer cells [19]. CD8+ T cells within tumors often
+exhibit dysfunction or exhaustion. Therefore, increasing CD8+ T
+cell inﬁltration and activity, as well as improving or even reversing
+CD8+ T cell exhaustion, has become a key strategy in immunotherapy for CRC.
+Microﬁbril-associated protein 2 (MFAP2), also known as
+microﬁbril-associated glycoprotein 1 (MAGP1), is an essential
+component of extracellular elastic microﬁbrils [20]. MFAP2 consists
+of 183 amino acids and two structural domains: the N-terminal
+half, which is rich in proline and glutamine residues, and a 54amino acid region at the C-terminal end [21]. MFAP2 interacts with
+extracellular proteins such as ﬁbrillin, collagen VI, and biglycan.
+Intracellularly, it is involved in the regulation of downstream gene
+expression related to cell adhesion, motility, and matrix remodeling [22]. In recent years, the role of MFAP2 in cancer has gained
+increasing attention. For example, MFAP2 promotes gastric cancer
+proliferation through the integrin pathway, is associated with poor
+prognosis in hepatocellular carcinoma (HCC), and exacerbates
+ovarian cancer progression through the glycolytic process [23–25].
+However, MFAP2 has mostly been studied as a component of
+the extracellular matrix (ECM) in the context of cancer progression,
+with limited research on its role in CRC. Therefore, we focused on
+elucidating the complex signaling pathways involving CAFsderived MFAP2 and its relationship with CRC, as well as its effects
+on CD8+ T cells in the TME.
+In this study, we identiﬁed elevated MFAP2 expression in both CRC
+tissues and ﬁbroblasts. Mechanistically, we established that CAFsderived MFAP2 interacts with integrin β8 (ITGB8) on cancer cell
+surfaces, activating the integrin–FAK–ERK1/2 signaling cascade to
+drive CRC progression. Furthermore, ERK1/2 phosphorylates and
+activates the transcription factor ETS2, which upregulates the
+expression of CYP27A1, an enzyme that modulates lipid metabolism
+and suppresses CD8+ T cell function via liver X receptor beta (LXRβ)
+signaling. These ﬁndings elucidate a novel MFAP2–ITGB8–FAK–ERK1/
+2–ETS2–CYP27A1–LXRβ signaling axis, signiﬁcantly activated by
+CAFs-derived MFAP2 in both in vitro and in vivo models, contributing
+to immune exhaustion and tumor progression. This axis offers
+signiﬁcant therapeutic and prognostic potential for CRC, providing
+critical insights into CAF-mediated immune modulation and paving
+the way for targeted immunotherapeutic strategies.
+This study contributes to a deeper understanding of CAFmediated immune suppression, provides valuable insights for the
+development of effective treatments for CRC and paves the way
+for clinical trials targeting the MFAP2–CYP27A1–LXRβ axis in CRC.
+MATERIALS AND METHODS
+Ethics statement
+This study adhered to the principles outlined in the Declaration of Helsinki
+and received approval from the Ethics Committee of Nanjing First Hospital,
+
+Nanjing Medical University (Nanjing, China). The use of animals in the
+experiments was also approved by the Institutional Animal Care and Use
+Committee of Nanjing Medical University (Nanjing, China). Prior to
+conducting research using human samples, written informed consent
+was obtained from the patients who generously donated their samples.
+Furthermore, all human sample collections were conducted in accordance
+with the approval of the Institutional Research Ethics Committee.
+In caring for the animals, strict compliance with the institutional
+guidelines of Nanjing First Hospital, Nanjing Medical University (Nanjing,
+China) was observed. The experimental protocol was approved by the
+Institutional Animal Care and Use Committee of Nanjing First Hospital,
+Nanjing Medical University (license number: SYXK (Su) 2021-0007).
+Throughout the study, the guidelines presented in the NIH guide for the
+Care and Use of Laboratory Animals (NIH Publications No. 80-23) were
+strictly followed. Meanwhile, all animal experiments were carried out in
+compliance with institutional ethical regulations and in strict accordance
+with the ARRIVE guidelines 2.0, ensuring both animal welfare and
+methodological transparency [26]. Every effort was made to minimize
+the number of mice used and to ensure their well-being and comfort. The
+assignments of animals to experimental groups were randomized to avoid
+any bias.
+
+Bioinformatics analysis
+We used the GEPIA2 database to analyze the expression levels of MFAP2 in
+colon adenocarcinoma (COAD) samples, which included 349 healthy
+volunteers and 275 CRC patients. The analysis revealed that, when
+assessed based on the median gene expression level, MFAP2 expression
+was signiﬁcantly higher in tumor samples compared to those from healthy
+volunteers.
+Additionally, we divided the CRC samples into high and low MFAP2
+expression groups based on the median gene expression levels. To assess
+the impact of MFAP2 expression on patient prognosis, we constructed
+Kaplan-Meier curves and calculated the Log-rank P-value to compare the
+overall survival rates between the two groups.
+We further validated that ﬁbroblasts are the primary source of MFAP2
+using the tumor immune single-cell hub (TISCH) sequencing database
+(http://tisch.comp-genomics.org/). Similarly, in colon adenocarcinoma
+(COAD) samples from The Cancer Genome Atlas (TCGA) database, patients
+were stratiﬁed into high and low MFAP2 expression groups based on the
+median expression value. To explore the association between MFAP2
+expression and the immune landscape of the TME, we conducted immune
+inﬁltration analysis using both CIBERSORT and TIMER algorithms. The
+CIBERSORT algorithm was applied to estimate the relative proportions of
+about 20 immune cell types within the TME. In addition, stromal score,
+immune score, and ESTIMATE score were calculated using the ESTIMATE
+algorithm to comprehensively evaluate the stromal and immune
+components in tumor tissues. These analyses provided insight into the
+relationship between MFAP2 expression and immune cell inﬁltration as
+well as the overall immune contexture in COAD. The sequencing data and
+R scripts used for the immune inﬁltration and microenvironment analyses
+are available from the corresponding author upon reasonable request.
+We extracted and integrated single-cell RNA sequencing datasets from
+GSE225857, GSE178318, GSE221575, GSE110009, GSE235057, GSE166555,
+and GSE132465 with the aim of validating the cellular origin of MFAP2 at
+the single-cell level. This approach also assisted in identifying the
+predominant cell type or subtype responsible for the expression of our
+target gene of interest.
+
+CRC cell lines culture and reagent incubation
+The SW620, SW480, HCT116, HT29, and MC38 cell lines were cultured in
+DMEM (ATCC, Rockville, MD, USA) supplemented with 10% fetal bovine
+serum (FBS, Hyclone, Logan, UT, USA) and penicillin-streptomycin solution
+(Thermo Fisher Scientiﬁc, Pittsburgh, PA, USA). The CT26 cell line was
+cultured in RPMI medium (Cytiva, Uppsala, Sweden) supplemented with
+10% FBS and penicillin-streptomycin solution. Cells were maintained at
+37 °C in a 5% CO2 incubator. All cell lines used in this study were obtained
+from the Cell Bank of the Chinese Academy of Sciences. The identity of
+each cell line was recently authenticated by short tandem repeat (STR)
+proﬁling, and all cell lines were routinely tested and conﬁrmed to be free of
+mycoplasma contamination prior to experimentation.
+The recombinant MFAP2 (rMFAP2, Thermo Fisher Scientiﬁc, Pittsburgh,
+PA, USA) was dissolved in DMEM containing 10% FBS to obtain a stock
+solution of 10 μg/mL (50×). SW620 and HT29 cells were incubated with
+rMFAP2 at a concentration of 200 ng/mL for 24 h, followed by functional
+
+Cell Death and Disease (2026)17:159
+
+X. Zhang et al.
+
+3
+assessment. For the incubation of small molecule inhibitors (FAK inhibitor,
+PF562271, Beyotime, Shanghai, China; Integrin inhibitor, Cilengitide TFA,
+Med Chem Express, Shanghai, China), the inhibitors were dissolved in
+culture medium containing DMSO at a ﬁnal concentration not exceeding
+0.1% for functional assessment.
+
+Isolation and culture of primary ﬁbroblasts
+Fresh tissue specimens from CRC patients, including both tumor and
+adjacent normal tissues, were obtained from the operating room and
+placed in DMEM complete medium containing 5% antibiotics at 4 °C.
+Subsequent CAFs extraction was performed in the laboratory. Vascular
+connective tissue and tumor necrotic areas were carefully removed from
+the tissue blocks. The tissue was then cut into 1 cm³ pieces. Using a 10 mL
+syringe, D-Hank’s solution was aspirated and gently ﬂushed into the CRC
+tissue to wash the specimens slowly and thoroughly.
+The ﬂushing procedure was repeated until the wash solution became
+clear and colorless. The tissue pieces were then minced into smaller
+fragments and placed in the prepared digestion solution. The tissue was
+incubated at 37 °C on a shaking incubator set at 250 rpm for 1 h, with the
+centrifuge tube being gently inverted every 20 min. The digestion solution
+was transferred to a 100 μm cell strainer to remove the debris. The
+resulting digest ﬁltrate was centrifuged at 1200 rpm for 5 min, followed by
+resuspension in PBS and three additional washings via centrifugation. CAFs
+derived from cancer tissues and normal ﬁbroblasts (NFs) derived from
+adjacent normal tissues were puriﬁed through successive passages and
+can be cryopreserved. Cells up to the 10th passage were used for
+subsequent experiments.
+To isolate mouse CAFs, CRC tissues were collected from BALB/c mice
+bearing CT26 tumor cells, following the same procedure described for the
+isolation of human-derived CAFs.
+
+shRNA/overexpression vector construction and transfection
+shRNA sequences targeting MFAP2 (mouse and human), ITGB8 (mouse
+and human), ETS2 (mouse and human), and CYP27A1 (human) were
+cloned into the pLKO.1 vector, and the sequences are provided in
+Supplementary Table 1. pLKO.1 vectors, psPAX2 packaging plasmid and
+pMD2.G envelope plasmid were co-transfected into HEK293T cells using
+Lipofectamine 2000 (Invitrogen, USA). Viral supernatants were collected
+48 h and 72 h after transfection, ﬁltered through a 0.45 μm ﬁlter, and used
+to infect target cells (cancer cells, CAFs and CD8+ T cells as indicated in the
+result section) in the presence of 7.5 μg/mL polybrene. Infected cells were
+selected with puromycin (2 μg/mL) for 7–10 days to establish stable
+knockdown cell lines. Knockdown efﬁciency was conﬁrmed by qPCR and
+Western blotting.
+For ETS2 overexpression, speciﬁc primers were designed to amplify the
+full-length CDS of human or murine ETS2, incorporating BmtI (GCTAGC)
+and Acc65I (GGTACC) restriction sites to match the multiple cloning site of
+the expression vector. The ampliﬁed fragments were ligated into the
+pcDNA3.1-EGFP backbone (Thermo Fisher) to generate pcDNA3.1-EGFPETS2 for veriﬁcation. The construct was further subcloned into a pLVX
+lentiviral vector, which was co-transfected with psPAX2 and pMD2.G
+plasmids into HEK293T cells for viral packaging. Viral supernatants were
+harvested, ﬁltered, and concentrated before transduction into human or
+murine tumor cell lines. Stable ETS2-overexpressing cells were established
+by puromycin pressure selection and validated by EGFP ﬂuorescence
+microscopy and Western blot.
+
+Establishment of orthotopic CRC model and the CRLM model
+Male BALB/c mice (aged 6–8 weeks) and BALB/c nude mice (aged 6 weeks)
+were obtained from Charles River (Beijing, China) and Qizhen Laboratory
+Animal Technology Co., Ltd. (Hangzhou, China), respectively. Placing the
+mice in a light/dark cycle environment at 25 °C for one week to acclimate,
+while providing ad libitum access to food and water. Experimental animals
+were randomly assigned to groups using Microsoft Excel. Brieﬂy, each
+animal was given a unique identiﬁcation number, and the Excel RAND()
+function was applied to generate a random number for each ID. The list
+was then sorted according to the random numbers in ascending order.
+Animals were sequentially allocated into the designated groups based on
+this sorted order to ensure unbiased randomization.
+During the establishment of the orthotopic CRC mouse model, mice
+were anesthetized with 2–3% isoﬂurane and placed on a heated surgical
+pad until they showed no response to tactile stimuli. In total, 5 × 105 CAFs
+or shMFAP2-transfected CAFs were mixed with 5 × 105 CT26-Luc cells
+
+Cell Death and Disease (2026)17:159
+
+suspended in 100 μL of 1640 medium (DMEM, Gibco, USA), and the cell
+mixture was injected into the cecal wall of BALB/c mice. Injections were
+performed under a microscope, with the needle tip positioned at an
+approximate 30 ° angle to the cecal wall, ensuring that the needle tip
+penetrated the cecal wall to a depth of 4 mm while avoiding bleeding or
+cellular reﬂux. Following the injection, the cecum was returned to the
+abdominal cavity, and the incision was sutured. Postoperative analgesia
+and antibiotics were administered to all mice. Four weeks after the
+injection, the mice were euthanized, and the tumor size was measured
+using calipers. Tumor volume was calculated using the formula: 1/
+2 × length × width².
+A mouse model of CRLM was established, with preliminary procedures
+as described for the orthotopic model. A 1 cm incision was made in the
+skin and peritoneum just below the left rib cage using surgical scissors. The
+abdominal cavity was then accessed, and the spleen was exposed. Using
+curved forceps, the lower pole of the spleen was gently grasped and
+carefully elevated out of the abdominal cavity. A 31 G needle was inserted
+approximately 1.5 cm into the spleen, and 100 μL of cell suspension
+(1 × 106 CT26 cells with or without an equal number of CAFs) was slowly
+injected. The injection site was gently pressed with a cotton swab for 2 min
+to ensure hemostasis. The spleen was then returned to the abdominal
+cavity, and the incision was sutured. Four weeks after the injection, the
+mice were euthanized, and the number of liver nodules was counted.
+To establish the subcutaneous CRC model, CT26-Luc cells (1 × 106) alone
+or mixed with an equal number of CAFs in 100 μL serum-free DMEM were
+injected subcutaneously into the right ﬂank of BALB/c nude mice using a
+27 G needle. Tumor growth was monitored every 2–3 days using calipers,
+and tumor volume was calculated as 1/2 × length × width². Mice were
+euthanized when tumors reached the endpoint criteria, and tumors were
+excised for further analysis.
+rMFAP2 was dissolved in sterile PBS containing 1% BSA, and
+administered intraperitoneally at 0.1 mg/kg every other day (at a volume
+of 10 mL/kg). Administration was initiated when tumors became palpable.
+Vehicle controls received PBS containing 1% BSA on the same schedule.
+
+Establishment of co-culture system (CS)
+Co-culture of two cell types was performed by seeding 1 × 10⁷ cells/mL of
+CAFs or shMFAP2-CAFs with 2 × 10⁶ cells/mL of SW620 or HT29 cells in a
+24-well Transwell chamber. The co-culture was maintained for 10 days.
+SW620 or HT29 cells were implanted into the lower chamber, while CAFs or
+shMFAP2-CAFs were implanted into the upper chamber.
+Isolation, activation, and expansion of human peripheral blood cytotoxic
+T cells (CD8+ T cells). Negative magnetic selection was performed using a
+CD8+ T cell isolation kit (Beyotime, Shanghai, China). CD8+ T cells were
+then activated for 5 days using antibodies against CD3 (2 μg/mL,
+Proteintech, USA) and CD28 (1 μg/mL, Proteintech, USA), along with IL-2
+(MCE, 100 U/mL). After 48 h, cells were collected, centrifuged, and
+resuspended in RPMI complete medium supplemented with IL-7
+(Immunotools, 25 ng/mL) at a concentration of 1 × 10⁶ cells/mL. The
+culture system was used for experiments between days 10 and 15.
+After co-culture with CAFs, CRC cells were further co-cultured with
+1 × 107 cells/mL of syngeneic activated CD8+ T cells. The co-culture of
+effector cells and CRC cells was performed in 48-well polystyrene plates at
+a ratio of 5:1 (effector cells to CRC cells) for 8 h. After the co-culture, CD8+
+T cells were separated from SW620 or HT29 cells by gently shaking the
+culture plate at 300 rpm for 3 cycles (3 min per cycle). Subsequently, an
+equal number of alive SW620 or HT29 cells were collected for invasion
+testing. Additionally, CCK-8 assays were performed on the remaining
+tumor cells to determine cell viability.
+
+Cell viability assay
+CRC cells were subjected to various treatments, then harvested at a density
+of 1 × 10⁴ cells per well and seeded into a 96-well plate. To assess cell
+viability, 10 μL of CCK-8 reagent (Beyotime, Shanghai, China) was added to
+each well, and the plate was incubated at 37 °C for 2 h. Subsequently, the
+absorbance was measured at a wavelength of 450 nm using a microplate
+reader (Berthold, Germany). Each group was performed in triplicate wells,
+and each experiment was repeated at least three times to ensure the
+robustness and reliability of the results.
+
+GST protein pull-down assay
+Recombinant GST-tagged MFAP2 (full-length) and His-tagged ITGB8 (fulllength and fragments: 1-100 aa, 101-280 aa, 281-400 aa, 401-600 aa, 601-
+
+X. Zhang et al.
+
+4
+769 aa) were expressed in BL21 (DE3) Escherichia coli. Bacterial cultures
+were grown in LB medium supplemented with appropriate antibiotics at
+37 °C. Protein expression was induced with 0.5 mM isopropyl-β-Dthiogalactopyranoside (IPTG) at 16 °C for 10 h. Bacterial cultures were
+harvested by centrifugation at 5000 rpm for 5 min at 4 °C, and the
+supernatant was discarded. The cell pellets were resuspended in PBS and
+centrifuged again at 5000 rpm for 5 min at 4 °C, followed by removal of the
+supernatant. The resuspended cells were lysed by sonication, and the
+lysates were transferred into centrifuge tubes. The lysates were centrifuged
+at 12,000 rpm for 10 min at 4 °C, and the supernatants were collected. To
+verify protein expression, a small aliquot of the supernatant was mixed
+with protein loading buffer, boiled at 100 °C for 3 min, and analyzed by
+SDS-PAGE.
+GST-tagged proteins were puriﬁed using Glutathione-Sepharose 4B
+beads (GE Healthcare), while His-tagged proteins were puriﬁed using
+Ni–NTA agarose (Qiagen) following the manufacturer’s instructions
+(Thermo Fisher Scientiﬁc, Pittsburgh, PA, USA). The puriﬁed proteins were
+eluted using elution buffers containing reduced glutathione (10 mM) or
+imidazole (250 mM), respectively. Protein concentrations were determined
+using the Bradford assay, and proteins were aliquoted and stored at
+−80 °C until use.
+Puriﬁed
+GST-MFAP2
+(full-length)
+was
+immobilized
+on
+Glutathione–Sepharose 4B beads by incubating 20 μg of the protein with
+30 μL of pre-washed beads in binding buffer (20 mM Tris-HCl, pH 7.5,
+150 mM NaCl, 1 mM DTT, and 0.1% Triton X-100) (Beyotime, Shanghai,
+China) for 1 h at 4 °C with gentle rotation. The beads were then washed
+three times with binding buffer to remove unbound protein. Puriﬁed HisITGB8 proteins (20 μg each; full-length or individual fragments) were
+added to the GST-MFAP2-bound beads and incubated for 2 h at 4 °C with
+gentle rotation. Following the incubation, the beads were washed ﬁve
+times with wash buffer (binding buffer supplemented with 300 mM NaCl)
+to remove non-speciﬁcally bound proteins. Bound proteins were eluted by
+boiling the beads in SDS loading buffer for 5 min at 95 °C. Eluted proteins
+were resolved by SDS-PAGE on a 10% polyacrylamide gel. Input samples
+(5% of the total input protein) were included to conﬁrm protein expression
+and loading. GST alone was used as a negative control to evaluate nonspeciﬁc binding of His-tagged ITGB8 proteins. All experiments were
+performed in triplicate.
+
+Western blot
+The cells were rinsed three times with PBS, and then RIPA buffer (KeyGEN
+Bio TECH, Nanjing, China) was added to lyse the cells. The mixture was
+incubated on ice for 30 minutes. Centrifuge at 12,000g and 4 °C for 10 min,
+then carefully collect the supernatant. The protein concentration was
+determined using a BCA Protein Assay Kit (KeyGEN Bio TECH, Nanjing,
+China). Equal amounts of cell lysates were prepared using a protein
+loading buffer, and the samples were homogenized to a ﬁnal concentration of 2 μg/μL. Subsequently, the lysates were subjected to electrophoresis in a 10% sodium dodecyl sulfate-polyacrylamide gel (SDS-PAGE)
+(Biosharp, Hefei, China) and transferred onto a polyvinylidene ﬂuoride
+(PVDF) membrane (Millipore, Schwalbach, Germany) for immunoblotting.
+To reduce nonspeciﬁc binding, the membrane was blocked with 5%
+non-fat milk at room temperature for 2 h. The membrane was then
+incubated with the primary antibody at 4 °C overnight. After incubation,
+the primary antibody was removed, and the membrane was washed three
+times with TBST (Servicebio, Wuhan, China), each wash lasting 10 min. The
+membrane was incubated with the secondary antibody for 2 h. The
+immunoreactive proteins were detected using an enhanced chemiluminescence (ECL) reagent (Thermo Fisher Scientiﬁc, Pittsburgh, PA, USA). The
+band intensities were quantitatively assessed using ImageJ software, and
+the relative expression levels of the target protein were normalized against
+the internal control protein levels. All uncropped gel and blot images
+corresponding to the ﬁgures in this study are included in the Supplemental
+Material.
+
+Molecular docking analysis
+Protein–protein docking was performed to explore the potential interaction between MFAP2 and ITGB8. The amino acid sequences of human
+MFAP2 (UniProt ID: P55001) and ITGB8 (UniProt ID: P26012) were retrieved
+from the UniProt database (https://www.uniprot.org/), and corresponding
+protein structures in PDB format were obtained. Structural preprocessing
+was conducted using AutoDock Vina 4.2.6, including removal of water
+molecules and heteroatoms within 5 Å, addition of hydrogen atoms, and
+repair of terminal residues. The processed protein structures were
+
+subsequently submitted to the GRAMM protein–protein docking server
+(https://gramm.compbio.ku.edu/request), and docking results were ranked
+based on binding afﬁnity scores. The top-ranked conformations were
+selected for further analysis. Structural visualization and interaction
+mapping were performed using PyMOL software (version 3.1.4.1).
+
+Site-directed mutagenesis
+Plasmids encoding Flag-tagged MFAP2 wild-type (Flag-MFAP2-WT), Histagged ITGB8 wild-type (His-ITGB8-WT), and His-tagged ITGB8 ARG57
+mutant (His-ITGB8-ARG57) were transiently transfected into the cells using
+Lipofectamine 3000 (Thermo Fisher Scientiﬁc, Pittsburgh, PA, USA). An
+empty vector was used as a control where needed. Transfection efﬁciency
+was conﬁrmed by Western blotting of the input samples. Forty-eight hours
+after transfection, the cells were harvested and lysed in cold lysis buffer
+(20 mM Tris-HCl, pH 7.5, 150 mM NaCl, 1% Triton X-100, 1 mM EDTA, 1 mM
+PMSF, and protease inhibitor cocktail) (Beyotime, Shanghai, China) for
+30 min on ice. During lysis, the samples were gently vortexed every 10 min.
+The lysates were clariﬁed by centrifugation at 12,000 rpm for 10 min at
+4 °C, and the supernatants were collected for immunoprecipitation.
+For immunoprecipitation, 1 mg of total protein was incubated with 20 μL
+of anti-Flag M2 agarose beads (Sigma-Aldrich) overnight at 4 °C with gentle
+rotation. The beads were washed ﬁve times with wash buffer (lysis buffer
+containing 300 mM NaCl) to remove non-speciﬁc binding proteins. Finally,
+the bound proteins were eluted by boiling the beads in SDS loading buffer
+for 5 min at 95 °C. Both the immunoprecipitated samples and input
+samples (5% of total lysate) were resolved on 10% SDS-PAGE gels, and a
+Western blot was performed to detect.
+
+Enzyme-linked immunosorbent assay (ELISA)
+The concentration of MFAP2 in cell culture supernatants was determined
+using a speciﬁc MFAP2 ELISA kit (Jymbio, China). The supernatant from
+CAFs was collected and centrifuged at 3000g for 10 min to remove any
+cellular debris. The MFAP2 concentration was then measured according to
+the manufacturer’s instructions for the ELISA kit. Following the assay, the
+supernatant was aliquoted and stored at −80 °C for further analysis.
+The concentration of 27-HC was measured in both cell culture
+supernatants and tumor tissues using a speciﬁc 27-HC ELISA kit (AFSBio,
+JL52473). The procedure for collecting the supernatant mirrored that used
+for MFAP2 detection.
+For tumor tissue analysis, tissues were harvested from experimental
+animals immediately post-mortem. The tissues were thoroughly washed in
+ice-cold PBS to remove residual blood. Subsequently, the tumors were
+weighed and homogenized in an appropriate volume of ice-cold lysis
+buffer using a tissue homogenizer. The homogenate was then centrifuged
+at 10,000g for 15 min at 4 °C to separate the supernatant from cellular
+debris. The supernatant was carefully collected and stored at −80 °C until
+analysis.
+
+Immunohistochemistry (IHC)
+The deparafﬁnized and rehydrated sections were placed in an antigen
+retrieval solution containing 10 mM sodium citrate (pH 6.0). The slides
+were heated in a microwave oven: high power for 5 min, followed by low
+power for 15 min. After heating, the slides were allowed to cool naturally to
+room temperature for antigen retrieval. PBS was used to wash the sections
+three times, with each wash lasting 5 min. A hydrophobic barrier was
+drawn around the sections using a liquid barrier pen. To block nonspeciﬁc
+binding, after PBS washing, normal animal non-immune serum was
+applied, and the sections were incubated at room temperature for 1 h,
+followed by gentle tapping to remove excess serum. The sections were
+then incubated overnight at 4 °C with the primary antibody against MFAP2
+(diluted 1:300).
+The primary antibody was removed, and the sections were washed with
+PBS three times, each wash lasting 5 min. The secondary antibody was
+then applied, and the sections were incubated at room temperature for
+30 min in a humidity chamber. Immunostaining was performed using DAB
+(KeyGEN Biotech, Nanjing, China) for the color development reaction.
+Nuclei were stained with hematoxylin (Beyotime, Shanghai, China) for
+1–3 min, followed by rinsing with running water to allow bluing. The tissue
+sections were subjected to dehydration and clearing treatments. An
+appropriate amount of neutral resin (Solarbio, Beijing, China) was applied
+to the slides, and coverslips were placed and gently pressed to remove air
+bubbles. The slides were then examined under a microscope to observe
+the expression of MFAP2 protein in CRC cells and the tumor stroma.
+
+Cell Death and Disease (2026)17:159
+
+X. Zhang et al.
+
+5
+Immunoﬂuorescence
+The coverslips (22 × 22 mm) were immersed in 75% ethanol for 2 h.
+According to the experimental groups, cells were seeded at a density of
+5 × 105 cells per well in a 6-well plate. After 24 h, the supernatant was
+discarded, and 500 μL of 4% paraformaldehyde (Beyotime, Shanghai,
+China) was added for ﬁxation for 15 min. The cells were washed three
+times with PBS, followed by the addition of 0.1% Triton X-100, and left to
+incubate for 10 min. Blocking was performed at room temperature for
+30 min using the blocking solution. The primary antibody was then added,
+and the cells were incubated overnight at 4 °C.
+After incubation, the cells were washed with PBS, and the secondary
+antibody was added for 1 h in the dark. Blocking was then performed at
+room temperature for 30 min using serum blocking solution. The blocking
+solution was discarded, and the secondary primary antibody was added.
+The cells were incubated overnight at 4 °C. After incubation, the cells were
+treated with ﬂuorescence-conjugated secondary antibody and incubated
+in the dark for 1 h. The cells were then washed three times with PBS,
+placed on glass slides, and mounted with DAPI (KeyGEN Biotech, Nanjing,
+China). Observation was performed under a laser scanning confocal
+microscope, and random ﬁelds of view were selected for imaging.
+The antibody information and dilution ratios used in this study are
+provided in Supplementary Tables 2 and 3.
+
+Invasion assay
+The cold serum-free medium and Matrigel stock solution were mixed at a
+ratio of 5:1, gently mixed by pipetting, and kept on ice. In total, 50 μL of the
+diluted Matrigel gel was added to the upper chamber of the transwell,
+gently tilted to ensure even spreading, and incubated at 37 °C for 4 h in a
+cell culture incubator. After the Matrigel had fully solidiﬁed, the
+unsolidiﬁed liquid in the upper chamber was aspirated, and 70 μL of
+culture medium was gently added. The chamber was then incubated at
+37 °C for 30 min. The transwell chamber was removed, and the liquid in the
+upper chamber was carefully aspirated. Then, 200 μL of single-cell
+suspension was gently added along the wall of the upper chamber
+containing 0.5% FBS (to avoid the interference from cell proliferation in the
+process of cell invasion). Three replicates were set up for each condition. In
+total, 600 μL of culture medium containing 10% FBS was added to the
+lower chamber of each well in a 24-well plate.
+The upper chamber was washed three times with PBS, and the lower
+chamber was immersed in PBS for 5 min each time. In total, 700 μL of
+methanol (SCRC, Shanghai, China) was added to the lower chamber of a
+new 24-well plate, and the cleaned transwell chambers were placed into
+the plate and ﬁxed for 30 min. The methanol was discarded, and 700 μL of
+1% crystal violet (Beyotime, Shanghai, China) was added to the lower
+chamber. The chamber was then left to stand for 30 min. Gently wipe off
+the cells that have not passed through the inner layer of the chamber
+using a damp cotton swab. Then, invert the chamber and allow it to air-dry
+naturally or dry it in a low-temperature oven. Subsequently, cell counting
+was performed using an inverted microscope (Nikon, Japan).
+
+Flow cytometry
+CD8⁺ T cells were washed with PBS and centrifuged at 2000 rpm for 5 min.
+After counting, 1 × 10⁵ cells were resuspended in 0.5 mL of binding buffer
+and stained with Annexin V-FITC (5 μL) and propidium iodide (PI, 5 μL). The
+samples were incubated at room temperature in the dark for 15 min,
+followed by analysis on a ﬂow cytometer (Beckman Coulter, USA) to assess
+apoptosis.
+For surface marker analysis, CD8⁺ T cells were incubated with anti-CD8
+antibody (5 μL; Proteintech, Rosemont, IL, USA) at room temperature for
+30 min in the dark. Cells were then washed with PBS to remove unbound
+antibodies and resuspended in 400 μL PBS for ﬂow cytometric detection.
+Tumor tissues derived from the cecum and liver were mechanically
+dissociated and enzymatically digested at 37 °C in a rotating incubator
+(250 rpm) for 1 h. The digestion was interrupted every 20 min by tube
+inversion to ensure uniform breakdown. After digestion, the cell
+suspension was ﬁltered through a 100 μm mesh to remove debris. The
+ﬁltrate was centrifuged at 1200 rpm for 5 min, and the resulting pellet was
+washed twice with PBS. Isolated cells were then processed for downstream
+assays as described above.
+
+Statistical analysis
+The sample size determination was based on experimental designs
+reported in previously published high-quality studies with similar
+
+Cell Death and Disease (2026)17:159
+
+methodologies [27–30]. Statistical analyses were performed using SPSS
+software (version 26.0, Chicago, IL, USA) and GraphPad Prism (version 9.5,
+San Diego, CA, USA). Survival curves were compared using the log-rank
+test. Normality of the data distribution was assessed using the
+Shapiro–Wilk test, and homogeneity of variances was evaluated by the
+F-test (for two-group comparisons) or Levene’s test (for multiple-group
+comparisons). For comparisons between two groups, a two-tailed unpaired
+Student’s t-test was introduced. For multiple group comparisons (n ≥ 3),
+one-way analysis of variance (ANOVA) was conducted, followed by the LSD
+post hoc test. In cases where variance homogeneity was not met, Welch’s
+ANOVA was applied, followed by the Games–Howell post hoc test. Data are
+expressed as mean ± standard deviation (SD) from at least three
+independent experiments. A P-value < 0.05 was considered statistically
+signiﬁcant. During experiments, investigators responsible for outcome
+assessment and data analysis were blinded to group allocation.
+Randomization and group assignment were performed by a separate
+researcher not involved in data collection, ensuring unbiased assessment.
+
+RESULTS
+MFAP2 expression is upregulated in CRC and CAFs
+First, we found through the TCGA database that MFAP2 is
+signiﬁcantly overexpressed in CRC tissues compared to adjacent
+normal tissues (Fig. 1A, P < 0.05). In addition, survival analysis
+revealed that high MFAP2 expression is associated with poor
+prognosis in CRC patients (Fig. 1B, P = 0.048). Immunoﬂuorescence staining of tumor clinical samples revealed that MFAP2
+expression is signiﬁcantly higher in the ﬁbroblasts of CRC tissues
+compared to that of normal colon tissues (Fig. 1C, D, P < 0.01).
+Using the tumor immune single-cell hub (TISCH 2.0) sequencing
+database (http://tisch.comp-genomics.org/), we found that MFAP2
+is signiﬁcantly enriched in ﬁbroblasts (Fig. 1E). Next, we isolated
+primary CAFs and normal ﬁbroblasts (NFs) from CRC and adjacent
+normal colon tissues (NC), and performed MFAP2 expression
+analysis using Western blotting and immunoﬂuorescence (the
+identiﬁcation of human and mouse NFs and CAFs was shown in
+Fig. S1). The results showed that the expression of MFAP2 was
+signiﬁcantly higher in CAFs compared with NC (Fig. 1F–I, P < 0.01).
+Subsequently, the expression of MFAP2 in various CRC cell lines
+and ﬁbroblasts was determined using Western blotting, the results
+of which revealed that, compared to tumor cell lines and NFs,
+MFAP2 was highly expressed by CAFs (Fig. 1J, K, P < 0.01).
+Moreover, we also performed subtype annotation of CAFs based
+on established marker genes corresponding to distinct CAF
+subsets. This analysis revealed that CAFs within the included
+clinical tumor samples could be classiﬁed into myCAF, matrixassociated CAF (matCAFs), iCAF, antigen-presenting CAF (apCAF),
+proliferative CAF (proCAF), metabolic CAF, and normal ﬁbroblasts
+(NF) populations. As can be seen in Fig. S2, when MFAP2-positive
+CAFs were highlighted on the UMAP projection, matrix CAFs
+contributed predominantly to the overall MFAP2 expression,
+although MFAP2 expression was observed across various CAF
+subpopulations.
+CAFs-derived MFAP2 promotes CRC proliferation and invasion
+To investigate whether MFAP2 affects CRC progression, we
+introduced recombinant human MFAP2 protein (rMFAP2) and
+evaluated its impact on CRC cell viability and invasion. The results
+showed that upon addition of MFAP2, the cancer cells exhibited
+signiﬁcantly enhanced invasion and increased viability (Fig. 2A, B,
+P < 0.01), suggesting that MFAP2 promotes the motility of CRC
+cells. Furthermore, to verify whether the pro-tumorigenic effect of
+CAFs on CRC is mediated by MFAP2, we established a co-culture
+system using CAFs and CRC cell lines (SW620 and HT29). Among
+the three candidate sequences tested, we selected shMFAP2 3#
+for further study, as it effectively downregulated MFAP2 protein
+levels (Fig. 2C, D, P < 0.01).
+The coculture results indicated that knockdown of MFAP2 in
+CAFs inhibited the invasion ability (Fig. 2E, P < 0.01) and viability
+
+X. Zhang et al.
+
+6
+
+Fig. 1 MFAP2 expression is upregulated in CRC and CAFs. A Gene expression database analysis of MFAP2 mRNA in CRC as compared to
+normal colon (NC) (the data presented in the box plots are represented using the interquartile range method). B MFAP2 gene expression is
+associated with overall survival in CRC. C Representative images of MFAP2 immunohistochemical photos of NC/CRC tissue sections (scale bar,
+50 μm). D Quantitative analysis of IHC staining of MFAP2 via determined the accumulated optical density (AOD) of the positive area. E The
+enrichment of MFAP2 in different cell types in the CRC scRNA-seq dataset. F Representative Western blot bands of MFAP2 in primary NFs and
+CAFs. G Quantitative analysis of the grayscale value of MFAP2 (β-Actin was set as internal control) in primary NFs and CAFs. H Representative
+images of immunoﬂuorescence staining depicting MFAP2 expression in NFs and CAFs. I Quantitative analysis of the optical density of MFAP2.
+J Representative Western blot bands of MFAP2 expression in various colon cancer cell lines, CAFs and NFs. K Representative Western blot
+bands of MFAP2 in various colon cancer cell lines, CAFs and NFs. Data are shown as mean ± SD, n = 3 or 6, *P < 0.05, **P < 0.01.
+Cell Death and Disease (2026)17:159
+
+X. Zhang et al.
+
+7
+
+Fig. 2 MFAP2 derived from CAFs promotes proliferation and invasion in CRC. A The invasion of SW620/HT29 cells after co-incubation with
+MFAP2. B The proliferation of SW620/HT29 cells after MFAP2 incubation. C MFAP2 protein expression after transfection with shRNA. D The
+secretion of MFAP2 after transfection with shRNA. The invasion (E) and proliferation (G) of SW620/HT29 cells after co-culture with MFAP2
+knockdown CAFs. F Western blot detection of E-cadherin, N-cadherin, Vimentin, and Snail protein expression levels in SW620 cells after
+coculture with CAFs-shMFAP2. H, I Immunoﬂuorescence detection of E-cadherin, N-cadherin protein expression levels in SW620 cells after coculture with CAFs-shMFAP2. J TIMER analyses MFAP2 scores in the immune microenvironment. K CIBERSORT analyses the relationship
+between MFAP2 and immune cells. L TCGA database analysis of MFAP2 in relation to immune cells. Data are shown as mean ± SD, n = 3,
+*P < 0.05, **P < 0.01, ***P < 0.001.
+Cell Death and Disease (2026)17:159
+
+X. Zhang et al.
+
+8
+
+(Fig. 2G, P < 0.01) of SW620 and HT29 cells. Subsequently, we
+examined the epithelial–mesenchymal transition (EMT) markers in
+CRC cells and found that knockdown of MFAP2 in CAFs could
+reverse the EMT process induced by CAFs (Fig. 2F, Fig. S3A, B, Fig.
+S4 and Fig. S5, P < 0.01). The immunoﬂuorescence results were
+consistent with the Western blotting results (Fig. 2H, I, Fig. S3C, D,
+Fig. S4 and Fig. S5, P < 0.01).
+As shown in Fig. S6A, MFAP2 is indeed highly expressed and
+secreted by CAFs, in contrast to its relatively low expression in
+tumor cells (P < 0.001). Functional assays further demonstrated
+that the introduction of neutralizing antibody against MFAP2
+signiﬁcantly attenuated the invasion of tumor cells (Fig. S6B, C,
+P < 0.01). These ﬁndings conﬁrm the central role of CAFs-derived
+MFAP2 in enhancing tumor progression and validate its potential
+as a therapeutic target. Therefore, these ﬁndings suggest that
+MFAP2 derived from CAFs is a key factor driving the growth and
+metastasis of CRC cells.
+Next, we analyzed the relationship between MFAP2 and the
+immune microenvironment in colon cancer using the TCGA
+database, and found that high expression of MFAP2 was
+signiﬁcantly associated with the immune microenvironment (Fig.
+2J, P < 0.001). The analysis revealed that high expression of MFAP2
+was negatively correlated with CD8+ T cells (Fig. 2K, L). Based on
+the median expression level of MFAP2, samples were stratiﬁed
+into MFAP2-low (MFAP2-CAFs) and MFAP2-high (MFAP2+CAFs)
+groups, and the expression of MFAP2 in MFAP2-CAFs and
+MFAP2+CAFs was highlighted in the UMAP plots (Fig. S7A–C).
+Subsequently, we analyzed the correlation between high and low
+MFAP2 expression groups and immune cells, which showed that
+CD8+ T cells were mainly enriched in the MFAP2−CAFs group (Fig.
+S7D, E). Correlation analysis demonstrated a negative association
+between MFAP2 expression in CAFs and the abundance of CD8+
+T cells within the TME (r = −0.407, Fig. S7F, G), suggesting that
+elevated MFAP2 expression may contribute to an immuneexcluded phenotype by limiting cytotoxic T cell inﬁltration. Next,
+we established a coculture system to evaluate the impact of
+MFAP2 on cell interactions within the TME. The coculture results
+showed that MFAP2 secreted by CAFs signiﬁcantly enhanced the
+invasion ability (Fig. S3E–G, P < 0.01) and viability (Fig. S3H, I,
+P < 0.01) of tumor cells under the stress of active CD8+ T cells.
+These results suggest that MFAP2 might promote CRC progression
+through CD8+ T cell-mediated antitumor responses.
+Meanwhile, we have conducted additional in vivo experiments
+using nude mice to further validate the functional role of
+MFAP2+CAFs in tumor progression after excluding the inﬂuence
+of immune cells. Both liver metastasis and subcutaneous tumor
+models were established using SW620 cells. As shown in Fig. S8A,
+B, in the liver metastasis model, co-injection of CAFs with SW620
+cells markedly increased the number of visible liver nodules
+compared to SW620 cells alone (P < 0.01). However, knockdown of
+MFAP2 in CAFs (CAFs-shMFAP2) signiﬁcantly reduced metastatic
+burden (P < 0.01), and this inhibitory effect was partially reversed
+by the addition of rMFAP2 (P < 0.01). Consistently, in the
+subcutaneous tumor model (Fig. S8C, D), SW620 cells coinjected with CAFs-shNC exhibited enhanced tumor growth
+(P < 0.01), whereas CAFs-shMFAP2 markedly suppressed tumor
+volume (P < 0.01), which was signiﬁcantly reversed by the
+administration of rMFAP2, restoring tumor growth to a level
+comparable to the control.
+CAFs-derived MFAP2 promotes CRC progression in vivo
+To evaluate the effect of CAFs-derived MFAP2 on the progression
+of CRC in vivo, we established mouse models of orthotopic colon
+cancer and liver metastasis. CAFs with MFAP2 knockdown were
+cocultured with CT26-Luc cells for 10 days, followed by injection
+(1 × 106 CT26: 1 × 106 CAF) into the cecum of BALB/c mice. The
+tumor volume in the cecum was measured at the study endpoint
+(As can be seen in Fig. S9, the tumor volume changes are primarily
+
+attributed to alterations in tumor cell abundance). As shown in Fig.
+3A, compared to mice injected with CT26 cells alone, the tumor
+volume in the CT26 + CAFs group was signiﬁcantly increased
+(P < 0.01). After knockdown of MFAP2 in CAFs, the tumor volume
+was signiﬁcantly reduced, while injection of rMFAP2 resulted in a
+signiﬁcant increase in tumor volume (P < 0.05). In addition, we
+quantiﬁed the number of inﬁltrating lymphocytes in the tumors
+using ﬂow cytometry. As shown in Fig. 3B, compared to the CT26
+group, the proportion of CD8+ T cells was signiﬁcantly reduced in
+the CT26 + CAFs-shNC group (P < 0.01). After knockdown of
+MFAP2 in CAFs, the proportion of inﬁltrating CD8+ T cells was
+signiﬁcantly increased (P < 0.01). However, injection of rMFAP2
+reversed this effect and blocked the immune inﬁltration induced
+by shMFAP2 (Fig. 3B, Fig. S10A, B).
+Similarly, in the liver metastasis model, we injected CT26 cells
+along with CAFs into the spleens of mice and measured the
+number of tumor nodules in the liver at the study endpoint. As
+shown in Fig. 3C, knockdown of MFAP2 in CAFs signiﬁcantly
+inhibited liver tumor growth (P < 0.01), whereas injection of
+rMFAP2 resulted in a signiﬁcant increase in the number of liver
+tumor nodules (P < 0.01). Additionally, we also quantiﬁed the
+number of lymphocytes in the liver metastatic tumors using ﬂow
+cytometry. As shown in Fig. 3D, compared to the CT26 + CAFsshNC group (P < 0.01), knockdown of MFAP2 in CAFs signiﬁcantly
+increased the proportion of inﬁltrating CD8+ T cells (P < 0.01).
+However, injection of rMFAP2 led to a signiﬁcant reduction in the
+number of inﬁltrating CD8+ T cells, indicating that inhibition of
+MFAP2 might suppress liver metastasis of the tumor by raising the
+inﬁltration of CD8+ T cells. The in vivo imaging results were
+consistent with the above ﬁndings (Fig. S11A–C). What’s more,
+when CT26 was injected alone, the addition of rMFAP2 also
+reduced the inﬁltration of CD8+ T cells and increased the
+orthotopic tumor volume (Fig. S12A–D P < 0.01). These ﬁndings
+indicate a possible association between CAFs-derived MFAP2 and
+reduced CD8⁺ T cell function, which may be linked to CRC
+progression and metastasis.
+CAFs-derived MFAP2 promotes CRC progression
+through ITGB8
+An important step in tumor cell migration is the adhesion to the
+ECM through speciﬁc focal adhesion sites, a process primarily
+mediated by integrin signaling [31, 32]. The existing literature
+reports that MFAP2 in gastric cancer can promote tumor cell
+migration through the integrin α5β1/FAK/ERK pathway [24].
+Therefore, we ﬁrst validated whether MFAP2 affects CRC progression through the integrin-FAK pathway. CRC cell lines were
+incubated with rMFAP2 and subsequently treated with FAK
+inhibitor and integrin inhibitor followed by invasion and cell
+viability assay, the results of which showed that cell invasion and
+cell viability in SW620 and HT29 were both signiﬁcantly reduced
+under the interference of FAK inhibitor and integrin inhibitor (Fig.
+4A–E, P < 0.01), suggesting that MFAP2 may exert its effect
+through the integrin pathway.
+Since integrins are transmembrane receptors that mediate the
+connection between cells and the ECM, typically composed of α
+and β subunits [33], we primarily focused on investigating the
+interaction between MFAP2 and the integrin β subunit in this
+study (the distribution of ITGB8 is mainly enriched in cancer cell
+clusters, Fig. S13). To investigate the role of integrins in MFAP2mediated signaling, ITGB1–ITGB8 were individually knocked down
+in CRC cell lines (the knockdown efﬁciency was veriﬁed in Fig.
+S14A–H), followed by incubation with rMFAP2. Among them,
+knockdown of ITGB8 markedly attenuated FAK phosphorylation
+(Fig. 4F–H, P < 0.01), suggesting that ITGB8 is critical for MFAP2induced FAK activation.
+Subsequently, CRC cells were co-cultured with CAFs, and
+immunoﬂuorescence analysis revealed co-localization of MFAP2
+and ITGB8 (Fig. 4I). When either of the proteins was knocked
+Cell Death and Disease (2026)17:159
+
+X. Zhang et al.
+
+9
+
+Fig. 3 MFAP2 derived from CAFs promoted tumor growth/metastasis and immune evasion in vivo. A Gross appearance of colorectal
+tumors using the Swiss roll technique and quantiﬁcation of tumor volume. B Representative images and quantiﬁcation of ﬂow cytometric
+analysis of CD3+ CD8+ T cells in the orthotopic tumor. C Gross appearance of liver metastasis and quantiﬁcation of the number of liver tumor
+nodules. D Representative images and quantiﬁcation of ﬂow cytometric analysis of CD3+CD8+ T cells in metastatic liver tumor nodules. Data
+are shown as mean ± SD, n = 6, *P < 0.05, **P < 0.01.
+
+Cell Death and Disease (2026)17:159
+
+X. Zhang et al.
+
+10
+
+down, the co-localization was weakened (Fig. 4I, J, Fig. S14I, J,
+P < 0.01). These results suggest that MFAP2 might exert its
+biological effects through the FAK pathway via binding to the
+integrin membrane receptor ITGB8 (knockdown of ITGB1–ITGB8
+showed no direct effect on basal cell viability under standard
+culture conditions, Fig. S14K).
+As shown in Fig. 4K, MFAP2 primarily interacts with the 1–100
+amino acid region of ITGB8, where the speciﬁc interaction site,
+
+ARG57, was predicted through protein docking using the online
+website (http://gramm.compbio.ku.edu/) and online visualization
+(http://www.ebi.ac.uk/msd-srv/prot_int/) (Fig. 4L). Next, it was
+found that the interaction between ITGB8 and MFAP2 was
+signiﬁcantly weakened after mutating ARG57 in ITGB8 by sitedirected mutagenesis experiments (Fig. 4M).
+Next, we co-cultured CRC cells with CAFs and CD8+ T cells,
+successively. As shown in Fig. 4N–P, knockdown of ITGB8 in CRC
+Cell Death and Disease (2026)17:159
+
+X. Zhang et al.
+
+Fig. 4 CAFs-derived MFAP2 promotes CRC progression through ITGB8. A Representative image of the Transwell invasion assay using SW620
+and HT29. Quantitative analysis of the number of SW620 cells (B) and HT29 cells (C) that invaded through the membrane. Cell viability of
+SW620 cells (D) and HT29 cells (E) after co-incubation with rMFAP2, FAK inhibitor or integrin inhibitor. F FAK and p-FAK expression after
+transfection with shRNA–ITGB1–ITGB8. Quantitative analysis of phosphorylated FAK (p-FAK) relative to total FAK in SW620 cells (G) and HT29
+cells (H). I Representative immunoﬂuorescence images showing the expression and localization of ITGB8 (green) and MFAP2 (red) in SW620
+cells. J Quantiﬁcation of immunoﬂuorescence signal intensity of ITGB8 and MFAP2. Immunoﬂuorescence detection of the interaction between
+MFAP2 and ITGB8 in SW620 cells from each group. K GST-pulldown assays were performed to detect the interaction between MFAP2 and
+ITGB8. L Molecular docking visualizes the site of interaction of MFAP2 with ITGB8. M Site-directed mutagenesis experiments validate the effect
+of ARG57 on the interaction between ITGB8 and MFAP2. N Representative images showing invasive cells in the transwell invasion assay after
+the ITGB8 knockdown and rMFAP2 supplement after the co-culture with CAFs and CD8+ T cells successively. Quantiﬁcation of invaded SW620
+cells (O) and HT29 cells (P) in the transwell assay. Cell viability of SW620 cells (Q) and HT29 cells (R) was quantitatively assessed using CCK8
+after the co-culture with CAFs and CD8+ T cells successively. Data are shown as mean ± SD, n = 3, *P < 0.05, **P < 0.01.
+
+cells signiﬁcantly reduced the invasive ability of tumor cells that
+remained viable after coculture with CD8⁺ T cells (P < 0.01).
+However, when rMFAP2 was added, there were no signiﬁcant
+changes in tumor cell invasion. Comparable results were observed
+when evaluating cell viability (Fig. 4Q, R). These results suggested
+that MFAP2 might primarily bind to ITGB8 and exerts its biological
+effects on cell invasion/proliferation and immune evasion in a
+FAK-dependent manner.
+MFAP2 promotes CRC progression through the ERK1/2-ETS2
+pathway
+Previous studies have reported that FAK can receive signals from
+transmembrane receptors on the cell surface, including integrins,
+cytokines, growth factors, and G protein-coupled receptors.
+Subsequently, FAK is activated in various cellular processes,
+initiating a cascade of downstream signaling events [34]. For
+example, FAK promotes the growth and metastasis of liver cancer
+stem cells through the extracellular signal-regulated kinase (ERK1/
+2) pathway [35]. ERK1/2 plays a crucial role in regulating cell
+migration by relaying signals from FAK in various cell types [36].
+ETS family transcription factors are key downstream effectors of
+the RAS/MAPK signaling pathway, with ETS1 and ETS2 being
+particularly important [37, 38]. ETS1 and ETS2 are phosphorylated
+by ERK1/2 at Thr38 and Thr72, respectively, and thus serve as
+alternative targets of the RAS/MAPK pathway [39]. Here, we
+primarily discuss the role of ETS2 in CRC.
+First, we co-cultured CAFs with CRC cell lines and found that
+MFAP2 derived from CAFs signiﬁcantly increased the levels of p-FAK,
+p-ERK1/2, and ETS2. When MFAP2 was knocked down in CAFs, this
+effect was reversed (Fig. 5A–D, Fig. S15A–D, P < 0.01), which was
+rescued via the addition of rMFAP2 (P < 0.01). Next, we knocked
+down ITGB8 in CRC cell lines and incubated them with rMFAP2.
+rMFAP2 was found to increase the levels of p-FAK, p-ERK1/2, and
+ETS2 (Fig. 5E–H, Fig. S15E–H, P < 0.01). Moreover, the exogenous
+rMFAP2 had no effect on the levels of p-FAK, p-ERK1/2, and ETS2
+after ITGB8 knockdown (Fig. 5E–H, Fig. S15E–H, P > 0.05), which
+suggested that MFAP2 might primarily participate in CRC progression through the ITGB8–FAK–ERK1/2–ETS2 dependent pathway.
+Liver metastasis model using BALB/c mice via spleen injection
+was established to assess the impact of ITGB8 knockdown in
+tumor cells under different conditions. As shown in Fig. S16A, B,
+co-injection with CAFs or supplementation with rMFAP2 signiﬁcantly increased the number of liver metastatic nodules in
+comparison with the CT26-shNC group (P < 0.01). Compared with
+the CT26-shNC + CAFs or CT26-shNC + rMFAP2 group, knockdown
+of ITGB8 in CT26 cells signiﬁcantly reduced the number of gross
+liver metastases (P < 0.01), suggesting that CAFs-derived MFAP2
+might increase metastatic burden in an ITGB8-dependent manner.
+To further assess the immune evasion, we analyzed the
+inﬁltration of CD8⁺ T cells within liver metastases by ﬂow
+cytometry using BALB/c. As shown in Fig. S16C, D, co-injection
+with CAFs or supplementation with rMFAP2 signiﬁcantly reduced
+the inﬁltration of CD8+ T cells in comparison with the CT26-shNC
+group (P < 0.01), which was signiﬁcantly reversed by ITGB8
+Cell Death and Disease (2026)17:159
+
+knockdown, indicating that CAFs-secreted MFAP2 might promote
+tumor progression, and that ITGB8 knockdown could restore
+immune inﬁltration, thereby inhibiting metastatic outgrowth.
+Next, the efﬁciency of ETS2 shRNA and overexpression was
+veriﬁed in advance, and the knockdown of ETS2 showed no obvious
+effect on cancer cell lines’ viability (Fig. S15I–L and Fig. S17A, B). We
+cocultured CRC cell lines with CD8+ T cells; the results showed that
+knockdown of ETS2 signiﬁcantly reduced tumor cell viability and
+invasion under the pressure of activated CD8+ T cells (Fig. 5I–M,
+P < 0.01), which was reversed by overexpression of ETS2 (P < 0.01).
+To further investigate the involvement of ETS2 in the MFAP2mediated pro-tumorigenic effect, ETS2 was silenced in CT26 cells.
+As shown in Fig. S11D–F, silencing ETS2 in CT26 cells abrogated
+the enhancement of liver metastasis and orthotopic tumor growth
+induced by CAFs or rMFAP2 (P < 0.01). Quantitative analysis
+conﬁrmed that both CAF- and rMFAP2-mediated promotion of
+tumor burden was dependent on ETS2 expression in tumor cells,
+as evidenced by signiﬁcantly reduced bioluminescent signals in
+the shETS2 groups (P < 0.01). These data demonstrate that CAFsderived MFAP2 might promote CRC progression and metastasis
+via a CAF–tumor–ETS2 axis.
+ETS2 inhibits CD8+ T cells through the cholesterol metabolism
+pathway
+By analyzing the GEO database (GSE41258) and performing KEGG
+pathway analysis, we found that CRLM is highly associated with
+cholesterol metabolism (Fig. 6A). Moreover, the cholesterol
+metabolic enzyme Cytochrome P450, family 27, subfamily A,
+polypeptide 1 (CYP27A1) was identiﬁed within the cholesterol
+metabolism pathway. CYP27A1 is a widely expressed mitochondrial enzyme that catalyzes the hydroxylation of cholesterol at the
+C-27 position, producing 27-hydroxycholesterol (27-HC) and bile
+acids. 27-HC is a type of oxysterol [40, 41].
+Cholesterol metabolism signiﬁcantly contributes to cancer
+progression. For instance, cholesterol-derived tumor metabolites
+such as 6-oxo-cholesterol-3β and 5α-diol bind to glucocorticoid
+receptors in breast cancer, thereby promoting tumor growth [42].
+Other metabolites also facilitate tumor cell proliferation, migration,
+and invasion [43, 44]. Cholesteryl esters (CE) and oxysterols are
+abundant cholesterol metabolites in the TME, including 27-HC and
+24-hydroxycholesterol (24-HC), which exert broad functions by
+binding to nuclear receptors such as LXR and ROR49 [45, 46].
+Cholesterol-derived oxysterols exert different effects on tumorinﬁltrating immune cells. For example, in breast cancer, 27-HC can
+attract polymorphonuclear neutrophils and γδ T cells, while
+simultaneously depleting CD8+ T cells, thereby promoting tumor
+metastasis [47, 48]. Activated T cell proliferation also relies on
+elevated cholesterol metabolism levels. SREBP2 signaling has been
+shown to be crucial for CD8+ T cell proliferation and effector
+function, while LXR signaling negatively regulates T cell activation
+[49, 50]. Endogenous activators of Liver X Receptors (LXRα and
+LXRβ) are oxysterols and the cholesterol biosynthesis pathway.
+LXRα is highly expressed in the liver, adipose tissue, and
+macrophages, while LXRβ is widely expressed [51, 52]. Therefore,
+
+11
+
+X. Zhang et al.
+
+12
+
+Fig. 5 CAFs-derived MFAP2 promotes CRC progression through the ETS2 pathway. A Western blot analysis of p-FAK, total FAK, p-ERK1/2,
+total ERK1/2, and ETS2 expression in SW620 cells co-cultured with CAFs (with MFAP2 knockdown or/and rMFAP2 incubation). Quantiﬁcation of
+p-FAK (B), p-ERK1/2 (C), and ETS2 (D) protein expression levels normalized to total protein or β-actin. E Western blot analysis of p-FAK, total
+FAK, p-ERK1/2, total ERK1/2, and ETS2 in SW620 cells treated with rMFAP2 or sh-ITGB8, or the combination. Quantiﬁcation of p-FAK (F), p-ERK1/
+2 (G), and ETS2 (H) expression. (I) Representative images of Transwell invasion assays in SW620 and HT29 cells co-cultured with CD8⁺ T cells
+after ETS2 knockdown or ETS2 overexpression. Scale bars = 50 μm. Quantiﬁcation of the number of invaded SW620 (J) and HT29 (K) cells
+under the indicated conditions. CCK-8 assay showing the cell viability of SW620 (L) and HT29 (M) cells cocultured with CD8⁺ T cells after ETS2
+modulation. Data are presented as mean ± SD. *P < 0.05, **P < 0.01.
+Cell Death and Disease (2026)17:159
+
+X. Zhang et al.
+
+13
+
+Fig. 6 ETS2 inhibits CD8+ T cells through the cholesterol metabolism pathway. A Enrichment analysis of KEGG pathway in CRLM.
+B Representative immunoblot images of CYP27A1 and LXRβ protein expression in tumor cell lines or CD8+ T cells following ETS2 knockdown
+or overexpression in tumor cells. Quantiﬁcation of CYP27A1 and LXRβ protein expression after knockdown or overexpression of ETS2 in
+SW620 cells (C) and HT29 cells (D). E Representative images of invaded cells stained with crystal violet in the Transwell invasion assay.
+F Quantiﬁcation of invaded cells in the Transwell invasion assay. G Quantiﬁcation of cell viability in SW620 under different intervention
+conditions. H Representative ﬂow cytometry plots of apoptosis staining in CD8⁺ T cells treated with different concentrations of 27-HC.
+I Quantiﬁcation of apoptotic CD8⁺ T cells following treatment with increasing concentrations of 27-HC. J Cell viability of SW620 was quantiﬁed
+under various treatment conditions. Data are shown as mean ± SD, n = 3, *P < 0.05, **P < 0.01.
+Cell Death and Disease (2026)17:159
+
+X. Zhang et al.
+
+14
+oxysterols abundant in the TME may suppress T cell-mediated
+anti-tumor immunity by activating LXRβ.
+First, we predicted the transcription factor of CYP27A1 to be
+ETS2 using PROMO. Next, we co-cultured CRC cells with CD8+
+T cells, and upon knockdown of ETS2, the levels of CYP27A1 in
+tumor cells and LXRβ in CD8+ T cells were signiﬁcantly reduced
+(Fig. 6B–D, P < 0.01). However, overexpression of ETS2 resulted in a
+signiﬁcant increase in the expression levels of both proteins
+(P < 0.01). Next, we cocultured CRC cells with CD8⁺ T cells in the
+presence of cholesterol to evaluate the inhibitory effect of CD8⁺
+T cells on tumor cells. The results showed that knockdown of ETS2
+reduced tumor cell invasion (P < 0.01) and viability (P < 0.01) after
+the stress of CD8+ T cells. While overexpression of
+ETS2 signiﬁcantly enhanced tumor cell invasion and viability
+(Fig. 6E–G, Fig. S18A–C, P < 0.01). However, knockdown of
+CYP27A1 resulted in a marked decrease in tumor cell invasion
+and viability (P < 0.01), indicating that overexpression of ETS2
+might exert effects through the ETS2–CYP27A1 axis. Subsequently,
+CD8⁺ T cells were treated with a gradient of 27-HC concentrations.
+A dose-dependent increase in CD8⁺ T cell apoptosis was observed
+(P < 0.01), accompanied by a signiﬁcant enhancement in tumor
+cell viability (Fig. 6H–J, Fig. S18D–F, P < 0.05 and P < 0.01).
+To elucidate the role of MFAP2 in regulating cholesterol
+metabolite production within the TME, we ﬁrst measured 27-HC
+levels in co-culture supernatants of CT26 colon carcinoma cells
+and CAFs with stable knockdown of MFAP2. ELISA analysis
+revealed that CT26 cells cocultured with control CAFs exhibited
+signiﬁcantly elevated 27-HC levels compared to CT26 cells alone
+(Fig. S19A, P < 0.01). In contrast, MFAP2 silencing in CAFs
+(shMFAP2) markedly reduced 27-HC concentrations. Importantly,
+reconstitution with rMFAP2 protein (shMFAP2 + rMFAP2) partially
+restored 27-HC production (P < 0.01).
+We next examined whether this regulatory effect persists
+in vivo. Orthotopic tumor models were established by co-injecting
+CT26 cells with corresponding CAF subtypes into syngeneic mice.
+Consistent with the in vitro ﬁndings, tumors formed in the
+presence of MFAP2-deﬁcient CAFs exhibited signiﬁcantly lower
+intratumoral 27-HC levels compared to those co-injected with
+control CAFs (P < 0.01), while rMFAP2 supplementation restored
+27-HC accumulation in tumor tissues (Fig. S19B, P < 0.01).
+These results indicate that MFAP2-expressing CAFs are a critical
+regulator of tumor-derived 27-HC, suggesting a potential mechanism by which the stromal compartment modulates cholesterol
+metabolism and immunomodulatory signaling in the TME.
+MFAP2 promotes CRC progression in vivo through the ETS2
+pathway
+To further validate the role of MFAP2 in regulating CRC through
+ETS2 in vivo, we established a syngeneic CRC model using CT26
+cells. As shown in Fig. 7A, B, compared to the group injected with
+CT26 cells alone, the combination of CT26 cells and CAFs
+signiﬁcantly promoted CRC growth (P < 0.01). However, after
+transfecting CT26 cells with shETS2, the tumor growth-promoting
+effect induced by CAF co-injection was signiﬁcantly attenuated
+(P < 0.01). In addition, compared to the group injected with CT26
+cells alone, the addition of rMFAP2 signiﬁcantly promoted tumor
+growth (P < 0.01), while ETS2 knockdown reversed this effect
+(P < 0.01). Next, ﬂow cytometry was used to assess changes in
+(CD3+CD8+ T cells) inﬁltration within tumor tissues (Fig. 7C-D). Coinjection of CAFs or rMFAP2 led to a decrease in the proportion of
+CD3+CD8+ T cells in tumor tissues, compared with the CT26 alone
+group (P < 0.01). However, ETS2 knockdown reversed CAFs or
+rMFAP2-mediated immune suppression, evidenced by signiﬁcantly increased CD3+CD8+ T cell rates (P < 0.01).
+Meanwhile, a murine model of CRLM was established to further
+evaluate the in vivo relevance of ETS2. As shown in Fig. 7E, F,
+compared to mice injected with CT26 cells alone, co-injection with
+CAFs or administration of rMFAP2 markedly enhanced hepatic
+
+metastatic burden (P < 0.01). Notably, this pro-metastatic effect
+was signiﬁcantly attenuated upon ETS2 knockdown in CT26 cells
+(P < 0.01). To assess the immunological impact of ETS2, we further
+analyzed CD3⁺CD8⁺ T cell inﬁltration within liver metastases by
+ﬂow cytometry (Fig. 7G, H). Both CAFs and rMFAP2 led to a
+signiﬁcant reduction in intratumoral CD3+CD8⁺ T cell proportions
+(P < 0.01), suggesting an immunosuppressive microenvironment.
+Similarly, ETS2 silencing in tumor cells effectively reversed this
+suppression, restoring CD3⁺CD8⁺ T cell inﬁltration (P < 0.01).
+Collectively, these results demonstrate that CAFs-derived MFAP2
+promotes CRC metastasis and inhibits CD8⁺ T cell-mediated
+immune surveillance in an ETS2-dependent manner in vivo.
+DISCUSSION
+The TME is a dynamic ecosystem that profoundly inﬂuences
+cancer development, progression, and metastasis. Among its
+cellular components, CAFs play a pivotal role in orchestrating
+tumor behavior through secreted factors, ECM remodeling, and
+immune modulation [10]. In this study, we identiﬁed MFAP2 as a
+signiﬁcantly upregulated protein in CRC tissues, with enrichment
+in CAFs, and demonstrated its association with poor prognosis in
+CRC patients. These ﬁndings, validated through the TCGA
+database, underscore MFAP2 as a potential biomarker in CRC
+and highlight its role in CAF-CRC crosstalk within the TME. Our
+mechanistic investigations revealed that MFAP2 exerts immunosuppressive effects via the ITGB8 integrin receptor on CRC cells,
+activating the FAK–ERK1/2–ETS2–CYP27A1–LXRβ signaling axis,
+which promotes sterol secretion and CD8+ T cell exhaustion. These
+results provide novel insights into the molecular mechanisms
+underlying CAF-mediated immune evasion and tumor progression
+in CRC, offering potential therapeutic targets for immunotherapy.
+Our study builds on the growing body of evidence that CAFs
+shape the TME through secreted proteins and signaling molecules
+[53]. MFAP2, a component of extracellular elastic microﬁbrils, has
+been implicated in EMT and tumor progression across various
+cancers. MFAP2 has emerged as a critical oncogenic factor across
+multiple cancer types, contributing to tumor progression through
+diverse mechanisms. In ovarian cancer, MFAP2 promotes malignancy by activating the FOXM1/β-catenin signaling axis, thereby
+enhancing aerobic glycolysis (the Warburg effect) [23]. This
+metabolic reprogramming is accompanied by increased glucose
+uptake, lactate production, and tumor growth, and MFAP2
+overexpression is correlated with poor patient prognosis. Similarly,
+in HCC, MFAP2 facilitates tumor cell proliferation, with elevated
+expression levels being signiﬁcantly associated with reduced
+overall survival [25]. Functional studies have further demonstrated
+that MFAP2 knockdown suppresses tumor growth and is positively
+correlated with regulatory T cells (Tregs) and immune checkpoints
+such as CTLA4 and TIGIT, highlighting its potential as a prognostic
+biomarker and therapeutic target. In gastric cancer, MFAP2
+expression is markedly upregulated in tumor tissues and
+correlates with advanced stage and poor prognosis [54]. Mechanistically, it activates the PI3K/AKT signaling pathway to promote
+cell proliferation, invasion, and migration [55]. In osteosarcoma,
+MFAP2 drives EMT via activation of Notch1 signaling, enhancing
+migratory and invasive capabilities [56]. In esophageal squamous
+cell carcinoma (ESCC), MFAP2 contributes to tumor aggressiveness
+by upregulating COX-2, with overexpression linked to increased
+proliferation, invasion, and worse clinical outcomes [57]. Similarly,
+in oral squamous cell carcinoma (OSCC), MFAP2 promotes tumor
+progression by enhancing autophagy-dependent activation of the
+Wnt/β-catenin pathway, leading to elevated autophagic ﬂux,
+proliferation, and invasion [58]. Beyond its roles in tumor cells,
+MFAP2 also marks a distinct subset of CAFs in gastric cancer that
+exhibit immunosuppressive properties and contribute to immune
+evasion [59]. These MFAP2⁺ CAFs are associated with resistance to
+both immunotherapy and chemotherapy, shaping an unfavorable
+Cell Death and Disease (2026)17:159
+
+X. Zhang et al.
+
+15
+
+Fig. 7 MFAP2 promotes CRC progression through ETS2 in vivo. A Gross appearance of colorectal tumors using the Swiss roll technique and
+quantiﬁcation of tumor volume. B Quantitative analysis of orthotopic intestinal tumor volumes. C Representative ﬂow cytometry plots
+assessing the proportion of CD3⁺CD8⁺ double-positive T cells in orthotopic intestinal tumor tissues. D Quantitative analysis of CD3⁺CD8⁺
+double-positive T cells in orthotopic intestinal tumor tissues by ﬂow cytometry. E Representative images of gross pathology for liver
+metastases from CRC. F Quantitative analysis of the number of liver metastasis nodules. G Representative ﬂow cytometry data assessing the
+proportion of CD3⁺CD8⁺ double-positive T cells in liver metastasis tissues. H Quantitative analysis of CD3⁺CD8⁺ double-positive T cells in liver
+metastasis tissues. Data are shown as mean ± SD, n = 6, **P < 0.01.
+
+TME and portending poor clinical outcomes. Together, these
+ﬁndings underscore the multifaceted oncogenic roles of MFAP2
+and its signiﬁcance in tumor metabolism, immune modulation,
+and therapeutic resistance across cancers. In CRC, our ﬁndings
+further extend the oncogenic role of MFAP2 by demonstrating
+
+Cell Death and Disease (2026)17:159
+
+that it is secreted by CAFs and activates the FAK-ERK1/2 signaling
+pathway via ITGB8, culminating in ETS2-dependent upregulation
+of the cholesterol-metabolizing enzyme CYP27A1. Elevated
+CYP27A1 expression promotes sterol secretion, which in turn
+activates liver X receptor β (LXRβ) signaling and drives CD8⁺ T cell
+
+X. Zhang et al.
+
+16
+
+exhaustion. These ﬁndings highlight a novel CAF-mediated
+metabolic–immunological axis orchestrated by MFAP2, reinforcing
+its role in shaping a tumor-permissive microenvironment and
+contributing to immune evasion and therapeutic resistance
+in CRC.
+Integrin signaling plays a pivotal role in tumor progression by
+mediating cell–ECM interactions and transducing bidirectional
+signals that regulate diverse cellular processes, including proliferation, survival, migration, invasion, and therapeutic resistance.
+Dysregulated expression of integrins, particularly β1, β3, and αV
+subunits, has been observed across multiple cancer types and is
+associated with enhanced activation of downstream signaling
+pathways such as FAK/SRC, PI3K/AKT, and MAPK/ERK, which
+contribute to tumor cell growth and survival. Moreover, integrin
+signaling facilitates EMT, cytoskeletal remodeling, and MMP
+expression, thereby promoting invasiveness and metastasis
+[60–62]. In the TME, integrins are essential in shaping immunosuppressive niches by interacting with TGF-β and promoting the
+activation of CAFs and ECM remodeling [63, 64]. Given their central
+role in integrating intracellular signals and microenvironmental
+cues, integrins have emerged as promising therapeutic targets.
+Given its established association with the ECM, MFAP2 is likely
+to interact with integrin receptors, leading to the activation of
+downstream kinases such as FAK and ERK1/2, and ultimately
+enhancing the transcriptional activity of ETS2 [65]. In our study,
+treatment with rMFAP2 resulted in the activation of the
+FAK–ERK1/2-ETS2 axis, which was accompanied by increased
+expression of CYP27A1, a mitochondrial enzyme involved in
+cholesterol metabolism, which catalyzes the hydroxylation of
+cholesterol at the C27 position, producing 27-HC. Cholesterol
+upregulates the expression of inhibitory immune checkpoint
+receptors such as PD-1, TIM-3, and LAG-3 on CD8+ T cells, and
+enhances the transcriptional activity of stress-responsive transcription factors, which drives exhaustion-related gene programs.
+Importantly, reducing cholesterol levels or disrupting cholesterol
+metabolism in T cells reverses the exhausted phenotype and
+restores their anti-tumor activity. This study established a
+mechanistic link between integrin signaling and the production
+of 27-HC, an immunosuppressive oxysterol known to induce CD8+
+T cell exhaustion within the TME.
+Despite the insights provided by our study, several limitations
+should also be taken into consideration. We acknowledged that
+other signaling pathways that inﬂuence EMT were not exhaustively examined in the present work. As shown in Fig. S20, there
+was a signiﬁcant increase in phosphorylated Smad2 and Smad3
+upon rMFAP2 treatment in both HT29 and SW620 cell lines
+(P < 0.01) compared with the tumor cell line alone group and
+albumin (ALB) control group, suggesting that TGF/Smad signaling
+might be partially involved. To comprehensively address this issue,
+future research should incorporate multi-omics approaches to
+conduct a thorough and extensive exploration of other pathways
+that may inﬂuence the biological role of MFAP2. While our
+research elucidates the pivotal role of MFAP2 secreted by CAFs in
+promoting CRC progression and immune evasion, it is critical to
+acknowledge that immune cell activity can also be autonomously
+regulated or directly modulated by CRC cells during tumor
+progression [10]. Speciﬁcally, CRC cells may orchestrate immune
+suppression through mechanisms independent of CAFs, such as
+the secretion of immunosuppressive cytokines or direct interactions with immune cells [64]. As shown in Fig. S21, MFAP2
+knockdown in CAFs signiﬁcantly increased the proportion of
+Granzyme B⁺IFN-γ⁺ CD8⁺ T cells and reduced their apoptosis (in the
+CAFs-CD8+ T cell system), indicating enhanced cytotoxicity.
+Supplementation with rMFAP2 partially reversed these effects,
+suggesting that CAFs-derived MFAP2 suppresses CD8⁺ T cell
+function and promotes apoptosis, thereby contributing to an
+immunosuppressive tumor microenvironment. These ﬁndings
+highlight a direct regulatory role of CAFs on CD8⁺ T cells, which
+
+should be fully considered in future studies. Meanwhile, as the
+integrin family comprises both α and β subunits, our study
+primarily focuses on the interaction between MFAP2 and the β
+subunit. The speciﬁc roles and potential synergistic effects of the α
+subunit remain underexplored.
+Collectively, our study unveils a novel mechanism whereby
+MFAP2, secreted by CAFs, activates the ITGB8–FAK–ERK1/
+2–ETS2–CYP27A1–LXRβ signaling pathway, leading to the suppression of CD8+ T cell function and promoting malignant tumor
+progression in CRC. These ﬁndings provide critical insights into the
+role of CAFs in modulating anti-tumor immunity and highlight
+promising new avenues for developing more effective immunotherapeutic strategies for CRC.
+DATA AVAILABILITY
+All data supporting this study are presented in this article and in its Supplementary
+materials.
+
+CODE AVAILABILITY
+The codes employed for the bioinformatics analyses in this paper are not publicly
+available due to data security considerations, but can be obtained from the
+corresponding author upon reasonable request.
+
+REFERENCES
+1. Siegel RL, Wagle NS, Cercek A, Smith RA, Jemal A. Colorectal cancer statistics,
+2023. CA Cancer J Clin. 2023;73:233–54.
+2. Clinton SK, Giovannucci EL, Hursting SD. The World Cancer Research Fund/
+American Institute for Cancer Research Third Expert Report on Diet, Nutrition,
+Physical Activity, and Cancer: Impact and Future Directions. J Nutr.
+2020;150:663–71.
+3. Morgan E, Arnold M, Gini A, Lorenzoni V, Cabasag CJ, Laversanne M, et al. Global
+burden of colorectal cancer in 2020 and 2040: incidence and mortality estimates
+from GLOBOCAN. Gut. 2023;72:338–44.
+4. Swartjes H, Brouwer NPM, de Nes LCF, van Erning FN, Verhoeven RHA, Vissers
+PAJ, et al. Incidence, treatment and relative survival of early-onset colorectal
+cancer in the Netherlands since 1989. Eur J Cancer. 2022;166:134–44.
+5. Dekker E, Tanis PJ, Vleugels JLA, Kasi PM, Wallace MB. Colorectal cancer. Lancet.
+2019;394:1467–80.
+6. Tauriello DVF, Calon A, Lonardo E, Batlle E. Determinants of metastatic competency in colorectal cancer. Mol Oncol. 2017;11:97–119.
+7. Akgül Ö. Role of surgery in colorectal cancer liver metastases. World J Gastroenterol. 2014;20:6113–6122.
+8. Al Bandar MH, Kim NK. Current status and future perspectives on treatment of
+liver metastasis in colorectal cancer. Oncol Rep. 2017;37:2553–64.
+9. Takahashi H, Berber E. Role of thermal ablation in the management of colorectal
+liver metastasis. Hepatobiliary Surg Nutr. 2020;9:49–58.
+10. de Visser KE, Joyce JA. The evolving tumor microenvironment: from cancer
+initiation to metastatic outgrowth. Cancer Cell. 2023;41:374–403.
+11. Bejarano L, Jordāo MJC, Joyce JA. Therapeutic targeting of the tumor microenvironment. Cancer Discov. 2021;11:933–59.
+12. Hanahan D. Hallmarks of cancer: new dimensions. Cancer Discov. 2022;12:31–46.
+13. Bifﬁ G, Oni TE, Spielman B, Hao Y, Elyada E, Park Y, et al. IL1-induced JAK/STAT
+signaling is antagonized by TGFβ to shape CAF heterogeneity in pancreatic
+ductal adenocarcinoma. Cancer Discov. 2019;9:282–301.
+14. Sahai E, Astsaturov I, Cukierman E, DeNardo DG, Egeblad M, Evans RM, et al. A
+framework for advancing our understanding of cancer-associated ﬁbroblasts. Nat
+Rev Cancer. 2020;20:174–86.
+15. Huang H, Wang Z, Zhang Y, Pradhan RN, Ganguly D, Chandra R, et al. Mesothelial
+cell-derived antigen-presenting cancer-associated ﬁbroblasts induce expansion
+of regulatory T cells in pancreatic cancer. Cancer Cell. 2022;40:656–73.e7.
+16. Zhang X, Zheng S, Hu C, Li G, Lin H, Xia R, et al. Cancer-associated ﬁbroblastinduced lncRNA UPK1A-AS1 confers platinum resistance in pancreatic cancer via
+efﬁcient double-strand break repair. Oncogene. 2022;41:2372–89.
+17. Özdemir BernaC, Pentcheva-Hoang T, Carstens JulienneL, Zheng X, Wu C-C,
+Simpson TylerR, et al. Depletion of carcinoma-associated ﬁbroblasts and ﬁbrosis
+induces immunosuppression and accelerates pancreas cancer with reduced
+survival. Cancer Cell. 2014;25:719–34.
+18. Vitorino M, Eiriz I, Tomás TC, Vicente R, Mendes A, Freitas AR, et al. Association of
+tumor-inﬁltrating lymphocytes with survival in stages II and III colorectal cancer.
+Cureus. 2022;14:e31144.
+
+Cell Death and Disease (2026)17:159
+
+X. Zhang et al.
+
+17
+19. Philip M, Schietinger A. CD8+ T cell differentiation and dysfunction in cancer. Nat
+Rev Immunol. 2021;22:209–23.
+20. Mecham RP, Gibson MA. The microﬁbril-associated glycoproteins (MAGPs) and
+the microﬁbrillar niche. Matrix Biol. 2015;47:13–33.
+21. Segade F, Trask BC, Broekelmann TJ, Pierce RA, Mecham RP. Identiﬁcation of a
+matrix-binding domain in MAGP1 and MAGP2 and intracellular localization of
+alternative splice forms. J Biol Chem. 2002;277:11050–7.
+22. Segade F, Suganuma N, Mychaleckyj JC, Mecham RP. The intracellular form of
+human MAGP1 elicits a complex and speciﬁc transcriptional response. Int J
+Biochem Cell Biol. 2007;39:2303–13.
+23. Zhao LQ, Sun W, Zhang P, Gao W, Fang CY, Zheng AW. MFAP2 aggravates tumor
+progression through activating FOXM1/β-catenin-mediated glycolysis in ovarian
+cancer. Kaohsiung J Med Sci. 2022;38:772–80.
+24. Yao L-w, Wu L-l, Zhang L-h, Zhou W, Wu L, He K, et al. MFAP2 is overexpressed in
+gastric cancer and promotes motility via the MFAP2/integrin α5β1/FAK/ERK
+pathway. Oncogenesis. 2020;9:17.
+25. Zhu X, Cheng Y, Wu F, Sun H, Zheng W, Jiang W, et al. MFAP2 promotes the
+proliferation of cancer cells and is associated with a poor prognosis in hepatocellular carcinoma. Technol Cancer Res Treat. 2020;19:1533033820977524.
+26. Percie du Sert N, Hurst V, Ahluwalia A, Alam S, Avey MT, Baker M, et al. The
+ARRIVE guidelines 2.0: Updated guidelines for reporting animal research. J Cereb
+Blood Flow Metab. 2020;40:1769–77.
+27. Niu N, Shen X, Wang Z, Chen Y, Weng Y, Yu F, et al. Tumor cell-intrinsic epigenetic
+dysregulation shapes cancer-associated ﬁbroblasts heterogeneity to metabolically support pancreatic cancer. Cancer Cell. 2024;42:869–84.e9.
+28. Liu M, Ren Y, Zhou Z, Yang J, Shi X, Cai Y, et al. The crosstalk between macrophages and cancer cells potentiates pancreatic cancer cachexia. Cancer Cell.
+2024;42:885–903.e4.
+29. Zheng H, An M, Luo Y, Diao X, Zhong W, Pang M, et al. PDGFRα+ ITGA11+
+ﬁbroblasts foster early-stage cancer lymphovascular invasion and lymphatic
+metastasis via ITGA11-SELE interplay. Cancer Cell. 2024;42:682–700.e12.
+30. Sreekumar A, Lu M, Choudhury B, Pan T-c, Pant DK, Lawrence-Paul MR, et al.
+B3GALT6 promotes dormant breast cancer cell survival and recurrence by
+enabling heparan sulfate-mediated FGF signaling. Cancer Cell. 2024;42:52–69.e7.
+31. Paluch EK, Aspalter IM, Sixt M. Focal adhesion-independent cell migration. Annu
+Rev Cell Dev Biol. 2016;32:469–90.
+32. Ringer P, Colo G, Fassler R, Grashoff C. Sensing the mechano-chemical properties
+of the extracellular matrix. Matrix Biol. 2017;64:6–16.
+33. Humphries MJ. Integrin Structure. Biochem Soc Trans. 2000;28:311–40.
+34. Zhou J, Yi Q, Tang L. The roles of nuclear focal adhesion kinase (FAK) on cancer: a
+focused review. J Exp Clin Cancer Res. 2019;38:250.
+35. Sun J, Luo Q, Liu L, Song G. Low-level shear stress promotes migration of liver
+cancer stem cells via the FAK-ERK1/2 signalling pathway. Cancer Lett. 2018;427:1–8.
+36. Lu X, Han J, Xu X, Xu J, Liu L, Huang Y, et al. PGE2 promotes the migration of
+mesenchymal stem cells through the activation of FAK and ERK1/2 pathway.
+Stem Cells Int. 2017;2017:8178643.
+37. Plotnik JP, Budka JA, Ferris MW, Hollenhorst PC. ETS1 is a genome-wide effector
+of RAS/ERK signaling in epithelial cells. Nucleic Acids Res. 2014;42:11928–40.
+38. Kabbout M, Dakhlallah D, Sharma S, Bronisz A, Srinivasan R, Piper M, et al.
+MicroRNA 17-92 cluster mediates ETS1 and ETS2-dependent RAS-oncogenic
+transformation. PLoS ONE. 2014;9:e100693.
+39. Yang B-S, Hauser CA, Henkel G, Colman MS, Beveren CV, Stacey KJ, et al. Rasmediated phosphorylation of a conserved threonine residue enhances the
+transactivation activities of c-Ets1 and c-Ets2. Mol Cell Biol. 2023;16:538–47.
+40. Nelson ER, Wardell SE, Jasper JS, Park S, Suchindran S, Howe MK, et al. 27Hydroxycholesterol links hypercholesterolemia and breast cancer pathophysiology. Science. 2013;342:1094–8.
+41. Norlin M, von Bahr S, Bjorkhem I, Wikvall K. On the substrate speciﬁcity of human
+CYP27A1: implications for bile acid and cholestanol formation. J Lipid Res.
+2003;44:1515–22.
+42. Voisin M, de Medina P, Mallinger A, Dalenc F, Huc-Claustre E, Leignadier J, et al. Identiﬁcation of a tumor-promoter cholesterol metabolite in human breast cancers acting
+through the glucocorticoid receptor. Proc Natl Acad Sci USA. 2017;114:E9346–E55.
+43. Chimento A, Casaburi I, Avena P, Trotta F, De Luca A, Rago V, et al. Cholesterol
+and its metabolites in tumor growth: therapeutic potential of statins in cancer
+treatment. Front Endocrinol. 2019;9:807.
+44. Ding X, Zhang W, Li S, Yang H. The role of cholesterol metabolism in cancer. Am J
+Cancer Res. 2019;9:219–27.
+45. Kloudova A, Guengerich FP, Soucek P. The role of oxysterols in human cancer.
+Trends Endocrinol Metab. 2017;28:485–96.
+46. Olkkonen VM, Beaslas O, Nissila E. Oxysterols and their cellular effectors. Biomolecules. 2012;2:76–103.
+47. Baek AE, Yu Y-RA, He S, Wardell SE, Chang C-Y, Kwon S, et al. The cholesterol
+metabolite 27 hydroxycholesterol facilitates breast cancer metastasis through its
+actions on immune cells. Nat Commun. 2017;8:864.
+
+Cell Death and Disease (2026)17:159
+
+48. Huang B, Song BL, Xu C. Cholesterol metabolism in cancer: mechanisms and
+therapeutic opportunities. Nat Metab. 2020;2:132–41.
+49. Kidani Y, Elsaesser H, Hock MB, Vergnes L, Williams KJ, Argus JP, et al. Sterol
+regulatory element-binding proteins are essential for the metabolic programming of effector T cells and adaptive immunity. Nat Immunol. 2013;14:489–99.
+50. Bensinger SJ, Bradley MN, Joseph SB, Zelcer N, Janssen EM, Hausner MA, et al.
+LXR signaling couples sterol metabolism to proliferation in the acquired immune
+response. Cell. 2008;134:97–111.
+51. Janowski BA, Willy PJ, Devi TR, Falck JR, Mangelsdorf DJ. An oxysterol signalling
+pathway mediated by the nuclear receptor LXR alpha. Nature. 1996;383:728–31.
+52. Repa JJ, Mangelsdorf DJ. The role of orphan nuclear receptors in the regulation of
+cholesterol homeostasis. Annu Rev Cell Dev Biol. 2000;16:459–81.
+53. Kennel KB, Bozlar M, De Valk AF, Greten FR. Cancer-associated ﬁbroblasts in
+inﬂammation and antitumor immunity. Clin Cancer Res. 2023;29:1009–16.
+54. Song L, Wang S, Li Q, Lu Y, Yang R, Feng X. Identiﬁcation and validation of a m5C
+RNA modiﬁcation-related gene signature for predicting prognosis and immunotherapeutic efﬁciency of gastric cancer. J Oncol. 2023;2023:9931419.
+55. Guo P, Dai T, Jin X, Wu H, Qiu S, Tang C, et al. MFAP2 promotes the malignant
+progression of gastric cancer via activating the PI3K/AKT signaling pathway. J
+Recept Signal Transduct. 2025;45:150–9.
+56. Jiang S, Zheng Z, Yuan B, Yan R, Yao Q, Chen H, et al. MFAP2 induces epithelialmesenchymal transformation of osteosarcoma cells by activating the Notch1
+pathway. Transl Cancer Res. 2024;13:2847.
+57. Chu Z, Pan P, Qi S, Fang S, Zhang Z, Cheng Z, et al. MFAP2 promotes the progress
+of esophageal squamous cell carcinoma by enhancing PTGS2 signaling. J Cancer.
+2025;16:2846.
+58. Zhang H, Shen S, Feng C, Chen G, Wang X. MFAP2 promotes the progression of
+oral squamous cell carcinoma by activating the Wnt/β-catenin signaling pathway
+through autophagy: MFAP2 and autophagy-induced OSCC progression. Acta
+Biochim Biophys Sin. 2023;55:1445.
+59. Wei R, Song J, Liu X, Huo S, Liu C, Liu X. Immunosuppressive MFAP2+ cancer
+associated ﬁbroblasts conferred unfavorable prognosis and therapeutic resistance in gastric cancer. Cell Oncol. 2024;47:55–68.
+60. Cooper J, Giancotti FG. Integrin signaling in cancer: mechanotransduction,
+stemness, epithelial plasticity, and therapeutic resistance. Cancer cell.
+2019;35:347–67.
+61. Park EJ, Myint PK, Ito A, Appiah MG, Darkwah S, Kawamoto E, et al. Integrin-ligand
+interactions in inﬂammation, cancer, and metabolic disease: insights into the
+multifaceted roles of an emerging ligand irisin. Front Cell Dev Biol.
+2020;8:588066.
+62. Wong P-P, Muñoz-Félix JM, Hijazi M, Kim H, Robinson SD, De Luxán-Delgado B,
+et al. Cancer burden is controlled by mural cell-β3-integrin regulated crosstalk
+with tumor cells. Cell. 2020;181:1346–63.e21.
+63. Mezu-Ndubuisi OJ, Maheshwari A. The role of integrins in inﬂammation and
+angiogenesis. Pediatr Res. 2021;89:1619–26.
+64. Kamali Zonouzi S, Pezeshki P, Razi S, Rezaei N. Cancer-associated ﬁbroblasts in
+colorectal cancer. Clin Transl Oncol. 2022;24:757–69.
+65. Deng Y, Huang X, Yang Y, Zhang Y, Zeng B, Bao Y, et al. MFAP2 upregulation
+promotes ESCC metastasis via FAK–AKT signaling pathway. FASEB J.
+2024;38:e70266.
+
+ACKNOWLEDGMENTS
+We extend our gratitude to Nanjing First Hospital for their support in conducting the
+experiments.
+
+AUTHOR CONTRIBUTIONS
+XZ, YXF, and CQX contributed equally to this work. XZ, YXF, CQX, QMD, and CL jointly
+conceived the study and designed the overall research framework. XZ and CQX were
+primarily responsible for carrying out the in vitro and in vivo experiments, while BN,
+ZHY, and MWS substantially contributed to experimental implementation, sample
+preparation, and data collection. XZ and YXF processed and organized the raw
+datasets. XZ, YXF, TL, FJM, HTD, and JJ analyzed and interpreted the data, ensuring
+the robustness and reproducibility of the ﬁndings. YXF, TL, and CQX conducted the
+bioinformatics analyses and statistical modeling, including transcriptomic data
+processing, pathway enrichment analysis, and statistical validation. HTD, JJ, QMD, and
+CL supervised the study and provided critical guidance on experimental design, data
+interpretation, and overall project direction. YXF, XZ, and CQX drafted the original
+paper. QMD, HTD, JJ, and CL revised the paper, contributed critical intellectual input,
+and approved the ﬁnal version. QMD, CL, XZ, TL, YXF, and HTD coordinated funding
+acquisition and project administration.
+
+X. Zhang et al.
+
+18
+FUNDING
+This study was supported by the National Natural Science Foundation of China (Nos.
+82172558, 82303498, 82204394, 82373112, 82273971, 82274163, 81803763, and
+82574443). Nanjing special foundation for health science and technology development project (YKK22122). Hospital Pharmacy Foundation of Nanjing Pharmaceutical
+Association-Changzhou SiYao Pharmaceuticals (2022YX009, 2022YX010), and the
+Natural Science Foundation of Jiangsu Province (BK20231129). Natural Science
+Research of Jiangsu Higher Education Institutions of China (24KJB310009). Sichuan
+Provincial Natural Science Foundation Project: 2026NSFSC0688. Chengdu Medical
+Research Project: 2025114.
+
+COMPETING INTERESTS
+The authors declare no competing interests.
+
+ADDITIONAL INFORMATION
+Supplementary information The online version contains supplementary material
+available at https://doi.org/10.1038/s41419-026-08413-w.
+Correspondence and requests for materials should be addressed to Yuxiang Fei,
+Hongting Diao, Jing Ji, Qianming Du or Chao Liu.
+
+Reprints and permission information is available at http://www.nature.com/
+reprints
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims
+in published maps and institutional afﬁliations.
+
+Open Access This article is licensed under a Creative Commons
+Attribution 4.0 International License, which permits use, sharing,
+adaptation, distribution and reproduction in any medium or format, as long as you give
+appropriate credit to the original author(s) and the source, provide a link to the Creative
+Commons licence, and indicate if changes were made. The images or other third party
+material in this article are included in the article’s Creative Commons licence, unless
+indicated otherwise in a credit line to the material. If material is not included in the
+article’s Creative Commons licence and your intended use is not permitted by statutory
+regulation or exceeds the permitted use, you will need to obtain permission directly
+from the copyright holder. To view a copy of this licence, visit http://
+creativecommons.org/licenses/by/4.0/.
+
+© The Author(s) 2026
+
+Cell Death and Disease (2026)17:159
+
+

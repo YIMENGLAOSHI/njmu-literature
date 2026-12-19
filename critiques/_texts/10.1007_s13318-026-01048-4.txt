@@ -1,0 +1,937 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42993469），MEDLINE 只收录期刊论文
+# TITLE: Development of a Population Pharmacokinetic Model for Aqueous Progesterone in Chinese Postmenopausal Women: Integrating Machine Learning for Covariate Screening.
+# JOURNAL: European journal of drug metabolism and pharmacokinetics (2026)
+# DOI: 10.1007/s13318-026-01048-4
+# AFFILIATIONS: Phase I Clinical Trial Unit, The First Affiliated Hospital With Nanjing Medical University, Nanjing, 210029, China. [email-redacted]. | Department of Clinical Pharmacology, School of Pharmacy, Nanjing Medical University, Nanjing, 211166, China. [email-redacted].
+# MATCHED: 邵凤(药学院/,high)
+
+European Journal of Drug Metabolism and Pharmacokinetics (2026) 51:773–784
+https://doi.org/10.1007/s13318-026-01048-4
+
+ORIGINAL RESEARCH ARTICLE
+
+Development of a Population Pharmacokinetic Model for Aqueous
+Progesterone in Chinese Postmenopausal Women: Integrating
+Machine Learning for Covariate Screening
+Lu Wang1,2 · Jie Tang1,2 · Sufeng Zhou1,2 · Tangping Zhao1,2 · Ying Ding3 · Weiwei Gao3 · Xiaoyan Zhu3 ·
+Feng Shao1,2
+Received: 7 April 2026 / Accepted: 8 October 2026 / Published online: 6 November 2026
+© The Author(s) 2026
+
+Abstract
+Background This study developed the ﬁrst population pharmacokinetic (popPK) model of subcutaneous aqueous progesterone in Chinese healthy postmenopausal women, integrating machine learning (ML) for covariate screening.
+Methods Data were obtained from an open-label, single-dose, two-period crossover bioequivalence study in 50 subjects.
+A two-compartment model with ﬁrst-order absorption (including a lag time) and ﬁrst-order elimination best described the
+concentrationtime proﬁles. Prior to conventional stepwise covariate modeling, ML algorithmsincluding adaptive least
+absolute shrinkage and selection operator (LASSO), elastic net, and random forestwere employed to identify physiological
+predictors of pharmacokinetic (PK) variability.
+Results The ML ensemble demonstrated high predictive performance and highlighted height and weight as potential covariates. However, subsequent popPK evaluation retained the eﬀects of height on clearance (CL) and body weight on peripheral
+volume (V2) and intercompartmental clearance (­ CL2) in the ﬁnal model. While these relationships were statistically identiﬁable, their clinical signiﬁcance was considered limited. The ﬁnal model was robust and used to simulate steady-state exposure
+following a once-daily 25 mg regimen. The simulated mean area under the concentrationtime curve at steady-state (AUC​ss)
+was 324 ± 45.9 μg h/L, and the average concentration (Cavg,ss) was 13.3 μg/L. Notably, 98.9% of the simulated population
+achieved a Cavg,ss ≥ 10 μg/L, the threshold for adequate luteal support.
+Conclusions This analysis provides the ﬁrst popPK characterization of aqueous progesterone, supporting the 25 mg oncedaily regimen for luteal phase support, without need for dose adjustment based on the evaluated intrinsic factors.
+Trial Registration Chinese Clinical Trial Registry ( CTR20221233, registration date: 30 May 2022; prospectively registered).
+Key Points
+This model provides the ﬁrst foundational characterization of subcutaneous aqueous progesterone disposition in
+Chinese healthy postmenopausal women.
+Lu Wang and Jie Tang have contributed equally to this work.
+* Xiaoyan Zhu
+[email-redacted]
+* Feng Shao
+[email-redacted]
+1
+
+Phase I Clinical Trial Unit, The First Aﬃliated Hospital
+With Nanjing Medical University, Nanjing 210029, China
+
+2
+
+Department of Clinical Pharmacology, School of Pharmacy,
+Nanjing Medical University, Nanjing 211166, China
+
+3
+
+Changchun GeneScience Pharmaceutical Co., Ltd, 18th
+Floor, Block A, H88 Yuehong Plaza, No. 88 Hongcao Road,
+Xuhui District, Shanghai 200233, China
+
+By integrating a machine learning ensemblecomprising adaptive LASSO, elastic net, and random forest
+with traditional pharmacometrics, the study enhances the
+robustness of covariate screening and identiﬁes height
+and weight as key physiological predictors of PK variability.
+Model-based simulations support the pharmacokinetic
+appropriateness of a 25 mg once-daily regimen, with
+over 96% of the population achieving the therapeutic
+threshold (Cavg,ss ≥ 10 μg/L) required for adequate luteal
+support without the need for dose adjustment.
+
+Vol.:(0123456789)
+
+774
+
+1 Introduction
+Progesterone is indispensable for endometrial receptivity
+and early pregnancy maintenance, necessitating robust luteal
+phase support in assisted reproductive technology (ART)
+[13]. Subcutaneous aqueous progesterone (e.g., ­Lubion®)
+oﬀers a favorable tolerability proﬁle and convenient 25 mg
+once-daily dosing, establishing it as a recommended option
+[47]. Clinical studies in Switzerland and Austria have
+shown that following a single subcutaneous injection of 25
+mg aqueous progesterone, the maximum serum concentration (Cmax) was 57.84 ± 13.55 μg/L, the area under the concentrationtime curve from time zero to inﬁnity (AUC​0∞)
+was 349.17 ± 91.10 μg h/L, and the elimination half-life
+(t½) was 13.06 ± 7.08 h; at steady state, the area under the
+concentrationtime curve over a dosing interval (AUC​ss)
+was 312.87 ± 44.40 μg h/L; and the minimum steady-state
+concentration (Cmin,ss) was 3.37 ± 1.03 μg/L [4]. However,
+its clinical pharmacokinetic (PK) rationale, particularly in
+Chinese populations, remains inadequately characterized.
+Although a serum progesterone concentration around 10
+μg/L is generally considered reﬂective of adequate luteal
+function in natural cycles [810], whether subcutaneous
+aqueous progesterone can reliably achieve and maintain this
+target exposure has not been systematically evaluated.
+Nevertheless, several key questions regarding this regimen remain unanswered. First, systematic data are lacking
+on the proportion of patients who achieve and maintain the
+target progesterone concentration (≥ 10 μg/L) with subcutaneous administration [11]. Second, the persistence of suboptimal pregnancy outcomes in certain patients may suggest
+potential interindividual variability in treatment response
+[12, 13]. Currently, the absence of a population pharmacokinetic (popPK) model for this key demographic means that
+dosing relies on empirical experience and expert consensus, introducing uncertainty in exposure predictability and
+hindering the path toward potential dose individualization.
+Establishing a robust popPK model of subcutaneous aqueous progesterone is therefore crucial to quantify exposure,
+identify covariates, and provide a solid PK foundation for
+its use in Chinese patients.
+Population pharmacokinetic modeling is a powerful tool
+for characterizing drug disposition and identifying sources of
+variability, thereby supporting evidence-based dosing. However, conventional approaches to identifying PK covariates
+particularly stepwise regression modelinghave inherent
+limitations. They are often computationally ineﬃcient when
+handling high-dimensional datasets and may fail to capture
+complex nonlinear relationships. To address these methodological constraints, machine learning (ML) techniques have
+been increasingly integrated into pharmacometric analyses.
+Valued for their capacity to eﬃciently process high-dimensional data and unveil complex patterns, ML frameworks have
+
+L. Wang et al.
+
+been successfully deployed for tasks ranging from predicting
+individual drug concentrations [14, 15] and identifying key
+covariates [1618]. As highlighted by Sibieude et al. [19],
+using ML for rapid initial prescreening in conjunction with
+traditional pharmacometric approaches, such as stepwise
+covariate modeling, can signiﬁcantly enhance the eﬃciency
+of the model-building workﬂow. This integrative strategy,
+compared with purely traditional methods, aims to enhance
+the objectivity, robustness, and explanatory power of covariate
+selection, oﬀering a reﬁned analytical pathway for early PK
+characterization.
+The primary objective of this study was to develop the
+ﬁrst popPK model of subcutaneous aqueous progesterone in
+healthy Chinese postmenopausal women, thereby providing
+a clean baseline to accurately evaluate the exogenous formulation. We further aimed to employ three machine learning
+methodsadaptive LASSO, elastic net, and random forest,
+to explore physiological covariates inﬂuencing PK parameters
+and to evaluate, through simulation, whether the 25 mg oncedaily regimen achieves target steady-state exposure associated
+with adequate luteal support. By combining advanced computational screening with classical popPK, this work seeks to
+provide a more rigorous pharmacokinetic foundation for the
+clinical use of aqueous progesterone in this population.
+
+2 Methods
+2.1 Study Design and Subjects
+The popPK analysis was conducted using data derived
+from an open-label, single-dose, two-period crossover bioequivalence study. This study was registered at chinadrugtrials.org.cn under identiﬁer CTR20221233 and performed
+in healthy Chinese postmenopausal female subjects. The
+study protocol received approval from the Ethics Committee of Shanghai Xuhui District Central Hospital, and
+all participants provided written informed consent prior
+to enrollment.
+Fifty subjects between the ages of 40 and 65 years, with
+at least 12 months having elapsed since their last menstrual
+period, were enrolled in the study. This demographic was
+speciﬁcally selected because endogenous progesterone
+decreases markedly after menopause (premenopausal follicular phase: 3.5 ± 2.5 μg/L; postmenopausal: 0.2 ± 0.1
+μg/L; p < 0.001)[20]. This baseline is clinically negligible, as it is far below the reported minimum steady-state
+concentration (Cmin,ss) of aqueous progesterone (3.37 ±
+1.03 μg/L) [4], ensuring that the measured concentrations
+strictly reﬂect the exogenous drug. Key eligibility criteria
+required a body weight of no less than 45 kg and a body
+mass index (BMI) ranging from 19 to 30 kg/m 2. Major
+exclusion criteria comprised a documented hypersensitivity
+
+Population Pharmacokinetics of Aqueous Progesterone in Chinese Postmenopausal Women
+
+to progesterone; administration of any estrogen- or progesterone-containing medication within the 6 months preceding the study; a prior history of hysterectomy; and evidence
+of clinically signiﬁcant hepatic impairment, deﬁned as
+serum alanine aminotransferase (ALT) or aspartate aminotransferase (AST) levels exceeding 1.5 times the upper
+limit of normal, or a total bilirubin concentration greater
+than 1.3 times the upper limit of normal.
+During each study period, participants received a single
+25 mg subcutaneous injection of either the test formulation
+(GenSci070) or the reference formulation (­ Lubion®). The
+two treatment periods were separated by a washout interval of 14 days. Serial blood samples for pharmacokinetic
+assessment were collected immediately prior to dosing and
+at 0.25, 0.5, 1, 1.5, 2, 2.5, 3, 4, 6, 8, 10, 12, 24, 48, 72, and
+96 h following drug administration.
+
+2.2 Bioanalytical Method
+At each designated time point, 3 mL of blood was collected into heparinized tubes. The samples were subsequently centrifuged at 2000 × g for 10 min at 4 °C. Following centrifugation, the separated plasma was aliquoted into
+cryogenic vials and stored frozen at −80 °C until analysis.
+Plasma concentrations of progesterone were quantiﬁed
+using liquid chromatographytandem mass spectrometry
+validated by the clinical trial facility of Shanghai Xuhui
+Hospital [21]. Any sample with a concentration below the
+lower limit of quantiﬁcation (BLQ) was handled in accordance with prevailing bioanalytical guidance.
+
+2.3 PopPK Model Development
+Model development and estimation were performed using
+Phoenix NLME (version 8.1) with the ﬁrst-order conditional
+estimation-extended least squares (FOCE-ELS) method.
+2.3.1 Structural and Stochastic Base Model
+One-, two-, and three-compartment models with ﬁrst-order
+absorption and elimination were compared (Supplementary
+Table S1). The two-compartment model was preferred, as
+it had the lowest Akaike information criterion (AIC). Introducing an absorption lag time (Tlag) markedly improved
+the model ﬁt, as reﬂected by a substantial drop in the −2
+log-likelihood (−2LL). For the residual error structure, the
+proportional error model was selected over the additive and
+combined models based on the lowest Bayesian information
+criterion (BIC). Therefore, the two-compartment model with
+Tlag and a proportional residual error model was established
+as the base model. Interindividual variability (IIV) was
+assumed to follow a log-normal distribution.
+
+775
+
+2.3.2 Covariate Analysis: a Hybrid Machine Learning
+and Stepwise Approach
+Prior to traditional popPK covariate modeling, a highthroughput, data-driven preliminary screening was conducted in R software (version 4.1.0). To approximate a
+normal distribution and standardize scales, continuous
+physiological covariates (age, height, weight, BMI, ALT,
+AST) were log-transformed and median-centered. Three
+complementary machine learning models were built to predict potential relationships between these covariates and
+the empirical Bayes estimates (EBEs) of pharmacokinetic
+parameters (eta: ηV, ηCL, ηV2, ηCL2, ηKa, ηTlag). Speciﬁcally,
+adaptive LASSO was used for robust variable selection,
+with selection stability assessed via a 1000-iteration bootstrap procedure (retention threshold > 80%). Elastic net
+was applied to simultaneously handle variable selection and
+high collinearity, while random forest was incorporated as
+an ensemble method to capture nonlinear relationships and
+interactions. Hyperparameters for the regularized regressions were optimized via internal tenfold crossvalidation.
+To establish a model-agnostic and globally comparable
+metric, feature importance was ranked using Shapley additive explanations (SHAP) approximation, calculated as the
+average absolute change in predictions when each covariate
+was removed. Candidate covariates with the strongest predictive inﬂuence were ultimately identiﬁed by integrating
+their SHAP importance scores with the adaptive LASSO
+bootstrap selection frequencies.
+The covariates informed by the machine learning importance ranking, along with formulation as a categorical
+covariate, were formally tested. Continuous covariates (e.g.,
+weight, height) were tested using a power model, normalized
+to the population median. Categorical covariates (formulation) were tested on absorption parameters (Ka, Tlag) and
+relative bioavailability (Frel). A stepwise forward inclusion
+(p < 0.01) and backward elimination (p < 0.001) procedure
+was used for covariate selection.
+
+2.4 Model Evaluation
+The goodness-of-ﬁt (GOF) plots were used to assess the
+adequacy of the ﬁnal model, including population prediction
+(PRED) versus observed concentration [dependent variable
+(DV)], individual prediction (IPRED) versus DV, and conditionally weighted residuals (CWRES) versus PRED and
+time [22]. Parameter precision and model robustness were
+estimated for the ﬁnal model by a nonparametric bootstrap
+procedure. A total of 500 replicate datasets were created
+from the original dataset by sampling with replacement
+using the individual subjects as the sampling unit. Each of
+these datasets was ﬁtted to the ﬁnal model to estimate the
+PK parameters, which further generated the 95% conﬁdence
+
+776
+
+intervals for the parameters. Model predictive performance
+was evaluated using a visual predictive check (VPC). The
+ﬁnal model was used to generate 1000 Monte Carlo simulation replicates from the ﬁnal parameter estimates and their
+variance matrix, and simulated results were compared with
+those observed in the study.
+
+2.5 Simulation for Clinical Dose Regimen
+Assessment
+The clinical dosing regimen was evaluated by simulating steady-state exposure after once-daily subcutaneous
+administration of 25 mg aqueous progesterone. Using the
+ﬁnal population pharmacokinetic model and its parameter
+estimates, steady-state proﬁles were simulated for a virtual
+population of 1000 individuals, with residual variability randomly sampled for each simulated observation. Key pharmacokinetic metrics at steady state were derived, including
+the AUC​ss over the dosing interval, the average concentration (Cavg,ss), and the Cmin,ss. To provide pharmacokinetic
+justiﬁcation for the recommended clinical dosage, the proportion of the simulated population achieving an average
+steady‑state concentration of at least 10 μg/La threshold
+linked to adequate luteal phase supportwas calculated.
+
+3 Results
+3.1 Demographic Characteristics
+For the population pharmacokinetic analyses, a total of 1393
+concentration observations were included, obtained from 50
+postmenopausal female subjects. Each subject received a
+single 25 mg subcutaneous injection of either GenSci070 or
+­Lubion® in both treatment periods. Baseline demographic
+and clinical characteristics of the subjects are summarized in Table 1. After excluding pre-dose BLQ observations, the ﬁnal dataset comprised 1393 quantiﬁable plasma
+concentrations.
+
+3.2 ML-Based Covariate Screening
+The base popPK model was developed according to the
+Online Resource 1. A two-compartment model with ﬁrstorder absorption including a Tlag and ﬁrst-order elimination best described the concentrationtime data, with a
+proportional residual error model selected to account for
+intraindividual variability. The formulation eﬀect on relative
+bioavailability (Frel) was additionally estimated because of
+the two-formulation crossover design. The parameter estimates of the base model are summarized in Supplementary
+Table S3. To identify potential covariates in a data-driven
+
+L. Wang et al.
+Table 1  Summary of baseline demographics and clinical characteristics
+Parameter
+
+Median (min, max)
+
+Demographics
+Age (years)
+52 (46, 64)
+Height (cm)
+156 (145, 166)
+Weight (kg)
+55.9 (45.0, 74.3)
+23.4 (19.4, 29.8)
+BMI (kg/m2)
+Clinical characteristics
+ALT (IU/L)
+15 (9, 46)
+AST (IU/L)
+19 (14, 34)
+
+Number (N)
+50
+50
+50
+50
+50
+50
+
+ALT alanine aminotransferase, AST aspartate aminotransferase, BMI
+body mass index
+
+manner prior to traditional popPK covariate evaluation, the
+EBEs of interindividual variability derived from this base
+model were used for preliminary screening. An ensemble
+machine learning framework comprising adaptive LASSO,
+elastic net, and random forest was established to comprehensively evaluate physiological and biochemical covariates.
+Figure 1 presents a comprehensive summary of the screening results from the three complementary machine learning
+methods, displaying the top 20 covariateparameter relationships ranked by their respective importance scores.
+Covariate importance analysis revealed consistent hierarchical contributions of physiological variables across the
+predictive models. All three methods consistently ranked
+body weight higher than BMI. Given the high collinearity between these two anthropometric measures (r = 0.88)
+and the superior predictive inﬂuence of body weight across
+algorithms, weight was prioritized as the candidate variable
+for further evaluation to prevent collinearity-induced interference. Height and weight showed a moderate correlation
+(r = 0.529), and both variables were considered as candidate covariates. Speciﬁcally, the adaptive LASSO method,
+reinforced by bootstrap resampling, identiﬁed six robust
+relationships with a selection frequency exceeding the 80%
+threshold: the eﬀects of body weight on V and ­CL2, alongside the eﬀects of height and body weight on CL and V2. The
+SHAP-based global importance rankings derived from the
+elastic net model were largely consistent with the adaptive
+LASSO results. Similarly, the random forest SHAP rankings
+overlapped signiﬁcantly with adaptive LASSO (identifying
+the eﬀects of weight on ­CL2, V2, and V); however, reﬂecting
+its distinct handling of collinearity, the top-ranked relationships also retained the eﬀects of BMI on ­CL2 and V.
+These ﬁndings validate the application of the hybrid
+machine learning framework as a robust, data-driven
+approach for preliminary covariate screening. The algorithms provided an objective roadmap, resulting in the
+
+Population Pharmacokinetics of Aqueous Progesterone in Chinese Postmenopausal Women
+
+selection of eight candidate covariateparameter relationships for formal testing. These included the six robust
+relationships from the hybrid ML models, and the a priori
+inclusion of formulation eﬀects on Ka and Tlag based on
+physiological and clinical relevance. Consequently, variables such as age, BMI, AST, and ALT were systematically
+excluded from the testing procedure. Subsequently, these
+eight candidates were evaluated through stepwise covariate modeling within the nonlinear mixed-eﬀects modeling
+framework (Phoenix NLME). The ﬁnal model identiﬁed the
+eﬀects of body weight on V2 and ­CL2 and height on CL as
+statistically signiﬁcant (p < 0.01). Other covariateparameter relationships, including the eﬀects of the formulation on
+Ka/Tlag, did not demonstrate statistically signiﬁcant eﬀects
+and were therefore not retained in the ﬁnal model.
+
+3.3 Final PopPK Model
+The ﬁnal model parameters are presented in Table 2. To
+assess the clinical impact of the retained covariates (the
+eﬀects of height on CL and body weight on V2 and ­CL2),
+simulations were performed using the 10th and 90th percentiles of height and weight observed in the dataset, with a
+typical subject (height 156 cm, weight 56 kg) as reference.
+At the 10th percentile of height, AUC​ss increased by 10.8%,
+and Cmin,ss increased by 22.4%; at the 90th percentile, AUC​ss
+decreased by 7.0%, and Cmin,ss decreased by 13.6%. For body
+weight, the 10th percentile lowered Cmin,ss by 12.5%, whereas
+the 90th percentile raised it by 19.8%. Given the highly pulsatile nature of endogenous progesterone secretion, American
+Society for Reproductive Medicine consensus recommended
+averaged daily progesterone values for assessing luteal function [23]. Because Cavg,ss equals AUC​ss divided by the ﬁxed
+dosing interval, its percentage changes were identical to those
+of AUC​ss. Overall, within the studied ranges, these covariates
+exerted a limited eﬀect on systemic exposure, supporting no
+routine dose adjustment by body size. Besides, the sample
+size of this study was only 50; according to Ribbing and
+Jonsson [24], with a small sample size (n ≤ 50), there is a
+very high covariate selection bias, where covariate coeﬃcients may be estimated higher than two times the true value,
+leading to an overestimation of their clinical signiﬁcance.
+Therefore, although the eﬀects of height on CL and body
+weight on V2 and ­CL2 were retained in the ﬁnal model due
+to statistical identiﬁability, their actual clinical signiﬁcance
+is considered limited. In addition, the eﬀect of the formulation on PK parameters was minimal. Speciﬁcally, the ﬁxed
+eﬀect of the formulation on Frel was estimated at −0.0461,
+corresponding to the relative bioavailability of GenSci070
+compared with that of L
+­ ubion® of 95.49% [exp(−0.0461)].
+This value is highly consistent with the geometric mean ratio
+
+777
+
+(GMR) of 95.57% obtained from the analysis of variance
+(ANOVA) of the bioequivalence trial data, which robustly
+supports the bioequivalence of the two formulations.
+
+3.4 Model Evaluation
+The diagnostic GOF plots, VPC, and bootstrap for the ﬁnal
+PK model were systematically evaluated to assess model
+adequacy. The GOF plots (Fig. 2) collectively demonstrated
+excellent concordance between observed and predicted concentrations (PRED and IPRED).
+The predictive performance of model was further corroborated by VPC (Fig. 3), where the 5th, 50th, and 95th percentiles of the observed concentrations generally remained
+within the 90% conﬁdence intervals of the corresponding
+simulated percentiles. Given the sparse quantiﬁable data
+beyond 48 h (with only two measurable samples at 72 h and
+all samples BQL at 96 h), the VPC results at these late time
+points are not informative for model evaluation. The VPC
+showed that the observed median concentrations were well
+captured by the 90% prediction intervals. Slightly wider prediction intervals were observed in the terminal phase, likely
+due to the simpliﬁed IIV structure (a diagonal OMEGA
+matrix, with the interindividual variability on V ﬁxed to zero
+and without covariance terms) necessitated by the limited
+sample size. Thus, predictions from the model are expected
+to be conservative. Finally, a total of 500 bootstrap resamples were generated, and all runs converged successfully.
+All typical parameter values from the ﬁnal model fell within
+the 95% conﬁdence intervals of the bootstrap estimates
+(Table 2). These results collectively underscore the models
+robust predictive capacity and its utility in characterizing
+the pharmacokinetic behavior of aqueous progesterone in
+Chinese women.
+
+3.5 Model Simulation Supporting the 25 mg Daily
+Regimen
+Progesterone concentrations were simulated for a dosing
+regimen of 25 mg once-daily. Using the ﬁnal popPK model,
+1000 virtual subjects were simulated to evaluate interindividual variability and the central tendency of drug exposure.
+The simulations indicated that steady state was achieved
+after three doses. Figure 4 illustrates the plasma concentrationtime proﬁles over three consecutive intervals (072 h).
+The predicted mean AUC​ss was 324 ± 45.9 μg h/L, which
+is in close agreement with the steady-state exposure (313
+± 44.4 μg h/L) reported in a previous study of ­Lubion®
+administered to healthy Austrian women [4, 25]. The
+median Cmin,ss of progesterone was 4.88 ± 1.47 μg/L. Most
+importantly, the median steady-state average concentration
+
+778
+
+L. Wang et al.
+
+Population Pharmacokinetics of Aqueous Progesterone in Chinese Postmenopausal Women
+◂Fig. 1  Machine-learning-based covariate screening results for popula-
+
+tion pharmacokinetic modeling of aqueous progesterone. a Adaptive
+LASSO with bootstrap. b Elastic net with SHAP analysis. c Random
+forest with SHAP analysis. Colors range from blue (low scores) to red
+(high scores). LASSO least absolute shrinkage and selection operator,
+SHAP Shapley additive explanations
+
+Cavg,ss was 13.3 μg/L, and 98.9% of the simulated population achieved a Cavg,ss ≥ 10 μg/L, a threshold established as
+indicative of adequate luteal phase support. These ﬁndings
+reinforce the clinical suitability of the 25 mg once-daily subcutaneous regimen, providing a quantitative basis for maintaining target exposure levels in simulated population.
+
+4 Discussion
+This study developed a stable and reliable popPK model
+for subcutaneous aqueous progesterone in Chinese postmenopausal women. A key methodological feature
+was the ML-ﬁrst strategy, in which an ensemble of ML
+
+779
+
+algorithmscomprising adaptive LASSO, elastic net, and
+random forestwere used to screen for covariates prior to
+conventional popPK evaluation. This ML framework, serving as an unbiased and data-driven prescreening tool, rapidly identiﬁed height and weight as major contributors to
+PK variability.
+The traditional popPK modeling approach, such as stepwise covariate modeling (SCM), is often computationally
+intensive and may fail to capture complex nonlinear relationships [26]. As highlighted in recent reviews [19, 27],
+EBE-based machine learning methods perform as well as
+or better than SCM in covariate selection while being substantially more time-eﬃcient. In this study, all ML analyses
+were completed within 10 min, signiﬁcantly optimizing the
+model-building workﬂow. The integration of three complementary methods ensured methodological robustness: adaptive LASSO provided theoretical consistency via its Oracle
+property [28, 29], while elastic net eﬀectively managed the
+high collinearity between weight and BMI (r = 0.88) by combining L1 and L2 regularization [30]. Furthermore, random
+forest captured potential nonlinear interactions and structural
+
+Table 2  Final parameters estimated of PopPK model
+Final model
+Parameter
+
+Estimate RSE%
+
+Population pharmacokinetic parameters
+Ka (1/h)
+CL/F (L/h)
+V/F (L)
+CL2/F (L/h)
+V2/F (L)
+Tlag (h)
+Frel
+Form × Frel
+
+2.02
+79.2
+307
+203
+676
+0.139
+1 (ﬁxed)
+0.0461
+
+Weight × V2
+Weight × ­CL2
+Height × CL
+Interindividual variability
+ω2Ka
+ω2CL
+ω2CL2
+ω2V2
+ω2Tlag
+Residual variability
+σprop
+
+Bootstrap
+Shrinkage%
+
+Median
+
+95% CI
+
+7.9
+1.8
+4.2
+7.5
+3.3
+5.0
+
+−28.2
+
+1.99
+79.2
+305
+203
+680
+0.137
+1
+−0.0437
+
+1.36
+2.45
+2.26
+
+15.9
+23.7
+21.6
+
+1.34
+2.45
+2.24
+
+(1.70, 2.33)
+(76.5, 81.9)
+(280, 332)
+(176, 238)
+(635, 726)
+(0.122, 0.152)
+(1, 1)
+(−0.0738,
+−0.0179)
+(0.82, 1.84)
+(1.19, 3.71)
+(1.07, 3.38)
+
+0.231
+0.0131
+0.253
+0.0385
+0.0355
+
+19.6
+27.7
+25
+24.4
+33.3
+
+7.4
+5.7
+5.9
+7.8
+31.2
+
+0.222
+0.0122
+0.234
+0.0360
+0.0377
+
+(0.140, 0.338)
+(0.00560, 0.0212)
+(0.131, 0.395)
+(0.0185, 0.0601)
+(0.0139 0.0734)
+
+0.196
+
+2.9
+
+7.2
+
+0.196
+
+(0.186, 0.207)
+
+Ka is the absorption rate constant. CL/F apparent clearance after subcutaneous administration, V/F apparent volume of distribution after subcutaneous administration, CL2/F apparent clearance of the peripheral compartment, V2/F apparent volume of the peripheral compartment, Tlag
+lag time, Frel relative bioavailability, Form formulation, ω2 variance of interindividual variability, ω covariance between interindividual random
+eﬀects, σprop proportional residual variability, RSE relative standard error, CI conﬁdence interval
+
+780
+
+L. Wang et al.
+
+Fig. 2  Goodness-of-ﬁt plots of the ﬁnal progesterone population
+pharmacokinetic model. Blue line: the lines of identity. Black line:
+the reference line (y = 0 or y = ± 2). Red line: the LOESS line.
+
+CWRES conditional weighted residuals, IPRED individual predicted
+concentrations, LOESS locally estimated scatterplot smoothing,
+PRED population predicted concentrations
+
+dependencies [31], oﬀering a more holistic view of the covariate space than traditional linear screening approaches.
+The robustness of the ML-ﬁrst strategy was conﬁrmed
+through a comprehensive evaluation of the candidate
+covariates against the PK parameters, assessing both selection stability and impact interpretation. Speciﬁcally, the
+1000-iteration adaptive LASSO bootstrap (> 80% frequency) supported selection stability, as the three relationships retained in the ﬁnal model were all selected at high
+frequency (effects of body weight on V2 and ­CL2, and
+height on CL). Additionally, for the elastic net and random forest models, simpliﬁed SHAP analysis was used to
+objectively quantify the speciﬁc inﬂuence of each covariate
+on the PK parameters, providing model-agnostic interpretability and enabling global ranking of covariate importance
+[32]. Notably, the global SHAP normalization process inherently assumed equal weighting across all PK parameters,
+which mathematically diluted the physiological dominance
+of clearance. This artifact explains the unexpectedly low
+SHAP ranking of heights eﬀects on CL, highlighting the
+
+critical need to interpret ML outputs based on pharmacological plausibility [33, 34]. Furthermore, while adaptive
+LASSO and elastic net tended to prioritize body weight over
+the highly collinear BMI, random forest tended to disperse
+predictive importance across bothan inherent artifact of
+random feature selection during tree splitting [35, 36].
+To benchmark whether this ML framework actually
+improved upon conventional practice, we compared its
+output with a traditional etacovariate Pearson correlation
+analysis. This analysis, guided by physiological plausibility,
+identiﬁed ten signiﬁcant relationships (p < 0.05; Supplementary Fig. S2). Six of these overlapped with the ML ﬁndings,
+whereas the remaining four comprised the eﬀects of height
+on ­CL2 and BMI on V, V2, and C
+­ L2. This comparison illustrates two advantages of ML prescreening. The ﬁrst was mitigation of multicollinearity, as Pearson correlation evaluates
+each covariate in isolation and ﬂagged several associations
+involving the highly correlated weightBMI pair, whereas
+ML consistently selected body weight as the more predictive variable and thereby avoided the unstable estimates that
+
+Population Pharmacokinetics of Aqueous Progesterone in Chinese Postmenopausal Women
+
+Fig. 3  Visual predictive check of the ﬁnal model. Points: observed
+data. Black solid lines: the 5th, 50th, and 95th percentiles of the
+observed data. Blue dashed lines: the 5th and 95th percentiles of the
+predicted data. Red dashed line: the median of the predicted data.
+Fig. 4  Simulated progesterone
+concentrationtime curves when
+treated with 25 mg once-daily
+subcutaneous aqueous progesterone. The solid black line is
+the simulated median concentration and the blue shaded ribbon represents 90% prediction
+interval
+
+781
+
+Blue shaded regions: the 90% conﬁdence intervals for the 5th and
+95th percentiles of the predicted data. Red shaded region: the 90%
+conﬁdence interval for the predicted median
+
+782
+
+arise when correlated candidates are entered together into
+SCM. The second was suppression of false-positive signals
+from univariate analysis. Although Pearson correlation
+ﬂagged the eﬀect of height on C
+­ L2 among the four nonoverlapping relationships, none of the three ML algorithms
+retained it because an unadjusted marginal association does
+not survive joint, regularized selection that retains only stable and independent predictors. SCM results were consistent with this exclusion, as sensitivity analysis showed that
+height × ­CL2 was not selected in any round of forward addition (Supplementary Table S2), with its ∆−2LL consistently
+smaller than that of the covariates chosen at each step. We
+similarly examined the eﬀects of AST on CL, ALT on CL,
+and age on CL, physiologically plausible relationships that
+were not prioritized by either ML or correlation screening,
+and none was selected in any forward-addition round. Taken
+together, ML screening was more selective than univariate
+correlation without introducing false negatives in this study.
+Notably, even ML-prioritized covariates were subsequently
+assessed for physiological plausibility before formal inclusion in SCM. Beyond these study-speciﬁc observations,
+ML prescreening served not merely as a variable ﬁlter but
+as an independent crosscheck within the model-building
+workﬂow. ML-identiﬁed relationships with strong predictive importance, when not retained by SCM, may reﬂect
+potential nonlinearity that the simple power model in SCM
+could not capture.
+Leveraging the validated final model, the simulation
+results conﬁrm that the 25 mg once-daily subcutaneous
+dosing regimen achieves and maintains steady-state progesterone concentrations sufficient to meet the efficacy
+threshold for luteal phase support. Notably, the simulated
+systemic exposure in this study was highly comparable to
+that observed in established Austrian women [25], conﬁrming the clinical suitability of the 25 mg once daily. Crucially,
+the median Cavg,ss signiﬁcantly exceeded the 10 μg/L threshold, which is widely recognized as a marker for adequate
+progesterone production and endometrial support during the
+natural cycle [37]. Recent retrospective data further conﬁrm
+that patients with serum levels below this threshold prior to
+embryo transfer experience reduced live birth rates compared with those with 10 μg/L [38]. However, the present
+study was conducted in healthy postmenopausal women,
+whereas the target ART population is clinically more heterogeneous, with variable endogenous progesterone levels
+and potential exogenous hormonal interference. Consequently, pharmacokinetic analysis of the investigated drug
+in the ART population is impractical, and whether their drug
+dispositionparticularly distribution and eliminationdiffers from that of healthy postmenopausal women remains
+unknown. Under the assumption of comparable disposition,
+our simulation predicted that 98.9% of the treated population
+
+L. Wang et al.
+
+would achieve a Cavg,ss > 10 μg/L. To assess the impact of
+dropping these covariates, we performed sensitivity simulations using the base model parameter estimates (Supplementary Table S3). In 1000 virtual individuals, the simulation
+predicted a median Cavg,ss of 13.2 μg/L, with 98.2% achieving concentrations ≥10 μg/L. This ﬁnding provides supporting information for the 25 mg once-daily regimen, although
+its direct applicability to the ART population requires further investigation.
+In conclusion, this study underscores the efficiency
+and objectivity of machine learning in optimizing covariate screening by rapidly ﬁltering irrelevant variables and
+resolving collinearity. We propose a robust screening paradigm integrating adaptive LASSO, elastic net, and random
+forest. Moving forward, the deep integration of ML with
+mechanistic pharmacometrics via scientiﬁc machine learning (SciML) [39] oﬀers a powerful framework for characterizing complex pharmacokinetic variability. In the ﬁeld
+of popPK modeling, as machine learning moves from an
+auxiliary tool for initial screening toward deep integration
+with mechanistic models, there remains broad research space
+and application prospects.
+
+5 Conclusions
+This study developed the ﬁrst popPK model of subcutaneous
+aqueous progesterone in Chinese postmenopausal women.
+The integration of ML as a prescreening tool enhanced
+covariate analysis eﬃciency. Although physiological factors (e.g., weight, height) contributed to variability, their
+eﬀects were not clinically signiﬁcant, supporting a ﬁxeddose approach. Model simulations suggested that 98.9% of
+subjects would achieve a steady-state average daily progesterone concentration ≥ 10 μg/L under the 25 mg once-daily
+regimen. Given that these results were obtained in healthy
+postmenopausal women, these ﬁndings should be extrapolated to ART patients with caution. Nonetheless, the model
+may still provide quantitative supporting information for the
+use of aqueous progesterone in ART.
+Supplementary Information The online version contains supplementary material available at https://d​ oi.o​ rg/1​ 0.1​ 007/s​ 13318-0​ 26-0​ 1048-4.
+Acknowledgments This study was funded by Changchun GeneScience
+Pharmaceutical Co., Ltd.
+Author Contributions LW and JT wrote the manuscript. LW and TZ
+performed the population pharmacokinetics modeling analysis. LW
+and JT performed the machine learning screening. SZ reviewed the
+analysis. YD and WG performed research and organized data. XZ and
+FS designed the model analysis and reviewed the model results and
+manuscript. All authors commented on previous versions of the manuscript. All authors read and approved the ﬁnal manuscript.
+
+Population Pharmacokinetics of Aqueous Progesterone in Chinese Postmenopausal Women
+Funding This study was funded by Changchun GeneScience Pharmaceutical Co., Ltd.
+Data Availability Research data are not shared.
+Code Availability The R scripts for the adaptive LASSO, elastic net,
+and random forest with SHAP covariate prescreening pipeline are provided as Online Resource 3.
+
+Declarations
+Conflict of Interest YD, WG, and XZ are employees of Changchun
+GeneScience Pharmaceutical Co., Ltd. FS is an Editorial Board member of Clinical Pharmacokinetics and was not involved in the selection
+of peer reviewers for the manuscript nor any of the subsequent editorial
+decisions.
+Ethical Approval The study protocols were approved by the Ethics
+Committee of Shanghai Xuhui District Central Hospital (Date: 1 April
+2022; Institutional Review Board of Shanghai Xuhui Hospital), and all
+participants gave written informed consent before participation in the
+study. The study was conducted according to the International Conference on Harmonization Guidelines for Good Clinical Practice and
+the ethical standards of the 1964 Declaration of Helsinki and its later
+amendments.
+Consent to Participate Written informed consent was obtained from
+all participants prior to study enrollment.
+Consent for Publication Not applicable.
+Open Access This article is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License, which permits any
+non-commercial use, sharing, adaptation, distribution and reproduction
+in any medium or format, as long as you give appropriate credit to the
+original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other
+third party material in this article are included in the articles Creative
+Commons licence, unless indicated otherwise in a credit line to the
+material. If material is not included in the articles Creative Commons
+licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission
+directly from the copyright holder. To view a copy of this licence, visit
+http://creativecommons.org/licenses/by-nc/4.0/.
+
+References
+1. van der Linden M, Buckingham K, Farquhar C, et al. Luteal phase
+support for assisted reproduction cycles. Cochrane Database Syst
+Rev. 2015. https://​doi.​org/​10.​1002/​14651​858.​CD009​154.​pub3.
+2. Soliman S, Daya S, Collins J, et al. The role of luteal phase support in infertility treatment: a meta-analysis of randomized trials.
+Fertil Steril. 1994;61(6):106876. https://​doi.​org/​10.​1016/​s0015-​
+0282(16)​56758-2.
+3. Saunders H, Khan C, DHooghe T, et al. Eﬃcacy, safety and tolerability of progesterone vaginal pessaries versus progesterone
+vaginal gel for luteal phase support after in vitro fertilisation: a
+randomised controlled trial. Hum Reprod. 2020;35(2):35563.
+https://​doi.​org/​10.​1093/​humrep/​dez261.
+4. Sator M, Radicioni M, Cometti B, et al. Pharmacokinetics and
+safety proﬁle of a novel progesterone aqueous formulation administered by the s.c. route. Gynecol Endocrinol. 2013;29(3):2058.
+https://​doi.​org/​10.​3109/​09513​590.​2012.​736560.
+
+783
+
+5. Álvarez M, Gaggiotti-Marre S, Martínez F, et al. Individualised
+luteal phase support in artiﬁcially prepared frozen embryo transfer
+cycles based on serum progesterone levels: a prospective cohort
+study. Hum Reprod. 2021;36(6):155260. https://d​ oi.o​ rg/1​ 0.1​ 093/​
+humrep/​deab0​31.
+6. Labarta E, Mariani G, Rodríguez-Varela C, et al. Individualized
+luteal phase support normalizes live birth rate in women with
+low progesterone levels on the day of embryo transfer in artiﬁcial
+endometrial preparation cycles. Fertil Steril. 2022;117(1):96103.
+https://​doi.​org/​10.​1016/j.​fertn​stert.​2021.​08.​040.
+7. Ovarian Stimulation T, Bosch E, Broer S, et al. ESHRE guideline: ovarian stimulation for IVF/ICSI. Hum Reprod Open.
+2020;2020(2):hoaa009. https://​doi.​org/​10.​1093/​hropen/​hoaa0​09.
+8. Gaggiotti-Marre S, Álvarez M, González-Foruria I, et al. Low
+progesterone levels on the day before natural cycle frozen embryo
+transfer are negatively associated with live birth rates. Hum
+Reprod. 2020;35(7):16239. https://​doi.​org/​10.​1093/​humrep/​
+deaa0​92.
+9. Cédrin-Durnerin I, Isnard T, Mahdjoub S, et al. Serum progesterone concentration and live birth rate in frozen-thawed embryo
+transfers with hormonally prepared endometrium. Reprod Biomed
+Online. 2019;38(3):47280. https://​doi.​org/​10.​1016/j.​rbmo.​2018.​
+11.​026.
+10. Jordan J, Craig K, Clifton DK, et al. Luteal phase defect: the
+sensitivity and speciﬁcity of diagnostic methods in common clinical use. Fertil Steril. 1994;62(1):5462. https://​doi.​org/​10.​1016/​
+s0015-​0282(16)​56815-0.
+11. Baker VL, Jones CA, Doody K, et al. A randomized, controlled
+trial comparing the eﬃcacy and safety of aqueous subcutaneous
+progesterone with vaginal progesterone for luteal phase support of
+in vitro fertilization. Hum Reprod. 2014;29(10):221220. https://​
+doi.​org/​10.​1093/​humrep/​deu194.
+12. González-Foruria I, Gaggiotti-Marre S, Álvarez M, et al. Factors
+associated with serum progesterone concentrations the day before
+cryopreserved embryo transfer in artiﬁcial cycles. Reprod Biomed
+Online. 2020;40(6):797804. https://d​ oi.o​ rg/1​ 0.1​ 016/j.r​ bmo.2​ 020.​
+03.​001.
+13. Labarta E, Mariani G, Paolelli S, et al. Impact of low serum progesterone levels on the day of embryo transfer on pregnancy outcome: a prospective cohort study in artiﬁcial cycles with vaginal
+progesterone. Hum Reprod. 2021;36(3):68392. https://​doi.​org/​
+10.​1093/​humrep/​deaa3​22.
+14. Park J, Kim D, Lee D, et al. Deeptdm: deep learning-based prediction of sequential therapeutic drug monitoring levels of vancomycin. IEEE J Transl Eng Health Med. 2025;13:493506. https://d​ oi.​
+org/​10.​1109/​jtehm.​2025.​36236​05.
+15. Ghanbari G, Stevens C, Aronoﬀ-Spencer E, et al. Nephrocast-V: a
+deep learning model for the prediction of vancomycin trough concentration using electronic health record data. Pharmacotherapy.
+2026;46(1):e70062. https://​doi.​org/​10.​1002/​phar.​70062.
+16. Tsyplakova A, Catic-Djorđevic A, Stefanović N, et al. Optimizing mycophenolate therapy in renal transplant patients using
+machine learning and population pharmacokinetic modeling. Med
+Sci (Basel). 2025;13(4):235. https://​doi.​org/​10.​3390/​medsc​i1304​
+0235.
+17. Zhu X, Zhang M, Wen Y, et al. Machine learning advances the
+integration of covariates in population pharmacokinetic models:
+valproic acid as an example. Front Pharmacol. 2022;13:994665.
+https://​doi.​org/​10.​3389/​fphar.​2022.​994665.
+18. Rawal A, Ou J, Zhu H, et al. Utilization of machine learning
+approaches for drug clearance prediction and population pharmacokinetic covariate analysis. Clin Transl Sci. 2025;18(9):e70359.
+https://​doi.​org/​10.​1111/​cts.​70359.
+19. Sibieude E, Khandelwal A, Hesthaven JS, et al. Fast screening of
+covariates in population models empowered by machine learning.
+
+784
+
+20.
+21.
+
+22.
+23.
+
+24.
+
+25.
+26.
+
+27.
+
+28.
+29.
+
+L. Wang et al.
+J Pharmacokinet Pharmacodyn. 2021;48(4):597609. https://​doi.​
+org/​10.​1007/​s10928-​021-​09757-w.
+Ahamed Y, et al. Sex and age speciﬁc hormonal patterns in healthy
+Chinese individuals: a cross-sectional study of reproductive hormones. Sci Rep. 2026;16(1):8299.
+Song R, Wu X, Xin L, et al. Bioequivalence of water-soluble progesterone injection (GenSci070) in healthy Chinese postmenopausal women volunteers. Clin Ther. 2025;47(4):2716. https://​doi.​
+org/​10.​1016/j.​clint​hera.​2024.​12.​015.
+FDA. Population pharmacokinetics guidance for industry. 2022.
+https://​www.​fda.​gov/​media/​128793/​downl​oad. Accessed 5 Apr
+2026.
+Practice Committees of the American Society for Reproductive
+Medicine and the Society for Reproductive Endocrinology and
+Infertility. Diagnosis and treatment of luteal phase deﬁciency: a
+committee opinion. Fertil Steril. 2011;115(6):141623. https://​
+doi.​org/​10.​1016/j.​fertn​stert.​2021.​02.​010.
+Ribbing J, Jonsson EN. Power, selection bias and predictive performance of the population pharmacokinetic covariate model. J
+Pharmacokinet Pharmacodyn. 2004;31(2):10934. https://d​ oi.o​ rg/​
+10.​1023/b:​jopa.​00000​34404.​86036.​72.
+Cometti B. Pharmaceutical and clinical development of a
+novel progesterone formulation. Acta Obstet Gynecol Scand.
+2015;94(Suppl 161):2837. https://​doi.​org/​10.​1111/​aogs.​12765.
+Wählby U, Jonsson EN, Karlsson MO. Assessment of actual signiﬁcance levels for covariate eﬀects in NONMEM. J Pharmacokinet Pharmacodyn. 2001;28(3):23152. https://​doi.​org/​10.​1023/a:​
+10115​27125​570.
+Karlsen M, Khier S, Fabre D, et al. Covariate model selection
+approaches for population pharmacokinetics: a systematic review
+of existing methods, from SCM to AI. CPT Pharmacomet Syst
+Pharmacol. 2025;14(4):62139. https://​doi.​org/​10.​1002/​psp4.​
+13306.
+Zou H. The adaptive lasso and its oracle properties. J Am Stat
+Assoc. 2006;101(476):141829. https://​doi.​org/​10.​1198/​01621​
+45060​00000​735.
+Ribbing J, Nyberg J, Caster O, et al. The LASSOa novel method
+for predictive covariate model building in nonlinear mixed eﬀects
+models. J Pharmacokinet Pharmacodyn. 2007;34(4):485517.
+https://​doi.​org/​10.​1007/​s10928-​007-​9057-1.
+
+30. Zou H, Hastie T. Regularization and variable selection via the
+elastic net. J R Stat Soc Series B Stat Methodol. 2005;67(2):301
+20. https://​doi.​org/​10.​1111/j.​1467-​9868.​2005.​00503.x.
+31. Breiman L. Random forests. Mach Learn. 2001;45(1):532.
+https://​doi.​org/​10.​1023/A:​10109​33404​324.
+32. Lundberg SM, Lee SI. A uniﬁed approach to interpreting model
+predictions. Adv Neural Inf Process Syst. 2017;30:476877.
+https://​doi.​org/​10.​48550/​arXiv.​1705.​07874.
+33. Huang Z, Denti P, Mistry H, et al. Machine learning and artiﬁcial
+intelligence in PK-PD modeling: fad, friend, or foe? Clin Pharmacol Ther. 2024;115(4):6524. https://​doi.​org/​10.​1002/​cpt.​3165.
+34. McComb M, Bies R, Ramanathan M. Machine learning in pharmacometrics: opportunities and challenges. Br J Clin Pharmacol.
+2022;88(4):148299. https://​doi.​org/​10.​1111/​bcp.​14801.
+35. Strobl C, Boulesteix AL, Kneib T, et al. Conditional variable
+importance for random forests. BMC Bioinformatics. 2008;9:307.
+https://​doi.​org/​10.​1186/​1471-​2105-9-​307.
+36. Tolosi L, Lengauer T. Classiﬁcation with correlated features:
+unreliability of feature ranking and solutions. Bioinformatics.
+2011;27(14):198694. https://​doi.​org/​10.​1093/​bioin​forma​tics/​
+btr300.
+37. Yovich JL, Conceicao JL, Stanger JD, et al. Mid-luteal serum progesterone concentrations govern implantation rates for cryopreserved embryo transfers conducted under hormone replacement.
+Reprod Biomed Online. 2015;31(2):18091. https://​doi.​org/​10.​
+1016/j.​rbmo.​2015.​05.​005.
+38. Demirel C, Özcan P, Tülek F, et al. Initiating luteal phase support
+with s.c. progesterone based on low serum progesterone on the
+transfer day in true natural cycle frozen embryo transfers. Front
+Endocrinol (Lausanne). 2023;14:1278042. https://​doi.​org/​10.​
+3389/​fendo.​2023.​12780​42.
+39. Valderrama D, Teplytska O, Koltermann LM, et al. Comparing
+scientiﬁc machine learning with population pharmacokinetic and
+classical machine learning approaches for prediction of drug concentrations. CPT Pharmacomet Syst Pharmacol. 2025;14(4):759
+69. https://​doi.​org/​10.​1002/​psp4.​13313.
+
+

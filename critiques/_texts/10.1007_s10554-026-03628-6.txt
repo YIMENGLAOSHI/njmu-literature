@@ -1,0 +1,777 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 41549193），MEDLINE 只收录期刊论文
+# TITLE: Feasibility of using synthetic myocardial extracellular volume fraction derived from blood CT attenuation for the differentiation of heart failure.
+# JOURNAL: The international journal of cardiovascular imaging (2026)
+# DOI: 10.1007/s10554-026-03628-6
+# AFFILIATIONS: Department of Radiology, The Affiliated Huai'an NO.1 People's Hospital of Nanjing Medical University, 1# Huanghe West Road, Huaiyin District, Huai'an, 223300, Jiangsu Province, China. | Department of Radiology, The Affiliated Huai'an NO.1 People's Hospital of Nanjing Medical University, 1# Huanghe West Road, Huaiyin District, Huai'an, 223300, Jiangsu Province, China. [email-redacted].
+# MATCHED: 庄莹莹(南京医科大学附属淮安第一医院（淮安市第一人民医院）/医学影像科,high); 郭莉莉(南京医科大学附属淮安第一医院（淮安市第一人民医院）/医学影像科,high)
+
+The International Journal of Cardiovascular Imaging (2026) 42:465–474
+https://doi.org/10.1007/s10554-026-03628-6
+
+ORIGINAL PAPER
+
+Feasibility of using synthetic myocardial extracellular volume fraction
+derived from blood CT attenuation for the differentiation of heart
+failure
+Meng-meng Zhu1 · Ying-ying Zhuang1 · Li-zhen Duan1 · Ai-yun Sun2 · Li-li Guo1
+Received: 13 June 2025 / Accepted: 8 January 2026 / Published online: 19 January 2026
+© The Author(s) 2026
+
+Abstract
+To evaluate the feasibility of using synthetic extracellular volume (sECV) fraction—calculated from synthetic hematocrit
+(sHCT) derived via blood CT attenuation—as an alternative for conventional ECV in differentiation heart failure (HF).
+This study prospectively included 120 patients undergoing calcium scoring (CS), coronary CT angiography (CCTA),
+and late enhancement (LE) imaging (5 min after CCTA), with HCT measured within 24 h. Conventional ECV (cECV)
+was calculated using serum HCT. An additional retrospective cohort of 207 patients with CS and HCT was analyzed.
+Linear regression was used to derive sHCT from blood CT attenuation in the left ventricle (LV), right ventricle (RV),
+and ascending aorta (AO), enabling calculation of sHCT fractions (sECVLV, sECVRV, sECVAO). Among 64 HF and 56
+nonHF patients, cECV was significantly higher in HF cases (36.83 ± 5.75 vs. 30.34 ± 4.88, P < 0.001; AUC = 0.82). The
+sECVLV, sECVRV and sECVAO showed strong correlations with cECV (R²=0.96, 0.97, and 0.93). HF patients had higher
+sECVLV (36.79 ± 6.11% vs. 30.42 ± 5.09%, P < 0.001), sECVRV (36.49 ± 6.10% vs. 30.19 ± 4.99%, P < 0.001), and sECVAO
+(36.87 ± 6.37% vs. 30.23 ± 5.31%, P < 0.001) than nonHF patients. The AUCs for detecting HF using sECVLV, sECVRV
+and sECVAO were 0.80, 0.79, and 0.80, respectively. Delong test indicated no significant differences among cECV and
+sECV fractions (all P > 0.05). All ECV fractions showed moderate negative correlations with left ventricular ejection fraction (all P < 0.05). Synthetic ECV fractions derived from cardiac CT are feasible and demonstrate diagnostic performance
+comparable to conventional ECV fraction in identifying HF.
+Keywords Heart failure · Myocardial fibrosis · Extracellular volume · Hematocrit · Cardiac imaging
+
+Introduction
+Heart failure (HF) is a growing global public health concern
+[1]. Myocardial fibrosis is a key indicator of myocardial
+injury and compromised cardiac function. It contributes to
+ventricular remodeling and alters both the mechanical and
+electrical properties of the heart, playing a critical role in the
+
+Li-li Guo
+[email-redacted]
+1
+
+Department of Radiology, The Affiliated Huai’an NO.1
+People’s Hospital of Nanjing Medical University, 1#
+Huanghe West Road, Huaiyin District, Huai’an 223300,
+Jiangsu Province, China
+
+2
+
+CT Imaging Research Center, GE HealthCare China,
+Shanghai, China
+
+progression of HF [2]. Precise and quantitative assessment
+of myocardial fibrosis is therefore critical for risk stratification, monitoring therapeutic response, and prognostic evaluation in HF patients.
+The extracellular volume (ECV) fraction reflects the
+proportion of extracellular matrix (ECM) within the cellular microenvironment and serves as a surrogate for ECM
+volume fraction [3]. Myocardial ECV fraction quantification has emerged as a vital non-invasive imaging biomarker
+for assessing diffuse myocardial fibrosis and infiltration in a
+variety of cardiac diseases, including HF and cardiomyopathies [4]– [5]. Traditionally, cardiovascular magnetic resonance imaging (CMR) with late gadolinium enhancement
+(LGE) and T1 mapping has been the reference standard for
+ECV measurement, providing valuable clinical insights into
+myocardial tissue characterization [6]– [7]. More recently,
+cardiac CT with late enhancement (LE) has been explored
+
+13
+
+466
+
+The International Journal of Cardiovascular Imaging (2026) 42:465–474
+
+as a feasible alternative for ECV fraction assessment, owing
+to its higher spatial resolution, shorter scanning times,
+wider accessibility, and simultaneous coronary assessment
+[8]. Previous studies have demonstrated strong correlations
+between CT-ECV and both CMR-based measurements and
+histological myocardial fibrosis [9].
+Conventional ECV fraction estimation requires contemporaneous blood sampling to obtain the hematocrit value
+(HCT), which may complicate workflow and reduce clinical applicability in certain settings. To address this limitation, recent investigations have introduced synthetic HCT
+(sHCT) estimation, derived through regression models linking non-contrast blood pool attenuation and serum HCT,
+thereby enabling synthetic ECV fraction calculation without
+blood sampling [10]– [11]. Synthetic ECV fraction (sECV)
+has demonstrated excellent concordance with conventional
+ECV fraction and comparable diagnostic performance in
+non-ischemic cardiomyopathy and myocardial fibrosis
+[11]– [12]. However, its application in the differential diagnosis of HF remains underexplored.
+This study aims to evaluate the feasibility of using sECV
+fraction for discriminating heart failure. Additionally, while
+previous studies typically relied on attenuation measurements from the left ventricular (LV) blood pool, emerging
+evidence suggests that attenuation values may vary across
+different blood locations—such as the LV, right ventricle
+(RV), and ascending aorta (AO)—due to anatomical structures or technical factors [13]. Accordingly, this study also
+compares synthetic and conventional ECV fractions derived
+from these three sites and investigates their respective performance in identifying heart failure.
+
+scan. In the prospective validation cohort study, hospitalized adult patients (age ≥ 18 years) with clinically diagnosed
+HF were selected and underwent CS, CCTA followed by
+LE between January 2024 and February 2025. The inclusion
+criteria were: (1) presence of signs or symptoms of HF. (2)
+B-type natriuretic peptide (BNP) ≥ 100 pg/mL or N-terminal
+pro-BNP (NT-pro BNP) ≥ 300 pg/mL. (3) New York Heart
+Association (NYHA) grade II or higher. (4) serum HCT
+measurement within 24 h before or after the scan. (5) without contraindication to iodinated contrast agents. (6) estimated glomerular filtration rate (eGFR) ≥ 30 mL/min/1.73
+m2. We recruited patients without HF for combined CS,
+CCTA, and LE scans as the control group between August
+2024 and March 2025. The inclusion criteria were: (1)
+B-type natriuretic peptide (BNP) < 100 pg/mL or N-terminal
+pro-BNP (NT-pro BNP) < 300 pg/mL. (2) serum HCT measurement within 24 h before or after the scan. (3) without
+contraindication to iodinated contrast agents. (4) eGFR ≥ 30
+mL/min/1.73 m2. Figure 1 illustrates the design of the study.
+
+Materials and methods
+Study design and population
+This study was approved by the institutional ethics committee (ethics number KY-2022-018-02), and written informed
+consent was obtained from validation cohort participants.
+Two datasets were collected for distinct purposes. The first,
+designated as the derivation cohort, was used to perform
+linear regression analysis to develop the sECV calculation
+formula. The second, serving as the validation cohort, was
+employed to compare sECV fractions with conventional
+HCT based ECV (cECV) and to evaluate their diagnostic
+performance in HF.
+Patients who underwent calcium scoring (CS) examinations between January and June 2024 were retrospectively
+included in the derivation cohort. The exclusion criteria
+were as follows: (1) images with scanning artifacts; (2)
+absence of HCT measurement within 24 h before or after the
+
+13
+
+Imaging protocol
+All patients underwent imaging with a 256-row CT scanner
+(Revolution Power CT, GE Healthcare, Wisconsin, USA).
+For the derivation cohort, a pre-contrast CS acquisition was
+performed with prospective electrocardiographic (ECG)
+gating with a 400-msec single gantry rotation during an
+inspiratory breath hold that enables image acquisition in a
+single cardiac phase. For the validation cohort, CS, CCTA
+and LE scans were performed. After CS scan, a bolus of
+40–50 mL iopromide (Ultravist 370; Bayer Healthcare,
+Berlin, Germany) was injected into the antecubital vein at
+a flow rate 4 mL/s, followed by 30 mL of saline for CCTA.
+CCTA was conducted using prospective ECG-gated acquisition with tube current modulation. Following completion
+of CCTA acquisition, an additional contrast bolus of 70–80
+mL iopromide was initiated within 3 s at a rate of 3 mL/s
+and followed by a 20 mL saline flush at a rate of 5 mL/s.
+The total amount of iopromide for CCTA and LE injection
+was 1.5 mL/kg, but not exceeding 120 mL. The LE scanning
+was performed 5 min after the second injection [14]. LE
+parameters were consistent with the CS scan. The scanning
+and reconstruction parameters of CS and LE scan were as
+follows: axial, rotation time of 0.28s, matrix size of 512 ×
+512, tube voltage of 120 kV, tube current of 300 mA, reconstructed by adaptive statistical iterative reconstruction-Veo
+with 50% blending and kernel of Stnd, slice thickness and
+intervals of 1.25 mm. The detailed CT scaning protocol was
+described in Supplementary Table S1.
+
+The International Journal of Cardiovascular Imaging (2026) 42:465–474
+
+467
+
+Fig. 1 The design of the study
+
+ECV fraction measurements
+
+Synthetic ECV measurement
+
+Conventional ECV fraction measurement
+
+In the derivation cohort, a radiologists with 5 years of experience measured the non-contrast CT attenuation values of
+the LV, RV, and AO on CS images, blinded to all clinical
+information. When the lesions were measured, care was
+taken to avoid calcifications, cardiac structures (i.e., mitral
+valve, papillary muscles) and the vessel wall, with the circular ROI diameter maintained at approximately 1 cm. Linear
+regression models were established for each site to calculate
+HCT values from CT attenuation (HU) as follows:
+
+ECV fraction was calculated conventionally using paired
+non-contrast and post-contrast CT attenuation values
+(measured in Hounsfield units, HU) acquired in CS and
+LE images. Myocardial and blood pool attenuation values were obtained from regions of interest (ROIs) placed
+in the mid-interventricular septum and LV blood pool. The
+septal region was chosen due to its distance from vertebral
+structures which may cause beam-hardening artifacts, and
+because it is a commonly validated site for diffuse fibrosis
+assessment [15]. Serum HCT values were measured within
+24 h of the CT examination. The conventional ECV fraction
+(cECV) was derived using the following formula:
+cECV =
+
+M yocardium HU LE − M yocardium HU CS
+× (1 − HCT )
+Blood HU LE − Blood HU CS
+
+sHCT = α + β × HU blood pool
+
+where α and β are regression coefficients specific to LV, RV,
+or AO sites.
+These synthetic hematocrits (sHCTLV, sHCTRV, sHCTAO) were subsequently applied within the conventional
+ECV fraction formula to calculate sECV fractions (sECVLV,
+sECVRV, sECVAO), substituting measured HCT with synthetic HCT. Figure 2 illustrates the measurement of CT
+attenuation values of blood at the LV, RV, and AO on CS
+images in the derivation cohort.
+
+13
+
+468
+
+The International Journal of Cardiovascular Imaging (2026) 42:465–474
+
+Fig. 2 The measurement of CT attenuation values of blood at the LV,
+RV, and AO on CS images in the derivation cohort (A, B) and the
+measurement process of ECV fractions in validation cohort (C, D). (A,
+Jiangsu Province) A 63-year-old patient in derivation cohort scheduled
+for orthopedic surgery who underwent CS and CCTA as part of the preoperative evaluation. The LV CT value of CS images was 42.4 HU (A),
+the RV CT value was 43.7 HU (A), and the AO CT value was 46.7 HU
+(B). The serum HCT was 38.6%. The sHCTLV, sHCTRV and sHCTAO
+were calculated using linear regression analysis. (C, D) A 70-year-old
+
+male patient with HF. The attenuation values of ventricular septum, LV
+blood pool in CS image were 47.3 HU and 42.4 HU (C), respectively.
+The attenuation values in LE image were 91.4 HU and 117.5 HU (D).
+Serum HCT value was 34.6%. The cECV fraction was 37.87%. The
+sHCTLV was 38.78% according to the formula, resulting in synthetic
+sECVLV being 35.95%. The CT attenuation values of RV and AO were
+measured, and synthetic sHCTRV, sHCTAO, sECVRV and sECVAO were
+calculated using the same method
+
+13
+
+The International Journal of Cardiovascular Imaging (2026) 42:465–474
+
+Clinical information and cardiac function
+measurement
+We collected baseline characteristics, clinical data from the
+hospital medical records, including age, sex, body mass
+index (BMI), smoking, drinking, hypertension, diabetes and
+atrial fibrillation. Fasting venous blood was collected, and
+biochemistry tests were performed in the second morning
+after the patients were admitted. Aspartate aminotransferase
+(AST), lactate dehydrogenase (LDH), creatine kinase-MB
+isoenzyme (CK-MB), high-sensitivity troponin T (hs-TnT)
+and NT-pro BNP level were measured. All participants
+underwent transthoracic echocardiography and the left ventricular ejection fraction (LVEF) was collected. Also, we
+recorded the heart rate at time of study.
+
+Statistical methods
+Statistical analyses were performed using IBM SPSS Statistics (version 23.0; SPSS Inc., Chicago, IL, USA) and Python
+(version 3.12). The Kolmogorov-Smirnov test was employed
+to assess the normality of data distributions. Data following a normal distribution are presented as means ± standard
+Table 1 Patient characteristics
+Characteristics
+HF patients
+(n = 64)
+
+NonHF
+patients
+(n = 56)
+61.75 ± 12.33
+34 (61%)
+24.98 ± 3.69
+4 (7%)
+
+P
+
+Age (years)
+65.45 ± 12.54
+0.107
+Males (n (%))
+35 (55%)
+0.509
+BMI (kg/m2)
+25.03 ± 5.08
+0.957
+Atrial fibrillation (n 23 (36%)
+< 0.001*
+(%))
+Diabetes mellitus
+15 (23%)
+13 (23%)
+0.977
+(n (%))
+Hypertension (n
+41 (64%)
+33 (59%)
+0.568
+(%))
+Hypercholesterol10 (16%)
+8 (14%)
+0.839
+emia (n (%))
+Smoking (n (%))
+18 (28%)
+11 (20%)
+0.283
+Drinking (n (%))
+7 (11%)
+5 (9%)
+0.716
+HCT (%)
+39.94 ± 5.09
+39.87 ± 6.97
+0.953
+NT-pro-BNP (pg/
+3953.08 ± 516.04 280.53 ± 58.11 < 0.001*
+mL)
+AST (U/L)
+31.94 ± 12.55
+36.19 ± 53.07
+0.380
+LDH (U/L)
+224.89 ± 44.41
+192.46 ± 45.64 < 0.001*
+CK-MB (U/L)
+13.25 ± 6.21
+11.60 ± 5.39
+0.142
+hs-TnT (ng/mL)
+0.024 ± 0.017
+0.015 ± 0.032
+0.213
+LVEF (%)
+47.73 ± 15.39
+66.07 ± 5.28
+< 0.001*
+Heart rate (bpm)
+83.27 ± 22.22
+77.38 ± 13.77
+0.089
+HF, heart failure; BMI, Body mass index; HCT: hematocrit; NT-pro
+BNP: N-terminal pro-B-type natriuretic peptide; AST: aspartate
+aminotransferase; LDH: lactate dehydrogenase; CK-MB: creatine
+kinase-MB isoenzyme; hs-TnT: high-sensitivity troponin T; LVEF:
+left ventricular ejection fraction. *, P < 0.05
+
+469
+
+deviations, whereas non-normally distributed data are presented as medians and interquartile ranges. Comparisons
+between two independent groups were conducted using the
+independent t-test for normally distributed variables, the
+Mann-Whitney U test for non-normally distributed variables, and the chi-square test for categorical variables. Comparisons among multiple paired samples were performed
+using repeated measures ANOVA for normally distributed
+variables or the Friedman test for non-normally distributed
+variables, with Bonferroni and Nemenyi post hoc corrections applied, respectively. The Pearson correlation coefficient (r) was used to evaluate the correlation between two
+continuous variables, with the strength of the correlation
+classified as weak (r ≤ 0.40), moderate (0.40 < r < 0.75), or
+strong (r ≥ 0.75). A linear regression model was established
+to derive a predictive equation for estimating sHCT based
+on non-contrast CT attenuation values obtained from blood,
+with CT attenuation as the independent variable and serum
+HCT as the dependent variable. The diagnostic performance
+of cECV and sECV fractions in identifying HF was assessed
+using the area under the receiver operating characteristic
+curve (AUC), and differences between receiver operating
+characteristic curves were compared using the DeLong test.
+A p value < 0.05 was considered statistically significant.
+
+Results
+Baseline characteristics of patients
+The derivation cohort consisted of 207 patients, including 96 males, with average age of 67.22 ± 9.38 years old.
+The baseline characteristics of the derivation cohort can be
+found in Supplementary Table S2. And the Table 1 shows
+the baseline characteristics, clinical information and cardiac
+function measurements of the 120 participants in the validation cohort, including 64 patients with HF and 56 without
+(nonHF). Compared with the nonHF group, the HF group
+had a significantly higher prevalence of atrial fibrillation
+(P < 0.001), markedly elevated NT-pro-BNP and LDH levels (P < 0.001), and significantly reduced LVEF (P < 0.001).
+For HF patients, the heart rate at examination was
+83.27 ± 22.22 bpm and for nonHF it was 77.38 ± 13.77 bpm.
+There was no statistical difference between the two groups
+(P = 0.089).
+
+Diagnostic performance of cECV for detecting HF
+The cECV of HF patients was significantly higher than
+nonHF patients(36.83 ± 5.75 vs. 30.34 ± 4.88, P < 0.001).
+The AUC for cECV in detecting HF was 0.82 (P < 0.001). A
+
+13
+
+470
+
+The International Journal of Cardiovascular Imaging (2026) 42:465–474
+
+Fig. 3 Calculation of sHCT and sECV fractions. (A) Derivation of the calculation formula for sHCT using linear regression. (B) Comparison of
+sECV fractions with cECV fraction
+
+cutoff value of 32.16% for cECV enabled the differentiation
+of heart failure with a sensitivity of 0.81.
+
+Calculation equation for sHCT and sECV
+The HCT of the 207 patients included in the derivation
+cohort was 39.99 ± 4.88%, with 43.77 ± 4.01 HU for CTLV,
+44.85 ± 4.18 HU for CTRV and 45.97 ± 4.72 HU for CTAO.
+The calculation equation of the sHCT obtained from the
+derivation cohort was as follows:
+sHCTLV = 0.75 × CT LV + 6.98
+sHCTRV = 0.75 × CT RV + 6.29
+sHCTAO = 0.62 × CT AO + 11.52
+
+In the derivation cohort, the goodness of fit (R2) for the linear regression was 0.39 using the CT value of the LV, 0.42
+for the RV, and 0.36 for the AO. In the validation cohort,
+the R2 between cECV and sECVLV, sECVRV, sECVAO were
+0.93, 0.95 and 0.86 (Fig. 3).
+
+Diagnostic performance of sECV fractions for
+detecting HF
+HF patients exhibited significantly higher values of
+sECVLV, sECVRV and sECVAO compared to nonHF patients
+(36.79 ± 6.11 vs. 30.42 ± 5.09, P < 0.001; 36.49 ± 6.10 vs.
+
+13
+
+Table 2 Comparison of the differences among four types of ECV fractions
+ECV Type Total
+HF patients NonHF patients P
+(n = 120)
+(n = 64)
+(n = 56)
+cECV
+33.81 ± 6.25 36.83 ± 5.75 30.34 ± 4.88
+< 0.001*
+sECVLV
+33.82 ± 6.47 36.79 ± 6.11 30.42 ± 5.09
+< 0.001*
+sECVRV
+33.55 ± 6.42 36.49 ± 6.10 30.19 ± 4.99
+< 0.001*
+sECVAO
+33.77 ± 6.75 36.87 ± 6.37 30.23 ± 5.31
+< 0.001*
+P2
+0.987
+*, P < 0.05
+
+30.19 ± 4.99, P < 0.001; and 36.87 ± 6.37 vs. 30.23 ± 5.31,
+P < 0.001, respectively) (Table 2). There were no significant
+differences among cECV, sECVLV, sECVRV and sECVAO
+(P = 0.987). Additionally, sECVLV, sECVRV and sECVAO all
+had favorable diagnostic performance for the detection of
+HF compared with cECV, with AUC values of 0.80, 0.79
+and 0.80, respectively (Fig. 4). The DeLong test showed
+that the pairwise comparison P-values among the diagnostic efficacy of cECV and sECV fractions for HF were all
+greater than 0.05. The detailed cutoff values and diagnostic efficacy of cECV and sECV fractions were presented in
+Table 3. Sensitivity, specificity, precision, F1 scores, and
+accuracy for each ECV fraction type were comparable, with
+sECVLV showing the highest sensitivity (0.89).
+
+Correlation between ECV fractions and LVEF
+The cECV, sECVLV, sECVRV and sECVAO showed moderate
+negative correlation with left ventricular ejection fraction
+
+The International Journal of Cardiovascular Imaging (2026) 42:465–474
+
+471
+
+Fig. 4 (A) Distribution of different ECV fractions between the HF and nonHF groups (B) ROC curves for identifying heart failure using the four
+types of ECV fractions
+Table 3 Identification of HF using the four types of ECV fractions
+ECV Type
+AUC#
+Cutoff
+Sensitivity
+cECV
+0.82
+32.16
+0.81
+sECVLV*
+0.80
+30.97
+0.89
+sECVRV*
+0.79
+32.74
+0.70
+sECVAO*
+0.80
+31.55
+0.81
+
+(R = −0.53, −0.56, −0.54 and − 0.57, respectively, P < 0.05)
+(Fig. 5).
+
+Discussion
+This study demonstrated that cECV had the potential to differentiate HF. The sECV fractions calculated based on blood
+attenuation measurements from the LV, RV, and AO did not
+differ significantly from those derived using conventional
+HCT. The regression models used to compute these sECV
+fractions exhibited a R2 of ≥ 0.86. All four ECV fractions
+measurements—based on attenuation values from the LV,
+RV, AO, and conventional HCT—showed AUC values
+exceeding 0.79 for distinguishing HF, with no statistically
+significant differences in diagnostic performance among
+them. Moreover, each of the four ECV fractions exhibited a
+moderate inverse correlation with LVEF.
+The principle underlying ECV fraction measurement
+is the quantification of the myocardial extracellular space
+by comparing contrast agent distribution between blood
+plasma and myocardial interstitium. Elevated ECV fraction
+
+Specificity
+0.71
+0.63
+0.80
+0.71
+
+Precision
+0.76
+0.73
+0.80
+0.76
+
+F1 Score
+0.78
+0.80
+0.75
+0.78
+
+Accuracy
+0.76
+0.76
+0.75
+0.76
+
+values reflect interstitial expansion, typically due to fibrosis
+or edema, common pathologies in HF [2]. Previous studies have established the value of cardiac CT derived ECV
+fraction in myocardial tissue characterization and its correspondence with CMR derived ECV fraction, which is
+often considered the reference standard [16, 17]. Our study
+demonstrated that cECV had good diagnostic performance
+for HF (AUC = 0.82) which was congruent with the pathophysiological basis.
+Kammerlander et al. [18] reported that sECV fraction
+using native blood pool T1-times to calculate the HCT is
+feasible and leads to almost identical results in comparison
+with the conventional method. Our results showed that the
+correlations between cECV and sECV fractions were strong,
+which provided further evidence supporting the feasibility
+of sECV fraction in CT, aligning well with prior reports that
+HCT can be accurately estimated from blood pool attenuation on contrast-enhanced cardiac CT [19]. sECV fraction mitigates logistical drawbacks of measuring HCT via
+blood sampling, allowing for routine and efficient myocardial extracellular matrix characterization during a single CT
+acquisition. Compared to cardiac MRI, CT derived synthetic
+
+13
+
+472
+
+The International Journal of Cardiovascular Imaging (2026) 42:465–474
+
+Fig. 5 Correlations between the
+four types of ECV fractions and
+left ventricular ejection fraction
+
+ECV fraction additionally offers shorter scan times and concurrent coronary artery assessment, which could broaden its
+clinical application.
+Our results revealed that cECV and sECV fraction had
+comparable favorable diagnostic efficacy for the detection
+of HF. The sECV fraction, relying on CT attenuation based
+sHCT, inherently captures the interstitial expansion, thereby
+providing a valid surrogate measure. Importantly, sECV
+fraction correlated moderately and inversely with LVEF,
+reflecting the expanding extracellular matrix linked to
+declining systolic function in HF. LVEF is a key parameter
+for assessing cardiac systolic function and serves as a primary metric for risk stratification and management in heart
+failure patients [20]. However, early pathological changes
+do not always lead to a reduction in EF. Previous studies
+showed that changes in ECV fraction occurred before alterations in EF, allowing for the detection of early myocardial
+injury even when EF remains preserved [21, 22]. Therefore,
+timely and convenient measurement of ECV fraction is
+important for the diagnosis and treatment of patients with
+HF.
+
+13
+
+Given the multiple potential locations for measuring
+blood pool attenuation—namely the LV, RV, and AO—comparison among sECVLV, sECVRV and sECVAO was meaningful to optimize sHCT estimation and ensure robustness
+across different sampling sites. Variability in attenuation
+values can arise from partial volume effects, flow dynamics, and contrast distribution heterogeneity in these vascular
+compartments [23]. Our analysis showed that ECV fractions
+derived from all three sites were equivalent in their diagnostic performance and correlation with HF status, underscoring flexibility in clinical practice depending on image
+quality and anatomical considerations. In previous studies
+and routine practice, the LV attenuation value is commonly
+used as the reference for the blood pool. Previous research
+utilized the average CT attenuation values from multiple
+sites, such as the LV, RV, AO, and pulmonary artery, to
+assess correlations with complete blood count, yielding better results than using a single site alone [13]. Therefore, further research could be conducted to evaluate the association
+between synthetic ECV fraction derived from the average
+CT attenuation values across multiple sites and HF.
+
+The International Journal of Cardiovascular Imaging (2026) 42:465–474
+
+Study limitations
+This study had several limitations. Firstly, it was a singlecenter analysis with modest sample size. Although synthetic
+hematocrit formulas were derived and validated within
+our cohort, heterogeneity in CT scanner vendor, imaging
+protocols, and contrast timing may influence attenuationbased hematocrit estimation and require external validation.
+Secondly, despite us maintain consistent scan ranges and
+parameters for both the CS and LE scans, this single-energy
+CT technique may be constrained by misregistration, which
+can arise during the manual delineation of regions of interest—particularly in non-enhanced scans where the myocardial septal wall is often difficult to visualize. Additionally,
+automatic voxel misalignment and inconsistent heart rates,
+which result in mismatched acquisitions between nonenhanced and delayed enhancement scans, can further contribute to registration challenges. Thirdly, in this study we
+included patients with NYHA grade II or higher, as grade
+I patients have no activity limitations and typically do not
+require hospitalization. Future research could expand the
+sample size to observe changes in CT ECV in the early
+stages of heart failure. Furthermore, we did not assess histopathological correlation or long-term prognostic value of
+sECV fraction in HF, which are important areas for further
+research.
+
+Conclusion
+In conclusion, synthetic myocardial extracellular volume
+fraction derived from blood CT attenuation is a practicable
+and reliable alternative to conventional hematocrit based
+ECV fraction for heart failure detection. Our findings support the interchangeability of synthetic ECV fraction and
+conventional ECV fraction measures with comparable diagnostic accuracy and clinical relevance. By obviating the
+need for blood drawing and streamlining workflow, synthetic ECV fraction can facilitate broader implementation
+of myocardial tissue characterization in cardiac CT imaging, ultimately enhancing the evaluation and management
+of patients with heart failure.
+Supplementary Information The
+online
+version
+contains
+supplementary material available at ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​0​7​​/​s​1​​0​5​5​4​-​0​
+2​6​-​0​3​6​2​8​-​6.
+Author contributions Meng-meng Zhu : Conceptualization, Formal
+analysis, Supervision, Writing - original draft, Writing - review & editing. Ying-ying Zhuang : Writing - review & editing, Data curation.
+Li-zhen Duan : Writing - review & editing, Data curation. Ai-Yun Sun
+: Formal analysis, Supervision, Writing - original draft, Writing - review & editing. Li-li Guo : Conceptualization, Data curation, Funding
+acquisition, Investigation, Writing - review & editing.
+
+473
+Funding This study received funding support from China Red
+Cross Foundation pilot elite research project [grant no. XM_
+LHJY2022_05_34].
+Data availability No datasets were generated or analysed during the
+current study.
+
+Declarations
+Competing interests The authors declare no competing interests.
+Open Access This article is licensed under a Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License,
+which permits any non-commercial use, sharing, distribution and
+reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the
+Creative Commons licence, and indicate if you modified the licensed
+material. You do not have permission under this licence to share
+adapted material derived from this article or parts of it. The images or
+other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to
+the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission
+directly from the copyright holder. To view a copy of this licence, visit​
+h​t​t​p​​:​/​/​​c​r​e​a​​t​i​​v​e​c​​o​m​m​o​​n​s​.​​o​r​g​​/​l​i​​c​e​n​​s​e​s​/​​b​y​​-​n​c​-​n​d​/​4​.​0​/.
+
+References
+1.
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+Ziaeian B, Fonarow GC (2016) Epidemiology and aetiology of
+heart failure. Nat Rev Cardiol 13(6):368–378. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​
+.​1​​0​3​8​​/​n​r​​c​a​r​d​i​o​.​2​0​1​6​.​2​5
+Ravassa S, López B, Treibel TA et al (2023) Cardiac fbrosis in
+heart failure: focus on non-invasive diagnosis and emerging therapeutic strategies. Mol Aspects Med 93:101194. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​
+0​.​1​​0​1​6​​/​j​.​​m​a​m​.​2​0​2​3​.​1​0​1​1​9​4
+Thongsongsang R, Songsangjinda T, Tanapibunpon P, Krittayaphong R (2021) Native T1 mapping and extracellular volume
+fraction for differentiation of myocardial diseases from normal
+CMR controls in routine clinical practice. BMC Cardiovasc Disord 21(1):270. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​8​6​​/​s​1​​2​8​7​2​-​0​2​1​-​0​2​0​8​6​-​3
+Gottbrecht M, Kramer CM, Salerno M (2019) Native T1 and
+extracellular volume measurements by cardiac MRI in healthy
+adults: a meta-analysis. Radiology 290(2):317–326. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​
+g​/​​1​0​.​1​​1​4​8​​/​r​a​​d​i​o​l​.​2​0​1​8​1​8​0​2​2​6
+Kim PK, Hong YJ, Sakuma H et al (2018) Myocardial extracellular volume fraction and change in hematocrit level: MR evaluation by using T1 mapping in an experimental model of Anemia.
+Radiology 288(1):93–98. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​4​8​​/​r​a​​d​i​o​l​.​2​0​1​8​1​7​1​
+3​4​2
+Baessler B, Mannil M, Oebel S et al (2018) Subacute and chronic
+left ventricular myocardial scar: accuracy of texture analysis on
+nonenhanced cine MR images. Radiology 286(1):103–112. ​h​t​t​p​​s​:​
+/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​4​8​​/​r​a​​d​i​o​l​.​2​0​1​7​1​7​0​2​1​3
+Dabir D, Vollbrecht TM, Luetkens JA et al (2019) Multiparametric cardiovascular magnetic resonance imaging in acute myocarditis: a comparison of different measurement approaches. J
+Cardiovasc Magn Reson 21(1):54. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​8​6​​/​s​1​​2​9​6​
+8​-​0​1​9​-​0​5​6​8​-​x
+Einstein AJ, Shaw LJ, Hirschfeld C et al (2021) International
+impact of COVID-19 on the diagnosis of heart disease. J Am Coll
+Cardiol 77(2):173–185. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​j​a​c​c​.​2​0​2​0​.​1​0​.​0​5​
+4
+
+13
+
+474
+9.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14.
+
+15.
+
+16.
+
+The International Journal of Cardiovascular Imaging (2026) 42:465–474
+Muthalaly RG, Abrahams T, Andrew, Lin et al (2024) Myocardial extracellular volume measurement using cardiac computed
+tomography. Int J Cardiovasc Imaging 40(11):2237–2245. ​h​t​t​p​​s​:​/​​
+/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​0​7​​/​s​1​​0​5​5​​4​-​0​​2​4​-​0​​3​2​​2​6​-​4Epub 2024 Oct 14
+Oda S, Emoto T, Nakaura T et al (2019) Myocardial late iodine
+enhancement and extracellular volume quantification with duallayer spectral detector dual-energy cardiac CT. Radiology Cardiothorac Imaging 1(1):e180003. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​4​8​​/​r​y​​c​t​.​2​0​
+1​9​1​8​0​0​0​3
+Treibel TA, Fontana M, Steeden JA et al (2017) Automatic quantification of the myocardial extracellular volume by cardiac computed tomography: synthetic ECV by CCT. J Cardiovasc Comput
+Tomogr 11(3):221–226. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​j​c​c​t​.​2​0​1​7​.​0​2​.​0​0​
+6
+Kim NY, Im DJ, Jong-Chan Youn. et al (2022) Synthetic extracellular volume fraction derived using virtual unenhanced Attenuation of blood on Contrast-Enhanced cardiac Dual-Energy CT in
+nonischemic cardiomyopathy. AJR Am J Roentgenol 218(3):454–
+461. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​2​​2​1​4​​/​A​J​​R​.​2​1​.​2​6​6​5​4
+Josua AD, Adrian Huber F, Senel et al (2023) Anemia detection
+and quantification in contrast-enhanced CT scans on a novel photon-counting detector CT: A prospective proof-of-concept study.
+Eur J Radiol 166:110967. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​e​j​r​a​d​.​2​0​2​3​.​1​1​
+0​9​6​7
+Lee HJ, Im DJ, Youn JC, Chang S, Suh YJ, Hong YJ et al (2016)
+Myocardial extracellular volume fraction with dual-energy equilibrium contrast-enhanced cardiac CT in nonischemic cardiomyopathy: a prospective comparison with cardiac MR imaging.
+Radiology 280(1):49–57. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​4​8​​/​r​a​​d​i​o​l​.​2​0​1​6​1​5​1​
+2​8​9
+Suzuki M, Toba T, Izawa Y et al (2021) Prognostic impact of
+myocardial extracellular volume fraction assessment using dualenergy computed tomography in patients treated with aortic
+valve replacement for severe aortic stenosis. J Am Heart Assoc
+10(18):e020655. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​6​1​​/​J​A​​H​A​.​1​2​0​.​0​2​0​6​5​5
+Nacif MS, Kawel N, Lee JJ et al (2012) Interstitial myocardial
+fibrosis assessed as extracellular volume fraction with low-radiation-dose cardiac CT. Radiology 264(3):876–883. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​
+1​0​.​1​​1​4​8​​/​r​a​​d​i​o​l​.​1​2​1​1​2​4​5​8
+
+13
+
+17. Bandula S, White SK, Flett AS et al (2013) Measurement of
+myocardial extracellular volume fraction by using equilibrium
+contrast-enhanced CT: validation against histologic findings.
+Radiology 269(2):396–403. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​4​8​​/​r​a​​d​i​o​l​o​g​y
+18. Kammerlander AA, Duca F, Binder C et al (2018) Extracellular
+volume quantification by cardiac magnetic resonance imaging
+without hematocrit sampling : ready for prime time? Wien Klin
+Wochenschr 130(5–6):190–196. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​0​7​​/​s​0​​0​5​0​8​-​
+0​1​7​-​1​2​6​7​-​y
+19. Treibel TA, Fontana M, Maestrini V et al (2016) Automatic measurement of the myocardial interstitium: synthetic extracellular
+volume quantification without hematocrit sampling. JACC Cardiovasc Imaging 9(1):54–63. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​j​c​m​g​.​2​0​1​5​
+.​1​1​.​0​0​8
+20. Members, ACC/AHA Joint Committee Members (2022) 2022
+AHA/ACC/HFSA guideline for the management of heart failure.
+J Card Fail 28(5):e1–e167. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​c​a​r​​d​f​a​​i​l​.​2​​0​2​​
+2​.​0​2​.​0​1​0
+21. Schelbert EB, Fridman Y, Wong TC et al (2017) Temporal relation between myocardial fibrosis and heart failure with preserved
+ejection fraction. JAMA Cardiol 2(9):995–1006. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​
+0​.​1​​0​0​1​​/​j​a​​m​a​c​a​r​d​i​o​.​2​0​1​7​.​2​5​1​1
+22. Wu H, Huang Y, Yang M et al (2025) Quantitative assessment
+of early changes in myocardial extracellular volume during postoperative adjuvant chemotherapy in patients with breast cancer
+via dual-layer spectral detector computed tomography: a cohort
+study. Quant Imaging Med Surg 15(1):404–416. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​
+0​.​2​​1​0​3​​7​/​q​​i​m​s​-​2​4​-​7​7​7
+23. Miller RJ, Shanbhag A, Marcinkiewicz AM et al (2025) AIenabled CT-guided end-to-end quantification of total cardiac
+activity in 18FDG cardiac PET/CT for detection of cardiac sarcoidosis. J Nucl Cardiol 22:102195. ​h​t​t​p​s​:​​​/​​/​d​o​​i​.​o​​r​​g​​/​​1​0​​.​1​0​​​1​​6​​/​j​.​​n​u​c​
+l​​c​​a​r​​d​.​​​2​0​2​5​.​1​0​2​1​9​5
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+
