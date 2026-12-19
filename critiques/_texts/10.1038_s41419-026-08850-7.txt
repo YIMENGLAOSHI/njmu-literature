@@ -1,0 +1,901 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42129148），MEDLINE 只收录期刊论文
+# TITLE: Pro-inflammatory cytokine IFN-γ protects against renal fibrosis by promoting E3 ubiquitin ligase Trim21-mediated Loxl2 degradation in tubular epithelial cells.
+# JOURNAL: Cell death & disease (2026)
+# DOI: 10.1038/s41419-026-08850-7
+# AFFILIATIONS: Center for Kidney Diseases, the Second Affiliated Hospital of Nanjing Medical University, Nanjing, China. [email-redacted]. | Department of Clinical Genetics, the Second Affiliated Hospital of Nanjing Medical University, Nanjing, China. [email-redacted].
+# MATCHED: 戴春笋(南京医科大学第二附属医院/肾脏内科,high)
+
+www.nature.com/cddis
+
+ARTICLE
+
+OPEN
+
+Pro-inﬂammatory cytokine IFN-γ protects against renal ﬁbrosis
+by promoting E3 ubiquitin ligase Trim21-mediated Loxl2
+degradation in tubular epithelial cells
+Hanlu Jiang
+
+1
+
+, Mengru Gu1, Mengzhu Tan1, Xueling Chen1, Xiaokai Yang1, Yizhi Ren2, Xiaoli Sun2 and Chunsun Dai
+
+1,2 ✉
+
+1234567890();,:
+
+© The Author(s) 2026
+
+The excessive accumulation of extracellular matrix (ECM) is a hallmark of renal interstitial ﬁbrosis, its underlying mechanisms are
+incompletely understood. Here, we identify the E3 ubiquitin ligase Tripartite motif-containing protein 21 (Trim21) as a key regulator
+of this process. We found that Trim21 is upregulated in the tubular cells of ﬁbrotic kidneys from both chronic kidney disease (CKD)
+patients and mouse models. Using tubular cell-speciﬁc Trim21 knockout mice, we demonstrated that Trim21 induction protects
+against ECM accumulation and renal ﬁbrosis. Mechanistically, Trim21 binds to the N-terminal domain of Lysyl Oxidase-like 2 (Loxl2),
+promoting its ubiquitination and degradation, which in turn alleviates ECM deposition. Furthermore, we observed an upregulation
+of interferon-γ (IFN-γ) and its receptor in tubular cells during ﬁbrosis. IFN-γ treatment increased Trim21 expression, reduced Loxl2
+expression and renal ﬁbrosis; critically, this protective effect was abolished in tubular-speciﬁc Trim21 knockout mice. In summary,
+our study deﬁnes a protective IFN-γ/Trim21/Loxl2 axis in the kidney, wherein IFN-γ signaling induces Trim21 to target Loxl2 for
+degradation, thereby mitigating ﬁbrosis.
+Cell Death and Disease (2026)17:619 ; https://doi.org/10.1038/s41419-026-08850-7
+
+INTRODUCTION
+Chronic kidney disease (CKD) affects approximately 800 million
+individuals worldwide [1]. Its progression to end-stage renal
+disease leads to high morbidity, mortality, and signiﬁcant
+healthcare costs [2, 3], making the prevention of CKD progression
+an urgent public health objective.
+The central pathological driver of CKD is kidney ﬁbrosis,
+characterized by the excessive deposition of extracellular matrix
+(ECM) proteins such as collagen [4]. While mesenchymal cells are a
+major source of ECM [5], numerous studies underscore the critical
+contribution for proﬁbrotic tubular cells (e.g., Vcam1+ cells), which
+promote ﬁbrosis through both direct ECM production and
+paracrine signaling [6]. This highlights tubular cells as a crucial
+focus for understanding kidney ﬁbrogenesis.
+In addition to ECM deposition, chronic inﬂammation is another
+hallmark of CKD, marked by the upregulation of cytokines like
+tumor necrosis factor-α and interleukin-6 [7]. Among these,
+interferon-γ (IFN-γ) is a pleiotropic cytokine with welldocumented antiviral, antibacterial, and antitumor activities, as
+well as recognized antiﬁbrotic properties across various tissues [8].
+This antiﬁbrotic potential has prompted the exploration of IFN-γ as
+a therapy for lung and liver ﬁbrosis. However, its speciﬁc role and
+mechanistic actions in renal ﬁbrosis remain ambiguous, with
+existing literature reporting conﬂicting results [9–13].
+E3 ubiquitin ligases are pivotal regulators of cellular processes,
+and the Tripartite motif (Trim) family represents the largest such
+
+group in humans, with approximately 80 members [14, 15].
+Characterized by a conserved structure, a RING domain for E2
+binding, B-box domains, a coiled-coil region for dimerization, and
+a variable C-terminal substrate-binding domain [16–19], Trim
+proteins are increasingly implicated in renal ﬁbrosis and speciﬁc
+members play divergent roles. For instance, Trim13, Trim27,
+Trim39 and Trim6 exacerbate injury in diabetic or lupus
+nephropathy [20–23], whereas Trim72 and Trim18 demonstrate
+protective effects against ﬁbrosis [24, 25].
+Ro52/Trim21 is recognized as an autoantigen in systemic lupus
+erythematosus and Sjögren’s syndrome [26]. Under baseline
+conditions, Trim2-null mice exhibit a normal phenotype. However,
+following tissue trauma such as ear tagging, they develop severe
+dermatitis that originates at the site of injury. These Trim21deﬁcient mice also display multiple systemic lupus-like features,
+including hypergammaglobulinemia, anti-DNA autoantibodies,
+proteinuria, and signiﬁcant renal pathology [26, 27].
+Beyond its well-established role in immunity [28, 29], emerging
+evidence has revealed context-dependent functions of TRIM21 in
+diverse kidney pathologies. In renal cell carcinoma (RCC), TRIM21
+functions as a tumor suppressor by promoting ubiquitinationmediated degradation of oncogenic targets such as HIF-1α and
+SREBF1, thereby inhibiting tumor growth and metabolic reprogramming [30, 31].Additionally, studies have shown that Trim21
+expression is upregulated in various renal injury models [32–34],
+and Trim21 global knockout alleviates kidney injury induced by
+
+1
+Center for Kidney Diseases, the Second Afﬁliated Hospital of Nanjing Medical University, Nanjing, China. 2Department of Clinical Genetics, the Second Afﬁliated Hospital of
+Nanjing Medical University, Nanjing, China. ✉email: [email-redacted]
+Edited by Professor Massimiliano Agostini
+
+Received: 2 January 2026 Revised: 8 April 2026 Accepted: 30 April 2026
+
+Official journal of CDDpress
+
+H. Jiang et al.
+
+2
+ischemia‑reperfusion (IRI) and unilateral ureteral obstruction
+(UUO) [33, 34]. Our previous study demonstrated that Trim21
+promotes Glut1 degradation, thereby modulates glycolysis in
+tubular cell [35], which was conﬁrmed by Wen et al [36]. Despite
+these advances, the upstream regulatory mechanisms of TRIM21
+and its speciﬁc function in tubular epithelial cells in coordinating
+inﬂammation and renal ﬁbrosis remain to be elucidated.
+Here, we identify a protective pathway in which IFN-γ signaling
+upregulates the E3 ubiquitin ligase Trim21 within tubular cells. We
+demonstrate that Trim21 targets the proﬁbrotic protein Lysyl
+oxidase-like 2 (Loxl2) for ubiquitin-mediated degradation, thereby
+attenuating ECM accumulation. Our ﬁndings delineate a novel IFNγ/Trim21/Loxl2 axis and propose Trim21 as a potential therapeutic
+target for curbing ﬁbrosis in CKD.
+RESULTS
+Upregulation of Trim21 in ﬁbrotic kidneys of patients and
+mice with chronic kidney diseases
+The Trim family, with around 80 members, is the largest group of
+E3 ubiquitin ligases in human. To investigate the role of Trim21 in
+renal ﬁbrosis, we ﬁrst enrolled adult CKD patients with diverse
+etiologies, such as membranous nephropathy (MN), diabetic
+kidney disease (DKD), focal segmental glomerulosclerosis (FSGS),
+and IgA nephropathy (IgAN), all of whom exhibited varying
+degrees of renal ﬁbrosis (Supplementary Table 1). Immunohistochemical (IHC) analysis revealed minimal Trim21 expression in
+control kidneys but intense staining in ﬁbrotic kidneys, particularly
+within dilated tubules (Fig. 1a, b). To validate these ﬁndings in an
+experimental setting, we established mouse models of renal
+ﬁbrosis induced by ischemia-reperfusion injury (IRI) or unilateral
+ureteral obstruction (UUO). Mice were sacriﬁced at 0, 1, 3, 7, 14,
+and 21 days post-IRI, and at 0, 3, 7, and 10 days post-UUO. IHC
+staining demonstrated marked induction of Trim21 predominantly
+in tubular cells (Fig. 1c). Consistent with this, both qRT-PCR and
+Western blot analyses revealed that Trim21 expression began to
+increase at day 3 following either IRI or UUO surgery (Fig. 1d–g).
+Collectively, these results indicate that Trim21 is predominantly
+upregulated in tubular cells of ﬁbrotic kidneys.
+Tubular cell-speciﬁc deletion of Trim21 exacerbates IRI or UUO
+-induced renal ﬁbrosis in mice
+To directly investigate the functional role of Trim21 upregulation
+in tubular cells during renal ﬁbrosis, we generated mice with
+tubular cell-speciﬁc knockout of Trim21 using the Cre-LoxP system
+(Supplementary Fig. 1a–d). These Tub-Trim21-/- mice were born
+normal and exhibited comparable kidney histology and function
+to their Trim21+/+ littermates at 2 and 12 months of age
+(Supplementary Fig. 1e–k). Following kidney IRI surgery, TubTrim21-/- mice showed a marked exacerbation of ﬁbrosis on day
+21, as evidenced by signiﬁcantly increased production of FN and
+α-SMA, along with more severe tubular atrophy, compared to their
+Trim21+/+ littermates (Fig. 2a–e). A parallel exacerbation was
+observed in the UUO model, with Trim21-deﬁcient mice displaying
+enhanced ECM deposition, tubular atrophy, and interstitial ﬁbrosis
+on day 10 post-surgery (Fig. 2f–j). Collectively, these results
+demonstrate that tubular cells-speciﬁc deletion of Trim21
+aggravates renal ﬁbrosis induced by both IRI and UUO, indicating
+that Trim21 induction plays a protective role against the renal
+ﬁbrosis.
+To complement the genetic knockout approach, we also
+employed a knockdown strategy by injecting Trim21-speciﬁc
+short hairpin RNA (shRNA) via tail vein. Mice received two
+intravenous injections of Trim21-shRNA, at 5 days before and
+3 days after UUO surgery, respectively (Supplementary Fig. 2a).
+This regimen effectively reduced Trim21 protein abundance in the
+kidneys (Supplementary Fig. 2b). Consistent with those observed
+in the knockouts, Trim21 knockdown signiﬁcantly exacerbated
+
+UUO-induced renal ﬁbrosis, leading to increased expression of FN
+and α-SMA, as well as more severe tubular atrophy (Supplementary Fig. 2c–f). These data from an independent loss-of-function
+model further conﬁrm that Trim21 deﬁciency aggravates renal
+ﬁbrosis.
+Trim21 mitigates extracellular matrix production and renal
+ﬁbrosis through reducing Loxl2 abundance
+To elucidate the mechanisms by which Trim21 protects against
+renal ﬁbrosis, we treated cultured tubular cells with TGF-β1, a wellestablished pro-ﬁbrotic cytokine [37]. Ectopic overexpression of
+Trim21 signiﬁcantly attenuated TGF-β1-induced FN production
+(Fig. 3a–c). Conversely, genetic knockout of Trim21 exacerbated
+the TGF-β1-mediated upregulation of FN (Fig. 3d–f). These data
+demonstrate that Trim21 may suppress TGF-β1-induced extracellular matrix production in tubular cells.
+To determine whether Trim21 attenuates extracellular matrix
+production by modulating the canonical Smad signaling pathway,
+we examined Smad1/2/3/5 phosphorylation and Smad3 nuclear
+translocation in cultured tubular cells. As expected, TGF-β1
+stimulation markedly induced the phosphorylation of Smad
+signaling components and promoted Smad3 nuclear accumulation (Supplementary Fig. 3a–d). However, neither overexpression
+nor ablation of Trim21 signiﬁcantly altered these processes
+(Supplementary Fig. 3a–d). These results indicate that the antiﬁbrotic effect of Trim21 is independent of the canonical Smad
+pathway.
+To elucidate the mechanism by which Trim21 regulates ECM
+production, we conducted a proteomic analysis comparing
+Trim21+/+ and Trim21-/- tubular cells. Gene Ontology (GO) term
+analysis of the differentially expressed proteins revealed signiﬁcant enrichment in pathways related to collagen ﬁbril
+organization, collagen biosynthetic process, and cell adhesion in
+Trim21-/- cells (Fig. 3g). Notably, among the upregulated proteins,
+lysyl oxidase-like 2 (Loxl2), a key enzyme promoting collagen
+cross-linking and tissue stiffness, was markedly elevated in
+Trim21-/- cells (Fig. 3h), identifying it as a potential downstream
+effector.
+Having identiﬁed Loxl2 from the proteomic screen, we
+conﬁrmed its inverse relationship with Trim21. Western blot
+analysis veriﬁed that Loxl2 protein was induced in Trim21-/- cells,
+whereas Trim21 overexpression reduced its abundance (Fig. 3i, j).
+Functionally, knockout of Trim21 enhanced TGF-β1-induced
+collagen deposition, an effect that was reversed by Trim21
+overexpression (Fig. 3k, l). Most importantly, knockdown of Loxl2
+abolished the excessive extracellular matrix production triggered
+by TGF-β1 in Trim21-/- cells (Fig. 3m, Supplementary Fig. 4a, b),
+establishing Loxl2 as a critical downstream effector. This
+regulatory axis was consistently observed in vivo, as Trim21
+knockout led to increased Loxl2 and collagen levels in both IRIand UUO-induced ﬁbrotic kidneys (Fig. 3n–s). Collectively, these
+data demonstrate that Trim21 modulates extracellular matrix
+accumulation and renal ﬁbrosis by negatively regulating Loxl2.
+Trim21 promotes the degradation of Loxl2 via the ubiquitinproteasome pathway
+Given its known function as an E3 ubiquitin ligase, we
+hypothesized that Trim21 promotes Loxl2 degradation through
+direct targeting. We ﬁrst ruled out transcriptional regulation, as
+Loxl2 mRNA levels were comparable in Trim21+/+ and Trim21-/tubular cells (Supplementary Fig. 5a–e). To investigate whether
+there is a direct interaction between Trim21 and Loxl2, we
+performed co‑immunoprecipitation (Co‑IP) assays. As shown in
+Fig. 4a, when lysates were immunoprecipitated with a speciﬁc
+antibody against Trim21, subsequent immunoblotting clearly
+detected Loxl2. Reciprocally, immunoprecipitation using an antibody against Loxl2 also pulled down Trim21 (Fig. 4b). In contrast,
+no speciﬁc bands were observed when control IgG was used for
+Cell Death and Disease (2026)17:619
+
+H. Jiang et al.
+
+3
+
+immunoprecipitation. Co-IP assays in HEK293 cells co-expressing
+HA-tagged Trim21 and Flag-tagged Loxl2 also conﬁrmed their
+physical interaction and complex formation (Fig. 4c, d). Loxl2 have
+a highly conserved carboxyl terminus consisting of a copper-ionbinding site, the lysyl tyrosine quinone (LTQ), and a cytokine
+Cell Death and Disease (2026)17:619
+
+receptor-like (CRL) structural domain [38, 39]. To map the
+interaction domains, we expressed full-length or truncated
+versions of both proteins in HEK293 cells. This analysis revealed
+that the PRY/SPRY domain of Trim21 mediates binding to the
+N-terminal region of Loxl2 (Fig. 4e–h).
+
+H. Jiang et al.
+
+4
+
+Fig. 1 Trim21 expression is upregulated in ﬁbrotic kidneys from patients with chronic kidney disease (CKD) and mouse models.
+a Representative Masson’s trichrome staining and Trim21 immunohistochemical staining in kidney sections from control subjects and patients
+with various CKD diagnoses: membranous nephropathy (MN), diabetic kidney disease (DKD), focal segmental glomerulosclerosis (FSGS), and
+IgA nephropathy (IgAN). Scale bars: 50 μm (overview), 20 μm (enlarged views). b Quantiﬁcation of Trim21 staining intensity in human kidney
+sections (Control, n = 8; each CKD group, n = 5). c Immunohistochemical staining of Trim21 in kidney sections from sham, ischemiareperfusion injury (IRI), and unilateral ureteral obstruction (UUO) mice. Scale bar: 20 μm. d Trim21 mRNA levels in mouse kidneys at indicated
+time points after IRI surgery (n = 4 per time point). e (Left) Representative western blot and (Right) quantitative analysis of Trim21 protein
+expression at different time points post-IRI (n = 3). (f) Trim21 mRNA levels in mouse kidneys at indicated time points after UUO surgery (n = 4
+per time point). g (Left) Representative western blot and (Right) quantitative analysis of Trim21 protein expression at different time points
+post-UUO (n = 3). Data are presented as mean ± SEM. *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001 versus control (day 0) by one-way
+ANOVA with Dunnett’s multiple comparisons test.
+
+To verify whether Trim21 targets Loxl2 for proteasomal
+degradation, we ﬁrst inhibited the proteasome with MG132.
+Treatment with MG132 increased basal Loxl2 levels and effectively
+blocked the reduction in Loxl2 induced by Trim21 overexpression
+(Fig. 4i). We next assessed the direct impact of Trim21 on Loxl2
+protein stability by measuring its half-life after inhibiting new
+protein synthesis with cycloheximide (CHX). The half-life of Loxl2
+was largely shortened in cells overexpressing HA-Trim21 compared to controls (Fig. 4j).
+To characterize the type of ubiquitin linkage on Loxl2 catalyzed
+by Trim21, we co-expressed HA-Trim21 and Flag-Loxl2 in HEK293
+cells and performed immunoprecipitation. The results showed
+that overexpression of Trim21 signiﬁcantly increased the levels of
+both Lys48-linked and Lys63-linked polyubiquitin chains on Loxl2
+compared to the control (Fig. 4k). These ﬁndings indicate that
+Trim21 promotes the conjugation of both K48- and K63-linked
+ubiquitin chains to Loxl2, which facilitates its degradation. Taken
+together, these results demonstrate that Trim21 binds to Loxl2
+and promotes its ubiquitination and proteasomal degradation.
+IFN-γ alleviates renal ﬁbrosis by upregulating Trim21
+expression
+IFN-γ is a pleiotropic cytokine known for its antiviral, antibacterial,
+and antitumor activities, as well as its recognized antiﬁbrotic
+effects across various tissues [8]. Owing to this potential, IFN-γ has
+been explored as a therapeutic agent for lung and liver ﬁbrosis.
+However, its speciﬁc role in renal ﬁbrosis remains less clear, with
+existing studies reporting inconsistent results [9–13]. Microarray
+analysis of CKD patient kidneys showed a non-signiﬁcant trend for
+increased IFNG mRNA (Fig. 5a), but signiﬁcant elevations in IFNGR1
+and IFNGR2 mRNA levels (Fig. 5b, c). Immunohistochemistry of
+human renal biopsies from CKD patients revealed signiﬁcantly
+higher IFN-γ expression in tubules, but not glomeruli, compared to
+control tissues (Fig. 5d, e). Interestingly, its receptor, IFNGR1, was
+speciﬁcally upregulated in renal tubules (Fig. 5d, f). These clinical
+ﬁndings were corroborated in mouse ﬁbrotic kidneys (IRI and
+UUO), which exhibited increased renal mRNA expression of Ifng,
+Ifngr1, and Ifngr2 (Fig. 5g–l). At the protein level, immunoblotting
+conﬁrmed upregulation of IFN-γ, IFNGR1, and phosphorylated
+STAT3 (p-STAT3) in ﬁbrotic mouse kidneys (Fig. 5m, n). IHC and
+immunoﬂuorescence staining further localized this response to
+injured tubules (TECs), showing increased IFN-γ/IFNGR1 expression
+and enhanced STAT3 phosphorylation with nuclear translocation
+(Fig. 5o). Collectively, these data demonstrate activation of the
+IFN-γ–IFNGR–STAT3 signaling axis speciﬁcally within injured
+tubules during renal ﬁbrosis.
+Given that interferon signaling can induce Trim21 expression
+[40], we investigated whether IFN-γ speciﬁcally upregulates
+Trim21 in tubular cells. Treatment of primary tubular cells with
+recombinant IFN-γ resulted in a time- and dose-dependent
+increase in Trim21 protein levels, which was accompanied by a
+concomitant decrease in Loxl2 (Fig. 6a, b). In contrast, the proﬁbrotic cytokine TGF-β1 downregulated Trim21 expression (Fig.
+6c, d), revealing an antagonistic relationship between IFN-γ and
+TGF-β1 in regulating Trim21 within the renal microenvironment
+
+(Fig. 6e). Functionally, IFN-γ treatment attenuated TGF-β1-induced
+extracellular matrix production in wild-type tubular cells (Fig. 6f,
+g). Crucially, this protective effect of IFN-γ was completely
+abolished in Trim21-knockout tubular cells (Fig. 6h), demonstrating that Trim21 is essential for the anti-ﬁbrotic action of IFN-γ.
+To assess the effect of IFN-γ in vivo, we administered an IFN-γ
+expression plasmid to mice via tail vein injection (Supplementary
+Fig. 6a). qRT-PCR conﬁrmed successful gene delivery in the liver
+(Supplementary Fig. 6b, c). Western blot analysis conﬁrmed
+increased protein levels of both IFN-γ and its downstream target
+Trim21 in both of the liver and kidney (Supplementary Fig. 6d, e).
+Immunohistochemistry results showed strong IFN-γ immunoreactivity along the luminal surface of renal tubules, compared to a
+more restricted expression pattern in hepatocytes (Supplementary
+Fig. 6f).
+To evaluate the therapeutic potential of IFN-γ, we administered
+an IFN-γ plasmid on days 10 and 17 following IRI surgery. In wildtype mice, IFN-γ treatment signiﬁcantly reduced the expression of
+Loxl2 in renal tissue, concomitant with a marked attenuation of
+extracellular matrix accumulation and structural damage (Fig. 7a,
+b, e, f). This protective effect was largely abolished in Trim21-/mice, with IFN-γ treatment showing minimal impact on Loxl2
+levels or ﬁbrosis (Fig. 7c-e, g). These results indicate that the antiﬁbrotic effects of IFN-γ in kidneys are primarily mediated through
+Trim21.
+DISCUSSION
+This study shows that Trim21 expression is upregulated in ﬁbrotic
+kidneys. Functionally, knockout of Trim21 in tubular cells
+signiﬁcantly attenuates renal ﬁbrosis. Mechanistically, IFN-γ
+upregulate Trim21 expression which interacts with and ubiquitinates the pro-ﬁbrotic protein Loxl2, targeting it for proteasomal
+degradation. Thus, our ﬁndings establish a novel IFN-γ/Trim21/
+Loxl2 pathway and position Trim21 as a potential therapeutic
+target for chronic kidney diseases (Fig. 8).
+Patients with CKD and cardiovascular disease exhibit a state of
+chronic inﬂammation, characterized by the induction of cytokines
+like tumor necrosis factor-α and interleukin-6 [7]. Among these,
+IFN-γ has demonstrated potent anti-ﬁbrotic effects. In a rat
+subtotal nephrectomy (SNx) model, administration of 400 units/
+day inhibited myoﬁbroblast activation, reduced renal ﬁbrosis, and
+preserved renal function [12]. The mechanism of IFN-γ signaling
+involves Trim21, which is induced by interferon in macrophages
+and promotes the ubiquitination and transcriptional activity of
+interferon regulatory factor 8 (IRF8), thereby enhancing proinﬂammatory cytokine production and host defense [41]. In this
+study, we found that the IFN-γ pathway is highly active in tubular
+cells of ﬁbrotic kidneys, as indicated by the upregulation of IFN-γ,
+its receptors, and its downstream effector, phosphorylated Stat3.
+We further demonstrated that IFN-γ reduces extracellular matrix
+production in tubular cells by transcriptionally upregulating
+Trim21 expression, a classic interferon-induced protein [42, 43].
+Supporting a protective role, tubule-speciﬁc knockout of Trim21
+resulted in more severe ﬁbrosis following injury. This indicates that
+Cell Death and Disease (2026)17:619
+
+H. Jiang et al.
+
+5
+
+Fig. 2 Tubular cell-speciﬁc deletion of Trim21 exacerbates renal ﬁbrosis in IRI and UUO mouse models. a–c a Representative western blots
+and b quantitative analysis of ﬁbronectin (FN) and α-SMA protein levels and c mRNA levels in kidneys from Tub-Trim21+/+ and Tub-Trim21-/mice under control (CTL) and ischemia-reperfusion injury (IRI) conditions (n = 6). d Representative kidney sections showing PAS staining,
+Masson’s trichrome staining, and FN immunoﬂuorescence. e Quantiﬁcation of tubular injury scores and ﬁbrotic area (n = 6). Scale bar: 20 μm.
+f–h f Representative western blots and g quantitative analysis of FN and α-SMA levels and h mRNA levels in control and unilateral ureteral
+obstruction (UUO) kidneys (n = 6). i, j i Representative histology and immunoﬂuorescence images and j their quantitative analysis from the
+UUO model (n = 6). Scale bar: 20 μm. Data are presented as mean ± SEM. *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001; statistical
+signiﬁcance was determined by two-tailed Student’s t-test (b, c, g, h) or two-way ANOVA with Tukey’s multiple comparisons test (e, j).
+Cell Death and Disease (2026)17:619
+
+H. Jiang et al.
+
+6
+
+the upregulation of Trim21 in tubular cells represents a
+compensatory anti-ﬁbrotic mechanism in the diseased kidney.
+The pro-ﬁbrotic role of Trim21 reported in global knockout
+models appears to contradict our ﬁndings. The same group
+initially reported that Trim21 exacerbates acute kidney injury by
+
+promoting GPX4 ubiquitination and ferroptosis [33]. They subsequently demonstrated that global Trim21 knockout alleviates
+renal ﬁbrosis through enhanced autophagic degradation of
+mature TGF-β1 [34]. In contrast, our study shows that speciﬁc
+knockout of Trim21 in renal tubular epithelial cells markedly
+Cell Death and Disease (2026)17:619
+
+H. Jiang et al.
+
+Fig. 3 Loxl2 mediates the pro-ﬁbrotic effect of Trim21 deﬁciency. a–f Trim21 negatively regulates ECM production: a, b Western blot and
+quantiﬁcation show that HA-Trim21 overexpression suppresses TGF-β1-induced FN expression (n = 3). c FN immunoﬂuorescence conﬁrms this
+ﬁnding. d Western blot validates Trim21 ablation in primary TECs. e Time-course western blot and f immunoﬂuorescence show that Trim21
+knockout enhances TGF-β1-induced FN production. g, h Proteomic proﬁling: g GO biological process enrichment analysis and h volcano plot
+of differentially expressed proteins in Trim21-knockout versus control TECs. i, j Loxl2 is a key downstream target: Western blot analysis shows
+that i Trim21 knockout upregulates, while j overexpression downregulates Loxl2 protein levels. k–m Loxl2 is necessary for the pro-ﬁbrotic
+phenotype: Western blots show that k Trim21 knockout upregulates Collagen I and Loxl2, l Trim21 overexpression downregulates them, and
+m silencing Loxl2 rescues the enhanced Collagen I and FN expression in Trim21-knockout TECs. n–s Validation in mouse models: n, o IRI and
+p, q UUO mouse kidneys show increased Collagen I and Loxl2 in Tub-Trim21-/- mice. r Representative IHC staining and s quantiﬁcation conﬁrm
+elevated Loxl2 in ﬁbrotic kidneys of knockout mice (n = 6). Data are mean ± SEM. ***p < 0.001, ****p < 0.0001 by two-tailed Student’s t-test.
+Scale bar: 5μm (c, f), Scale bar: 20 μm (r).
+
+aggravates renal ﬁbrosis in both IRI and unilateral UUO models—
+consistent with observations by Wen et al.
+This apparent discrepancy is likely explained by the fundamental difference in genetic targeting strategies. Global knockout
+models lack Trim21 in all cell types, including inﬁltrating
+macrophages, ﬁbroblasts, and lymphocytes—key drivers of
+ﬁbrosis that may rely on Trim21 to promote TGF-β1 maturation
+or pro-inﬂammatory signaling. The beneﬁcial effect of global
+deletion may therefore stem from modulating the microenvironment. In contrast, our conditional model uncovers the intrinsic role
+of Trim21 in TECs, where it appears to be required for stress
+adaptation and organelle homeostasis. The loss of this intrinsic
+protective mechanism in tubules may overwhelm any potential
+anti-inﬂammatory beneﬁts derived from systemic knockout.
+Together, these results highlight the cell type‑dependent functional diversity of Trim21.
+In the kidney, several Trim21 substrates have been identiﬁed,
+including Hif1a, GPX4, mature TGF-β1, GLUT1, PFKP, and FoxO3a
+[30, 33–36, 44]. In this study, we add Loxl2 to this list. Although
+we previously showed Trim21 inhibits glycolysis by degrading
+GLUT1 in tubular cells, its direct role in ECM regulation remained
+unclear. Here, we demonstrate that Trim21 attenuates ECM
+accumulation by targeting LOXL2. This multi-targeting capacity
+enables Trim21 to coordinate protective responses against
+diverse pathological insults. Loxl2 is a well-characterized extracellular enzyme that promotes ECM remodeling and ﬁbrosis in
+various tissues [45]. Previous studies reported that a Loxl2
+inhibitor ameliorates ﬁbrosis by suppressing the TGF-β1mediated p38 MAPK pathway [46], while Yang et al. demonstrated that Loxl2 cooperates with TGF-β1 via the PI3K/AKT/
+mTORC1 axis to promote myoﬁbroblast transformation and
+migration [47]. It has been reported that Loxl2 can enter the
+nucleus to play the function of deacetylation, participate in
+histone modiﬁcation, and affect tumor proliferation and metastasis [48]. In addition, Loxl2 directly binds to Snail1 in the nucleus
+to affect its nuclear localization and protein stability, and these
+functions do not depend on its amine oxidase action [49].
+Therefore, our ﬁnding that Trim21 targets Loxl2 for degradation
+reveals a dual anti-ﬁbrotic mechanism. First, by reducing
+Loxl2 secretion, Trim21 limits its direct extracellular action in
+collagen cross-linking, which impedes collagen degradation.
+Second, by depleting intracellular Loxl2, Trim21 disrupts key proﬁbrotic signaling pathways, ultimately mitigating renal interstitial
+ﬁbrosis.
+Ubiquitination is a versatile post-translational modiﬁcation
+where speciﬁc chain linkages, such as K48 and K63, confer distinct
+functional outcomes [50, 51]. E3 ubiquitin ligases are central to
+this process, determining substrate speciﬁcity by transferring
+ubiquitin from E2 conjugating enzymes to target proteins. Trim44
+was identiﬁed as an E3 ligase for Loxl2 in gastric cancer cells [52].
+However, its role in kidney disease appears contradictory. Singlecell RNA sequencing data from patients with diabetic kidney
+disease (DKD) show high expression of Trim44 in injured proximal
+tubular cells [53], and animal studies indicate that Trim44
+exacerbates cardiac hypertrophy and ﬁbrosis [54, 55]. Given that
+Cell Death and Disease (2026)17:619
+
+Loxl2 is a known promoter of ﬁbrosis, these ﬁndings suggest that
+Trim44 is unlikely to function as a degrader of Loxl2 in ﬁbrotic
+diseases, as its own expression correlates with a pro-ﬁbrotic
+phenotype. In contrast, our study demonstrated that Trim21
+promotes both K48- and K63-linked polyubiquitination of Loxl2.
+While K48-linked chains typically target proteins for proteasomal
+degradation, providing a clear mechanism for the observed
+reduction in Loxl2, the role of K63-linked ubiquitination is more
+enigmatic. K63 linkages are generally associated with nonproteolytic functions, including signal transduction and protein
+trafﬁcking. Therefore, the functional consequence of the K63linked ubiquitination of Loxl2 by Trim21 remains an important
+and intriguing question for future investigation.
+In summary, we demonstrate that the induction of Trim21 by
+IFN-γ attenuates renal ﬁbrosis by inhibiting Loxl2-dependent ECM
+accumulation. Given the central role of Trim21 as an E3 ubiquitin
+ligase in this protective pathway, our ﬁndings suggest that using
+its activity, for instance, through emerging technologies like
+PROTACs [56], could represent a promising therapeutic strategy
+for CKD.
+MATERIALS AND METHODS
+Human renal biopsy samples
+Human kidney biopsy specimens were obtained from the Center for
+Kidney Diseases at the Second Afﬁliated Hospital of Nanjing Medical
+University. The adjacent healthy kidney tissues from patients with kidney
+tumors from the Second Afﬁliated Hospital of Nanjing Medical University
+were used as controls (n = 8). The renal ﬁbrosis group (n = 20) was deﬁned
+by the presence of ﬁbrosis as conﬁrmed by Masson staining. All specimens
+were subjected to histological analysis with quantitative scoring. Detailed
+patient characteristics are provided in Supplementary Table 1. All studies
+involving human tissues were approved by the Institutional Review Board
+at the Second Afﬁliated Hospital of Nanjing Medical University. Informed
+consent was obtained from all patients for the use of their tissue samples
+in this research.
+
+Animals
+All animals were maintained in the speciﬁc pathogen-free Laboratory
+Animal Center of Nanjing Medical University according to the guidelines of
+the Institutional Animal Care. This study was approved by the Ethics
+Committee of Nanjing Medical University (IACUC-2112054). Male C57BL/6 J
+mice (6-8 weeks old, 18-20 g) were sourced from the Speciﬁc Pathogen
+Free Laboratory Animal Center of Nanjing Medical University. Ksp-Cre
+transgenic mice (012237) on a C57BL/6 background were obtained from
+The Jackson Laboratory. Mice with a ﬂoxed Trim21 allele (exons 5-6 ﬂanked
+by loxP sites) on a C57BL/6 background were acquired from Cyagen
+(SO201210DY1). To generate tubular cell-speciﬁc Trim21 knockout mice,
+Cre+/-, Trim21ﬂ/wt mice were ﬁrst produced by crossing the ﬂoxed mice
+with Ksp-Cre transgenics. These heterozygous mice were then bred with
+homozygous Trim21ﬂ/ﬂ mice to yield the knockout offspring (Trim21ﬂ/ﬂ,
+Cre+/-), herein referred to as Tub-Trim21-/- (Supplementary Fig. S1). Crenegative, homozygous Trim21ﬂ/ﬂ littermates (genotype: Trim21ﬂ/ﬂ, Cre-/-)
+were used as control (herein referred to as Tub-Trim21+/+). The sample size
+was estimated based on previous experience and publications in similar
+animal models.
+Unilateral ureteral obstruction (UUO) and ischemia-reperfusion injury
+(IRI) surgeries were performed as previously described [35]. Animals were
+
+7
+
+H. Jiang et al.
+
+8
+
+Fig. 4 Trim21 targets Loxl2 for ubiquitin-mediated degradation. a–d Trim21 interacts with Loxl2: Endogenous co-immunoprecipitation (CoIP) in primary TECs using a Trim21 or b Loxl2 antibody. Exogenous Co-IP in HEK293 cells using c Flag or d HA antibody. e–g Mapping the
+interaction domains: e Schematics of Trim21 and Loxl2 wild-type and deletion mutants. f The PRY-SPRY domain of Trim21 and g the
+N-terminal domain of Loxl2 are required for their interaction. h Direct domain interaction conﬁrmed by Co-IP between the HA-tagged Trim21
+PRY-SPRY domain and the Flag-tagged Loxl2 N-terminal domain in HEK293 cells. i Proteasome inhibition by MG132 (5 μM, 6 h) blocks Trim21mediated Loxl2 downregulation. j Cycloheximide (CHX, 50 μg/mL) chase assay shows that Trim21 overexpression shortens the half-life of
+endogenous Loxl2 protein in primary TECs (n = 3). k In vivo ubiquitination assay in primary TECs demonstrates that Trim21 overexpression
+promotes polyubiquitination of Loxl2. Data are presented as mean ± SEM. *p < 0.05, **p < 0.01, ***p < 0.001 by two-tailed Student’s t-test.
+sacriﬁced to perform analysis from 1–21 d after the surgery randomly with
+random number table. Renal tissues were harvested at designated time
+points post-surgery. Blinding was maintained during the experiment and
+outcome assessment.
+
+Trim21 shRNA delivery
+A mouse Trim21-speciﬁc shRNA (target sequence: ACTCATGGCTCATCATCATCTCAA) was obtained from Integrated Biotech Solutions (Shanghai,
+China). To induce Trim21 knockdown, male C57BL/6 J mice received two
+
+Cell Death and Disease (2026)17:619
+
+H. Jiang et al.
+
+9
+
+Fig. 5 The interferon-γ signaling pathway is activated in tubular cells of ﬁbrotic kidneys. a–c Analysis of a human CKD dataset (GSE66494)
+shows mRNA levels of a IFNG, b IFNGR1, and c IFNGR2. d–f Protein expression in human CKD kidneys: d Representative immunohistochemical
+staining for IFN-γ and IFNGR1. Scale bar: 20 μm. e, f Semi-quantitative analysis of e IFN-γ and f IFNGR1 staining intensity (n = 10). g–i mRNA
+levels of g Ifng, h Ifngr1, and i Ifngr2 in mouse kidneys after ischemia-reperfusion injury (IRI). j–l mRNA levels of j Ifng, k Ifngr1, and l Ifngr2 in
+mouse kidneys after unilateral ureteral obstruction (UUO). m, n Western blot analysis of IFN-γ, IFNGR1, and phosphorylated STAT3 (p-STAT3)
+protein levels in m IRI and n UUO mouse kidneys. o Representative immunohistochemical images of IFN-γ, IFNGR1, and p-STAT3 in kidneys
+from IRI and UUO mice. Scale bar: 20 μm. Data are presented as mean ± SEM. *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001 by two-tailed
+Student’s t-test (a–c, e, f) or one-way ANOVA with Dunnett’s multiple comparisons test (g–l).
+
+Cell Death and Disease (2026)17:619
+
+H. Jiang et al.
+
+10
+
+Fig. 6 IFN-γ ameliorates TGF-β1-induced extracellular matrix production in tubular by upregulating Trim21. a, b IFN-γ upregulates Trim21
+and downregulates Loxl2 in a a time- and b dose-dependent manner in primary TECs. c, d TGF-β1 downregulates Trim21 and upregulates Loxl2
+in a c time- and d dose-dependent manner. e Schematic diagram illustrating the opposing regulation of Trim21 by IFN-γ and TGF-β1. f Western
+blot analysis shows that pretreatment with IFN-γ attenuates TGF-β1-induced upregulation of Loxl2 and the ECM proteins FN and Collagen I.
+g Immunoﬂuorescence staining of Trim21 (red), Loxl2 (red), and FN (red) in TECs, conﬁrming the ﬁndings in (f). Scale bar: 5 μm. h The protective
+effect of IFN-γ is Trim21-dependent: IFN-γ fails to suppress TGF-β1-induced Loxl2 and ECM protein production in Trim21-knockout (KO) TECs.
+tail vein injections of Trim21-shRNA (1 mg/kg per injection), administered
+three days before and three days after UUO surgery, respectively.
+
+Cell culture and treatment
+
+diagnosed with membranous nephropathy (MN), diabetic kidney disease
+(DKD), focal segmental glomerulosclerosis (FSGS), and IgA nephropathy (IgAN)
+were obtained from the Second Afﬁliated Hospital of Nanjing Medical
+University. For immunohistochemistry, slides were stained with anti-Trim21
+antibody (12108-1-AP; 1:100 dilution). Renal injury was assessed based on the
+presence of tubular necrosis, cellular casts, and tubular damage using a semiquantitative scoring system. The injury score was deﬁned as follows: 0 ( < 10%),
+1 (10–25%), 2 (25–50%), 3 (50–75%), and 4 ( > 75%) of the affected cortical area.
+For each mouse, at least ten randomly selected ﬁelds were evaluated under a
+light microscope (OLYMPUS DP74), and an average score was calculated.
+
+Primary renal tubular cells were isolated from the kidneys of Trim21ﬂ/ﬂ mice
+and cultured in Dulbecco’s Modiﬁed Eagle’s Medium-F12 (DMEM/F12;
+12400024, Gibco) supplemented with 10% fetal bovine serum (FND500,
+ExCell Bio). To generate tubular cells with Trim21 ablation, the cells were
+infected with an adenovirus carrying the Cre recombinase gene. For
+western blot analysis, primary renal tubular cells were pretreated with IFNγ (SRP3058; Sigma-Aldrich) for 3 h followed by TGF-β1 (240-B-010-CF, R&D
+Systems) treatment for 48 h to induce ECM production. To inhibit protein
+degradation pathways, cells were treated with MG132 (M8699, SigmaAldrich) to inhibit the proteasome. Loxl2-speciﬁc and control small
+interfering RNAs (siRNAs; Integrated Biotech Solutions) were transiently
+transfected into tubular cells using Lipofectamine 3000 reagent (Invitrogen), according to the manufacturer’s instructions. Similarly, an HA-Trim21
+plasmid (TIANGEN BIOTECH) or the empty pCMV vector control (TIANGEN
+BIOTECH) was transiently transfected using Lipofectamine 3000. Following
+treatments, cells were collected for subsequent analyses.
+
+Real-time qRT-PCR assay
+
+Histology and immunohistochemical staining
+
+Western blot analysis
+
+Mouse kidney samples were ﬁxed in 10% neutral buffered formalin and
+embedded in parafﬁn. Subsequently, 3-μm sections were stained with periodic
+acid–Schiff (PAS) and Masson’s trichrome. Kidney biopsies from patients
+
+Total RNA was extracted with TRIzol reagent (Invitrogen) according to the
+manufacturer’s instructions. Complementary DNA (cDNA) was synthesized
+from 1 μg of total RNA using ReverTra Ace (Vazyme) and oligo(dT)₁₂–₁₈
+primers. Quantitative real-time PCR (qRT-PCR) was performed on a LightCycler
+96 system (Roche). The relative amount of mRNA to internal control was
+calculated using the equation 2 ΔCT, in which ΔCT = CT gene – CT control.
+The primer sequences used for RT-qPCR are listed in Supplementary Table S2.
+
+Kidney tissue homogenates and cell lysates were prepared using standard
+procedures, and Western blotting was performed as previously described.
+The following primary antibodies were used: anti-GAPDH (FL-335, Santa
+
+Cell Death and Disease (2026)17:619
+
+H. Jiang et al.
+
+11
+
+Fig. 7 IFN-γ ameliorates renal ﬁbrosis primarily through induction of Trim21 in vivo. a, b IFN-γ plasmid injection reduces ﬁbrosis in wildtype mice: a Western blot analysis shows decreased levels of Loxl2, Collagen I, FN and α-SMA. b Semi-quantitative analysis of the protein levels
+(n = 6). c, d IFN-γ loses its anti-ﬁbrotic effect in Trim21 knockout mice: c Western blot analysis demonstrates that IFN-γ plasmid injection fails to
+reduce Loxl2, Collagen I, FN or α-SMA in Trim21-/- kidneys. d Semi-quantitative analysis of the protein levels (n = 6). e Histological analysis:
+Representative images of PAS staining, Masson’s trichrome staining and immunohistochemical staining for Collagen I and FN in kidney
+sections from Trim21+/+ and Trim21-/- mice with or without IFN-γ plasmid treatment. Scale bar: 20 μm. f, g Quantiﬁcation of (f) tubular injury
+scores and ﬁbrotic area in Trim21+/+ kidneys, and (g) in Trim21-/- kidneys, after IRI with or without IFN-γ treatment (n = 6). Data are presented
+as mean ± SEM. *p < 0.05, **p < 0.01, ***p < 0.001 by two-tailed Student’s t-test.
+Cell Death and Disease (2026)17:619
+
+H. Jiang et al.
+
+12
+
+Fig. 8 Schematic model of the IFN-γ/Trim21/Loxl2 axis in renal ﬁbrosis. Elevated IFN-γ binds to its receptor (IFNGR), leading to STAT3
+phosphorylation, nuclear translocation, and transcriptional upregulation of Trim21. Subsequently, Trim21 binds to Loxl2, promoting its
+ubiquitination and proteasomal degradation, thereby inhibiting extracellular matrix accumulation and ﬁbrosis. Conversely, Trim21 deﬁciency
+stabilizes Loxl2, leading to its accumulation and exacerbation of renal ﬁbrosis. This ﬁgure was created with BioRender. https://BioRender.com/
+p6dzxet.
+Cruz Biotechnology), anti-Loxl2 (BS90807, Bioworld), Anti-Trim21 (12108-1AP, Proteintech), anti-Ubiquitin (sc-80017, Santa Cruz Biotechnology), antiK48-ubiquitin (ab140601, abcam), K63-ubiquitin (ab179434, abcam), antiType I Collagen, (1310-01, Southern Biotech), anti-Fibronectin (F3648,
+Sigma-Aldrich), anti-Flag (F1804, Sigma-Aldrich), anti-HA (3724S, Cell Signal
+Technology), anti-Tubulin (sc-53646, Santa Cruz Biotechnology), anti-IFNG
+(BS3486, Bioworld), anti-IFNGR1 (BS78681, Bioworld), anti-STAT3 (4904S,
+Cell Signal Technology), anti-p-STAT3 (Y705) (9145S, Cell Signal Technology), anti-Smad3 (ab40854, abcam), anti-p-Smad1 (S463/465) /2 (S465/467)
+3 (S423/425)/ 5 (S463/465) (ab52093, abcam).
+
+Mass spectrometry analysis
+
+One-week-old Trim21 ﬂ/ﬂ mice without Cre were extracted primary renal
+tubular epithelial cells. These cells were treated with GFP or Cre-GFP virus
+for 36 h and were digested with trypsin and then washed three times with
+PBS. Cells (5×107 cells) were harvested in an Eppendorf Safelock
+microcentrifuge tube. Protein extraction, enzymatic digestion, and TMT
+reagent labeling for identiﬁcation and characterization were performed by
+BGI-GBI Biotech Co., Ltd. (Beijing, China). Peptides were separated by liquid
+chromatography, ionized using a nanoESI source, and analyzed with a
+Q-Exactive HF X mass spectrometer (Thermo Fisher Scientiﬁc) operating in
+Data-Dependent Acquisition (DDA) mode. Protein identiﬁcation was
+performed using the NCBI search engine against the mouse RefSeq
+protein database. The upregulated proteins in Tub-Trim21-/- cells
+compared to Tub-Trim21+/+ cells identiﬁed by proteomics are listed in
+Supplementary Table 3.
+
+Immunoﬂuorescence staining
+
+For cell staining, samples were ﬁxed with 4% paraformaldehyde for
+20 min, washed twice with PBS, permeabilized for 7 min, and blocked
+with 4% BSA for 45 min. For kidney cryosections, slides were ﬁxed with
+4% paraformaldehyde for 15 min at room temperature (RT) and
+permeabilized with 0.5% Triton X-100 for 10 min, followed by blocking
+with 10% donkey serum in 1×PBS for 1 h. Both cells and tissue sections
+were then incubated with primary antibodies overnight at 4 °C. After
+washing, samples were incubated with appropriate secondary antibodies for 2 h (cells) or 1 h (tissue) at RT in the dark. Nuclei were
+
+counterstained with DAPI (C0065, Solarbio). Slides were viewed using an
+OLYMPUS DP74 and BX53 epiﬂuorescence microscope equipped with a
+digital camera.
+
+Immunoprecipitation
+Primary tubular cells or HEK293A cells were washed three times with cold
+1×PBS and lysed on ice for 10 min using IP lysis buffer (Beyotime)
+supplemented with 1% protease inhibitor cocktail and 1% phosphatase
+inhibitors I and II (Sigma-Aldrich). Lysates were centrifuged at 16,000 g for
+15 min at 4 °C to collect the supernatant. The protein concentration was
+determined using a BCA assay kit (Pierce). For each immunoprecipitation,
+500 µg of total protein was incubated with 1 µg of the target primary
+antibody overnight at 4 °C with gentle agitation. Protein A/G PLUS-Agarose
+beads (Santa Cruz) were then added, and the incubation continued for 2 h
+at 4 °C. The beads were subsequently washed three times with 1×PBS and
+bound proteins were eluted by boiling in 2×SDS sample loading buffer for
+subsequent immunoblotting analysis.
+
+Statistical analysis
+All statistical analyses were performed using GraphPad Prism 8 software
+(GraphPad Software, San Diego, CA). Data are presented as mean ± SEM.
+Differences between two groups were assessed using a two-tailed
+unpaired Student’s t-test. For comparisons among more than two
+groups, one-way ANOVA followed by Dunnett’s post-hoc test was used.
+For data sets with two independent variables, two-way ANOVA followed
+by Tukey’s multiple comparisons test was applied. A p-value of less than
+0.05 was considered statistically signiﬁcant. Detailed statistical information for each experiment is provided in the corresponding ﬁgure
+legends.
+
+DATA AVAILABILITY
+The authors declare that all data supporting the ﬁndings of this study are available
+within the article and its Supplementary Information ﬁles, or from the corresponding
+author.
+
+Cell Death and Disease (2026)17:619
+
+H. Jiang et al.
+
+13
+REFERENCES
+1. Chen T, Knicely D, Grams M. Chronic kidney disease diagnosis and management:
+a review. JAMA. 2019;322:1294–304.
+2. de Jong PE, Gansevoort RT. Prevention of chronic kidney disease: the next step
+forward!. Nephrol (Carlton). 2006;11:240–4.
+3. Bello AK, Alrukhaimi M, Ashuntantang GE, Basnet S, Rotter RC, Douthat WG, et al.
+Complications of chronic kidney disease: current state, knowledge gaps, and
+strategy for action. Kidney Int Suppl. 2017;7:122–9.
+4. Li L, Fu H, Liu Y. The ﬁbrogenic niche in kidney ﬁbrosis: components and
+mechanisms. Nat Rev Nephrol. 2022;18:545–57.
+5. Klingberg F, Hinz B, White ES. The myoﬁbroblast matrix: implications for tissue
+repair and ﬁbrosis. J Pathol. 2013;229:298–309.
+6. Schreibing F, Kramann R. Mapping the human kidney using single-cell genomics.
+Nat Rev Nephrol. 2022;18:347–60.
+7. Der E, Suryawanshi H, Morozov P, Kustagi M, Goilav B, Ranabothu S, et al. Tubular
+cell and keratinocyte single-cell transcriptomics applied to lupus nephritis reveal
+type I IFN and ﬁbrosis relevant pathways. Nat Immunol. 2019;20:915–27.
+8. Schroder K, Hertzog PJ, Ravasi T, Hume DA. Interferon-gamma: an overview of
+signals, mechanisms and functions. J Leukoc Biol. 2004;75:163–89.
+9. Yao Y, Zhang J, Tan DQ, Chen XY, Ye DF, Peng JP, et al. Interferon-γ improves
+renal interstitial ﬁbrosis and decreases intrarenal vascular resistance of hydronephrosis in an animal model. Urology. 2011;77:761.e768–713.
+10. Law BMP, Wilkinson R, Wang X, Kildey K, Lindner M, Rist MJ, et al. Interferon-γ
+production by tubulointerstitial human CD56(bright) natural killer cells contributes to renal ﬁbrosis and chronic kidney disease progression. Kidney Int.
+2017;92:79–88.
+11. Kanai R, Nakashima A, Doi S, Kimura T, Yoshida K, Maeda S, et al. Interferon-γ
+enhances the therapeutic effect of mesenchymal stem cells on experimental
+renal ﬁbrosis. Sci Rep. 2021;11:850.
+12. Oldroyd SD, Thomas GL, Gabbiani G, El Nahas AM. Interferon-gamma inhibits
+experimental renal ﬁbrosis. Kidney Int. 1999;56:2116–27.
+13. Kim MG, Yun D, Kang CL, Hong M, Hwang J, Moon KC, et al. Kidney VISTA
+prevents IFN-γ/IL-9 axis-mediated tubulointerstitial ﬁbrosis after acute glomerular
+injury. J Clin Invest. 2022;132:e151189.
+14. Borden KL. RING domains: master builders of molecular scaffolds? J Mol Biol.
+2000;295:1103–12.
+15. Ozato K, Shin DM, Chang TH, Morse HC TRIM family proteins and their emerging
+roles in innate immunity. Nat Rev Immunol. 2008;8:849–60.
+16. Massiah MA, Simmons BN, Short KM, Cox TC. Solution structure of the RBCC/
+TRIM B-box1 domain of human MID1: B-box with a RING. J Mol Biol.
+2006;358:532–45.
+17. Kiss L, Clift D, Renner N, Neuhaus D, James LC. RING domains act as both substrate and enzyme in a catalytic arrangement to drive self-anchored ubiquitination. Nat Commun. 2021;12:1220.
+18. Li Y, Wu H, Wu W, Zhuo W, Liu W, Zhang Y, et al. Structural insights into the TRIM
+family of ubiquitin E3 ligases. Cell Res. 2014;24:762–5.
+19. Grütter C, Briand C, Capitani G, Mittl PR, Papin S, Tschopp J, et al. Structure of the
+PRYSPRY-domain: implications for autoinﬂammatory diseases. FEBS Lett.
+2006;580:99–106.
+20. Li Y, Ren D, Shen Y, Zheng X, Xu G. Altered DNA methylation of TRIM13 in
+diabetic nephropathy suppresses mesangial collagen synthesis by promoting
+ubiquitination of CHOP. EBioMedicine. 2020;51:102582.
+21. Liu J, Feng X, Tian Y, Wang K, Gao F, Yang L, et al. Knockdown of TRIM27
+expression suppresses the dysfunction of mesangial cells in lupus nephritis by
+FoxO1 pathway. J Cell Physiol. 2019;234:11555–66.
+22. Jian J, Liu Y, Zheng Q, Wang J, Jiang Z, Liu X, et al. The E3 ubiquitin ligase TRIM39
+modulates renal ﬁbrosis induced by unilateral ureteral obstruction through
+regulating proteasomal degradation of PRDX3. Cell Death Discov. 2024;10:17.
+23. Liu W, Yi Y, Zhang C, Zhou B, Liao L, Liu W, et al. The expression of TRIM6 activates
+the mTORC1 pathway by regulating the ubiquitination of TSC1-TSC2 to promote
+renal ﬁbrosis. Front Cell Dev Biol. 2020;8:616747.
+24. Li H, Duann P, Li Z, Zhou X, Ma J, Rovin BH, et al. The cell membrane repair
+protein MG53 modulates transcription factor NF-κB signaling to control kidney
+ﬁbrosis. Kidney Int. 2022;101:119–30.
+25. Chen Q, Gao C, Wang M, Fei X, Zhao N. TRIM18-regulated STAT3 signaling
+pathway via PTP1B promotes renal epithelial-mesenchymal transition,
+inﬂammation, and ﬁbrosis in diabetic kidney disease. Front Physiol.
+2021;12:709506.
+26. Espinosa A, Dardalhon V, Brauner S, Ambrosi A, Higgs R, Quintana FJ, et al. Loss of
+the lupus autoantigen Ro52/Trim21 induces tissue inﬂammation and systemic
+autoimmunity by disregulating the IL-23-Th17 pathway. J Exp Med.
+2009;206:1661–71.
+27. Gomez-Bañuelos E, Wahadat MJ, Li J, Paz M, Antiochos B, Celia AI, et al. Alternative exon usage in TRIM21 determines the antigenicity of Ro52/TRIM21 in
+systemic lupus erythematosus. JCI Insight. 2022;7:e163795.
+
+Cell Death and Disease (2026)17:619
+
+28. McEwan WA, Tam JC, Watkinson RE, Bidgood SR, Mallery DL, James LC. Intracellular antibody-bound pathogens stimulate immune signaling via the Fc
+receptor TRIM21. Nat Immunol. 2013;14:327–36.
+29. Zhang Z, Bao M, Lu N, Weng L, Yuan B, Liu YJ. The E3 ubiquitin ligase TRIM21
+negatively regulates the innate immune response to intracellular doublestranded DNA. Nat Immunol. 2013;14:172–8.
+30. Chen X, Li Z, Yong H, Wang W, Wang D, Chu S, et al. Trim21-mediated HIF-1α
+degradation attenuates aerobic glycolysis to inhibit renal cancer tumorigenesis
+and metastasis. Cancer Lett. 2021;508:115–26.
+31. Chen X, Yong H, Chen M, Deng C, Wang P, Chu S, et al. TRIM21 attenuates renal
+carcinoma lipogenesis and malignancy by regulating SREBF1 protein stability. J
+Exp Clin Cancer Res. 2023;42:34.
+32. Ji ML, Wang JN, Wu MF, Xu CH, Zhang MM, Chang WB, et al. Targeting Stat3 with
+conditional knockout or PROTAC technology alleviates renal injury by Limiting
+pyroptosis. EBioMedicine. 2025;116:105739.
+33. Sun X, Huang N, Li P, Dong X, Yang J, Zhang X, et al. TRIM21 ubiquitylates GPX4
+and promotes ferroptosis to aggravate ischemia/reperfusion-induced acute kidney injury. Life Sci. 2023;321:121608.
+34. Li P, Dong X, Xu L, Hu X, Meng X, Yang P, et al. TRIM21 knockout alleviates renal
+ﬁbrosis by promoting autophagic degradation of mature TGF-β1. Biochem
+Pharm. 2025;234:116822.
+35. Gu M, Tan M, Zhou L, Sun X, Lu Q, Wang M, et al. Protein phosphatase 2Acα
+modulates fatty acid oxidation and glycolysis to determine tubular cell fate and
+kidney injury. Kidney Int. 2022;102:321–36.
+36. Wen Y, Tian M, Jiang X, Gong Y, Gan H. Trim21 mediates metabolic reprogramming in renal tubular cells via PFKP ubiquitination to alleviate renal ﬁbrosis. J Cell
+Physiol. 2024;239:e31439.
+37. Meng XM, Nikolic-Paterson DJ, Lan HY. TGF-β: the master regulator of ﬁbrosis. Nat
+Rev Nephrol. 2016;12:325–38.
+38. Chen W, Yang A, Jia J, Popov YV, Schuppan D, You H. Lysyl oxidase (LOX) family
+members: rationale and their potential as therapeutic targets for liver ﬁbrosis.
+Hepatology. 2020;72:729–41.
+39. Wen B, Xu LY, Li EM. LOXL2 in cancer: regulation, downstream effectors and
+novel roles. Biochim Biophys Acta Rev Cancer. 2020;1874:188435.
+40. Strandberg L, Ambrosi A, Espinosa A, Ottosson L, Eloranta ML, Zhou W, et al.
+Interferon-alpha induces up-regulation and nuclear translocation of the Ro52
+autoantigen as detected by a panel of novel Ro52-speciﬁc monoclonal antibodies. J Clin Immunol. 2008;28:220–31.
+41. Kong HJ, Anderson DE, Lee CH, Jang MK, Tamura T, Tailor P, et al. Cutting edge:
+autoantigen Ro52 is an interferon inducible E3 ligase that ubiquitinates IRF-8 and
+enhances cytokine expression in macrophages. J Immunol. 2007;179:26–30.
+42. Guo YY, Gao Y, Zhao YL, Xie C, Gan H, Cheng X, et al. Viral infection and spread
+are inhibited by the polyubiquitination and downregulation of TRPV2 channel by
+the interferon-stimulated gene TRIM21. Cell Rep. 2024;43:114095.
+43. Jin J, Meng X, Huo Y, Deng H. Induced TRIM21 ISGylation by IFN-β enhances p62
+ubiquitination to prevent its autophagosome targeting. Cell Death Dis.
+2021;12:697.
+44. Zheng Q, Qin X, Huang S, Yan Z, Liu J, Xiong Y, et al. The G9a-TRIM21 axis
+exacerbates diabetic renal ischemia-reperfusion injury by inducing methylationdependent ubiquitination and degradation of FoxO3a to promote oxidative
+stress and pyroptosis. Redox Biol. 2025;89:103964.
+45. Peng L, Ran YL, Hu H, Yu L, Liu Q, Zhou Z, et al. Secreted LOXL2 is a novel
+therapeutic target that promotes gastric cancer metastasis via the Src/FAK
+pathway. Carcinogenesis. 2009;30:1660–9.
+46. Wu Y, Wu Y, Yang Y, Yu J, Wu J, Liao Z, et al. Lysyl oxidase-like 2 inhibitor rescues
+D-galactose-induced skeletal muscle ﬁbrosis. Aging Cell. 2022;21:e13659.
+47. Yang J, Savvatis K, Kang JS, Fan P, Zhong H, Schwartz K, et al. Targeting LOXL2 for
+cardiac interstitial ﬁbrosis and heart failure treatment. Nat Commun.
+2016;7:13710.
+48. Lu X, Xin DE, Du JK, Zou QC, Wu Q, Zhang YS, et al. Loss of LOXL2 promotes
+uterine hypertrophy and tumor progression by enhancing H3K36ac-dependent
+gene expression. Cancer Res. 2022;82:4400–13.
+49. Millanes-Romero A, Herranz N, Perrera V, Iturbide A, Loubat-Casanovas J, Gil J,
+et al. Regulation of heterochromatin transcription by Snail1/LOXL2 during
+epithelial-to-mesenchymal transition. Mol Cell. 2013;52:746–57.
+50. Park CW, Ryu KY. Cellular ubiquitin pool dynamics and homeostasis. BMB Rep.
+2014;47:475–82.
+51. Zinngrebe J, Montinaro A, Peltzer N, Walczak H. Ubiquitin in the immune system.
+EMBO Rep. 2014;15:28–45.
+52. Zhang X, Wu X, Sun Y, Chu Y, Liu F, Chen C. TRIM44 regulates tumor immunity in
+gastric cancer through LOXL2-dependent extracellular matrix remodeling. Cell
+Oncol. 2023;46:423–35.
+53. Muto Y, Wilson PC, Ledru N, Wu H, Dimke H, Waikar SS, et al. Single cell transcriptional and chromatin accessibility proﬁling redeﬁne cellular heterogeneity in
+the adult human kidney. Nat Commun. 2021;12:2190.
+
+H. Jiang et al.
+
+14
+54. Wu L, Jia M, Xiao L, Wang Z, Yao R, Zhang Y, et al. TRIM-containing 44 aggravates
+cardiac hypertrophy via TLR4/NOX4-induced ferroptosis. J Mol Med.
+2023;101:685–97.
+55. Qian H, Lu Z, Hao C, Zhao Y, Bo X, Hu Y, et al. TRIM44 aggravates cardiac ﬁbrosis
+after myocardial infarction via TAK1 stabilization. Cell Signal. 2023;109:110744.
+56. Fletcher A, Clift D, de Vries E, Martinez Cuesta S, Malcolm T, Meghini F, et al. A
+TRIM21-based bioPROTAC highlights the therapeutic beneﬁt of HuR degradation.
+Nat Commun. 2023;14:7093.
+
+COMPETING INTERESTS
+The authors declare no competing interests.
+
+ADDITIONAL INFORMATION
+Supplementary information The online version contains supplementary material
+available at https://doi.org/10.1038/s41419-026-08850-7.
+Correspondence and requests for materials should be addressed to Chunsun Dai.
+
+ACKNOWLEDGEMENTS
+We thank Biorender (https://www.biorender.com/) for providing the graphical tools
+used in this study.
+
+Reprints and permission information is available at http://www.nature.com/
+reprints
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims
+in published maps and institutional afﬁliations.
+
+AUTHOR CONTRIBUTIONS
+HJ preformed the experimental procedures, data analysis and manuscript writing; HJ,
+MG, MT, YR and XS contributed to the experimental design and performed in vitro
+and in vivo experimental procedures; XC and XY participated in in vitro and in vivo
+experimental procedures, the data collection and analysis; CD supervised the entire
+project, designed the experiment and revised the manuscript.
+
+FUNDING
+HJ discloses support for the research of this work from Jiangsu Province Postgraduate
+Research & Practice Innovation Program [JX11214243/KYCX24_2033]. MG discloses
+support for the research of this work from National Natural Science Foundation of
+China [82400799]. CD discloses support for the research and publication of this work
+from National Natural Science Foundation of China [82370688]. Other authors declare
+no relevant funding.
+
+Open Access This article is licensed under a Creative Commons
+Attribution 4.0 International License, which permits use, sharing,
+adaptation, distribution and reproduction in any medium or format, as long as you give
+appropriate credit to the original author(s) and the source, provide a link to the Creative
+Commons licence, and indicate if changes were made. The images or other third party
+material in this article are included in the article’s Creative Commons licence, unless
+indicated otherwise in a credit line to the material. If material is not included in the
+article’s Creative Commons licence and your intended use is not permitted by statutory
+regulation or exceeds the permitted use, you will need to obtain permission directly
+from the copyright holder. To view a copy of this licence, visit http://
+creativecommons.org/licenses/by/4.0/.
+
+© The Author(s) 2026
+
+Cell Death and Disease (2026)17:619
+
+

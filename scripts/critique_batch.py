@@ -9,11 +9,16 @@ import requests
 sys.path.insert(0, "/workspace/scrape/lit")
 import common
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_texts as bt
+
 ROOT = common.ROOT
 PAPERS = os.path.join(ROOT, "metadata", "papers.jsonl")
 CRIT = os.path.join(ROOT, "critiques")
 TXT = os.path.join(CRIT, "_texts")
 BATCH = os.path.join(CRIT, "_batches")
+bt.ROOT = ROOT
+bt.TXT = TXT
 os.makedirs(TXT, exist_ok=True)
 os.makedirs(BATCH, exist_ok=True)
 
@@ -34,34 +39,19 @@ def get_abstract(p):
 
 
 def ensure_text(p, pid):
+    """文本供给统一走 scripts/build_texts.py（PDF 提取 + 7 行头 + 脱敏）。"""
     fn = os.path.join(TXT, f"{pid}.txt")
     if os.path.exists(fn):
-        head = open(fn, encoding="utf-8").read(120)
+        head = open(fn, encoding="utf-8").read(200)
         if "SOURCE:" in head:
-            return "fulltext" if "SOURCE: fulltext" in head else "abstract"
-    src, body = "abstract", ""
-    if p.get("pdf_path"):
-        pdf = os.path.join(ROOT, p["pdf_path"])
-        try:
-            r = subprocess.run(["pdftotext", "-q", pdf, "-"], capture_output=True, timeout=120)
-            body = r.stdout.decode("utf-8", "ignore")
-        except Exception:
-            body = ""
-        if len(body.strip()) > 1500:
-            src = "fulltext"
-        else:
-            body = ""
-    if not body:
-        body = get_abstract(p)
-        src = "abstract"
-    body = re.sub(r"\n{3,}", "\n\n", body)[:120000]
-    with open(fn, "w", encoding="utf-8") as f:
-        f.write(f"# SOURCE: {src}\n# TITLE: {p['title']}\n# JOURNAL: {p['journal']} ({p['year']})\n")
-        f.write(f"# DOI: {p['doi']}\n# AFFILIATIONS: {' | '.join(p['affiliations'][:4])}\n")
-        f.write("# MATCHED: " + "; ".join(
-            f"{m['name']}({m['unit']}/{m.get('department','')},{m['confidence']})" for m in p["matched_persons"]) + "\n\n")
-        f.write(body)
-    return src
+            if "SOURCE: pdf" in head:
+                return "pdf"
+            if "SOURCE: fulltext" in head:
+                return "fulltext"
+            if "SOURCE: pdf-extract-failed" in head:
+                return "pdf-extract-failed"
+            return "abstract"
+    return bt.write_one(p, pid)
 
 
 def select_balanced(pool, size):

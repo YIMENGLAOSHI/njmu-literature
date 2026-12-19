@@ -1,0 +1,1157 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43092019），MEDLINE 只收录期刊论文
+# TITLE: Astrocytic Glutamate- and Potassium-Associated RNA Expression in Postmortem Depression Samples.
+# JOURNAL: International journal of molecular sciences (2026)
+# DOI: 10.3390/ijms272210398
+# AFFILIATIONS: Children's Hospital of Nanjing Medical University, Nanjing 210008, China. | Children's Hospital of Nanjing Medical University, Nanjing 210008, China. | School of Biomedical Engineering and Informatics, Nanjing Medical University, Nanjing 211166, China.
+# MATCHED: 张婧(南京医科大学附属儿童医院（南京市儿童医院）/心理医学科,high); 张锡哲(生物医学工程与信息学院/智能计算与数学系,high)
+
+Article
+
+Astrocytic Glutamate- and Potassium-Associated RNA
+Expression in Postmortem Depression Samples
+Jing Zhang 1 and Xizhe Zhang 1 , 2 , *
+1
+2
+
+*
+
+Children’s Hospital of Nanjing Medical University, Nanjing 210008, China
+School of Biomedical Engineering and Informatics, Nanjing Medical University, Nanjing 211166, China
+Correspondence: [email-redacted]
+
+Abstract
+Postmortem studies have reported altered astrocyte-associated RNA in depression, but
+its relationship with recovered cellular composition remains unclear. Public prefrontal
+single-nucleus data included 71 donors; a total of 30 depression cases and 32 controls met
+primary analysis criteria. After adjustment for batch and platform, SLC1A2–SLC1A3–GLUL
+expression was lower in cases (mean log2 counts-per-million difference, −0.83; 95% CI,
+−1.28 to −0.37). Exploratory KCNJ10–ATP1A2–ATP1B2 expression was also lower (−0.76;
+−1.19 to −0.34). Both reductions exceeded changes in the original six-marker reference and
+an external 50-gene astrocyte reference. The indices remained correlated after adjustment
+for reference expression and astrocyte nuclear fraction (r = 0.48; 0.23–0.67), although comparable correlations occurred among 10,000 abundance- and detection-matched gene set
+pairs. Nuclear fraction adjustment attenuated diagnosis coefficients to −0.27 and −0.41,
+with intervals crossing zero; estimates also changed after excluding extreme fractions. Four
+tissue cohorts yielded negative estimates, with imprecise pooled effects: −0.42 control SD
+(−0.89 to 0.04) and −0.29 (−0.71 to 0.14). These findings describe relative reductions in
+selected astrocytic transcripts alongside differences in nuclear representation, with covariance comparable with that of matched gene sets. Suicide, tissue source differences and
+missing individual postmortem covariates limit attribution to depression and the separation
+of cellular regulation from sampling effects.
+Keywords: depression; astrocytes; glutamate transport; glutamine synthetase; potassium
+homeostasis; single-nucleus RNA sequencing; prefrontal cortex
+
+1. Introduction
+
+Academic Editor: Fahong Yu
+Received: 23 September 2026
+Revised: 9 November 2026
+Accepted: 10 November 2026
+Published: 19 November 2026
+Copyright: © 2026 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license.
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+Postmortem studies of depression have reported reduced glial density or number in
+prefrontal and cingulate regions, with differences across regions and cortical layers [1–4].
+Molecular studies identified lower SLC1A2, SLC1A3 and GLUL expression in major depressive disorder (MDD), alongside transporter abnormalities in locus coeruleus tissue
+and isolated astrocytes [5–7]. Tissue-level RNA reflects both cellular representation and
+expression within cells. These reductions alone therefore cannot distinguish changes in
+astrocyte representation from altered expression within sampled astrocytes.
+Astrocytes link glutamate handling with ionic support. EAAT2 and EAAT1, encoded by
+SLC1A2 and SLC1A3, remove released glutamate; glutamine synthetase, encoded by GLUL,
+converts it to glutamine. Transporter localization and loss-of-function studies established the
+contribution of glial transport to glutamate clearance and neuronal protection [8–11]. Kir4.1
+contributes to astrocyte membrane potential and potassium clearance, and its disruption can
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+2 of 21
+
+impair glutamate uptake [12–14]. Glutamate transporters also interact functionally with
+Na+ /K+ -ATPase complexes [15]. Uptake stimulates glycolysis through sodium entry and
+pump activation, while in vivo measurements relate glutamate–glutamine cycling to cortical
+oxidative glucose metabolism [16,17]. These relationships motivate examining the two
+RNA indices together, although equal transcript weights do not imply equal contributions
+to glutamate transport, glutamine synthesis or potassium clearance.
+Hippocampal studies of depression reported changes in glial glutamate transport and
+ion regulation genes [18], and dorsolateral prefrontal cortex (DLPFC) analyses identified
+KCNJ10, GPR37L1 and PPP1R3C as astrocyte-associated candidates [19]. Interpreting these
+findings requires accounting for human astrocyte properties and regional and laminar diversity [20–22]. Glial homeostasis is one component of depression biology: studies implicate
+astrocytes alongside other cortical cell populations [23,24], while tissue transcriptomics
+and single-nucleus chromatin profiling identify additional synaptic and cell-specific regulatory changes [25,26]. The original analysis of the combined single-nucleus resource used
+here reported lower astrocyte nuclear proportions, including both Ast1 and Ast2 [24]. A
+subsequent spatial multi-omics preprint based on the same underlying resource described
+reduced GLUL expression and astrocyte subtype abnormalities [27].
+How the selected RNA changes relate to each other and to recovered cellular composition remains unclear. A shared decrease in two programs could reflect a broad shift in
+astrocyte-associated RNA, a change in the mixture of sampled astrocyte states or expression
+differences that covary with nuclear representation. Relative expression within annotated
+astrocytes, astrocyte subtype balance and the fraction of recovered nuclei assigned to astrocytes measure distinct features, all of which may be influenced by postmortem tissue
+condition and RNA quality [28,29]. Comparisons with a nonoverlapping reference marker
+index quantify relative RNA changes. Analyses of program covariation and conditional
+diagnosis effects then assess how those changes relate to sampled composition.
+We examined whether glutamate-associated and selected potassium handling transcripts were reduced relative to other astrocyte-associated RNA, and whether their covariation and diagnosis associations related differently to recovered nuclear composition. We
+used fixed SLC1A2–SLC1A3–GLUL and KCNJ10–ATP1A2–ATP1B2 indices in donor-level
+DLPFC astrocyte profiles, comparing alternative references, matched gene sets, sourcedefined subtypes and nuclear fractions. Four tissue expression cohorts provided complementary context. The glutamate index was the original locally specified endpoint; the
+potassium and paired index analyses were exploratory.
+
+2. Results
+2.1. Cohort Composition and Donor-Level Analysis
+The single-nucleus resource contributed 71 donors after exclusion of a repeated library:
+37 depression cases and 34 controls, with 13,208 astrocyte nuclei. Male cases died by
+suicide; the female case definition included MDD or unspecified depressive disorder, and
+individual female manner of death was unavailable. After donor filtering, the primary
+astrocyte analysis included 30 cases (17 female, 13 male) and 32 controls (18 female, 14 male),
+contributing 13,043 astrocyte nuclei (Table 1).
+In the full source cohort, mean ages (±SEM) were 45.10 ± 3.19 and 47.89 ± 4.45 years
+for female cases and controls and 41.06 ± 4.66 and 38.38 ± 4.58 years for male cases and
+controls. Female case PMI was longer (41.49 ± 3.07 versus 30.27 ± 4.73 h; source-reported
+p = 0.02); male PMI was 41.69 ± 4.76 versus 32.02 ± 4.81 h. Female pH was 6.58 ± 0.08
+versus 6.34 ± 0.08, and male pH was 6.60 ± 0.07 versus 6.50 ± 0.06 [24]. These are published
+summaries of the 71-donor source groups, not measurements for the filtered 62-donor
+subset. Individual ages, PMI, pH and RIN could not be linked to the analyzed identifiers.
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+3 of 21
+
+Table 1. DLPFC resources, source clinical definitions and analyzed groups.
+
+Resource/Assay
+
+Available
+Case/Control
+
+Analyzed
+Case/Control
+
+Source Clinical Definition and
+Ascertainment
+
+Collection
+
+Douglas; Miami
+female controls
+
+GSE213982
+snRNA-seq
+
+37/34
+
+30/32
+
+Men: source MDD, all case deaths by
+suicide. Women: MDD or unspecified
+depressive disorder; proxy interviews
+and medical charts.
+
+GSE53987
+Array
+
+17/19
+
+17/19
+
+Source-assigned postmortem MDD; the
+publication refers to prior diagnostic
+ascertainment methods.
+
+Pittsburgh
+
+GSE92538
+Array
+
+41/83
+
+40/72
+
+Source-assigned MDD; deposited
+psychiatric history, medication and death
+fields are retained where available.
+
+Pritzker/UCI
+
+GSE102556
+RNA-seq
+
+26/22
+
+26/22
+
+26 source-assigned MDD suicide donors;
+22 source-assigned controls include 11
+suicide and 11 nonsuicide donors.
+
+Douglas
+
+GSE101521
+RNA-seq
+
+30/29
+
+28/28
+
+DSM-IV diagnoses using SCID-I/II
+psychological autopsy; source includes
+suicide and nonsuicide MDD.
+
+Columbia/
+New York
+
+Available counts are deposited DLPFC case/control profiles; analyzed counts apply the primary
+astrocyte threshold and technical exclusions or complete tissue covariates. GSE213982 includes
+reprocessed GSE144136 males. Source-assigned MDD and the broader female depression label are not
+interchangeable diagnoses. Diagnostic procedures could not be independently reconstructed for every
+resource; no new diagnostic assessment was performed. Clinical/Exposure fields, ascertainment
+details and missingness are given in Table S15. Individual cross-study identity is unavailable for
+Douglas collections. UCI, University of California Irvine.
+
+All male samples and all female cases came from Douglas; female controls comprised
+eight Douglas and ten Miami donors. Female diagnoses were established through proxy
+interviews and medical charts, and controls had no evidence of axis I disorders and died
+suddenly without prolonged agonal periods [24]. Donor-specific bank labels, female
+manner of death, medication exposure and comorbidity could not be recovered consistently.
+Sex, chemistry and HiSeq use were nested within the processing batch; the two BGI libraries
+in the primary sample were both cases. Source definitions, available death information and
+technical distributions are detailed in Table S15.
+The GSE102556 comparison comprised 26 donors with source-assigned MDD who
+died by suicide and 22 donors without source-assigned MDD, including 11 suicide and
+11 nonsuicide donors.
+For tissue-level context, the four cohorts contributed 252 complete-case DLPFC profiles:
+111 MDD cases and 141 controls. Two cohorts used arrays and two used RNA sequencing.
+Their estimates were analyzed separately from the single-nucleus results because the assays measure different cellular mixtures. GSE102556 and the single-nucleus study both
+used the Douglas brain collection, with cross-study donor identity unavailable. The other
+tissue cohorts originated from Pittsburgh, Pritzker/University of California Irvine and
+Columbia/New York collections.
+2.2. Reduced Glutamate- and Potassium-Handling Gene Expression in Astrocytes
+The SLC1A2–SLC1A3–GLUL uptake/synthesis program was lower in depression after
+adjustment for processing batch and sequencing platform (mean log2 CPM difference,
+−0.827; 95% CI, −1.282 to −0.372; p = 0.000637; Figure 1a). The KCNJ10–ATP1A2–ATP1B2
+potassium handling program was also lower (−0.763; −1.185 to −0.340; q = 0.00276 across
+eight contextual panels; Figure 1b).
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+4 of 21
+
+Figure 1. Both astrocyte-associated functional programs show lower expression in depression.
+(a,b) Model-adjusted donor-level expression of the SLC1A2–SLC1A3–GLUL uptake/synthesis program (a) and the KCNJ10–ATP1A2–ATP1B2 potassium handling program (b). Values are adjusted
+for processing batch and sequencing platform, rather than raw expression. Displayed values equal
+the fitted model residual plus its diagnosis contribution and the original program grand mean. Each
+point represents one donor: 32 controls (open gray circles) and 30 depression cases (orange triangles).
+Black lines indicate medians. (c) Constituent gene effects from separate linear models using the
+same design. Blue identifies glutamate handling genes and teal identifies potassium handling genes.
+Points and bars show adjusted log2 CPM differences and HC3/t 95% confidence intervals. Countbased quasi-likelihood fold changes and multiple testing adjustments are provided in Supplementary
+Table S2. CPM, counts per million.
+
+All three glutamate program genes showed negative count-based diagnosis effects.
+Log2 fold changes were −0.650 for SLC1A2, −0.604 for SLC1A3 and −1.196 for GLUL, with
+three-gene false discovery rates of 0.00114, 0.00157 and 8.68 × 10−8 . All three potassium
+program genes were also lower, with transcriptome-wide false discovery rates below 0.05.
+Gene-specific linear model estimates appear in Figure 1c, and count model estimates and
+their distinct correction families are provided in Supplementary Table S2.
+Both indices retained negative diagnosis coefficients in leave-one-gene-out and donor
+threshold sensitivity analyses. Constituent deletion estimates ranged from −0.903 to −0.696
+for glutamate and from −0.842 to −0.632 for potassium, with all confidence intervals below
+zero. Donor deletion estimates ranged from −0.945 to −0.725 and from −0.868 to −0.693,
+respectively. Complete threshold results and donor deletion design diagnostics are provided
+in Supplementary Figures S1 and S2 and Table S10.
+Among other contextual programs, the oxidative phosphorylation RNA panel showed
+a smaller reduction (−0.206; −0.364 to −0.048; q = 0.0312). This panel comprised 15 nuclearencoded respiratory chain and ATP synthase genes: NDUFS1/2/3/7 and NDUFV1 (complex
+I), SDHB (II), UQCRC1/2 (III), COX4I1/5A/5B (IV) and ATP5F1A/B/C and ATP5PO (V).
+It measures transcript expression, not respiratory activity or protein abundance (Table S3).
+Median detection fractions were lower in cases for all six targets. KCNJ10 was the
+sparsest: it was detected in a median 14.9% of recovered astrocyte nuclei per case versus
+21.4% per control. SLC1A2 detection was 92.5% versus 96.3%. Donor-level abundance and
+detection summaries, including group differences in detection conditional on technical
+covariates, are provided in Figure S9 and Table S19.
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+5 of 21
+
+2.3. Relative Expression Reductions and Their Covariance Context
+The estimated diagnosis effects for both functional programs were more negative
+than the effect on the mean expression of ALDH1L1, AQP4, GFAP, SOX9, S100B and AGT.
+The uptake/synthesis-minus-reference contrast was −0.612 mean log2 CPM units (95%
+CI, −0.922 to −0.302; q = 0.000469), and the potassium-minus-reference contrast was
+−0.548 (−0.853 to −0.242; q = 0.000731; Figure 2a). Individual reference marker responses
+were heterogeneous: AQP4 and AGT had negative point estimates, whereas GFAP had a
+positive estimate (0.572; 95% CI, 0.056–1.089). The six-marker correction gave q = 0.061
+for GFAP, AQP4 and AGT; these directions therefore describe heterogeneous estimates
+rather than individually established differences after correction. Reference gene expression
+varied and did not provide an invariant denominator for astrocyte number. Omitting GFAP
+produced the smallest-magnitude contrasts: −0.455 (−0.728 to −0.181) for glutamate and
+−0.390 (−0.647 to −0.133) for potassium. All twelve reference deletion confidence intervals
+remained below zero (Supplementary Figure S3; Table S10).
+
+Figure 2. Program reductions exceed reference marker changes, with residual covariation after
+conditioning. (a) Diagnosis effects on each program minus the within-donor mean log2 CPM of six
+reference markers. Points and bars show HC3/t estimates and 95% confidence intervals in the same
+62 donors; the two-contrast q values were 0.000469 and 0.000731. Blue denotes glutamate and teal
+potassium. (b) Residual program expression after adjusting diagnosis, batch and platform, with
+the fitted linear trend. Open circles denote 32 controls and orange triangles 30 depression cases.
+(c) Pearson correlations after base adjustment (diagnosis, batch and platform), plus the standardized
+reference index, plus the astrocyte logit fraction or plus both. Intervals use the covariate-adjusted
+Fisher approximation; correlation degrees of freedom are 48, 47, 47 and 46. All four models use the
+same 62 donors.
+
+After removing diagnosis, batch and platform effects, the program residuals correlated
+at r = 0.757 (95% CI, 0.607–0.855; Figure 2b). Further adjustment for the standardized reference index reduced r to 0.541 (0.306–0.714); adjustment for astrocyte logit fraction yielded
+0.632 (0.427–0.775). With both covariates, r was 0.480 (0.227–0.672; Figure 2c). Because
+diagnosis was included in each conditioning set, these correlations concern covariation beyond the case–control mean difference. All four models used the same 62 donors. Residual
+Spearman coefficients were 0.697, 0.498, 0.640 and 0.506, respectively. Design-valid donor
+deletion gave r ranges of 0.681–0.790 for the original technical model and 0.446–0.536 after
+both additional adjustments (Supplementary Figure S4; Table S11). Further adjustment for
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+6 of 21
+
+whole-library intronic and exonic mapping fractions yielded a partial correlation of 0.450
+(95% CI, 0.183–0.654) in the same 62 donors (Supplementary Table S11).
+A broader reference was defined from independently purified adult human cortical
+cell populations [20]. After excluding the targets, original markers and explicitly listed
+transporter, receptor, channel and pump-related families, the 50 most enriched available
+genes yielded reference-relative diagnosis contrasts of −0.335 for glutamate (95% CI, −0.505
+to −0.166; q = 0.000454) and −0.271 for potassium (−0.536 to −0.006; q = 0.0455). The
+initial, less restrictive reference yielded −0.359 and −0.294. Across 10,000 abundanceand detection-matched reference draws, all target-minus-reference point contrasts were
+negative; these draw distributions describe reference choice variability, not confidence
+intervals (Figure 3a,b; Table S18).
+
+Figure 3. External and matched reference calibration of the glutamate and potassium programs.
+(a) Difference between the target program and external reference diagnosis coefficients (mean log2
+CPM; n = 62 donors) for the initial (open symbols) and restricted (filled symbols) 50-gene external references. Dots, estimates; bars, 95% CIs (HC3, t). Dashed line, zero. (b) Distribution of
+target–reference coefficient differences across 10,000 reference gene sets matched to the target genes;
+glutamate, blue; potassium, teal. Medians and 2.5th–97.5th percentiles of the draws are printed.
+These describe how the contrast varies with the choice of reference genes; they are not confidence
+intervals. (c,d) Distribution of the glutamate–potassium conditional Pearson correlation recomputed
+over 10,000 matched gene set draws for the technical model (c; diagnosis, batch, platform) and the
+model that also adjusts for reference score and astrocyte fraction (d). The vertical line marks the
+observed correlation (r = 0.757 and 0.480). The empirical upper-tail fraction (0.459 and 0.616) is
+(exceedances + 1)/(draws + 1), where exceedances are matched draws at the upper tail relative to
+the observed r (4592 and 6164 of 10,000). It is an empirical comparison, not a significance test. The x
+axis spans the full r range (−1 to 1).
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+7 of 21
+
+Positive covariance was common among matched gene sets. The technical model
+correlation of 0.757 was close to the matched-pair median of 0.746, with 45.9% of comparator
+correlations being at least as large. After reference and nuclear fraction adjustment, the
+observed correlation of 0.480 was below the comparator median of 0.532, with an upper-tail
+proportion of 61.6% (Figure 3c,d; Table S17). The observed correlations were not unusually
+high relative to matched gene set pairs. Matching was least precise for highly expressed
+SLC1A2, which had only 11 eligible comparators with mean expression 0.509 log2 CPM
+lower than the target.
+2.4. Expression Differences Accompany Nuclear Composition Differences
+Across all 71 donors, median astrocyte nuclear representation was 3.95% in cases
+and 11.52% in controls (adjusted log-odds difference, −1.145; 95% CI, −1.676 to −0.615;
+Figure 4a). The same technical model showed lower OPC representation (−0.769; −1.187
+to −0.350) and higher excitatory neuron representation (0.397; 0.141–0.653). The diagnosis
+coefficient for log2 total retained nuclei was 0.336 (−0.074 to 0.747). These measurements
+concern proportions and counts in the retained dataset; tissue-level extraction yield was
+unavailable (Figure S8; Table S16).
+
+Figure 4. Nuclear fraction adjustment attenuates diagnosis associations, while both subtypes share the
+direction. (a) Astrocyte fractions among retained nuclei from 71 donors (34 controls, 37 depression
+cases); points denote donors and black lines medians. (b) Glutamate (blue) and potassium (teal)
+estimates under the base model and five separately extended models: standardized reference index,
+nuclear RNA complexity, Ast1/Ast2 mixture, astrocyte logit fraction, or whole-library intronic and
+exonic mapping fractions. All twelve estimates are covariate adjustments of the same 62 donors,
+not independent validation analyses; they do not identify a uniquely correct biological estimate.
+(c) Separate Ast1 (65 donors, 33 cases) and Ast2 (53 donors, 23 cases) analyses, requiring ten nuclei
+and subtype-specific normalization. Both programs use the same donor set within each subtype.
+Points and bars in b and c show HC3/t coefficients and 95% confidence intervals on the same expression
+scale. Subtype q values use the four program-by-subtype tests. The library alignment estimates are
+nominal sensitivities; correction scopes are specified in Supplementary Methods SM2.
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+8 of 21
+
+In the primary 62 donors, adding astrocyte logit fraction attenuated the glutamate diagnosis coefficient from −0.827 to −0.269 (95% CI, −0.643 to 0.105) and potassium from −0.763
+to −0.407 (−0.903 to 0.089; Figure 4b). A glial-only denominator produced less attenuation,
+to −0.428 (−0.865 to 0.009) and −0.538 (−1.071 to −0.005), respectively (Supplementary
+Figure S5 and Supplementary Table S12). Reference expression, RNA complexity and
+subtype mixture adjustments also produced less attenuation (Table S9). These models
+estimate associations conditional on different observed features of the same donors, without
+identifying a unique causal effect.
+Within each diagnosis group, glutamate expression was positively associated with astrocyte logit fraction after technical adjustment. HC3 slopes were 0.659 (95% CI, 0.161–1.156)
+in controls and 0.759 (0.062–1.456) in cases. Potassium slopes were positive but less precise:
+0.569 (−0.017 to 1.155) and 0.276 (−0.153 to 0.706). Effective samples were 30 controls
+and 29 cases after excluding technical singleton strata (Figure 5a,b; Table S16). Pooled
+diagnosis-by-fraction interaction estimates were 0.072 (−0.470 to 0.614) and −0.165 (−0.809
+to 0.478), providing little precision for between-group slope differences.
+
+Figure 5. Astrocyte fraction relations and fraction-adjusted diagnosis effects. (a,b) Donor-level
+technical residuals for the glutamate (a) and potassium (b) programs. Program expression (mean
+log2 CPM) and astrocyte logit fraction were each residualized on the processing batch and sequencing
+platform, separately within diagnosis. Each dot is one donor (control n = 30, depression n = 29, after
+removing donors that were the only member of a technical batch/platform stratum within a diagnosis
+group). Lines are within-group least-squares fits, drawn for display only. The slopes and 95% CIs
+printed in each panel (HC3, t reference) come from the saved within-group models (full sample,
+technical covariates). (c,d) Depression–control difference in program expression after adjustment
+for batch, platform and astrocyte logit fraction. Estimates are shown for the full primary set (n = 62)
+and for donors within the pooled 5–95% (n = 54) and 10–90% (n = 47) astrocyte fraction ranges;
+dots, estimates; bars, 95% CIs (HC3, t). Dashed line, zero. The restricted ranges are nested subsets of
+the same donors, so they are sensitivity analyses, not independent replication. The slopes describe
+within-group association, not causation.
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+9 of 21
+
+Deleting fraction extremes retained negative base diagnosis effects but changed the
+fraction-adjusted estimates. Restriction to the pooled 5th–95th percentiles retained 54 donors
+and yielded adjusted coefficients of −0.446 (−0.733 to −0.158) and −0.606 (−1.049 to
+−0.164). The 10th–90th percentile restriction retained 47 design-valid donors and yielded
+−0.345 (−0.672 to −0.019) and −0.476 (−0.969 to 0.016). The full-sample intervals include
+both zero and nonzero conditional expression differences. Trimming changes the sample
+and fraction range being compared (Figure 5c,d; Table S16).
+2.5. Subtype and Technical Context
+Ast1 and Ast2 were identified by source unsupervised clustering and astrocyte marker
+enrichment [24]. Both filtered marker lists include non-target genes GPC5, ADGRV1,
+GPM6A and NPAS3. LSAMP appears only in the filtered Ast1 list and AC012405.1 only in
+the filtered Ast2 list. These source tests compare each cluster with all remaining clusters, not
+Ast1 directly with Ast2; list membership does not establish subtype specificity. Table S15f
+provides representative non-target markers and their source statistics. The source annotation
+does not assign a validated cortical layer, maturation or reactive state identity to either
+astrocyte cluster.
+Both indices had negative diagnosis estimates in the two deposited astrocyte subtypes: glutamate −1.133 in Ast1 (65 donors; 95% CI, −1.789 to −0.477) and −0.862 in Ast2
+(53 donors; −1.386 to −0.338); potassium −1.019 (−1.625 to −0.414) and −0.658 (−1.156 to
+−0.159), respectively (Figure 4c). Among 53 paired donors, subtype differences in diagnosis
+effects were imprecise (Table S9). These broad labels do not resolve layer, maturation or
+reactive state composition.
+Whole-library intronic and exonic alignment fractions were linked to all 71 donors.
+Their addition in the primary sample yielded diagnosis coefficients of −0.700 (−1.192
+to −0.208) and −0.492 (−0.948 to −0.036) but could not substitute for missing clinical
+or postmortem covariates (Tables S9 and S14). Sampling 20 nuclei per donor retained
+negative coefficients in all 500 technical draws, with medians −0.688 and −0.559. KCNJ10
+failed the usual expression filter in 16 draws; all-target-pass draws gave similar medians.
+Repeated nuclear selections quantify technical variability within the same donors; donorlevel confounding remains (Figure S6; Table S13).
+2.6. Tissue Estimates Share the Direction, with Uncertain Pooled Magnitudes
+Both complete three-gene programs showed negative diagnosis effects in all four tissue
+cohorts (Figure 6). Glutamate estimates were −0.444, −0.374, −0.129 and −0.838 control
+SD for GSE53987, GSE92538, GSE102556 and GSE101521, respectively. Corresponding
+potassium estimates were −0.039, −0.316, −0.118 and −0.506. The glutamate estimate in
+GSE101521 had a confidence interval below zero (95% CI, −1.545 to −0.131; p = 0.0212); its
+three constituent genes and all gene deletion analyses were also negative (Supplementary
+Figure S7a; Table S5).
+Exploratory four-cohort random effects estimates were −0.424 control SD for glutamate (95% CI, −0.889 to 0.041; p = 0.0624) and −0.287 for potassium (−0.711 to 0.137;
+p = 0.120). Excluding GSE102556 yielded −0.485 (−1.176 to 0.205) and −0.320 (−0.947 to
+0.307), respectively (Supplementary Table S14). No panel in the initial tissue screen passed
+its multiple testing correction, and the subsequent glutamate-minus-vesicle contrast was
+not confirmed (Supplementary Table S6). Tissue estimates were expressed in control SD
+units and astrocyte estimates in mean log2 CPM; the two scales were not pooled.
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+10 of 21
+
+Figure 6. Tissue estimates are directionally concordant but pooled intervals include zero. (a) Glutamate uptake/synthesis and (b) potassium handling expression effects, using complete three-gene
+coverage in every cohort. Sample counts are GSE53987, 17 cases/19 controls; GSE92538, 40/72;
+GSE102556, 26/22; and GSE101521, 28/28. Cohort points and bars show covariate-adjusted coefficients and HC3/t 95% confidence intervals. The open square marks GSE102556, which shares
+Douglas provenance with the single-nucleus resource. Diamonds show exploratory Paule–Mandel
+estimates with modified Hartung–Knapp intervals, separately for all four cohorts (252 donors) and
+after excluding Douglas (204 donors). Control-standardized tissue indices use their own program
+scales and are not pooled with single-nucleus log2 CPM effects.
+
+3. Discussion
+3.1. Relative Reductions Within Heterogeneous Astrocyte-Associated RNA
+Both selected RNA indices were lower in the sampled prefrontal astrocytes, with
+reductions exceeding changes in several reference definitions. Their diagnosis associations
+also overlapped with the relative representation of astrocyte nuclei. These donor-level
+comparisons quantify relative expression changes and their association with sampled
+composition, extending earlier reports of transporter and astrocyte abnormalities. However,
+the correlation between the two indices was not unusually high relative to gene set pairs
+matched on expression abundance and detection frequency.
+Earlier human studies reported lower cortical SLC1A2, SLC1A3 and GLUL expression
+in depression [5]. Related transporter abnormalities were reported in locus coeruleus
+tissue and isolated astrocytes, although GLUL was unchanged in the isolated cells [6,7].
+Hippocampal work linked glutamate transport and ion regulation changes [18], and a
+DLPFC analysis identified KCNJ10 as an astrocyte-associated candidate [19]. Lower astrocyte proportions and GLUL/subtype abnormalities were already described in the source
+resource [24,27]. Here, comparisons within the same donors quantify how the selected
+RNA contrasts and between-index covariance relate to recovered nuclear composition.
+Reference marker responses were heterogeneous. GFAP had a positive technicaladjusted diagnosis estimate, whereas AQP4 and AGT had negative estimates; all three had
+q = 0.061 in the six-marker family, and estimates for the other markers were imprecise. Prior
+depression and suicide studies describe marker and methylation changes, reduced connexin30/43 expression, reduced AQP4-positive vascular coverage and white-matter astrocytic
+hypertrophy [30–33]. These measurements capture different regions, compartments and
+phenotypes. The RNA contrasts describe nonuniform expression changes, remain compat-
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+11 of 21
+
+ible with histological glial loss and do not establish preserved cell number. The external
+reference reduces reliance on six selected markers, although its potassium contrast was less
+precise and both reference definitions remain biologically heterogeneous.
+Direct assessment of astrocyte number requires anatomically defined cell counts. Nuclear SOX9 immunolabeling offers an alternative to defining cells solely through GFAPpositive processes. Its specificity has been demonstrated in adult mouse and human tissue
+outside neurogenic regions, with qualifications for progenitors and ependymal cells; expression can also increase in reactive astrocytes [34]. As reviewed by Jurga et al., marker choice
+depends on region and astrocyte state [35]. Stereological counts combining nuclear labeling
+with validated astrocyte and exclusion markers would provide more direct evidence than a
+mean marker RNA index. SOX9 RNA abundance alone does not measure cell number.
+3.2. Physiological Relevance Without Specific Covariance Evidence
+The selected genes represent connected components of astrocyte homeostasis. EAAT2
+and EAAT1 mediate uptake, whereas glutamine synthetase acts downstream in glutamine
+synthesis. They differ in abundance, localization and function, so equal RNA weights
+describe expression without estimating physiological contributions. Kir4.1 contributes
+to potassium conductance and membrane potential. ATP1A2 and ATP1B2 encode pump
+components with broader ion-gradient functions; ATP1B2 RNA does not directly measure
+active astrocytic pump function. The three-gene potassium index was chosen to represent
+this channel–pump combination using the available expression coverage. It excludes other
+channels, transporters and regulatory proteins and has not been calibrated against potassium
+clearance measurements.
+Experimental disruption of Kir4.1 can impair both potassium and glutamate uptake,
+and glutamate transport interacts with Na+ /K+ -ATPase [12–15]. Uptake and cycling also
+relate to astrocyte energy metabolism [16,17]. These relationships motivate examining
+the gene sets together, but a donor-level RNA correlation does not establish physiological
+coupling. Comparable correlations among matched gene sets could reflect widespread
+covariance from shared cell state, tissue quality and normalization. The comparison does
+not determine the contribution of each influence or rule out physiological coupling.
+The indices average relative nuclear transcript abundance across recovered astrocytes.
+Total RNA composition, translation, protein turnover and membrane localization can affect
+the relationship between log2 CPM and transporter or pump activity. The expression
+coefficients therefore cannot be translated directly into proportional changes in protein
+abundance, glutamate–glutamine flux, extracellular potassium clearance or excitotoxicity.
+3.3. Nuclear Representation and Unresolved Cellular Heterogeneity
+Lower astrocyte and OPC fractions accompanied higher excitatory neuron fractions.
+These reciprocal patterns share a denominator and reflect biological composition together
+with dissection, recovery and filtering. The source study also reported different gray/white
+matter sampling between the sex-specific collections [24]. Retained nucleus counts cannot
+quantify the number of nuclei originally present per tissue mass. Because expression was
+normalized within annotated astrocyte pseudobulks, recovering fewer astrocyte nuclei
+would not by itself dilute the expression index as in whole-tissue RNA, provided cellular
+states, RNA composition and normalization behavior were otherwise identical. Differences
+in state composition, recovery probability, tissue quality and low-depth estimation may
+instead link expression with nuclear fraction. The observed relationship and coefficient attenuation cannot distinguish astrocyte loss from changes in cellular states, shared upstream
+influences or technical recovery.
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+12 of 21
+
+The association with nuclear fraction was clearer for the glutamate index within each
+diagnosis group. Potassium slopes were less precise, and interaction intervals did not resolve
+a difference between groups. Tail restriction changed conditional diagnosis estimates, so a
+single adjusted confidence interval does not capture their sensitivity to the fraction range.
+Full-sample attenuation and trimmed estimates describe conditional associations; they
+cannot establish mediation or determine the biologically correct adjustment. The diagnosis
+contrast and between-index covariance address different questions.
+Both source-defined clusters, Ast1 and Ast2, showed negative expression contrasts,
+but these broad transcriptomic groups do not resolve all biological states. The original
+annotation used GLUL among astrocyte markers, assessed external marker modules and
+examined cluster-enriched genes. SLC1A2, SLC1A3, GLUL, ATP1A2 and ATP1B2 appear
+in the filtered marker lists for both clusters; KCNJ10 does not. The annotation therefore
+overlaps with the expression features under study, although marker list membership does
+not imply that each target was a strict inclusion threshold. We retained the published labels
+without reclustering after removal of the target genes. Layer, maturation and reactive state
+heterogeneity remain possible within both clusters, consistent with spatial and regional
+astrocyte diversity [21,22,36,37].
+3.4. Plausible Upstream Biological Processes
+Several biological processes could alter these transcripts together. Neuronal contact
+and activity regulate astrocytic gene expression and metabolism in experimental systems,
+including glutamate transport and metabolic genes [38]. Changes in neuron–astrocyte
+signaling could therefore contribute to an altered homeostatic RNA profile. Chronic stress
+experiments have also shown prefrontal glial and metabolic abnormalities [39]. Microglial
+cytokines can induce distinct astrocytic transcriptional and functional states in experimental
+injury and inflammation [40]. These findings suggest possible upstream processes, but the
+present data do not distinguish them or show that a cytokine-induced state explains all six
+transcripts in depression.
+Experiments involving prefrontal glial ablation, uptake blockade and gap junction
+disruption connect astrocyte function with behavioral changes [41–43]. These interventions
+test the consequences of glial perturbation without identifying the upstream cause of the
+human RNA association. Their effects also depend on brain region: transporter knockdown
+had different behavioral effects in infralimbic and prelimbic cortex [44], whereas increased
+astrocytic Kir4.1 in rodent lateral habenula promoted neuronal bursting and depression-like
+behavior [45]. The latter finding does not establish the consequences of lower KCNJ10
+nuclear RNA in human DLPFC.
+3.5. Scope and Limitations
+Attribution to depression is limited by the clinical composition of the source cohorts.
+Male cases died by suicide; female case labels included MDD or unspecified depressive
+disorder, and female manner of death was unavailable. Female cases were exclusively from
+Douglas, whereas ten of eighteen female controls came from Miami. Female cases also had a
+longer source-reported PMI, indicating a tissue quality imbalance. Individual age, PMI, pH,
+RIN, brain bank mapping, medication exposure and comorbidity could not be recovered
+consistently for model adjustment. Library alignment metrics capture a different aspect
+of data quality and cannot replace these covariates. Adjustment, trimming and nuclear
+resampling within the same donors cannot separate all of these influences.
+The four tissue cohorts yielded concordant negative estimates, but both pooled confidence intervals included zero. In GSE102556, all source-assigned MDD donors died by
+suicide, while controls included equal numbers of suicide and nonsuicide donors. This
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+13 of 21
+
+differs clinically from a comparison with exclusively nonsuicide controls. Potential overlap
+with Douglas single-nucleus donors further limits independence, so the tissue estimates
+provide context rather than confirmed independent replication. The initial tissue screen
+and unsupported glutamate-minus-vesicle comparison remain in the supplementary results. The primary glutamate endpoint was specified locally, without public preregistration;
+potassium, reference, covariance and reviewer-requested analyses were exploratory. Correction within separate test families does not account for the overall multiplicity of the
+research process.
+Low nuclear counts limit precision for sparse genes, particularly KCNJ10. The 20nucleus threshold balances donor retention with aggregation depth; sensitivity analyses
+assess this choice without establishing whether 20 is biologically optimal. Fixed-nucleus
+draws quantify technical selection variability within the same donors and do not provide
+biological replication. The matched comparison has limited support for highly expressed
+genes, and an external reference derived from purified surgical tissue may not capture every
+adult postmortem astrocyte state.
+Anatomically matched RNA measurements, independently counted astrocytes and
+recorded nuclear recovery would help distinguish composition from expression within comparable cells. Protein localization and glutamate or potassium recovery assays would then
+assess functional consequences. Symptom severity, treatment response and longitudinal
+outcomes were not analyzed, leaving clinical biomarker and therapeutic utility untested.
+
+4. Materials and Methods
+4.1. Public Datasets and Analysis Sequence
+We downloaded official expression matrices and metadata from GEO. The tissue analysis used GSE53987, GSE92538, GSE102556 and GSE101521 [28,46–48]. Selection required
+identifiable DLPFC samples, individual expression, diagnosis and postmortem covariates.
+GSE45642 was excluded because its controls overlap GSE92538. Other psychiatric diagnoses
+and repeated brain regions were retained for supplementary context, with one DLPFC
+profile per donor used in each tissue comparison.
+Six investigator-defined panels were recorded before estimating initial tissue effects:
+glutamate uptake/synthesis, potassium homeostasis, astrocytic gap junctions, myelin, synaptic vesicles and oxidative phosphorylation. Five met the requirement of at least two genes
+and 50% common coverage; the gap junction panel lacked GJB6 in GSE92538. A subsequently specified glutamate-minus-vesicle contrast was evaluated in GSE101521. The fixed
+three-gene astrocyte endpoint was recorded before examining diagnosis effects in the downloaded single-nucleus matrix. Supplementary Methods SM1 documents this sequence.
+The combined GSE213982 matrix contains female data and reprocessed male data
+originally deposited as GSE144136 [23,24]. We treated it as one resource. The repeated
+M24_2 library was excluded in this reanalysis to avoid duplicated donor contribution. In
+Figure 1f of Maitra et al. [24], M24_2 was combined with M24 when calculating nuclear
+proportions; the denominator in the present analysis excludes M24_2.Clinical labels followed the deposited case/control annotation and the source-specific diagnostic definitions.
+Single-nucleus and tissue analyses were reported separately because cross-study donor
+identity was unavailable.
+The glutamate index was the single primary astrocyte endpoint, recorded locally rather
+than publicly preregistered. Potassium follow-ups, reference set and conditional correlation
+analyses, nuclear denominator comparisons and fixed-nucleus resampling were subsequent
+exploratory analyses. Supplementary Methods SM1–SM3 describe the analysis sequence
+and processing decisions.
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+14 of 21
+
+4.2. Donor Pseudobulk Preparation and Normalization
+We used the deposited filtered UMI matrix and author-assigned cell labels without reclustering or fitting diagnosis effects to integrated expression values. Counts were
+summed by donor and broad cell class, with separate aggregation for Ast1 and Ast2. Donors
+were the biological replicates [49]. Primary analysis required at least 20 astrocyte nuclei per
+donor; sensitivity thresholds were 10 and 50. Singleton processing batches and singleton
+platforms were excluded because their fixed effects produced leverage one. Source labels,
+technical exclusions and resulting 66-, 62- and 49-donor sets are retained in Supplementary
+Tables S1 and S10.
+Genes were filtered with edgeR filterByExpr (version 4.10.5)using the analysis design.
+Pseudobulk libraries were TMM normalized [50], with library sizes recalculated after
+filtering, and log2 CPM was calculated with prior.count = 2 [51]. All six functional genes
+passed the primary full-nucleus filter. Program expression was the arithmetic mean of
+constituent log2 CPM values with equal gene weights. It summarized the donor-level
+aggregate of recovered astrocyte nuclei, rather than expression in a single cell. Glutamate
+uptake/synthesis comprised SLC1A2, SLC1A3 and GLUL; potassium handling comprised
+KCNJ10, ATP1A2 and ATP1B2. “Program” denotes these investigator-defined gene sets and
+their expression indices, each summarizing normalized relative transcript abundance. The
+indices summarize selected components of these processes and are not comprehensive or
+independently validated pathway measures. Equal weights preserve a transparent index
+and are not estimates of each gene’s physiological contribution. The 20-nucleus threshold
+was a practical depth–retention compromise, with 10- and 50-nucleus analyses used to
+describe threshold sensitivity.
+4.3. Expression Models, Reference Contrasts and Conditional Correlations
+The primary model included diagnosis, processing batch and a BGI-platform indicator.
+Sex, chemistry and HiSeq platform were nested within the batch. The 62-donor base design
+had 13 parameters and a full-column rank. Diagnosis estimates used HC3 heteroskedasticityrobust covariance and residual-t 95% intervals [52]. Gene-level analyses used robust edgeR
+dispersion estimation and quasi-likelihood tests [53], with transcriptome-wide Benjamini–
+Hochberg adjustment and a separate three-gene family for the glutamate panel [51,54].
+Eight contextual panels formed a separate correction family.
+For direct contrasts, the reference value was the arithmetic mean log2 CPM of ALDH1L1,
+AQP4, GFAP, SOX9, S100B and AGT. It was subtracted from each functional index within
+donors, and the two resulting diagnosis tests formed one correction family. A negative
+coefficient therefore indicated a larger case–control reduction in the functional index than in
+this reference mean. The reference markers were not assumed to have invariant expression.
+Each reference gene deletion changed only this reference mean. For reference covariate
+adjustment, each marker was standardized to its control mean and sample SD before
+averaging. An unstandardized reference mean covariate was also examined.
+Partial correlations were calculated after separately regressing both programs on
+identical covariate sets: diagnosis/batch/platform alone, plus the standardized reference
+index, plus astrocyte logit fraction, or plus both. If X included the intercept and all covariates,
+Pearson tests used n − rank(X) − 1 degrees of freedom, and approximate Fisher-transformed
+intervals used standard error 1/√[n − rank(X) − 2]. The four sets had correlation degrees
+of freedom of 48, 47, 47 and 46. These conventional Pearson/Fisher inferences assume
+independent donors and an approximately bivariate-normal conditional distribution; unlike
+the diagnosis effect intervals, they do not use an HC3 covariance estimate. OLS-residual
+Spearman coefficients were descriptive, without naive unadjusted correlation tests. Withingroup technical model correlations and donor deletion results were retained separately. An
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+15 of 21
+
+exploratory sensitivity added centered whole-library intronic and exonic mapping fractions
+to the reference-and-fraction model. Its Pearson test had 44 degrees of freedom and was
+reported with a nominal p value, outside the four-test correlation family.
+4.4. Subtype, Composition and Donor Quality Sensitivities
+Both programs were analyzed using five matched designs: base, plus the standardized
+reference index, plus log2 median UMI and detected-gene counts per astrocyte nucleus,
+plus log[(Ast1 + 0.5)/(Ast2 + 0.5)] or plus astrocyte logit fraction. Each extended design
+added variables directly to the base model. Threshold, constituent gene deletion and sex
+subset estimates used the same rules for both programs. Donor deletion was checked for
+matrix rank and leverage. Exact-deletion point estimates with leverage one were retained
+as invalid for HC3 inference; corresponding design-valid sensitivities recursively excluded
+the new singleton batch/platform donor. Four deletions required this additional exclusion.
+Ast1 and Ast2 analyses required ten nuclei and used subtype-specific filtering and
+TMM normalization. The four program-by-subtype effects formed one correction family.
+Diagnosis contrasts on paired Ast1-minus-Ast2 values used the same 53 eligible donors,
+with separate tests for each program. Because each subtype was normalized separately, this
+comparison concerns relative expression on the subtype-specific scales; it does not measure
+an absolute transcript count difference between subtypes. Correction scopes are defined in
+Supplementary Methods SM2.
+Astrocyte representation was the number of astrocyte nuclei divided by the total
+retained nuclei from the same donor. The half-nucleus-corrected logit was:
+𝐹𝑖 = ln(
+
+𝑛Ast,𝑖 + 0.5
+)
+𝑛Total,𝑖 − 𝑛Ast,𝑖 + 0.5
+
+Diagnosis–fraction associations were evaluated in all 71 donors and separately in the
+primary 62 donors. The same transformed fraction was added to each expression model
+in the 62-donor sample. A denominator sensitivity replaced total nuclei with Ast + Oli +
+OPC + Mic, using the deposited broad-class labels and the same correction. These analyses
+estimate diagnosis associations conditional on the observed relative nuclear composition.
+They do not estimate tissue astrocyte density or a causal mediation proportion.
+We audited supplementary tables, figure source data, GEO records and public source
+code for individual covariates, accepting only explicit sample identifier mappings. Wholelibrary intronic and exonic alignment proportions were recovered for 71 donors and entered
+together and centered in matched 62-donor models. Individual age, PMI, pH, RIN and
+donor-specific brain bank mappings were not recovered. The 71-row donor master table
+and Supplementary Methods SM3 document the accepted mappings, excluded imputations
+and missingness.
+4.5. Fixed-Nucleus Technical Resampling
+Exactly 20 astrocyte nuclei per donor were sampled without replacement from the
+original integer count matrix in each of 500 draws, using the same 62 donors and the same
+selected nuclei for both programs. Counts were reaggregated, and filtering, library-size
+calculation and TMM normalization were repeated for each draw. The six predefined
+target genes were retained together with genes passing filterByExpr, allowing the same
+program definitions to be used throughout. Diagnosis, technical covariates and original
+nuclear fractions remained fixed. We summarized diagnosis coefficients across draws using
+their median and 2.5th–97.5th percentiles. These percentiles quantify nucleus selection
+variation within the observed donor sample. A separate summary used the 484 draws in
+which all six targets passed the expression filter. Random number settings are described in
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+16 of 21
+
+Supplementary Methods SM3; technical resampling summaries and filtering diagnostics
+are provided in Supplementary Table S13 and the accompanying figure source data.
+4.6. Tissue Preprocessing, Synthesis and Multiplicity
+GSE53987 positive linear intensities were log2 -transformed, uniquely annotated
+GPL570 probes were retained, and probes sharing a gene were combined by their median.
+GSE92538 used the deposited batch-adjusted donor mean expression matrix without another log transformation. GSE102556 gene-level FPKM was transformed as log2 (FPKM + 1).
+Only exact donor–region matches to public sample metadata were retained. GSE101521
+provided DESeq2-normalized counts, analyzed as log2 (normalized count + 1). An archived
+HGNC mapping and unambiguous historical annotations harmonized gene identifiers.
+Within each cohort and region, genes were standardized to the available control mean
+and SD, averaged within panels, and rescaled to the control panel SD. Tissue coefficients
+therefore use control SD units. Control scaling used all available controls with expression
+data before restricting models to donors with complete covariates. Complete-case models adjusted age, sex, pH, postmortem interval and RNA integrity number (RIN) where
+available. GSE92538 lacked RIN; its deposited pH measurement came from cerebellum and
+served as a donor-level tissue quality covariate, not a DLPFC-specific measurement. HC3/t
+inference was used throughout. DLPFC estimates were synthesized using Paule–Mandel
+between-study variance and modified Hartung–Knapp inference with a variance multiplier
+bounded below by one and k − 1 degrees of freedom [55]. The initial six-panel family
+retained an untestable gap junction slot with p = 1 for multiplicity adjustment. The fourcohort syntheses were exploratory. Both full three-gene programs had complete coverage
+in all four cohorts. We additionally synthesized each program after excluding GSE102556
+while retaining the original control scales and clinical models.
+Supplementary analyses included nonoverlapping cell marker adjustment, gene deletion, rank scores, donor bootstrapping, nonsuicide subsets and candidate matched-set
+sensitivity in GSE53987. The candidate matching was reconstructed from sample labels and
+was not assumed to recover verified source study pairs. Bootstrap analyses re-estimated
+control scaling and model coefficients in 2000 diagnosis-stratified donor resamples. All
+tests were two-sided. Numerical results are provided in Supplementary Tables S1–S19 and
+the accompanying figure source data.
+Exploratory tests were grouped by the scientific question for Benjamini–Hochberg
+correction. The four program-by-subtype effects and four conditional correlations formed
+separate families; the additional alignment correlation sensitivity was nominal. Supplementary Methods SM2 specifies every correction family. Tables S9–S14 report coefficients or
+correlations, standard errors where applicable, intervals, sample counts, covariates, design
+diagnostics and correction fields. Confidence intervals are pointwise and were not widened
+for multiplicity; q values refer to the stated test families. Each figure has an accompanying
+source data table.
+4.7. Additional Nuclear Fraction and Gene Set Comparisons
+Within diagnosis groups, expression was regressed on the half-corrected astrocyte
+logit fraction with or without processing batch and platform. HC3/t slope intervals were
+reported separately from conventional residual Pearson/Fisher correlations. Technical
+singleton strata were recursively excluded for estimable inference, leaving 30 controls
+and 29 cases in adjusted group models. Pooled models included diagnosis by centered
+logit fraction interaction terms. Sensitivities used the full sample, pooled 5th–95th and
+10th–90th percentile fraction ranges and donor deletion. Fraction cutoffs were fixed before
+inspecting these results; no outcome-based threshold was selected. The same normalized
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+17 of 21
+
+expression indices were reused. Retained nuclei and all deposited broad-cell fractions were
+summarized by diagnosis, sex and batch (Table S16).
+Per-gene detection was the fraction of each donor’s astrocyte nuclei with at least one
+raw UMI. Donors were weighted equally when summarizing detection and mean log2
+CPM. From 11,403 primary-filtered genes, candidate comparators excluded the six targets,
+original reference markers and specified related gene families. For each target, candidates
+were within one log2 CPM unit of mean expression and 0.15 of mean donor detection.
+Up to 50 closest genes were retained using squared abundance difference plus squared
+detection difference divided by 0.152 . We sampled 10,000 disjoint three-gene pairs using
+seed 20261027, randomizing target selection order and preventing within-draw overlap.
+Each pair used the original expression scale, donors, covariates and residual correlation
+estimator. Upper-tail proportions used (exceedances + 1)/(10,000 + 1). These empirical
+comparisons calibrate the observed correlations against expression-matched genes within
+annotated astrocytes; they do not constitute a mechanistic null or an independent cohort
+(Table S17).
+An external reference used GSE73721 purified human cell expression [20]. Adult cortical astrocyte mean FPKM was compared with the maximum mean among adult neuronal,
+oligodendrocyte, myeloid and endothelial samples. Eligible genes had astrocyte mean
+FPKM ≥1, enrichment (astrocyte mean + 0.1)/(maximum other-class mean + 0.1) ≥4 and
+expression in the primary matrix. We selected the top 50 after explicit family exclusions.
+An initial reference and a more restrictive version excluding additional solute-transporter,
+receptor and pump regulatory families were both retained; the latter addresses identified
+overlap without claiming complete biological independence. Each reference was averaged
+on the original log2 CPM scale before within-donor subtraction. Matched three-gene sets
+also served as alternative reference means; their contrast quantiles summarize reference
+choice variability. Full rules, both gene lists, their changes and results are provided in
+Supplementary Methods SM4 and Table S18.
+The 18 cell composition/count contrasts, 12 six-gene detection/abundance contrasts
+and two contrasts for each external reference formed separate exploratory Benjamini–
+Hochberg families. Group slopes, interactions and tail/deletion sensitivities use nominal
+inference. No omnibus family-wide confirmation is claimed.
+4.8. AI-Assisted Tools
+MindCode Scientific Agent assisted with coding, data preprocessing, data analysis
+and visualization. The analyses used the deposited datasets. The authors reviewed the
+AI-assisted outputs and retain responsibility for the analytical decisions, interpretation and
+final manuscript. Tool details are provided in the Acknowledgments.
+
+5. Conclusions
+Selected glutamate- and potassium-associated RNA indices were lower in recovered
+prefrontal astrocytes from depression samples, with larger reductions than the specified
+reference sets. Their diagnosis contrasts overlapped with nuclear representation and varied
+after fraction tail exclusion. The indices remained correlated after adjustment, but their
+correlation was not unusually high relative to matched gene set pairs. These findings
+describe donor-level transcriptional associations, not independently validated biological
+mechanisms. The substantial imbalance in recovered astrocyte nuclear fractions and unresolved confounding by suicide status and tissue provenance are central limitations. Missing
+individual postmortem covariates and imprecise tissue estimates further limit attribution
+to depression. These observational data do not establish depression-specific, cell-intrinsic
+changes or corresponding functional impairment.
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+18 of 21
+
+Supplementary Materials: The following supporting information can be downloaded at: https:
+//www.mdpi.com/article/10.3390/ijms272210398/s1.
+Author Contributions: Conceptualization, methodology, software, formal analysis, data curation,
+visualization, writing—original draft preparation, supervision and project administration, X.Z.;
+investigation, validation and resources, J.Z.; writing—review and editing, J.Z. and X.Z. All authors
+have read and agreed to the published version of the manuscript.
+Funding: This work was supported by the Hong Kong RGC Strategic Topics Grant (Grant No. STG1/M501/23-N). The funders had no role in study design, data collection and analysis, the decision to
+publish or preparation of the manuscript.
+Institutional Review Board Statement: This study analyzed publicly available, deidentified data and
+collected no new human material. Ethical review and approval for the original sample collections were
+the responsibility of the source studies, as described in their publications. This secondary analysis
+involved no participant contact or collection of identifiable information.
+Informed Consent Statement: No new participants were recruited. Consent for the original sample
+collections and data sharing was addressed by the source studies.
+Data Availability Statement: Source expression data are publicly available from GEO under GSE53987,
+GSE92538, GSE102556, GSE101521 and GSE213982; GSE213982 includes the reprocessed GSE144136
+male cohort. GSE73721 provides the external reference expression. Analysis code, processed donorlevel data, gene set definitions, donor inclusion records and accompanying documentation are provided in the supplementary code and processed data for public release with the article upon publication. The README describes the workflow, required inputs and the scope of reproducibility
+supported by the supplied processed data.
+Acknowledgments: We thank the investigators, donors and families who made the public datasets
+available. MindCode Scientific Agent (https://mindcode.cc) was used to assist with coding, data preprocessing, and data analysis and visualization. OpenAI Codex (GPT-6.1Sol, OpenAI, San Francisco,
+CA, USA) and Claude Code (Claude Opus 5.5, Anthropic, San Francisco, CA, USA) also assisted with
+manuscript preparation and figure implementation, respectively. The authors reviewed and edited
+the AI-assisted outputs and take responsibility for the accuracy, interpretation and final content.
+Conflicts of Interest: The authors declare no conflicts of interest.
+
+References
+1.
+
+2.
+3.
+4.
+5.
+
+6.
+
+7.
+
+8.
+
+Rajkowska, G.; Miguel-Hidalgo, J.J.; Wei, J.; Dilley, G.; Pittman, S.D.; Meltzer, H.Y.; Overholser, J.C.; Roth, B.L.; Stockmeier, C.A.
+Morphometric evidence for neuronal and glial prefrontal cell pathology in major depression. Biol. Psychiatry 1999, 45, 1085–1098.
+[CrossRef] [PubMed]
+Ongür, D.; Drevets, W.C.; Price, J.L. Glial reduction in the subgenual prefrontal cortex in mood disorders. Proc. Natl. Acad. Sci.
+USA 1998, 95, 13290–13295. [CrossRef] [PubMed]
+Cotter, D.; Mackay, D.; Landau, S.; Kerwin, R.; Everall, I. Reduced glial cell density and neuronal size in the anterior cingulate
+cortex in major depressive disorder. Arch. Gen. Psychiatry 2001, 58, 545–553. [CrossRef] [PubMed]
+Cotter, D.; Mackay, D.; Chana, G.; Beasley, C.; Landau, S.; Everall, I.P. Reduced neuronal size and glial cell density in area 9 of the
+dorsolateral prefrontal cortex in subjects with major depressive disorder. Cereb. Cortex 2002, 12, 386–394. [CrossRef] [PubMed]
+Choudary, P.V.; Molnar, M.; Evans, S.J.; Tomita, H.; Li, J.Z.; Vawter, M.P.; Myers, R.M.; Bunney, W.E., Jr.; Akil, H.; Watson, S.J.; et al.
+Altered cortical glutamatergic and GABAergic signal transmission with glial involvement in depression. Proc. Natl. Acad. Sci.
+USA 2005, 102, 15653–15658. [CrossRef] [PubMed]
+Bernard, R.; Kerman, I.A.; Thompson, R.C.; Jones, E.G.; Bunney, W.E.; Barchas, J.D.; Schatzberg, A.F.; Myers, R.M.; Akil, H.;
+Watson, S.J. Altered expression of glutamate signaling, growth factor, and glia genes in the locus coeruleus of patients with major
+depression. Mol. Psychiatry 2011, 16, 634–646. [CrossRef] [PubMed]
+Chandley, M.J.; Szebeni, K.; Szebeni, A.; Crawford, J.; Stockmeier, C.A.; Turecki, G.; Miguel-Hidalgo, J.J.; Ordway, G.A. Gene
+expression deficits in pontine locus coeruleus astrocytes in men with major depressive disorder. J. Psychiatry Neurosci. 2013, 38,
+276–284. [CrossRef] [PubMed]
+Rothstein, J.D.; Martin, L.; Levey, A.I.; Dykes-Hoberg, M.; Jin, L.; Wu, D.; Nash, N.; Kuncl, R.W. Localization of neuronal and glial
+glutamate transporters. Neuron 1994, 13, 713–725. [CrossRef] [PubMed]
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+9.
+
+10.
+
+11.
+
+12.
+13.
+
+14.
+
+15.
+16.
+17.
+18.
+19.
+20.
+
+21.
+22.
+
+23.
+
+24.
+
+25.
+
+26.
+
+27.
+28.
+
+19 of 21
+
+Rothstein, J.D.; Dykes-Hoberg, M.; Pardo, C.A.; Bristol, L.A.; Jin, L.; Kuncl, R.W.; Kanai, Y.; Hediger, M.A.; Wang, Y.; Schielke, J.P.;
+et al. Knockout of glutamate transporters reveals a major role for astroglial transport in excitotoxicity and clearance of glutamate.
+Neuron 1996, 16, 675–686. [CrossRef] [PubMed]
+Tanaka, K.; Watase, K.; Manabe, T.; Yamada, K.; Watanabe, M.; Takahashi, K.; Iwama, H.; Nishikawa, T.; Ichihara, N.; Kikuchi, T.;
+et al. Epilepsy and exacerbation of brain injury in mice lacking the glutamate transporter GLT-1. Science 1997, 276, 1699–1702.
+[CrossRef] [PubMed]
+Petr, G.T.; Sun, Y.; Frederick, N.M.; Zhou, Y.; Dhamne, S.C.; Hameed, M.Q.; Miranda, C.; Bedoya, E.A.; Fischer, K.D.; Armsen, W.;
+et al. Conditional deletion of the glutamate transporter GLT-1 reveals that astrocytic GLT-1 protects against fatal epilepsy while
+neuronal GLT-1 contributes significantly to glutamate uptake into synaptosomes. J. Neurosci. 2015, 35, 5187–5201. [CrossRef]
+[PubMed]
+Chever, O.; Djukic, B.; McCarthy, K.D.; Amzica, F. Implication of Kir4.1 channel in excess potassium clearance: An in vivo study
+on anesthetized glial-conditional Kir4.1 knock-out mice. J. Neurosci. 2010, 30, 15769–15777. [CrossRef] [PubMed]
+Kucheryavykh, Y.V.; Kucheryavykh, L.Y.; Nichols, C.G.; Maldonado, H.M.; Baksi, K.; Reichenbach, A.; Skatchkov, S.N.; Eaton, M.J.
+Downregulation of Kir4.1 inward rectifying potassium channel subunits by RNAi impairs potassium transfer and glutamate
+uptake by cultured cortical astrocytes. Glia 2007, 55, 274–281. [CrossRef] [PubMed]
+Djukic, B.; Casper, K.B.; Philpot, B.D.; Chin, L.-S.; McCarthy, K.D. Conditional knock-out of Kir4.1 leads to glial membrane
+depolarization, inhibition of potassium and glutamate uptake, and enhanced short-term synaptic potentiation. J. Neurosci. 2007,
+27, 11354–11365. [CrossRef] [PubMed]
+Rose, E.M.; Koo, J.C.P.; Antflick, J.E.; Ahmed, S.M.; Angers, S.; Hampson, D.R. Glutamate transporter coupling to Na,K-ATPase. J.
+Neurosci. 2009, 29, 8143–8155. [CrossRef] [PubMed]
+Pellerin, L.; Magistretti, P.J. Glutamate uptake into astrocytes stimulates aerobic glycolysis: A mechanism coupling neuronal
+activity to glucose utilization. Proc. Natl. Acad. Sci. USA 1994, 91, 10625–10629. [CrossRef] [PubMed]
+Sibson, N.R.; Dhankhar, A.; Mason, G.F.; Rothman, D.L.; Behar, K.L.; Shulman, R.G. Stoichiometric coupling of brain glucose
+metabolism and glutamatergic neuronal activity. Proc. Natl. Acad. Sci. USA 1998, 95, 316–321. [CrossRef] [PubMed]
+Medina, A.; Watson, S.J.; Bunney, W., Jr.; Myers, R.M.; Schatzberg, A.; Barchas, J.; Akil, H.; Thompson, R.C. Evidence for alterations
+of the glial syncytial function in major depressive disorder. J. Psychiatr. Res. 2016, 72, 15–21. [CrossRef] [PubMed]
+Pan, Y.; Xiang, L.; Zhu, T.; Wang, H.; Xu, Q.; Liao, F.; He, J.; Wang, Y. Prefrontal cortex astrocytes in major depressive disorder:
+Exploring pathogenic mechanisms and potential therapeutic targets. J. Mol. Med. 2024, 102, 1355–1369. [CrossRef] [PubMed]
+Zhang, Y.; Sloan, S.A.; Clarke, L.E.; Caneda, C.; Plaza, C.A.; Blumenthal, P.D.; Vogel, H.; Steinberg, G.K.; Edwards, M.S.B.; Li, G.;
+et al. Purification and Characterization of Progenitor and Mature Human Astrocytes Reveals Transcriptional and Functional
+Differences with Mouse. Neuron 2016, 89, 37–53. [CrossRef] [PubMed]
+Batiuk, M.Y.; Martirosyan, A.; Wahis, J.; de Vin, F.; Marneffe, C.; Kusserow, C.; Koeppen, J.; Viana, J.F.; Oliveira, J.F.; Voet, T.; et al.
+Identification of region-specific astrocyte subtypes at single cell resolution. Nat. Commun. 2020, 11, 1220. [CrossRef] [PubMed]
+Bayraktar, O.A.; Bartels, T.; Holmqvist, S.; Kleshchevnikov, V.; Martirosyan, A.; Polioudakis, D.; Ben Haim, L.; Young, A.M.H.;
+Batiuk, M.Y.; Prakash, K.; et al. Astrocyte layers in the mammalian cerebral cortex revealed by a single-cell in situ transcriptomic
+map. Nat. Neurosci. 2020, 23, 500–509. [CrossRef] [PubMed]
+Nagy, C.; Maitra, M.; Tanti, A.; Suderman, M.; Théroux, J.-F.; Davoli, M.A.; Perlman, K.; Yerko, V.; Wang, Y.C.; Tripathy, S.J.; et al.
+Single-nucleus transcriptomics of the prefrontal cortex in major depressive disorder implicates oligodendrocyte precursor cells
+and excitatory neurons. Nat. Neurosci. 2020, 23, 771–781. [CrossRef] [PubMed]
+Maitra, M.; Mitsuhashi, H.; Rahimian, R.; Chawla, A.; Yang, J.; Fiori, L.M.; Davoli, M.A.; Perlman, K.; Aouabed, Z.; Mash, D.C.;
+et al. Cell type specific transcriptomic differences in depression show similar patterns between males and females but implicate
+distinct cell types and genes. Nat. Commun. 2023, 14, 2912. [CrossRef] [PubMed]
+Goes, F.S.; Collado-Torres, L.; Zandi, P.P.; Huuki-Myers, L.; Tao, R.; Jaffe, A.E.; Pertea, G.; Shin, J.H.; Weinberger, D.R.; Kleinman,
+J.E.; et al. Large-scale transcriptomic analyses of major depressive disorder reveal convergent dysregulation of synaptic pathways
+in excitatory neurons. Nat. Commun. 2025, 16, 3981. [CrossRef] [PubMed]
+Chawla, A.; Cakmakci, D.; Fiori, L.M.; Zang, W.; Maitra, M.; Yang, J.; Żurawek, D.; Frosi, G.; Rahimian, R.; Mitsuhashi, H.; et al.
+Single-nucleus chromatin accessibility profiling identifies cell types and functional variants contributing to major depression.
+Nat. Genet. 2025, 57, 1890–1904. [CrossRef] [PubMed]
+Mitsuhashi, H.; Rao, H.R.; Amadei, S.; Chawla, A.; Davoli, M.A.; Mechawar, N.; Turecki, G.; Nagy, C. Multi-omics characterization
+of astrocyte subtypes reveals spatially coordinated astrocyte downregulation in depression. bioRxiv 2026. [CrossRef] [PubMed]
+Hagenauer, M.H.; Schulmann, A.; Li, J.Z.; Vawter, M.P.; Walsh, D.M.; Thompson, R.C.; Turner, C.A.; Bunney, W.E.; Myers, R.M.;
+Barchas, J.D.; et al. Inference of cell type content from human brain transcriptomic datasets illuminates the effects of age, manner
+of death, dissection, and psychiatric diagnosis. PLoS ONE 2018, 13, e0200003. [CrossRef] [PubMed]
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+29.
+
+30.
+31.
+
+32.
+33.
+34.
+
+35.
+36.
+
+37.
+38.
+
+39.
+
+40.
+
+41.
+42.
+
+43.
+44.
+
+45.
+46.
+
+47.
+
+48.
+
+49.
+
+20 of 21
+
+Jaffe, A.E.; Tao, R.; Norris, A.L.; Kealhofer, M.; Nellore, A.; Shin, J.H.; Kim, D.; Jia, Y.; Hyde, T.M.; Kleinman, J.E.; et al. qSVA
+framework for RNA quality correction in differential expression analysis. Proc. Natl. Acad. Sci. USA 2017, 114, 7130–7135.
+[CrossRef] [PubMed]
+Nagy, C.; Suderman, M.; Yang, J.; Szyf, M.; Mechawar, N.; Ernst, C.; Turecki, G. Astrocytic abnormalities and global DNA
+methylation patterns in depression and suicide. Mol. Psychiatry 2015, 20, 320–328. [CrossRef] [PubMed]
+Ernst, C.; Nagy, C.; Kim, S.; Yang, J.P.; Deng, X.; Hellstrom, I.C.; Choi, K.H.; Gershenfeld, H.; Meaney, M.J.; Turecki, G. Dysfunction
+of astrocyte connexins 30 and 43 in dorsal lateral prefrontal cortex of suicide completers. Biol. Psychiatry 2011, 70, 312–319.
+[CrossRef] [PubMed]
+Rajkowska, G.; Hughes, J.; Stockmeier, C.A.; Miguel-Hidalgo, J.J.; Maciag, D. Coverage of blood vessels by astrocytic endfeet is
+reduced in major depressive disorder. Biol. Psychiatry 2013, 73, 613–621. [CrossRef] [PubMed]
+Torres-Platas, S.G.; Hercher, C.; Davoli, M.A.; Maussion, G.; Labonté, B.; Turecki, G.; Mechawar, N. Astrocytic hypertrophy in
+anterior cingulate white matter of depressed suicides. Neuropsychopharmacology 2011, 36, 2650–2658. [CrossRef] [PubMed]
+Sun, W.; Cornwell, A.; Li, J.; Peng, S.; Osorio, M.J.; Aalling, N.; Wang, S.; Benraiss, A.; Lou, N.; Goldman, S.A.; et al. SOX9
+Is an Astrocyte-Specific Nuclear Marker in the Adult Brain Outside the Neurogenic Regions. J. Neurosci. 2017, 37, 4493–4507.
+[CrossRef] [PubMed]
+Jurga, A.M.; Paleczna, M.; Kadluczka, J.; Kuter, K.Z. Beyond the GFAP-Astrocyte Protein Markers in the Brain. Biomolecules 2021,
+11, 1361. [CrossRef] [PubMed]
+Jorstad, N.L.; Close, J.; Johansen, N.; Yanny, A.M.; Barkan, E.R.; Travaglini, K.J.; Bertagnolli, D.; Campos, J.; Casper, T.; Crichton, K.;
+et al. Transcriptomic cytoarchitecture reveals principles of human neocortex organization. Science 2023, 382, eadf6812. [CrossRef]
+[PubMed]
+Hodge, R.D.; Bakken, T.E.; Miller, J.A.; Smith, K.A.; Barkan, E.R.; Graybuck, L.T.; Close, J.L.; Long, B.; Johansen, N.; Penn, O.; et al.
+Conserved cell types with divergent features in human versus mouse cortex. Nature 2019, 573, 61–68. [CrossRef] [PubMed]
+Hasel, P.; Dando, O.; Jiwaji, Z.; Baxter, P.; Todd, A.C.; Heron, S.; Márkus, N.M.; McQueen, J.; Hampton, D.W.; Torvell, M.; et al.
+Neurons and neuronal activity control gene expression in astrocytes to regulate their development and metabolism. Nat. Commun.
+2017, 8, 15132. Erratum in Nat Commun. 2018, 9, 16176. [CrossRef]
+Banasr, M.; Chowdhury, G.M.; Terwilliger, R.; Newton, S.S.; Duman, R.S.; Behar, K.L.; Sanacora, G. Glial pathology in an animal
+model of depression: Reversal of stress-induced cellular, metabolic and behavioral deficits by the glutamate-modulating drug
+riluzole. Mol. Psychiatry 2010, 15, 501–511. [CrossRef] [PubMed]
+Liddelow, S.A.; Guttenplan, K.A.; Clarke, L.E.; Bennett, F.C.; Bohlen, C.J.; Schirmer, L.; Bennett, M.L.; Münch, A.E.; Chung, W.S.;
+Peterson, T.C.; et al. Neurotoxic reactive astrocytes are induced by activated microglia. Nature 2017, 541, 481–487. [CrossRef]
+[PubMed]
+Banasr, M.; Duman, R.S. Glial loss in the prefrontal cortex is sufficient to induce depressive-like behaviors. Biol. Psychiatry 2008,
+64, 863–870. [CrossRef] [PubMed]
+Bechtholt-Gompf, A.J.; Walther, H.V.; Adams, M.A.; Carlezon, W.A., Jr.; Ongür, D.; Cohen, B.M. Blockade of astrocytic glutamate
+uptake in rats induces signs of anhedonia and impaired spatial memory. Neuropsychopharmacology 2010, 35, 2049–2059. [CrossRef]
+[PubMed]
+Sun, J.D.; Liu, Y.; Yuan, Y.H.; Li, J.; Chen, N.H. Gap junction dysfunction in the prefrontal cortex induces depressive-like behaviors
+in rats. Neuropsychopharmacology 2012, 37, 1305–1320. [CrossRef] [PubMed]
+Fullana, M.N.; Ruiz-Bronchal, E.; Ferrés-Coy, A.; Juárez-Escoto, E.; Artigas, F.; Bortolozzi, A. Regionally selective knockdown
+of astroglial glutamate transporters in infralimbic cortex induces a depressive phenotype in mice. Glia 2019, 67, 1122–1137.
+[CrossRef] [PubMed]
+Cui, Y.; Yang, Y.; Ni, Z.; Dong, Y.; Cai, G.; Foncelle, A.; Ma, S.; Sang, K.; Tang, S.; Li, Y.; et al. Astroglial Kir4.1 in the lateral
+habenula drives neuronal bursts in depression. Nature 2018, 554, 323–327. [CrossRef] [PubMed]
+Lanz, T.A.; Reinhart, V.; Sheehan, M.J.; Rizzo, S.J.S.; Bove, S.E.; James, L.C.; Volfson, D.; Lewis, D.A.; Kleiman, R.J. Postmortem
+transcriptional profiling reveals widespread increase in inflammation in schizophrenia: A comparison of prefrontal cortex,
+striatum, and hippocampus among matched tetrads of controls with subjects diagnosed with schizophrenia, bipolar or major
+depressive disorder. Transl. Psychiatry 2019, 9, 151. [CrossRef] [PubMed]
+Labonté, B.; Engmann, O.; Purushothaman, I.; Menard, C.; Wang, J.; Tan, C.; Scarpa, J.R.; Moy, G.; Loh, Y.-H.E.; Cahill, M.; et al.
+Sex-specific transcriptional signatures in human depression. Nat. Med. 2017, 23, 1102–1111. Erratum in Nat. Med. 2018, 24, 525.
+[CrossRef] [PubMed]
+Pantazatos, S.P.; Huang, Y.-Y.; Rosoklija, G.B.; Dwork, A.J.; Arango, V.; Mann, J.J. Whole-transcriptome brain expression and
+exon-usage profiling in major depression and suicide: Evidence for altered glial, endothelial and ATPase activity. Mol. Psychiatry
+2017, 22, 760–773. [CrossRef] [PubMed]
+Squair, J.W.; Gautier, M.; Kathe, C.; Anderson, M.A.; James, N.D.; Hutson, T.H.; Hudelle, R.; Qaiser, T.; Matson, K.J.E.; Barraud,
+Q.; et al. Confronting false discoveries in single-cell differential expression. Nat. Commun. 2021, 12, 5692. [CrossRef] [PubMed]
+
+https://doi.org/10.3390/ijms272210398
+
+Int. J. Mol. Sci. 2026, 27, 10398
+
+50.
+51.
+
+52.
+53.
+54.
+55.
+
+21 of 21
+
+Robinson, M.D.; Oshlack, A. A scaling normalization method for differential expression analysis of RNA-seq data. Genome Biol.
+2010, 11, R25. [CrossRef] [PubMed]
+Chen, Y.; Chen, L.; Lun, A.T.L.; Baldoni, P.L.; Smyth, G.K. edgeR v4: Powerful differential analysis of sequencing data with
+expanded functionality and improved support for small counts and larger datasets. Nucleic Acids Res. 2025, 53, gkaf018. [CrossRef]
+[PubMed]
+MacKinnon, J.G.; White, H. Some heteroskedasticity-consistent covariance matrix estimators with improved finite sample
+properties. J. Econom. 1985, 29, 305–325. [CrossRef]
+Lund, S.P.; Nettleton, D.; McCarthy, D.J.; Smyth, G.K. Detecting differential expression in RNA-sequence data using quasilikelihood with shrunken dispersion estimates. Stat. Appl. Genet. Mol. Biol. 2012, 11, 8. [CrossRef] [PubMed]
+Benjamini, Y.; Hochberg, Y. Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. J. R.
+Stat. Soc. Ser. B Methodol. 1995, 57, 289–300. [CrossRef]
+Röver, C.; Knapp, G.; Friede, T. Hartung-Knapp-Sidik-Jonkman approach and its modification for random-effects meta-analysis
+with few studies. BMC Med. Res. Methodol. 2015, 15, 99. [CrossRef] [PubMed]
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual
+author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury
+to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+
+https://doi.org/10.3390/ijms272210398
+
+

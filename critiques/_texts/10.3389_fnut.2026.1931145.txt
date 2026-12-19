@@ -1,0 +1,980 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 43189347），MEDLINE 只收录期刊论文
+# TITLE: Ultra-processed food exposure is associated with taxonomy-inferred SCFA-related gut microbial patterns: an exploratory multi-dataset analysis.
+# JOURNAL: Frontiers in nutrition (2026)
+# DOI: 10.3389/fnut.2026.1931145
+# AFFILIATIONS: Department of Gastroenterology, The Affiliated Huaian No. 1 People's Hospital of Nanjing Medical University, Huai'an, Jiangsu Province, China.
+# MATCHED: 戴伟杰(南京医科大学附属淮安第一医院（淮安市第一人民医院）/消化内科,high)
+
+TYPE Original Research
+PUBLISHED 30 November 2026
+DOI 10.3389/fnut.2026.1931145
+
+OPEN ACCESS
+EDITED BY
+
+Sanda Maria Cretoiu,
+Carol Davila University of Medicine and
+Pharmacy, Romania
+REVIEWED BY
+
+P. Sankarganesh,
+Saveetha Medical College and Hospital,
+India
+Lamia Medouni-Haroune,
+Centre de Recherche en Technologies
+Agro-Alimentaires, Algeria
+*CORRESPONDENCE
+
+Honggang Wang
+[email-redacted]
+Weijie Dai
+[email-redacted]
+These authors have contributed equally
+to this work
+†
+
+RECEIVED 07 July 2026
+REVISED 29 October 2026
+ACCEPTED 02 November 2026
+PUBLISHED 30 November 2026
+CITATION
+
+Shen Z, Yan Y, Zhang M, Zhang J,
+Jiang M, Dai W and Wang H (2026)
+Ultra-processed food exposure is
+associated with taxonomy-inferred
+SCFA-related gut microbial patterns: an
+exploratory multi-dataset analysis.
+Front. Nutr. 13:1931145.
+doi: 10.3389/fnut.2026.1931145
+COPYRIGHT
+
+© 2026 Shen, Yan, Zhang, Zhang, Jiang,
+Dai and Wang. This is an open-access
+article distributed under the terms of the
+Creative Commons Attribution License
+(CC BY). The use, distribution or
+reproduction in other forums is
+permitted, provided the original
+author(s) and the copyright owner(s) are
+credited and that the original publication
+in this journal is cited, in accordance
+with accepted academic practice. No
+use, distribution or reproduction is
+permitted which does not comply with
+these terms.
+
+Ultra-processed food exposure is
+associated with
+taxonomy-inferred SCFA-related
+gut microbial patterns: an
+exploratory multi-dataset analysis
+Zhao Shen †, Yin Yan †, Menghui Zhang , Jialing Zhang ,
+Mengmeng Jiang , Weijie Dai * and Honggang Wang *
+Department of Gastroenterology, The Affiliated Huaian No. 1 People’s Hospital of Nanjing Medical
+University, Huai’an, Jiangsu Province, China
+
+Background: Ultra-processed food (UPF) exposure may be associated with gut
+microbial patterns relevant to short-chain fatty acid (SCFA) metabolism, but taxonomy-based inference cannot establish microbial function or metabolite production.
+Objective: This study aimed to characterize NOVA-defined UPF-associated
+microbial patterns, compare them with those associated with healthy dietary
+scores, and examine complementary observations from external and inflammatory bowel disease (IBD)-relevant datasets.
+Methods: Human Phenotype Project (HPP) species-level regression tables were
+the primary discovery layer. We compared microbial association coefficients for
+NOVA-defined UPF exposure (NOVA pct) with those for six healthy-diet score
+profiles and applied taxonomy-informed annotation to generate, rather than test,
+SCFA-related hypotheses. The American Gut Project (AGP), DiMB-RE, a local IBD
+questionnaire cohort, and a paired fecal metabolomic-metagenomic cohort
+were treated as complementary, non-equivalent layers.
+Results: HPP identified 398 UPF-associated taxa at a false discovery rate (FDR:
+false discovery rate) of less than 0.05 (116 enriched and 282 depleted), including 84 of 113 taxonomy-defined SCFA-related candidates. NOVA pct coefficient
+profiles opposed six healthy-diet profiles (Pearson r, −0.726 to −0.827). In AGP,
+61 genus-level features were associated with the exploratory UPF proxy at q <
+0.1. Of 14 exact genus-name matches supported by significant associations in
+both datasets, 10 had the same association direction. Survey-clustered models
+A and B identified 39 and 20 features, respectively, with 12 shared, indicating
+model dependence. In 80 stool samples, IBD was associated with lower valeric
+and caproic acids and higher lactic, succinic, and isocaproic acids (q < 0.05).
+Diagnosis adjustment reduced significant genus–metabolite associations from
+64 to 29 among the 210 tests and Kyoto Encyclopedia of Genes and Genomes
+(KEGG)-metabolite associations from 230 to 18 among the 5,330 tests. The
+pooled Bifidobacterium–isocaproic acid association did not remain significant
+(partial rho = −0.280, q = 0.074).
+Conclusion: HPP associations support hypotheses about taxonomically inferred
+SCFA-related microbial patterns. AGP findings were dependent on model specification, and microbial-metabolite associations were attenuated after diagnosis
+adjustment.
+KEYWORDS
+
+gut microbiome, inflammatory bowel disease, personalized nutrition, short-chain fatty
+acids, ultra-processed food
+Frontiers in Nutrition
+
+01
+
+frontiersin.org
+
+Shen et al.
+
+10.3389/fnut.2026.1931145
+
+Introduction
+
+Materials and methods
+
+Diet is one of the most tractable determinants of the gut microbiome, and SCFAs provide a biologically plausible link between dietary
+substrates, microbial fermentation, epithelial barrier function, and
+mucosal immunity (1–6). Recent reviews have further described how
+dietary substrate availability, microbial fermentation, and host nutritional or genetic context can influence SCFA-related physiology and
+interindividual responses (7, 8). Recent large-scale diet-microbiome
+studies have shifted the field from isolated nutrient associations
+toward dietary patterns, food processing, food matrix, and personalized response (9–11). This shift is particularly relevant for ultra-processed foods (UPFs), a heterogeneous category defined by industrial
+formulation and processing rather than by nutrient composition
+alone. High UPF intake is associated with obesity, cardiometabolic
+disease, cancer risk, and other adverse outcomes in population studies
+(12–15). However, the microbiome and SCFAs remain less settled:
+UPF-rich diets may combine refined carbohydrates, added sugars,
+sodium, emulsifiers, low levels of intact fiber, altered food matrix, high
+energy density, and lower overall diet quality, each of which may select
+different microbial niches (16–20).
+The biological question is therefore not simply whether UPF
+intake changes the microbiome, but whether UPF exposure is linked
+to a coherent shift in SCFA-related microbial ecology when evaluated
+against healthy dietary patterns. Plant-rich and higher-quality diets
+are generally associated with higher intakes of intact fiber, polyphenols, and micronutrients, and several intervention and review studies
+support links between plant-based or Mediterranean-style patterns
+and microbial configurations compatible with saccharolytic fermentation and SCFA production (1–5, 21–23). In contrast, UPF-rich diets
+may provide fermentable substrates within a different matrix and
+alongside different co-exposures. A defensible SCFA-focused microbiome analysis must therefore allow for bidirectional and contextdependent taxon responses, rather than assuming that all fermenters
+or all putatively beneficial taxa move in the same direction.
+This distinction is clinically important in inflammatory bowel
+disease (IBD). Diet is central to patient experience, symptom management, and microbiome-directed therapeutic thinking, but broad
+advice to increase fiber or reduce processed foods can be difficult to
+apply in patients with active symptoms, strictures, food fear, or recurrent intolerance (24–28). Current guidelines and emerging dietary
+trials support individualized dietary counseling, attention to nutritional adequacy, and careful translation of whole-food or exclusionstyle approaches (25, 27–29). At the same time, IBD is characterized
+by altered microbial and metabolic ecology, including changes in fermentation and fecal metabolites, which makes the microbiome a plausible but incompletely validated basis for dietary stratification (6, 24,
+30, 31).
+In this study, we performed a result-level reanalysis of public HPP
+diet-microbiome data focused on NOVA-defined UPF exposure (9).
+We asked whether NOVA pct was associated with a structured microbial pattern, how its estimated taxon effects compared with six healthy
+dietary scores, which SCFA-related hypotheses could be generated
+from taxonomy, and what complementary boundaries were provided
+by AGP, DiMB-RE, a local questionnaire dataset, and a paired metabolomic-metagenomic dataset. The datasets differ in exposure definition, taxonomic resolution, participants, and measured outcomes.
+They were therefore analyzed as complementary exploratory layers
+rather than as a continuous validation chain.
+
+Study design
+
+Frontiers in Nutrition
+
+We conducted a public-data reanalysis and evidence-integration
+study. HPP species-level diet-microbiome regression tables were used as
+the primary discovery dataset. AGP diet and 16S genus-level microbiome
+data were used for an exploratory external comparison after constructing
+a corrected UPF proxy. DiMB-RE was used as a literature-relation evidence layer. A retrospective IBD questionnaire cohort (n = 294) was analyzed as a patient-centered tolerance layer, whereas a separate paired stool
+cohort (n = 80) was analyzed for targeted fecal metabolites and shotgun
+metagenomic features. The two cohorts were non-overlapping and provided complementary, hypothesis-generating observations. The stool
+cohort paired metagenomics with metabolomics in the same participants.
+Neither local cohort included measurements linking NOVA-defined UPF
+exposure to fecal metabolite measurements.
+
+HPP result-level reanalysis
+The HPP diet-microbiome study reported diet-microbiome associations in 10,068 individuals and made supplementary regression
+outputs available for reanalysis (9). We used the public species-level
+tables containing microbial associations with NOVA pct and healthy
+dietary scores. The source variable NOVA_pct, referred to here as
+NOVA pct, was used as the primary NOVA-defined UPF exposure
+measure. Microbial taxa with FDR-adjusted q-values below 0.05 for
+NOVA pct were considered significant. Taxa with positive beta coefficients were classified as UPF-enriched, and taxa with negative beta
+coefficients were classified as UPF-depleted. This result-level approach
+preserves the published model estimates but does not permit individual-level covariate re-modeling, compositional sensitivity testing, or
+interaction analysis. Among the features with NOVA pct q < 0.05, the
+10 most negative and 10 most positive coefficients were selected as
+representative depleted and enriched features, respectively.
+
+Comparison of dietary association profiles
+To determine whether the UPF-associated microbial profile
+opposed healthy dietary patterns, we compared NOVA pct beta coefficients with beta coefficients for six healthy dietary scores: whole-food
+plant-based (WFPB) score, healthful Plant-Based Diet Index (hPDI),
+Alternate Healthy Eating Index (aHEI), Dietary Approaches to Stop
+Hypertension (DASH) score, EAT-Lancet score, and I-MEDAS: Israeli
+Mediterranean Diet Adherence Screener. Pearson and Spearman’s correlations were calculated across 669 species-level taxon features with
+finite coefficients for NOVA pct and each of the six scores; all six comparisons used the same 669 features (Supplementary Tables S1, S2).
+These corresponded to 669 distinct source-target identifiers and 661
+distinct display names; repeated or unresolved names were retained as
+separate source features rather than collapsed. Each observation in this
+analysis was a pair of estimated coefficients for one taxon feature, not
+a participant. No correlation between participant-level diet and microbiome measurements was estimated in this analysis. To select representative taxa with opposing coefficient profiles, taxa were ranked by the
+negative product of their NOVA pct beta coefficient and the mean beta
+across the six healthy-diet scores, and 14 selected taxa were displayed.
+The mean-score summary is descriptive and does not harmonize the
+scales of the six scores.
+02
+
+frontiersin.org
+
+Shen et al.
+
+10.3389/fnut.2026.1931145
+
+Taxonomy-informed annotation of
+SCFA-related candidate taxa
+
+suffixes from HPP genus names; the HPP genus summary was the
+mean NOVA pct beta among significant constituent species.
+Concordance was calculated only among features significant in both
+datasets. Model A included the five-component proxy plus log-transformed survey duration, added fats, alcohol, animal-protein servings,
+and plant-protein servings. Model B used the four-component proxy
+excluding TotalScore and entered TotalScore separately, with the
+same remaining covariates. Continuous predictors were standardized
+within complete-case analyses. Sample identifiers were unique after
+linkage; repeated survey identifiers were retained across sample
+records. Models gave each record equal weight and used surveycluster-robust standard errors, without collapsing records or assigning equal weight to clusters. Clustering accounts for dependence
+within a recorded survey but cannot identify the same person across
+different survey identifiers. OLS: ordinary least squares standard
+errors were clustered by survey identifier; both models included 3,351
+sample records in 2,695 survey clusters, with Benjamini–Hochberg
+correction applied separately across the 239 features in each model.
+Age, sex, body mass index (BMI), antibiotic use, and country were
+not directly linkable. Descriptive nutrient correlations were calculated in the 3,374-record intersection, comparing associations with
+the UPF proxy and the HEI-style TotalScore. Full scoring, missing
+data, and model details are provided in Supplementary Methods and
+Supplementary Tables S7, S8.
+
+The 40 largest positive and 40 most negative NOVA pct coefficients among features with q-values below 0.05 defined the 80-feature
+ecological annotation set. Categories for the 34 features overlapping
+Supplementary Table S3 were harmonized to that table; other assignments remain provisional taxonomy-based ecological hypotheses.
+Separately, the broader candidate screen reproduced the prespecified
+case-insensitive substring rule across 15 lineage names (Roseburia,
+Faecalibacterium, Anaerostipes, Agathobacter, Butyricicoccus,
+Butyribacter, Eubacterium, Coprococcus, Subdoligranulum,
+Butyrivibrio, Blautia, Pararoseburia, Bifidobacterium, Dysosmobacter,
+and Lachnospira), yielding 113 HPP rows. This rule preserves the
+original analysis denominator but is not a functional assay and can
+capture expanded database labels. Supplementary Table S3 reports all
+113 screened rows, including the 29 that were not significant at an
+FDR adjusted q < 0.05; Supplementary Table S4 links each screening
+lineage to supporting literature, taxonomic scope, evidence level, and
+explicit limitations. Direct species/strain evidence was distinguished
+from genus-level evidence and name-rule-only inclusion. GTDB:
+Genome Taxonomy Database suffixes, uncultured designations, and
+unnamed species were not assumed to be functionally equivalent to
+cultured reference strains. These annotations were used only to generate hypotheses and do not represent measured SCFA concentrations,
+pathway abundance, gene content, or metabolite output. Assignments
+for all 80 features and category counts are provided in
+Supplementary Tables S5, S6.
+
+DiMB-RE literature-relation evidence
+The DiMB-RE diet-microbiome relation extraction corpus was
+obtained from https://github.com/ScienceNLP-Lab/DiMB-RE at
+commit 03012c98dfcce0e66a7409469f8382799591d6e6. We parsed
+the train, development, and test JSON files under data/DiMB-RE/
+ner_reduced_v6.1_trg_abs_result/. The official corpus comprises 165
+publications, including additional Results-section annotations for 30
+of those publications; the 195 processed JSON records must therefore
+not be interpreted as 195 unique publications. UPF-proxy terms
+included western diet, high-fat diet, refined foods, sugar, fructose,
+processed foods, snacks, fast food, and sweeteners. Relation annotations were filtered using these prespecified terms and summarized by
+microbial marker and relation direction. Exact commit, path, and Git
+blob identifiers are reported in the Supplementary Data Manifest.
+Because DiMB-RE is a literature-relation corpus, it does not provide
+sample-level abundance replication, standardized effect sizes, or an
+independent biological validation cohort.
+
+AGP external comparison and
+nutrient-context analysis
+AGP was used as an exploratory external dataset with linked
+dietary questionnaires and 16S genus-level profiles. The underlying
+resource is the Qiita study 10317 and the ENA project PRJEB11419
+(ERP012803). We used 07-taxa/100nt/otu_table_L6.txt from https://
+ftp.microbio.me/AmericanGut/latest/ and VioScreen files from
+https://ftp.microbio.me/AmericanGut/raw-vioscreen/; input identifiers are listed in the Supplementary Data Manifest. The strict NOVA
+pct was unavailable. The proxy was the arithmetic mean of five components: negative z scores for EmptyCalories, RefinedGrains, and
+Sodium; the z score of summed selected food grams/day; and the
+negative z score of TotalScore. Food selection used the original caseinsensitive keyword rules and 42 unique food variables, each counted
+once. The proxy is a heuristic dietary score, not a validated NOVA
+intake measure; keyword matches can include mixed dishes and
+foods without sufficient processing information. Z scores were calculated using the mean and sample standard deviation across 5,017
+merged dietary records. All five components were available for these
+records. The microbiome intersection contained 3,374 sample records
+linked to 2,716 survey identifiers, not 3,374 verified independent participants. Genera were retained at a prevalence of ≥ 5% and a mean
+relative abundance of ≥1 × 10−5 (239 genus-level features, including
+unresolved labels); abundance was transformed as log10(relative
+abundance + 1 × 10−6). Univariable Spearman’s p-values were
+Benjamini–Hochberg-corrected across all 239 features. These conventional record-level tests are exploratory because survey identifiers
+can recur; survey-clustered models provide the sensitivity analysis.
+HPP matching used exact genus labels after removal of database
+Frontiers in Nutrition
+
+IBD food-intolerance cohort
+We analyzed a retrospective dietary questionnaire dataset from a
+local IBD cohort. Participants younger than 15 years were excluded,
+leaving 294 patients. The questionnaire covered 214 food, taste, seasoning, and cooking-method items. Responses were coded as tolerant,
+intolerant, or unclear; the corrected intolerance rate was calculated as
+the number of intolerant responses divided by the number of known
+responses. Food items were grouped into clinically interpretable categories and dietary axes, including an UPF/stimulating axis that combined processing-related items with spicy or stimulating exposures
+and therefore was not a strict NOVA measure. Comparisons between
+ulcerative colitis (UC) and Crohn’s disease (CD) were exploratory.
+Item-level counts were compared using Fisher’s exact tests, and five
+03
+
+frontiersin.org
+
+Shen et al.
+
+10.3389/fnut.2026.1931145
+
+patient-level burden outcomes were compared using Mann–Whitney
+tests; Benjamini–Hochberg q-values across the five patient-level tests
+are reported with nominal p-values. The cohort lacked paired microbiome or metabolomics data and was treated only as a tolerability
+dataset. It was separate from and non-overlapping with the paired
+metabolomic-metagenomic cohort. The UPF/stimulating axis measured reported intolerance to its component items, not the amount or
+frequency of UPF consumption; a positive response cannot be interpreted as NOVA-defined exposure.
+
+patients with active CD recruited at the Affiliated Huaian No. 1
+People’s Hospital of Nanjing Medical University. Controls undergoing routine health screening had no history of gastrointestinal,
+autoimmune, or chronic inflammatory disease. The exclusion criteria were antibiotic or probiotic use within 4 weeks, infectious
+enterocolitis within 3 months, prior intestinal resection or ostomy,
+indeterminate colitis, and pregnancy or lactation. Fresh fecal
+samples were aliquoted and flash-frozen in liquid nitrogen within
+30 min and then stored at −80 °C. DNA was extracted using the
+DNeasy PowerSoil Pro Kit, quantified using Qubit 4.0, and
+sequenced on an Illumina NovaSeq 6,000 platform (150-bp
+paired-end reads; 8 Gb per sample). Reads were processed with
+fastp v0.23.2, Bowtie2 v2.4.5, and Kraken2 v2.1.2 with the PlusPF
+database and Bracken v2.7. Targeted fecal metabolites were measured using ultra-performance liquid chromatography–tandem
+
+Paired fecal SCFA-metagenomic analysis
+To add a direct metabolite layer, we reanalyzed the paired
+case–control cohort previously reported by our team (32), comprising 30 healthy controls, 30 patients with active UC, and 20
+
+FIGURE 1
+
+NOVA-defined ultra-processed food exposure is associated with a bidirectional gut microbiome signature. (a) NOVA PCT regression beta versus −
+log10(FDR q) for 669 HPP species-level features; the dashed line denotes q = 0.05. (b) The 10 significant taxa with the most negative NOVA PCT
+coefficients. (c) The 10 significant taxa with the most positive coefficients. Selection is by coefficient magnitude within direction after restricting to
+q < 0.05, not by p or q ranking. Full species/database labels, including suffixes and unnamed-species identifiers, are retained; source-target identifiers
+and ranks are provided in Supplementary Table S1.
+
+Frontiers in Nutrition
+
+04
+
+frontiersin.org
+
+Shen et al.
+
+10.3389/fnut.2026.1931145
+
+mass spectrometry (UPLC-MS/MS) on an ACQUITY UPLC-Xevo
+TQ-S system, with automated peak integration, and isotope-dilution quantification; metabolites with a quality-control coefficient
+of variation greater than 15% were excluded (32). Ten prespecified
+SCFAs or related organic acids were analyzed, with concentrations
+expressed as micrograms per gram of feces, consistent with the
+published cohort report (32). Group differences were tested using
+the Kruskal–Wallis and Mann–Whitney tests. Benjamini–
+Hochberg correction was applied across all 40 metabolite contrasts (10 metabolites × 4 contrasts). Spearman’s correlations were
+calculated for 21 selected genera × 10 metabolites (210 tests) and
+533 KEGG features × 10 metabolites (5,330 tests), with FDR correction within each family. KEGG plotting retained associations
+with q-values below 0.01 and displayed up to four features per
+metabolite. Pooled Spearman’s correlations were retained as
+descriptive results. In a post-hoc sensitivity analysis prompted by
+review, metabolite values and microbial features were ranked
+across the 80 samples using average ranks for ties. Each rank
+vector was regressed on an intercept and indicator variables for
+UC and CD (controls as reference), and Pearson’s correlations
+between the residuals were calculated as diagnosis-adjusted partial Spearman’s correlations. Two-sided approximate t-tests used
+n−4 degrees of freedom; Benjamini–Hochberg correction was
+applied separately to all 210 genus–metabolite and 5,330 KEGGmetabolite tests. Complete results, including non-significant findings, are provided in Supplementary Tables S9, S10. Adjustment
+addresses diagnosis-associated mean rank differences but does
+not establish causal or fully confounder-independent relationships. The dataset lacked linked NOVA exposure and does not
+validate the HPP annotation or a causal dietary mechanism.
+
+derived from the same HPP analysis. NOVA pct beta coefficients were
+strongly negatively correlated with WFPB beta coefficients across 669
+distinct taxon features (Pearson’s r = −0.827; Figure 2a). Similar negative correlations were observed for aHEI, hPDI, DASH, EAT-Lancet,
+and I-I-MEDAS: Israeli Mediterranean Diet Adherence Screener scores
+(Pearson’s r range, −0.726 to −0.827; Figure 2b). All six correlations
+were calculated using 669 features, including those without statistically
+significant associations with NOVA pct (Supplementary Table S2).
+These correlations represent associations between estimated coefficient
+profiles across taxa rather than between participant-level dietary intake
+and microbiome measurements. They do not account for uncertainty
+in the individual beta estimates and may partly reflect correlated
+dietary exposures and shared model structure.
+
+Taxonomy-informed annotation identifies
+candidate fermentation niches
+Taxonomy-informed ecological annotation was used to generate
+hypotheses about fermentation-related patterns. Among the 113 taxonomy-defined SCFA-related candidate taxa, 84 were significantly associated with NOVA pct; 55 were UPF-depleted, and 29 were UPF-enriched
+(Supplementary Tables S3, S4). UPF-depleted candidates included lineages with direct or genus-level literature support for complex-carbohydrate fermentation or butyrate-associated ecology, including
+Faecalibacterium, Roseburia, Agathobacter, and Butyricicoccus-related
+taxa, as well as the low-confidence name-rule candidates Pararoseburia
+and Butyribacter (Supplementary Tables S3, S4). UPF-enriched taxa
+included several taxa annotated as saccharolytic acetate/lactate
+
+Results
+NOVA pct is associated with a bidirectional
+species-level microbiome signature
+In HPP species-level regression results, NOVA pct was significantly associated with 398 microbial taxa at an FDR of <0.05. Of these,
+116 taxa showed positive associations and were classified as UPFenriched, whereas 282 showed negative associations and were classified as UPF-depleted (Figure 1a). The 10 most negative coefficients
+identified the top UPF-depleted taxa, including Pararoseburia lenta,
+Blautia_A sp000436615, Acetatifactor sp900755865, COE1
+sp001916965, and Faecalibacterium sp900758465 (Figure 1b). Among
+the significantly associated taxa, the 10 largest positive NOVA pct
+coefficients identified the top UPF-enriched taxa; these included
+Bifidobacterium longum, Bifidobacterium adolescentis, Agathobacter
+rectalis, Eubacterium_G ventriosum, and Bifidobacterium bifidum
+(Figure 1c). These findings indicate that UPF exposure is associated
+with a structured bidirectional signature rather than a simple global
+increase or decrease in microbial abundance.
+
+FIGURE 2
+
+Ultra-processed food and six healthy-diet scores show opposing
+estimated microbial coefficient profiles. (a) Each point is one of 669
+distinct HPP taxon features with paired NOVA pct and WFPB
+coefficients (Pearson’s r = −0.827). The line is a descriptive linear fit.
+(b) Pearson’s correlations across the same 669 features for each of six
+healthy-diet scores. All features with finite coefficients were included
+regardless of NOVA pct significance. (c) Fourteen selected oppositedirection taxa plotted against the mean beta across six scores. Colors
+denote the sign of the NOVA pct coefficient among features with
+q-values below 0.05; gray denotes non-significance. These are
+correlations across estimated taxon coefficients, not participant-level
+diet-microbiome correlations. Sample size here denotes taxon
+features, not people. Full coefficients and counts are provided in
+Supplementary Tables S1, S2.
+
+UPF and healthy-diet scores show opposing
+microbial association profiles
+We next compared the species-level beta coefficient vector for
+NOVA pct with beta vectors for six distinct healthy dietary scores
+Frontiers in Nutrition
+
+05
+
+frontiersin.org
+
+Shen et al.
+
+10.3389/fnut.2026.1931145
+
+producers, amino-acid or organic-acid fermenters, lactate-producing or
+fermented-food-associated taxa, and selected anaerobic carbohydrate
+fermenters. The UPF-enriched side also included Bifidobacterium species, illustrating that the signature should not be interpreted as a uniform
+suppression of taxa with favorable reputations. Because HPP provided
+neither measured metabolites nor data on pathway or gene abundance
+for this analysis, these observations are compatible with a hypothesis of
+redistribution among taxonomically inferred fermentation niches but do
+not demonstrate altered SCFA production. Separately, the 80-feature
+ecological annotation set comprised the 40 most positive and 40 most
+negative significant associations; 34 features overlapped with the candidate screen (Figures 3a,b; Supplementary Tables S5, S6).
+
+Seventeen had an exact-name match to an HPP-tested genus: 14 also
+contained at least one significant HPP species-level NOVA pct association, whereas Eggerthella, Enterobacter, and Haemophilus were tested in
+HPP but had no significant species-level signal. The remaining 44 had
+no exact match to a tested HPP genus. Of the 14 double-significant
+genera, 10 showed direction-concordant associations (Figure 4a), including Acidaminococcus, Akkermansia, Anaerotruncus, Faecalibacterium,
+Lachnospira, and Roseburia; four were discordant. This selected concordance is descriptive and should not be interpreted as an independent
+validation rate. In the adjusted analyses, 39 features met the q < 0.1
+threshold in model A and 20 in model B; 12 were significant in both
+specifications (Figure 4c; Supplementary Table S7). The results were
+model-dependent: Acidaminococcus remained positively associated in
+both models, whereas Roseburia was not significant in model A but was
+positively associated in model B despite a negative univariable association. Gallionella was not significant in either corrected model (q = 0.824
+and 0.261). The processed DiMB-RE files contained 195 JSON records
+and 4,360 file-level relation-annotation instances; these processing
+
+AGP associations depend on model
+specification
+The corrected univariable AGP analysis identified 61 genus-level
+features associated with the exploratory UPF proxy at an FDR below 0.1.
+
+FIGURE 3
+
+Taxonomy-informed ecological annotation of 80 UPF-associated features. (a) Category counts for the 40 most positive and 40 most negative NOVA
+pct coefficients among q < 0.05 features. These 80 features are distinct from the broader 113-row candidate screen. Categories for 34 overlapping
+features were aligned with Supplementary Table S3; other assignments remain provisional ecological hypotheses. Pararoseburia and Butyribacter are
+included in the unclassified/function-uncertain category. (b) Eighteen representative features plotted by NOVA pct beta. Marker size is uniform and
+does not encode functional confidence. Red and green denote UPF-enriched and UPF-depleted features, respectively. Categories do not establish
+measured microbial function or metabolite production. Supplementary Tables S3, S4 provide the candidate screen and lineage evidence;
+Supplementary Tables S5, S6 document all 80 assignments and category counts.
+
+Frontiers in Nutrition
+
+06
+
+frontiersin.org
+
+Shen et al.
+
+10.3389/fnut.2026.1931145
+
+counts differ from the official corpus description of 165 publications,
+which also reports additional results-section annotations for 30 publications. After prespecified term filtering, 193 UPF-proxy and 778 healthy/
+fiber/plant-proxy relation annotations were retained. UPF-proxy literature relations were observed for selected microbial markers, including
+Bifidobacterium, Blautia, Roseburia, and Faecalibacterium (Figure 4b).
+This layer established only the occurrence of these taxa in the literature
+and did not provide abundance-level replication, standardized effect
+sizes, or independent validation.
+
+related and do not independently validate food-processing
+exposure.
+
+A local IBD questionnaire cohort identifies
+tolerability constraints
+The IBD questionnaire cohort included 294 patients after exclusion of participants younger than 15 years: 145 with UC, 143 with
+CD, and 6 with IBD-unclassified. Among known responders, the
+highest corrected intolerance rates were observed for chili pepper
+(82%), chili powder (80%), numbing/spicy taste (79%), spicy taste
+(76%), mustard (72%), Chinese chives (63%), barbecue/grilling
+(61%), carbonated drinks (60%), coffee (58%), fresh milk (58%),
+deep-fried foods (55%), and cream (53%; Figure 6b). The fiber/fermentable oligosaccharides, disaccharides, monosaccharides, and
+polyols (FODMAP) burden differed nominally between CD and UC
+(Mann–Whitney p = 0.022), but not after Benjamini–Hochberg correction across five patient-level outcomes (q = 0.109; Figure 6a). Thus,
+no difference in fiber/FODMAP burden was established at the multiplicity-corrected threshold. The questionnaire findings describe
+reported tolerability, not quantified NOVA exposure or a diet-microbiome association.
+
+AGP nutrient data link the corrected UPF
+proxy to lower fiber substrates relevant to
+SCFA ecology
+The corrected AGP proxy was positively correlated with trans
+fat (rho = 0.489), saturated fat (0.403), sodium (0.349), animal protein (0.302), refined grains (0.291), total fat (0.243), added sugars
+(0.161), and energy (0.148). Negative correlations were observed
+with insoluble fiber (−0.246), vitamin C (−0.245), dietary fiber
+(−0.230), soluble fiber (−0.172), whole grains (−0.155), magnesium
+(−0.143), vegetable protein (−0.129), and potassium (−0.112)
+(Figure 5a; Supplementary Table S8). Figure 5b compares these correlations with those for the HEI-style TotalScore. Because
+TotalScore and several nutrient-related components contribute to
+the proxy, these descriptive correlations are partly structurally
+
+Paired fecal SCFA-metagenomic data show
+an altered microbial-metabolic ecology
+We analyzed 80 stool samples with targeted fecal metabolomics
+and shotgun metagenomics (30 controls, 30 UC, and 20 CD).
+Compared with controls, IBD samples had lower valeric acid
+(median 622 versus 5,335 micrograms/g; q = 0.0048), lower caproic
+acid (57 versus 89 micrograms/g; q = 0.043), higher lactic acid
+(2045 versus 758 micrograms/g; q = 0.0085), higher succinic acid
+(3,019 versus 765 micrograms/g; q = 0.013), and higher isocaproic
+acid (200 versus 52 micrograms/g; q = 0.049). Butyric acid concentrations were numerically lower in IBD samples, but the difference
+did not meet q < 0.05 (19,018 versus 22,669 micrograms/g;
+q = 0.095; Figures 7a,b). In pooled unadjusted correlations, selected
+genera correlated with measured metabolites. Bifidobacterium
+showed only one FDR-significant inverse association, with isocaproic acid (rho = −0.301, q = 0.026; Figure 7c). After diagnosis
+adjustment, 29 of the 210 genus–metabolite associations remained
+significant at q < 0.05, compared with 64 in the pooled analysis. All
+29 were among the original 64 associations. The Bifidobacteriumisocaproic acid association no longer met the q < 0.05 threshold
+(partial rho = −0.280, q = 0.074). For KEGG features, 18 of the
+5,330 associations met adjusted q < 0.05, compared with 230 pooled
+associations (selected pooled estimates are shown in Figure 7d);
+four met adjusted q < 0.01. Full pooled and diagnosis-adjusted
+results are reported in Supplementary Tables S9, S10. These findings
+show substantial attenuation after accounting for diagnosis and do
+not link UPF intake to fecal metabolite concentrations.
+
+FIGURE 4
+
+Exploratory AGP comparison and literature context. (a) Fourteen
+genera are significant in both datasets, with 10 direction-concordant
+associations. Among the 61 AGP-significant features, three matched
+HPP-tested genera without a significant species-level NOVA
+association, and 44 had no exact tested-genus match. HPP genus
+coefficients summarize significant constituent species only. Selected
+concordance is descriptive. (b) DiMB-RE relation counts; docs
+denotes contributing publications in the extracted relations. (c)
+Agreement with HPP among selected genera for the univariable AGP
+analysis and corrected adjusted models A and B. Same/opposite
+refers to coefficient sign relative to HPP when AGP q < 0.1; NS
+denotes q ≥ 0.1. The adjusted analyses used 3,351 sample records in
+2695 survey clusters and survey-cluster-robust standard errors. Panel
+a uses univariable record-level correlations; Panel c distinguishes
+those results from models A and B. Across all 239 features, models A
+and B identified 39 and 20 features at q < 0.1, with 12 shared. These
+heterogeneous layers do not constitute strict independent replication.
+
+Frontiers in Nutrition
+
+Discussion
+This public-data reanalysis suggests that NOVA-defined UPF
+exposure is associated with a structured, SCFA-relevant gut microbiome signature that contrasts with patterns associated with several
+07
+
+frontiersin.org
+
+Shen et al.
+
+10.3389/fnut.2026.1931145
+
+FIGURE 5
+
+Nutrient context of the corrected AGP proxy. (a) Spearman’s correlations between the deduplicated, consistently coded UPF proxy and 17 selected
+nutrient or food-component variables in 3,374 linked sample records. (b) Correlations between the same variables and the UPF proxy (horizontal axis)
+and HEI-style TotalScore (vertical axis). These are descriptive dietary correlations, partly reflecting shared score components, and are not independent
+validation of NOVA-classified intake. Full value and score specifications are provided in Supplementary Table S8 and Supplementary Methods.
+
+healthy dietary patterns. A consistent observation is the opposing pattern across taxon-specific coefficients for NOVA pct and those for
+WFPB, hPDI, aHEI, DASH, EAT-Lancet, and I-MEDAS: Israeli
+Mediterranean Diet Adherence Screener across the respective effect
+profiles. In other words, UPF exposure appears to mark a microbial
+configuration that is broadly opposed to that associated with plantrich, higher-quality dietary patterns in HPP.
+The functional ecology analysis provides a more specific, but
+explicitly hypothesis-generating, interpretation of this pattern. Several
+UPF-depleted taxa belong to lineages often discussed in relation to
+complex carbohydrate fermentation and butyrate-associated ecology.
+This is compatible with the broader literature linking dietary fiber,
+SCFAs, microbial metabolites, and mucosal immune function (1–6),
+but the HPP layer itself contains no measured SCFAs, pathway abundance, or gene content. At the same time, UPF-enriched taxa included
+Bifidobacterium longum, Bifidobacterium adolescentis, and other carbohydrate-fermenting organisms. Across the 10 measured metabolites
+in the separate paired dataset, the only pooled Bifidobacterium association meeting the q < 0.05 threshold was an inverse association with
+isocaproic acid. This association did not meet the same threshold after
+diagnosis adjustment (partial rho = −0.280, q = 0.074). This discrepancy may reflect species-to-genus aggregation, cohort and disease differences, exposure differences, cross-sectional sampling, or genuine
+context dependence. It prevents us from treating Bifidobacterium as a
+consistently validated central node. The present results therefore suggest, but do not demonstrate, a redistribution of taxonomically
+inferred fermentation niches.
+AGP provides an exploratory comparison whose interpretation
+depends on exposure construction and model specification. Ten of
+Frontiers in Nutrition
+
+the fourteen double-significant exact-name matches agreed in direction, but this selected comparison cannot be interpreted as a validation rate. Using consistent proxy coding and unique food variables,
+39 and 20 features met the q < 0.1 threshold in models A and B,
+respectively, with 12 shared across the models. Some signals changed
+direction, including Roseburia after separate adjustment for overall
+diet quality. Model B changes both the proxy definition and the
+covariate set, so differences between models A and B cannot be attributed to covariate adjustment alone. These results emphasize dependence on correlated dietary predictors rather than establishing a
+stable processing-specific effect. The 16S genus-level resolution, heuristic exposure definition, repeated survey linkage, and unavailable
+demographic or clinical covariates further limit comparison
+with HPP.
+The paired metabolomic-metagenomic dataset adds direct
+metabolite measurements but does not validate the taxonomy-based
+HPP annotation. IBD samples showed lower valeric and caproic acids
+and higher lactic, succinic and isocaproic acids than controls, indicating a heterogeneous pattern that should not be reduced to a single
+“SCFA deficiency” claim. Diagnosis adjustment reduced significant
+genus–metabolite associations from 64 to 29 of 210 tests and KEGGmetabolite associations from 230 to 18 of 5,330 tests at q < 0.05, consistent with the contribution of diagnosis-related differences to the
+pooled signal. Residual correlations remain observational and may
+reflect unmeasured medication, disease-activity, or other clinical differences. Because the cohort lacked strictly NOVA-classified exposure
+data and was cross-sectional, it cannot show that UPF exposure
+caused the observed pattern. The 294-patient questionnaire cohort
+informs only a possible tolerability boundary. Many patients reported
+08
+
+frontiersin.org
+
+Shen et al.
+
+10.3389/fnut.2026.1931145
+
+FIGURE 6
+
+Ancillary IBD food-intolerance observations. (a) UC-versus-CD subtype contrasts for total burden and prespecified dietary-axis fractions. (b) Item-level
+corrected intolerance rates. (c) Food-category burden. (d) Patient-level axis fractions. The fiber/FODMAP comparison was nominally different
+(p = 0.022) but not significant after Benjamini–Hochberg correction across five patient-level outcomes (q = 0.109). The UPF/stimulating axis includes
+spicy/stimulating and processing-related items and is not a NOVA intake measure. No paired microbiome or metabolomics measurements were
+available in this questionnaire cohort.
+
+intolerance to spicy and stimulating foods, fried or grilled items,
+dairy products, carbonated drinks, and selected fermentable plant
+foods. This cohort was separate from and non-overlapping with the
+stool cohort; accordingly, we do not interpret dietary intolerance and
+fecal microbial-metabolic features as a continuous within-patient
+pathway. Instead, these datasets motivate a future prospective design
+in which exposure, tolerated fiber sources, symptoms, microbiome,
+and fecal metabolites are measured together in the same
+participants.
+
+Frontiers in Nutrition
+
+These findings are consistent with a growing literature in which
+diet, microbiome, microbial metabolites, and personalized nutrition
+are treated as interacting systems rather than separate variables (10,
+11, 33–35). The proposed clinical translation is deliberately conservative. It does not claim that a baseline taxon profile can currently
+dictate a clinical diet. Instead, it identifies key variables for evaluation in a prospective study: NOVA-defined and healthy-diet exposure, tolerated dietary targets, symptoms, stool metagenomics, fecal
+metabolites, and clinical markers measured together in the same
+participants. The separate paired observational dataset strengthens
+09
+
+frontiersin.org
+
+Shen et al.
+
+10.3389/fnut.2026.1931145
+
+FIGURE 7
+
+Paired fecal SCFA-metagenomic observations in 80 stool samples. (a) IBD-versus-control log2 median ratios for 10 prespecified metabolites.
+Benjamini–Hochberg q-values were calculated across 40 metabolite contrasts. (b) Selected concentrations shown as log10(micrograms/g + 1). (c)
+Pooled Spearman’s correlations for 21 selected genera × 10 metabolites (210 tests), FDR-corrected within this family. Bifidobacterium showed one
+inverse association with isocaproic acid (rho = −0.301, q = 0.026). Panels c, d show unadjusted pooled correlations, not the post-hoc diagnosisadjusted estimates. (d) KEGG associations from 533 features × 10 metabolites (5,330 tests); q < 0.01 associations were eligible, and up to four features
+per metabolite are displayed. Diagnosis-adjusted partial Spearman’s results for the complete 210- and 5,330-test families are supplied in
+Supplementary Tables S9, S10. At q < 0.05, 29 genus–metabolite and 18 KEGG-metabolite associations remained after diagnosis adjustment. These data
+provide complementary observations and do not validate an UPF-to-metabolite mechanism. In panel b, boxes show the interquartile range, central
+lines the median, whiskers the most extreme observations within 1.5 interquartile ranges, and points individual samples (30 controls, 30 UC, and 20 CD).
+In panel c, red/green denotes positive/negative pooled correlations; *, **, and *** denote q < 0.05, q < 0.01, and q < 0.001, respectively.
+
+the rationale for measuring microbial and metabolite features
+together, but it does not connect directly to the questionnaire cohort.
+Several limitations should guide interpretation. First, HPP used
+result-level regression tables, which prevented additional covariate,
+subgroup, compositional, and mediation analyses; correlations
+among beta vectors also ignore coefficient uncertainty and may
+reflect correlated diet scores. Second, SCFA-related classification was
+assigned on the basis of taxonomic priors and is hypothesis-generating rather than functionally validated. Third, AGP used a constructed proxy and genus-level 16S profiles: only 14 of the 61
+AGP-significant genus-level features were also significant exactname HPP matches, 3 were tested but non-significant in HPP,
+and 44 lacked an exact tested-genus match; associations were sensitive to model specification after consistent proxy construction.
+Fourth, DiMB-RE provides literature-relation evidence rather than
+participant-level replication of diet–microbiome associations
+remained susceptible to unmeasured clinical confounding. Sixth, the
+Frontiers in Nutrition
+
+questionnaire and stool cohorts were non-overlapping, precluding
+within-participant linkage of tolerability and microbial-metabolic
+measurements. Seventh, the questionnaire was retrospective and
+self-reported, and its nominal fiber/FODMAP result did not survive
+multiplicity correction. Eighth, the framework is not a clinical decision tool.
+In summary, the HPP coefficient profiles suggest an association between NOVA-defined UPF exposure with bidirectional
+microbial patterns that contrast with those associated with
+healthy-diet profiles. The AGP comparison is model-dependent
+and does not establish an independently validated, processingspecific signature. Taxonomy-informed annotation is compatible
+with, but does not prove, a redistribution across SCFA-related
+fermentation niches. A separate paired fecal dataset shows microbial-metabolite covariation across controls and UC/CD, with
+fewer associations retained after diagnosis adjustment, while also
+indicating limited metabolite-level concordance between
+10
+
+frontiersin.org
+
+Shen et al.
+
+10.3389/fnut.2026.1931145
+
+Funding
+
+Bifidobacterium and its prominent HPP signal. The analysis provides hypotheses and prioritized readouts for prospective studies.
+For IBD, the most defensible immediate implication is a toleranceaware research framework that measures NOVA-defined exposure, diet quality, symptoms, stool metagenomics, and fecal
+metabolites together rather than advocating a universal diet
+prescription.
+
+The author(s) declared that financial support was received for
+this work and/or its publication. This study was funded by the
+Scientific Research and Innovation Team of Huai’an First People’s
+Hospital (YCT202305).
+
+Acknowledgments
+
+Data availability statement
+
+We thank the participants and investigators of the public dietmicrobiome resources used in this study. We also thank the clinical
+team involved in the collection and curation of the IBD dietary questionnaire data.
+
+HPP result tables are available with the source publication
+(https://doi.org/10.1038/s41591-026-04312-x). AGP is available as
+Qiita study 10317 and ENA project PRJEB11419 (study accession
+ERP012803); the taxonomic snapshot and VioScreen files used
+here are available at https://ftp.microbio.me/AmericanGut/latest/
+and
+https://ftp.microbio.me/AmericanGut/raw-vioscreen/,
+respectively. DiMB-RE is available at https://github.com/
+ScienceNLP-Lab/DiMB-RE; this analysis used commit
+03012c98dfcce0e66a7409469f8382799591d6e6 and path data/
+DiMB-RE/ner_reduced_v6.1_trg_abs_result/. Exact input paths
+and cryptographic identifiers are provided in the
+Supplementary Data Manifest. Raw local data are restricted
+because they may contain identifiable or sensitive information.
+De-identified data may be available from the corresponding
+authors upon formal request and with appropriate ethical
+approval. Reanalysis results, taxon identifiers and scoring specifications are supplied in Supplementary Methods and
+Supplementary Tables S1, S2, S5-S10. Supplementary Code provides the corrected AGP and diagnosis-adjusted analysis scripts,
+software versions, input checksums and execution instructions;
+reproduction of the local analyses requires access to the restricted
+source data.
+
+Conflict of interest
+The author(s) declared that this work was conducted in the
+absence of any commercial or financial relationships that could be
+construed as a potential conflict of interest.
+
+Generative AI statement
+The author(s) declared that Generative AI was used in the creation
+of this manuscript. GPT-6 (Codex) was used for language editing and
+editorial support to enhance the manuscript’s clarity, grammatical
+accuracy, and readability. Generative AI was not involved in developing the study design, conducting data analyses, interpreting findings,
+or drawing scientific conclusions. All revised content was reviewed
+and approved by the authors, who assume full responsibility for the
+final manuscript.
+Any alternative text (alt text) provided alongside figures in this
+article has been generated by Frontiers with the support of artificial
+intelligence and reasonable efforts have been made to ensure accuracy,
+including review by the authors wherever possible. If you identify any
+issues, please contact us.
+
+Ethics statement
+The studies involving humans were approved by the Ethics
+Committee of the Affiliated Huaian No. 1 People's Hospital of Nanjing
+Medical University (Approval No: KY-2026-029-01). The studies were
+conducted in accordance with the local legislation and institutional
+requirements. The participants provided their written informed consent to participate in this study.
+
+Publisher’s note
+All claims expressed in this article are solely those of the authors
+and do not necessarily represent those of their affiliated organizations,
+or those of the publisher, the editors and the reviewers. Any product
+that may be evaluated in this article, or claim that may be made by its
+manufacturer, is not guaranteed or endorsed by the publisher.
+
+Author contributions
+ZS: Writing – review & editing, Writing – original draft, Data
+curation, Conceptualization. YY: Data curation, Conceptualization,
+Writing – original draft. MZ: Writing – review & editing, Data curation, Investigation, Methodology. JZ: Writing – original draft. MJ:
+Writing – review & editing, Methodology, Data curation. WD: Data
+curation, Investigation, Methodology, Writing – review & editing.
+HW: Conceptualization, Funding acquisition, Writing – review &
+editing.
+Frontiers in Nutrition
+
+Supplementary material
+The Supplementary material for this article can be found online
+at: https://www.frontiersin.org/articles/10.3389/fnut.2026.1931145/
+full#supplementary-material
+11
+
+frontiersin.org
+
+Shen et al.
+
+10.3389/fnut.2026.1931145
+
+References
+1. Tan JK, Macia L, Mackay CR. Dietary fiber and SCFAs in the regulation of mucosal immunity. J Allergy Clin Immunol. (2023) 151:361–70. doi: 10.1016/j.jaci.2022.11.007
+
+19. Brichacek AL, Florkowski M, Abiona E, Frank KM. Ultra-processed foods: a narrative
+review of the impact on the human gut microbiome and variations in classification methods. Nutrients. (2024) 16:1738. doi: 10.3390/nu16111738
+
+2. Arifuzzaman M, Collins N, Guo CJ, Artis D. Nutritional regulation of microbiotaderived metabolites: implications for immunity and inflammation. Immunity. (2024)
+57:14–27. doi: 10.1016/j.immuni.2023.12.009
+
+20. Song Z, Song R, Liu Y, Wu Z, Zhang X. Effects of ultra-processed foods on the microbiota-gut-brain axis: the bread-and-butter issue. Food Res Int. (2023) 167:112730. doi:
+10.1016/j.foodres.2023.112730
+
+3. Hodgkinson K, El Abbar F, Dobranowski P, Manoogian J, Butcher J, Figeys D, et al.
+Butyrate's role in human health and the current progress towards its clinical application
+to treat gastrointestinal disease. Clin Nutr. (2023) 42:61–75. doi: 10.1016/j.
+clnu.2022.10.024
+
+21. Tessier AJ, Wang F, Korat AA, Eliassen AH, Chavarro J, Grodstein F, et al. Optimal
+dietary patterns for healthy aging. Nat Med. (2025) 31:1644–52. doi: 10.1038/
+s41591-025-03570-5
+22. Sidhu SRK, Kok CW, Kunasegaran T, Ramadas A. Effect of plant-based diets on gut
+microbiota: a systematic review of interventional studies. Nutrients. (2023) 15:510. doi:
+10.3390/nu15061510
+
+4. Holmberg SM, Feeney RH, Prasoodanan PKV, Puertolas-Balint F, Singh DK,
+Wongkuna S, et al. The gut commensal Blautia maintains colonic mucus function under
+low-fiber consumption through secretion of short-chain fatty acids. Nat Commun. (2024)
+15:3502. doi: 10.1038/s41467-024-47594-w
+
+23. Dimba NR, Mzimela N, Sosibo AM, Khathi A. Effectiveness of prebiotics and
+Mediterranean and plant-based diet on gut microbiota and glycemic control in patients
+with prediabetes or type 2 diabetes: a systematic review and Meta-analysis. Nutrients.
+(2024) 16:3272. doi: 10.3390/nu16193272
+
+5. Omary L, Canfora EE, Puhlmann ML, Gavriilidou A, Rijnaarts I, Holst JJ, et al.
+Intrinsic chicory root fibers modulate colonic microbial butyrate-producing pathways
+and improve insulin sensitivity in individuals with obesity. Cell Rep Med. (2025) 6:102237.
+doi: 10.1016/j.xcrm.2025.102237
+6. Shin Y, Han S, Kwon J, Ju S, Choi TG, Kang I. Roles of short-chain fatty acids in inflammatory bowel disease. Nutrients. (2023) 15:4466. doi: 10.3390/nu15204466
+
+24. Iliev ID, Ananthakrishnan AN, Guo CJ. Microbiota in inflammatory bowel disease:
+mechanisms of disease and therapeutic opportunities. Nat Rev Microbiol. (2025)
+23:509–24. doi: 10.1038/s41579-025-01163-0
+
+7. Sankarganesh P, Bhunia A, Ganesh Kumar A, Surendra Babu A, Gopukumar ST, Lokesh
+E. Short-chain fatty acids (SCFAs) in gut health: implications for drug metabolism and therapeutics. Med Microecol. (2025) 25:100139. doi: 10.1016/j.medmic.2025.100139
+
+25. Bischoff SC, Bager P, Escher J, Forbes A, Hebuterne X, Hvas CL, et al. ESPEN guideline on clinical nutrition in inflammatory bowel disease. Clin Nutr. (2023) 42:352–79. doi:
+10.1016/j.clnu.2022.12.004
+
+8. Palaniyandi S, Olalekan ASA, Rawat SK, Pandey PS. Unraveling the interplay: nutrigenomics in gut microbiome. J Food Process Eng. (2025) 48:e70278. doi: 10.1111/
+jfpe.70278
+
+26. Christensen C, Knudsen A, Arnesen EK, Hatlebakk JG, Sletten IS, Fadnes LT. Diet, food,
+and nutritional exposures and inflammatory bowel disease or progression of disease: an
+umbrella review. Adv Nutr. (2024) 15:100219. doi: 10.1016/j.advnut.2024.100219
+
+9. Segev T, Barak D, Zahavi L, Godneva A, Rein M, Krongauz D, et al. Diet-microbiome
+associations in 10,068 individuals from the human phenotype project to guide personalized nutrition. Nat Med. (2026) 32:1884–94. doi: 10.1038/s41591-026-04312-x
+
+27. Sigall Boneh R, Westoby C, Oseran I, Sarbagili-Shabat C, Albenberg LG, Lionetti P,
+et al. The Crohn's disease exclusion diet: a comprehensive review of evidence, implementation strategies, practical guidance, and future directions. Inflamm Bowel Dis. (2024)
+30:1888–902. doi: 10.1093/ibd/izad255
+
+10. Ross FC, Patangia D, Grimaud G, Lavelle A, Dempsey EM, Ross RP, et al. The interplay between diet and the gut microbiome: implications for health and disease. Nat Rev
+Microbiol. (2024) 22:671–86. doi: 10.1038/s41579-024-01068-4
+
+28. Ananthakrishnan AN, Whelan K, Allegretti JR, Sokol H. Diet and microbiomedirected therapy 2.0 for IBD. Clin Gastroenterol Hepatol. (2025) 23:406–18. doi: 10.1016/j.
+cgh.2024.05.049
+
+11. Sanz Y, Cryan JF, Deschasaux-Tanguy M, Elinav E, Lambrecht R, Veiga P, et al. The
+gut microbiome connects nutrition and human health. Nat Rev Gastroenterol Hepatol.
+(2025) 22:534–555. doi: 10.1038/s41575-025-01077-5
+
+29. Aharoni-Frutkoff Y, Plotkin L, Pollak D, Livovsky J, Focht G, Lev-Tzion R, et al. Whole
+food diet induces remission in children and young adults with mild to moderate Crohn's
+disease and is more tolerable than exclusive enteral nutrition: a randomized controlled trial.
+Gastroenterology. (2025) 169:1462–1474.e2. doi: 10.1053/j.gastro.2025.06.011
+
+12. Juul F, Martinez-Steele E, Parekh N, Monteiro CA. The role of ultra-processed food
+in obesity. Nat Rev Endocrinol. (2025) 21:672–85. doi: 10.1038/s41574-025-01143-7
+13. Barbaresko J, Broder J, Conrad J, Szczerba E, Lang A, Schlesinger S. Ultra-processed
+food consumption and human health: an umbrella review of systematic reviews with metaanalyses. Crit Rev Food Sci Nutr. (2025) 65:1999–2007. doi: 10.1080/10408398.2024.2317877
+
+30. Valdes-Mas R, Leshem A, Zheng D, Cohen Y, Kern L, Zmora N, et al. Metagenomeinformed metaproteomics of the human gut microbiome, host, and dietary exposome
+uncovers signatures of health and inflammatory bowel disease. Cell. (2025)
+188:1062–1083.e36. doi: 10.1016/j.cell.2024.12.016
+
+14. Scrinis G, Popkin BM, Corvalan C, Duran AC, Nestle M, Lawrence M, et al. Policies
+to halt and reverse the rise in ultra-processed food production, marketing, and consumption. Lancet. (2025) 406:2685–702. doi: 10.1016/S0140-6736(25)01566-1
+
+31. Vich Vila A, Hu S, Andreu-Sanchez S, Collij V, Jansen BH, Augustijn HE, et al. Faecal
+metabolome and its determinants in inflammatory bowel disease. Gut. (2023) 72:1472–85.
+doi: 10.1136/gutjnl-2022-328048
+
+15. Du M, Wang X, Hang D, Wang F, Lu Y, Wang K, et al. Metabolomic pattern of ultraprocessed food intake and its association with colorectal cancer risk. Gut. (2025)
+75:538–547. doi: 10.1136/gutjnl-2025-335618
+
+32. Zhang M, Jiang J, Yang B, Zhao W, Zhang J, Ma T, et al. Integrated multi-omics analysis reveals distinct microbiota-metabolite signatures and a novel HCN2-2-hydroxybutyric
+acid interaction in inflammatory bowel disease. Front Nutr. (2026) 13:1843166. doi:
+10.3389/fnut.2026.1843166
+
+16. Atzeni A, Hernandez-Cacho A, Khoury N, Babio N, Belzer C, Vioque J, et al. The link
+between ultra-processed food consumption, fecal microbiota, and metabolomic profiles
+in older mediterranean adults at high cardiovascular risk. Nutr J. (2025) 24:62. doi:
+10.1186/s12937-025-01125-5
+
+33. Ben-Yacov O, Godneva A, Rein M, Shilo S, Lotan-Pompan M, Weinberger A, et al.
+Gut microbiome modulates the effects of a personalised postprandial-targeting diet on
+cardiometabolic markers: a diet intervention in pre-diabetes. Gut. (2023) 72:1486–96. doi:
+10.1136/gutjnl-2022-329201
+
+17. Ichikawa T, Hashimoto Y, Igarashi Y, Kawai S, Kaji A, Sakai R, et al. Association
+between gut microbiota and ultra-processed foods consumption among the patients with
+type 2 diabetes: a cross-sectional study. Nutr Metab (Lond). (2024) 21:110. doi: 10.1186/
+s12986-024-00884-y
+
+34. Simon MC, Sina C, Ferrario PG, Daniel H, Working Group Personalized Nutrition of
+the German Nutrition Society Gut microbiome analysis for personalized nutrition: the state
+of science. Mol Nutr Food Res. (2023) 67:e2200476. doi: 10.1002/mnfr.202200476
+
+18. Bevilacqua A, Speranza B, Racioppo A, Santillo A, Albenzio M, Derossi A. Ultraprocessed food and gut microbiota: do additives affect eubiosis? A narrative review.
+Nutrients. (2025) 17:2. doi: 10.3390/nu17010002
+
+Frontiers in Nutrition
+
+35. Odriozola A, Gonzalez A, Odriozola I, Alvarez-Herms J, Corbi F. Microbiome-based
+precision nutrition: prebiotics, probiotics and postbiotics. Adv Genet. (2024) 111:237–310.
+doi: 10.1016/bs.adgen.2024.04.001
+
+12
+
+frontiersin.org
+
+

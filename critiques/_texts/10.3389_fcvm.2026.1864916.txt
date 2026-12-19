@@ -1,0 +1,951 @@
+# SOURCE: pdf
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42568363），MEDLINE 只收录期刊论文
+# TITLE: A deep learning model for the interpretable identification of pulmonary thromboembolism from computed tomography pulmonary angiography.
+# JOURNAL: Frontiers in cardiovascular medicine (2026)
+# DOI: 10.3389/fcvm.2026.1864916
+# AFFILIATIONS: Department of Pulmonary and Critical Care Medicine, The Second Affiliated Hospital of Nanjing Medical University, Nanjing, Jiangsu, China.
+# MATCHED: 冯旰珠(南京医科大学第二附属医院/呼吸与危重症医学科,high); 冯干珠(第二临床医学院/医疗-呼吸与危重症医学科,high); 冯旰珠(第二临床医学院/内科学（呼吸系病）（省级临床重点专科）,high)
+
+TYPE Original Research
+PUBLISHED 24 July 2026
+DOI 10.3389/fcvm.2026.1864916
+
+EDITED BY
+
+Wei Luo,
+University of Kentucky, United States
+REVIEWED BY
+
+Yuetan Chu,
+King Abdullah University of Science and
+Technology, Saudi Arabia
+Meghna Sharma,
+The Northcap University, India
+*CORRESPONDENCE
+Tongqing Xue
+[email-redacted]
+Ganzhu Feng
+[email-redacted]
+Dancen Li
+[email-redacted]
+†
+
+These authors have contributed equally
+to this work
+
+RECEIVED 25 April 2026
+REVISED 30 June 2026
+ACCEPTED 08 July 2026
+PUBLISHED 24 July 2026
+
+A deep learning model for the
+interpretable identification of
+pulmonary thromboembolism
+from computed tomography
+pulmonary angiography
+Yemei Li1†, Sunyu Chen2†, Guangkun Chen2, Baosheng Ren2,
+Shibing Hu3, Min Zong4, Zhongzhi Jia2, Tongqing Xue5*,
+Ganzhu Feng6* and Dancen Li7*
+1
+
+Department of Pulmonary and Critical Care Medicine, The Third Affiliated Hospital of Nanjing Medical
+University (Changzhou Second People’s Hospital), Changzhou, China, 2Department of Interventional
+and Vascular Surgery, The Third Affiliated Hospital of Nanjing Medical University (Changzhou Second
+People’s Hospital), Changzhou, China, 3Department of Oncology and Vascular Intervention, Gaochun
+People’s Hospital, Nanjing, China, 4Department of Radiology, The First Affiliated Hospital With Nanjing
+Medical University (Jiangsu Province Hospital), Nanjing, China, 5Department of Interventional
+Radiology, Huaian Hospital of Huai’an City (Huaian Cancer Hospital), Huai’an, China, 6Department of
+Pulmonary and Critical Care Medicine, The Second Affiliated Hospital of Nanjing Medical University,
+Nanjing, Jiangsu, China, 7Department of Neurosurgery, The Third Affiliated Hospital of Nanjing Medical
+University (Changzhou Second People’s Hospital), Changzhou, China
+
+CITATION
+
+Li Y, Chen S, Chen G, Ren B, Hu S,
+Zong M, Jia Z, Xue T, Feng G and Li D
+(2026) A deep learning model for the
+interpretable identification of pulmonary
+thromboembolism from computed
+tomography pulmonary angiography.
+Front. Cardiovasc. Med. 13:1864916.
+doi: 10.3389/fcvm.2026.1864916
+COPYRIGHT
+
+© 2026 Li, Chen, Chen, Ren, Hu, Zong,
+Jia, Xue, Feng and Li. This is an openaccess article distributed under the
+terms of the Creative Commons
+Attribution License (CC BY). The use,
+distribution or reproduction in other
+forums is permitted, provided the
+original author(s) and the copyright
+owner(s) are credited and that the
+original publication in this journal is
+cited, in accordance with accepted
+academic practice. No use, distribution
+or reproduction is permitted which does
+not comply with these terms.
+
+Objective: The rapid identification of pulmonary thromboembolism (PTE) on
+computed tomography pulmonary angiography (CTPA) is vital but laborintensive, often leading to diagnostic delays. We aimed to construct and evaluate
+a YOLOv11 object detection algorithm capable of automatically highlighting
+intraluminal filling defects to expedite emergency radiological workflows.
+Methods: A retrospective analysis was conducted on CTPA scans from multiple
+centers. The dataset was divided into a primary internal cohort (n = 1,368) for
+model derivation and testing, alongside an independent external cohort
+(n = 98) to assess generalizability. The diagnostic efficacy of the YOLOv11
+architecture was quantified using the area under the receiver operating
+characteristic curve (AUC), sensitivity, and specificity. Additionally, gradientweighted class activation mapping (Grad-CAM) was applied to map the spatial
+distribution of the model’s focus, ensuring clinical transparency.
+Results: During internal testing, the proposed framework yielded an AUC of 0.777
+[95% confidence interval (CI): 0.765–0.788], corresponding to a sensitivity of 74.53%
+and a specificity of 64.26%. When applied to the external cohort, the algorithm’s
+discriminative ability remained consistent with an AUC of 0.778 (95% CI: 0.749–
+0.806). Notably, the external sensitivity reached 86.75% (specificity: 54.46%).
+Visual assessments via Grad-CAM saliency maps confirmed that the model
+accurately localized embolic occlusions within the complex pulmonary arterial tree.
+Conclusion: Utilizing the YOLOv11 architecture for automated CTPA analysis
+yields a highly sensitive and visually interpretable screening mechanism. This
+artificial intelligence-assisted approach holds substantial promise for reducing
+missed diagnoses and accelerating patient triage in acute clinical settings.
+KEYWORDS
+
+computed tomography pulmonary angiography, deep learning, interpretability,
+pulmonary thromboembolism, YOLOv11
+
+Frontiers in Cardiovascular Medicine
+
+01
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fcvm.2026.1864916
+
+1 Introduction
+
+2 Materials and methods
+
+The swift and accurate diagnosis of acute pulmonary
+thromboembolism (PTE) remains a formidable challenge in
+cardiovascular emergency medicine (1). While computed
+tomography pulmonary angiography (CTPA) serves as the
+definitive reference standard, a modern protocol generates
+massive datasets that are exceptionally time-consuming to
+review manually (2). This high-volume workload increases the
+vulnerability to diagnostic oversights, particularly within the
+tortuous distal segmental and subsegmental pulmonary branches
+(3). Distinguishing true embolic occlusions from flow artifacts,
+respiratory motion, or complex vascular bifurcations often leads
+to fatigue-induced errors and notable variations in inter-reader
+reliability (4, 5), highlighting an acute necessity for intelligent
+computational aids to standardize the screening process (6, 7).
+Previous systematic reviews have consolidated the evidence for
+deep learning in PTE detection. Meanwhile, novel segmentationdriven approaches and dual-pronged frameworks combining
+detection and segmentation have advanced the field (8–10). Our
+work extends these efforts by focusing on a single-stage detector
+(YOLOv11) with explicit interpretability via Grad-CAM, aiming
+for rapid emergency triage.
+Recent advancements in computer vision have positioned
+single-stage object detection networks as viable second-reader
+systems to mitigate these diagnostic bottlenecks. However,
+balancing real-time computational efficiency with the granular
+spatial precision required to detect subtle intraluminal filling
+defects is a persistent hurdle. The YOLOv11 architecture
+emerges as a highly suitable candidate to address this specific
+gap (11). Our research group has previously evaluated the
+performance of YOLOv8 for medical image detection tasks (12),
+establishing its feasibility for identifying focal abnormalities.
+Building upon those findings, we selected the more recent
+YOLOv11 architecture for this multicenter clinical validation,
+capitalizing on its improved parameter efficiency and the C2PSA
+attention mechanism. Compared with two-stage detectors such
+as Faster R-CNN, single-stage YOLO models offer a favorable
+trade-off between inference speed and localization accuracy,
+which is critical for processing hundreds of CTPA slices per
+patient in acute triage scenarios. By integrating advanced
+structural optimizations—such as the C2PSA mechanism—this
+framework excels at capturing intricate spatial dependencies
+(13). This makes it uniquely equipped to navigate the complex
+branching patterns of the pulmonary arterial tree without
+compromising inference speed.
+While deep learning algorithms offer robust predictive
+capabilities, their inherent “black-box” nature frequently
+impedes clinical trust and real-world adoption. Therefore, this
+investigation prioritized both clinical utility and diagnostic
+transparency. The primary objective of this study was to
+construct and validate a YOLOv11-driven diagnostic pipeline for
+automated PTE detection using multicenter cohorts. Crucially,
+we utilized gradient-weighted class activation mapping (GradCAM) to visually substantiate the network’s reasoning (14). By
+directly bridging algorithmic outputs with recognizable
+pathological anatomy, this approach aims to deliver a reliable
+and
+explainable
+decision-support
+mechanism
+for
+frontline practitioners.
+
+2.1 Patient selection and ethical approval
+
+Frontiers in Cardiovascular Medicine
+
+Approval for this retrospective, multi-institutional analysis
+was granted by the respective ethical review boards of the three
+participating centers. Given the purely retrospective nature of
+the image analysis, patients informed consent requirements
+were waived.
+We screened consecutive adult patients (≥18 years of age)
+evaluated suspected acute pulmonary thromboembolism between
+January 2013 and October 2025. Patients were considered
+eligible if they had undergone a dedicated computed CTPA
+examination. To ensure the reliability of the deep learning
+model, we rigorously excluded cases exhibiting: (1) significant
+imaging artifacts or inadequate contrast opacification; (2)
+missing baseline clinical records; or (3) confounding thoracic
+pathologies (e.g., advanced malignancies, massive consolidation,
+or prior anatomical resections) that could severely distort the
+natural pulmonary vascular architecture.
+The primary internal dataset comprised individuals treated at
+Changzhou Second People’s Hospital and Jiangsu Province
+People’s Hospital. To mitigate baseline demographic imbalances,
+a 1:1 propensity score matching (PSM) protocol based on age
+and gender was executed, yielding a balanced cohort of 1,368
+patients (684 PTE-positive and 684 negative controls). This
+internal cohort was subsequently randomized into a training
+subset (70%) and an internal validation subset (30%). For
+independent verification, an external validation cohort (n = 98)
+was established using unseen data from the other three
+hospitals, adhering to the identical 1:1 PSM criteria.
+
+2.2 Image acquisition and ground truth
+establishment
+All pulmonary angiographic studies were acquired utilizing
+64-slice multi-detector row scanners (Somatom Definition Flash,
+Siemens Healthineers; or Core 128, Philips Healthcare).
+Acquisition parameters were standardized to a tube voltage of
+120 kVp with automated current modulation. We extracted
+thin-section axial reconstructions (1.0 mm or 1.5 mm slice
+thickness) with an in-plane matrix of 640 × 640 pixels.
+Prior to algorithmic exposure, all imaging data were strictly
+anonymized. A panel of three senior thoracic radiologists, each
+possessing over a decade of subspecialty experience, conducted a
+rigorous quality control phase. Scans demonstrating excessive
+breathing motion or suboptimal vascular enhancement—strictly
+defined as less than 250 Hounsfield units (HU) within the main
+pulmonary artery—were discarded.
+For the ground truth annotation, three board-certified
+radiologists participated. Each CTPA scan was independently
+reviewed by two radiologists, who localized confirmed
+intraluminal filling defects and drew bounding boxes using
+LabelImg. Any inter-reader discrepancies were adjudicated
+through a joint review session with the third radiologist, and a
+unanimous final decision was reached prior to annotation.
+A final cross-verification step was implemented to ensure that
+subtle peripheral clots were not omitted.
+02
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fcvm.2026.1864916
+
+2.4 Diagnostic performance metrics and
+patient-level aggregation
+
+Negative samples (CT slices without any embolic filling
+defect) were intentionally retained in the training set to teach
+the model to suppress false positives caused by flow artifacts
+or complex vascular bifurcations. For ambiguous cases at
+vessel bifurcations, the bounding box was drawn to cover the
+entire visible hypodense region within the parent branch;
+border artifacts at the edge of the field of view were excluded
+by consensus. Any inter-reader discrepancies were resolved via
+joint review to reach a final diagnostic consensus prior to
+bounding box annotation, ensuring the highest possible quality
+for the ground truth.
+
+A comprehensive overview of our analytical pipeline—
+encompassing the initial image annotation scope, the YOLOv11
+structural configuration, and the ultimate output generation—is
+visually summarized in Figure 1. To translate the resulting slicelevel algorithmic outputs into actionable, patient-level clinical
+diagnoses, we engineered a specific aggregation protocol. The
+YOLOv11 network assigned a continuous probability score (0–1)
+to each thin-layer slice. For any given CTPA study, the global
+probability of a PTE diagnosis was calculated as the mean class
+probability across all evaluated axial images. This meanprobability aggregation method was chosen to avoid overweighting isolated false positives on individual slices (e.g., due
+to transient artifacts), thereby providing a robust patientlevel decision.
+The discriminative capacity of the model was quantitatively
+assessed using receiver operating characteristic (ROC) curves.
+The area under the curve (AUC), accompanied by 95%
+confidence intervals (CIs), served as the primary global
+performance indicator. Furthermore, operating thresholds were
+statistically optimized to calculate sensitivity and specificity, with
+a strategic clinical emphasis on maximizing sensitivity to avert
+catastrophic false-negative triages in acute emergency settings.
+
+2.3 YOLOv11 network configuration and
+optimization
+The computational pipeline was anchored by the YOLOv11
+object detection framework (Ultralytics), deployed within a
+Python 3.12 and PyTorch environment. Hardware acceleration
+was provided by an NVIDIA GeForce RTX 3090 graphical
+processing unit (24 GB VRAM). To bypass cold-start
+inefficiencies, the single-stage detector was initialized with pretrained weights from the Common Objects in Context
+(COCO) dataset.
+We specifically leveraged the YOLOv11 architecture for its
+advanced structural integrations, which are highly suited for
+pulmonary vascular imaging. The C3k2 module was utilized
+to optimize gradient flow, while the C2PSA (PositionSensitive Attention) mechanism was critical for spatial
+contextualization. This attention mechanism is particularly
+adept at differentiating true intraluminal clots from adjacent
+high-contrast anatomical boundaries within the tortuous
+pulmonary arterial tree. To mitigate model overfitting and
+improve
+anatomical
+generalization,
+dynamic
+data
+augmentation strategies—including mosaic composition,
+stochastic scaling, and horizontal flipping—were applied to
+the CTPA arrays. Network optimization was governed by a
+multitask loss function designed to simultaneously penalize
+classification errors and bounding box regression
+inaccuracies. The key hyperparameters used for YOLOv11
+training are summarized in Table 1. All other parameters
+followed
+the
+default
+settings
+of
+the
+Ultralytics
+YOLOv11 implementation.
+
+2.5 Algorithmic interpretability via saliency
+mapping
+To pierce the “black-box” nature of deep learning networks
+and foster diagnostic trust among interpreting physicians, we
+integrated Grad-CAM into the output pipeline. This technique
+generates topological heatmaps superimposed directly onto the
+original CTPA slices. By visually highlighting the specific pixel
+clusters that drove the model’s positive predictions, we could
+continuously verify that the algorithm genuinely isolating
+embolic filling defects within the vascular lumen, rather than
+anchoring its decisions on peripheral parenchymal noise or
+imaging artifacts.
+
+2.6 Statistical analysis
+Statistical computing and graphical visualizations were
+executed via IBM SPSS Statistics (Version 26.0) and GraphPad
+Prism (Version 9.0). The propensity scores matching procedure
+utilized a rigorous nearest-neighbor matching algorithm without
+replacement to ensure strict demographic parity between the
+PTE and control cohorts.
+Normality of continuous variables was assessed using standard
+distribution testing; these data were subsequently reported as
+means with standard deviations or medians with interquartile
+ranges and compared using independent samples t-tests or
+Mann–Whitney U tests, respectively. Categorical distributions
+were reported as frequencies and proportions, evaluated via
+Pearson’s Chi-square or Fisher’s exact tests as dictated by
+expected cell counts. Statistical significance was defined as a
+priori at a two-tailed alpha level of less than 0.05.
+
+TABLE 1 Training hyperparameters for the YOLOv11 model.
+
+Hyperparameter
+
+Value
+
+Optimizer
+
+Adam
+
+Initial learning rate
+
+5e-3
+
+Learning rate schedule
+
+Cosine decay to 0.000298 at epoch 50
+
+Number of epochs
+
+50
+
+Batch size
+
+64
+
+Input image size
+
+640 × 640 pixels
+
+Confidence threshold
+
+0.5
+
+NMS IoU threshold
+
+0.25
+
+Data augmentation
+
+Horizontal and vertical flipping
+
+Frontiers in Cardiovascular Medicine
+
+03
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fcvm.2026.1864916
+
+FIGURE 1
+
+Overview of the image annotation scope, YOLOv11 model architecture, and training workflow. CTPA, computed tomography pulmonary angiography.
+ROI, region of interest.
+
+3 Results
+
+epoch, the model achieved a Precision of 0.68, Recall of 0.65,
+F1-score of 0.67, mean Average Precision at IoU threshold 0.5
+(mAP@0.5) of 0.67, and mAP@0.5:0.95 of 0.25. IoU statistics
+were not separately logged; however, the mAP values implicitly
+reflect the overall localization performance. A discussion of the
+discrepancy between clinical triage success and strict bounding
+box regression is provided in the Discussion section.
+Upon transitioning to the completely unseen external cohort,
+the overall discriminative strength remained remarkably robust,
+producing an AUC of 0.778 (95% CI: 0.749–0.806), as illustrated
+in the corresponding ROC curve (Figure 3B). Most notably, at
+the ≤ 0.69 operating threshold, the model’s external sensitivity
+surged to 86.75% (with a corresponding specificity of 54.46%).
+This distinctively high sensitivity underscores the model’s
+aggressive profiling for potential embolic events—a highly
+desirable characteristic for frontline emergency screening tools
+where minimizing catastrophic missed diagnoses takes clinical
+precedence over false-positive alerts. Of note, the internal and
+external cohorts used slightly different probability thresholds
+(≤0.67 vs. ≤ 0.69) optimized for maximum sensitivity in the
+respective populations, which contributed to the higher
+external recall.
+Per-box IoU distributions were not separately logged;
+however, mAP values, which are derived from IoU thresholds,
+were recorded and reported.
+
+3.1 Characteristics of the analytic cohorts
+Following the rigorous application of inclusion and exclusion
+criteria outlined in the patient selection flowchart (Figure 2), the
+final analytic sample comprised 1,466 consecutive patient studies
+evaluated between January 2013 and October 2025. The primary
+derivation and internal testing dataset encompassed 1,368
+individuals. PSM effectively balanced this internal pool, resulting
+in 684 patients with radiologically confirmed PTE and an equal
+number of patent-vessel controls, ensuring demographic parity
+across both groups (Table 2). This primary dataset was
+partitioned into a 70% training subset and a 30% internal
+testing subset. Concurrently, the independent external validation
+group compiled 98 PSM-balanced cases (49 confirmed PTE, 49
+controls) to rigorously test the algorithm’s generalizability across
+different clinical sites. A comprehensive breakdown of the
+dataset is presented in Table 3.
+
+3.2 Algorithmic efficacy in embolus
+detection
+The diagnostic and localization performance of the
+YOLOv11-based framework was evaluated using both
+classification and object detection metrics. For patient-level
+diagnosis, the model yielded an AUC of 0.777 (95% CI: 0.765–
+0.788) (Figure 3A).
+In addition to classification-level metrics, standard object
+detection metrics were computed on the internal validation set
+to provide algorithmic transparency. At the best validation
+Frontiers in Cardiovascular Medicine
+
+3.3 Visual substantiation via saliency
+heatmaps
+Algorithmic transparency was evaluated through the
+generation of Grad-CAM saliency maps on the CTPA arrays.
+04
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fcvm.2026.1864916
+
+FIGURE 2
+
+Flowchart for the identification of PTE via CTPA using YOLOv11.
+
+TABLE 2 Baseline characteristics of the study population.
+
+Characteristics
+
+Internal Cohort
+(n = 1,368)
+
+External Cohort
+(n = 98)
+
+PTE
+
+Control
+
+PTE
+
+Control
+
+(n = 684)
+
+(n = 684)
+
+(n = 49)
+
+(n = 49)
+
+Age (year)
+
+65.3 ± 14.4
+
+69.9 ± 14.7
+
+73.0±13.7
+
+73.4±14.0
+
+Sex (Male/Female)
+
+369/315
+
+369/315
+
+23/26
+
+23/26
+
+mapped to the precise anatomical coordinates of intraluminal
+filling defects. Crucially, the model maintained this spatial
+accuracy even when navigating distal, higher-order pulmonary
+branches, successfully isolating occlusive clots amidst complex
+vascular bifurcations (Figure 4).
+
+TABLE 3 Dataset characteristics.
+
+Parameter
+
+Internal Cohort
+
+External Cohort
+
+Total CTPA scans
+
+1,368
+
+98
+
+Total slices
+
+8,946
+
+625
+
+Total annotated emboli
+
+5,732
+
+412
+
+Main pulmonary artery
+
+286 (5.0%)
+
+18 (4.4%)
+
+Lobar
+
+974 (17.0%)
+
+71 (17.2%)
+
+Segmental
+
+2,521 (44.0%)
+
+187 (45.4%)
+
+Subsegmental
+
+1,951 (34.0%)
+
+136 (33.0%)
+
+Distribution of emboli
+
+4 Discussion
+This investigation successfully engineered and validated an
+automated computational pipeline leveraging the YOLOv11
+architecture for the rapid identification of acute PTE on CTPA
+datasets. Our proposed network exhibited consistent
+discriminative capacity, yielding an internal validation AUC of
+0.777 (sensitivity: 74.53%, specificity: 64.26%) and maintaining a
+robust AUC of 0.778 in the external cohort, where it notably
+achieved a heightened sensitivity of 86.75% for localizing
+intraluminal clots.
+
+Visual inspection of these topological overlays confirmed that the
+YOLOv11 network was actively deriving its predictions from
+pertinent intravascular pathology, rather than extraneous
+imaging noise. The highest activation signals consistently
+Frontiers in Cardiovascular Medicine
+
+05
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fcvm.2026.1864916
+
+FIGURE 4
+
+Visualization results of Grad-CAM across different grades. CECT, contrast-enhanced CT; PA, pulmonary artery; Grad-CAM, gradient-weighted class
+activation mapping.
+
+FIGURE 3
+
+Receiver operating characteristic curve for the internal validation cohort (A) and external validation cohort (B).
+
+While the overall AUC of 0.777 may appear moderate
+compared to benchmarks in other domains, several factors
+contextualize this result. First, our external validation
+demonstrated an exceptionally high sensitivity of 86.75%,
+which is clinically paramount in acute triage to minimize
+catastrophic misses. Second, as shown in Table 2, a substantial
+proportion (34.0%) of our annotated emboli are subsegmental,
+which are notoriously difficult to detect due to their small
+caliber and complex bifurcation morphology. For such lesions,
+a model that successfully flags the embolus to the radiologist
+Frontiers in Cardiovascular Medicine
+
+may still receive a low IoU score due to minor bounding-box
+deviations, thus penalizing the mAP and, by extension, the
+classification performance derived from detection confidences.
+Therefore, we argue that sensitivity and AUC, when
+interpreted in the context of the clinical workflow, provide a
+more pragmatic measure of the model’s utility than strict
+localization metrics alone.
+The prompt and accurate identification of acute PTE is
+imperative for patient prognosis, yet initial clinical evaluations
+are frequently confounded by atypical presentations (1).
+06
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fcvm.2026.1864916
+
+Furthermore, the meticulous interrogation of modern CTPA
+studies—often comprising hundreds of sub-millimeter transaxial
+images—imposes a substantial cognitive burden on radiologists,
+precipitating diagnostic delays and interpretation variability (15).
+The deployment of deep learning-driven object detection
+frameworks offers a pragmatic solution to alleviate these
+workflow bottlenecks and standardize emergency radiological
+assessments (16). This aligns with the growing body of evidence
+from systematic reviews and recent methodological innovations
+(8–10), which collectively underscore the potential of AI-assisted
+PTE detection.
+Subsegmental emboli, which accounted for 34% of our
+annotations, often occupied fewer than 32 × 32 pixels at
+640 × 640 resolution; this small target size partly explains the
+relatively low mAP@0.5:0.95 of 0.25. Although the overall AUC
+reflects a moderate global accuracy, the algorithm’s exceptional
+sensitivity (86.75%) during external validation warrants
+particular
+emphasis.
+Within
+high-stakes
+emergency
+environments, preliminary screening mechanisms must
+prioritize sensitivity to safeguard against catastrophic falsenegative triages (17). The primary architectural intent of our
+YOLOv11 deployment is to cast a wide safety net, aggressively
+flagging candidate emboli to ensure that subtle or distal
+occlusions are brought to the immediate attention of the
+reviewing radiologist.
+Admittedly, this aggressive detection threshold resulted in a
+diminished specificity within the external dataset. Nevertheless,
+the parity of the AUC metrics between the internal and external
+cohorts (0.777 vs. 0.778) highlights the structural resilience of
+the YOLOv11 model. This metric stability confirms that the
+network has genuinely acquired the morphological features of
+intravascular thrombi, rather than merely memorizing
+institutional imaging artifacts or scanner-specific baseline
+variations (12).
+The integration of Grad-CAM saliency mapping
+fundamentally addresses the “black-box” dilemma that
+historically impedes the clinical acceptance of artificial
+intelligence. By visually projecting the network’s activation
+zones directly onto the CTPA slices, we verified its strict
+adherence to relevant pulmonary vascular anatomy. This
+visual transparency empowers interpreting physicians to
+instantaneously corroborate AI-generated alerts against true
+pathological features (18), thereby bolstering diagnostic
+confidence and mitigating visual fatigue during exhaustive
+slice-by-slice reviews.
+From a translational perspective, the inherent computational
+economy of this framework facilitates seamless clinical
+integration (19). Operating as a single-stage detector, the
+YOLOv11 architecture processes volumetric data with near-realtime velocity, rendering it an ideal candidate for background
+deployment
+within
+hospital
+Picture
+Archiving
+and
+Communication Systems (PACS) to trigger automated, pre-read
+critical alerts (20).
+Several limitations must be acknowledged. First, the modest
+sample size of the external validation cohort may restrict the
+precision of the generalized performance metrics. Second, the
+algorithm’s propensity for lower specificity inherently
+generates a higher volume of false-positive flags. Third, the
+current iteration operates exclusively on imaging pixel data,
+Frontiers in Cardiovascular Medicine
+
+omitting critical clinical covariates such as serum D-dimer
+concentrations and patient comorbidities, which mandate
+future multimodal investigations. Fourth, the present study
+did not include direct head-to-head comparisons of YOLOv11
+with other detection architectures (e.g., YOLOv8, Faster
+R-CNN). Although our prior work had validated YOLOv8 for
+medical image detection, the absence of simultaneous
+benchmarking limits the ability to definitively claim
+algorithmic superiority. We have noted this as a limitation
+and plan to perform a systematic multi-architecture
+comparison in a dedicated follow-up study. Delving into the
+model’s error profile, the observed false positives
+predominantly stem from inherent CTPA diagnostic pitfalls,
+such as the misclassification of unenhanced pulmonary veins,
+respiratory motion artifacts, or transient mucus plugs
+mimicking vascular defects (21). Subsequent research will aim
+to integrate multi-task learning paradigms to refine this
+specificity and potentially stratify PTE severity. Furthermore,
+expansive multicenter trials incorporating diverse patient
+demographics and heterogeneous imaging protocols are
+imperative to validate these findings prior to routine clinical
+implementation (22). Finally, the current framework processes
+each axial slice independently. While this 2D approach has
+already achieved clinically useful sensitivity, we acknowledge
+that incorporating inter-slice context could further improve
+the detection of small or obliquely oriented emboli. However,
+transitioning to full 3D networks is not trivial, as it would
+require prohibitively expensive 3D bounding box annotations
+and substantially higher computational resources for our
+1,466-patient dataset. Future work will therefore explore 2.5D
+approaches or lightweight 3D convolutional networks to
+capture volumetric features while maintaining clinical and
+computational feasibility.
+In conclusion, the proposed YOLOv11 framework delivers a
+robust and highly sensitive automated screening mechanism for
+the detection of PTE on thin-layer CTPA. Its aggressive
+candidate-flagging capability renders it an invaluable safeguard
+against missed emergency diagnoses. Complemented by the
+anatomical transparency of Grad-CAM visualizations, this
+approach presents a highly viable strategy to optimize
+radiological workflows and elevate the standard of acute
+pulmonary care.
+
+Data availability statement
+The data that support the findings of this study are not openly
+available due to patient privacy and confidentiality, but are
+available from the corresponding author upon reasonable request.
+
+Ethics statement
+This study was approved by the respective ethical review
+boards of the three participating centers. Given the purely
+retrospective nature of the image analysis, the requirement for
+patients’ informed consent was waived by these review boards.
+The studies were conducted in accordance with the local
+legislation and institutional requirements.
+07
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fcvm.2026.1864916
+
+Author contributions
+
+Generative AI statement
+
+YL: Writing – original draft. SC: Writing – original draft. GC:
+Writing – review & editing. BR: Writing – review & editing. SH:
+Writing – review & editing. MZ: Writing – review & editing. ZJ:
+Writing – review & editing. TX: Writing – review & editing,
+Supervision. GF: Writing – review & editing, Supervision DL:
+Writing – review & editing, Supervision.
+
+The author(s) declared that generative AI was not used in the
+creation of this manuscript.
+Any alternative text (alt text) provided alongside figures in this
+article has been generated by Frontiers with the support of
+artificial intelligence and reasonable efforts have been made to
+ensure accuracy, including review by the authors wherever
+possible. If you identify any issues, please contact us.
+
+Funding
+
+Publisher’s note
+
+The author(s) declared that financial support was received for
+this work and/or its publication. This study was supported by the
+Changzhou Sci & Tech Program（CJ20244021).
+
+All claims expressed in this article are solely those of the
+authors and do not necessarily represent those of their affiliated
+organizations, or those of the publisher, the editors and the
+reviewers. Any product that may be evaluated in this article, or
+claim that may be made by its manufacturer, is not guaranteed
+or endorsed by the publisher.
+
+Acknowledgments
+We thank Liulan Qian, Department of Education, The Third
+Affiliated Hospital of Nanjing Medical University, for her help
+with statistical analysis.
+
+Supplementary material
+The Supplementary Material for this article can be found
+online at: https://www.frontiersin.org/articles/10.3389/fcvm.2026.
+1864916/full#supplementary-material
+
+Conflict of interest
+The author(s) declared that this work was conducted in the
+absence of any commercial or financial relationships that could
+be construed as a potential conflict of interest.
+
+SUPPLEMENTARY TABLE S1
+
+YOLOv11 Training Log (50 Epochs).
+
+References
+1. Creager MA, Barnes GD, Giri J, Mukherjee D, Jones WS, Burnett AE, et al. 2026
+AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN guideline for the
+evaluation and management of acute pulmonary embolism in adults: a report of
+the American College of Cardiology/American Heart Association Joint Committee
+on Clinical Practice Guidelines. Circulation. (2026) 153:e977–1051. doi: 10.1161/
+CIR.0000000000001415
+
+a dual-pronged approach for pulmonary embolism detection. Expert Syst Appl.
+(2024) 245:123029. doi: 10.1016/j.eswa.2023.123029
+10. Soffer S, Klang E, Shimon O, Barash Y, Cahan N, Greenspana H, et al. Deep
+learning for pulmonary embolism detection on computed tomography pulmonary
+angiogram: a systematic review and meta-analysis. Sci Rep. (2021) 11(1):15814.
+doi: 10.1038/s41598-021-95249-3
+
+2. de Jong CMM, Kroft LJM, Van Mens TE, Huisman MV, Stöger JL, Klok FA.
+Modern imaging of acute pulmonary embolism. Thromb Res. (2024) 238:105–16.
+doi: 10.1016/j.thromres.2024.04.016
+
+11. Ma H, Zhao Q, Zhang R, Hao C, Dong W, Zhang X, et al. YOLOv11-GSF: an
+optimized deep learning model for strawberry ripeness detection in agriculture.
+Front Plant Sci. (2025) 16:1584669. doi: 10.3389/fpls.2025.1584669
+
+3. Zuin M, Bikdeli B, Ballard-Hernandez J, Barco S, Battinelli EM, Giannakoulas G,
+et al. International clinical practice guideline recommendations for acute pulmonary
+embolism: harmony, dissonance, and silence. J Am Coll Cardiol. (2024)
+84(16):1561–77. doi: 10.1016/j.jacc.2024.07.044
+
+12. Tang Z, Huang Y, Hu S, Shen T, Meng M, Xue T, et al. Deep learning application
+of YOLOv8 for aortic dissection screening using non-contrast computed tomography.
+Eur J Vasc Endovasc Surg. (2026) 71(4):687–95. doi: 10.1016/j.ejvs.2025.08.054
+13. Sazak H, Kotan M. Automated blood cell detection and classification in
+microscopic images using YOLOv11 and optimized weights. Diagnostics (Basel).
+(2024) 15(1):22. doi: 10.3390/diagnostics15010022
+
+4. Chen D, Bhaskar SMM. Pulmonary embolism in acute ischaemic stroke: evolving
+evidence, diagnostic challenges, and a novel thromboinflammatory axis hypothesis.
+Int J Mol Sci. (2025) 26(14):6733. doi: 10.3390/ijms26146733
+
+14. Fayyaz AM, Abdulkadir SJ, Talpur N, Al-Selwi SM, Hassan SU, Sumiea EH. GradCAM (gradient-weighted class activation mapping): a systematic literature review.
+Comput Biol Med. (2025) 198(Pt B):111200. doi: 10.1016/j.compbiomed.2025.111200
+
+5. Götzinger F, Lauder L, Sharp ASP, Lang IM, Rosenkranz S, Konstantinides S, et al.
+Interventional therapies for pulmonary embolism. Nat Rev Cardiol. (2023)
+20(10):670–84. doi: 10.1038/s41569-023-00876-0
+
+15. Choi Y. Leveraging GPT-4 as a proofreader: addressing the growing workload of
+radiologists. Radiological Society of North America. (2025) 314(1):e243859. doi: 10.
+1148/radiol.243859
+
+6. Amin KD, Weissler EH, Ratliff W, Sullivan AE, Holder TA, Bury C, et al.
+Development and validation of a natural language processing model to identify
+low-risk pulmonary embolism in real time to facilitate safe outpatient
+management. Ann Emerg Med. (2024) 84(2):118–27. doi: 10.1016/j.annemergmed.
+2024.01.036
+
+16. Hu C, Xia Y, Zheng Z, Cao M, Zheng G, Chen S, et al. AI-based large-scale
+screening of gastric cancer from noncontrast CT imaging. Nat Med. (2025)
+31(9):3011–9. doi: 10.1038/s41591-025-03785-6
+
+7. Huang S-C, Kothari T, Banerjee I, Chute C, Ball RL, Borus N, et al. PENet-a scalable
+deep-learning model for automated diagnosis of pulmonary embolism using
+volumetric CT imaging. NPJ Digit Med. (2020) 3:61. doi: 10.1038/s41746-020-0266-y
+
+17. Hu Y, Xiang Y, Zhou Y-J, He Y, Lang D, Yang S, et al. AI-based diagnosis of acute
+aortic syndrome from noncontrast CT. Nat Med. (2025) 31(11):3832–44. doi: 10.
+1038/s41591-025-03916-z
+
+8. Chu Y, Luo G, Zhou L, Cao S, Ma G, Meng X, et al. Deep learning-driven
+pulmonary artery and vein segmentation reveals demography-associated
+vasculature anatomical differences. Nat Commun. (2025) 16(1):2262. doi: 10.1038/
+s41467-025-56505-6
+
+18. Cai JC, Nakai H, Kuanar S, Froemming AT, Bolan CW, Kawashima A, et al. Fully
+automated deep learning model to detect clinically significant prostate cancer at MRI.
+Radiology. (2024) 312(2):e232635. doi: 10.1148/radiol.232635
+19. Yu F, Moehring A, Banerjee O, Salz T, Agarwal N, Rajpurkar P. Heterogeneity
+and predictors of the effects of AI assistance on radiologists. Nat Med. (2024)
+30(3):837–49. doi: 10.1038/s41591-024-02850-w
+
+9. Bushra F, Chowdhury MEH, Sarmun R, Kabir S, Said M, Bassam Zoghoul S, et al.
+Deep learning in computed tomography pulmonary angiography imaging:
+
+Frontiers in Cardiovascular Medicine
+
+08
+
+frontiersin.org
+
+Li et al.
+
+10.3389/fcvm.2026.1864916
+
+20. Swinburne NC, Yadav V, Kim J, Choi YR, Gutman DC, Yang JT, et al. Semisupervised
+training of a brain MRI tumor detection model using mined annotations. Radiology.
+(2022) 303(1):80–9. doi: 10.1148/radiol.210817
+
+but without manual outlining. Med Image Anal. (2023) 89:102882. doi: 10.
+1016/j.media.2023.102882
+22. Sadegh-Zadeh S-A, Sakha H, Movahedi S, Fasihi Harandi A, Ghaffari S, Javanshir E,
+et al. Advancing prognostic precision in pulmonary embolism: a clinical and laboratorybased artificial intelligence approach for enhanced early mortality risk stratification.
+Comput Biol Med. (2023) 167:107696. doi: 10.1016/j.compbiomed.2023.107696
+
+21. Pu J, Gezer NS, Ren S, Alpaydin AO, Avci ER, Risbano MG, et al.
+Automated detection and segmentation of pulmonary embolisms on
+computed tomography pulmonary angiography (CTPA) using deep learning
+
+Frontiers in Cardiovascular Medicine
+
+09
+
+frontiersin.org
+
+

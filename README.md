@@ -47,7 +47,7 @@ critiques/
   <paper_id>/verdict.md   汇总：三条核心问题、可信度评级、引用建议、无法核实清单
   index.md                已完成批判的索引（含评级与结论）
   .state.json             断点状态（已完成 paper_id）
-  _texts/<paper_id>.txt   批判所用文本（全文或摘要，首行标注 SOURCE）
+  _texts/<paper_id>.txt   批判所用文本（首行 7 行元数据：SOURCE/PEER_REVIEWED/TITLE/JOURNAL/DOI/AFFILIATIONS/MATCHED）
   _batches/batch_NN.json  批次清单
 profile/
   profile.md              三级画像总览（单位 → 科室 → 教师）
@@ -97,10 +97,19 @@ python scrape/lit/report.py
 python scrape/lit/calibration_report.py
 python scrape/lit/profile.py                  # 三级画像骨架（含批判要点并入）
 python scrape/lit/representatives.py          # 代表作选取（每人 2–3 篇）
+python scrape/lit/build_texts.py --file pids.txt --batch batch12   # 文本供给：批量从 PDF 生成 _texts（批判前置步骤）
 python scrape/lit/critique_batch.py --size 30 --queue reps --strategy balanced   # 代表作批判批次
 python scrape/lit/critique_check.py           # 批次自检（齐全/重复度/标注/末尾）
 python scrape/lit/critique_index.py           # 汇总批判、更新 index 与状态
 ```
+
+## 文本供给（批判前置步骤）
+
+- 每一批批判开工前，先按候选 pid 清单跑一次 `scripts/build_texts.py`，把文本一次性备齐，避免逐篇卡住。
+- 正文一律来自已下载 PDF（`pdftotext`），保留分页符；PDF 缺失或提取不足 800 字符时写 `SOURCE: pdf-extract-failed` 并留空正文，**不得用题名或摘要臆测内容**。
+- 头部固定 7 行（SOURCE / PEER_REVIEWED / TITLE / JOURNAL / DOI / AFFILIATIONS / MATCHED），与既有 `_texts` 一致；入库前抹掉邮箱与手机号。
+- 每批输出 `reports/text_supply_<batch>.json` 清单，逐篇记录 source / 页数 / 字节数 / doc_type；`doc_type=correction`（勘误、Corrigendum）应替换出批判队列，不要当作研究论文批判。
+- `critique_batch.py` 已直接调用同一函数，缺文本时会自动补齐同类格式。
 
 ## 批判阶段口径
 
