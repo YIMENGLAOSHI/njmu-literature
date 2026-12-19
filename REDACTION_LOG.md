@@ -32,3 +32,4 @@
 | 2026-12-19 | metadata/、critiques/（第 9 批判批新增） | 字符串内 | email / phone | masked（14 处邮箱、4 处手机号） | automated-scan |
 | 2026-12-19 | metadata/、critiques/（第 10 批判批新增） | 字符串内 | email / phone | masked（17 处邮箱、2 处手机号） | automated-scan |
 | 2026-12-19 | papers/oa/**/*.pdf（538 个，含补录 7 个） | 全文原件 | 无（保持原文） | source-pdf-unmodified：PDF 不二次加工、不打码、不删页；脱敏只作用于本次生成的 CSV/JSONL | DeepSeek |
+2026-12-19|papers/_quarantine/*.pdf|DOI 回验不一致|doi|moved_to_quarantine|DeepSeek
