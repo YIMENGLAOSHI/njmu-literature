@@ -1,0 +1,1990 @@
+# SOURCE: fulltext
+# PEER_REVIEWED: true | 有 PubMed 记录（PMID 42871091），MEDLINE 只收录期刊论文
+# TITLE: Preoperative risk stratification for postoperative inflammatory-nutritional deterioration after colorectal cancer surgery: an interpretable machine learning study.
+# JOURNAL: Frontiers in medicine (2026)
+# DOI: 10.3389/fmed.2026.1938414
+# AFFILIATIONS: The Affiliated Wuxi People's Hospital of Nanjing Medical University, Wuxi People's Hospital, Wuxi Medical Center, Nanjing Medical University, Wuxi, Jiangsu, China.
+# MATCHED: 田志强(南京医科大学附属无锡人民医院（无锡市人民医院）/外科学（普外科学）,high); 沈伟(南京医科大学附属无锡人民医院（无锡市人民医院）/外科学（普外科学）,high)
+
+TYPE Original Research
+PUBLISHED 29 September 2026
+DOI 10.3389/fmed.2026.1938414
+
+EDITED BY
+
+Xu-Jie Gao,
+Tianjin Medical University Cancer
+Institute and Hospital, China
+REVIEWED BY
+
+Sara Dorri,
+Isfahan University of Medical Sciences,
+Iran
+Milan Toma,
+New York Institute of Technology
+College of Osteopathic Medicine, United
+States
+*CORRESPONDENCE
+Zhiqiang Tian
+zhiqiangtian@njmu.edu.cn
+Wei Shen
+shenweijs@outlook.com
+
+Preoperative risk stratification for
+postoperative inflammatory–
+nutritional deterioration after
+colorectal cancer surgery: an
+interpretable machine learning
+study
+Yinchao Zhang†, Yingkun Hu†, Xinke Cao, Xinquan Zan,
+Zhiqiang Tian* and Wei Shen*
+The Affiliated Wuxi People’s Hospital of Nanjing Medical University, Wuxi People’s Hospital, Wuxi
+Medical Center, Nanjing Medical University, Wuxi, Jiangsu, China
+
+†
+
+These authors have contributed equally
+to this work
+
+RECEIVED 15 July 2026
+REVISED 05 September 2026
+ACCEPTED 11 September 2026
+PUBLISHED 29 September 2026
+CITATION
+
+Zhang Y, Hu Y, Cao X, Zan X, Tian Z and
+Shen W (2026) Preoperative risk
+stratification for postoperative
+inflammatory–nutritional deterioration
+after colorectal cancer surgery: an
+interpretable machine learning study.
+Front. Med. 13:1938414.
+doi: 10.3389/fmed.2026.1938414
+COPYRIGHT
+
+© 2026 Zhang, Hu, Cao, Zan, Tian and
+Shen. This is an open-access article
+distributed under the terms of the
+Creative Commons Attribution License
+(CC BY). The use, distribution or
+reproduction in other forums is
+permitted, provided the original author(s)
+and the copyright owner(s) are credited
+and that the original publication in this
+journal is cited, in accordance with
+accepted academic practice. No use,
+distribution or reproduction is permitted
+which does not comply with these
+terms.
+
+Background: Postoperative inflammatory–nutritional deterioration may adversely
+affect recovery after colorectal cancer surgery. This study aimed to develop and
+internally validate an interpretable machine learning model for preoperative
+prediction of postoperative modified Glasgow Prognostic Score (mGPS) = 2.
+Methods: This single-centre retrospective study included consecutive patients
+who underwent elective radical resection for colorectal cancer between 2020
+and 2025. The cohort was divided into training and internal validation sets
+using stratified sampling. Recursive feature elimination identified eight
+predictors: age, prealbumin, albumin, cholinesterase, lymphocyte percentage,
+platelet count, fibrinogen and serum calcium. Eight conventional machine
+learning algorithms, TabICLv2 and SuperLearner ensembles were evaluated
+using discrimination, calibration and decision curve analyses. SHapley Additive
+exPlanations were used for model interpretation.
+Results: Among 1196 patients, 507 (42.4%) developed postoperative mGPS=2. In
+the internal validation cohort, TabICLv2 achieved an area under the receiver
+operating characteristic curve of 0.753 (95% confidence interval, 0.701–0.804)
+and a Brier score of 0.197. SuperLearner-W and SuperLearner-SR showed
+comparable discrimination, with areas under the curve of 0.752 and 0.751,
+respectively. Lymphocyte percentage, platelet count and fibrinogen were the
+leading contributors to model predictions. Learning-curve analysis revealed
+suboptimal convergence behaviour, with relatively flat cross-validation
+trajectories and persistent separation from training performance across
+increasing training fractions. A web-based research prototype was developed
+to provide individualised risk estimates, patient-level feature attribution and an
+applicability-domain assessment indicating the level of support from the
+model-development data.
+Conclusion: An interpretable model based on routinely available preoperative
+variables provided moderate discrimination for postoperative inflammatory–
+nutritional deterioration after colorectal cancer surgery. The suboptimal
+learning-curve convergence indicates that the model is not suitable for clinical
+deployment without further development and independent external validation.
+KEYWORDS
+
+colorectal cancer, machine learning, modified
+postoperative inflammation, risk prediction, SHAP
+
+Frontiers in Medicine
+
+01
+
+Glasgow
+
+prognostic
+
+score,
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+1 Introduction
+
+Violante et al. demonstrated that a Super Learner framework
+improved prediction of multiple postoperative outcomes in
+colorectal surgery compared with conventional logistic
+regression and XGBoost approaches (20). More recently,
+Elengickal et al. showed that surgical approach and operative
+duration may interact to define distinct procedural risk
+phenotypes, with prolonged open procedures carrying
+particularly high postoperative complication risk (21). A 2026
+multicentre machine-learning study of emergency colon cancer
+surgery likewise identified surgical approach together with
+intraoperative physiological disturbances and inflammatory
+markers as important determinants of postoperative sepsis (22).
+Collectively, these studies indicate that postoperative risk reflects
+not only preoperative patient susceptibility but also the
+magnitude and characteristics of the subsequent procedural
+stress. However, preoperative identification of patients
+susceptible to marked postoperative inflammatory–nutritional
+deterioration remains insufficiently studied. Such risk
+stratification may support structured nutritional assessment,
+closer perioperative monitoring and individualised supportive
+care. Therefore, this study aimed to develop and internally
+validate an interpretable model for predicting postoperative
+mGPS = 2 using routinely available preoperative variables.
+Conventional machine learning algorithms, the TabICLv2
+tabular foundation model and SuperLearner ensembles were
+evaluated using discrimination, calibration and decision curve
+analyses. SHapley Additive exPlanations (SHAP) were used to
+examine global and patient-level feature attribution, and a webbased calculator was developed as a research prototype for
+individualised perioperative risk estimation.
+
+Colorectal cancer (CRC) remains one of the most prevalent
+gastrointestinal malignancies worldwide, and radical surgical
+resection continues to be the primary curative treatment for
+resectable disease. However, major surgical trauma can trigger
+a pronounced systemic inflammatory response syndrome
+(SIRS) (1). Regardless of whether the primary tumour is
+located in the colon or rectum, severe postoperative systemic
+inflammation and subsequent nutritional deterioration may
+adversely affect the prognosis of patients with CRC (2). In
+clinical practice, the modified Glasgow Prognostic Score
+(mGPS), which integrates C-reactive protein (CRP) and
+albumin (ALB) levels, is a widely used biomarker reflecting
+systemic inflammation and nutritional impairment. An mGPS
+of 2 indicates a high-risk inflammatory–nutritional status
+characterised by elevated CRP and hypoalbuminaemia (3).
+Elevated preoperative and postoperative mGPS levels have been
+associated with poorer overall and disease-free survival, as well
+as short-term adverse outcomes, including postoperative
+infection, anastomotic leakage, and surgical site infection (SSI)
+(4, 5). This issue may be particularly important in elderly or
+frail patients with CRC, in whom baseline inflammation and
+malnutrition may further increase the risk of severe
+postoperative complications (6, 7).
+Beyond mGPS, peripheral blood-based indices of immune,
+inflammatory and coagulation status have been extensively
+evaluated for risk stratification in patients with CRC. Metrics
+such as the systemic immune-inflammation index (SII),
+neutrophil-to-lymphocyte ratio (NLR), platelet-to-lymphocyte
+ratio (PLR), fibrinogen (Fbg) and neutrophil-platelet score
+(NPS) have been widely investigated (8–11). These biomarkers
+may provide complementary value in predicting postoperative
+outcomes in CRC, and preoperative hypercoagulability and
+elevated inflammatory indices have been reported as risk factors
+for poor survival and adverse clinical outcomes (12–14).
+However, single conventional markers may be insufficient for
+predicting postoperative mGPS = 2, which represents a
+multidimensional high-risk status involving inflammation,
+nutritional depletion, immune dysfunction and coagulation
+activation. The nonlinear interactions among these biological
+processes limit the ability of traditional unidimensional markers
+to support accurate individualised risk prediction.
+In recent years, machine learning (ML) approaches have
+shown increasing promise in perioperative risk prediction for
+patients undergoing colorectal cancer surgery, including the
+prediction of surgical site infection, acute kidney injury, longterm survival and treatment-related outcomes (15–18). Recent
+studies have further extended machine-learning-based risk
+assessment beyond baseline patient characteristics by
+incorporating procedural and perioperative determinants. In a
+2025 multicentre study of laparoscopic right hemicolectomy for
+colon cancer, Anania et al. developed deep-learning models for
+postoperative complications and identified surgical and
+perioperative factors, including intraoperative bleeding, blood
+transfusion, anastomotic technique and adherence to fast-track
+recovery pathways, as relevant predictors (19). In the same year,
+
+Frontiers in Medicine
+
+2 Materials and methods
+2.1 Study design and ethical approval
+This single-centre, retrospective cohort study included
+consecutive patients with colorectal cancer (CRC) who
+underwent elective radical resection at The Affiliated Wuxi
+People’s Hospital of Nanjing Medical University, Wuxi People’s
+Hospital, Wuxi Medical Center, Nanjing Medical University,
+between January 2020 and December 2025. Initial screening of
+the institutional electronic medical record (EMR) system
+identified 1600 potentially eligible patients. After applying the
+predefined inclusion and exclusion criteria, a final cohort of
+1,196 patients was included for model development and
+internal validation.
+The study protocol was conducted in accordance with the
+Declaration of Helsinki and was approved by the Ethics Review
+Committee of Wuxi Medical Center, Nanjing Medical
+University (Approval No. KY26124). Given the retrospective
+design of the study and the use of de-identified clinical data, the
+requirement for written informed consent was waived by the
+institutional review board.
+This manuscript was prepared with reference to the
+TRIPOD + AI reporting principles for clinical prediction model
+studies using regression or machine learning methods (23).
+
+02
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+2.2 Study population
+
+laboratory metrics, including complete blood counts,
+biochemical panels, coagulation profiles and circulating tumour
+markers (Table 1). Anatomical tumour location was also
+collected as a clinically relevant covariate. To preserve
+information and avoid arbitrary categorisation, continuous
+laboratory parameters were retained as numerical variables.
+The primary endpoint was postoperative mGPS = 2 during the
+first postoperative week. For each postoperative measurement
+occasion with paired serum C-reactive protein (CRP) and
+albumin (ALB) results, mGPS = 2 was defined as CRP . 10 mg/
+L together with ALB , 35 g/L. A patient was classified as
+having postoperative mGPS = 2 if this combination was observed
+on at least one paired measurement occasion during the first
+postoperative week. This endpoint was interpreted as
+postoperative inflammatory–nutritional deterioration.
+
+Patients were included if they met all of the following criteria:
+1. Age � 18 years.
+2. Primary colorectal cancer confirmed by preoperative
+colonoscopic biopsy or postoperative pathology.
+3. Initial elective radical resection for colorectal cancer,
+including either laparoscopic or open surgery.
+Patients were excluded if they met any of the following criteria:
+1. Non-elective surgery, including emergency surgery for
+tumour-related complications such as acute bowel
+obstruction,
+intestinal
+perforation
+or
+severe
+gastrointestinal haemorrhage.
+2. Confirmed preoperative mGPS = 2, defined as preoperative
+CRP . 10 mg/L together with albumin (ALB) , 35 g/L.
+Eligibility was determined using the original observed
+preoperative CRP and ALB measurements before data
+splitting and missing-value imputation. Imputed values
+were not used to determine this exclusion criterion.
+3. Severe major organ dysfunction, including end-stage renal
+disease requiring maintenance dialysis, decompensated
+liver cirrhosis (Child–Pugh class B or C), acute severe
+hepatitis, haematological malignancy or active long-term
+immunosuppressive therapy.
+4. Indeterminate endpoints, defined as cases lacking the
+critical postoperative laboratory data required to
+determine
+postoperative
+mGPS = 2.
+When
+one
+component of the composite endpoint was missing but
+the available paired component definitively ruled out the
+joint positive condition, the patient was classified as not
+having postoperative mGPS = 2 and retained in the cohort.
+
+2.5 Statistical analysis and pre-processing
+Descriptive statistics and data pre-processing were performed
+using R version 4.2.3 and Python version 3.10.11. Model
+development, hyperparameter optimisation, model evaluation and
+visualisation were performed using Python packages including
+pandas version 2.3.3, NumPy version 2.0.2, scikit-learn version
+1.6.1, LightGBM version 4.6.0, CatBoost version 1.2.10, XGBoost
+version 2.1.4, Optuna version 4.7.0, SHAP version 0.49.1, tabicl
+version 2.0.2, statsmodels version 0.14.6, matplotlib version 3.9.4,
+seaborn version 0.13.2 and Streamlit version 1.50.0.
+Eligibility criteria, including exclusion of patients with
+confirmed preoperative mGPS = 2, were applied using the original
+observed data before any missing-value imputation. Variables
+with missingness exceeding 30% were excluded before model
+development. After stratified data splitting, missing values in the
+retained candidate predictor variables were imputed using
+Multiple Imputation by Chained Equations (MICE). The
+imputation models and all subsequent preprocessing, feature
+selection and hyperparameter optimisation procedures were fitted
+exclusively within the training cohort and subsequently applied to
+the internal validation cohort to minimise information leakage.
+A fixed random seed was used for data splitting, model training,
+cross-validation and bootstrap resampling where applicable.
+The Shapiro–Wilk test was used to assess the normality of
+continuous variables for sample sizes � 5000. Normally
+distributed continuous variables were expressed as the mean +
+standard deviation (SD), and between-group comparisons were
+performed using Student’s t test for equal variances or Welch’s t
+test for unequal variances, as determined by Levene’s test. Nonnormally distributed continuous variables were presented as
+medians with interquartile ranges (IQR) and compared using the
+Mann–Whitney U test. Categorical variables were summarised as
+frequencies and percentages. Comparisons were conducted using
+Pearson’s chi-square test, Yates’ continuity correction or Fisher’s
+exact test, according to sample size and expected frequencies.
+To complement statistical significance testing, standardised
+mean differences (SMDs) were calculated to quantify the
+magnitude of between-group differences in baseline
+characteristics. For continuous variables, SMDs were calculated
+as the difference in group means divided by the pooled standard
+deviation. For binary or categorical variables, SMDs were
+
+The detailed patient selection process and model development
+workflow are shown in Figure 1.
+
+2.3 Sample size considerations
+No formal a priori sample size calculation was performed
+because this was a retrospective cohort study based on all
+eligible patients available in the institutional EMR system during
+the study period. The final cohort included 1,196 patients, of
+whom 507 developed postoperative mGPS = 2. The final model
+incorporated eight predictors. Because model development was
+performed within the training cohort, the full-cohort event
+count is reported descriptively rather than used as a formal
+events-per-predictor justification.
+
+2.4 Data extraction and outcome definition
+Clinical baseline data were retrieved from the institutional
+Yidu Cloud EMR system, covering assessments performed
+within one week before surgery. Extracted variables included
+patient demographics, vital signs, comorbidity history and
+
+Frontiers in Medicine
+
+03
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+FIGURE 1
+
+Flowchart of the study population selection process and model development workflow. CRC, colorectal cancer; mGPS, modified Glasgow Prognostic
+Score; CRP, C-reactive protein; ALB, albumin; MICE, Multiple Imputation by Chained Equations; RFE, recursive feature elimination; PA, prealbumin;
+ChE, cholinesterase; Lymph%, lymphocyte percentage; PLT, platelet count; Fbg, fibrinogen; Ca, serum calcium; DCA, decision curve analysis;
+SHAP, SHapley Additive exPlanations.
+
+calculated based on differences in proportions; for
+multicategorical variables, the maximum absolute level-specific
+SMD was reported. SMD values were presented as absolute
+standardised differences, and an absolute SMD greater than 0.10
+was considered indicative of a meaningful between-group
+difference. All statistical tests were two-sided, and a P value ,
+0.05 was considered statistically significant.
+
+correction applied to correlation P values. Highly correlated
+redundant features, defined as Pearson jrj . 0:70 with FDRadjusted P , 0:05, were removed based on clinical relevance
+and data completeness.
+After predefined exclusions and initial missingness screening,
+the dataset was partitioned into a training cohort (70%) and an
+internal validation cohort (30%) using stratified sampling to
+preserve the distribution of the target outcome. Within the
+training cohort, missing-value imputation and feature filtering
+were performed before feature selection. Random-forest-based
+recursive feature elimination was subsequently conducted
+using five-fold cross-validation. Candidate feature subsets were
+evaluated according to the mean cross-validated AUC, and
+the eight-variable subset was retained for subsequent
+model development.
+
+2.6 Feature selection, ensemble modelling
+and interpretability
+To reduce the influence of multicollinearity, pairwise Pearson
+correlation analysis was performed for continuous baseline
+variables, with Benjamini–Hochberg false discovery rate (FDR)
+
+Frontiers in Medicine
+
+04
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+TABLE 1 Baseline clinical and laboratory characteristics of the study population according to postoperative mGPS status.
+
+Characteristics
+
+mGPS = 2 (n ¼ 507)
+
+mGPS , 2 (n ¼ 689)
+
+P value
+
+SMD
+
+Female
+
+201 (39.6%)
+
+276 (40.1%)
+
+0.885
+
+0.008
+
+Male
+
+306 (60.4%)
+
+413 (59.9%)
+
+Colon cancer
+
+305 (60.2%)
+
+357 (51.8%)
+
+0.004
+
+0.169
+
+Rectal cancer
+
+202 (39.8%)
+
+332 (48.2%)
+
+No
+
+289 (57.0%)
+
+417 (60.5%)
+
+0.221
+
+0.072
+
+Yes
+
+218 (43.0%)
+
+272 (39.5%)
+
+No
+
+433 (85.4%)
+
+601 (87.2%)
+
+0.362
+
+0.053
+
+Yes
+
+74 (14.6%)
+
+88 (12.8%)
+
+70.83 (62.25, 77.41)
+36.6 (36.5, 36.8)
+
+64.58 (57.25, 71.33)
+
+,0.001
+
+0.500
+
+36.6 (36.5, 36.8)
+
+0.405
+
+0.053
+
+78 (74.5, 86)
+
+78 (74, 83)
+
+0.024
+
+0.158
+
+Sex, n (%)
+
+Diagnosis, n (%)
+
+Hypertension, n (%)
+
+Diabetes, n (%)
+
+Age, median (IQR)
+Temperature, median (IQR)
+Pulse, median (IQR)
+Albumin, median (IQR)
+
+38.5 (35.5, 40.6)
+
+39.8 (38.8, 43.1)
+
+,0.001
+
+0.634
+
+Prealbumin, median (IQR)
+
+196.8 (150.4, 234.6)
+
+223.7 (199, 261.1)
+
+,0.001
+
+0.629
+
+Cholinesterase, median (IQR)
+
+6,405 (5,264, 7,358)
+
+7,048 (6,280, 8,059)
+
+,0.001
+
+0.542
+
+Lymphocyte percentage, median (IQR)
+
+23.7 (17.85, 31.05)
+
+25.7 (21.9, 31.4)
+
+,0.001
+
+0.249
+
+Platelet count, median (IQR)
+
+237 (190, 301)
+
+247 (204, 281)
+
+0.959
+
+0.072
+
+Fibrinogen, median (IQR)
+
+3.21 (2.78, 3.75)
+
+3.08 (2.71, 3.34)
+
+,0.001
+
+0.365
+
+Serum calcium, median (IQR)
+
+2.23 (2.145, 2.3)
+
+2.27 (2.22, 2.36)
+
+,0.001
+
+0.528
+
+C-reactive protein, median (IQR)
+
+3.1 (1, 9.6)
+
+2 (0.6, 6.1)
+
+,0.001
+
+0.430
+
+D-dimer, median (IQR)
+
+192 (110.5, 429.5)
+
+136 (83, 257)
+
+,0.001
+
+0.368
+
+CEA, median (IQR)
+
+4.55 (2.14, 15.88)
+
+3.55 (1.87, 14.01)
+
+0.005
+
+0.161
+
+CA125, median (IQR)
+
+10.6 (7, 19.05)
+
+9.3 (6.2, 15.3)
+
+,0.001
+
+0.096
+
+mGPS, modified Glasgow Prognostic Score; IQR, interquartile range; CRP, C-reactive protein; CEA, carcinoembryonic antigen; CA125, carbohydrate antigen 125; SMD, standardised mean
+difference. Continuous variables are presented as median (IQR), and categorical variables are presented as n (%). P values were calculated using the Mann–Whitney U test for continuous
+variables and Pearson’s chi-square test, Yates’ continuity correction or Fisher’s exact test for categorical variables, as appropriate. SMD values are presented as absolute standardised
+differences, and an absolute SMD greater than 0.10 was considered indicative of a meaningful between-group difference. The complete baseline comparison is provided in
+Supplementary Table S1.
+
+All imputation parameters, feature filtering procedures,
+feature selection steps and hyperparameter optimisation
+processes were derived exclusively from the training cohort and
+subsequently applied to the internal validation cohort to
+minimise information leakage.
+Following feature selection, eight conventional machine
+learning classifiers were constructed and trained: Logistic
+Regression (LR), Support Vector Machine (SVM), Decision Tree
+(DT), Random Forest (RF), Artificial Neural Network (ANN),
+LightGBM,
+CatBoost
+and
+XGBoost.
+Hyperparameter
+optimisation for these models was performed using the Optuna
+framework
+with
+five-fold
+cross-validation,
+targeting
+maximisation of the area under the receiver operating
+characteristic curve (AUC).
+In parallel, this study evaluated TabICLv2, a recently
+developed tabular foundation model using an in-context
+learning framework for tabular prediction tasks (24). In this
+study, TabICLv2 was used as a candidate classifier and was
+
+Frontiers in Medicine
+
+evaluated in the same training-validation framework as the
+conventional machine learning models.
+To further explore model fusion, two intermediate stacking
+ensembles were constructed: a classic stacking model integrating
+SVM and CatBoost, and a heterogeneous stacking model
+integrating TabICLv2 with XGBoost. Subsequently, a SuperLearner
+ensemble framework was developed using out-of-fold (OOF)
+predicted probabilities from base learners as meta-features. Two
+meta-learning strategies were used: SuperLearner-W, based on
+non-negative least squares (NNLS) to estimate model weights, and
+SuperLearner-SR, based on Ridge regression with L2 regularisation
+to reduce the influence of disproportionately high single-model
+weights and encourage predictive diversity.
+To improve model interpretability, the SHapley Additive
+exPlanations (SHAP) framework was incorporated. SHAP was
+used to quantify global feature importance and examine how
+core laboratory indices contributed to postoperative mGPS = 2
+through feature dependence plots.
+
+05
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+2.7 Model evaluation
+
+generated to examine individualised risk attribution. Among the
+150 interpreted patients in the validation cohort, the patient
+with the highest predicted probability and the patient with a
+predicted probability closest to the 10th percentile were selected
+as illustrative high- and low-risk patients, respectively.
+
+Discriminative performance was evaluated using receiver
+operating characteristic (ROC) curves and quantified by the area
+under the curve (AUC). The AUC was calculated using
+predicted probabilities, and the 95% confidence intervals were
+estimated using 1,000 bootstrap resamples, with the 2.5th and
+97.5th percentiles used as the lower and upper confidence limits.
+To complement ROC-based discrimination, precision–recall
+(PR) curves were additionally constructed in the internal
+validation cohort using continuous predicted probabilities.
+Average precision (AP) was calculated for each model to
+summarise performance across the precision–recall relationship.
+Because postoperative mGPS = 2 occurred in 152 of 359 patients
+(42.3%) in the internal validation cohort, an event prevalence of
+0.423 was used as the no-skill reference for interpretation of the
+PR curves.
+To further examine model learning behaviour, model-agnostic
+learning-curve analyses were performed for TabICLv2, Random
+Forest, CatBoost, XGBoost and LightGBM. Because these
+algorithms use fundamentally different training mechanisms and
+TabICLv2 does not undergo conventional task-specific iterative
+parameter optimisation, iteration-based learning curves were not
+directly comparable across models. Learning curves were
+therefore evaluated as a function of effective training-set size
+within the original training cohort. Using stratified five-fold
+cross-validation, 20%, 40%, 60%, 80% and 100% of each foldspecific training partition were used for model fitting, while the
+corresponding held-out fold was used for cross-validation
+assessment. Previously selected model specifications were
+retained without additional hyperparameter optimisation. Mean
+training and cross-validation AUCs and their standard
+deviations across the five folds were calculated at each training
+fraction. The independent internal validation cohort was not
+used in the learning-curve analysis.
+The operating threshold was determined from out-of-fold
+predictions in the training cohort by maximising the Youden
+index, defined as sensitivity + specificity
+1, and was
+subsequently applied unchanged to the internal validation
+cohort. Sensitivity, specificity, accuracy, precision, F1 score,
+Cohen’s kappa, positive predictive value and negative predictive
+value were then calculated at the Youden-optimised threshold.
+Model calibration was assessed using calibration plots and
+quantified using the Brier score. Decision curve analysis (DCA)
+was used to estimate net benefit across a range of threshold
+probabilities and to characterise decision-analytic performance.
+Because several leading models achieved closely comparable
+validation discrimination, selection of a representative model for
+downstream interpretation and prototype deployment was not
+based on AUC ranking alone. The selection considered
+discrimination, calibration, decision-curve performance, model
+architecture and practical deployment complexity. Accordingly,
+the selected model was intended to serve as a representative
+model for interpretation and implementation rather than to
+imply statistical superiority over competing models.
+To further interpret the TabICLv2 model, global feature
+importance and the directional effects of individual predictors
+on postoperative mGPS = 2 were visualised using SHAP
+summary beeswarm plots. Local SHAP waterfall plots were
+
+Frontiers in Medicine
+
+2.7.1 Mathematical definitions of key statistical
+and model evaluation metrics
+For transparency and reproducibility, the main statistical and
+model evaluation metrics used in this study are defined below
+(Equations 1–14). The binary outcome for each patient was
+defined as
+�
+Yi ¼
+
+1,
+0,
+
+post
+
+post
+
+CRPi . 10mg=L and ALBi
+otherwise,
+
+, 35g=L,
+
+(1)
+
+where Yi ¼ 1 indicated that the joint CRP and ALB criterion for
+postoperative mGPS = 2 was observed on at least one paired
+measurement occasion during the first postoperative week.
+For continuous baseline variables, the standardised mean
+difference (SMD) was calculated as
+�
+�x1
+SMD ¼ ��
+
+�
+x0 ��
+,
+s �
+
+(2)
+
+p
+
+where x1 and x0 are the group means in the postoperative
+mGPS = 2 and mGPS , 2 groups, respectively, and sp is the
+pooled standard deviation:
+sffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffi
+(n1 1)s21 þ (n0 1)s20
+sp ¼
+:
+n1 þ n0 2
+
+(3)
+
+For binary or categorical variables, level-specific SMDs were
+calculated using group proportions:
+�
+�
+�
+�
+p1l p0l
+�
+�
+SMDl ¼ �pffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffi�,
+� { p1l (1 p1l ) þ p0l (1 p0l )}=2�
+
+(4)
+
+where p1l and p0l denote the proportions of category level l in the
+postoperative mGPS = 2 and mGPS , 2 groups, respectively. For
+multicategorical variables, the maximum absolute level-specific
+SMD was reported.
+Pearson correlation coefficients were calculated as
+Pn
+(xij xj )(xik xk )
+ffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffi ,
+ffiffiffiffiffiffiffiffiffiffiffiffii¼1
+ffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiqffiP
+r jk ¼ qffiP
+n
+n
+xj )2
+xk )2
+i¼1 (xij
+i¼1 (xik
+
+(5)
+
+where xij and xik denote the values of variables j and k for patient i.
+For model evaluation, predicted probabilities were denoted as
+^pi . The Youden index used to determine the optimal classification
+threshold was defined as
+J ¼ Sensitivity þ Specificity
+
+1:
+
+(6)
+
+At the Youden-optimised threshold, the confusion matrix metrics
+
+06
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+2.8 Development of the web-based
+prediction platform
+
+were calculated as follows:
+Sensitivity ¼
+
+TP
+TN
+, Specificity ¼
+,
+TP þ FN
+TN þ FP
+
+TP þ TN
+Accuracy ¼
+, Precision ¼ PPV
+TP þ TN þ FP þ FN
+TP
+¼
+,
+TP þ FP
+NPV ¼
+
+TN
+2 � Precision � Sensitivity
+, F1 ¼
+:
+TN þ FN
+Precision þ Sensitivity
+
+(7)
+
+To facilitate research-stage model demonstration and
+interpretation, the representative TabICLv2 model selected for
+downstream interpretation, together with the SHAP
+interpretability module, was incorporated into an interactive
+web-based application. The front-end user interface and backend inference logic were developed using the open-source
+Streamlit framework in Python. The application was deployed
+on a cloud server to enable real-time risk probability estimation
+and individualised SHAP visualisation based on user-inputted
+preoperative baseline parameters.
+For the web implementation, local SHAP values were
+recalculated on the positive-class probability scale using the
+mean feature profile of the training cohort as the explainer
+background, allowing the SHAP decomposition to reconstruct
+the displayed patient-level predicted probability directly.
+To reduce unqualified extrapolation of population-level
+predictions to individual patients, an applicability-domain
+assessment was additionally incorporated into the web-based
+research prototype. The applicability-domain reference was
+derived exclusively from the final training cohort using the
+eight predictors retained for model development. For each
+predictor, the observed minimum and maximum values in the
+training cohort were recorded to characterise univariate data
+support. Multivariable similarity was additionally assessed
+using the Mahalanobis distance of the eight-dimensional
+feature profile from the training-cohort reference distribution.
+The covariance matrix was estimated from the training data,
+with its Moore–Penrose pseudoinverse used for numerical
+stability. The empirical 95th percentile of the training-cohort
+Mahalanobis-distance distribution was used as the predefined
+multivariable threshold. A patient was flagged as having
+limited training-data support when at least one predictor fell
+outside its observed training range or when the multivariable
+Mahalanobis distance exceeded this threshold. This
+applicability-domain assessment was intended to identify
+potentially under-represented feature profiles and should not
+be interpreted as a formal prediction interval or calibrated
+measure of predictive uncertainty.
+
+(8)
+(9)
+
+Cohen’s k was calculated as.
+
+k¼
+
+po pe
+,
+1 pe
+
+(10)
+
+where po is the observed agreement and pe is the expected
+agreement by chance.
+The Brier score was calculated as the mean squared difference
+between predicted probabilities and observed outcomes:
+Brier ¼
+
+n
+1X
+( ^p
+n i¼1 i
+
+Yi ) 2 :
+
+(11)
+
+Decision curve analysis was used to estimate net benefit across
+threshold probabilities. For a given threshold probability pt , net
+benefit was defined as
+Net Benefit( pt ) ¼
+
+TP
+n
+
+FP
+pt
+�
+:
+n 1 pt
+
+(12)
+
+For the SuperLearner framework, the final ensemble prediction
+was calculated as a weighted combination of base-learner
+predicted probabilities:
+^pSL
+i ¼
+
+M
+X
+m¼1
+
+wm ^pim ,
+
+M
+X
+
+wm ¼ 1,
+
+(13)
+
+m¼1
+
+where ^pim is the predicted probability from base learner m for
+patient i, and wm denotes the corresponding model weight. For
+the NNLS-based SuperLearner-W, non-negative weights were
+imposed. For the Ridge-based SuperLearner-SR, weights were
+estimated under L2 regularisation.
+For SHAP-based interpretation, the model output for an
+individual patient was decomposed as
+
+3 Results
+3.1 Patient baseline characteristics
+
+p
+X
+
+fij ,
+
+f (xi ) ¼ E[ f (X)] þ
+
+The final analysis included 1,196 patients who underwent
+elective radical resection for colorectal cancer (CRC). Within
+this cohort, 507 patients (42.4%) developed postoperative
+mGPS = 2 during the acute postoperative phase, whereas the
+remaining 689 patients (57.6%) did not develop postoperative
+mGPS = 2 and formed the comparison group (mGPS , 2).
+Baseline characteristics between the two groups were generally
+balanced regarding sex distribution, body temperature and
+major comorbidities, including hypertension and diabetes
+mellitus, as reflected by small absolute standardised mean
+differences (SMDs).
+
+(14)
+
+j¼1
+
+where E[ f (X)] denotes the SHAP reference output associated with
+the explainer background, fij is the SHAP value of feature j for
+patient i, and p is the number of predictors. The quantities
+E[ f (X)], fij and f (xi ) are reported on the output scale used by
+the SHAP explainer. Accordingly, f (xi ) represents the explained
+model output rather than the calibrated predicted probability.
+Patient-level predicted probabilities were obtained separately
+from the TabICLv2 predict_proba output.
+
+Frontiers in Medicine
+
+07
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+However, inter-group differences were observed in
+demographic profiles and baseline laboratory indices. Clinically,
+patients in the mGPS = 2 group were significantly older and
+showed differences in primary tumour anatomical location.
+Regarding haematological and biochemical parameters, the
+mGPS = 2 group displayed lower preoperative hepatic synthetic
+and nutritional reserve, reflected by significantly lower levels of
+prealbumin (PA), cholinesterase (ChE), albumin (ALB), serum
+calcium (Ca) and haemoglobin (Hb). Baseline immune status,
+reflected by lymphocyte percentage (Lymph%) and absolute
+lymphocyte count, was also lower in these patients.
+In addition to immune and nutritional impairment, patients
+who developed postoperative mGPS = 2 showed a more
+pronounced
+preoperative
+systemic
+inflammatory
+and
+hypercoagulable profile. This was characterised by elevated
+inflammatory and pro-thrombotic markers, including C-reactive
+protein (CRP), fibrinogen (Fbg) and D-dimer. Circulating
+tumour markers, including carcinoembryonic antigen (CEA)
+and carbohydrate antigen 125 (CA125), were also significantly
+higher in the mGPS = 2 group. Baseline platelet count (PLT)
+showed no significant difference between the two cohorts in
+univariate analysis and had a small absolute SMD, although it
+emerged as a nonlinear predictor in subsequent machine
+learning models.
+Key baseline characteristics, including P values and absolute
+SMDs, are summarised in Table 1, and the complete baseline
+comparison is provided in Supplementary Table S1.
+
+with postoperative mGPS = 2, including hypercoagulability,
+impaired hepatic synthetic function, nutritional depletion and
+systemic immunosuppression. This streamlined feature subset
+was therefore used as the standard input matrix for model
+development and evaluation, including the eight conventional
+machine learning algorithms, the TabICLv2 foundation model,
+the intermediate stacking models and the SuperLearner
+ensemble frameworks.
+
+3.3 Performance comparison and
+representative model selection
+Hyperparameter optimisation for the conventional machine
+learning algorithms was performed using the Optuna framework
+with five-fold cross-validation (Supplementary Table S2). In
+contrast, the TabICLv2 foundation model leveraged its pretrained in-context learning (ICL) architecture to generate
+predictive
+representations
+without
+extensive
+datasetspecific tuning.
+Comprehensive performance metrics are provided in
+Supplementary Table S3, and receiver operating characteristic
+(ROC) curves are presented in Figure 2.
+In the training cohort, tree-based ensemble models showed
+high apparent discrimination, including Random Forest
+(AUC = 0.938), LightGBM (AUC = 0.929) and CatBoost
+(AUC = 0.905). Their discrimination was lower in the
+independent internal validation cohort, with validation AUCs of
+0.737 for Random Forest, 0.720 for LightGBM and 0.746 for
+CatBoost. Because a single training–validation performance
+difference does not by itself establish overfitting or
+generalisability, these differences were interpreted descriptively
+and were further examined using learning-curve analysis.
+Learning-curve analysis revealed suboptimal convergence
+characteristics across the evaluated models (Supplementary
+Figure S8). Cross-validation performance showed only modest
+changes as the effective training-set size increased, and the
+cross-validation trajectories remained relatively flat overall. At
+the largest training fraction, the mean cross-validation AUC was
+0.756 for TabICLv2, 0.739 for CatBoost, 0.737 for Random
+Forest, 0.735 for XGBoost and 0.726 for LightGBM. Although
+the separation between training and cross-validation AUC
+narrowed to varying degrees for TabICLv2, CatBoost and
+XGBoost, convergence was not achieved within the available
+training sample, and a more persistent separation remained for
+Random Forest and LightGBM. Thus, persistent training–crossvalidation gaps and the limited incremental improvement in
+cross-validation performance indicate that stable and
+generalisable learning dynamics were not demonstrated within
+the available sample size. These findings represent an important
+limitation for clinical deployment, and the current models
+should be regarded as research-stage predictive tools rather than
+clinically deployable systems.
+In the internal validation cohort, the standalone TabICLv2
+model achieved the highest discrimination among the single
+models, with an AUC of 0.753 (95% CI, 0.701–0.804), followed
+by XGBoost (AUC = 0.742), Random Forest (AUC = 0.737) and
+Logistic
+Regression
+(AUC = 0.717).
+The
+SuperLearner
+frameworks showed comparable validation discrimination, with
+
+3.2 Feature dimensionality reduction and
+core predictor subset identification
+To reduce the influence of multicollinearity within the highdimensional feature space, Pearson correlation analysis
+incorporating Benjamini–Hochberg false discovery rate (FDR)
+correction was initially performed across all continuous baseline
+variables (Supplementary Figure S1). Applying a correlation
+coefficient threshold of jrj . 0:70 and an FDR-adjusted
+P , 0:05, highly collinear redundant feature pairs were
+selectively removed based on clinical relevance and data
+completeness, such as retaining neutrophil percentage over
+absolute neutrophil count and preserving pulse rate while
+removing redundant heart rate variables. This preliminary
+filtering phase yielded 60 independent candidate features.
+Subsequently, recursive feature elimination (RFE) was used to
+further reduce feature dimensionality. As shown in Supplementary
+Figure S2, sequential incorporation of candidate features based on
+their relative contributions generated an AUC trajectory
+characterised by an initial increase followed by a plateau. The
+RFE algorithm identified eight optimal core predictors that
+contributed most to model performance: prealbumin (PA), age,
+fibrinogen (Fbg), albumin (ALB), cholinesterase (ChE),
+lymphocyte percentage (Lymph%), platelet count (PLT) and
+serum calcium (Ca).
+After these eight features were integrated, adding further
+variables produced limited performance gains and increased the
+risk of model complexity and overfitting. This non-redundant
+eight-variable subset was consistent with the principle of model
+parsimony and reflected clinically relevant dimensions associated
+
+Frontiers in Medicine
+
+08
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+FIGURE 2
+
+Receiver operating characteristic curves of the predictive models. (A) ROC curves in the training cohort. (B) ROC curves in the internal validation
+cohort. ROC, receiver operating characteristic; AUC, area under the curve; CI, confidence interval.
+
+validation AUCs of 0.752 for SuperLearner-W and 0.751 for
+SuperLearner-SR. Given the small absolute differences in
+validation AUC among the top-performing models, these
+comparisons should be interpreted descriptively rather than as
+evidence of statistical superiority.
+Precision–recall analysis provided complementary assessment
+of model discrimination in the internal validation cohort
+(Supplementary Figure S4). XGBoost achieved the highest
+
+Frontiers in Medicine
+
+average precision (AP = 0.697), followed by Random Forest
+(AP = 0.693), CatBoost (AP = 0.692), TabICLv2 (AP = 0.690) and
+SuperLearner-W (AP = 0.690); SuperLearner-SR achieved an AP
+of 0.688. These values were all above the no-skill reference
+defined by the validation-cohort event prevalence (0.423). The
+relatively small differences among the leading models further
+indicate that no single model consistently dominated across all
+discrimination metrics.
+
+09
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+For
+downstream
+interpretation
+and
+web-based
+implementation, TabICLv2 was selected as the representative
+model using the multidimensional considerations described
+above. It achieved the numerically highest validation AUC
+(0.753), shared the lowest Brier score with SuperLearner-W
+(0.197), and showed favourable net benefit on decision curve
+analysis. In addition, the SuperLearner weighting patterns
+indicated that TabICLv2 provided the dominant contribution to
+both ensembles, accounting for 77.9% of the weight in
+SuperLearner-W and 77.7% in SuperLearner-SR. Given that
+TabICLv2 could also be deployed directly as a standalone model
+without an additional meta-learning layer, it was considered the
+most practical representative model for SHAP interpretation and
+prototype deployment. This selection should not be interpreted
+as evidence of statistically superior predictive performance
+relative to the other leading models.
+After determining the optimal classification probability
+threshold by maximising the Youden index, the TabICLv2
+model achieved a specificity of 0.826 and an accuracy of 0.721
+for predicting postoperative mGPS = 2 in the internal validation
+cohort. The positive predictive value (PPV) and negative
+predictive value (NPV) were 0.710 and 0.728, respectively, with
+an F1 score of 0.638 and Cohen’s k of 0.415. These thresholddependent metrics characterise the internal validation
+performance of the model and should not be interpreted as
+evidence of readiness for clinical deployment.
+The threshold-dependent sensitivity of several models was
+moderate rather than high. This should be interpreted in the
+context of the operating-threshold selection procedure:
+thresholds were selected from out-of-fold predictions in the
+training cohort by maximising the Youden index, which jointly
+balances sensitivity and specificity rather than explicitly
+prioritising sensitivity. For example, TabICLv2 used an
+operating threshold of 0.525 and achieved a sensitivity of 0.579
+together with a specificity of 0.826 in the internal validation
+cohort. Random Forest showed the highest sensitivity (0.809),
+but this was obtained at a substantially lower operating
+threshold of 0.361 and was accompanied by a markedly lower
+specificity of 0.536 and positive predictive value of 0.562. Thus,
+the higher sensitivity of Random Forest reflects a different
+threshold-specific sensitivity–specificity trade-off rather than
+superior overall discrimination or clinical performance.
+
+observed frequency of postoperative mGPS = 2. In contrast, the
+Decision Tree model showed poorer calibration performance
+(Brier = 0.259).
+Decision curve analysis (DCA) is presented in Figure 3. Across
+a range of clinically relevant threshold probabilities, TabICLv2 and
+the SuperLearner ensembles provided greater net benefit than
+several conventional standalone machine learning algorithms.
+These findings indicate favourable decision-analytic net benefit
+relative to several comparator models within the internal
+validation setting; however, they do not establish clinical utility
+or readiness for clinical deployment. Threshold-specific
+confusion matrices for the five leading models are presented in
+Figure 4. At the training-derived Youden thresholds, TabICLv2
+yielded 88 true-positive (TP), 171 true-negative (TN), 36 falsepositive (FP) and 64 false-negative (FN) classifications.
+SuperLearner-W yielded TP = 95, TN = 162, FP = 45 and
+FN = 57, whereas SuperLearner-SR yielded TP = 98, TN = 155,
+FP = 52 and FN = 54. CatBoost yielded TP = 80, TN = 175,
+FP = 32 and FN = 72, while XGBoost yielded TP = 98, TN = 160,
+FP = 47 and FN = 54. These results demonstrate that models
+with similar overall discrimination may nevertheless exhibit
+different sensitivity–specificity trade-offs at their selected
+operating thresholds.
+
+3.5 Model interpretability and clinical
+feature attribution
+Following its selection as the representative model for
+downstream
+interpretation,
+SHAP
+(SHapley
+Additive
+exPlanations) analysis was performed to improve interpretability
+and clarify the decision-making rationale of the TabICLv2 model.
+The global SHAP beeswarm plot (Figure 5) identified
+lymphocyte percentage (Lymph%), platelet count (PLT) and
+fibrinogen (Fbg) as the three leading contributors to the
+prediction of postoperative mGPS = 2. Lower values of Lymph%,
+albumin (ALB), prealbumin (PA), cholinesterase (ChE) and
+serum calcium (Ca) were generally associated with higher SHAP
+values, indicating an increased model output towards
+postoperative mGPS = 2. Conversely, higher values of Fbg, PLT
+and age also contributed positively to the model output. These
+findings suggest that immune suppression, hypercoagulable
+inflammation, impaired hepatic synthetic function and
+nutritional depletion may jointly contribute to the development
+of postoperative mGPS = 2.
+SHAP dependence plots with LOWESS smoothing curves
+(Supplementary Figure S5) further illustrated nonlinear patterns
+for the core predictors. Increased SHAP contributions were
+observed when preoperative ALB was below approximately 38 g/
+L, PA below 200 mg/L or ChE below 6,000 U/L. Similarly,
+increased model output towards postoperative mGPS = 2 was
+observed when Fbg exceeded approximately 3.0 g/L or when age
+was above approximately 65 years. A lymphocyte percentage
+below approximately 20% was also associated with an increased
+SHAP contribution towards postoperative mGPS = 2 prediction.
+To translate population-level patterns into individual-level
+interpretation, local SHAP waterfall plots were generated for
+illustrative high- and low-risk patients (Supplementary Figures
+S6A and S6B). For the high-risk patient, positive feature
+
+3.4 Model calibration and decision-curve
+analysis
+Calibration plots (Supplementary Figure S3) illustrated the
+agreement between predicted and observed probabilities for each
+model in the internal validation cohort. Overall, the betterperforming models showed calibration curves that approximated
+the ideal diagonal reference line, suggesting acceptable
+probability calibration.
+The TabICLv2 foundation model and SuperLearner-W
+showed the lowest Brier score (0.197), followed by
+SuperLearner-SR (Brier = 0.198), CatBoost (Brier = 0.199) and
+XGBoost (Brier = 0.200). These results indicate that the
+predicted probabilities generated by TabICLv2 and the
+SuperLearner models were generally consistent with the
+
+Frontiers in Medicine
+
+10
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+FIGURE 3
+
+Decision curve analysis of the predictive models in the internal validation cohort. DCA, decision curve analysis; mGPS, modified Glasgow Prognostic
+Score.
+
+contributions shifted the explained model output towards
+postoperative mGPS = 2, whereas for the low-risk patient,
+negative feature contributions shifted the output away from
+postoperative mGPS = 2. The displayed E[ f (X)] and f (x) values
+are on the SHAP explainer’s output scale and were not
+interpreted as calibrated probabilities. The probability-based
+selection of the illustrative patients was performed separately
+using predicted probabilities from TabICLv2.
+
+The platform integrates the eight RFE-selected predictors:
+prealbumin (PA), age, fibrinogen (Fbg), albumin (ALB),
+cholinesterase (ChE), lymphocyte percentage (Lymph%), platelet
+count (PLT) and serum calcium (Ca). After entering a patient’s
+routine preoperative laboratory parameters into the interactive
+interface, users can obtain an estimated probability of
+postoperative mGPS = 2.
+The calculator also incorporates a local interpretability
+module. The platform generates individualised SHAP-based
+attribution graphics to help users understand which variables,
+such as hypercoagulability, immunosuppression or impaired
+nutritional reserve, contribute to a specific patient’s predicted
+risk and in which direction. This design may help reduce
+concerns regarding the black-box nature of artificial intelligence
+(AI) models by providing transparent visualisation of patientlevel model attribution within the research prototype.
+The platform further incorporated an applicability-domain
+assessment to indicate how well an individual patient’s feature
+profile was represented by the model-development data. The
+reference distribution was derived exclusively from the final
+training cohort. The module identifies individual predictor
+values falling outside the observed training ranges and evaluates
+the joint eight-variable profile using its Mahalanobis distance
+relative to the training-cohort distribution. Profiles exceeding
+the empirical 95th-percentile Mahalanobis-distance threshold, or
+containing at least one predictor value outside its observed
+
+3.6 Development of a web-based
+prediction platform and research-stage
+implementation
+To support research-stage model demonstration and
+transparent interpretation, a dynamic web-based research
+prototype driven by the representative TabICLv2 model selected
+for downstream interpretation was developed and deployed at
+https://mgps-tabicl-model.streamlit.app.
+The
+platform
+is
+intended exclusively for research and demonstration purposes
+and should not be interpreted as a clinically validated decisionsupport system. To improve accessibility and reproducibility, the
+source code and deployment instructions for the web-based
+research prototype have additionally been made publicly
+available through GitHub at https://github.com/cxk565/
+postoperative-mgps-tabicl-calculator.
+
+Frontiers in Medicine
+
+11
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+FIGURE 4
+
+Confusion matrices of the five leading predictive models in the internal validation cohort using model-specific operating thresholds derived from outof-fold predictions in the training cohort by maximising the Youden index. (A) TabICLv2; (B) SuperLearner-W; (C) SuperLearner-SR; (D) CatBoost; and
+(E) XGBoost. Rows represent the actual outcome category and columns represent the predicted category. Values in each cell indicate the number of
+patients and the corresponding percentage within the actual outcome category. “Outcome” indicates postoperative mGPS = 2, whereas “No
+Outcome” indicates postoperative mGPS , 2. mGPS, modified Glasgow Prognostic Score.
+
+FIGURE 5
+
+Global SHAP beeswarm plot of the TabICLv2 model showing feature importance and directional effects on the prediction of postoperative mGPS = 2.
+SHAP, SHapley Additive exPlanations; mGPS, modified Glasgow Prognostic Score; Lymph%, lymphocyte percentage; PLT, platelet count; Fbg,
+fibrinogen; ALB, albumin; PA, prealbumin; Ca, serum calcium; ChE, cholinesterase.
+
+Frontiers in Medicine
+
+12
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+training range, are flagged as having limited training-data support,
+with a warning that the resulting prediction should be interpreted
+with additional caution. This applicability-domain assessment
+reflects distributional support from the model-development
+population and should not be interpreted as a formal predictive
+uncertainty interval or as a guarantee of prediction accuracy.
+The web-based calculator was developed strictly as a research
+prototype for model demonstration and interpretation. No
+patient-identifiable information should be entered into the
+platform. The calculator must not be used for clinical decisionmaking, patient care, treatment selection or other real-world
+clinical purposes in its current form.
+
+was retained as the representative model for downstream
+interpretation and research-prototype implementation on the
+basis of its discrimination, calibration, decision-curve
+performance and simpler standalone deployment, rather than as
+a statistically superior or clinically validated model.
+The tissue trauma induced by CRC surgery and the
+subsequent systemic inflammatory response (SIR) are critical to
+the postoperative recovery trajectory. Previous studies have
+indicated that the surgical approach, such as open, laparoscopic
+or robot-assisted surgery, and anaesthetic management strategies
+may significantly alter the magnitude of the postoperative SIR,
+thereby influencing short- and long-term outcomes (25–27).
+Recent machine-learning studies provide additional evidence
+that procedural characteristics are important components of
+postoperative risk. Anania et al. identified intraoperative
+bleeding, transfusion status, anastomotic technique and fasttrack adherence among relevant predictors of complications
+following laparoscopic right hemicolectomy for colon cancer
+(19). Elengickal et al. further demonstrated that operative
+duration should not necessarily be considered independently of
+surgical approach; their combined procedural phenotype analysis
+identified prolonged open surgery as the most influential
+predictor of postoperative complications (21). Similarly, Du
+et al. found that surgical approach, intraoperative hypothermia,
+acidosis and hypoxaemia, together with inflammatory markers,
+contributed to postoperative sepsis prediction after emergency
+colon cancer surgery (22). These findings emphasise that
+perioperative outcomes arise from an interaction between
+baseline biological vulnerability and the subsequent procedural
+insult. Accordingly, because the present model deliberately uses
+preoperative variables only, it should be interpreted primarily as
+an estimate of preoperative susceptibility to postoperative
+inflammatory–nutritional deterioration rather than as a
+comprehensive model of total perioperative risk. Through SHAP
+attribution analysis, this study identified Lymph%, PLT and Fbg as
+important predictive indicators associated with postoperative
+mGPS = 2 in patients with CRC. The imbalance between platelet
+count and lymphocyte status may reflect an immunosuppressive
+and pro-inflammatory state, consistent with the systemic immuneinflammatory burden reported in studies using indices such as SII
+and NLR in CRC (28–30). Concurrently, elevated fibrinogen
+indicates a preoperative hypercoagulable and hyperinflammatory
+state; when exposed to surgical stress, such patients may be more
+susceptible to an excessive inflammatory response.
+Hepatic synthetic function and nutritional indicators,
+represented by ALB, PA and ChE, also contributed substantially
+to the model. Preoperative nutritional and metabolic
+deterioration is not only a direct manifestation of chronic CRCrelated catabolic consumption but may also reduce stress
+tolerance and increase vulnerability to postoperative
+complications. This finding is consistent with previous studies
+showing that prognostic models incorporating nutritional
+metrics can predict CRC outcomes (31, 32). Meanwhile,
+advanced age represents a non-modifiable risk factor, and its
+accompanying physiological frailty may increase the risk of
+severe postoperative complications and organ decompensation
+(33, 34). The local SHAP waterfall plots in this study further
+illustrated that advanced age combined with depleted immune
+and nutritional reserves may act as an important risk-amplifying
+
+3.6.1 Illustrative application example
+A representative preoperative scenario is shown in
+Supplementary Figure S7 to illustrate the output of the web-based
+calculator. The input parameters for this example were as follows:
+age = 76.5
+years,
+prealbumin
+(PA) = 55 mg/L,
+albumin
+(ALB) = 26.3 g/L, cholinesterase (ChE) = 1,218 U/L, lymphocyte
+percentage
+(Lymph%) = 17.5%,
+platelet
+count
+(PLT) =
+253 � 109 /L, fibrinogen (Fbg) = 3.37 g/L and serum calcium
+(Ca) = 2.02 mmol/L.
+Based on these inputs, the model estimated a predicted
+probability of 96.16% for postoperative mGPS = 2. The
+corresponding real-time SHAP waterfall plot, calculated on the
+positive-class probability scale using the mean feature profile of
+the model-development cohort as the reference, identified low
+ALB, markedly reduced ChE, decreased Ca and low PA as the
+principal positive contributors to the elevated predicted risk. This
+example illustrates how the calculator provides numerical risk
+estimation and patient-level feature attribution within the research
+prototype; however, the output must not be used for clinical
+decision-making, patient care or other real-world clinical purposes.
+
+4 Discussion
+This study developed and internally validated predictive
+models for postoperative mGPS = 2 in patients with colorectal
+cancer (CRC). Following dimensionality reduction via recursive
+feature elimination (RFE), eight core preoperative predictors
+were identified: prealbumin (PA), age, fibrinogen (Fbg), albumin
+(ALB), cholinesterase (ChE), lymphocyte percentage (Lymph%),
+platelet count (PLT) and serum calcium (Ca). Several modelling
+approaches achieved closely comparable discrimination in the
+internal validation cohort. Importantly, learning-curve analysis
+revealed suboptimal convergence behaviour across the evaluated
+models. Cross-validation performance remained relatively flat
+across increasing training fractions, while persistent separation
+from training performance remained even at the largest training
+fraction. Although the magnitude of this separation decreased
+for some models, satisfactory convergence was not demonstrated
+within the available training sample. These characteristics do not
+demonstrate the stable learning dynamics expected for a model
+intended for clinical deployment and raise concerns regarding
+model generalisability and reliability. Therefore, despite the
+moderate discrimination observed in internal validation, the
+current models are not ready for clinical deployment. TabICLv2
+
+Frontiers in Medicine
+
+13
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+pattern for postoperative inflammatory–nutritional deterioration
+in CRC.
+Compared with previous predictive systems relying heavily on
+single biomarkers or conventional linear logistic regression, the
+TabICLv2 model and SuperLearner ensemble architecture used in
+this study may offer methodological advantages. Recently,
+ensemble machine learning models combined with SHAP-based
+explanatory frameworks have been applied to the assessment of
+CRC recurrence, postoperative heart failure, lymph node metastasis
+and other acute clinical conditions (35–41). Similarly, the
+introduction of SHAP in this study helped reduce the black-box
+barrier of artificial intelligence by providing transparent, patientlevel individualised feature attribution, thereby improving the
+transparency and interpretability of the model outputs.
+In terms of research-stage translation, the web-based
+application developed in this study should be regarded strictly as
+a research prototype. Although the platform demonstrates how
+individualised probability estimates, SHAP-based feature
+attribution and applicability-domain information can be
+presented in an accessible format, the learning-curve findings
+indicate that stable and generalisable learning dynamics have
+not yet been established. Accordingly, the calculator must not be
+used for clinical decision-making, patient care, treatment
+selection or other real-world clinical purposes at the current
+stage. Further model development, independent external
+validation and prospective evaluation are required before any
+clinical implementation can be considered.
+This study has several limitations. First, as a single-centre
+retrospective cohort study, potential selection bias and residual
+confounding could not be entirely eliminated. Second, although
+internal validation was performed using a stratified trainingvalidation split and all modelling procedures were derived from
+the training cohort, external validation across multicentre CRC
+cohorts from diverse geographical regions is required to confirm
+generalisability (42). Third, the outcome was defined using
+routinely available postoperative
+CRP and
+albumin
+measurements during the first postoperative week; therefore,
+variations in postoperative testing frequency, perioperative care
+pathways and nutritional or anti-inflammatory interventions
+may have influenced endpoint ascertainment. Fourth, the model
+was based only on preoperative variables. Intraoperative and
+early postoperative factors, such as operative time, blood loss,
+surgical approach and postoperative complications, were not
+incorporated in the current model.
+Fifth, learning-curve analysis revealed suboptimal convergence
+characteristics. Cross-validation performance remained relatively
+flat across increasing training fractions, and persistent separation
+between training and cross-validation performance remained
+even at the largest training fraction. Although this gap narrowed
+to varying degrees for some models, satisfactory convergence
+was not demonstrated within the available sample size. These
+findings suggest that stable and generalisable learning dynamics
+have not yet been established and fundamentally limit the
+readiness of the models for clinical deployment. Accordingly,
+the models and the associated web-based tool cannot currently
+be recommended for real-world clinical use.
+Sixth, population-level predictive performance does not ensure
+equally reliable predictions for every individual patient. Prediction
+reliability may decrease when a patient’s feature profile is sparsely
+
+Frontiers in Medicine
+
+represented in the model-development data. To provide a
+pragmatic safeguard against obvious extrapolation, the web-based
+prototype incorporates an applicability-domain assessment
+derived exclusively from the training cohort, combining observed
+predictor ranges with multivariable Mahalanobis distance.
+However, this procedure indicates only the degree of
+distributional support and does not constitute formal uncertainty
+quantification or guarantee the accuracy of an individual
+prediction. More rigorous uncertainty-quantification approaches,
+together with independent external and prospective validation,
+should therefore be evaluated in future studies.
+Finally, the web-based calculator should be regarded strictly as
+a research prototype rather than a validated clinical decisionsupport system. In addition to the suboptimal learning-curve
+convergence described above, the present study did not include
+a formal clinician-centred evaluation of the platform’s usability,
+interpretability, acceptability or potential influence on clinical
+decision-making. The calculator must therefore not be used for
+clinical decision-making or patient care in its current form.
+Further model development should aim to demonstrate more
+stable and generalisable learning behaviour, followed by
+independent external and prospective validation and structured
+clinician-centred evaluation, before implementation in routine
+clinical practice can be considered.
+In conclusion, this study developed and internally validated an
+interpretable model to support preoperative risk stratification for
+postoperative inflammatory–nutritional deterioration after
+colorectal cancer surgery. Using eight routinely available
+preoperative variables, the model achieved moderate
+discrimination and captured a high-risk profile characterised by
+impaired immune, coagulation and nutritional reserve. SHAP
+analysis provided global and patient-level feature attribution,
+while the web-based calculator demonstrated the potential
+application of the model as a research-stage risk stratification
+tool. However, the suboptimal convergence observed in
+learning-curve analysis indicates that stable and generalisable
+learning dynamics have not yet been established. The model and
+web-based calculator should therefore remain strictly research
+tools and should not be used for clinical decision-making or
+patient care without further model development, independent
+external validation and prospective assessment.
+
+Data availability statement
+The datasets generated and analysed during the current study
+are not publicly available due to institutional data protection
+regulations and patient privacy restrictions but may be available
+from the corresponding author upon reasonable request and
+with permission from Wuxi Medical Center, Nanjing Medical
+University. The source code and deployment instructions for the
+webbased research prototype are publicly available at https://
+github.com/cxk565/postoperative-mgps-tabicl-calculator. Patientlevel clinical data and serialised model objects are not included
+in the public repository because of institutional data-protection
+and patient- privacy requirements. Additional code related to
+model development and statistical analysis may be available
+from the corresponding author upon reasonable request, subject
+to institutional approval.
+
+14
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+Ethics statement
+
+Conflict of interest
+
+The studies involving humans were approved by the Ethics
+Review Committee of Wuxi Medical Center, Nanjing Medical
+University (Approval No. KY26124). The studies were
+conducted in accordance with the local legislation, institutional
+requirements and the Declaration of Helsinki. The ethics
+committee/institutional review board waived the requirement for
+written informed consent because this was a retrospective study
+using de-identified clinical data and posed minimal risk to
+participants.
+
+The author(s) declared that this work was conducted in the
+absence of any commercial or financial relationships that could
+be construed as a potential conflict of interest.
+
+Generative AI statement
+The author(s) declared that generative AI was not used in the
+creation of this manuscript.
+Any alternative text (alt text) provided alongside figures in this
+article has been generated by Frontiers with the support of
+artificial intelligence and reasonable efforts have been made to
+ensure accuracy, including review by the authors wherever
+possible. If you identify any issues, please contact us.
+
+Author contributions
+YZ: Writing – original draft, Data curation, Methodology,
+Investigation,
+Conceptualization,
+Validation.
+YH:
+Conceptualization, Writing – original draft, Formal analysis,
+Software, Methodology, Visualization. XC: Data curation,
+Validation, Visualization, Writing – review & editing,
+Methodology, Formal analysis, Investigation, Software. XZ: Data
+curation, Writing – review & editing, Investigation, Validation.
+ZT: Supervision, Conceptualization, Resources, Writing – review
+& editing, Project administration. WS: Conceptualization,
+Resources, Project administration, Writing – review & editing,
+Supervision.
+
+Publisher’s note
+All claims expressed in this article are solely those of the
+authors and do not necessarily represent those of their affiliated
+organizations, or those of the publisher, the editors and the
+reviewers. Any product that may be evaluated in this article, or
+claim that may be made by its manufacturer, is not guaranteed
+or endorsed by the publisher.
+
+Supplementary material
+
+Funding
+
+The Supplementary Material for this article can be found
+online at: https://www.frontiersin.org/articles/10.3389/fmed.2026.
+1938414/full#supplementary-material
+
+The author(s) declared that financial support was not received
+for this work and/or its publication.
+
+References
+1. Słotwiński R, Słodkowski M, Pertkiewicz M, Lech G, Zaleska M, Majewska K, et al.
+Dynamic of IL-6 and IL-8 concentrations in patients after surgery treated with total
+parenteral nutrition. Pol Merkur Lekarski. (2002) 12:45–8.
+
+8. Feier CVI, Grama F, Moise GV, Vonica RC, Gaborean V, Faur AM, et al.
+Colorectal cancer—one disease, two fires: distinct inflammatory landscapes in
+colon and rectal cancer. Diagnostics. (2025) 15:2387. doi: 10.3390/
+diagnostics15182387
+
+2. Roxburgh CS, Salmond JM, Horgan PG, Oien KA, McMillan DC. The relationship
+between the local and systemic inflammatory responses and survival in patients
+undergoing curative surgery for colon and rectal cancers. J Gastrointest Surg.
+(2009) 13:2011–9. doi: 10.1007/s11605-009-1034-0
+
+9. Paik KY, Lee IK, Lee YS, Sung NY, TS K. Clinical implications of systemic
+inflammatory response markers as independent prognostic factors in colorectal
+cancer patients. Cancer Res Treat. (2014) 46:65–73. doi: 10.4143/crt.2014.46.1.65
+
+3. McSorley ST, Watt DG, Horgan PG, McMillan DC. Postoperative systemic
+inflammatory response, complication severity, and survival following surgery for
+colorectal cancer. Ann Surg Oncol. (2016) 23:2832–40. doi: 10.1245/s10434-016-5204-5
+
+10. Sun ZQ, Han XN, Wang HJ, Tang Y, Zhao ZL, Qu YL. Prognostic significance of
+preoperative fibrinogen in patients with colon cancer. World J Gastroenterol. (2014)
+20:8583–91. doi: 10.3748/wjg.v20.i26.8583
+
+4. Crozier JE, Leitch EF, McKee RF, Anderson JH, Horgan PG, McMillan DC.
+Relationship between emergency presentation, systemic inflammatory response,
+and cancer-specific survival in patients undergoing potentially curative surgery for
+colon cancer. Am J Surg. (2009) 197:544–9. doi: 10.1016/j.amjsurg.2007.12.052
+
+11. Watt DG, Proctor MJ, Park JH, Horgan PG, McMillan DC. The neutrophilplatelet score predicts survival in primary operable colorectal cancer and a variety
+of common cancers. PLoS One. (2015) 10:e0142159. doi: 10.1371/journal.pone.
+0142159
+
+5. Moyes LH, Leitch EF, McKee RF, Anderson JH, Horgan PG, McMillan DC.
+Preoperative systemic inflammation predicts postoperative infectious complications
+in patients undergoing curative resection for colorectal cancer. Br J Cancer. (2009)
+100:1236–9. doi: 10.1038/sj.bjc.6604997
+
+12. Golder AM, McMillan DC, Park JH, Mansouri D, Horgan PG, CS R. The
+prognostic value of combined measures of the systemic inflammatory response in
+patients with colon cancer: an analysis of 1700 patients. Br J Cancer. (2021)
+124:1828–35. doi: 10.1038/s41416-021-01308-x
+
+6. Sagawa M, Yoshimatsu K, Yokomizo H, Yano Y, Okayama S, Usui T, et al. Worse
+preoperative status based on inflammation and host immunity is a risk factor for
+surgical site infections in colorectal cancer surgery. J Nippon Med Sch. (2017)
+84:224–30. doi: 10.1272/jnms.84.224
+
+13. Negrut RL, Cote A, Feder B, Bodog FD, Maghiar AM. Comparative prognostic
+role of PLR and NLR in colon cancer: a retrospective analysis of preoperative
+inflammatory markers. Medicina (B Aires). (2025) 61:1580. doi: 10.3390/
+medicina61091580
+
+7. Hashimoto S, Tominaga T, Nonaka T, Hamada K, Araki M, Takeshita H, et al. The
+C-reactive protein to albumin ratio predicts postoperative complications in oldest-old
+patients with colorectal cancer. Int J Colorectal Dis. (2020) 35:423–31. doi: 10.1007/
+s00384-019-03491-z
+
+14. Bailon-Cuadrado M, Choolani-Bhojwani E, Tejero-Pintor FJ, Sanchez-Gonzalez J,
+Rodriguez-Lopez M, Perez-Saborido B, et al. Preoperative platelet-lymphocyte ratio is
+an independent factor of poor prognosis after curative surgery for colon cancer.
+Updates Surg. (2018) 70:33–9. doi: 10.1007/s13304-017-0503-3
+
+Frontiers in Medicine
+
+15
+
+frontiersin.org
+
+Zhang et al.
+
+10.3389/fmed.2026.1938414
+
+colorectal cancer surgery: a retrospective cohort study. Clin Interv Aging. (2026)
+21:576360–22. doi: 10.2147/CIA.S576360
+
+15. Yuan L, Wang L, Gao J, Chen X, Wang H, Tan WS, et al. Oncoe25: an AI model
+for predicting postoperative prognosis in early-onset stage I–III colon and rectal
+cancer—a population-based study using SEER with dual-centre cohort validation.
+J Transl Med. (2025) 23:695. doi: 10.1186/s12967-025-06663-4
+
+29. Sagawa M, Yagawa H, Konno S, Usuda A, Maeda H, Kim K, et al. Significance of
+perioperative neutrophil lymphocyte ratio (NLR) in gastric cancer and colon cancer.
+Gan to Kagaku Ryoho. (2016) 43:1243–5.
+
+16. Li J, Yan Z. Machine learning model predicting factors for incisional infection
+following right hemicolectomy for colon cancer. BMC Surg. (2024) 24:279. doi: 10.
+1186/s12893-024-02543-8
+
+30. Liu QQ, Chen Y, Zhan ZQ, Wang HL, YX C. The predictive value of the
+cholesterol-to-natural killer cell ratio in colorectal cancer. J Cancer. (2025)
+16:2946–58. doi: 10.7150/jca.114813
+
+17. He S, Wu Y, Liu Y. Multicentre machine learning study for long-term prediction
+of acute kidney injury after complete mesocolic excision: integrating inflammatory
+biomarkers and transfusion-related risk factors. Front Oncol. (2026) 16:1782613.
+doi: 10.3389/fonc.2026.1782613
+
+31. Mazaki J, Katsumata K, Tago T, Kasahara K, Enomoto M, Ishizaki T, et al. Novel
+and simple nomograms using inflammation and nutritional biomarkers for stage II–
+III colon cancer, taking “time after curative surgery” into consideration. Nutr Cancer.
+(2022) 74:2875–86. doi: 10.1080/01635581.2022.2042570
+
+18. Liu Y, Liu Y, Wang S, Niu S, Wang L, Xie J, et al. Utilising machine learning
+algorithms for predicting risk factors for bone metastasis from right-sided colon
+carcinoma after complete mesocolic excision: a 10-year retrospective multicentre
+study. Discov Oncol. (2024) 15:463. doi: 10.1007/s12672-024-01327-z
+
+32. Sun Y, Huang L, Shen X, Yang Z, Xu B, Bao C, et al. Development and validation
+of a dynamic nomogram for individualized prediction of survival in patients with
+colon cancer. Sci Rep. (2024) 14:28033. doi: 10.1038/s41598-024-78783-8
+
+19. Anania G, Mascagni P, Chiozza M, Resta G, Campagnaro A, Pedon S, et al. Deep
+learning neural network prediction of postoperative complications in patients
+undergoing laparoscopic right hemicolectomy with or without CME and CVL for
+colon cancer: insights from SICE (società italiana di chirurgia endoscopica) CoDIG
+data. Techniques Coloproctology. 2025 29(1):135. doi: 10.1007/s10151-025-03165-9
+
+33. Drohat P, Hernandez AE, Reyes AM, Kodia K, Caplan C, Arcieri TR, et al.
+Decoding the effect of frailty vs. Physiologic age in octogenarian and nonagenarian
+colectomy outcomes for colon cancer. J Clin Med. (2025) 14:5985. doi: 10.3390/
+jcm14175985
+
+20. Violante T, Ferrari D, Novelli M, Perry WR, Mathis KL, Dozois EJ, et al. Super
+learner enhances postoperative complication prediction in colorectal surgery.
+Annals Surgery. (2025). [Online ahead of print]. doi: 10.1097/SLA.0000000000006847
+
+34. Normann M, Haglind E, Matthiessen P, Rosenberg J, Ekerstad N, Angenete E,
+et al. Mild to moderate frailty among older adults does not affect long-term quality
+of life or functional outcomes after colon cancer surgery. Colorectal Dis. (2026) 28:
+e70438. doi: 10.1111/codi.70438
+
+21. Elengickal D, Nizich M, Toma M. Stratified procedural risk assessment in
+colorectal surgery: a comparative analysis of statistical and machine learning
+approaches using combined surgical approach and operative duration categories.
+Surgeries. (2026) 7(2):42. doi: 10.3390/surgeries7020042
+
+35. Wei H, Fu X, Cheng Y, Xu L, Wu X, Wang Z. Interpretable machine learning
+model for predicting 5-year postoperative recurrence risk in patients with stage III
+colon cancer using preoperative laboratory tests: a two-centre study. BMC
+Gastroenterol. (2026) 26:72. doi: 10.1186/s12876-025-04511-9
+
+22. Du W, Sun T, Chen W, Sun M, Shi C, Jiang C, et al. Machine learning-based
+multicenter prediction of postoperative sepsis in emergency colon cancer: role of
+surgical approach and inflammatory markers. Frontiers Oncology. (2026)
+16:1845236. doi: 10.3389/fonc.2026.1845236
+
+36. Liang L, Zhang Y, He X, Alburiahi TAH, Kou Z, Yang J, et al. Triglyceride-toglucose index and lymphocyte-to-monocyte ratio enhance prognostic accuracy for
+colorectal cancer patients: a multicentre machine learning cohort study. Transl
+Cancer Res. (2026) 15:199. doi: 10.21037/tcr-2025-1-2893
+
+23. Collins GS, Moons KGM, Dhiman P, Riley RD, Beam AL, Van Calster B, et al.
+TRIPOD + AI statement: updated guidance for reporting clinical prediction models
+that use regression or machine learning methods. Br Med J. 2024 385:e078378.
+doi: 10.1136/bmj-2023-078378
+
+37. Liu Y, Liu Y, Zhang Y, Zhang P, Xie J, Zhao N, et al. Using machine learning
+algorithms to predict risk factors of heart failure after complete mesocolic excision
+in colorectal cancer patients. Sci Rep. (2025) 15:25441. doi: 10.1038/s41598-02511726-z
+
+24. Qu J, Holzmüller D, Varoquaux G, L Morvan M. TabICLv2: A Better, Faster,
+Scalable, and Open tabular Foundation model. arXiv [Preprint]. Ithaca, NY: Cornell
+University Library (2026). doi: 10.48550/arXiv.2602.11139
+
+38. Feng H, Wang P, He W, Shang L, Cui M, Wang K, et al. Development and
+interpretable machine learning models for classification of pancreatic pseudocyst
+risk in acute pancreatitis. Front Digit Health. (2026) 8:1753529. doi: 10.3389/fdgth.
+2026.1753529
+
+25. Ramanathan ML, MacKay G, Platt J, Horgan PG, McMillan DC. The impact of
+open versus laparoscopic resection for colon cancer on C-reactive protein
+concentrations as a predictor of postoperative infective complications. Ann Surg
+Oncol. (2015) 22:938–43. doi: 10.1245/s10434-014-4065-z
+
+39. Sun D, Xie C, Zhao Y, Liao J, Zhang Y, Hua K, et al. Transfer learning prediction
+of surgical necrotizing enterocolitis in preterm infants without pneumoperitoneum
+on abdominal x-ray. Transl Pediatr. (2026) 15:68. doi: 10.21037/tp-2025-1-867
+
+26. Ingham AR, Kong CY, Wong T-N, McSorley ST, McMillan DC, Nicholson GA,
+et al. Robotic-assisted surgery for left-sided colon and rectal resections is associated
+with reduction in the postoperative surgical stress response and improved short-term
+outcomes: a cohort study. Surg Endosc. (2024) 38:2577–92. doi: 10.1007/s00464-02410749-3
+
+40. Kong W, Jiang J, Wang Y, Chen J, Wang B, Wang K, et al. Machine learningbased predictive model for postoperative delirium of elderly patients with coronary
+heart disease undergoing non-cardiac surgery: a retrospective cohort study. Front
+Psychiatry. (2026) 17:1780056. doi: 10.3389/fpsyt.2026.1780056
+
+27. Alhayyan AM, McSorley ST, Kearns RJ, Horgan PG, Roxburgh CSD, McMillan
+DC. The relationship between anaesthetic technique, clinicopathological
+characteristics and the magnitude of the postoperative systemic inflammatory
+response in patients undergoing elective surgery for colon cancer. PLoS One.
+(2020) 15:e0228580. doi: 10.1371/journal.pone.0228580
+
+41. Wang Y, Li Q, Zhao L. An interpretable weighted ensemble based on routinely
+collected clinical data for the accurate prediction of axillary lymph node metastasis.
+Quant Imaging Med Surg. (2026) 16:318. doi: 10.21037/qims-2025-1-2525
+42. Fan P, Baral S, Li R, Jiang Y, Wang Y, Fang D, et al. Establishment of a machine
+learning-based predictive model with dual-centre external validation: investigating
+the role of robotic surgery in preventing delayed gastric emptying for right-sided
+colon cancer. J Robot Surg. (2025) 19:335. doi: 10.1007/s11701-025-02465-4
+
+28. Wu Y, Ye B, Zhao T, Lu P. Bidirectional relationship between systemic immuneinflammation index and postoperative pneumonia in elderly patients undergoing
+
+Frontiers in Medicine
+
+16
+
+frontiersin.org
+
+
